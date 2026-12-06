@@ -25,7 +25,7 @@ Usage:
 
 Key: GEMINI_API_KEY. Default model: gemini-nano-banana-2.1 (reefbase default).
 """
-import argparse, base64, io, json, os, sys, time, urllib.error, urllib.request
+import argparse, json, os, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -50,16 +50,20 @@ def build(job):
         'job': job, 'subject': subject, 'meta': meta, 'prompt': prompt, 'parts': parts, 'refs': refs,
         'sr': sr, 'ur': ur, 'out': job['out'], 'style': job.get('style', 'catalog-hero'),
         'model': job.get('model', g.MODEL), 'size': job.get('size') or meta.get('size', '2K'),
-        'aspect': meta.get('aspect', '1:1'), 'n': int(job.get('n', 1)), 'start': g.next_index(job['out']),
+        'aspect': meta.get('aspect', '1:1'), 'n': int(job.get('n', 1)),
     }
 
 
 def units(builts):
-    """Flatten jobs into one record per image to render, carrying its own output index."""
-    out = []
+    """Flatten jobs into one record per image, giving each a unique cand index. Jobs that share an out
+    folder keep counting up from where the folder already is, so they never overwrite each other."""
+    nxt, out = {}, []
     for b in builts:
-        for k in range(b['n']):
-            out.append({**b, 'idx': b['start'] + k, 'key': f"{id(b)}:{b['start'] + k}"})
+        o = b['out']
+        if o not in nxt: nxt[o] = g.next_index(o)
+        for _ in range(b['n']):
+            idx = nxt[o]; nxt[o] += 1
+            out.append({**b, 'idx': idx, 'key': f'{o}:{idx}'})
     return out
 
 
