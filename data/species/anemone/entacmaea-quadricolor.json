@@ -1,0 +1,237 @@
+{
+  "id": "entacmaea-quadricolor",
+  "scientific_name": "Entacmaea quadricolor",
+  "authority": "(Leuckart in Rüppell & Leuckart, 1828)",
+  "rank": "species",
+  "family": "Actiniidae",
+  "worms_aphia_id": 289898,
+  "other_names": [
+    {
+      "name": "Bulb Tip Anemone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bulb Tentacle Anemone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bubble Anemone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "BTA",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Anêmona BTA",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Anémona burbuja",
+      "lang": "es",
+      "kind": "common"
+    },
+    {
+      "name": "Blasenanemone",
+      "lang": "de",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Actiniaria",
+    "genus": "Entacmaea"
+  },
+  "group": "anemone",
+  "subgroup": "host_anemone",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "green",
+    "pink"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "stings",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": "moderate",
+    "growth_rate": "fast",
+    "growth_form": [
+      "solitary"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 20
+    },
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bubble Tip Anemone"
+      ],
+      "summary": "The hardiest and most popular host anemone for clownfish. Needs a mature tank, good light and covered pump intakes, as it moves around.",
+      "description": "The anemone that most aquarium clownfish end up living in. In the wild it hosts about a dozen clownfish species, including the tomato, maroon, Clark's and cinnamon clownfish, and in aquariums even captive-bred ocellaris clownfish, whose natural hosts are other anemones, often move into it. That makes it the default choice for keepers who want to watch a clownfish behave as it does on the reef. It is also the host anemone that copes best with aquarium life, and most specimens sold now are clones grown in captivity rather than collected from reefs. In nature it lives across the Indo-Pacific, from the Red Sea to Samoa, with its foot wedged deep in a crevice. Shallow reefs often hold dense fields of small, genetically identical individuals made by splitting, while deeper water has fewer, larger solitary animals. The swollen tips that give it its name come and go, and nobody has fully explained why. It is commonly confused with the leathery anemone, Heteractis crispa, and the corkscrew anemone, Macrodactyla doreensis.",
+      "care": "Suits keepers with at least six months of stable reef-keeping behind them and a tank of 150 litres or more. Choose an aquacultured clone when you can: they are hardier and have already adapted to aquarium light. Give it moderate to strong light, around 150 to 350 PAR, and a moderate, changing flow. Provide a rock structure with crevices where it can anchor its foot, then let it pick its own spot. The most common problem is wandering: a newly added or unhappy anemone walks across the tank and can be shredded by a pump, so cover every intake and powerhead before it goes in. Keep corals at least 20 cm away from where it settles, and do not add corals near it until it has stopped moving. A large anemone that dies can pollute a small tank within hours, so remove it at once if it turns to slime.",
+      "feeding": "It gets much of its energy from the algae in its tissue, but grows and colours up better when fed. Offer a piece of mysis, krill or chopped seafood the size of its mouth once or twice a week. A clownfish living in it often carries food to it. If the anemone spits the food out or stays shrunken for days, check the water before feeding more.",
+      "behaviour": "It stings anything that touches it, including corals, snails and small fish that blunder into it, and it can catch and eat slow fish. It cannot sting from a distance, but it moves, so neighbouring corals are at risk until it settles. A clownfish that adopts it will defend it and may chase other fish away. Well-fed anemones split into two identical clones every few months to every few years; the clones can share a tank, but two different anemone species in the same tank often fight. The sexes are separate and spawning has been seen in aquariums, but the larvae are not raised at home.",
+      "colour": "Tan to brown tentacles, usually with green-tinted tips, swelling into bubbles with pink or white rings."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anêmona bubble tip"
+      ],
+      "summary": "A anêmona hospedeira mais resistente e popular para peixes-palhaço. Pede aquário maduro, boa luz e bombas protegidas, porque se desloca.",
+      "description": "A anêmona onde a maioria dos peixes-palhaço de aquário acaba morando. Na natureza, hospeda cerca de uma dúzia de espécies de palhaço, entre eles o tomate, o marrom, o clarkii e o canela, e no aquário até o ocellaris criado em cativeiro, que na natureza usa outras anêmonas, costuma se mudar para ela. Por isso é a escolha natural de quem quer ver um palhaço se comportando como no recife. É também a anêmona hospedeira que melhor se adapta à vida em aquário, e a maioria dos exemplares vendidos hoje são clones produzidos em cativeiro, não coletados no mar. Na natureza vive em todo o Indo-Pacífico, do Mar Vermelho até Samoa, com o pé enfiado fundo numa fenda. Recifes rasos costumam ter campos densos de indivíduos pequenos e geneticamente idênticos, surgidos por divisão, enquanto em águas mais profundas há menos indivíduos, maiores e solitários. As pontas inchadas que dão nome a ela aparecem e desaparecem, e ninguém explicou por completo o motivo. É confundida com a anêmona couro, Heteractis crispa, e a anêmona saca-rolhas, Macrodactyla doreensis.",
+      "care": "Indicada para quem já tem pelo menos seis meses de aquário marinho estável e um aquário a partir de 150 litros. Prefira um clone de aquicultura sempre que possível: são mais resistentes e já estão adaptados à luz de aquário. Ofereça luz de moderada a forte, entre 150 e 350 de PAR, e fluxo moderado e variado. Monte a rocha com fendas onde ela possa prender o pé e deixe que escolha o próprio lugar. O problema mais comum é o passeio: uma anêmona recém-chegada ou insatisfeita atravessa o aquário e pode ser triturada por uma bomba, então proteja todas as entradas de bombas e circuladores antes de colocá-la. Mantenha os corais a pelo menos 20 cm do ponto onde ela se fixar e não coloque corais por perto enquanto ela ainda estiver se mudando. Uma anêmona grande que morre pode poluir um aquário pequeno em poucas horas; retire-a imediatamente se ela começar a se desmanchar.",
+      "feeding": "Boa parte da energia vem das algas dos tecidos, mas ela cresce e ganha cor melhor quando alimentada. Ofereça um pedaço de mysis, krill ou fruto do mar picado do tamanho da boca, uma ou duas vezes por semana. O palhaço que vive nela muitas vezes leva comida até ela. Se a anêmona cuspir o alimento ou ficar encolhida por dias, confira a água antes de insistir.",
+      "behaviour": "Queima tudo o que encosta nela, incluindo corais, caramujos e peixes pequenos distraídos, e pode capturar e comer peixes lentos. Não queima à distância, mas se desloca, então os corais vizinhos correm risco até ela se fixar. O palhaço que a adota a defende e pode afastar outros peixes. Anêmonas bem alimentadas se dividem em dois clones idênticos a cada poucos meses ou anos; os clones convivem no mesmo aquário, mas duas espécies diferentes de anêmona costumam brigar. Os sexos são separados e já se viu desova em aquário, mas as larvas não são criadas em casa.",
+      "colour": "Tentáculos bege a marrons, geralmente com pontas esverdeadas, que formam bolhas com anéis rosa ou brancos."
+    }
+  },
+  "variants": [
+    {
+      "id": "entacmaea-quadricolor--green",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "tan"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Bubble Tip Anemone"
+          ],
+          "summary": "The most common form: tan to green tentacles that glow green under blue light, often with a pink or purple tip."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anêmona bubble tip verde"
+          ],
+          "summary": "A forma mais comum: tentáculos de bege a verde que brilham verde sob luz azul, muitas vezes com ponta rosa ou roxa."
+        }
+      }
+    },
+    {
+      "id": "entacmaea-quadricolor--rose",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Rose Bubble Tip Anemone"
+          ],
+          "summary": "Tentacles and oral disc in rose-red to pink, sometimes with a green centre. Widely propagated as clones."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anêmona bubble tip rose"
+          ],
+          "summary": "Tentáculos e disco oral de vermelho-rosado a rosa, às vezes com centro verde. Muito propagada em clones."
+        }
+      }
+    },
+    {
+      "id": "entacmaea-quadricolor--rainbow",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "red",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Rainbow Bubble Tip Anemone"
+          ],
+          "summary": "Several colours at once: orange or red tentacles fading to green or yellow toward the disc, often with a striped mouth."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anêmona bubble tip rainbow"
+          ],
+          "summary": "Várias cores ao mesmo tempo: tentáculos laranja ou vermelhos que passam a verde ou amarelo perto do disco."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-06",
+  "media": [
+    {
+      "id": "entacmaea-quadricolor-hero-01",
+      "role": "hero",
+      "file": "media/entacmaea-quadricolor/hero-01-c2036909.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Bubble tip anemone with tan-green, bulb-shaped tentacles and pink tips, anchored in coralline-covered live rock in a reef aquarium.",
+        "pt-BR": "Anêmona bubble tip com tentáculos bege-esverdeados em forma de bulbo e pontas rosadas, presa numa rocha viva coberta de algas coralinas num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3-pro-image-preview",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-06",
+        "status": "approved"
+      }
+    }
+  ]
+}

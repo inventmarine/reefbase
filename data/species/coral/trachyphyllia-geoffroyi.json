@@ -1,0 +1,243 @@
+{
+  "id": "trachyphyllia-geoffroyi",
+  "scientific_name": "Trachyphyllia geoffroyi",
+  "authority": "(Audouin, 1826)",
+  "rank": "species",
+  "synonyms": [
+    "Wellsophyllia radiata"
+  ],
+  "family": "Merulinidae",
+  "worms_aphia_id": 207495,
+  "other_names": [
+    {
+      "name": "Folded Brain Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crater Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Trachy",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Wellsophyllia radiata",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Coral cérebro",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Trachy",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Coral cerebro abierto",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Trachyphyllia"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "red",
+    "pink",
+    "orange"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "pellet",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "solitary"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Open Brain Coral"
+      ],
+      "summary": "Free-living brain coral that sits loose on the sand. Needs low flow, moderate light and regular feeding; keep it off the rockwork.",
+      "description": "A reef coral that does not live on the reef. It grows loose on sand and mud in the sheltered, often murky water between reefs, where a young coral starts life attached to a shell or pebble, then breaks free and lies on the sediment for the rest of its life. To stay clean in that silty world it pumps water into its tissue until it swells well beyond its skeleton, sheds settling mud, and can even right itself after being tipped over. That inflated, folded tissue is what made it one of the classic showpieces of reef aquariums, where it brings colour to the sand bed rather than the rockwork. It is found from the Red Sea and East Africa through Indonesia and Australia to Fiji. It was long placed in a family of its own, and the colonial forms were once described as a separate genus, Wellsophyllia, but both are now treated as one species in Merulinidae. It is commonly confused with the lobed brain coral, Lobophyllia, and the button coral, Cynarina lacrymalis.",
+      "care": "Suits keepers with a stable reef tank of 75 litres or more who are ready to feed their corals. Almost all specimens are wild-collected, so choose one with fully inflated tissue and no exposed skeleton at the edges. Place it on the sand bed, never wedged into the rockwork, under low to moderate light, around 50 to 150 PAR, and in a gentle flow that moves the tissue without tearing it against the skeleton. As a stony coral it needs stable calcium, alkalinity and magnesium. At night it extends short sweeper tentacles, so keep other corals at least 15 cm away. The thing that most often goes wrong is tissue damage: strong flow, a bad position on rock or nipping by fish exposes the skeleton, and the wound can turn into a spreading brown, jelly-like infection.",
+      "feeding": "It catches food actively with feeding tentacles that appear in the evening. Offer mysis, brine shrimp, small pellets or a meaty coral food over each mouth once or twice a week, with the pumps turned down. Well-fed specimens hold their colour and inflate fully; corals left on light alone tend to shrink over months.",
+      "behaviour": "Mildly aggressive. Its sweeper tentacles are short but sting nearby corals at night. It is not usually attacked by reef fish, but angelfish, some butterflyfish and hermit crabs may pick at its tissue. Large specimens slowly add new mouths along the folded rim, forming a figure-of-eight or a lobed colony. It does not reproduce in home aquariums, and fragging is not practical.",
+      "colour": "Very variable: green, red, pink or orange, often with a contrasting rim and darker valleys."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Trachyphyllia"
+      ],
+      "summary": "Coral cérebro de vida livre, que fica solto na areia. Pede fluxo baixo, luz moderada e alimentação regular; mantenha-o fora das rochas.",
+      "description": "Um coral de recife que não vive no recife. Cresce solto sobre areia e lodo, nas águas protegidas e muitas vezes turvas entre os recifes: o coral jovem começa a vida preso a uma concha ou pedrinha, depois se solta e passa o resto da vida deitado no sedimento. Para se manter limpo nesse ambiente cheio de lodo, ele bombeia água para dentro do tecido até inchar bem além do esqueleto, se livra do sedimento que assenta e consegue até se desvirar quando tomba. Esse tecido inflado e dobrado fez dele um dos clássicos do aquário marinho, levando cor ao leito de areia em vez da rocha. Ocorre do Mar Vermelho e da África Oriental, passando pela Indonésia e pela Austrália, até Fiji. Por muito tempo ficou numa família própria, e as formas coloniais já foram descritas como outro gênero, Wellsophyllia, mas hoje as duas são tratadas como uma só espécie da família Merulinidae. É confundido com o coral cérebro lobo, Lobophyllia, e o coral botão, Cynarina lacrymalis.",
+      "care": "Indicado para quem tem um aquário marinho estável a partir de 75 litros e está disposto a alimentar os corais. Quase todos os exemplares são coletados na natureza, então escolha um com o tecido bem inflado e sem esqueleto exposto nas bordas. Coloque-o na areia, nunca encaixado na rocha, sob luz baixa a moderada, entre 50 e 150 de PAR, e com fluxo suave, que mova o tecido sem raspá-lo contra o esqueleto. Como todo coral duro, precisa de cálcio, alcalinidade e magnésio estáveis. À noite ele estende tentáculos varredores curtos, então mantenha outros corais a pelo menos 15 cm. O problema mais comum é lesão no tecido: fluxo forte, posição ruim sobre a rocha ou bicadas de peixes expõem o esqueleto, e a ferida pode virar uma infecção marrom e gelatinosa que se espalha.",
+      "feeding": "Captura comida ativamente com tentáculos de alimentação que aparecem ao entardecer. Ofereça mysis, artêmia, ração em grânulos pequenos ou alimento cárneo para corais sobre cada boca, uma ou duas vezes por semana, com as bombas reduzidas. Exemplares bem alimentados mantêm a cor e inflam por completo; os que vivem só de luz tendem a encolher ao longo dos meses.",
+      "behaviour": "Levemente agressivo. Os tentáculos varredores são curtos, mas queimam os corais próximos à noite. Peixes de recife geralmente não o atacam, mas peixes-anjo, alguns peixes-borboleta e ermitões podem beliscar o tecido. Exemplares grandes formam aos poucos novas bocas ao longo da borda dobrada, assumindo forma de oito ou de colônia lobada. Não se reproduz em aquário doméstico, e a fragmentação não é prática.",
+      "colour": "Muito variável: verde, vermelho, rosa ou laranja, muitas vezes com borda contrastante e vales mais escuros."
+    }
+  },
+  "variants": [
+    {
+      "id": "trachyphyllia-geoffroyi--green",
+      "kind": "morph",
+      "colors": [
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Open Brain Coral"
+          ],
+          "summary": "Tissue in green, often with a darker or paler valley and rim. Glows strongly under blue light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Trachyphyllia verde"
+          ],
+          "summary": "Tecido verde, muitas vezes com vale e borda mais escuros ou mais claros. Brilha bastante sob luz azul."
+        }
+      }
+    },
+    {
+      "id": "trachyphyllia-geoffroyi--red",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Red Open Brain Coral"
+          ],
+          "summary": "Tissue in red to pink, sometimes with a green or blue mouth line. One of the most popular colours."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Trachyphyllia vermelha"
+          ],
+          "summary": "Tecido de vermelho a rosa, às vezes com a linha da boca verde ou azul. Uma das cores mais procuradas."
+        }
+      }
+    },
+    {
+      "id": "trachyphyllia-geoffroyi--rainbow",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "green",
+        "blue",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Rainbow Open Brain Coral"
+          ],
+          "summary": "Three or more colours, such as red, green, blue and orange, in bands from the rim to the mouth."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Trachyphyllia rainbow"
+          ],
+          "summary": "Três ou mais cores, como vermelho, verde, azul e laranja, em faixas da borda até a boca."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-06",
+  "media": [
+    {
+      "id": "trachyphyllia-geoffroyi-hero-01",
+      "role": "hero",
+      "file": "media/trachyphyllia-geoffroyi/hero-01-bad4a58f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red open brain coral with a pale green-rimmed central valley, lying loose on the sand of a reef aquarium.",
+        "pt-BR": "Trachyphyllia vermelha com o vale central claro de borda verde, solta sobre a areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3-pro-image-preview",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-06",
+        "status": "approved"
+      }
+    }
+  ]
+}

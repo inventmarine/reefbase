@@ -1,0 +1,135 @@
+{
+  "id": "salarias-fasciatus",
+  "scientific_name": "Salarias fasciatus",
+  "authority": "(Bloch, 1786)",
+  "rank": "species",
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Algae Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sailfin Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Jewelled Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Jewelled Rockskipper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Rock Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Salarias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lawnmower Blenny"
+      ],
+      "summary": "Comical algae-grazing blenny that perches on rock and scrapes film algae all day. It needs a mature tank with algae growth or it slowly starves.",
+      "description": "Its trade name says what most people buy it for: a living lawnmower that works its way across the rockwork, scraping off film and hair algae with rows of fine, comb-like teeth. It is one of the most popular fish in the clean-up role, and it earns a place on personality alone, perching on a favourite rock, swivelling its eyes independently and hopping from spot to spot rather than swimming. Like other combtooth blennies it has no swim bladder, so it rests on the bottom propped on its fins instead of hovering. In the wild it lives on shallow reef flats, lagoons and rocky shores across the Indo-Pacific and the Red Sea, often in water only a metre or two deep, where it grazes the algae turf and shelters in holes and empty shells. It is often mixed up with the starry blenny, Salarias ramosus, and with other mottled rock-dwelling blennies.",
+      "care": "Best for a keeper with an established tank of at least 120 litres that already grows algae on its rock. Fish in the trade are wild-caught. The usual failure is starvation: a lawnmower added to a clean, new tank, or one whose algae it has already eaten, slowly wastes away if it will not take prepared food. Check its belly in the first weeks and start offering seaweed straight away. It rarely touches cyanobacteria, bubble algae or most macroalgae, so it is not a cure for every algae problem. Keep one per tank: two lawnmowers fight, and it may chase other blennies. Give it rockwork with holes to claim as a home, and a lid or mesh cover, since blennies can jump when frightened.",
+      "feeding": "A dedicated grazer that spends most of the day eating algae from rock and glass. Leave a sheet of nori or other marine seaweed on a clip every day, and offer spirulina-based pellets and frozen herbivore blends once or twice a day. Some individuals never accept anything but algae, so a tank with plenty of growth is a much safer home. A sunken belly is the first sign that it is not getting enough.",
+      "behaviour": "Calm with most fish and ignores corals and invertebrates, though a rare individual nips at fleshy corals or clam mantles. It is territorial around its chosen perch and hole and drives off other blennies and similar bottom-dwellers, especially in small tanks. It spends the night wedged in its shelter. Pairs spawn in holes, where the male guards the eggs, but the larvae are rarely raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio lawnmower"
+      ],
+      "summary": "Blênio engraçado que fica empoleirado na rocha e raspa algas o dia todo. Precisa de aquário maduro com algas crescendo, ou definha de fome.",
+      "description": "O nome comercial já diz por que tanta gente o compra: um cortador de grama vivo que percorre as rochas raspando algas filamentosas e a película de algas com fileiras de dentinhos finos em forma de pente. É um dos peixes mais procurados para a equipe de limpeza, mas também conquista pela personalidade: fica empoleirado na rocha preferida, gira os olhos de forma independente e se move aos pulinhos em vez de nadar. Como outros blênios, não tem bexiga natatória, por isso descansa no fundo apoiado nas nadadeiras em vez de pairar na água. Na natureza, vive em platôs rasos de recife, lagunas e costões rochosos de todo o Indo-Pacífico e do Mar Vermelho, muitas vezes a um ou dois metros de profundidade, pastando o tapete de algas e se abrigando em buracos e conchas vazias. É confundido com frequência com o starry blenny, Salarias ramosus, e com outros blênios mosqueados que vivem nas rochas.",
+      "care": "Indicado para quem tem um aquário estabelecido, de pelo menos 120 litros, com algas crescendo nas rochas. Os exemplares do comércio são selvagens. O problema mais comum é a fome: um lawnmower colocado num aquário novo e limpo, ou num aquário em que já acabou com as algas, emagrece aos poucos se não aceitar alimento preparado. Observe a barriga nas primeiras semanas e ofereça alga desde o primeiro dia. Ele raramente come cianobactéria, alga bolha ou a maioria das macroalgas, então não resolve qualquer problema de algas. Mantenha um por aquário: dois lawnmowers brigam, e ele pode perseguir outros blênios. Monte a rocha com buracos para ele escolher uma casa e use tampa ou tela, porque blênios podem saltar quando se assustam.",
+      "feeding": "Um pastador dedicado que passa a maior parte do dia comendo algas da rocha e do vidro. Deixe todos os dias uma folha de nori ou outra alga marinha presa num clipe e ofereça ração com espirulina e congelados para herbívoros uma ou duas vezes ao dia. Alguns indivíduos nunca aceitam nada além de algas, então um aquário com bastante crescimento é um lar bem mais seguro. Barriga afundada é o primeiro sinal de que ele não está comendo o suficiente.",
+      "behaviour": "Tranquilo com a maioria dos peixes e não mexe em corais nem invertebrados, embora um ou outro indivíduo belisque corais carnosos ou o manto de tridacnas. Defende o seu poleiro e o seu buraco e expulsa outros blênios e peixes de fundo parecidos, principalmente em aquários pequenos. Passa a noite encaixado no abrigo. Casais desovam em buracos, onde o macho guarda os ovos, mas as larvas raramente são criadas em casa."
+    }
+  },
+  "updated_at": "2026-12-06",
+  "media": [
+    {
+      "id": "salarias-fasciatus-hero-01",
+      "role": "hero",
+      "file": "media/salarias-fasciatus/hero-01-72acbe49.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Lawnmower blenny resting on algae-covered live rock in a reef aquarium.",
+        "pt-BR": "Blênio lawnmower descansando sobre rocha viva coberta de algas em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3-pro-image-preview",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-06",
+        "status": "approved"
+      }
+    }
+  ]
+}

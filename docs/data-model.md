@@ -1,0 +1,200 @@
+# reefbase data model (livestock, v0.1)
+
+reefbase is an open catalog of reef aquarium livestock and, later, equipment. All
+text and images in it are written or generated for reefbase. The model keeps
+**facts** (taxonomy, care ranges) apart from **content** (descriptions, images),
+so each can be checked and licensed separately.
+
+## Entities
+
+```
+Taxon (genus/family/order…)  ◄── Species ──► Variant (morph / cultivar / trade form)
+                                   │  │
+                    CareProfile ◄──┘  └──► Content (per locale)
+                                   │
+                                Media (images we own, per species or variant)
+```
+
+| Entity | What it is | Example |
+|---|---|---|
+| **Species** | One biological species, or a genus-level "sp." entry when the species is not pinned down. Also covers hybrids. The unit of knowledge. | *Amphiprion ocellaris* |
+| **Variant** | A form people buy and talk about by name: a captive-bred colour morph, a named coral cultivar, a sex or life stage that looks very different. It inherits everything from its species and overrides only what differs. | "Mocha Storm" ocellaris; "Juvenile" *Pomacanthus imperator* |
+| **CareProfile** | Facts about the animal: care level, temperament, reef safety, diet, size, behaviour. Stored on the species and optionally overridden on a variant. Metric units only. | easy, 8 cm max, reef safe |
+| **TankRequirements** | What the aquarium must provide: `min_tank_size` (litres), lid, water ranges, features such as a sand bed. | 75 L, no lid needed |
+| **Content** | Text written for reefbase, one block per locale (`en`, `pt-BR`, …). | summary, description, care, feeding, behaviour |
+| **Media** | Images and videos reefbase owns, with generation provenance. | hero illustration, gallery shots |
+| **Taxon** | A light taxonomy tree, keyed to WoRMS AphiaIDs so names and synonyms can be checked against an open authority. | Pomacentridae → *Amphiprion* |
+
+Retail data such as price and stock is **not** part of the published model. A
+private crosswalk outside this repo links reference records to reefbase IDs. Any
+price figure that ships is an aggregate (`market_price`: min, median and max in
+one currency, plus an as-of date) with no per-store detail.
+
+## Identity and files
+
+- IDs are slugs of the scientific name: `amphiprion-ocellaris`,
+  `acropora-sp`, `acanthurus-leucosternon-x-nigricans`. A variant ID is
+  `<species-id>--<variant-slug>`.
+- Storage is one JSON file per species, holding its variants:
+  `data/species/<group>/<species-id>.json`. Media files go in
+  `media/<species-id>/`. Small files keep PR reviews readable, and a build step
+  packs everything into SQLite and JSON bundles.
+- `schema/species.schema.json` validates every file in CI.
+
+## Classification
+
+`group` is the top-level filter. `subgroup` is the trade category hobbyists
+browse by.
+
+| group | subgroups (initial) |
+|---|---|
+| `fish` | angelfish, dwarf_angelfish, anthias, basslet, blenny, butterflyfish, cardinalfish, clownfish, damselfish, dottyback, dragonet, eel, filefish, frogfish, goby, grouper, hawkfish, hogfish, jawfish, lionfish, puffer, rabbitfish, seahorse_pipefish, shark_ray, tang, triggerfish, wrasse, other |
+| `coral` | sps, lps, soft, zoanthid_palythoa, mushroom, gorgonian, non_photosynthetic, other |
+| `anemone` | host_anemone, rock_anemone, other |
+| `invertebrate` | shrimp, crab, snail, starfish, urchin, clam, cucumber, nudibranch_slug, cephalopod, worm, other |
+| `macroalgae` | refugium, display |
+| `sponge` | — |
+
+`origin_type` is one of `wild`, `captive_bred` (animals) or `aquacultured` /
+`maricultured` (corals). A species lists every type it is available as, and a
+variant can pin one.
+
+## Top-level identity fields
+
+| Field | Type | Notes |
+|---|---|---|
+| `scientific_name` | string | `Genus species`, `Genus sp.` or `Genus a x Genus b` |
+| `rank` | enum | `species` · `genus` · `hybrid` |
+| `family` | string | required, e.g. `Pomacentridae`; higher ranks go in `taxonomy` |
+| `other_names` | list of `{name, lang, kind}` | every other name used for the animal, in any language: common names, trade names, misspellings, former names. Feeds search. `kind` is `common` · `trade` · `misspelling` · `former` |
+
+## Tank requirements
+
+Tank requirements describe the **aquarium**; CareProfile (below) describes the
+**animal**.
+
+| Field | Type | Values / unit |
+|---|---|---|
+| `tank_requirements.min_tank_size` | number | litres |
+| `tank_requirements.lid_required` | enum | `no` · `recommended` · `yes` (jumping risk) |
+| `tank_requirements.water` | object | `temp_c`, `sg`, `ph`, `dkh` ranges; omitted when it matches the group default |
+| `tank_requirements.features` | set | `sand_bed`, `deep_sand_bed`, `mature_tank`, `live_rock_grazing`, `copepod_population`, `low_flow`, `host_anemone`, `caves`, `refugium`, `species_only` |
+
+## CareProfile fields
+
+Ranges are `{min, max}` and enums allow a range (`{min: "easy", max: "moderate"}`),
+because the reference data often says things like "Easy, Moderate" or "Média/Alta".
+
+| Field | Type | Values / unit |
+|---|---|---|
+| `care_level` | enum range | `easy` · `moderate` · `difficult` · `expert` |
+| `temperament` | enum | `peaceful` · `semi_aggressive` · `aggressive` |
+| `reef_safe` | enum | `yes` · `no` · `with_caution` |
+| `reef_safe_risks` | set | `nips_corals`, `eats_sps`, `eats_lps`, `eats_zoanthids`, `eats_clams`, `eats_ornamental_shrimp`, `eats_small_crustaceans`, `eats_snails`, `eats_small_fish`, `knocks_over_rock`, `stings` |
+| `diet` | set | `carnivore`, `herbivore`, `omnivore`, `planktivore`, `filter_feeder`, `detritivore`, `corallivore`, `photosynthetic` |
+| `feeding` | object | `frequency_per_day` range, `foods` set (`pellet`, `flake`, `frozen_mysis`, `frozen_brine`, `live_brine`, `copepods`, `nori`, `phyto`, `target_feed`), `notes` |
+| `max_size_cm` | number | adult size; for corals, typical colony size |
+| `swim_zone` / `placement` | set | `bottom` · `middle` · `top` (fish swim zone; coral placement) |
+| `venomous` | bool | |
+| `behaviour` | set | `schooling`, `pair_forming`, `harem`, `territorial`, `conspecific_aggressive`, `burrower`, `sand_sifter`, `cleaner`, `nocturnal`, `hides`, `hosts_anemone`, `needs_host`, `algae_grazer`, `pest_control` |
+| `reproduction` | enum | `easy_captive_breeding` · `breeds_in_captivity` · `not_bred` (optional) |
+
+Coral and anemone extras:
+
+| Field | Type | Values / unit |
+|---|---|---|
+| `lighting` | enum range + `par` range | `low` · `moderate` · `high`; PAR in µmol/m²/s |
+| `flow` | enum range | `low` · `moderate` · `high` |
+| `growth_rate` | enum range | `slow` · `moderate` · `fast` |
+| `growth_form` | set | `branching`, `plating`, `encrusting`, `massive`, `solitary`, `colonial_polyps`, `mat`, `leather` |
+| `aggression` | object | `sweeper_tentacles` (bool), `chemical_warfare` (bool), `spacing_cm` |
+| `supplements` | set | `calcium`, `alkalinity`, `magnesium`, `strontium`, `iodine`, `trace_elements`, `amino_acids` |
+| `fluorescence` | bool | |
+| `colors` (top level) | list of colour words | daylight colours of the standard form, most visible first; required for corals and anemones |
+
+## Content (per locale)
+
+```json
+"content": {
+  "en": {
+    "common_names": ["Ocellaris Clownfish", "False Percula Clownfish"],
+    "summary": "≤160 chars, card text",
+    "description": "why the animal is interesting: its most striking fact, appeal, natural history, look-alikes by name",
+    "care": "husbandry guidance",
+    "feeding": "...",
+    "behaviour": "temperament, compatibility, social structure",
+    "colour": "corals and anemones only: one phrase (≤160 chars) on tissue, polyp, disc and mouth colours in daylight",
+    "generation": {"model": "claude-…", "generated_at": "2026-12-06", "reviewed_by": null, "status": "draft|reviewed|published"}
+  }
+}
+```
+
+`content.<locale>.common_names[0]` is the display name for that language.
+`other_names` at the top level is the full alias list across languages.
+Every text block records which model wrote it and its review status.
+
+## Media
+
+```json
+{
+  "id": "amphiprion-ocellaris-hero-01",
+  "subject": "amphiprion-ocellaris",
+  "role": "hero | gallery | illustration | silhouette",
+  "file": "media/amphiprion-ocellaris/hero-01-<hash8>.webp",
+  "width": 1600, "height": 1200,
+  "alt": {"en": "...", "pt-BR": "..."},
+  "license": "CC-BY-4.0",
+  "generation": {"model": "gemini-nano-banana-2.1", "prompt_id": "fish-hero-v1", "seed": null,
+                  "generated_at": "2026-12-06", "status": "draft|approved|rejected"}
+}
+```
+
+Prompts are versioned templates (`prompt_id`) kept in `prompts/`, so a style
+change can be re-run over the whole catalog.
+
+## Web photos (Colour variants)
+
+Some species vary so much in colour that one hero photo cannot show them. Their pages get a
+**Colour variants** carousel of real photos found through Google Images. These photos are not
+reefbase content: the site stores only links, shows the search engine's thumbnail, hotlinks the
+original in the enlarged view and always links to the page the photo appears on.
+
+One file per species, `site/data/web-photos/<id>.json` (schema `schema/web-photos.schema.json`),
+listed in `site/data/web-photos/index.json`. Species without a file show no carousel.
+
+```json
+{
+  "species_id": "trachyphyllia-geoffroyi",
+  "source": "google_images",
+  "query": "Trachyphyllia geoffroyi coral",
+  "retrieved": "2026-12-07",
+  "filters": [{"id": "green", "label": "Green"}, {"id": "red", "label": "Red"}],
+  "photos": [{"morph": "green", "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:...",
+              "image": "https://.../original.jpg", "page": "https://.../article",
+              "site": "Site name", "title": "Page title"}]
+}
+```
+
+`filters` are the colour chips, in display order; every photo's `morph` is one of them. Filters are
+free per species and do not have to match `variants`. Curate with `tools/web_photos/` (see its README).
+
+These files are the one place where store and site names are allowed in the repository, as
+attribution for photos shown on the site. Sources on the private reference list are still excluded
+(`build.py --exclude-names`).
+
+## Group defaults
+
+To keep species files short, `data/defaults.json` holds water parameters and
+typical values for each group (for example reef fish at 24–27 °C, SG 1.023–1.026,
+pH 8.0–8.4, dKH 7–11). A species lists only what differs.
+
+## What the reference data supports
+
+| Field family | Coverage in reference data | Notes |
+|---|---|---|
+| scientific name, family, group, subgroup | high | needs normalising ("sp."/"spp.", hybrids, typos) and a WoRMS check |
+| care_level, temperament, reef_safe, diet | high | small vocabularies that map cleanly to the enums above |
+| max size, `min_tank_size` | high | mixed units (in/gal and cm/L), converted to metric |
+| coral lighting, flow, placement, PAR | medium | |
+| behaviour, tank features, reef_safe_risks | low | mostly buried in free text; extract it with an LLM |
+| `tank_requirements.water` | uniform | almost identical per group, so handled by group defaults |

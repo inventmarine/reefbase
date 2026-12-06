@@ -1,0 +1,130 @@
+{
+  "id": "labroides-dimidiatus",
+  "scientific_name": "Labroides dimidiatus",
+  "authority": "(Valenciennes, 1839)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Cleaner Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Common Cleaner Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bluestreak Cleaner",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lábrido limpiador",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Labroides"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 380,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "growth_rate": "moderate",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "cleaner",
+      "harem"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluestreak Cleaner Wrasse"
+      ],
+      "summary": "Famous reef cleaner that picks parasites off other fish. Many starve in aquariums, so it suits only experienced keepers with large, well-stocked tanks.",
+      "description": "The first fish shown to pass the mirror test. In a 2019 study, cleaner wrasses that saw a coloured mark on their own throat in a mirror tried to scrape it off, something once seen only in great apes, dolphins, elephants and a few birds. It is also the best-known cleaner on the reef. Each one runs a cleaning station, a fixed spot that other fish visit to have parasites, dead skin and mucus picked off, and a busy station serves more than two thousand visits a day, including large predators that open their mouths and gill covers for it. Field experiments show that cleaners cheat by biting healthy mucus when they can get away with it, and behave better when other fish are watching. In the hobby its reputation is mixed. Reef keepers with a tank full of fish find its job appealing, but wild fish live almost entirely on what they clean off their clients, and many never adapt to aquarium food and starve within weeks, which is why many keepers refuse to buy it. It is easily confused with the false cleanerfish, Aspidontus taeniatus, a blenny that mimics it.",
+      "care": "Only for experienced keepers with a mature aquarium of at least 380 litres that holds plenty of fish for it to clean. All specimens are wild-caught. Starvation is what most often goes wrong: buy only a fish you have seen eating prepared food, and expect even a good one to decline if the tank has too few hosts. Keep one per tank, or a pair in a very large system; two cleaners compete for the same clients. Give it caves and overhangs where it can set up a station and sleep. A lid is recommended, because it can jump when disturbed at night.",
+      "feeding": "In the wild it eats small parasitic crustaceans, mucus and dead skin from its clients, so prepared food is a big change. Offer three to five small meals a day of thawed mysis, finely chopped seafood, enriched brine shrimp and small pellets or flakes. Many take only frozen food for the first days, and some never accept anything else. Once it has cleared the tank of parasites, it depends entirely on what you feed it.",
+      "behaviour": "Peaceful and busy. It sets up a station near a cave or overhang and invites fish over with a bobbing, dancing swim. Most tankmates soon line up to be cleaned, though a few find the attention irritating and chase it away. Even large predators usually leave it alone. In the wild it lives in groups of one male and several females, and when the male disappears the largest female becomes male. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-limpador"
+      ],
+      "summary": "Limpador famoso que remove parasitas de outros peixes. Muitos morrem de fome em aquário; é só para aquaristas experientes com aquários grandes e bem povoados.",
+      "description": "O primeiro peixe a passar no teste do espelho. Num estudo de 2019, bodiões-limpadores que viam no espelho uma marca colorida na própria garganta tentavam raspá-la, algo antes registrado só em grandes primatas, golfinhos, elefantes e algumas aves. Ele também é o limpador mais conhecido do recife. Cada um mantém uma estação de limpeza, um ponto fixo que outros peixes visitam para ter parasitas, pele morta e muco removidos, e uma estação movimentada recebe mais de duas mil visitas por dia, inclusive de grandes predadores que abrem a boca e as guelras para ele. Experimentos de campo mostram que os limpadores trapaceiam, mordendo muco saudável quando podem, e se comportam melhor quando outros peixes estão olhando. No aquarismo, sua fama é dividida. Quem tem um aquário cheio de peixes acha o trabalho dele atraente, mas na natureza ele vive quase só do que tira dos clientes, e muitos nunca se adaptam à comida de aquário e morrem de fome em poucas semanas, por isso muitos aquaristas se recusam a comprá-lo. É facilmente confundido com o falso limpador, Aspidontus taeniatus, um blênio que o imita.",
+      "care": "Só para aquaristas experientes, com um aquário maduro de pelo menos 380 litros e muitos peixes para ele limpar. Todos os exemplares são selvagens. Morrer de fome é o problema mais comum: compre apenas um peixe que você viu comendo ração ou congelado, e saiba que mesmo um bom exemplar pode definhar se houver poucos hospedeiros. Mantenha um por aquário, ou um casal em um sistema muito grande; dois limpadores disputam os mesmos clientes. Ofereça tocas e reentrâncias nas rochas, onde ele possa montar a estação e dormir. Vale ter tampa, porque ele pode pular se for incomodado à noite.",
+      "feeding": "Na natureza come pequenos crustáceos parasitas, muco e pele morta dos clientes, então a comida de aquário é uma grande mudança. Ofereça de três a cinco refeições pequenas por dia de mysis, frutos do mar bem picados, artêmia enriquecida e ração pequena em grânulos ou flocos. Muitos só aceitam congelados nos primeiros dias, e alguns nunca aceitam outra coisa. Depois de limpar o aquário de parasitas, ele depende só do que você oferece.",
+      "behaviour": "Pacífico e sempre ocupado. Monta uma estação perto de uma toca ou reentrância e chama os peixes com um nado ondulado, como uma dança. A maioria dos companheiros logo faz fila para ser limpa, mas alguns se irritam com a atenção e o espantam. Até grandes predadores costumam deixá-lo em paz. Na natureza vive em grupos de um macho e várias fêmeas, e quando o macho some a maior fêmea vira macho. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-06",
+  "media": [
+    {
+      "id": "labroides-dimidiatus-hero-01",
+      "role": "hero",
+      "file": "media/labroides-dimidiatus/hero-01-f6224128.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Bluestreak cleaner wrasse swimming below a live rock overhang above coarse sand in a reef aquarium.",
+        "pt-BR": "Bodião-limpador nadando sob uma reentrância de rocha viva, sobre areia grossa, em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3-pro-image-preview",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-06",
+        "status": "approved"
+      }
+    }
+  ]
+}

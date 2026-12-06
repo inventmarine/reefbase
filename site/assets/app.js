@@ -1,0 +1,386 @@
+/* reefbase static site: hash router + JSON data store (site/data/*.json). No build step. */
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const app = $('#app');
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  // ---------- vocab / labels
+  const LABEL = {
+    care_level: { easy: 'Easy', moderate: 'Moderate', difficult: 'Difficult', expert: 'Expert' },
+    temperament: { peaceful: 'Peaceful', semi_aggressive: 'Semi-aggressive', aggressive: 'Aggressive' },
+    reef_safe: { yes: 'Reef safe', with_caution: 'With caution', no: 'Not reef safe' },
+    level3: { low: 'Low', moderate: 'Moderate', high: 'High' },
+    growth: { slow: 'Slow', moderate: 'Moderate', fast: 'Fast' },
+    lid: { no: 'Not needed', recommended: 'Recommended', yes: 'Required' },
+    origin: { wild: 'Wild', captive_bred: 'Captive-bred', aquacultured: 'Aquacultured', maricultured: 'Maricultured' },
+  };
+  const SUB = {
+    dwarf_angelfish: 'Dwarf angelfish', seahorse_pipefish: 'Seahorses & pipefish', shark_ray: 'Sharks & rays', sps: 'SPS', lps: 'LPS',
+    soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', non_photosynthetic: 'Non-photosynthetic',
+    host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
+  };
+  const RANGE = {
+    indo_pacific: 'Indo-Pacific', western_pacific: 'Western Pacific', central_pacific: 'Central Pacific', eastern_pacific: 'Eastern Pacific',
+    indian_ocean: 'Indian Ocean', red_sea: 'Red Sea', western_atlantic: 'Western Atlantic', caribbean: 'Caribbean', eastern_atlantic: 'Eastern Atlantic',
+    mediterranean: 'Mediterranean', great_barrier_reef: 'Great Barrier Reef', coral_sea: 'Coral Sea', south_china_sea: 'South China Sea', hawaii: 'Hawaii',
+  };
+  const cap = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1).replace(/_/g, ' ') : '');
+  const plural = (w) => (/fish$|s$|anthias$/.test(w) ? w : /[^aeiou]y$/.test(w) ? w.slice(0, -1) + 'ies' : w + 's');
+  const subLabel = (s) => SUB[s] || (s ? plural(cap(s)) : '');
+  const litres = (l) => { const step = l <= 100 ? 5 : 10; return Math.round(l / step) * step; };
+  const lvl = (v, map) => (v == null ? '' : typeof v === 'object' ? `${map[v.min]}–${map[v.max]}` : map[v]);
+  const hi = (v) => (v && typeof v === 'object' ? v.max : v);
+  const rangeTxt = (r, unit = '', dp = 0) => (r ? (r.min === r.max ? `${r.min.toFixed(dp)}` : `${r.min.toFixed(dp)}–${r.max.toFixed(dp)}`) + unit : '');
+
+  // ---------- placeholder art (until our own generated images exist)
+  const ART = {
+    fish: '<svg viewBox="0 0 120 80" fill="none"><path d="M18 40c14-22 52-26 74-6l16-12-4 18 4 18-16-12c-22 20-60 16-74-6Z" fill="#f6a623"/><path d="M48 22c4 10 4 26 0 36M66 20c4 12 4 28 0 40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/><circle cx="32" cy="36" r="4" fill="#0c2742"/></svg>',
+    coral: '<svg viewBox="0 0 120 100" fill="none" stroke="#ff8fb3" stroke-width="7" stroke-linecap="round"><path d="M60 96V52M60 70 40 50V30M60 62l22-20V22M40 40 28 28M82 34l12-12M60 52V18"/><g fill="#ffd36b" stroke="none"><circle cx="40" cy="27" r="6"/><circle cx="82" cy="19" r="6"/><circle cx="60" cy="15" r="6"/><circle cx="26" cy="25" r="5"/><circle cx="96" cy="20" r="5"/></g></svg>',
+    invertebrate: '<svg viewBox="0 0 120 90" fill="none" stroke-linecap="round"><path d="M30 60c6-26 40-36 62-22 8 5 10 16 2 22" stroke="#ffb27a" stroke-width="14"/><path d="M36 62c4-8 6-14 6-22M50 60c3-8 4-14 3-24M64 58c2-8 2-14 0-22" stroke="#fff" stroke-width="3" opacity=".7"/><path d="M92 40c12-10 18-24 18-34M90 44c14-4 24-14 28-22" stroke="#ffe0c8" stroke-width="2.5"/><path d="M30 62 14 76M40 66l-8 16M54 66l-2 16" stroke="#ffb27a" stroke-width="4"/><circle cx="90" cy="44" r="3" fill="#2c1208"/></svg>',
+    anemone: '<svg viewBox="0 0 120 100" fill="none" stroke-linecap="round" stroke-width="7"><path d="M30 92h60" stroke="#7fe0d3"/><g stroke="#ff9e6b"><path d="M60 86V40"/><path d="M52 86 34 46"/><path d="M68 86l18-40"/><path d="M46 86 20 60"/><path d="M74 86l26-26"/><path d="M56 86 48 34"/><path d="M64 86l8-52"/></g><g fill="#ffd8a8" stroke="none"><circle cx="60" cy="38" r="5"/><circle cx="34" cy="44" r="5"/><circle cx="86" cy="44" r="5"/><circle cx="20" cy="58" r="5"/><circle cx="100" cy="58" r="5"/><circle cx="48" cy="32" r="5"/><circle cx="72" cy="32" r="5"/></g></svg>',
+    macroalgae: '<svg viewBox="0 0 120 100" fill="none" stroke="#9be07a" stroke-width="6" stroke-linecap="round"><path d="M60 96c-8-20 10-30 0-50s8-30 0-42"/><path d="M40 96c-10-16 4-26-4-40s4-24-2-34"/><path d="M80 96c8-16-4-26 4-40s-2-26 4-34"/></svg>',
+  };
+  const art = (group, cls = '') => `<div class="art g-${group} ${cls}">${ART[group] || ART.fish}</div>`;
+  const heroOf = (s) => (s.media || []).find((m) => m.role === 'hero');
+  // Thumbnails of the hero and gallery photos; clicking one shows it in the main photo slot.
+  const gallery = (s) => {
+    const ms = (s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery');
+    if (ms.length < 2) return '';
+    return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
+  };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.gal-t');
+    if (!b) return;
+    const img = b.closest('.sp-img').querySelector('.hero-img img');
+    if (img) { img.src = b.dataset.src; img.alt = b.dataset.alt; }
+    b.parentElement.querySelectorAll('.gal-t').forEach((x) => x.classList.toggle('on', x === b));
+  });
+  const pic = (s, cls = '') => {
+    const m = heroOf(s);
+    return m ? `<div class="art photo ${cls}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group, cls);
+  };
+
+  // ---------- data
+  let INDEX = null;
+  const cache = {};
+  const getJSON = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
+  const loadIndex = async () => (INDEX ||= await getJSON('data/index.json'));
+  let DEFAULTS = null;
+  const loadDefaults = async () => (DEFAULTS ||= await getJSON('data/defaults.json').catch(() => ({ water: {} })));
+  const loadCat = async (id) => {
+    if (!cache[id]) {
+      const c = (await loadIndex()).categories.find((x) => x.id === id);
+      cache[id] = c ? (await getJSON('data/' + c.file)).map(prep) : [];
+    }
+    return cache[id];
+  };
+  const loadAll = async () => (await Promise.all((await loadIndex()).categories.map((c) => loadCat(c.id)))).flat();
+  function prep(s) {
+    s.name = s.content?.en?.common_names?.[0] || s.scientific_name;
+    s._hay = [s.name, s.scientific_name, ...(s.synonyms || []), s.family, s.subgroup, ...(s.other_names || []).map((n) => n.name)].join(' ').toLowerCase();
+    return s;
+  }
+
+  // ---------- components
+  function card(s) {
+    const c = s.care || {}, t = s.tank_requirements || {};
+    const facts = [];
+    if (c.care_level) facts.push(`<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>`);
+    if (c.max_size_cm) facts.push(`<span class="fact">${c.max_size_cm} cm</span>`);
+    if (t.min_tank_size) facts.push(`<span class="fact">≥ ${litres(t.min_tank_size)} L</span>`);
+    return `<a class="card" href="#/s/${s.id}">
+      <div style="position:relative">${pic(s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
+      ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
+      <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
+  }
+  const setActiveNav = (id) => document.querySelectorAll('#catnavInner a').forEach((a) => a.classList.toggle('on', a.dataset.id === id));
+  const setTitle = (t) => (document.title = t ? `${t} · reefbase` : 'reefbase · open reef livestock catalog');
+
+  // ---------- pages
+  async function home() {
+    const idx = await loadIndex();
+    const all = await loadAll();
+    const total = all.length;
+    const families = new Set(all.map((s) => s.family).filter((f) => f && f !== 'Unknown')).size;
+    const picks = all.filter((s) => s.group === 'fish' && s.care?.care_level === 'easy' && s.care?.reef_safe === 'yes' && s.care?.temperament === 'peaceful').slice(0, 12);
+    setTitle(''); setActiveNav('');
+    app.innerHTML = `
+    <section class="intro"><div class="wrap">
+      <h1>Reef livestock catalog</h1>
+      <p>Structured care data for marine fish, corals and invertebrates. Open JSON, community maintained.</p>
+      <dl class="stats">
+        <div><dt>Species</dt><dd>${total.toLocaleString()}</dd></div>
+        <div><dt>Families</dt><dd>${families}</dd></div>
+        <div><dt>Categories</dt><dd>${idx.categories.length}</dd></div>
+        <div><dt>Data</dt><dd><a href="data/index.json">index.json</a></dd></div>
+        <div><dt>Updated</dt><dd>${esc(idx.generated_at || '')}</dd></div>
+      </dl>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <h2>Categories</h2>
+      <div class="cats">${idx.categories.map((c) => `
+        <div class="cat">
+          <a class="cat-head" href="#/c/${c.id}"><span class="cat-ico g-${c.id}">${ART[c.id] || ''}</span><b>${esc(c.label)}</b><span class="n">${c.count}</span></a>
+          <div class="cat-subs">${Object.entries(c.subgroups).slice(0, 8).map(([k, n]) => `<a href="#/c/${c.id}?sub=${k}">${esc(subLabel(k))} <span>${n}</span></a>`).join('')}</div>
+        </div>`).join('')}</div>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <div class="section-head"><h2>Easy, peaceful, reef-safe fish</h2><a href="#/c/fish?care=easy&reef=yes&temp=peaceful">All ${all.filter((s) => s.group === 'fish' && s.care?.care_level === 'easy' && s.care?.reef_safe === 'yes' && s.care?.temperament === 'peaceful').length} →</a></div>
+      ${table(picks)}
+    </div></section>`;
+  }
+  function table(list) {
+    return `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Name</th><th>Scientific name</th><th>Group</th><th>Care</th><th>Reef safe</th><th class="num">Size</th><th class="num">Min tank</th></tr></thead><tbody>
+      ${list.map((s) => { const c = s.care || {}, t = s.tank_requirements || {}; return `<tr onclick="location.hash='#/s/${s.id}'">
+        <td><a href="#/s/${s.id}">${esc(s.name)}</a></td><td class="sci">${esc(s.scientific_name)}</td><td>${esc(subLabel(s.subgroup))}</td>
+        <td>${c.care_level ? `<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>` : '–'}</td>
+        <td>${c.reef_safe ? `<span class="rs ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : '–'}</td>
+        <td class="num">${c.max_size_cm ? c.max_size_cm + ' cm' : '–'}</td><td class="num">${t.min_tank_size ? litres(t.min_tank_size) + ' L' : '–'}</td></tr>`; }).join('')}
+    </tbody></table></div>`;
+  }
+
+  const FILTERS = [
+    { key: 'photo', title: 'Photo', get: (s) => (heroOf(s) ? 'yes' : null), label: () => 'With photo only' },
+    { key: 'sub', title: 'Group', get: (s) => s.subgroup || 'other', label: subLabel },
+    { key: 'care', title: 'Care level', get: (s) => hi(s.care?.care_level), label: (v) => LABEL.care_level[v], order: ['easy', 'moderate', 'difficult', 'expert'] },
+    { key: 'reef', title: 'Reef safe', get: (s) => s.care?.reef_safe, label: (v) => LABEL.reef_safe[v], order: ['yes', 'with_caution', 'no'] },
+    { key: 'temp', title: 'Temperament', get: (s) => s.care?.temperament, label: (v) => LABEL.temperament[v], order: ['peaceful', 'semi_aggressive', 'aggressive'] },
+    { key: 'tank', title: 'Fits a tank of', get: (s) => tankBand(s.tank_requirements?.min_tank_size), label: (v) => v, order: ['≤ 100 L', '≤ 250 L', '≤ 500 L', '≤ 1000 L', '> 1000 L'], cumulative: true },
+  ];
+  function tankBand(l) {
+    if (!l) return null;
+    return l <= 100 ? '≤ 100 L' : l <= 250 ? '≤ 250 L' : l <= 500 ? '≤ 500 L' : l <= 1000 ? '≤ 1000 L' : '> 1000 L';
+  }
+  const SORTS = { name: (a, b) => a.name.localeCompare(b.name), sci: (a, b) => a.scientific_name.localeCompare(b.scientific_name),
+    size: (a, b) => (a.care?.max_size_cm ?? 1e9) - (b.care?.max_size_cm ?? 1e9), tank: (a, b) => (a.tank_requirements?.min_tank_size ?? 1e9) - (b.tank_requirements?.min_tank_size ?? 1e9) };
+
+  async function listing(cat, params, isSearch) {
+    const idx = await loadIndex();
+    const meta = idx.categories.find((c) => c.id === cat);
+    const all = isSearch ? await loadAll() : await loadCat(cat);
+    if (!isSearch && !meta) return notFound();
+    const q = (params.get('q') || '').toLowerCase().trim();
+    const sel = Object.fromEntries(FILTERS.map((f) => [f.key, new Set((params.get(f.key) || '').split(',').filter(Boolean))]));
+    const sort = params.get('sort') || 'name';
+    const words = q.split(/\s+/).filter(Boolean);
+    const TANK_ORDER = FILTERS.find((f) => f.key === 'tank').order;
+    const passes = (s, skip) => FILTERS.every((f) => {
+      if (f.key === skip || !sel[f.key].size) return true;
+      const v = f.get(s);
+      if (f.cumulative) { const max = Math.max(...[...sel.tank].map((x) => TANK_ORDER.indexOf(x))); return v && TANK_ORDER.indexOf(v) <= max; }
+      return sel[f.key].has(v);
+    }) && words.every((w) => s._hay.includes(w));
+    const list = all.filter((s) => passes(s)).sort(SORTS[sort] || SORTS.name);
+    const title = isSearch ? (q ? `Results for “${params.get('q')}”` : 'All species') : meta.label;
+    setTitle(title); setActiveNav(isSearch ? 'all' : cat);
+
+    const filterHtml = FILTERS.map((f) => {
+      const counts = {};
+      all.filter((s) => passes(s, f.key)).forEach((s) => { const v = f.get(s); if (v) counts[v] = (counts[v] || 0) + 1; });
+      const keys = (f.order || Object.keys(counts).sort((a, b) => counts[b] - counts[a])).filter((k) => counts[k] || sel[f.key].has(k));
+      if (!keys.length) return '';
+      return `<h3>${f.title}</h3><div class="chips">${keys.map((k) => `<button class="chip ${sel[f.key].has(k) ? 'on' : ''}" data-k="${f.key}" data-v="${esc(k)}">${esc(f.label(k))}<small>${counts[k] || 0}</small></button>`).join('')}</div>`;
+    }).join('');
+
+    let shown = 0;
+    const PAGE = 48;
+    app.innerHTML = `
+      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
+      <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
+      <div class="wrap listing">
+        <aside class="filters" id="filters">${filterHtml}<button class="btn ghost reset" id="reset">Clear filters</button></aside>
+        <div>
+          <div class="toolbar">
+            <button class="btn ghost filter-toggle" id="ftoggle">Filters</button>
+            <span class="count">${list.length} of ${all.length} species</span>
+            <span style="display:flex;gap:8px;flex-wrap:wrap">
+              <input type="search" id="within" placeholder="Filter this list…" value="${esc(params.get('q') || '')}">
+              <select id="sort"><option value="name">Name A–Z</option><option value="sci">Scientific name</option><option value="size">Adult size ↑</option><option value="tank">Minimum tank ↑</option></select>
+            </span>
+          </div>
+          <div class="grid" id="grid"></div>
+          ${list.length ? '' : '<div class="empty">Nothing matches these filters.</div>'}
+          <div class="more"><button class="btn ghost" id="more" hidden>Show more</button></div>
+        </div>
+      </div>`;
+    $('#sort').value = sort;
+    const grid = $('#grid'), more = $('#more');
+    const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; };
+    page(); more.onclick = page;
+
+    const go = (mut) => {
+      const p = new URLSearchParams(params); mut(p);
+      [...p.keys()].forEach((k) => !p.get(k) && p.delete(k));
+      const base = isSearch ? '#/search' : `#/c/${cat}`;
+      location.hash = base + (p.toString() ? '?' + p : '');
+    };
+    $('#filters').onclick = (e) => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      const set = new Set(sel[b.dataset.k]); set.has(b.dataset.v) ? set.delete(b.dataset.v) : set.add(b.dataset.v);
+      go((p) => p.set(b.dataset.k, [...set].join(',')));
+    };
+    $('#reset').onclick = () => go((p) => FILTERS.forEach((f) => p.delete(f.key)));
+    $('#sort').onchange = (e) => go((p) => p.set('sort', e.target.value));
+    let t; $('#within').oninput = (e) => { clearTimeout(t); t = setTimeout(() => go((p) => p.set('q', e.target.value)), 300); };
+    $('#ftoggle').onclick = () => $('#filters').classList.toggle('open');
+    if (document.activeElement?.id !== 'within' && params.get('q') && !isSearch) $('#within').focus();
+  }
+
+  // line icons for the profile card (24px, stroke)
+  const I = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  const ICON = {
+    family: I('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/>'),
+    care: I('<path d="M3 12h4l2-5 4 10 2-5h6"/>'),
+    reef: I('<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>'),
+    temper: I('<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/>'),
+    size: I('<path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/>'),
+    tank: I('<rect x="3" y="6" width="18" height="13" rx="1.5"/><path d="M3 11c3 1.5 6-1.5 9 0s6 1.5 9 0"/>'),
+    zone: I('<path d="M12 3v18"/><path d="m8 7 4-4 4 4M8 17l4 4 4-4"/>'),
+    diet: I('<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8M7 7h4"/><path d="M17 3c-1.7 0-3 2-3 5s1.3 4 3 4v9"/>'),
+    foods: I('<path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M9 9c0-2 3-2 3-4M14 9c0-2 3-2 3-4"/>'),
+    origin: I('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 2.5 15.2 0 18M12 3c-2.5 2.8-2.5 15.2 0 18"/>'),
+    lid: I('<path d="M3 8h18"/><rect x="4" y="8" width="16" height="12" rx="1.5"/><path d="M9 5h6"/>'),
+    avail: I('<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/>'),
+    light: I('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'),
+    par: I('<path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/>'),
+    flow: I('<path d="M3 9c3-2 6 2 9 0s6-2 9 0M3 15c3-2 6 2 9 0s6-2 9 0"/>'),
+    place: I('<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>'),
+    form: I('<path d="M12 21v-8M12 13 7 8M12 13l5-5M7 8V4M17 8V4"/>'),
+    growth: I('<path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/>'),
+    colour: I('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/>'),
+    stings: I('<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'),
+    supp: I('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/>'),
+  };
+
+  async function species(id) {
+    const all = await loadAll();
+    const s = all.find((x) => x.id === id);
+    if (!s) return notFound();
+    const c = s.care || {}, t = s.tank_requirements || {}, en = s.content?.en || {};
+    const isCoral = ['coral', 'anemone'].includes(s.group);
+    setTitle(s.name); setActiveNav(s.group);
+    const tone = { yes: 'good', with_caution: 'warn', no: 'bad', easy: 'good', moderate: 'warn', difficult: 'bad', expert: 'bad' };
+    const dot = (k) => (tone[k] ? `<i class="dot ${tone[k]}"></i>` : '');
+    const PLACE = { top: 'Top', middle: 'Middle', bottom: 'Bottom / sand bed' };
+    const ZONE = { top: 'Top', middle: 'Middle', bottom: 'Bottom' };
+    const ag = c.aggression || {}, feed = c.feeding || {};
+    const ranges = (s.native_range || []).map((r) => RANGE[r] || cap(r));
+    const items = {
+      family: ['Family', s.family && s.family !== 'Unknown' && s.family],
+      care: ['Care level', c.care_level && dot(hi(c.care_level)) + esc(lvl(c.care_level, LABEL.care_level)), true],
+      reef: ['Reef safe', c.reef_safe && dot(c.reef_safe) + esc(LABEL.reef_safe[c.reef_safe]), true],
+      temper: ['Temperament', LABEL.temperament[c.temperament]],
+      size: [isCoral ? 'Max size' : 'Adult size', c.max_size_cm && (isCoral ? `Colony to ${c.max_size_cm} cm` : `${c.max_size_cm} cm`)],
+      tank: ['Minimum tank', t.min_tank_size && `${litres(t.min_tank_size)} litres`],
+      zone: ['Swim zone', (c.swim_zone || []).map((z) => ZONE[z] || cap(z)).join(', ')],
+      diet: ['Diet', (c.diet || []).map(cap).join(' + ')],
+      foods: ['Foods', (feed.foods || []).map((f) => cap(f.replace(/^frozen_/, 'frozen '))).join(', ') + (feed.frequency_per_day ? ` · ${rangeTxt(feed.frequency_per_day)}× a day` : '')],
+      origin: ['Origin', ranges.length > 3 ? ranges.slice(0, 3).join(', ') + ' and more' : ranges.join(', ')],
+      lid: ['Lid', ['yes', 'recommended'].includes(t.lid_required) && (t.lid_required === 'yes' ? 'Tight lid needed (jumper)' : 'Lid recommended')],
+      avail: ['Available as', (s.origin_types || []).map((o) => LABEL.origin[o]).join(', ')],
+      light: ['Lighting', lvl(c.lighting, LABEL.level3)],
+      par: ['PAR', c.par && rangeTxt(c.par)],
+      flow: ['Flow', lvl(c.flow, LABEL.level3)],
+      place: ['Placement', (c.placement || []).map((p) => PLACE[p] || cap(p)).join(', ')],
+      form: ['Growth form', (c.growth_form || []).map(cap).join(', ')],
+      growth: ['Growth rate', lvl(c.growth_rate, LABEL.growth)],
+      colour: ['Colour', en.colour || (s.colors || []).map(cap).join(', ')],
+      stings: ['Stings neighbours', (ag.sweeper_tentacles || ag.chemical_warfare) && [ag.sweeper_tentacles && 'Sweeper tentacles', ag.chemical_warfare && 'chemical'].filter(Boolean).join(', ') + (ag.spacing_cm ? `, keep ${ag.spacing_cm} cm clear` : '')],
+      supp: ['Supplements', (c.supplements || []).map(cap).join(', ')],
+    };
+    const ORDER = isCoral
+      ? ['family', 'care', 'light', 'flow', 'place', 'par', 'temper', 'form', 'size', 'origin', 'growth', 'tank', 'stings', 'supp', 'colour', 'diet']
+      : ['family', 'care', 'reef', 'temper', 'size', 'tank', 'zone', 'diet', 'origin', 'avail', 'lid', 'foods'];
+    const rows = ORDER.filter((k) => items[k][1]).map((k) => {
+      const [label, v, html] = items[k];
+      const wide = ['colour', 'diet', 'foods'].includes(k) && String(v).length > 34;
+      return `<div class="pc-row${wide ? ' wide' : ''}"><span class="pc-ico">${ICON[k]}</span><div><small>${label}</small><b>${html ? v : esc(v)}</b></div></div>`;
+    }).join('');
+    const chips = [
+      c.care_level && `<span class="chip ${tone[hi(c.care_level)]}">${{ easy: 'Beginner', moderate: 'Intermediate', difficult: 'Advanced', expert: 'Expert only' }[hi(c.care_level)]}</span>`,
+      isCoral && c.growth_rate && `<span class="chip">${{ slow: 'Slow grower', moderate: 'Moderate grower', fast: 'Fast grower' }[hi(c.growth_rate)]}</span>`,
+      c.reef_safe && `<span class="chip ${tone[c.reef_safe]}">${LABEL.reef_safe[c.reef_safe]}</span>`,
+      (s.origin_types || []).some((o) => o !== 'wild') && `<span class="chip">${(s.origin_types || []).includes('captive_bred') ? 'Captive-bred available' : 'Aquacultured available'}</span>`,
+      t.lid_required === 'yes' && '<span class="chip warn">Jumper</span>',
+    ].filter(Boolean).join('');
+    const TEXTS = [['description', 'Overview'], ['care', 'Care'], ['feeding', 'Feeding'], ['behaviour', 'Behaviour']];
+    const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
+    const variants = (s.variants || []).length ? `<div class="panel"><h2>Variants</h2><table>${s.variants.map((v) => `<tr><td>${esc(v.content?.en?.common_names?.[0] || v.id)}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`).join('')}</table></div>` : '';
+    const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
+    app.innerHTML = `
+      <div class="wrap">
+        <div class="crumbs" style="color:var(--muted);padding-top:20px"><a href="#/" style="color:var(--navy)">Home</a> / <a href="#/c/${s.group}" style="color:var(--navy)">${esc(INDEX.categories.find((x) => x.id === s.group)?.label || s.group)}</a> / <a href="#/c/${s.group}?sub=${s.subgroup}" style="color:var(--navy)">${esc(subLabel(s.subgroup))}</a></div>
+        <div class="sp">
+          <div class="sp-img">
+            <div class="hero-img">${pic(s)}</div>
+            ${gallery(s)}
+            ${heroOf(s) ? `<p class="note">AI-generated image (${esc(heroOf(s).license)}).</p>` : '<p class="note">Illustration placeholder. reefbase\'s own artwork for this species is on the way.</p>'}
+          </div>
+          <div class="sp-web" id="webPhotos"></div>
+          ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
+          <div class="sp-info">
+            <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
+            <h1>${esc(s.name)}</h1>
+            <div class="sci">${esc(s.scientific_name)}${s.authority ? ` <span class="auth">${esc(s.authority)}</span>` : ''}${s.rank === 'genus' ? ' (genus level)' : ''}</div>
+            ${s.synonyms?.length ? `<div class="formerly">formerly <i>${s.synonyms.map(esc).join('</i>, <i>')}</i></div>` : ''}
+            ${chips ? `<div class="chips">${chips}</div>` : ''}
+            ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
+            <div class="pcard">${rows}</div>
+            ${texts}
+            ${variants}
+            <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${s.id}</code></p>
+          </div>
+        </div>
+        ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
+      </div>`;
+    window.WebPhotos?.mount(s.id, $('#webPhotos'));
+  }
+
+  function about() {
+    setTitle('About'); setActiveNav('');
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About reefbase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
+    <div class="wrap"><div class="prose">
+      <h2>What it is</h2><p>reefbase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
+      <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the reefbase species schema in the repository (<code>schema/species.schema.json</code>).</p>
+      <h2>Original content</h2><p>Descriptions and images are written and generated for reefbase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
+      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not reefbase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, open an issue on GitHub.</p>
+      <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome as pull requests.</p>
+    </div></div>`;
+  }
+  function notFound() { setTitle('Not found'); app.innerHTML = '<div class="wrap"><div class="empty" style="margin:40px 0">Not found. <a href="#/">Go home</a></div></div>'; }
+
+  // ---------- router
+  async function route() {
+    const [path, qs] = (location.hash.slice(1) || '/').split('?');
+    const params = new URLSearchParams(qs || '');
+    const parts = path.split('/').filter(Boolean);
+    try {
+      if (!parts.length) await home();
+      else if (parts[0] === 'c') await listing(parts[1], params, false);
+      else if (parts[0] === 'search') await listing(null, params, true);
+      else if (parts[0] === 's') await species(parts[1]);
+      else if (parts[0] === 'about') about();
+      else notFound();
+    } catch (e) {
+      console.error(e);
+      app.innerHTML = `<div class="wrap"><div class="empty" style="margin:40px 0">Could not load the catalog data (${esc(e.message)}). If you opened this file directly, serve the folder over HTTP instead, e.g. <code>python3 -m http.server</code>.</div></div>`;
+    }
+    window.scrollTo(0, 0);
+  }
+  let lastPath = '';
+  window.addEventListener('hashchange', () => {
+    const p = location.hash.split('?')[0];
+    const sameList = p === lastPath && p.startsWith('#/c/') || (p === lastPath && p === '#/search');
+    const y = window.scrollY; lastPath = p;
+    route().then(() => sameList && window.scrollTo(0, y));
+  });
+
+  // ---------- chrome
+  $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); location.hash = '#/search' + (q ? '?q=' + encodeURIComponent(q) : ''); };
+  loadIndex().then((idx) => {
+    $('#catnavInner').innerHTML = idx.categories.map((c) => `<a href="#/c/${c.id}" data-id="${c.id}">${esc(c.label)}<span>${c.count}</span></a>`).join('') + '<a href="#/search" data-id="all">All species</a>';
+    if (idx.status === 'temporary') $('#statusNote').textContent = 'Preview build · temporary test data';
+  }).catch(() => {});
+  lastPath = location.hash.split('?')[0];
+  route();
+})();
