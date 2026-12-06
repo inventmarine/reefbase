@@ -1,5 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="31" fill="#12355b"/>
-  <path d="M32 50V30M32 38l-8-8M32 34l8-9M24 30v-7M40 25v-6M28 44l-7-4" stroke="#f6a623" stroke-width="4" stroke-linecap="round" fill="none"/>
-  <path d="M10 50c6-3 10 3 16 0s10 3 16 0 10 3 16 0" stroke="#4fc3c9" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="rb-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5288"/><stop offset="1" stop-color="#0c2742"/></linearGradient>
+    <clipPath id="rb-tile"><rect width="64" height="64" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#rb-tile)">
+    <rect width="64" height="64" fill="url(#rb-sea)"/>
+    <path d="M0 49c9-3.5 17 2.5 32 0s23 3.5 32 0v15H0z" fill="#3aa9b0"/>
+    <path d="M0 55c11-2.5 21 2 32 0s21 2.5 32 0v9H0z" fill="#2b8f98"/>
+    <g fill="none" stroke="#f0662b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 54c0-11-2-19 1-29 1-4 1-8 0-12"/>
+      <path d="M32 42c-6-3-10-7-11.5-13-1-4-.5-7 .5-10"/>
+      <path d="M32.5 35c5.5-2 9.5-5.5 11-11 .8-3 .6-5.5-.2-8"/>
+      <path d="M21 30c-4-1-7-3.5-8.5-7.5"/>
+    </g>
+    <g fill="#ffd27a"><circle cx="33" cy="12.5" r="3.4"/><circle cx="21.5" cy="19" r="3.4"/><circle cx="43.3" cy="15.5" r="3.4"/><circle cx="12.5" cy="22" r="3"/></g>
+  </g>
 </svg>
