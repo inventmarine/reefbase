@@ -102,41 +102,46 @@
     const all = await loadAll();
     const total = all.length;
     const families = new Set(all.map((s) => s.family).filter((f) => f && f !== 'Unknown')).size;
-    const picks = all.filter((s) => s.group === 'fish' && s.care?.care_level === 'easy' && s.care?.reef_safe === 'yes' && s.care?.temperament === 'peaceful').slice(0, 12);
+    const easy = all.filter((s) => s.group === 'fish' && s.care?.care_level === 'easy' && s.care?.reef_safe === 'yes' && s.care?.temperament === 'peaceful');
+    const byPhoto = (a, b) => (heroOf(b) ? 1 : 0) - (heroOf(a) ? 1 : 0);
+    const photographed = all.filter(heroOf);
+    // Mosaic order: alternate groups so the opening wall mixes fish, corals and invertebrates.
+    const buckets = {};
+    photographed.forEach((s) => (buckets[s.group] ||= []).push(s));
+    const mosaic = [];
+    for (let i = 0; mosaic.length < Math.min(15, photographed.length); i++) Object.values(buckets).forEach((b) => b[i] && mosaic.length < 15 && mosaic.push(b[i]));
+    const COVER = { fish: 'amphiprion-ocellaris', coral: 'trachyphyllia-geoffroyi', invertebrate: 'lysmata-amboinensis', anemone: 'entacmaea-quadricolor' };
+    const coverOf = (cat) => all.find((s) => s.id === COVER[cat] && heroOf(s)) || buckets[cat]?.[0];
+    const img = (s, eager) => { const m = heroOf(s); return `<img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" ${eager ? '' : 'loading="lazy"'}>`; };
     setTitle(''); setActiveNav('');
     app.innerHTML = `
-    <section class="intro"><div class="wrap">
-      <h1>Reef livestock catalog</h1>
-      <p>Structured care data for marine fish, corals and invertebrates. Open JSON, community maintained.</p>
-      <dl class="stats">
-        <div><dt>Species</dt><dd>${total.toLocaleString()}</dd></div>
-        <div><dt>Families</dt><dd>${families}</dd></div>
-        <div><dt>Categories</dt><dd>${idx.categories.length}</dd></div>
-        <div><dt>Data</dt><dd><a href="data/index.json">index.json</a></dd></div>
-        <div><dt>Updated</dt><dd>${esc(idx.generated_at || '')}</dd></div>
-      </dl>
+    <section class="h-hero">
+      <div class="h-mosaic" aria-hidden="true">${mosaic.map((s, i) => `<a href="#/s/${s.id}" tabindex="-1" class="h-m${i === 0 ? ' big' : ''}">${img(s, i < 6)}</a>`).join('')}</div>
+      <div class="h-veil"></div>
+      <div class="wrap h-copy">
+        <span class="eyebrow">Open reef catalog</span>
+        <h1>Every fish, coral and invert, in one open catalog</h1>
+        <p>Photos and care data for ${total.toLocaleString()} marine species across ${families} families. Free to browse, free to reuse.</p>
+        <div class="h-cta"><a class="btn primary" href="#/c/fish">Browse fish</a><a class="btn light" href="#/c/coral">Browse corals</a><a class="btn light" href="#/search?photo=yes">Species with photos</a></div>
+      </div>
+    </section>
+    <section class="section"><div class="wrap">
+      <div class="section-head"><h2>Explore by category</h2></div>
+      <div class="h-cats">${idx.categories.map((c) => { const s = coverOf(c.id); return `
+        <a class="h-cat" href="#/c/${c.id}">${s ? img(s) : art(c.id)}
+          <span class="h-cat-t"><b>${esc(c.label)}</b><small>${c.count.toLocaleString()} species · ${Object.keys(c.subgroups).slice(0, 3).map(subLabel).map(esc).join(', ')}</small></span></a>`; }).join('')}</div>
     </div></section>
     <section class="section"><div class="wrap">
-      <h2>Categories</h2>
-      <div class="cats">${idx.categories.map((c) => `
-        <div class="cat">
-          <a class="cat-head" href="#/c/${c.id}"><span class="cat-ico g-${c.id}">${ART[c.id] || ''}</span><b>${esc(c.label)}</b><span class="n">${c.count}</span></a>
-          <div class="cat-subs">${Object.entries(c.subgroups).slice(0, 8).map(([k, n]) => `<a href="#/c/${c.id}?sub=${k}">${esc(subLabel(k))} <span>${n}</span></a>`).join('')}</div>
-        </div>`).join('')}</div>
+      <div class="section-head"><h2>Photographed species</h2><a href="#/search?photo=yes">See all with photos →</a></div>
+      <p class="lead">Profiles with reefbase's own photos and full care notes.</p>
+      <div class="grid">${photographed.map(card).join('')}</div>
     </div></section>
     <section class="section"><div class="wrap">
-      <div class="section-head"><h2>Easy, peaceful, reef-safe fish</h2><a href="#/c/fish?care=easy&reef=yes&temp=peaceful">All ${all.filter((s) => s.group === 'fish' && s.care?.care_level === 'easy' && s.care?.reef_safe === 'yes' && s.care?.temperament === 'peaceful').length} →</a></div>
-      ${table(picks)}
-    </div></section>`;
-  }
-  function table(list) {
-    return `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Name</th><th>Scientific name</th><th>Group</th><th>Care</th><th>Reef safe</th><th class="num">Size</th><th class="num">Min tank</th></tr></thead><tbody>
-      ${list.map((s) => { const c = s.care || {}, t = s.tank_requirements || {}; return `<tr onclick="location.hash='#/s/${s.id}'">
-        <td><a href="#/s/${s.id}">${esc(s.name)}</a></td><td class="sci">${esc(s.scientific_name)}</td><td>${esc(subLabel(s.subgroup))}</td>
-        <td>${c.care_level ? `<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>` : '–'}</td>
-        <td>${c.reef_safe ? `<span class="rs ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : '–'}</td>
-        <td class="num">${c.max_size_cm ? c.max_size_cm + ' cm' : '–'}</td><td class="num">${t.min_tank_size ? litres(t.min_tank_size) + ' L' : '–'}</td></tr>`; }).join('')}
-    </tbody></table></div>`;
+      <div class="section-head"><h2>Easy, peaceful, reef-safe fish</h2><a href="#/c/fish?care=easy&reef=yes&temp=peaceful">All ${easy.length} →</a></div>
+      <p class="lead">Good first fish for a reef tank.</p>
+      <div class="grid">${easy.slice().sort(byPhoto).slice(0, 8).map(card).join('')}</div>
+    </div></section>
+    <section class="section h-data"><div class="wrap"><p>${total.toLocaleString()} species · ${idx.categories.length} categories · open JSON at <a href="data/index.json">data/index.json</a> · updated ${esc(idx.generated_at || '')}</p></div></section>`;
   }
 
   const FILTERS = [
