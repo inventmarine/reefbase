@@ -349,8 +349,65 @@
       <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the reefbase species schema in the repository (<code>schema/species.schema.json</code>).</p>
       <h2>Original content</h2><p>Descriptions and images are written and generated for reefbase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
       <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not reefbase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, open an issue on GitHub.</p>
-      <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome as pull requests.</p>
+      <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;
+  }
+  function contribute() {
+    setTitle('Contribute'); setActiveNav('');
+    const ok = (t) => `<li class="c-ok">${t}</li>`, no = (t) => `<li class="c-no">${t}</li>`;
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Contribute</div><h1>How to contribute</h1><p>reefbase grows with photos and profiles from reef keepers. Here is how to add yours.</p></div></div>
+    <div class="wrap">
+      <div class="c-ways">
+        <a class="c-way" href="#/contribute" data-jump="photos"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></a>
+        <a class="c-way" href="#/contribute" data-jump="profiles"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile in English and Portuguese, and send it as a pull request.</span></a>
+        <a class="c-way" href="#/contribute" data-jump="fixes"><b>Fix a fact</b><span>Found a wrong care level, size or name? Tell us, or change the JSON record yourself.</span></a>
+      </div>
+      <div class="prose">
+        <h2 id="photos">Share your photos</h2>
+        <p>Every photo is checked by a person before it appears on the site. Accepted photos are published under your name.</p>
+        <h3>What makes a good catalog photo</h3>
+        <ul class="c-list">
+          ${ok('One animal or one coral colony, sharp, filling most of the frame')}
+          ${ok('Daylight or white light, or say in the notes that the photo is blue-lit')}
+          ${ok('Fish and shrimp from the side; corals from the side or at a low angle')}
+          ${ok('At least 1200 px on the short side, JPEG, PNG, HEIC or WebP')}
+          ${no('Photos you did not take yourself, including store or website photos')}
+          ${no('People, faces, hands, text, logos or watermarks')}
+          ${no('Edited colours or AI-generated or AI-enhanced images')}
+        </ul>
+        <h3>The terms, in plain words</h3>
+        <ul>
+          <li>You took the photo, or you have the photographer's permission to share it under these terms.</li>
+          <li>You keep the copyright. You license the photo to everyone under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, the same licence as the rest of reefbase, credited to the name you give. This licence cannot be withdrawn for copies already made, but we remove a photo from reefbase if you ask.</li>
+          <li>We may crop, resize and compress your photo, and we may decline it without giving a reason.</li>
+          <li>We remove location and camera data (EXIF) from every photo before it is stored.</li>
+          <li>If you see your own photo here without permission, open an issue or use the contact on the About page, and we take it down.</li>
+        </ul>
+        <p class="c-soon"><b>Uploading from this site is coming soon.</b> Until then, photos are accepted as pull requests (see below): add the image to <code>contrib/photos/&lt;species-id&gt;/</code> with a short note of your credit name and the licence.</p>
+
+        <h2 id="profiles">Write species profiles with Claude Code</h2>
+        <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text, metric units, and English and Brazilian Portuguese.</p>
+        <ol class="c-steps">
+          <li>Fork and clone the reefbase repository, and install Claude Code.</li>
+          <li>Pick a species that has no profile yet. Its id is the last part of its page address, for example <code>chaetomorpha-sp</code>.</li>
+          <li>In the repository, run <code>/create-profile &lt;species-id&gt;</code>. Claude researches the species, writes <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and checks it against the schema and for originality.</li>
+          <li>Read what it wrote. You are the reviewer: correct anything you know is wrong from your own experience.</li>
+          <li>Open a pull request. A maintainer reviews it before it goes live.</li>
+        </ol>
+        <p>Generating the hero image needs a Google Gemini API key and costs about US$0.05 per image. You can skip the image: send the text only, and the image is made after the merge.</p>
+
+        <h2 id="fixes">Fix a fact</h2>
+        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a pull request. Records must pass <code>schema/species.schema.json</code>.</p>
+
+        <h2>House rules</h2>
+        <ul>
+          <li>No shop names, prices or links in texts, records or photos.</li>
+          <li>Write facts that a typical hobbyist can rely on. When sources disagree, say which value you chose and why in the pull request.</li>
+          <li>Be kind in reviews and issues.</li>
+        </ul>
+      </div>
+    </div>`;
+    app.querySelectorAll('[data-jump]').forEach((a) => { a.onclick = (e) => { e.preventDefault(); document.getElementById(a.dataset.jump).scrollIntoView({ behavior: 'smooth' }); }; });
   }
   function notFound() { setTitle('Not found'); app.innerHTML = '<div class="wrap"><div class="empty" style="margin:40px 0">Not found. <a href="#/">Go home</a></div></div>'; }
 
@@ -365,6 +422,7 @@
       else if (parts[0] === 'search') await listing(null, params, true);
       else if (parts[0] === 's') await species(parts[1]);
       else if (parts[0] === 'about') about();
+      else if (parts[0] === 'contribute') contribute();
       else notFound();
     } catch (e) {
       console.error(e);

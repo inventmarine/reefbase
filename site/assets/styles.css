@@ -371,3 +371,21 @@ body.wp-noscroll { overflow: hidden; }
   .h-cats { grid-template-columns: repeat(2, 1fr); }
   .h-cat { aspect-ratio: 1/1; }
 }
+
+/* ---------- Contribute page */
+.c-ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; max-width: 820px; }
+.c-way { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; text-decoration: none; color: var(--ink); border-top: 4px solid var(--teal); transition: transform .15s; }
+.c-way:first-child { border-top-color: var(--orange); }
+.c-way:hover { transform: translateY(-2px); }
+.c-way b { display: block; font: 800 18px var(--display); color: var(--navy); margin-bottom: 6px; }
+.c-way span { font-size: 14px; color: var(--muted); }
+.prose h3 { font: 800 16px var(--display); color: var(--navy); margin: 18px 0 6px; }
+.prose h2[id] { scroll-margin-top: 140px; }
+.c-list { list-style: none; padding: 0; }
+.c-list li { padding: 4px 0 4px 28px; position: relative; }
+.c-list li::before { position: absolute; left: 0; top: 4px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font: 800 12px var(--body); color: #fff; }
+.c-ok::before { content: "✓"; background: var(--teal); }
+.c-no::before { content: "✕"; background: var(--orange); }
+.c-steps li { margin: 6px 0; }
+.c-soon { background: var(--teal-soft); border-radius: 12px; padding: 12px 16px; }
+@media (max-width: 760px) { .c-ways { grid-template-columns: 1fr; } }
