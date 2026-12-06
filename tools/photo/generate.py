@@ -66,20 +66,32 @@ def build_prompt(subject, style_text, n_style, n_subject):
     return '\n\n'.join(lines)
 
 
-def call(key, model, parts, aspect, size):
+def request_body(parts, aspect, size):
+    """The generationConfig body for one image request. Shared by the realtime call and the batch route."""
     img_cfg = {'aspectRatio': aspect}
     if size and size != 'none': img_cfg['imageSize'] = size
-    body = {'contents': [{'role': 'user', 'parts': parts}],
+    return {'contents': [{'role': 'user', 'parts': parts}],
             'generationConfig': {'responseModalities': ['IMAGE'], 'imageConfig': img_cfg}}
+
+
+def image_from_candidates(data):
+    """Pull the first inline image out of a generateContent response (or one batch inlinedResponse)."""
+    for p in data.get('candidates', [{}])[0].get('content', {}).get('parts', []):
+        if 'inlineData' in p: return base64.b64decode(p['inlineData']['data'])
+    return None
+
+
+def call(key, model, parts, aspect, size):
+    body = request_body(parts, aspect, size)
     req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent',
                                  data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', 'x-goog-api-key': key})
     try:
         with urllib.request.urlopen(req, timeout=300) as r: data = json.load(r)
     except urllib.error.HTTPError as e:
         raise SystemExit(f'API error {e.code}: {e.read()[:400].decode(errors="replace")}')
-    for p in data.get('candidates', [{}])[0].get('content', {}).get('parts', []):
-        if 'inlineData' in p: return base64.b64decode(p['inlineData']['data'])
-    raise SystemExit('no image returned: ' + json.dumps(data)[:400])
+    raw = image_from_candidates(data)
+    if raw is None: raise SystemExit('no image returned: ' + json.dumps(data)[:400])
+    return raw
 
 
 def dhash(img, n=16):
@@ -94,6 +106,48 @@ def similarity(a, b):
     return round(sum(x == y for x, y in zip(ha, hb)) / len(ha), 3)
 
 
+def prep(subject, style, style_ref, subject_ref, note=''):
+    """Build everything one subject needs: (subject, meta, style_text, prompt, parts, ref_images, style_ref3, subject_ref3).
+    At most 3 style refs and 3 subject refs are used. `subject` may be a path or a loaded dict."""
+    from PIL import Image
+    if isinstance(subject, str): subject = json.load(open(subject))
+    meta, style_text = load_style(style)
+    sr, ur = style_ref[:3], subject_ref[:3]
+    prompt = build_prompt(subject, style_text, len(sr), len(ur))
+    if note: prompt += '\n\nCORRECTION FOR THIS RUN: ' + note
+    parts = [img_part(p) for p in sr + ur] + [{'text': prompt}]
+    ref_images = [Image.open(p).convert('RGB') for p in sr + ur]
+    return subject, meta, style_text, prompt, parts, ref_images, sr, ur
+
+
+def save_candidate(raw, out_dir, idx, meta, model, size, prompt, ref_images, subject, style, style_refs, subject_refs):
+    """Resize the raw bytes to the style's output size, write cand-NN.webp + .json, and log the full prompt
+    privately if REEFBASE_PRIVATE_DIR is set. Returns (path, public_info). Shared by the realtime and batch routes."""
+    from PIL import Image
+    px = int(meta.get('output_px', 1200))
+    im = Image.open(io.BytesIO(raw)).convert('RGB'); im = im.resize((px, round(px * im.height / im.width)), Image.LANCZOS)
+    path = os.path.join(out_dir, f'cand-{idx:02d}.webp'); im.save(path, 'WEBP', quality=86, method=6)
+    sim = max([similarity(im, r) for r in ref_images] or [0])
+    info = {'model': model, 'size': size, 'style': style, 'style_version': int(meta.get('version', 1)),
+            'prompt_sha256': hashlib.sha256(prompt.encode()).hexdigest()[:16], 'reference_count': len(ref_images),
+            'max_reference_similarity': sim, 'near_copy': sim >= 0.80,
+            'generated_at': datetime.date.today().isoformat(), 'width': im.width, 'height': im.height}
+    json.dump(info, open(path[:-5] + '.json', 'w'), indent=1)
+    priv = os.environ.get('REEFBASE_PRIVATE_DIR')
+    if priv:
+        log = os.path.join(priv, 'generation-log', subject.get('id', 'unknown')); os.makedirs(log, exist_ok=True)
+        with open(os.path.join(log, 'runs.jsonl'), 'a') as f:
+            f.write(json.dumps({**info, 'file': os.path.abspath(path), 'prompt': prompt,
+                                'style_refs': style_refs, 'subject_refs': subject_refs}) + '\n')
+    return path, info
+
+
+def next_index(out_dir):
+    """The next free cand-NN index in out_dir (so repeated runs append)."""
+    os.makedirs(out_dir, exist_ok=True)
+    return len([f for f in os.listdir(out_dir) if re.match(r'cand-\d+\.webp$', f)]) + 1
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--subject', required=True); ap.add_argument('--style', default='catalog-hero')
@@ -102,34 +156,14 @@ def main():
     ap.add_argument('--size', default=None, help="override the style's image size (1K, 2K, 4K, or none for models without the option)")
     ap.add_argument('--note', default='', help='extra one-off correction for this run, e.g. "the tail was cropped"')
     a = ap.parse_args()
-    from PIL import Image
     key = os.environ.get('GEMINI_API_KEY') or sys.exit('GEMINI_API_KEY not set')
-    subject = json.load(open(a.subject))
-    meta, style_text = load_style(a.style)
-    prompt = build_prompt(subject, style_text, len(a.style_ref[:3]), len(a.subject_ref[:3]))
-    if a.note: prompt += '\n\nCORRECTION FOR THIS RUN: ' + a.note
-    parts = [img_part(p) for p in a.style_ref[:3] + a.subject_ref[:3]] + [{'text': prompt}]
-    refs = [Image.open(p).convert('RGB') for p in a.style_ref[:3] + a.subject_ref[:3]]
-    os.makedirs(a.out, exist_ok=True)
-    existing = len([f for f in os.listdir(a.out) if re.match(r'cand-\d+\.webp$', f)])
-    px = int(meta.get('output_px', 1200))
-    for i in range(existing + 1, existing + 1 + a.n):
-        raw = call(key, a.model, parts, meta.get('aspect', '1:1'), a.size or meta.get('size', '2K'))
-        im = Image.open(io.BytesIO(raw)).convert('RGB'); im = im.resize((px, round(px * im.height / im.width)), Image.LANCZOS)
-        path = os.path.join(a.out, f'cand-{i:02d}.webp'); im.save(path, 'WEBP', quality=86, method=6)
-        sim = max([similarity(im, r) for r in refs] or [0])
-        info = {'model': a.model, 'size': a.size or meta.get('size', '2K'), 'style': a.style, 'style_version': int(meta.get('version', 1)),
-                'prompt_sha256': hashlib.sha256(prompt.encode()).hexdigest()[:16], 'reference_count': len(refs),
-                'max_reference_similarity': sim, 'near_copy': sim >= 0.80,
-                'generated_at': datetime.date.today().isoformat(), 'width': im.width, 'height': im.height}
-        json.dump(info, open(path[:-5] + '.json', 'w'), indent=1)
+    subject, meta, style_text, prompt, parts, refs, sr, ur = prep(a.subject, a.style, a.style_ref, a.subject_ref, a.note)
+    size = a.size or meta.get('size', '2K')
+    start = next_index(a.out)
+    for i in range(start, start + a.n):
+        raw = call(key, a.model, parts, meta.get('aspect', '1:1'), size)
+        path, info = save_candidate(raw, a.out, i, meta, a.model, size, prompt, refs, subject, a.style, sr, ur)
         print(json.dumps({'file': path, **info}))
-        priv = os.environ.get('REEFBASE_PRIVATE_DIR')
-        if priv:
-            log = os.path.join(priv, 'generation-log', subject.get('id', 'unknown')); os.makedirs(log, exist_ok=True)
-            with open(os.path.join(log, 'runs.jsonl'), 'a') as f:
-                f.write(json.dumps({**info, 'file': os.path.abspath(path), 'prompt': prompt,
-                                    'style_refs': a.style_ref[:3], 'subject_refs': a.subject_ref[:3]}) + '\n')
 
 
 if __name__ == '__main__':
