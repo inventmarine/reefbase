@@ -1,0 +1,11 @@
+{
+  "_doc": "Typical water parameters per group. A species lists tank_requirements.water only where it differs from these.",
+  "water": {
+    "fish":         {"temp_c": {"min": 24, "max": 27}, "sg": {"min": 1.023, "max": 1.026}, "ph": {"min": 8.0, "max": 8.4}, "dkh": {"min": 7, "max": 11}},
+    "invertebrate": {"temp_c": {"min": 24, "max": 27}, "sg": {"min": 1.024, "max": 1.026}, "ph": {"min": 8.0, "max": 8.4}, "dkh": {"min": 7, "max": 11}},
+    "coral":        {"temp_c": {"min": 24, "max": 27}, "sg": {"min": 1.024, "max": 1.026}, "ph": {"min": 8.0, "max": 8.4}, "dkh": {"min": 7, "max": 11}},
+    "anemone":      {"temp_c": {"min": 24, "max": 27}, "sg": {"min": 1.024, "max": 1.026}, "ph": {"min": 8.0, "max": 8.4}, "dkh": {"min": 7, "max": 11}},
+    "macroalgae":   {"temp_c": {"min": 22, "max": 28}, "sg": {"min": 1.022, "max": 1.026}, "ph": {"min": 7.9, "max": 8.4}, "dkh": {"min": 7, "max": 12}},
+    "sponge":       {"temp_c": {"min": 24, "max": 27}, "sg": {"min": 1.024, "max": 1.026}, "ph": {"min": 8.0, "max": 8.4}, "dkh": {"min": 7, "max": 11}}
+  }
+}

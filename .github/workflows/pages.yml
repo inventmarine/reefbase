@@ -1,0 +1,62 @@
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalog JSON against the schema
+        run: |
+          pip install --quiet jsonschema
+          python3 - <<'PY'
+          import glob, json, jsonschema, sys
+          schema = json.load(open('schema/species.schema.json'))
+          v = jsonschema.Draft202012Validator(schema)
+          bad = 0
+          for f in sorted(glob.glob('site/data/*.json')):
+              if f.endswith(('index.json', 'defaults.json')):
+                  continue
+              for rec in json.load(open(f)):
+                  for e in v.iter_errors(rec):
+                      bad += 1
+                      print(f"{f}: {rec.get('id')}: {e.message}")
+          wv = jsonschema.Draft202012Validator(json.load(open('schema/web-photos.schema.json')))
+          listed = set(json.load(open('site/data/web-photos/index.json'))['species']) if glob.glob('site/data/web-photos/index.json') else set()
+          for f in sorted(glob.glob('site/data/web-photos/*.json')):
+              if f.endswith('index.json'):
+                  continue
+              doc = json.load(open(f))
+              errs = [e.message for e in wv.iter_errors(doc)]
+              morphs = {x['id'] for x in doc.get('filters', [])}
+              errs += [f"photo morph '{p['morph']}' has no filter" for p in doc.get('photos', []) if p.get('morph') not in morphs]
+              if doc.get('species_id') not in listed:
+                  errs.append('species_id missing from web-photos/index.json')
+              for m in errs:
+                  bad += 1
+                  print(f"{f}: {m}")
+          sys.exit(1 if bad else 0)
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

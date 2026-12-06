@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reefbase/schema/web-photos.schema.json",
+  "title": "reefbase web photos",
+  "description": "Curated image-search results shown in a species page's Colour variants carousel. The photos belong to their owners; reefbase stores only links. Written by tools/web_photos/build.py.",
+  "type": "object",
+  "required": ["species_id", "source", "query", "retrieved", "filters", "photos"],
+  "additionalProperties": false,
+  "properties": {
+    "species_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "source": { "enum": ["google_images"] },
+    "query": { "type": "string", "minLength": 1 },
+    "retrieved": { "type": "string", "format": "date" },
+    "filters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": { "id": { "type": "string", "pattern": "^[a-z0-9_]+$" }, "label": { "type": "string" } }
+      }
+    },
+    "photos": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["morph", "thumb", "image", "page", "site"],
+        "additionalProperties": false,
+        "properties": {
+          "morph": { "type": "string", "description": "id of one of the filters" },
+          "thumb": { "type": "string", "pattern": "^https://encrypted-tbn\\d\\.gstatic\\.com/" },
+          "thumb_width": { "type": ["integer", "null"] },
+          "thumb_height": { "type": ["integer", "null"] },
+          "image": { "type": "string", "pattern": "^https?://", "description": "the original image, hotlinked in the enlarged view" },
+          "width": { "type": ["integer", "null"] },
+          "height": { "type": ["integer", "null"] },
+          "page": { "type": "string", "pattern": "^https?://", "description": "the article or product page the photo appears on" },
+          "site": { "type": "string", "minLength": 1 },
+          "title": { "type": "string" }
+        }
+      }
+    }
+  }
+}
