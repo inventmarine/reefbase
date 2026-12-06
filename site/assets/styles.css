@@ -320,16 +320,17 @@ body { overflow-x: hidden; }
 .wp-more { color: var(--orange); font: 700 13px var(--body); text-decoration: none; }
 .wp-lb { position: fixed; inset: 0; background: rgba(8, 20, 36, .9); z-index: 100; display: none; place-items: center; padding: 24px 16px; }
 .wp-lb.open { display: grid; }
-.wp-lb figure { margin: 0; position: relative; max-width: min(92vw, 900px); }
-.wp-lb-img { display: block; }
-.wp-lb-img img { max-width: 100%; max-height: 76vh; min-width: min(80vw, 420px); object-fit: contain; display: block; border-radius: 12px; margin: 0 auto; background: #0c2742; }
-.wp-lb figcaption { display: flex; justify-content: space-between; gap: 12px; color: #cfe0f0; font-size: 13px; margin-top: 10px; }
+.wp-lb figure { --stage-h: min(68vh, 640px); margin: 0; position: relative; width: min(92vw, 860px); }
+.wp-lb-img { display: block; height: var(--stage-h); border-radius: 12px; overflow: hidden; background: #0c2742; }
+.wp-lb-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.wp-lb figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #cfe0f0; font-size: 13px; margin-top: 10px; height: 44px; }
 .wp-lb figcaption > a { flex: none; align-self: center; background: var(--orange); color: #fff; text-decoration: none; font-weight: 700; padding: 8px 14px; border-radius: 99px; }
 .wp-lb-t { display: grid; gap: 2px; min-width: 0; }
+.wp-lb-t b, .wp-lb-t small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .wp-lb-t b { color: #fff; font-size: 14.5px; }
 .wp-lb-t small { color: #9fb6cf; font-size: 12.5px; }
 .wp-lb-x { position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: #fff; color: var(--navy); font: 700 22px/1 var(--body); cursor: pointer; z-index: 1; }
-.wp-lb-nav { position: absolute; top: 38%; width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .92); color: var(--navy); font: 700 26px/1 var(--body); cursor: pointer; }
+.wp-lb-nav { position: absolute; top: calc(var(--stage-h) / 2 - 21px); width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .92); color: var(--navy); font: 700 26px/1 var(--body); cursor: pointer; }
 .wp-lb-nav.l { left: -10px; } .wp-lb-nav.r { right: -10px; }
 body.wp-noscroll { overflow: hidden; }
 
