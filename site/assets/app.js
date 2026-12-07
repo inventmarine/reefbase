@@ -445,6 +445,7 @@
             ${gallery(s)}
             <p class="note">${mediaNote(heroOf(s))}</p>
           </div>
+          ${variants ? `<div class="sp-var">${variants}</div>` : ''}
           <div class="sp-web" id="webPhotos"></div>
           <div class="sp-vid" id="videos"></div>
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
@@ -457,7 +458,6 @@
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
             <div class="pcard">${rows}</div>
             ${texts}
-            ${variants}
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${s.id}</code></p>
           </div>
         </div>

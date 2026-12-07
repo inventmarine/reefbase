@@ -508,3 +508,9 @@ body.wp-noscroll { overflow: hidden; }
 /* ---------- Species page: banner to the strain or morph collection */
 .sp-promo { padding-top: 14px; }
 .sp-promo .promo { margin-bottom: 0; }
+
+/* ---------- Species page: the variants panel sits in the left column, under the photo */
+.sp { grid-template-areas: "img info" "var info" "web info" "vid info" "names info" "rest info"; grid-template-rows: auto auto auto auto auto 1fr; }
+.sp-var { grid-area: var; min-width: 0; }
+.sp-var .panel { margin-top: 18px; }
+@media (max-width: 900px) { .sp { grid-template-areas: "img" "info" "var" "web" "vid" "names"; grid-template-rows: auto; } .sp-var .panel { margin-top: 0; } }
