@@ -90,5 +90,25 @@
       "behaviour": "Muito territorial. Ataca outros cirurgiões e peixes de formato parecido, e pode se voltar também contra recém-chegados de outras famílias. Costuma tolerar os peixes que já estavam no aquário antes dele. O espinho da cauda é longo e afiado, e ele o usa contra os companheiros e contra as mãos. Na natureza defende territórios de alimentação na borda do recife. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-sohal-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-sohal/hero-01-ba1837d7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sohal tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Sohal tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

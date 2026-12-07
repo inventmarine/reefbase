@@ -100,5 +100,25 @@
       "behaviour": "Pacífico com peixes de outras famílias, mas persegue outros bristletooths e cirurgiões de formato parecido, e também é perseguido por cirurgiões maiores e mais agressivos. Pode usar o espinho da cauda contra rivais, e o espinho corta peixes e mãos. Passa o dia trabalhando as rochas. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "ctenochaetus-flavicauda-hero-01",
+      "role": "hero",
+      "file": "media/ctenochaetus-flavicauda/hero-01-4b7a0004.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Whitetail bristletooth tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Whitetail bristletooth tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

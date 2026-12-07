@@ -103,5 +103,25 @@
       "behaviour": "Pacífico com peixes de outras famílias e mais tolerante com a própria espécie que a maioria dos cirurgiões. Na natureza forma cardumes e grandes grupos de alimentação. Em aquários com vários cirurgiões, costuma ser mais perseguido do que perseguidor. O espinho da cauda é pequeno para um cirurgião, mas ainda corta. Desova em grandes agregações na natureza e não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-triostegus-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-triostegus/hero-01-5740d54d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Convict tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Convict tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -102,5 +102,25 @@
       "behaviour": "Pacífico com a maioria dos peixes de outras famílias, mas defende seu espaço contra outros cirurgiões, principalmente os da mesma espécie, o gold rim tang e outros cirurgiões escuros de corpo oval. É ativo e passa o dia em movimento. Pode atacar com o espinho da cauda, que corta peixes e mãos. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-achilles-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-achilles/hero-01-f43078ca.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Achilles tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Achilles tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

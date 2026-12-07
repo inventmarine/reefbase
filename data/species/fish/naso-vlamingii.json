@@ -101,5 +101,25 @@
       "behaviour": "Pacífico com a maioria dos peixes de outras famílias e muitas vezes tolera cirurgiões de formato diferente. Não tolera outros da mesma espécie nem outros peixes-unicórnio, a não ser em sistemas muito grandes. Machos adultos desenvolvem filamentos longos na cauda e intensificam as cores quando se exibem. Nada em água aberta o dia todo e à noite descansa entre rochas grandes. Não se reproduz em aquário."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "naso-vlamingii-hero-01",
+      "role": "hero",
+      "file": "media/naso-vlamingii/hero-01-c7b31331.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Vlamingii tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Naso vlamingii nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -92,5 +92,25 @@
       "behaviour": "Na natureza anda com cardumes de convict tangs. No aquário, espere que conviva com peixes de outras famílias e que brigue com cirurgiões de formato parecido, podendo golpeá-los com o espinho afiado de cada lado da cauda. É ativo de dia e pasta sobre as rochas. Não se reproduz em aquários."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-polyzona-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-polyzona/hero-01-8c939da6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Zebra tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Zebra tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -96,5 +96,25 @@
       "behaviour": "Tranquilo com a maioria dos peixes de outras famílias, mas defende seu espaço contra outros cirurgiões, principalmente da mesma espécie e de corpo parecido, e pode usar o espinho afiado da base da cauda. Nada ativamente pelo aquário todo durante o dia e dorme numa fenda à noite. Não se reproduz em aquários."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-maculiceps-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-maculiceps/hero-01-0db0c43a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Freckle face tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Freckle face tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

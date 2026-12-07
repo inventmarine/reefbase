@@ -89,5 +89,25 @@
       "behaviour": "Costuma ser calmo. Como come plâncton, não tem um tapete de algas para defender e costuma conviver com outros cirurgiões que não tenham o mesmo formato. Peixes da mesma espécie ainda podem brigar. Passa o dia nadando no meio da coluna d'água e se recolhe nas rochas quando se assusta ou à noite. Não se reproduz em aquários."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-thompsoni-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-thompsoni/hero-01-f72ae3ae.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Thompson's tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Thompson's tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

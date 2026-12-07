@@ -119,5 +119,25 @@
       "behaviour": "Na natureza anda em cardumes, mas no aquário persegue outros cirurgiões, principalmente Acanthurus de formato parecido. Convive bem com peixes de outras famílias. O espinho da cauda corta peixes e mãos. É ativo o dia todo e passa boa parte do tempo onde a correnteza é mais forte. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-guttatus-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-guttatus/hero-01-12e522aa.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Guttatus tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Guttatus tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

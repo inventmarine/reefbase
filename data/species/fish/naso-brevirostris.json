@@ -99,5 +99,25 @@
       "behaviour": "Pacífico com a maioria dos peixes de outras famílias e não mexe em corais nem invertebrados. Não tolera outros da mesma espécie nem outros peixes-unicórnio num aquário de tamanho doméstico. Nada o tempo todo em água aberta e à noite descansa entre rochas grandes. Não se reproduz em aquário."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "naso-brevirostris-hero-01",
+      "role": "hero",
+      "file": "media/naso-brevirostris/hero-01-cadc7c8e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Spotted unicornfish swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Naso brevirostris nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

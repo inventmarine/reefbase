@@ -111,5 +111,25 @@
       "behaviour": "Convive bem com a maioria dos peixes de outras famílias, mas é territorial com outros cirurgiões, principalmente os da mesma espécie e Acanthurus parecidos, e fica menos tolerante com a idade. Na natureza vive em grupos soltos e é ativo de dia. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-chirurgus-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-chirurgus/hero-01-3a2b7d09.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Doctor tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Barbeiro nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

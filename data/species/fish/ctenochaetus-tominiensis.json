@@ -107,5 +107,25 @@
       "behaviour": "Pacífico com peixes de outras famílias, corais e invertebrados. Persegue outros tomini tangs e outros Ctenochaetus e pode usar o espinho da cauda contra eles; o espinho corta peixes e mãos. Passa o dia beliscando as rochas e dorme numa fenda. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "ctenochaetus-tominiensis-hero-01",
+      "role": "hero",
+      "file": "media/ctenochaetus-tominiensis/hero-01-d8d7ce4b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Tomini tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Tomini tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

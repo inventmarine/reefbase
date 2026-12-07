@@ -95,5 +95,25 @@
       "behaviour": "Deixa em paz a maioria dos peixes de outras famílias, mas persegue outros cirurgiões, principalmente os de corpo parecido, e pode golpear com o espinho afiado da base da cauda. Na natureza vive sozinho ou em casal. Nada de ponta a ponta do aquário o dia todo e precisa de uma toca ou saliência grande o bastante para dormir. Não se reproduz em aquários."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-bariene-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-bariene/hero-01-8504642a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Bariene tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Bariene tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }
