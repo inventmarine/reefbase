@@ -1,0 +1,103 @@
+{
+  "id": "zebrasoma-rostratum",
+  "profile": "curated",
+  "scientific_name": "Zebrasoma rostratum",
+  "authority": "(Günther, 1875)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Longnose Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Longnose Sailfin Tang",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Tang",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 277556,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Zebrasoma"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 21,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Longnose Tang"
+      ],
+      "summary": "Uncommon tang from the remote south-central Pacific with a long, picking snout. It needs a long tank, careful quarantine and plenty of marine algae.",
+      "description": "A tang from the remote islands of the south-central Pacific, where it lives around the Line Islands, the Marquesas and the Tuamotus. That small, far-flung range means it reaches aquarium shops much less often than its widespread relatives. Its species name means beaked, after the long snout it uses to pick algae out of cracks and from between coral branches. In the wild it grazes on coral and rocky reefs in lagoons and on outer slopes. For reef keepers it behaves much like the other Zebrasoma: an active, reef-safe grazer that keeps film and filamentous algae down, with the same need for space and a careful start. It is confused with dark individuals of the scopas tang (Zebrasoma scopas).",
+      "care": "A tang for keepers with some experience and a mature aquarium of at least 600 litres and about 180 cm in length, with open swimming room and plenty of rock to graze. All specimens are wild-caught and have travelled a long way, so give them a slow acclimation and several weeks of quarantine. White spot (Cryptocaryon) and marine velvet are what most often go wrong. Keep one per tank, and make it the only Zebrasoma unless the system is very large. A diet rich in algae and stable water help prevent head and lateral line erosion. Cover the tank, because a frightened tang can jump.",
+      "feeding": "A herbivore that picks at algae through the day. Keep nori or other marine seaweed on a clip and give two or three small meals of a pellet or flake based on spirulina or seaweed. Mysis and other frozen foods a few times a week help new fish gain weight, but plant matter should be most of the diet. Most new arrivals feed within a few days.",
+      "behaviour": "Gets on with most fish from other families, but does not tolerate other tangs of a similar shape, so it is best added last to a community with other surgeonfish. It can swing its tail spine at rivals, and the spine cuts fish and hands. It swims and grazes along the rockwork through the day and sleeps in a crevice. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Black longnose tang"
+      ],
+      "summary": "Cirurgião pouco comum do Pacífico centro-sul, com focinho longo para catar algas. Precisa de aquário longo, quarentena cuidadosa e muita alga marinha.",
+      "description": "É um cirurgião das ilhas remotas do Pacífico centro-sul, onde vive em volta das ilhas Line, das Marquesas e das Tuamotu. Por causa dessa distribuição pequena e distante, chega às lojas muito menos que os parentes de distribuição ampla. O nome da espécie quer dizer bicudo, por causa do focinho longo que ele usa para catar algas em fendas e entre os galhos dos corais. Na natureza pasta em recifes de coral e rochosos, em lagunas e encostas externas. No aquário se comporta como os outros Zebrasoma: um pastador ativo e reef safe, que controla filmes de alga e algas filamentosas, com a mesma necessidade de espaço e de um começo cuidadoso. É confundido com exemplares escuros do scopas tang (Zebrasoma scopas).",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário marinho maduro de pelo menos 600 litros e cerca de 180 cm de comprimento, com espaço livre para nadar e bastante rocha para raspar. Todos os exemplares vêm da natureza e fazem uma viagem longa, então faça aclimatação lenta e quarentena de algumas semanas. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns. Mantenha um por aquário e deixe-o como único Zebrasoma, a não ser em sistemas muito grandes. Uma dieta rica em algas e água estável ajudam a evitar a erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Herbívoro que belisca algas o dia todo. Deixe nori ou outra alga marinha num prendedor e ofereça duas ou três refeições pequenas de ração em grânulos ou flocos à base de spirulina ou algas. Mysis e outros congelados algumas vezes por semana ajudam peixes novos a ganhar peso, mas a maior parte da dieta deve ser vegetal. A maioria dos recém-chegados come em poucos dias.",
+      "behaviour": "Convive bem com a maioria dos peixes de outras famílias, mas não tolera outros cirurgiões de formato parecido, por isso deve entrar por último numa comunidade que já tenha cirurgiões. Pode golpear rivais com o espinho da cauda, que corta peixes e mãos. Nada e pasta ao longo das rochas durante o dia e dorme numa fenda. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

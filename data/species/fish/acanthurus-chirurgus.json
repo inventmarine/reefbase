@@ -1,0 +1,115 @@
+{
+  "id": "acanthurus-chirurgus",
+  "profile": "curated",
+  "scientific_name": "Acanthurus chirurgus",
+  "authority": "(Bloch, 1787)",
+  "rank": "species",
+  "worms_aphia_id": 159580,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Doctorfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Doctorfish Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Barbeiro",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-doutor",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Cirujano rayado",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Doctor Tang"
+      ],
+      "summary": "Large Atlantic algae grazer native to Brazil. It needs a very large, long tank, quarantine against white spot and plenty of algae.",
+      "description": "Its scientific name means \"surgeon\", after the blade on each side of the tail base that gave the whole family its name, and this species' blades can give painful wounds. It is one of the few surgeonfish native to Brazilian waters. It ranges from Massachusetts, Bermuda and the northern Gulf of Mexico through the Caribbean to São Paulo, and across the Atlantic to Senegal and Ascension Island. It lives on shallow reefs and rocky areas, usually in loose groups, and grazes algae so close to the bottom that it swallows sand with it. At the Fernando de Noronha archipelago, juveniles run cleaning stations with the Atlantic blue tang and the sergeant major, picking algae, loose skin and parasites off green turtles. For reef keepers it is a hardy, reef-safe grazer, but one that grows into a big fish. On the reef it is often confused with the ocean surgeon (Acanthurus bahianus) and the Atlantic blue tang (Acanthurus coeruleus).",
+      "care": "A tang for keepers with some experience and a very large, mature tank: at least 1000 litres and about 240 cm in length, with open swimming room and rock to graze. All specimens are wild-caught. Juveniles are sold small, but adults commonly reach 35 cm in the wild and up to 39 cm, so plan for the adult. White spot (Cryptocaryon) is what most often goes wrong, so give every new fish several weeks of quarantine. Keep one per tank and avoid other Acanthurus unless the system is very large. Poor water and a diet short of algae lead to head and lateral line erosion. Handle it with care because of the tail spines. Cover the tank, because it can jump.",
+      "feeding": "An algae grazer. Keep marine algae on offer all day, such as a sheet of nori on a clip, and give two or three meals of a seaweed-based pellet or flake. Thawed mysis and mixed frozen foods a few times a week are fine as extras but should not replace the algae. It usually takes prepared food readily.",
+      "behaviour": "Gets on with most fish from other families, but is territorial towards other surgeonfish, above all its own kind and similar Acanthurus, and less tolerant as it grows. In the wild it lives in loose groups and is active by day. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Barbeiro"
+      ],
+      "summary": "Cirurgião grande do Atlântico, nativo do Brasil. Precisa de aquário muito grande e longo, quarentena contra o íctio e bastante alga.",
+      "description": "O nome científico quer dizer \"cirurgião\", por causa da lâmina de cada lado da base da cauda que deu nome a toda a família, e as lâminas desta espécie podem causar ferimentos doloridos. É um dos poucos cirurgiões nativos do litoral brasileiro. Ocorre de Massachusetts, das Bermudas e do norte do golfo do México, pelo Caribe, até São Paulo, e do outro lado do Atlântico no Senegal e na ilha de Ascensão. Vive em recifes rasos e costões rochosos, geralmente em grupos soltos, e raspa as algas tão rente ao fundo que engole areia junto. No arquipélago de Fernando de Noronha, os jovens mantêm estações de limpeza com o cirurgião-azul e o sargentinho, tirando algas, pele solta e parasitas de tartarugas-verdes. Para o aquarista é um pastador resistente e reef safe, mas que vira um peixe grande. No recife é muitas vezes confundido com o Acanthurus bahianus e com o cirurgião-azul (Acanthurus coeruleus).",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro e muito grande: pelo menos 1000 litros e cerca de 240 cm de comprimento, com espaço livre para nadar e rocha para raspar. Todos os exemplares vêm da natureza. Os jovens são vendidos pequenos, mas na natureza os adultos chegam a 35 cm e até 39 cm, então planeje para o adulto. O íctio (Cryptocaryon) é o problema mais comum, então faça quarentena de algumas semanas com cada peixe novo. Mantenha um por aquário e evite outros Acanthurus, a não ser num sistema muito grande. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Manuseie com cuidado por causa dos espinhos da cauda. Tampe o aquário, porque ele pode pular.",
+      "feeding": "Pastador de algas. Deixe alga marinha disponível o dia todo, como uma folha de nori presa num prendedor, e ofereça duas ou três refeições de ração em grânulos ou flocos à base de algas. Mysis e mix de congelados algumas vezes por semana podem entrar como complemento, sem substituir as algas. Costuma aceitar ração sem dificuldade.",
+      "behaviour": "Convive bem com a maioria dos peixes de outras famílias, mas é territorial com outros cirurgiões, principalmente os da mesma espécie e Acanthurus parecidos, e fica menos tolerante com a idade. Na natureza vive em grupos soltos e é ativo de dia. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "naso-lituratus",
+  "profile": "curated",
+  "scientific_name": "Naso lituratus",
+  "authority": "(Forster, 1801)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "worms_aphia_id": 219665,
+  "other_names": [
+    {
+      "name": "Orangespine Unicornfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lipstick Tang",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Naso"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Naso Tang"
+      ],
+      "summary": "Big, active Pacific unicornfish that eats leafy seaweed. It needs a very long tank, careful quarantine and a diet built on marine algae.",
+      "description": "A unicornfish that browses seaweed rather than film algae. On Pacific reefs it feeds mostly on leafy brown seaweeds such as Sargassum and Dictyota, and in the aquarium it treats nori and other marine algae the same way. Fish from the Indian Ocean were long counted as this species until they were recognised as a separate one, the blonde naso tang (Naso elegans), and the two meet around Indonesia. Reef keepers value it as a calm, steady swimmer that leaves corals and invertebrates alone. It ranges from southern Japan south to New Caledonia and east to Hawaii and the Marquesas, over lagoons, reef flats and outer slopes. Like every surgeonfish it carries a sharp, fixed blade on each side of the tail base. It is most often confused with Naso elegans.",
+      "care": "A fish for experienced keepers with a mature reef or fish-only system of at least 1000 litres and about 240 cm in length, with long open swimming lanes; it grows far too big for the 180 cm tanks often suggested for juveniles. All specimens are wild-caught. White spot (Cryptocaryon) and marine velvet are what most often go wrong, so quarantine every new fish for several weeks and acclimate it slowly. A thin new arrival is hard to bring back, so choose a well-fed, alert fish. Keep one per tank, and only add other large tangs to a very big system with all of them going in on the same day. Strong flow, high oxygen and stable water keep it healthy; a diet short of algae and poor water lead to head and lateral line erosion. It will eat ornamental macroalgae and Caulerpa from a display, so keep those in a refugium. Cover the tank, because a startled tang can jump.",
+      "feeding": "A herbivore with a big appetite. Keep nori or other marine seaweed on a clip for most of the day, and give two or three meals of a spirulina- or algae-based pellet or flake. Thawed mysis and mixed frozen seafood a few times a week help it keep weight. Most new fish start eating within a few days, often taking seaweed before anything else.",
+      "behaviour": "Peaceful with most fish from other families and ignores corals and invertebrates. It is intolerant of its own kind and of other Naso, especially the blonde naso, and may chase tangs of a similar shape added after it. It cruises the open water all day and rests in a large cave or overhang at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Naso tang"
+      ],
+      "summary": "Peixe-unicórnio grande e ativo do Pacífico, que come algas foliáceas. Precisa de aquário bem comprido, quarentena e dieta à base de alga marinha.",
+      "description": "Um peixe-unicórnio que pasta algas grandes e não só película de alga. Nos recifes do Pacífico come principalmente algas pardas foliáceas, como Sargassum e Dictyota, e no aquário faz o mesmo com nori e outras algas marinhas. Os peixes do oceano Índico foram considerados da mesma espécie por muito tempo, até serem reconhecidos como uma espécie à parte, o naso blonde (Naso elegans), e as duas se encontram na região da Indonésia. Os aquaristas gostam dele por ser um nadador calmo e constante, que não mexe em corais nem invertebrados. Vive do sul do Japão até a Nova Caledônia e a leste até o Havaí e as ilhas Marquesas, em lagunas, platôs e encostas externas de recife. Como todo peixe-cirurgião, tem de cada lado da base da cauda uma lâmina fixa e afiada. É confundido principalmente com o Naso elegans.",
+      "care": "Peixe para aquaristas com experiência e um sistema maduro, reef ou só de peixes, de pelo menos 1000 litros e cerca de 240 cm de comprimento, com corredores livres para nadar; ele fica grande demais para os aquários de 180 cm que muitas vezes são sugeridos para os jovens. Todos os exemplares vêm da natureza. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns, então faça quarentena de algumas semanas com cada peixe novo e aclimate devagar. Um peixe que chega magro é difícil de recuperar, então escolha um exemplar bem alimentado e ativo. Mantenha um por aquário e só coloque outros cirurgiões grandes num sistema muito grande, com todos entrando no mesmo dia. Fluxo forte, boa oxigenação e água estável mantêm o peixe saudável; pouca alga na dieta e água ruim levam à erosão da cabeça e da linha lateral (HLLE). Ele come macroalgas ornamentais e Caulerpa do aquário principal, então deixe essas algas no refúgio. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Herbívoro de bom apetite. Deixe nori ou outra alga marinha num prendedor durante boa parte do dia e ofereça duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas. Mysis e mix de frutos do mar congelados algumas vezes por semana ajudam a manter o peso. A maioria dos peixes novos começa a comer em poucos dias, muitas vezes aceitando a alga antes de qualquer outro alimento.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias e não mexe em corais nem invertebrados. Não tolera outros da mesma espécie nem outros Naso, principalmente o naso blonde, e pode perseguir cirurgiões de corpo parecido colocados depois dele. Passa o dia nadando em água aberta e à noite descansa numa toca ou saliência grande. Não se reproduz em aquário."
+    }
+  },
+  "variants": [
+    {
+      "id": "naso-lituratus--male",
+      "kind": "sex",
+      "origin_type": "wild",
+      "colors": [
+        "grey",
+        "orange",
+        "yellow",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Naso Tang Male"
+          ],
+          "summary": "Adult male with a long trailing filament on each tip of the lyre-shaped tail. Females and young fish lack the filaments."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Naso tang macho"
+          ],
+          "summary": "Macho adulto com um filamento longo em cada ponta da cauda em forma de lira. Fêmeas e jovens não têm esses filamentos."
+        }
+      }
+    },
+    {
+      "id": "naso-lituratus--female",
+      "kind": "sex",
+      "origin_type": "wild",
+      "colors": [
+        "grey",
+        "orange",
+        "yellow",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Naso Tang Female"
+          ],
+          "summary": "Same colours as the male, but the tail ends in short, pointed tips without long trailing filaments."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Naso tang fêmea"
+          ],
+          "summary": "Mesmas cores do macho, mas a cauda termina em pontas curtas, sem os filamentos longos."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-07"
+}

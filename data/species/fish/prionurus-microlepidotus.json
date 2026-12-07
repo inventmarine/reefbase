@@ -1,0 +1,113 @@
+{
+  "id": "prionurus-microlepidotus",
+  "profile": "curated",
+  "scientific_name": "Prionurus microlepidotus",
+  "authority": "Lacepède, 1804",
+  "rank": "species",
+  "worms_aphia_id": 282348,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Australian Sawtail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sixplate Sawtail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sawtail Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Australian Sawtail Tang",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Prionurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 3000,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ],
+    "water": {
+      "temp_c": {
+        "min": 20,
+        "max": 25
+      }
+    }
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 70,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Australian Sawtail Tang"
+      ],
+      "summary": "Large schooling sawtail from the subtropical coast of eastern Australia. It reaches 70 cm and belongs only in very large, cooler systems.",
+      "description": "A surgeonfish of subtropical rather than tropical water. It lives only off eastern Australia, from New South Wales north to about Townsville and out to Lord Howe Island, where schools graze algae along rocky shores and reefs. Juveniles grow up in sheltered bays and estuaries. Instead of the single folding scalpel of Acanthurus tangs, sawtails carry a row of fixed bony plates on each side of the tail base, six in this species, which gives it the name sixplate sawtail. Adults are usually plain grey, but they can turn almost white while being cleaned at cleaning stations. It reaches 70 cm in the wild, and the small juveniles that appear in the trade give little hint of that. It is confused with other sawtails, such as Prionurus maculatus and Prionurus scalprum.",
+      "care": "A fish for public aquariums and keepers with a very large system: at least 3000 litres and 300 cm in length for one adult, and more for the small school it naturally lives in. All specimens are wild-caught, and those in the trade are juveniles. Buying a juvenile for a normal home tank is what most often goes wrong, since it grows into a powerful 70 cm schooling fish. It comes from cooler water than most reef fish, and a temperature of about 20 to 25 °C suits it better than a warm tropical reef. Quarantine new fish for several weeks against white spot and velvet. Strong flow, high oxygen and open swimming space matter more than rockwork. Cover the tank, because a frightened tang can jump.",
+      "feeding": "A grazer of algae on rock. Keep marine algae on offer through the day, such as sheets of nori on clips, and give two or three meals of a seaweed-based pellet or flake. Thawed mysis and mixed frozen foods a few times a week help it hold weight. A large fish needs a lot of food, which also means a heavy load on filtration.",
+      "behaviour": "Lives in schools in the wild. In captivity it usually ignores fish from other families but can chase other sawtails and tangs, and a lone fish in a cramped tank may turn on tankmates of a similar shape. The bony plates on the tail base can cut fish and hands. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Australian sawtail tang"
+      ],
+      "summary": "Cirurgião grande e de cardume da costa subtropical do leste da Austrália. Chega a 70 cm e só cabe em sistemas enormes e com água mais fria.",
+      "description": "Um peixe-cirurgião de água subtropical, e não tropical. Vive só no leste da Austrália, de Nova Gales do Sul ao norte até perto de Townsville e na ilha Lord Howe, onde forma cardumes que raspam algas em costões rochosos e recifes. Os jovens crescem em baías e estuários abrigados. Em vez do bisturi retrátil dos cirurgiões Acanthurus, os sawtails têm de cada lado da base da cauda uma fileira de placas ósseas fixas, seis nesta espécie, o que lhe dá o nome em inglês de sixplate sawtail. Os adultos costumam ser cinza uniforme, mas podem ficar quase brancos enquanto são limpos em estações de limpeza. Chega a 70 cm na natureza, e os jovens pequenos que aparecem no comércio não dão ideia disso. É confundido com outros sawtails, como Prionurus maculatus e Prionurus scalprum.",
+      "care": "Peixe para aquários públicos e para quem tem um sistema muito grande: pelo menos 3000 litros e 300 cm de comprimento para um adulto, e mais para o pequeno cardume em que vive na natureza. Todos os exemplares vêm da natureza, e os do comércio são jovens. O erro mais comum é comprar um jovem para um aquário doméstico comum, já que ele vira um peixe de cardume forte, com 70 cm. Vem de águas mais frias que a maioria dos peixes de recife, e uma temperatura de cerca de 20 a 25 °C combina mais com ele que a de um reef tropical quente. Faça quarentena de algumas semanas contra íctio e oodínio. Fluxo forte, muito oxigênio e espaço livre para nadar importam mais que rochas. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Raspador de algas nas rochas. Deixe alga marinha disponível ao longo do dia, como folhas de nori em prendedores, e ofereça duas ou três refeições de ração em grânulos ou flocos à base de algas. Mysis e mix de congelados algumas vezes por semana ajudam a manter o peso. Um peixe grande come muito, o que também pesa na filtragem.",
+      "behaviour": "Vive em cardumes na natureza. No aquário costuma ignorar peixes de outras famílias, mas pode perseguir outros sawtails e cirurgiões, e um exemplar sozinho num aquário apertado pode implicar com peixes de formato parecido. As placas ósseas da base da cauda cortam peixes e mãos. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

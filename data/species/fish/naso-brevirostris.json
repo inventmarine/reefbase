@@ -1,0 +1,103 @@
+{
+  "id": "naso-brevirostris",
+  "profile": "curated",
+  "scientific_name": "Naso brevirostris",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "worms_aphia_id": 219671,
+  "other_names": [
+    {
+      "name": "Blue Unicorn Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Shortnose Unicornfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Naso"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotted Unicornfish"
+      ],
+      "summary": "Very large unicornfish that turns from algae grazer into a plankton feeder as it grows. Only for public-aquarium-scale systems.",
+      "description": "A fish that changes its way of life as it grows. Juveniles graze algae on the reef like most surgeonfish, but adults move up into the water column, often in groups along reef slopes, and feed mainly on zooplankton. The horn that gives unicornfish their name only develops as the fish matures. It ranges from the Red Sea and East Africa across the Indian Ocean and Pacific to Hawaii and the Tuamotus. For reef keepers it is a striking open-water fish, but one whose adult size puts it beyond almost every home aquarium, and small juveniles are what usually reach the trade. It is often confused with Naso unicornis and Naso annulatus.",
+      "care": "Only for public aquariums or private systems of at least 1500 litres and 300 cm in length, with long, open swimming room; wild adults reach 60 cm and aquarium fish can pass 45 cm. All specimens are wild-caught, nearly always as juveniles that look manageable in a shop tank. Buying one without a plan for the adult is what most often goes wrong. Quarantine every new fish for several weeks against white spot (Cryptocaryon) and marine velvet, and acclimate it slowly. Keep one per tank. Strong flow, high oxygen and powerful filtration are needed for a fish this large, and a diet short of algae leads to head and lateral line erosion. Cover the tank, because a startled tang can jump.",
+      "feeding": "Juveniles need plenty of algae: keep nori or other marine seaweed on a clip. Larger fish also need meaty foods, so give three or four meals a day of a marine pellet or flake and thawed mysis or mixed frozen seafood, alongside the seaweed.",
+      "behaviour": "Peaceful with most fish from other families and leaves corals and invertebrates alone. It does not tolerate its own kind or other unicornfish in a home-sized tank. A constant open-water swimmer that rests among large rocks at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Naso brevirostris"
+      ],
+      "summary": "Peixe-unicórnio muito grande que deixa de pastar algas e passa a comer plâncton ao crescer. Só para sistemas do porte de aquário público.",
+      "description": "Um peixe que muda de modo de vida ao crescer. Os jovens raspam algas no recife como a maioria dos cirurgiões, mas os adultos sobem para a coluna d'água, muitas vezes em grupos ao longo das encostas do recife, e se alimentam principalmente de zooplâncton. O chifre que dá nome aos peixes-unicórnio só se desenvolve quando o peixe amadurece. Vive do mar Vermelho e da costa leste da África, pelo Índico e pelo Pacífico, até o Havaí e o arquipélago de Tuamotu. Para o aquarista é um peixe marcante de água aberta, mas o tamanho adulto o deixa fora do alcance de quase todo aquário doméstico, e o que chega ao comércio costuma ser filhote. É confundido com frequência com o Naso unicornis e o Naso annulatus.",
+      "care": "Só para aquários públicos ou sistemas particulares de pelo menos 1500 litros e 300 cm de comprimento, com muito espaço livre para nadar; adultos selvagens chegam a 60 cm e peixes de aquário podem passar de 45 cm. Todos os exemplares vêm da natureza, quase sempre como filhotes que parecem fáceis de manter na loja. Comprar um sem planejar o tamanho adulto é o erro mais comum. Faça quarentena de algumas semanas com cada peixe novo contra íctio (Cryptocaryon) e oodínio e aclimate devagar. Mantenha um por aquário. Um peixe desse tamanho precisa de fluxo forte, boa oxigenação e filtragem potente, e pouca alga na dieta leva à erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Os jovens precisam de bastante alga: deixe nori ou outra alga marinha num prendedor. Peixes maiores também precisam de alimento de origem animal, então ofereça três ou quatro refeições por dia de ração marinha em grânulos ou flocos e mysis ou mix de frutos do mar congelados, além da alga.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias e não mexe em corais nem invertebrados. Não tolera outros da mesma espécie nem outros peixes-unicórnio num aquário de tamanho doméstico. Nada o tempo todo em água aberta e à noite descansa entre rochas grandes. Não se reproduz em aquário."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "ctenochaetus-flavicauda",
+  "profile": "curated",
+  "scientific_name": "Ctenochaetus flavicauda",
+  "authority": "Fowler, 1938",
+  "rank": "species",
+  "worms_aphia_id": 277560,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Whitetail Bristletooth",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Whitetail Bristletooth Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Redspotted Tang",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ctenochaetus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 380,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Whitetail Bristletooth Tang"
+      ],
+      "summary": "Small Central Pacific bristletooth that combs film and detritus off the rock. It needs a mature tank, quarantine and daily algae.",
+      "description": "Its scientific name means \"yellow tail\", because Henry Weed Fowler described a brilliant yellow tail fin when he named the species in 1938 from Takaroa in the Tuamotus, yet later authors describe the same fin as white in life. It belongs to the bristletooth genus Ctenochaetus, whose members have flexible, comb-like teeth for brushing fine algae, diatoms and detritus off rock and sand instead of biting off larger algae. For a reef tank that makes it a useful cleaner of the film that settles on rockwork, and at about 16 cm it stays smaller than most Acanthurus tangs. It lives only in the central Pacific, from the Phoenix Islands to the Pitcairn Islands and south to the Austral Islands and Rapa, on coral reefs down to about 30 m. Older works treated it as part of Ctenochaetus strigosus, which is now known to live only around Hawaii. It is confused with the kole tang (Ctenochaetus strigosus) and other bristletooths such as Ctenochaetus striatus.",
+      "care": "A tang for keepers with some experience and a mature reef or fish-only tank of at least 380 litres and about 150 cm in length, with plenty of rock carrying a natural film of algae. All specimens are wild-caught. A bristletooth put into a new, very clean tank is what most often goes wrong: with nothing to graze it slowly loses weight, so add it only once the rock has matured. Quarantine every new fish for several weeks against white spot and velvet. Keep one per tank, and add it before or together with other tangs rather than after. Cover the tank, because a frightened tang can jump.",
+      "feeding": "Spends most of the day combing the rock and sand for film algae, diatoms and detritus, which is the core of its diet. In the aquarium, add two or three small meals of a seaweed-based pellet or flake and keep a sheet of nori on a clip; thawed mysis or mixed frozen food a few times a week helps it hold weight. Most fish learn to take prepared food, but some are slow to start, so watch that a new arrival is eating.",
+      "behaviour": "Peaceful with fish from other families, but chases other bristletooths and tangs of a similar shape, and is itself chased by larger, more aggressive tangs. It may flick its tail spine at rivals, and the spine can cut fish and hands. It works the rock steadily through the day. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Whitetail bristletooth tang"
+      ],
+      "summary": "Bristletooth pequeno do Pacífico Central que penteia o biofilme e o detrito das rochas. Precisa de aquário maduro, quarentena e alga todo dia.",
+      "description": "O nome científico quer dizer \"cauda amarela\", porque Henry Weed Fowler descreveu uma nadadeira caudal amarelo-brilhante ao nomear a espécie em 1938, a partir de exemplares de Takaroa, nas Tuamotu, mas autores posteriores descrevem essa mesma nadadeira como branca no peixe vivo. Pertence ao gênero Ctenochaetus, os bristletooths, que têm dentes flexíveis em forma de pente para escovar algas finas, diatomáceas e detritos das rochas e da areia, em vez de arrancar algas maiores. No reef isso o torna um bom limpador do filme que se forma sobre as rochas, e com cerca de 16 cm fica menor que a maioria dos cirurgiões Acanthurus. Vive só no Pacífico Central, das ilhas Phoenix às ilhas Pitcairn e ao sul até as ilhas Austrais e Rapa, em recifes de coral até uns 30 m. Trabalhos antigos o tratavam como parte de Ctenochaetus strigosus, que hoje se sabe viver só no Havaí. É confundido com o kole tang (Ctenochaetus strigosus) e com outros bristletooths, como Ctenochaetus striatus.",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro, reef ou só de peixes, de pelo menos 380 litros e cerca de 150 cm de comprimento, com bastante rocha coberta por um filme natural de algas. Todos os exemplares vêm da natureza. O erro mais comum é colocar um bristletooth num aquário novo e muito limpo: sem nada para raspar, ele emagrece aos poucos, então só o coloque quando as rochas estiverem maduras. Faça quarentena de algumas semanas com cada peixe novo contra íctio e oodínio. Mantenha um por aquário e coloque-o antes ou junto com outros cirurgiões, não depois. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Passa a maior parte do dia penteando rochas e areia atrás de filme de algas, diatomáceas e detritos, que são a base da sua dieta. No aquário, ofereça duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas e deixe uma folha de nori num prendedor; mysis ou mix de congelados algumas vezes por semana ajudam a manter o peso. A maioria aprende a comer ração, mas alguns demoram, então confira se o peixe novo está comendo.",
+      "behaviour": "Pacífico com peixes de outras famílias, mas persegue outros bristletooths e cirurgiões de formato parecido, e também é perseguido por cirurgiões maiores e mais agressivos. Pode usar o espinho da cauda contra rivais, e o espinho corta peixes e mãos. Passa o dia trabalhando as rochas. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

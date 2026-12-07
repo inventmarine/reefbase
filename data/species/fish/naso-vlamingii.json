@@ -1,0 +1,105 @@
+{
+  "id": "naso-vlamingii",
+  "profile": "curated",
+  "scientific_name": "Naso vlamingii",
+  "authority": "(Valenciennes, 1835)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "worms_aphia_id": 219672,
+  "other_names": [
+    {
+      "name": "Vlamingii Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Vlaming's Unicornfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bignose Unicornfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Naso"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Vlamingii Tang"
+      ],
+      "summary": "Very large unicornfish that feeds on plankton and can brighten its blue markings in seconds. Only for very large systems.",
+      "description": "Named after Willem de Vlamingh, the Dutch navigator who explored the west coast of Australia in the 1690s. It is known for changing colour within seconds: its blue markings brighten when it displays to other fish or visits a cleaning station, and fade again when it settles. Adults gather in midwater off steep reef slopes and feed mainly on zooplankton, while younger fish stay closer to the reef. It ranges from East Africa across the Indian Ocean and western Pacific to the Line Islands and French Polynesia. In the aquarium it is a calm, open-water fish that leaves corals and invertebrates alone, but it grows into a very large fish. Juveniles are sometimes confused with Naso brevirostris.",
+      "care": "Only for experienced keepers with a mature system of at least 1500 litres and 300 cm in length, with long, open swimming room; wild adults reach about 60 cm and aquarium fish can pass 45 cm. All specimens are wild-caught, usually as juveniles. Buying one without a plan for the adult is what most often goes wrong. Quarantine every new fish for several weeks against white spot (Cryptocaryon) and marine velvet, and acclimate it slowly. Keep one per tank. A fish this size needs strong flow, high oxygen and powerful filtration, and a diet short of algae leads to head and lateral line erosion. Cover the tank, because a startled tang can jump.",
+      "feeding": "Eats plankton in the wild, but does best in the aquarium on a mix of plant and meaty foods. Give three or four meals a day of a marine pellet or flake and thawed mysis or mixed frozen seafood, and keep nori or other marine seaweed on a clip between meals.",
+      "behaviour": "Peaceful with most fish from other families and often tolerant of tangs of a different shape. It does not tolerate its own kind or other unicornfish in anything but a very large system. Mature males develop long tail streamers and flash their colours when displaying. It swims the open water all day and rests among large rocks at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Naso vlamingii"
+      ],
+      "summary": "Peixe-unicórnio muito grande que come plâncton e consegue intensificar o azul das suas marcas em segundos. Só para sistemas muito grandes.",
+      "description": "O nome homenageia Willem de Vlamingh, o navegador holandês que explorou a costa oeste da Austrália na década de 1690. É conhecido por mudar de cor em segundos: as marcas azuis ficam mais intensas quando ele se exibe para outros peixes ou visita uma estação de limpeza, e voltam a apagar quando ele se acalma. Os adultos se reúnem na meia-água junto a encostas íngremes do recife e comem principalmente zooplâncton, enquanto os mais jovens ficam mais perto do recife. Vive da costa leste da África, pelo Índico e pelo Pacífico ocidental, até as ilhas Line e a Polinésia Francesa. No aquário é um peixe calmo de água aberta, que não mexe em corais nem invertebrados, mas fica muito grande. Os jovens às vezes são confundidos com o Naso brevirostris.",
+      "care": "Só para aquaristas experientes com um sistema maduro de pelo menos 1500 litros e 300 cm de comprimento, com muito espaço livre para nadar; adultos selvagens chegam a cerca de 60 cm e peixes de aquário podem passar de 45 cm. Todos os exemplares vêm da natureza, em geral como filhotes. Comprar um sem planejar o tamanho adulto é o erro mais comum. Faça quarentena de algumas semanas com cada peixe novo contra íctio (Cryptocaryon) e oodínio e aclimate devagar. Mantenha um por aquário. Um peixe desse tamanho precisa de fluxo forte, boa oxigenação e filtragem potente, e pouca alga na dieta leva à erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Na natureza come plâncton, mas no aquário vai melhor com uma mistura de alimento vegetal e de origem animal. Ofereça três ou quatro refeições por dia de ração marinha em grânulos ou flocos e mysis ou mix de frutos do mar congelados, e deixe nori ou outra alga marinha num prendedor entre as refeições.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias e muitas vezes tolera cirurgiões de formato diferente. Não tolera outros da mesma espécie nem outros peixes-unicórnio, a não ser em sistemas muito grandes. Machos adultos desenvolvem filamentos longos na cauda e intensificam as cores quando se exibem. Nada em água aberta o dia todo e à noite descansa entre rochas grandes. Não se reproduz em aquário."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

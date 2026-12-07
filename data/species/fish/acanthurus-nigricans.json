@@ -1,0 +1,106 @@
+{
+  "id": "acanthurus-nigricans",
+  "profile": "curated",
+  "scientific_name": "Acanthurus nigricans",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Whitecheek Tang",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Goldrim Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Whitecheek Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 21,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Gold Rim Tang"
+      ],
+      "summary": "Pacific surgeonfish found from the eastern Indian Ocean to the Galápagos. Kept like its relatives: a long tank, quarantine, algae and no look-alike tangs.",
+      "description": "Its range is huge for a reef fish. The gold rim tang ranges from Christmas Island and the Cocos (Keeling) Islands in the eastern Indian Ocean right across the tropical Pacific to Hawaii and the offshore islands of the eastern Pacific, such as Clipperton and the Galápagos. At the western edge of that range it meets the powder blue tang, and the two species interbreed there, producing hybrids that sometimes reach the trade. On outer reef slopes in clear water, adults often hold a patch of algae that they defend against other grazing fish. For reef keepers it tends to settle in more readily than its relative the powder blue tang, a steady algae grazer that leaves corals and invertebrates alone. It is also known as the gold rim tang. It is confused with the powder brown tang (Acanthurus japonicus), which it is sometimes sold as, with the powder blue tang (Acanthurus leucosternon) and with their hybrid.",
+      "care": "For keepers with some tang experience and a mature tank of at least 600 litres and about 180 cm in length, with strong flow, open water and rock to graze. All specimens are wild-caught. White spot (Cryptocaryon) is what most often goes wrong, together with fish that are slow to start eating, so quarantine each new arrival for at least four weeks and watch its appetite and breathing during the first two. Keep one per tank and avoid powder brown and powder blue tangs as tankmates. Poor water and a diet low in algae lead to head and lateral line erosion. A lid or mesh cover is recommended, because tangs can jump.",
+      "feeding": "A grazer that needs algae every day. Offer nori or another marine seaweed on a clip and two or three small meals of a herbivore pellet or flake, with thawed mysis or a mixed frozen food a few times a week. It usually takes prepared food sooner than the powder blue tang, but a fish that stays thin despite eating should be checked for internal parasites.",
+      "behaviour": "Peaceful with most fish from other families and intolerant of other tangs, above all Acanthurus with a similar body shape. It defends its space with the sharp spine on each side of its tail base. In a very large tank several tangs can live together if they all go in on the same day. It swims constantly through the open water and rests in the rockwork at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Gold rim tang"
+      ],
+      "summary": "Cirurgião do Pacífico que vai do leste do oceano Índico até Galápagos. Mantido como os parentes: aquário longo, quarentena, algas e nenhum cirurgião parecido.",
+      "description": "Sua área é enorme para um peixe de recife. O gold rim tang vai da Ilha Christmas e das Ilhas Cocos (Keeling), no leste do oceano Índico, atravessando todo o Pacífico tropical até o Havaí e as ilhas oceânicas do Pacífico leste, como Clipperton e Galápagos. Na borda oeste dessa área ele encontra o powder blue tang, e as duas espécies cruzam entre si ali, gerando híbridos que às vezes chegam ao comércio. Em encostas externas de recife com água clara, os adultos costumam manter um pedaço de alga que defendem contra outros peixes raspadores. Para os aquaristas, costuma se adaptar com mais facilidade que o parente powder blue tang, um raspador de algas constante que não mexe em corais nem em invertebrados. Também é conhecido como gold rim tang. É confundido com o powder brown tang (Acanthurus japonicus), às vezes vendido com o nome dele, com o powder blue tang (Acanthurus leucosternon) e com o híbrido dos dois.",
+      "care": "Para aquaristas com alguma experiência em cirurgiões e um aquário maduro de pelo menos 600 litros e cerca de 180 cm de comprimento, com fluxo forte, água aberta e rocha para raspar. Todos os exemplares são selvagens. O íctio (Cryptocaryon) é o problema mais comum, junto com peixes que demoram a começar a comer, então faça quarentena de pelo menos quatro semanas e observe o apetite e a respiração nas duas primeiras. Mantenha um por aquário e evite o powder brown e o powder blue como companheiros. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Vale ter tampa ou tela, porque cirurgiões podem pular.",
+      "feeding": "Raspador que precisa de alga todos os dias. Ofereça nori ou outra alga marinha num prendedor e duas ou três refeições pequenas de ração em grânulos ou flocos para herbívoros, com mysis ou mix de congelados descongelados algumas vezes por semana. Costuma aceitar ração mais cedo que o powder blue, mas um peixe que come e continua magro deve ser avaliado para parasitas internos.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias e intolerante com outros cirurgiões, principalmente Acanthurus de corpo parecido. Defende seu espaço com o espinho afiado de cada lado da base da cauda. Num aquário muito grande, vários cirurgiões podem conviver se entrarem todos no mesmo dia. Nada sem parar na água aberta e descansa entre as rochas à noite. Não se reproduz em aquários."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

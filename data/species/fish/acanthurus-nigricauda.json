@@ -1,0 +1,97 @@
+{
+  "id": "acanthurus-nigricauda",
+  "profile": "curated",
+  "scientific_name": "Acanthurus nigricauda",
+  "authority": "Duncker & Mohr, 1929",
+  "rank": "species",
+  "worms_aphia_id": 219626,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Epaulette Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Epaulette Tang"
+      ],
+      "summary": "Large Indo-Pacific surgeonfish of sandy lagoons, calmer than most big Acanthurus. It needs a very large tank, quarantine and plenty of algae.",
+      "description": "Unlike most surgeonfish, which stay close to coral reefs, this one prefers the sandy floors of bays and lagoons, where it lives around isolated coral heads. It was first described as a subspecies of the Red Sea black surgeonfish (Acanthurus gahhm) and was later given species rank; it does not occur in the Red Sea itself. It ranges from East Africa and the Mascarene Islands to the Tuamotu Islands, north to the Ryukyu Islands and south to the southern Great Barrier Reef, in clear lagoons and on seaward reefs, alone or in small groups. Reef keepers value it as a reef-safe grazer that is calmer than most large Acanthurus. It is often confused with the ringtail surgeonfish (Acanthurus blochii) and the black surgeonfish (Acanthurus gahhm), and its name is easily mixed up with that of Acanthurus nigricans.",
+      "care": "A tang for keepers with some experience and a very large, mature tank: at least 1000 litres and about 240 cm in length, with open swimming room, rock to graze and some open sand. All specimens are wild-caught. It commonly reaches 35 cm in aquariums and over 40 cm in the wild, so plan for the adult. White spot (Cryptocaryon) is what most often goes wrong, so give every new fish several weeks of quarantine. Keep one per tank; other tangs are only possible in a large system with fish added together. Poor water and a diet short of algae lead to head and lateral line erosion. Cover the tank, because it can jump.",
+      "feeding": "An algae grazer that also takes meaty food. Keep marine algae on offer all day, such as a sheet of nori on a clip, and give two or three meals of a seaweed-based pellet or flake. Thawed mysis and mixed frozen foods a few times a week are fine as extras but should not replace the algae. It usually takes prepared food readily once settled.",
+      "behaviour": "Gets on with most fish from other families and is among the calmer large surgeonfish, but it is territorial towards its own kind and similar Acanthurus. In the wild it lives alone or in small groups and is thought to spawn in pairs. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Epaulette tang"
+      ],
+      "summary": "Cirurgião grande de lagunas arenosas do Indo-Pacífico, mais calmo que a maioria dos Acanthurus grandes. Precisa de aquário muito grande e bastante alga.",
+      "description": "Ao contrário da maioria dos cirurgiões, que ficam junto aos recifes de coral, este prefere os fundos de areia de baías e lagunas, onde vive em volta de cabeças de coral isoladas. Foi descrito primeiro como subespécie do Acanthurus gahhm, do mar Vermelho, e depois elevado a espécie; não ocorre no próprio mar Vermelho. Vai da África Oriental e das ilhas Mascarenhas até as ilhas Tuamotu, ao norte até as ilhas Ryukyu e ao sul até o sul da Grande Barreira de Corais, em lagunas de água clara e recifes externos, sozinho ou em pequenos grupos. Os aquaristas o valorizam como pastador reef safe mais calmo que a maioria dos Acanthurus grandes. É muitas vezes confundido com o Acanthurus blochii e o Acanthurus gahhm, e o nome se confunde fácil com o do Acanthurus nigricans.",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro e muito grande: pelo menos 1000 litros e cerca de 240 cm de comprimento, com espaço livre para nadar, rocha para raspar e alguma área de areia aberta. Todos os exemplares vêm da natureza. Chega com frequência a 35 cm no aquário e passa de 40 cm na natureza, então planeje para o adulto. O íctio (Cryptocaryon) é o problema mais comum, então faça quarentena de algumas semanas com cada peixe novo. Mantenha um por aquário; outros cirurgiões só num sistema grande, com os peixes colocados juntos. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque ele pode pular.",
+      "feeding": "Pastador de algas que também aceita alimento carnoso. Deixe alga marinha disponível o dia todo, como uma folha de nori presa num prendedor, e ofereça duas ou três refeições de ração em grânulos ou flocos à base de algas. Mysis e mix de congelados algumas vezes por semana podem entrar como complemento, sem substituir as algas. Depois de adaptado, costuma aceitar ração sem dificuldade.",
+      "behaviour": "Convive bem com a maioria dos peixes de outras famílias e está entre os cirurgiões grandes mais calmos, mas é territorial com a própria espécie e Acanthurus parecidos. Na natureza vive sozinho ou em pequenos grupos, e acredita-se que desove em pares. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

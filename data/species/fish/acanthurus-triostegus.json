@@ -1,0 +1,107 @@
+{
+  "id": "acanthurus-triostegus",
+  "profile": "curated",
+  "scientific_name": "Acanthurus triostegus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 219630,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Convict Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Manini",
+      "kind": "common"
+    },
+    {
+      "name": "Cirujano reo",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Convict Tang"
+      ],
+      "summary": "Schooling Indo-Pacific algae grazer that tolerates its own kind better than most tangs. It needs a long tank, quarantine and plenty of algae.",
+      "description": "A surgeonfish that wins its food by numbers rather than by holding a territory. On reefs where damselfish and other tangs guard their own patches of algae, convict tangs arrive in large schools that overwhelm the owners and graze before they can be driven off, a tactic described in field studies since the 1970s. Its range is very wide: from East Africa across the Indian and Pacific Oceans to Hawaii, and on to the Gulf of California, Panama and the Galápagos, though it is missing from the seas around the Arabian Peninsula. Adults live on lagoon and outer reefs with a hard bottom, young fish are common in tide pools, and schools often feed near freshwater run-offs, where the algae they like grows on the rocks. At its spawning aggregations, eagle rays gather to eat the clouds of eggs and sperm. In Hawaii it is called manini. Reef keepers value it as a reef-safe grazer that, unlike most tangs, can share a large tank with others of its kind. It is sometimes confused with the black-barred surgeonfish (Acanthurus polyzona).",
+      "care": "A tang for keepers with some experience and a mature tank of at least 600 litres and about 180 cm in length, with open swimming room and rock to graze. All specimens are wild-caught. White spot (Cryptocaryon) is what most often goes wrong, so give every new fish several weeks of quarantine before it joins the display. It can live alone, or in a small group added on the same day in a tank well above the minimum. Larger, pushier tangs tend to pick on it, so add it before them or choose calmer tankmates. Poor water and a diet short of algae lead to head and lateral line erosion. Wild fish can reach 27 cm. Cover the tank, because it can jump.",
+      "feeding": "In the wild it grazes filamentous algae. Keep marine algae on offer all day, such as a sheet of nori on a clip, and give two or three small meals of a seaweed-based pellet or flake. Thawed mysis and mixed frozen foods a few times a week are fine as extras but should not replace the algae. In a group, spread the food so that every fish gets a share.",
+      "behaviour": "Peaceful with fish from other families and more tolerant of its own kind than most surgeonfish. In the wild it often forms schools and large feeding groups. In mixed tang tanks it is more often chased than the chaser. Its tail spine is small for a tang but can still cut. It spawns in large aggregations in the wild and does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Convict tang"
+      ],
+      "summary": "Cirurgião do Indo-Pacífico que vive em cardumes e tolera bem a própria espécie. Precisa de aquário longo, quarentena e bastante alga.",
+      "description": "Um cirurgião que conquista a comida pelo número, e não defendendo território. Em recifes onde donzelas e outros cirurgiões guardam suas manchas de alga, os convict tangs chegam em grandes cardumes que superam os donos e raspam a alga antes de serem expulsos, uma tática descrita em estudos de campo desde os anos 1970. A distribuição é enorme: da África Oriental, atravessando os oceanos Índico e Pacífico até o Havaí, e daí até o golfo da Califórnia, o Panamá e Galápagos, mas falta nos mares em volta da Península Arábica. Os adultos vivem em lagunas e recifes externos de fundo duro, os jovens são comuns em poças de maré, e os cardumes costumam comer perto de saídas de água doce, onde cresce nas rochas a alga que preferem. Nas agregações de desova, raias-águia aparecem para comer as nuvens de ovos e esperma. No Havaí é chamado de manini. Os aquaristas o valorizam como pastador reef safe que, ao contrário da maioria dos cirurgiões, pode dividir um aquário grande com outros da mesma espécie. Às vezes é confundido com o Acanthurus polyzona.",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro de pelo menos 600 litros e cerca de 180 cm de comprimento, com espaço livre para nadar e rocha para raspar. Todos os exemplares vêm da natureza. O íctio (Cryptocaryon) é o problema mais comum, então faça quarentena de algumas semanas com cada peixe novo antes de passá-lo para o aquário principal. Pode viver sozinho ou em pequeno grupo colocado no mesmo dia, num aquário bem acima do mínimo. Cirurgiões maiores e mais briguentos costumam persegui-lo, então coloque-o antes deles ou escolha companheiros mais calmos. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Na natureza pode chegar a 27 cm. Tampe o aquário, porque ele pode pular.",
+      "feeding": "Na natureza raspa algas filamentosas. Deixe alga marinha disponível o dia todo, como uma folha de nori presa num prendedor, e ofereça duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas. Mysis e mix de congelados algumas vezes por semana podem entrar como complemento, sem substituir as algas. Em grupo, espalhe a comida para que todos os peixes comam.",
+      "behaviour": "Pacífico com peixes de outras famílias e mais tolerante com a própria espécie que a maioria dos cirurgiões. Na natureza forma cardumes e grandes grupos de alimentação. Em aquários com vários cirurgiões, costuma ser mais perseguido do que perseguidor. O espinho da cauda é pequeno para um cirurgião, mas ainda corta. Desova em grandes agregações na natureza e não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

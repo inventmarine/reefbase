@@ -1,0 +1,112 @@
+{
+  "id": "acanthurus-xanthopterus",
+  "profile": "curated",
+  "scientific_name": "Acanthurus xanthopterus",
+  "authority": "Valenciennes, 1835",
+  "rank": "species",
+  "worms_aphia_id": 219634,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Yellowfin Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Masked Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Cirujano aleta amarilla",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "coral_sea",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 2500,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowfin Tang"
+      ],
+      "summary": "The largest Acanthurus, a hardy omnivorous grazer for public-aquarium-sized systems. Reef-safe, but no home tank of ordinary size can hold an adult.",
+      "description": "Probably the only surgeonfish that readily takes a baited hook, a sign of how broad its diet is. Besides diatoms, the detritus film on sand and filamentous algae, it eats hydroids and pieces of fish. It also has one of the widest ranges of any surgeonfish, from the Red Sea and East Africa across the Indo-Pacific to Hawaii, and on to the Pacific coast of the Americas from the Gulf of California to Panama and the Galápagos. Juveniles grow up in shallow, sheltered and often murky inshore water, while adults move to deeper parts of bays and lagoons and to outer reefs, where they travel in schools over sand slopes and reef. In public aquariums it is a reef-safe display fish that leaves corals and invertebrates alone. It is often confused with the ringtail tang (Acanthurus blochii) and the Dussumieri tang (Acanthurus dussumieri).",
+      "care": "Suited to public aquariums and the very largest private systems: plan for at least 2500 litres and 300 cm of length, with wide turning room at both ends. It is the largest member of its genus, reaching 70 cm in the wild, with 50 cm common, so juveniles sold at a few centimetres will outgrow almost any tank. All specimens are wild-caught. Once settled it is hardy; the usual problems are a tank that becomes too small and white spot (Cryptocaryon) or marine velvet brought in with new fish, so quarantine every arrival for several weeks. Keep one per system unless it is huge. Cover the tank, because a startled tang can jump.",
+      "feeding": "An omnivorous grazer with a large appetite. Offer marine algae every day, such as nori on a clip, and two or three generous meals of a spirulina or seaweed-based pellet or flake. It also takes thawed mysis and mixed frozen seafood readily, which suit its broad natural diet, but algae should stay the base.",
+      "behaviour": "Gets on with most fish of other families, but it is territorial toward other tangs of similar shape, above all ones added after it, and it can use the sharp spine at the base of its tail. In the wild adults move in schools. It is a strong, active swimmer that needs long open runs. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Yellowfin tang"
+      ],
+      "summary": "O maior Acanthurus, pastador onívoro e resistente para sistemas de porte de aquário público. Reef safe, mas um adulto não cabe num aquário doméstico comum.",
+      "description": "Provavelmente o único peixe-cirurgião que morde isca com facilidade, sinal de como sua dieta é ampla. Além de diatomáceas, da película de detritos sobre a areia e de algas filamentosas, come hidroides e pedaços de peixe. Também tem uma das maiores distribuições entre os cirurgiões, do mar Vermelho e da África Oriental, passando por todo o Indo-Pacífico até o Havaí, e seguindo até a costa pacífica das Américas, do golfo da Califórnia ao Panamá e às Galápagos. Os jovens crescem em água rasa, abrigada e muitas vezes turva, perto da costa, enquanto os adultos vão para as partes mais fundas de baías e lagoas e para o recife externo, onde andam em cardumes sobre encostas de areia e recife. Em aquários públicos é um peixe de exposição reef safe, que não mexe em corais nem invertebrados. É muitas vezes confundido com o ringtail tang (Acanthurus blochii) e com o Dussumieri tang (Acanthurus dussumieri).",
+      "care": "Indicado para aquários públicos e para os maiores sistemas particulares: planeje pelo menos 2500 litros e 300 cm de comprimento, com bastante espaço para fazer a volta nas pontas. É a maior espécie do gênero, chega a 70 cm na natureza, sendo comuns os de 50 cm, então os jovens vendidos com poucos centímetros ficam grandes demais para quase qualquer aquário. Todos os exemplares vêm da natureza. Depois de adaptado é resistente; os problemas habituais são o aquário ficar pequeno e o íctio (Cryptocaryon) ou o oodínio trazidos por peixes novos, então faça quarentena de algumas semanas com cada um. Mantenha um por sistema, a não ser que seja enorme. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Pastador onívoro e comilão. Ofereça alga marinha todos os dias, como nori num prendedor, e duas ou três refeições generosas de ração em grânulos ou flocos à base de spirulina ou algas. Também aceita bem mysis e mix de congelados, que combinam com sua dieta natural variada, mas a base deve continuar sendo alga.",
+      "behaviour": "Convive com a maioria dos peixes de outras famílias, mas é territorial com outros cirurgiões de formato parecido, principalmente os que entram depois dele, e pode usar o espinho afiado da base da cauda. Na natureza os adultos andam em cardumes. Nada com força e muito ativamente, e precisa de longos trechos livres. Não se reproduz em aquários."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

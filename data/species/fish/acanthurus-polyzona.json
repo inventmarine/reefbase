@@ -1,0 +1,96 @@
+{
+  "id": "acanthurus-polyzona",
+  "profile": "curated",
+  "scientific_name": "Acanthurus polyzona",
+  "authority": "(Bleeker, 1868)",
+  "rank": "species",
+  "worms_aphia_id": 219652,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Black-barred Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-barred Tang",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Zebra Tang"
+      ],
+      "summary": "Rarely exported surgeonfish from a few islands of the western Indian Ocean. An algae grazer with needs much like those of the convict tang.",
+      "description": "A surgeonfish with one of the smallest ranges in its family: it is known only from Mauritius, Réunion, Madagascar and the Comoros. It was once treated as a subspecies of the convict tang (Acanthurus triostegus), and in the wild it often joins shoals of convict tangs, which are the more common fish where both occur. It lives in shallow reef habitats, lagoons and outer reef slopes down to about 15 metres, over sand, rock and coral, and grazes mainly filamentous algae. So little has been studied that the IUCN lists it as data deficient. Few reach the aquarium trade, which makes it a fish for collectors of rare species. It is most easily confused with the convict tang (Acanthurus triostegus).",
+      "care": "A tang for keepers with some experience and a mature aquarium of at least 600 litres and about 180 cm in length, with open swimming room and plenty of rock to graze. All specimens are wild-caught. Sizes reported for it range from 11 cm to about 20 cm, so plan for the larger figure. Little has been published on its care in aquariums; its needs follow those of the convict tang. White spot (Cryptocaryon) and marine velvet are what most often go wrong, so give every new fish several weeks of quarantine. Keep one per tank, or a group added at the same time in a large system. Cover the tank, because a startled tang can jump.",
+      "feeding": "A herbivore that grazes filamentous algae. Keep marine algae on offer all day, such as nori on a clip, and give two or three small meals of a spirulina or seaweed-based pellet or flake. Thawed mysis and other frozen foods a few times a week round out the diet.",
+      "behaviour": "In the wild it moves with shoals of convict tangs. In the aquarium, expect it to get on with fish of other families and to clash with tangs of a similar shape, and it may slash at them with the blade-like spine on each side of its tail. It is active by day and grazes over the rockwork. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Zebra tang"
+      ],
+      "summary": "Cirurgião raro no comércio, de poucas ilhas do oeste do oceano Índico. Pastador de algas com necessidades parecidas com as do convict tang.",
+      "description": "Um cirurgião com uma das menores distribuições da família: só é conhecido de Maurício, Reunião, Madagascar e Comores. Já foi tratado como subespécie do convict tang (Acanthurus triostegus), e na natureza costuma se juntar a cardumes de convict tangs, que são os mais comuns onde as duas espécies ocorrem. Vive em recifes rasos, lagoas e encostas externas até uns 15 metros, sobre areia, rocha e coral, e pasta principalmente algas filamentosas. Foi tão pouco estudado que a IUCN o classifica como dados insuficientes. Poucos chegam ao comércio de aquarismo, o que faz dele um peixe para colecionadores de espécies raras. É confundido principalmente com o convict tang (Acanthurus triostegus).",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro de pelo menos 600 litros e cerca de 180 cm de comprimento, com espaço livre para nadar e bastante rocha para raspar. Todos os exemplares vêm da natureza. Os tamanhos citados variam de 11 cm a cerca de 20 cm, então planeje para o maior. Há pouca informação publicada sobre sua manutenção em aquário; os cuidados seguem os do convict tang. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns, então faça quarentena de algumas semanas com cada peixe novo. Mantenha um por aquário, ou um grupo colocado de uma só vez num sistema grande. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Herbívoro que pasta algas filamentosas. Deixe alga marinha disponível o dia todo, como nori num prendedor, e ofereça duas ou três refeições pequenas de ração em grânulos ou flocos à base de spirulina ou algas. Mysis e outros congelados algumas vezes por semana completam a dieta.",
+      "behaviour": "Na natureza anda com cardumes de convict tangs. No aquário, espere que conviva com peixes de outras famílias e que brigue com cirurgiões de formato parecido, podendo golpeá-los com o espinho afiado de cada lado da cauda. É ativo de dia e pasta sobre as rochas. Não se reproduz em aquários."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

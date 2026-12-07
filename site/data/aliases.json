@@ -1,6 +1,11 @@
 {
   "api_version": 1,
   "aliases": {
+    "acanthurus-tennenti": {
+      "replaced_by": "acanthurus-tennentii",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Acanthurus tennentii; merged into it."
+    },
     "amphiprion-ocellaris--platinum": {
       "replaced_by": "amphiprion-ocellaris--wyoming-white",
       "since": "2026-12-07",
@@ -25,6 +30,11 @@
       "replaced_by": "cryptodendrum-adhaesivum",
       "since": "2026-12-07",
       "reason": "Misspelt id: the species is Cryptodendrum adhaesivum."
+    },
+    "ctenochaetus-sp": {
+      "replaced_by": "ctenochaetus-striatus",
+      "since": "2026-12-07",
+      "reason": "Genus record whose only listing was Ctenochaetus striatus; merged into it."
     },
     "epicystis-crucifer--green": {
       "replaced_by": "epicystis-crucifer",
@@ -105,6 +115,26 @@
       "replaced_by": "trachyphyllia-geoffroyi",
       "since": "2026-12-07",
       "reason": "Former name: Wellsophyllia radiata is a synonym of Trachyphyllia geoffroyi."
+    },
+    "zebrasoma-desjardini": {
+      "replaced_by": "zebrasoma-desjardinii",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Zebrasoma desjardinii; merged into it."
+    },
+    "zebrasoma-sp": {
+      "replaced_by": "zebrasoma-scopas",
+      "since": "2026-12-07",
+      "reason": "Genus record whose only listing was a yellow-phase Zebrasoma scopas; merged into it."
+    },
+    "zebrasoma-veliferum": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-07",
+      "reason": "Zebrasoma veliferum is a synonym of Zebrasoma velifer (WoRMS); merged into it."
+    },
+    "zebrasoma-vliferum": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Zebrasoma velifer; merged into it."
     },
     "zoanthus-sp--bam-bam": {
       "replaced_by": "zoanthus-sp--red-bam-bam",

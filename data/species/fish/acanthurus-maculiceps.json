@@ -1,0 +1,100 @@
+{
+  "id": "acanthurus-maculiceps",
+  "profile": "curated",
+  "scientific_name": "Acanthurus maculiceps",
+  "authority": "(Ahl, 1923)",
+  "rank": "species",
+  "worms_aphia_id": 272963,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "White-freckled Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-Eared Tang",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1200,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Freckle Face Tang"
+      ],
+      "summary": "Large Acanthurus that grazes algae on clear outer reefs. Reef-safe, but it needs a very large tank, algae every day and quarantine against white spot.",
+      "description": "A surgeonfish of clear, exposed water. It grazes algae on outer reef flats and seaward reefs, either alone or in small groups that cover a lot of ground, and while feeding it often mixes into schools of other surgeonfish of similar build. Grazing in mixed schools lets surgeonfish feed in places that a single fish could not hold against the territorial owners. Its range runs from the Maldives and the Andaman Sea across to the Philippines, north to the Ryukyu Islands and east to the Line Islands and Samoa. Reef keepers with very large systems value it as a hardy, reef-safe grazer that leaves corals and invertebrates alone. Its scientific name means spotted head. It can be confused with the bariene tang (Acanthurus bariene) and the epaulette tang (Acanthurus nigricauda).",
+      "care": "For experienced keepers with a mature aquarium of at least 1200 litres and about 240 cm in length, with open swimming room, strong flow and rockwork to graze. Wild fish reach 40 cm, and an adult of around 35 cm should be planned for. All specimens are wild-caught. White spot (Cryptocaryon) and marine velvet are what most often go wrong, so give every new fish several weeks of quarantine before it joins the display. Keep one per tank, and avoid mixing it with other large Acanthurus unless the system is very large and they go in together. A diet short of algae leads to head and lateral line erosion. Cover the tank, because a startled tang can jump.",
+      "feeding": "Mainly a herbivore. Keep a sheet of nori or other marine seaweed on a clip every day and give two or three meals of a spirulina or seaweed-based pellet or flake. It also takes thawed mysis and mixed frozen seafood, which help keep its weight up, but these should not replace the algae.",
+      "behaviour": "Calm toward most fish of other families, but it defends its space against other tangs, above all its own kind and fish of a similar shape, and it can use the sharp spine at the base of its tail. It is an active swimmer that patrols the whole tank by day and sleeps in a crevice at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Freckle face tang"
+      ],
+      "summary": "Acanthurus grande que pasta algas em recifes externos de água clara. Reef safe, mas precisa de aquário muito grande, alga todo dia e quarentena contra íctio.",
+      "description": "Um cirurgião de águas claras e expostas. Pasta algas em platôs externos e na frente do recife, sozinho ou em pequenos grupos que percorrem grandes áreas, e durante a alimentação costuma se misturar a cardumes de outros cirurgiões de corpo parecido. Pastar em cardumes mistos permite aos cirurgiões comer em lugares que um peixe sozinho não conseguiria disputar com os donos do território. Sua distribuição vai das Maldivas e do mar de Andamão até as Filipinas, ao norte até as ilhas Ryukyu e a leste até as ilhas Line e Samoa. Aquaristas com sistemas muito grandes o valorizam como um pastador resistente e reef safe, que não mexe em corais nem invertebrados. O nome científico quer dizer cabeça pintada. Pode ser confundido com o bariene tang (Acanthurus bariene) e com o epaulette tang (Acanthurus nigricauda).",
+      "care": "Para aquaristas experientes com um aquário maduro de pelo menos 1200 litros e cerca de 240 cm de comprimento, com espaço livre para nadar, circulação forte e rochas para raspar. Na natureza chega a 40 cm, e é preciso planejar para um adulto de uns 35 cm. Todos os exemplares vêm da natureza. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns, então faça quarentena de algumas semanas com cada peixe novo antes de passá-lo para o aquário principal. Mantenha um por aquário e evite juntá-lo com outros Acanthurus grandes, a não ser em sistemas muito grandes e com os peixes colocados juntos. Pouca alga na dieta leva à erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Principalmente herbívoro. Deixe uma folha de nori ou outra alga marinha presa num prendedor todos os dias e ofereça duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas. Também aceita mysis e mix de congelados, que ajudam a manter o peso, mas não devem substituir as algas.",
+      "behaviour": "Tranquilo com a maioria dos peixes de outras famílias, mas defende seu espaço contra outros cirurgiões, principalmente da mesma espécie e de corpo parecido, e pode usar o espinho afiado da base da cauda. Nada ativamente pelo aquário todo durante o dia e dorme numa fenda à noite. Não se reproduz em aquários."
+    }
+  },
+  "updated_at": "2026-12-07"
+}
