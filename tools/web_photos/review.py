@@ -29,7 +29,7 @@ main{padding:14px 16px 60px}h2{font-size:15px;margin:22px 0 8px;display:flex;gap
 .c select{padding:2px 4px;font-size:12px;width:100%}.c .newv{padding:3px 5px;font-size:12px;width:100%;border:1.5px solid var(--navy);border-radius:6px}.c a{color:var(--navy)}
 .badge{position:absolute;top:6px;left:6px;font:700 10.5px system-ui;padding:2px 7px;border-radius:99px;color:#fff;background:#0009}
 .badge.high{background:var(--ok)}.badge.medium{background:var(--warn)}.badge.low{background:var(--bad)}
-.why{font-size:11px;color:var(--muted);font-style:italic}
+.why{font-size:11px;color:var(--muted);font-style:italic}.logo{position:absolute;top:6px;right:6px;font:700 10.5px system-ui;padding:2px 7px;border-radius:99px;color:#fff;background:#7a3fb0}
 </style></head><body>
 <header><h1>Web photo review</h1><select id="sp"></select><span class="stat" id="stat"></span>
 <label><input type="checkbox" id="onlyKeep"> kept only</label><button class="primary" id="save">Save</button><span id="msg"></span></header>
@@ -49,7 +49,7 @@ function render(){const only=$('#onlyKeep').checked; const groups={};
  const order=[...S.filters.map(f=>f.id),'(no colour)','searched: species name',...S.filters.map(f=>'searched: '+f.id),'rejected'];
  const opt=m=>['',...S.filters.map(f=>f.id)].map(f=>`<option ${f===m?'selected':''} value="${f}">${f?esc(S.filters.find(x=>x.id===f).label):'— variant —'}</option>`).join('')+'<option value="__new">+ new variant…</option>';
  $('#main').innerHTML=order.filter(g=>groups[g]).map(g=>`<h2>${esc(S.filters.find(f=>f.id===g)?.label||g)} <small>${groups[g].length}</small></h2><div class="grid">${groups[g].map(c=>{const d=D[c.image],ai=S.screened?.[c.image];
-  return `<div class="c ${d.keep?'keep':(!S.screened&&!S.curated?'':'drop')}" data-k="${esc(c.image)}">${ai?`<span class="badge ${ai.confidence||''}">AI ${ai.keep?'keep':'no'}${ai.confidence?' · '+ai.confidence:''}</span>`:''}
+  return `<div class="c ${d.keep?'keep':(!S.screened&&!S.curated?'':'drop')}" data-k="${esc(c.image)}">${ai?`<span class="badge ${ai.confidence||''}">AI ${ai.keep?'keep':'no'}${ai.confidence?' · '+ai.confidence:''}</span>`:''}${ai?.logo?'<span class="logo">logo</span>':''}
   <img loading="lazy" referrerpolicy="no-referrer" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:${esc(c.tbn)}" title="click: keep / reject">
   <div class="m"><select>${opt(d.morph)}</select><span class="t" title="${esc(c.title)}">${esc(c.title)}</span><span class="t"><a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.site)}</a> · searched: ${esc(c.query_morph||'base')}</span>${ai?.reason?`<span class="why">${esc(ai.reason)}</span>`:''}</div></div>`}).join('')}</div>`).join('');
  const kept=Object.values(D).filter(d=>d.keep); $('#stat').innerHTML=`<b>${kept.length}</b> kept of ${S.candidates.length} · `+S.filters.map(f=>`${esc(f.label)} <b>${kept.filter(d=>d.morph===f.id).length}</b>`).join(' · ');}

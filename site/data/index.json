@@ -80,17 +80,17 @@
       "path": "data/coral.json",
       "file": "coral.json",
       "count": 144,
-      "variants": 7,
+      "variants": 28,
       "profiles": {
-        "basic": 141,
-        "curated": 3
+        "basic": 139,
+        "curated": 5
       },
       "subgroups": {
         "lps": 55,
         "sps": 31,
-        "soft": 28,
+        "soft": 27,
         "other": 23,
-        "zoanthid_palythoa": 3,
+        "zoanthid_palythoa": 4,
         "mushroom": 2,
         "gorgonian": 1,
         "non_photosynthetic": 1
@@ -173,7 +173,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 19,
+      "count": 32,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."

@@ -1,0 +1,577 @@
+{
+  "id": "zoanthus-sp",
+  "profile": "curated",
+  "scientific_name": "Zoanthus sp.",
+  "authority": "Lamarck, 1801",
+  "rank": "genus",
+  "family": "Zoanthidae",
+  "worms_aphia_id": 206284,
+  "other_names": [
+    {
+      "name": "Zoanthids",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Zoas",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Zoanthid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Colony Polyp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sea Mat",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Zoantídeos",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Zoas",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Zoántidos",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Zoantharia",
+    "genus": "Zoanthus"
+  },
+  "group": "coral",
+  "subgroup": "zoanthid_palythoa",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii",
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "orange"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "high"
+    },
+    "par": {
+      "min": 75,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "colonial_polyps",
+      "mat"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Zoanthus",
+        "Zoanthids",
+        "Zoas"
+      ],
+      "summary": "Small colonial polyps sold in hundreds of named colour strains. Hardy and fast-growing; a classic first coral.",
+      "description": "No other coral is collected the way Zoanthus is. Hobbyists trade it in hundreds of named strains, each a clone propagated from one colony, and a reef keeper’s zoa garden of a dozen strains on one rock is a familiar sight. The genus earns that place by being forgiving: the polyps share a living sheet of tissue, so a colony keeps spreading across the rock, and a small frag soon becomes a patch. In the wild, Zoanthus forms dense carpets on shallow reef flats and rocky shores in warm seas worldwide, often in the intertidal zone, where colonies close up at low tide and reopen when the water returns. Like reef-building corals they host symbiotic algae and get most of their energy from light, but they have no skeleton. Their tissue can contain palytoxin, a potent toxin, which is a reason for careful handling rather than a reason to avoid them. The species are hard to tell apart without genetic work, and the trade sells them by colour, not by species. Zoanthus is commonly confused with Palythoa, Acrozoanthus and Parazoanthus.",
+      "care": "Suits beginners with a stable reef tank of 40 litres or more. Almost all named strains are aquacultured; wild colonies are still sold, mostly in plain colours. Place them low to mid-height on the rock, under moderate light of about 75 to 250 PAR, and raise them gradually, because strong light right after purchase bleaches some strains. Moderate to strong flow keeps detritus off the faces. Give each strain about 10 cm of space, since colonies grow over each other and over slower corals. No special supplements are needed; regular water changes and some measurable nitrate and phosphate keep them open. The thing that most often goes wrong is pests: zoanthid-eating nudibranchs, sea spiders and polyp-eating pyramid snails ride in on new frags, so dip and inspect every frag before it goes in. Wear gloves and eye protection when fragging or handling them, never scrub or boil a rock with zoanthids on it, and wash your hands afterwards: palytoxin can cause serious poisoning through cuts, eyes or inhaled spray.",
+      "feeding": "Light provides most of their food. They also take fine particles: a broadcast coral food, rotifers, copepods or phytoplankton once or twice a week help growth but are not required. Colonies that stay closed are more often reacting to water quality, pests or light than to hunger.",
+      "behaviour": "A peaceful neighbour in terms of stings, but semi-aggressive in practice: colonies spread steadily and smother slower corals they grow over. Different strains also compete when they touch, and one usually overgrows the other. In the aquarium they multiply by budding new polyps from the shared tissue, which is why frags are easy to cut. Hermit crabs, some angelfish and butterflyfish may nip them.",
+      "colour": "Wild form: olive-brown to orange skirt and column, green face, pale mouth. Named strains add red, orange, yellow, pink, blue and purple."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Zoantídeos",
+        "Zoanthus",
+        "Zoas"
+      ],
+      "summary": "Pequenos pólipos coloniais vendidos em centenas de linhagens de cor com nome. Resistentes e de crescimento rápido; um clássico primeiro coral.",
+      "description": "Nenhum outro coral é colecionado como o Zoanthus. Os aquaristas trocam centenas de linhagens com nome, cada uma um clone propagado a partir de uma única colônia, e um jardim de zoas com uma dúzia de linhagens numa mesma rocha é cena comum no aquário marinho. O gênero conquistou esse lugar por ser tolerante: os pólipos dividem uma lâmina de tecido vivo, então a colônia vai se espalhando pela rocha, e uma muda pequena logo vira uma mancha. Na natureza, o Zoanthus forma tapetes densos em planícies rasas de recife e costões rochosos de mares quentes do mundo todo, muitas vezes na zona entremarés, onde as colônias se fecham na maré baixa e voltam a abrir quando a água sobe. Como os corais construtores de recife, abrigam algas simbiontes e tiram da luz a maior parte da energia, mas não têm esqueleto. O tecido pode conter palitoxina, uma toxina potente, motivo para manuseá-los com cuidado e não para evitá-los. As espécies são difíceis de separar sem análise genética, e o comércio as vende pela cor, não pela espécie. O Zoanthus é confundido com Palythoa, Acrozoanthus e Parazoanthus.",
+      "care": "Indicado para iniciantes com um aquário marinho estável a partir de 40 litros. Quase todas as linhagens com nome são de aquicultura; colônias da natureza ainda são vendidas, quase sempre em cores simples. Coloque-os na parte baixa ou média da rocha, sob luz moderada, de 75 a 250 de PAR, e suba aos poucos, porque luz forte logo após a compra descolore algumas linhagens. Fluxo de moderado a forte mantém os detritos longe dos pólipos. Deixe uns 10 cm entre linhagens, já que as colônias crescem umas sobre as outras e sobre corais mais lentos. Não precisam de suplementos especiais; TPAs regulares e um pouco de nitrato e fosfato mensuráveis os mantêm abertos. O problema mais comum são as pragas: nudibrânquios que comem zoantídeos, aranhas-do-mar e caramujos piramidais chegam junto com mudas novas, então faça banho e inspeção em toda muda antes de colocá-la no aquário. Use luvas e proteção nos olhos ao fazer mudas ou manusear, nunca escove nem ferva uma rocha com zoantídeos e lave as mãos depois: a palitoxina pode causar intoxicação grave por cortes, pelos olhos ou por respingos inalados.",
+      "feeding": "A luz fornece a maior parte do alimento. Também aceitam partículas finas: alimento para corais em pó, rotíferos, copépodes ou fitoplâncton uma ou duas vezes por semana ajudam no crescimento, mas não são obrigatórios. Colônias que ficam fechadas costumam estar reagindo à qualidade da água, a pragas ou à luz, e não à fome.",
+      "behaviour": "Não queimam os vizinhos, mas na prática são semiagressivos: as colônias se espalham sem parar e abafam corais mais lentos sobre os quais crescem. Linhagens diferentes também disputam espaço quando se tocam, e uma costuma cobrir a outra. No aquário se multiplicam formando novos pólipos a partir do tecido comum, por isso é fácil fazer mudas. Ermitões, alguns peixes-anjo e peixes-borboleta podem beliscá-los.",
+      "colour": "Forma selvagem: saia e coluna de marrom-oliva a laranja, rosto verde, boca clara. As linhagens somam vermelho, laranja, amarelo, rosa, azul e roxo."
+    }
+  },
+  "variants": [
+    {
+      "id": "zoanthus-sp--purple-monster",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "pink",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Purple Monster Zoanthids",
+            "Purple Monsters"
+          ],
+          "summary": "Pink to lilac face, often with a darker purple centre and a blue-green mouth, ringed by a bright lime-green skirt of tentacles.",
+          "description": "The name points to the purple-pink face, which sits inside a skirt of vivid lime-green tentacles. The strong contrast between the soft pink face and the green skirt is what sets it apart; LA Lakers shares a purple-and-yellow look, but with a yellow face and a dark blue centre. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Purple Monster"
+          ],
+          "summary": "Face rosa a lilás, muitas vezes com centro roxo mais escuro e boca verde-azulada, cercada por uma saia de tentáculos verde-limão intensa.",
+          "description": "O nome vem do rosto roxo-rosado, envolto por uma saia de tentáculos verde-limão bem viva. O contraste forte entre o rosto rosa suave e a saia verde é o que o distingue; o LA Lakers também combina roxo e amarelo, mas com o rosto amarelo e o centro azul-escuro. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--rasta",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Rasta Zoanthids",
+            "Rastas"
+          ],
+          "summary": "Concentric rings: a green skirt, then yellow and orange to red bands on the face around a darker purple or brown mouth.",
+          "description": "Rasta refers to the red, gold and green of the Rastafari colours, which appear as rings across each polyp face. It is one of the classic ring-patterned strains, often compared with Eagle Eye, which has a blue rather than dark centre, and with Mandarin Orange, which has an orange skirt and a green face. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Rasta"
+          ],
+          "summary": "Anéis concêntricos: saia verde, depois faixas amarelas e de laranja a vermelho no rosto, em volta de uma boca roxa ou marrom mais escura.",
+          "description": "Rasta se refere ao vermelho, dourado e verde das cores rastafári, que aparecem em anéis no rosto de cada pólipo. É uma das linhagens clássicas de padrão em anéis, comparada ao Eagle Eye, que tem o centro azul em vez de escuro, e ao Mandarin Orange, que tem saia laranja e rosto verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--utter-chaos",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "cream",
+        "purple",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Utter Chaos Zoanthids"
+          ],
+          "summary": "Large polyps with an orange to cream face splashed with irregular dark purple or blue spots and streaks, and a banded orange skirt.",
+          "description": "The name describes the pattern: instead of neat rings, the face carries random splashes and streaks of dark colour over orange and cream, so no two polyps look quite the same. It is one of the larger-polyped Zoanthus strains and is easy to tell from the ring-patterned classics such as Rasta or Eagle Eye. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Utter Chaos"
+          ],
+          "summary": "Pólipos grandes com rosto de laranja a creme, salpicado de manchas e riscos irregulares roxo-escuros ou azuis, e saia laranja com faixas.",
+          "description": "O nome descreve o padrão: em vez de anéis bem definidos, o rosto tem respingos e riscos aleatórios de cor escura sobre laranja e creme, e nenhum pólipo fica igual ao outro. É uma das linhagens de Zoanthus de pólipo maior e é fácil de diferenciar das clássicas de anéis, como Rasta e Eagle Eye. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--eagle-eye",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Eagle Eye Zoanthids",
+            "Eagle Eyes"
+          ],
+          "summary": "Bright blue or purple centre inside an orange to red ring, framed by a yellow-green skirt, so each polyp looks like an eye.",
+          "description": "Each polyp resembles a bird’s eye: a round blue pupil inside an orange iris, set in a yellow-green skirt. It is one of the most widely sold zoanthids and is often confused with Rasta, which has a dark rather than blue centre, and with Radioactive Dragon Eye, which has a glowing green centre. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Eagle Eye"
+          ],
+          "summary": "Centro azul ou roxo vivo dentro de um anel de laranja a vermelho, emoldurado por saia verde-amarelada, como um olho em cada pólipo.",
+          "description": "Cada pólipo lembra o olho de uma ave: uma pupila azul redonda dentro de uma íris laranja, numa saia verde-amarelada. É um dos zoantídeos mais vendidos e é confundido com o Rasta, que tem o centro escuro e não azul, e com o Radioactive Dragon Eye, que tem o centro verde brilhante. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--radioactive-dragon-eye",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "purple",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Radioactive Dragon Eye Zoanthids",
+            "Dragon Eye Zoanthids",
+            "RDE"
+          ],
+          "summary": "Glowing neon-green centre on a purple to dark blue face, with a yellow-green skirt. The green centre glows hardest under blue light.",
+          "description": "Dragon Eye is a family of zoanthids with a bright green centre on a darker face; the radioactive form is the one whose green centre glows most intensely, hence the name. Plain Dragon Eye and other similar names are listed here. It is often compared with Eagle Eye, which has a blue centre, and with the all-green Frankie’s Flu. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Radioactive Dragon Eye",
+            "Zoa Dragon Eye"
+          ],
+          "summary": "Centro verde-neon brilhante sobre rosto roxo a azul-escuro, com saia verde-amarelada. O centro verde brilha mais sob luz azul.",
+          "description": "Dragon Eye é uma família de zoantídeos com centro verde vivo sobre um rosto mais escuro; a forma radioactive é a de centro verde mais intenso, daí o nome. O Dragon Eye comum e nomes parecidos ficam aqui. É comparado ao Eagle Eye, que tem o centro azul, e ao Frankie’s Flu, todo verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--everlasting-gobstopper",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "red",
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Everlasting Gobstopper Zoanthids",
+            "Gobstoppers"
+          ],
+          "summary": "Fine radiating orange to red lines on the face around a bright green mouth, with a purple-brown to blue skirt.",
+          "description": "The name comes from the multicoloured hard sweet in Roald Dahl’s Charlie and the Chocolate Factory, echoed by the bright, layered face. The striped orange face and small green centre distinguish it from Rainbow Infusion, which has a pink-orange face with a green ring and a blue mouth. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Everlasting Gobstopper",
+            "Zoa Gobstopper"
+          ],
+          "summary": "Linhas finas irradiando em laranja a vermelho no rosto, em volta de uma boca verde viva, com saia de roxo-acastanhada a azul.",
+          "description": "O nome vem da bala multicolorida do livro A Fantástica Fábrica de Chocolate, de Roald Dahl, lembrada pelo rosto em camadas de cores vivas. O rosto laranja listrado e o pequeno centro verde o diferenciam do Rainbow Infusion, que tem rosto rosa-alaranjado com anel verde e boca azul. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--fire-and-ice",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "orange",
+        "blue",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Fire and Ice Zoanthids",
+            "Fire & Ice Zoanthids"
+          ],
+          "summary": "Red to orange skirt around an icy blue face with a white to pale blue centre.",
+          "description": "Fire is the red-orange skirt and ice the cold blue and white face. The same contrast of a red skirt and a cool face appears in Kedd’s Reds, which has a purple face; a Palythoa sold under a similar name is a different animal. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Fire and Ice"
+          ],
+          "summary": "Saia de vermelha a laranja em volta de um rosto azul-gelo, com centro de branco a azul-claro.",
+          "description": "O fogo é a saia vermelho-alaranjada e o gelo é o rosto azul e branco. O mesmo contraste de saia vermelha e rosto frio aparece no Kedd’s Reds, que tem rosto roxo; um Palythoa vendido com nome parecido é outro animal. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--mandarin-orange",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Mandarin Orange Zoanthids",
+            "Mandarin Zoanthids"
+          ],
+          "summary": "Orange to red-orange skirt around a green to yellow-green face, sometimes with a blue ring between them.",
+          "description": "The name refers to the orange skirt, the colour of mandarin peel. It is often confused with My Clementine, another citrus-named strain, which has a dark purple face with an orange centre, and with Rasta, whose rings run the other way, with a green skirt outside. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Mandarin Orange"
+          ],
+          "summary": "Saia de laranja a vermelho-alaranjada em volta de um rosto de verde a verde-amarelado, às vezes com um anel azul entre eles.",
+          "description": "O nome vem da saia laranja, cor de casca de tangerina. É confundido com o My Clementine, outra linhagem com nome de cítrico, que tem rosto roxo-escuro com centro laranja, e com o Rasta, cujos anéis seguem a ordem inversa, com a saia verde por fora. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--kedd-s-reds",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "purple",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Kedd’s Reds Zoanthids",
+            "Kedd’s Red",
+            "KeddRedd"
+          ],
+          "summary": "Deep red to red-orange skirt and outer face around a purple to blue centre. Colonies look almost solid red from a distance.",
+          "description": "Kedd’s Reds is a hobby nickname for a dense, strongly red zoanthid; a colony reads as a solid red carpet from a distance. It is compared with Fire and Ice, which has a red skirt but a pale icy face, and with the Red People Eater Palythoa, which has larger polyps and a green mouth line. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Kedd’s Reds"
+          ],
+          "summary": "Saia e borda do rosto de vermelho intenso a vermelho-alaranjado, em volta de um centro de roxo a azul. De longe a colônia parece toda vermelha.",
+          "description": "Kedd’s Reds é um apelido do hobby para um zoantídeo denso e bem vermelho; de longe, a colônia parece um tapete vermelho. É comparado ao Fire and Ice, que tem saia vermelha mas rosto claro azul-gelo, e ao Palythoa Red People Eater, de pólipos maiores e linha da boca verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--rainbow-infusion",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "orange",
+        "green",
+        "blue",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Rainbow Infusion Zoanthids"
+          ],
+          "summary": "Pink to orange face with a green ring around a blue mouth, and a dark purple to blue skirt.",
+          "description": "The name refers to the several colours packed into one face: pink and orange outside, a green ring and a blue mouth in the centre. It is compared with Everlasting Gobstopper, which has a striped orange face and a green centre. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Rainbow Infusion"
+          ],
+          "summary": "Rosto de rosa a laranja com um anel verde em volta da boca azul, e saia de roxo-escura a azul.",
+          "description": "O nome se refere às várias cores reunidas num só rosto: rosa e laranja por fora, um anel verde e a boca azul no centro. É comparado ao Everlasting Gobstopper, que tem rosto laranja listrado e centro verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--frankie-s-flu",
+      "kind": "morph",
+      "colors": [
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Frankie’s Flu Zoanthids",
+            "Frankies Flu"
+          ],
+          "summary": "Solid neon-green face and skirt with little or no contrast, so the colony looks like a bright green carpet.",
+          "description": "The name plays on a sickly, glowing green: face and skirt share almost the same neon colour. It stands apart from the generic green colour form by its brighter, more even fluorescence, and from Radioactive Dragon Eye, which has a dark face around its green centre. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Frankie’s Flu"
+          ],
+          "summary": "Rosto e saia verde-neon por inteiro, com pouco ou nenhum contraste, e a colônia parece um tapete verde vivo.",
+          "description": "O nome brinca com um verde doentio e brilhante: rosto e saia têm quase a mesma cor neon. Distingue-se da forma verde genérica pela fluorescência mais forte e uniforme, e do Radioactive Dragon Eye, que tem rosto escuro em volta do centro verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--gorilla-nipple",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "orange",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Gorilla Nipple Zoanthids",
+            "Gorilla Nipples"
+          ],
+          "summary": "Dark purple to brown face with a raised orange or tan centre, framed by a long green skirt.",
+          "description": "The crude nickname refers to the dark face with a raised, paler orange centre. It is compared with My Clementine, which also has a dark face and an orange centre but an orange skirt instead of a green one. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Gorilla Nipple"
+          ],
+          "summary": "Rosto de roxo-escuro a marrom com centro elevado laranja ou bege, emoldurado por uma saia verde longa.",
+          "description": "O apelido grosseiro se refere ao rosto escuro com um centro elevado e mais claro, laranja. É comparado ao My Clementine, que também tem rosto escuro e centro laranja, mas saia laranja em vez de verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--la-lakers",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "purple",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "LA Lakers Zoanthids",
+            "Lakers"
+          ],
+          "summary": "Yellow to gold face and skirt with a dark purple to blue centre, the purple and gold of the basketball team.",
+          "description": "The name comes from the purple and gold of the Los Angeles Lakers basketball team. Purple Monster swaps the roles, with a purple face and a green skirt; Eagle Eye has a blue centre too, but inside an orange ring. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa LA Lakers"
+          ],
+          "summary": "Rosto e saia de amarelo a dourado com centro de roxo-escuro a azul, o roxo e dourado do time de basquete.",
+          "description": "O nome vem do roxo e dourado do time de basquete Los Angeles Lakers. O Purple Monster inverte os papéis, com rosto roxo e saia verde; o Eagle Eye também tem centro azul, mas dentro de um anel laranja. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--my-clementine",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "purple",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "My Clementine Zoanthids",
+            "My Clementines"
+          ],
+          "summary": "Orange skirt and a small bright orange centre on a dark purple to blue face.",
+          "description": "The name plays on the clementine, a small orange citrus, for the orange skirt and centre, and on the old song “Oh My Darling, Clementine”. It is often confused with Mandarin Orange, which has a green face, and with Gorilla Nipple, which has a green skirt. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa My Clementine"
+          ],
+          "summary": "Saia laranja e pequeno centro laranja vivo sobre um rosto de roxo-escuro a azul.",
+          "description": "O nome brinca com a clementina, uma tangerina pequena, pela saia e pelo centro laranja, e com a velha canção “Oh My Darling, Clementine”. É confundido com o Mandarin Orange, que tem rosto verde, e com o Gorilla Nipple, que tem saia verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--green",
+      "kind": "morph",
+      "colors": [
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Zoanthids"
+          ],
+          "summary": "Generic colour form: green face and skirt of varied shades, often with a brown or olive skirt, as in many wild colonies.",
+          "description": "Not a named strain but a colour form: any green Zoanthus sold without a strain name, close to the colour of many wild colonies. Brighter, more uniform colonies are sold under names such as Frankie’s Flu or Radioactive Dragon Eye. Colours shift a lot with lighting, so photos of green zoanthids vary widely."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoantídeo verde"
+          ],
+          "summary": "Forma de cor genérica: rosto e saia verdes em tons variados, muitas vezes com saia marrom ou oliva, como em muitas colônias da natureza.",
+          "description": "Não é uma linhagem com nome, e sim uma forma de cor: qualquer Zoanthus verde vendido sem nome de linhagem, próximo da cor de muitas colônias selvagens. Colônias mais vivas e uniformes são vendidas com nomes como Frankie’s Flu ou Radioactive Dragon Eye. As cores mudam muito com a iluminação, então as fotos de zoantídeos verdes variam bastante."
+        }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "zoanthus-sp-hero-01",
+      "role": "hero",
+      "file": "media/zoanthus-sp/hero-01-71125961.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "en": "Close-up of a Zoanthus colony: dozens of polyps with bright green faces, orange mouths and olive-yellow tentacles, in a reef aquarium.",
+        "pt-BR": "Close de uma colônia de Zoanthus: dezenas de pólipos de rosto verde vivo, boca laranja e tentáculos verde-oliva, num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "credit": {
+        "name": "Franklin Dattein",
+        "contributed_at": "2026-12-07"
+      }
+    }
+  ],
+  "updated_at": "2026-12-07"
+}
