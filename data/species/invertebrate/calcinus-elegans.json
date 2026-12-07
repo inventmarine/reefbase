@@ -1,0 +1,103 @@
+{
+  "id": "calcinus-elegans",
+  "profile": "curated",
+  "scientific_name": "Calcinus elegans",
+  "authority": "(H. Milne Edwards, 1836)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Blue Knuckle Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Elegant Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Paguro Pata Azul",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208679,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Calcinus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet",
+        "nori",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Electric Blue Hermit Crab"
+      ],
+      "summary": "Medium-sized Indo-Pacific hermit crab prized for its looks; grazes algae and detritus but needs spare shells.",
+      "description": "Few clean-up animals are bought for their looks, but this one is: it is widely rated the most attractive hermit crab in the hobby and is often kept as a display animal in its own right. It comes from surge-swept reef flats and rocky shores across the Indo-Pacific, from East Africa to Hawaii, where it wedges itself into crevices when waves break over the reef. In the aquarium it is a useful grazer of algae and leftovers and is bigger and bolder than the dwarf hermits. It is often confused with the zebra hermit and the blue leg hermit.",
+      "care": "Easy and suited to beginners with a reef or fish-only tank of about 40 litres or more. All specimens are wild-collected. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. The thing that most often goes wrong is a lack of suitable shells, which leads it to evict or kill snails; it also grows larger than dwarf hermits and can move small frags. Acclimate slowly and never use copper.",
+      "feeding": "Grazes algae and detritus and takes leftover meaty food. Supplement with sinking pellets, nori or a little frozen mysis two or three times a week. It has no feeding problems.",
+      "behaviour": "Peaceful toward fish, corals and shrimp. One or two per tank is best; more will compete for shells. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-azul-elétrico"
+      ],
+      "summary": "Ermitão médio do Indo-Pacífico muito procurado pela beleza; pasta algas e detritos, mas precisa de conchas de reserva.",
+      "description": "Poucos animais de limpeza são comprados pela aparência, mas este é: costuma ser apontado como o ermitão mais bonito do aquarismo e muitas vezes é mantido como atração do aquário. Vem de platôs recifais batidos por ondas e costões rochosos de todo o Indo-Pacífico, da África Oriental ao Havaí, onde se enfia nas fendas quando as ondas quebram sobre o recife. No aquário é um pastador útil de algas e sobras, maior e mais ousado que os ermitões-anões. É confundido com o ermitão-zebra e o ermitão-pata-azul.",
+      "care": "Fácil e indicado para iniciantes com aquário reef ou só de peixes a partir de uns 40 litros. Todos os exemplares vêm da natureza. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é faltar concha adequada, o que o leva a despejar ou matar caramujos; ele também cresce mais que os ermitões-anões e pode mover frags pequenos. Aclimate devagar e nunca use cobre.",
+      "feeding": "Pasta algas e detritos e aproveita sobras de alimento cárneo. Complemente com ração afundante, nori ou um pouco de mysis congelado duas ou três vezes por semana. Não tem problemas de alimentação.",
+      "behaviour": "Pacífico com peixes, corais e camarões. Um ou dois por aquário é o ideal; mais do que isso disputam conchas. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

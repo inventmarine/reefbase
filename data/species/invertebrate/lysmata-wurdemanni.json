@@ -1,0 +1,107 @@
+{
+  "id": "lysmata-wurdemanni",
+  "profile": "curated",
+  "scientific_name": "Lysmata wurdemanni",
+  "authority": "(Gibbes, 1850)",
+  "rank": "species",
+  "family": "Lysmatidae",
+  "other_names": [
+    {
+      "name": "Caribbean Cleaner Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Veined Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão bailarino",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão peppermint",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 158365,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Lysmata"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pest_control",
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Peppermint Shrimp"
+      ],
+      "summary": "Hardy, reef-safe Atlantic shrimp widely kept to eat Aiptasia glass anemones and scavenge leftovers.",
+      "description": "Ask a reef keeper how to get rid of Aiptasia and the first answer is usually this shrimp. The pest anemone spreads over rock and stings corals, and peppermint shrimp hunt it, especially at night, often clearing a tank in weeks. The name on the bag is less certain than its reputation: in 2006 Andrew Rhyne and Junda Lin showed that the Atlantic peppermint shrimp are a group of look-alike species, and many sold as Lysmata wurdemanni belong to close relatives such as Lysmata boggessi. Every adult is a hermaphrodite that can act as male and female, and its larvae have been raised in laboratories, so captive-bred animals reach the trade. It is often confused with the camel shrimp, Rhynchocinetes durbanensis, which nips corals, and with Kuekenthal's cleaner shrimp from the Indo-Pacific.",
+      "care": "An easy shrimp for a beginner in any mature reef tank of 75 litres or more with rockwork to hide in. Wild-collected and captive-bred animals are both sold. For Aiptasia, add two to four shrimp and feed the tank lightly for a while; some individuals ignore the pest completely. A well-fed group lives peacefully. Like all shrimp it moults every few weeks, needs slow drip acclimation and dies from copper or sudden salinity changes. Hawkfish, dottybacks, triggerfish and large wrasses eat it.",
+      "feeding": "A scavenger that eats Aiptasia, detritus and almost any leftover. After the Aiptasia is gone, feed small amounts of frozen mysis, brine shrimp, mixed seafood, flakes or sinking pellets every day or two. It readily steals food from corals and anemones.",
+      "behaviour": "Peaceful and sociable; groups get along in tanks with enough rock. It hides in crevices by day and comes out at night or at feeding time. It occasionally picks at fish like a cleaner shrimp but is mainly a scavenger. Pairs spawn regularly in home aquariums, though the larvae are rarely raised outside dedicated rearing systems."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão bailarino"
+      ],
+      "summary": "Camarão atlântico resistente e reef safe, muito usado para comer Aiptasia e aproveitar sobras.",
+      "description": "Pergunte a um aquarista como acabar com Aiptasia e a primeira resposta costuma ser este camarão. A anêmona-praga se espalha pelas rochas e queima os corais, e o camarão bailarino a caça, principalmente à noite, muitas vezes limpando o aquário em poucas semanas. O nome no saquinho é menos certo que a fama: em 2006, Andrew Rhyne e Junda Lin mostraram que os camarões bailarinos do Atlântico formam um grupo de espécies quase idênticas, e muitos vendidos como Lysmata wurdemanni são parentes próximos como Lysmata boggessi. Todo adulto é hermafrodita e funciona como macho e fêmea, e as larvas já foram criadas em laboratório, por isso existem exemplares criados em cativeiro no comércio. É confundido com o camarão camelo, Rhynchocinetes durbanensis, que belisca corais, e com o camarão Kuekenthal, do Indo-Pacífico.",
+      "care": "Camarão fácil para iniciantes, para qualquer aquário reef maduro a partir de 75 litros com rochas para se esconder. Há exemplares da natureza e criados em cativeiro. Para combater Aiptasia, coloque de dois a quatro camarões e alimente o aquário com moderação por um tempo; alguns indivíduos simplesmente ignoram a praga. Um grupo bem alimentado convive em paz. Como todo camarão, faz a muda a cada poucas semanas, precisa de aclimatação lenta por gotejamento e morre com cobre ou mudanças bruscas de salinidade. Peixes-falcão (hawkfish), pseudochromis, peixes-porco (triggers) e bodiões grandes o comem.",
+      "feeding": "Necrófago que come Aiptasia, detritos e quase qualquer sobra. Depois que a Aiptasia acabar, ofereça pequenas quantidades de mysis, artêmia, mix de frutos do mar congelados, flocos ou grânulos afundantes a cada um ou dois dias. Rouba com facilidade a comida de corais e anêmonas.",
+      "behaviour": "Pacífico e sociável; grupos convivem bem em aquários com bastante rocha. Passa o dia escondido nas frestas e sai à noite ou na hora da comida. De vez em quando limpa peixes como um camarão cleaner, mas é sobretudo necrófago. Casais desovam com frequência em aquários domésticos, mas as larvas raramente são criadas fora de sistemas dedicados."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "periclimenes-brevicarpalis",
+  "profile": "curated",
+  "scientific_name": "Ancylocaris brevicarpalis",
+  "authority": "Schenkel, 1902",
+  "rank": "species",
+  "synonyms": [
+    "Periclimenes brevicarpalis",
+    "Ancylocaris brevicarpalis"
+  ],
+  "other_names": [
+    {
+      "name": "Glass Anemone Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "White-patched Anemone Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pacific Clown Anemone Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Periclimenes brevicarpalis",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Camarão-de-anêmona de manchas brancas",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 587984,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Ancylocaris"
+  },
+  "family": "Palaemonidae",
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "host_anemone",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hosts_anemone",
+      "needs_host",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "White Spot Anemone Shrimp"
+      ],
+      "summary": "Clear anemone shrimp with white patches that lives in pairs on large host anemones, often beside clownfish.",
+      "description": "This shrimp shares its home with clownfish: on Indo-Pacific reefs it lives on the large anemones that clownfish use, such as carpet and magnificent anemones, and the two live side by side without trouble. The female is much bigger than the male, and a pair usually claims one anemone. WoRMS now places it in the genus Ancylocaris, though the trade still sells it as Periclimenes brevicarpalis. In the aquarium it is a fine addition to a tank built around a large host anemone. It is often confused with the other anemone shrimps, such as the Holthuis and magnificent anemone shrimps.",
+      "care": "For keepers with a mature reef of 75 litres or more and an established large anemone, such as a carpet, bubble-tip or magnificent anemone. All specimens are wild-collected. Keep a pair, or one shrimp, per anemone. It rarely survives without a host: it hides and is eaten. Avoid hawkfish, dottybacks, wrasses and other shrimp-eaters. Clownfish usually accept it, but a very aggressive clownfish can harass it in a small anemone. Acclimate slowly by drip, never use copper, and leave moulted shells.",
+      "feeding": "Eats mucus and scraps from the anemone and plankton. Feed small portions of frozen mysis, brine shrimp or a mixed seafood blend, or small sinking pellets, near the anemone a few times a week.",
+      "behaviour": "Peaceful. A male and a larger female live together on one anemone and rarely leave it. Females carry eggs under the tail; the larvae are planktonic and are not raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-de-anêmona de manchas brancas"
+      ],
+      "summary": "Camarão-de-anêmona transparente com manchas brancas que vive em casal nas anêmonas grandes, muitas vezes ao lado de peixes-palhaço.",
+      "description": "Este camarão divide a casa com os peixes-palhaço: nos recifes do Indo-Pacífico vive nas anêmonas grandes que os palhaços usam, como a carpete e a magnífica, e os dois convivem sem problemas. A fêmea é bem maior que o macho, e o casal costuma ocupar uma anêmona só. O WoRMS hoje o coloca no gênero Ancylocaris, embora o comércio ainda o venda como Periclimenes brevicarpalis. No aquário é um ótimo complemento para um sistema montado em torno de uma anêmona grande. É confundido com os outros camarões-de-anêmona, como o de Holthuis e o magnífico.",
+      "care": "Para quem tem um reef maduro a partir de 75 litros e uma anêmona grande estabelecida, como carpete, bubble tip ou magnífica. Todos vêm da natureza. Mantenha um casal, ou um camarão, por anêmona. Raramente sobrevive sem hospedeiro: se esconde e é comido. Evite peixes-falcão, pseudocromis, bodiões e outros comedores de camarão. Os palhaços costumam aceitá-lo, mas um palhaço muito agressivo pode incomodá-lo numa anêmona pequena. Aclimate devagar por gotejamento, nunca use cobre e deixe as mudas no aquário.",
+      "feeding": "Come muco e sobras da anêmona e plâncton. Ofereça porções pequenas de mysis, artêmia ou mix de frutos do mar congelados, ou ração afundante pequena, perto da anêmona algumas vezes por semana.",
+      "behaviour": "Pacífico. Um macho e uma fêmea maior vivem juntos numa anêmona e quase nunca saem dela. A fêmea carrega os ovos sob a cauda; as larvas são planctônicas e não são criadas em casa."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

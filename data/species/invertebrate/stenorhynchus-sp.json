@@ -1,0 +1,107 @@
+{
+  "id": "stenorhynchus-sp",
+  "profile": "curated",
+  "scientific_name": "Stenorhynchus sp.",
+  "authority": "Lamarck, 1818",
+  "rank": "genus",
+  "family": "Inachoididae",
+  "other_names": [
+    {
+      "name": "Arrow Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Decorator Arrow Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Caranguejo-flecha",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 106914,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenorhynchus"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pest_control",
+      "conspecific_aggressive",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Arrow Crabs"
+      ],
+      "summary": "Arrow crabs sold without a species name: long-legged spider crabs that hunt bristle worms but also take small shrimp, fish and feather dusters.",
+      "description": "Arrow crabs are a small genus of spider crabs with a big reputation among reef keepers as bristle-worm hunters. There are only a handful of species: Stenorhynchus seticornis in the western Atlantic and Caribbean, which is the one nearly always sold, Stenorhynchus lanceolatus in the eastern Atlantic, Stenorhynchus debilis along the Pacific coast of the Americas, and a few rarely seen relatives. All of them live on rocky reefs, often next to anemones, sponges or urchins, and all share the same habits in an aquarium, so a crab sold simply as an arrow crab can be kept the same way whatever its species. It is commonly mistaken for a decorator crab, but arrow crabs carry little or no camouflage on their bodies.",
+      "care": "Easy to keep in a mature tank of 100 litres or more with plenty of rock. Arrow crabs are collected from the wild. Keep one per tank, because two of them fight and tear off each other's legs; lost legs grow back over the following moults. The empty moult looks like a dead crab and can be left in the tank. The thing that most often goes wrong is a predator in the wrong tank: small shrimp, feather dusters and small fish that sleep in the open are eventually caught. Copper kills it, and it needs a slow drip acclimation.",
+      "feeding": "Scavenges and hunts at night. Besides bristle worms, give sinking pellets, frozen mysis or chopped seafood two or three times a week near its hiding place after lights out. Feeding difficulties are rare.",
+      "behaviour": "Slow and mostly nocturnal. It ignores large fish and corals but fights other arrow crabs and preys on small invertebrates and small fish. Breeding in home aquariums does not happen in practice, because the larvae live in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejos-flecha"
+      ],
+      "summary": "Caranguejo-flecha vendido sem espécie definida: caranguejo-aranha de pernas longas que caça vermes-de-fogo, mas também camarões, peixinhos e espirógrafos.",
+      "description": "Os caranguejos-flecha formam um gênero pequeno de caranguejos-aranha com grande fama entre aquaristas como caçadores de vermes-de-fogo. São poucas espécies: Stenorhynchus seticornis, do Atlântico ocidental, Caribe e litoral brasileiro, que é a vendida quase sempre; Stenorhynchus lanceolatus, do Atlântico oriental; Stenorhynchus debilis, da costa pacífica das Américas; e alguns parentes raramente vistos. Todos vivem em fundos rochosos, muitas vezes junto a anêmonas, esponjas ou ouriços, e todos têm os mesmos hábitos no aquário, por isso um exemplar vendido só como caranguejo-flecha pode ser mantido do mesmo jeito, seja qual for a espécie. Costuma ser confundido com caranguejos decoradores, mas os caranguejos-flecha quase não carregam camuflagem no corpo.",
+      "care": "Fácil de manter em aquário maduro de 100 litros ou mais, com bastante rocha. Os exemplares vêm da natureza. Mantenha só um por aquário, porque dois brigam e arrancam as pernas um do outro; as pernas perdidas voltam nas mudas seguintes. A casca da muda parece um caranguejo morto e pode ficar no aquário. O erro mais comum é colocá-lo com presas: camarões pequenos, espirógrafos e peixinhos que dormem expostos acabam caçados. O cobre mata, e a aclimatação deve ser lenta, por gotejamento.",
+      "feeding": "Come restos e caça à noite. Além dos vermes, ofereça ração afundante, mysis congelado ou frutos do mar picados duas ou três vezes por semana, perto do esconderijo, depois que as luzes apagam. Problemas de alimentação são raros.",
+      "behaviour": "Lento e principalmente noturno. Ignora peixes grandes e corais, mas briga com outros caranguejos-flecha e caça invertebrados pequenos e peixinhos. Na prática não se reproduz em aquário doméstico, porque as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

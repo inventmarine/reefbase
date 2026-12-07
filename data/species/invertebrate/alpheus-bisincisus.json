@@ -1,0 +1,101 @@
+{
+  "id": "alpheus-bisincisus",
+  "profile": "curated",
+  "scientific_name": "Alpheus bisincisus",
+  "authority": "De Haan, 1849",
+  "rank": "species",
+  "family": "Alpheidae",
+  "other_names": [
+    {
+      "name": "Red Snapping Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Japanese Pistol Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-pistola japonês",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210537,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Alpheus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "western_pacific",
+    "indo_pacific",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "hides",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Japanese Snapping Shrimp"
+      ],
+      "summary": "Hardy, reef-safe pistol shrimp from the western Pacific that lives in a sand burrow and snaps loudly with its big claw.",
+      "description": "This shrimp entered science in 1849, when Wilhem de Haan described it in the crustacean volume of Fauna Japonica, the survey of Japanese wildlife built on collections from Dutch Japan, and the trade name still points back there. It belongs to the pistol shrimp, whose enlarged claw closes with such speed that it shoots out a water jet and a collapsing bubble with a crack that carries through the whole aquarium. For reef keepers it is a hardy, active burrower that keeps the sand turning over and may move in with a shrimp goby if a suitable one is in the tank, though it also lives without one. It is often confused with the many other red or banded pistol shrimp in the trade, and by its noise with mantis shrimp.",
+      "care": "A good beginner's shrimp for a mature reef tank of 75 litres or more with at least 5 cm of mixed sand and rubble to tunnel in. Rockwork must sit on the bottom glass, because the shrimp undermines anything resting on sand. Animals on sale are wild-collected. Keep one or a mated pair. It moults regularly and stays hidden for a few days afterwards. Copper-based medications kill it, and rapid salinity changes during acclimation are the usual cause of losses, so drip-acclimate slowly. Do not house it with hawkfish, triggerfish, dottybacks or large wrasses.",
+      "feeding": "Eats leftover meaty food and detritus that drift into its burrow. Target a piece of frozen mysis or brine shrimp, or a sinking pellet, at the burrow mouth every day or two, especially in a lightly fed tank. It feeds readily.",
+      "behaviour": "Peaceful with fish and corals but defends its burrow with loud snaps, which can startle small fish and bruise a careless finger. It digs constantly and may move small frags or snails that sit on the sand. If a shrimp goby is present the two may share a burrow, the goby keeping watch while the shrimp digs. Captive breeding is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-pistola japonês"
+      ],
+      "summary": "Camarão-pistola resistente e reef safe do Pacífico ocidental, que vive numa toca na areia e estala alto com a garra grande.",
+      "description": "Este camarão entrou para a ciência em 1849, quando Wilhem de Haan o descreveu no volume de crustáceos da Fauna Japonica, o levantamento da fauna japonesa feito a partir de coleções holandesas no Japão, e o nome comercial ainda lembra essa origem. É um camarão-pistola: a garra maior fecha com tanta velocidade que dispara um jato de água e uma bolha que implode, com um estalo que se ouve no aquário inteiro. Para o aquarista, é um escavador resistente e ativo que mantém a areia sempre revirada e pode passar a dividir a toca com um goby simbionte, se houver um adequado no aquário, embora também viva bem sem ele. É confundido com os muitos outros camarões-pistola vermelhos ou listrados do comércio e, pelo barulho, com o tamarutaca.",
+      "care": "Bom camarão para iniciantes num aquário reef maduro a partir de 75 litros, com pelo menos 5 cm de areia misturada com cascalho para cavar túneis. As rochas precisam estar apoiadas no vidro do fundo, porque o camarão escava por baixo de tudo que fica sobre a areia. Os exemplares à venda vêm da natureza. Mantenha um ou um casal formado. Ele faz a muda com regularidade e fica escondido alguns dias depois. Medicamentos com cobre o matam, e mudanças rápidas de salinidade na aclimatação são a causa habitual das perdas, então aclimate devagar por gotejamento. Não o coloque com peixes-falcão (hawkfish), peixes-porco (triggers), pseudochromis ou bodiões grandes.",
+      "feeding": "Come restos de alimento cárneo e detritos que caem na toca. Ofereça um pedaço de mysis ou artêmia congelada, ou um grânulo afundante, na entrada da toca a cada um ou dois dias, principalmente em aquários com pouca alimentação. Come sem dificuldade.",
+      "behaviour": "Pacífico com peixes e corais, mas defende a toca com estalos fortes, que podem assustar peixes pequenos e machucar um dedo descuidado. Cava o tempo todo e pode deslocar frags ou caramujos que estejam sobre a areia. Se houver um goby simbionte, os dois podem dividir a toca: o goby vigia enquanto o camarão cava. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

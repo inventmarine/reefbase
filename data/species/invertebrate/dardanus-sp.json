@@ -1,0 +1,98 @@
+{
+  "id": "dardanus-sp",
+  "profile": "curated",
+  "scientific_name": "Dardanus sp.",
+  "authority": "Paulson, 1875",
+  "rank": "genus",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Hermit Crab with Anemone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Paguro-anêmona",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 106842,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Dardanus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_snails",
+      "eats_small_crustaceans",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Anemone Hermit Crab"
+      ],
+      "summary": "Large hermit crab that carries small sea anemones on its shell as bodyguards and moves them to each new shell.",
+      "description": "This hermit crab walks around with its own security detail: several small sea anemones fixed to its shell, whose stinging tentacles keep octopus and other predators away. Each time it moves house, it strokes the anemones loose and plants them on the new one, a partnership that has made it a favourite subject of marine biology documentaries. The animals sold under this name are almost always Dardanus pedunculatus, a reef-flat species of the Indo-Pacific, although other Dardanus species reach the trade too. In the aquarium it is one of the few hermits big and bold enough to be watched all day, digging through sand and turning over rubble. It is sometimes confused with the smaller hermit crabs sold as clean-up crew, which behave very differently.",
+      "care": "Easy to keep, but suited to fish-only tanks or reef tanks without small snails, crabs or delicate corals, from about 150 litres. All specimens are wild-collected. One per tank is the rule, because two adults fight over shells. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. The most common problem is underestimating it: it eats snails for their shells, catches small crabs and shrimp, and moves loose frags and rocks, so glue down anything it can push. It is sensitive to copper, like all crustaceans, and should be acclimated slowly.",
+      "feeding": "A scavenger that eats any meaty food. Offer sinking pellets, frozen mysis or a mixed seafood blend a few times a week, more often if there are few leftovers in the tank. It also feeds the anemones on its shell indirectly by sharing scraps. Feeding is never a problem.",
+      "behaviour": "Tolerant of fish but not of small invertebrates, and two of its kind will fight over shells. It is active day and night. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Paguro-anêmona"
+      ],
+      "summary": "Ermitão grande que carrega pequenas anêmonas na concha como guarda-costas e as leva consigo a cada troca de concha.",
+      "description": "Este ermitão anda com a própria escolta: várias anêmonas pequenas presas à concha, cujos tentáculos urticantes afastam polvos e outros predadores. Quando a concha fica pequena, ele solta as anêmonas com as patas e as planta na concha nova, uma parceria que virou cena clássica de documentários sobre o mar. Os animais vendidos com esse nome são quase sempre Dardanus pedunculatus, espécie dos platôs recifais do Indo-Pacífico, embora outras espécies de Dardanus também apareçam no comércio. No aquário é um dos poucos ermitões grandes e ousados o bastante para ficar à vista o dia inteiro, cavando a areia e revirando cascalho. Às vezes é confundido com os ermitões pequenos vendidos para a equipe de limpeza, que têm um comportamento bem diferente.",
+      "care": "Fácil de manter, mas indicado para aquários só de peixes ou reef sem caramujos, caranguejos pequenos ou corais delicados, a partir de uns 150 litros. Todos os exemplares vêm da natureza. Um por aquário é a regra, porque dois adultos brigam por conchas. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é subestimá-lo: ele come caramujos para ficar com a concha, captura caranguejos e camarões pequenos e derruba frags e rochas soltas, então cole tudo o que ele consiga empurrar. Como todo crustáceo, é sensível ao cobre e deve ser aclimatado devagar.",
+      "feeding": "Necrófago que aceita qualquer alimento cárneo. Ofereça ração afundante, mysis ou mix de frutos do mar congelados algumas vezes por semana, com mais frequência se sobrar pouca comida no aquário. As anêmonas da concha aproveitam as sobras que ele espalha. Alimentação nunca é problema.",
+      "behaviour": "Tolera peixes, mas não invertebrados pequenos, e dois da mesma espécie brigam por conchas. Fica ativo de dia e de noite. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

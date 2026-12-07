@@ -1,0 +1,115 @@
+{
+  "id": "panulirus-versicolor",
+  "profile": "curated",
+  "scientific_name": "Panulirus versicolor",
+  "authority": "(Latreille, 1804)",
+  "rank": "species",
+  "family": "Palinuridae",
+  "worms_aphia_id": 210359,
+  "other_names": [
+    {
+      "name": "Painted Spiny Lobster",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Painted Rock Lobster",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Painted Crayfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lagosta-pintada",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Panulirus"
+  },
+  "group": "invertebrate",
+  "subgroup": "lobster",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_clams",
+      "eats_snails",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Painted Spiny Lobster"
+      ],
+      "summary": "Striking spiny lobster sold small that grows to about 40 cm and eats snails, clams, crabs and shrimp; for very large fish-only tanks.",
+      "description": "It is sold as a small juvenile that gives no hint of the 40-centimetre adult it becomes. For a keeper with a very large fish-only system it is a spectacular, long-lived display animal that waves its long antennae from the mouth of a cave. It lives on Indo-West Pacific reefs from the Red Sea to Polynesia, hiding in holes by day and hunting molluscs, crustaceans and other invertebrates at night. Spiny lobsters have no large claws; they defend themselves with spines and by making a loud rasping sound with the base of their antennae. It is confused with other spiny lobsters, such as Panulirus ornatus and Panulirus femoristriga.",
+      "care": "Hardy, but only for a keeper who can give it a fish-only tank of at least 1,000 litres with large caves, because it grows quickly into a lobster of 30 to 40 centimetres. All specimens are wild-collected. Keep one, or several only in a very large system. The thing that most often goes wrong is buying a juvenile for a reef: as it grows it eats snails, clams, crabs, shrimp and sleeping fish, and it moves rock, so it is not reef safe. Build the rockwork on the glass and secure it, cover the tank, acclimate slowly and keep copper out. It hides for several days around each moult.",
+      "feeding": "A scavenger and predator. Feed meaty foods such as mussels, squid, prawns, mixed seafood and sinking pellets two or three times a week, more often for growing juveniles, preferably in the evening. A well-fed lobster is less likely to hunt fish.",
+      "behaviour": "Nocturnal and secretive, it stays in its cave by day with the antennae showing. It is not aggressive toward fish that are too large to catch, but it eats any invertebrate it can handle. Breeding in captivity has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lagosta-pintada"
+      ],
+      "summary": "Lagosta espinhosa chamativa, vendida pequena, que chega a uns 40 cm e come caramujos, mariscos, caranguejos e camarões; para aquários de peixes muito grandes.",
+      "description": "É vendida como um filhote pequeno que não deixa adivinhar o adulto de 40 centímetros em que se transforma. Para quem tem um sistema só de peixes muito grande, é um animal espetacular e longevo, que balança as antenas compridas na entrada da toca. Vive nos recifes do Indo-Pacífico Ocidental, do Mar Vermelho à Polinésia, escondida em buracos de dia, e caça moluscos, crustáceos e outros invertebrados à noite. As lagostas espinhosas não têm garras grandes; defendem-se com os espinhos e com um som áspero e alto produzido na base das antenas. É confundida com outras lagostas espinhosas, como Panulirus ornatus e Panulirus femoristriga.",
+      "care": "Resistente, mas só para quem pode oferecer um aquário de peixes de pelo menos 1.000 litros com tocas grandes, porque ela cresce rápido até 30 a 40 centímetros. Todos os exemplares vêm da natureza. Mantenha uma, ou várias apenas num sistema muito grande. O erro mais comum é comprar um filhote para o reef: ao crescer, ela come caramujos, mariscos, caranguejos, camarões e peixes dormindo, e mexe nas rochas, por isso não é reef safe. Monte a rocha apoiada no vidro e bem firme, tampe o aquário, aclimate devagar e não use cobre. Ela se esconde por vários dias perto de cada muda.",
+      "feeding": "Necrófaga e predadora. Ofereça alimentos cárneos como mexilhão, lula, camarão, mix de frutos do mar e ração afundante duas ou três vezes por semana, com mais frequência para filhotes em crescimento, de preferência à noitinha. Uma lagosta bem alimentada caça menos os peixes.",
+      "behaviour": "Noturna e reservada, fica na toca de dia com as antenas à mostra. Não ataca peixes grandes demais para capturar, mas come qualquer invertebrado que consiga dominar. A reprodução em cativeiro não foi documentada."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

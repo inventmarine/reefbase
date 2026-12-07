@@ -1,0 +1,108 @@
+{
+  "id": "trapezia-sp",
+  "profile": "curated",
+  "scientific_name": "Trapezia sp.",
+  "authority": "Latreille, 1828",
+  "rank": "genus",
+  "family": "Trapeziidae",
+  "worms_aphia_id": 205143,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Trapezia"
+  },
+  "other_names": [
+    {
+      "name": "Coral Guard Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Acro Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pocillopora Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Caranguejo-guardião",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "needs_host",
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Coral Guard Crab"
+      ],
+      "summary": "Small crab that lives its whole life in the branches of a Pocillopora or similar coral, cleaning it and chasing off coral predators.",
+      "description": "It is a bodyguard for corals. Guard crabs live only in the branches of branching corals, mostly Pocillopora, Stylophora and Seriatopora, and field studies have shown that they defend their host against crown-of-thorns starfish by pinching the starfish's tube feet. They also clear sediment from the coral, and in return they eat the coral's mucus and the particles it traps. For reef keepers it is a natural partner for a Pocillopora colony, and it often arrives already living in one. Hobbyists once removed these crabs as coral pests, but they do not eat healthy coral tissue. Several Trapezia species look alike and are sold under one name. It is often confused with other small crabs found in Acropora and with the hairy, coral-eating Cymo crabs.",
+      "care": "Suits a keeper with an established reef tank that already holds a healthy branching stony coral, ideally Pocillopora, Stylophora or Seriatopora; the coral sets the needs, so plan for a stable reef of 100 litres or more. All animals on sale are wild-collected and usually come with a coral. Keep one pair per coral colony; extra crabs fight over the host. Without a host it hides in rock, starves and is usually eaten. It moults inside the coral. Acclimate slowly by drip and never use copper. The thing that most often goes wrong is adding it to a tank without a suitable host coral.",
+      "feeding": "It feeds mainly on its host's mucus and on particles caught in the branches. In a reef tank it also takes fine coral foods and bits of mysis or mixed frozen food that land on the coral. Feeding the coral a few times a week feeds the crab too.",
+      "behaviour": "Peaceful toward fish and other animals away from its coral, but it defends its host against intruders, including other crabs and snails that climb onto it. A colony usually holds one adult pair. Captive breeding is not reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo-guardião"
+      ],
+      "summary": "Caranguejo pequeno que passa a vida nos ramos de um coral como Pocillopora, limpando-o e afastando predadores de corais.",
+      "description": "É um guarda-costas de corais. Os caranguejos-guardiões vivem só entre os ramos de corais ramificados, sobretudo Pocillopora, Stylophora e Seriatopora, e estudos de campo mostraram que defendem o hospedeiro da estrela-coroa-de-espinhos, beliscando os pés ambulacrários da estrela. Também retiram sedimento do coral e, em troca, comem o muco dele e as partículas que ele prende. Para o aquarista é um parceiro natural de uma colônia de Pocillopora e muitas vezes chega já morando nela. Antigamente os aquaristas retiravam esses caranguejos como pragas, mas eles não comem tecido de coral saudável. Várias espécies de Trapezia são parecidas e vendidas com um só nome. Costuma ser confundido com outros caranguejos pequenos que vivem em Acropora e com os caranguejos peludos do gênero Cymo, que comem coral.",
+      "care": "Indicado para quem tem um aquário de recife estabelecido com um coral duro ramificado saudável, de preferência Pocillopora, Stylophora ou Seriatopora; é o coral que define as exigências, então planeje um aquário estável de 100 litros ou mais. Todos os exemplares à venda são coletados na natureza e costumam vir junto com um coral. Mantenha um casal por colônia; caranguejos a mais brigam pelo hospedeiro. Sem hospedeiro ele se esconde na rocha, passa fome e geralmente é comido. Faz a muda dentro do coral. Aclimate devagar por gotejamento e nunca use cobre. O erro mais comum é colocá-lo num aquário sem um coral hospedeiro adequado.",
+      "feeding": "Come principalmente o muco do coral hospedeiro e as partículas presas nos ramos. No aquário também aceita alimento fino para corais e pedacinhos de misis ou mix congelado que caem sobre o coral. Alimentar o coral algumas vezes por semana alimenta o caranguejo também.",
+      "behaviour": "Pacífico com peixes e outros animais longe do seu coral, mas defende o hospedeiro de intrusos, inclusive outros caranguejos e caramujos que sobem nele. Uma colônia costuma abrigar um casal adulto. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

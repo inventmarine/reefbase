@@ -1,0 +1,93 @@
+{
+  "id": "hamopontonia-fungicola",
+  "profile": "curated",
+  "scientific_name": "Hamopontonia fungicola",
+  "authority": "Marin, 2012",
+  "rank": "species",
+  "other_names": [
+    {
+      "name": "Eggshell Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-casca-de-ovo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 764462,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Hamopontonia"
+  },
+  "family": "Palaemonidae",
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 1,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "needs_host",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Egg Shell Shrimp"
+      ],
+      "summary": "Tiny, rarely offered shrimp that lives on the long-tentacle plate coral; for specialists with a healthy host coral.",
+      "description": "Described by science only in 2012, this shrimp lives on the long-tentacle plate coral, Heliofungia actiniformis, hiding among its tentacles, which is where its species name, \"living on mushroom corals\", comes from. It reaches about a centimetre, so in the aquarium it is a curiosity for those who keep its host and like to search for small animals with a torch. Little is known about its biology, and it appears in the trade only now and then, often as a hitchhiker on its host coral. It may be confused with other tiny coral-dwelling shrimps of the family Palaemonidae.",
+      "care": "Only for keepers who already maintain a healthy long-tentacle plate coral in a mature reef of 75 litres or more; without that host it is not expected to survive. All specimens are wild-collected. Keep it with peaceful fish only: any fish that eats small crustaceans will remove it, and even other shrimp can be a threat. Its tiny size makes it easy to lose during acclimation, so drip-acclimate in a small container and transfer it straight onto the host. Never use copper.",
+      "feeding": "Feeds from its host coral, picking at mucus and trapped food. Feeding the host with small frozen foods, such as mysis or a fine coral food, feeds the shrimp too.",
+      "behaviour": "Peaceful and secretive, hidden among the host's tentacles. Pairs may share a host. Its breeding in captivity is not documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão casca-de-ovo"
+      ],
+      "summary": "Camarão minúsculo e raro no comércio que vive no coral Heliofungia; para especialistas que mantêm esse hospedeiro saudável.",
+      "description": "Descrito pela ciência só em 2012, este camarão vive no coral-cogumelo de tentáculos longos, Heliofungia actiniformis, escondido entre os tentáculos, e é daí que vem o nome da espécie, \"que vive em corais-cogumelo\". Chega a cerca de um centímetro, então no aquário é uma curiosidade para quem mantém o hospedeiro e gosta de procurar bichos pequenos com a lanterna. Pouco se sabe sobre a sua biologia, e ele aparece no comércio só de vez em quando, muitas vezes de carona no próprio coral. Pode ser confundido com outros camarões minúsculos de corais da família Palaemonidae.",
+      "care": "Somente para quem já mantém um Heliofungia saudável num reef maduro a partir de 75 litros; sem esse hospedeiro não se espera que sobreviva. Todos vêm da natureza. Mantenha só com peixes pacíficos: qualquer peixe que coma pequenos crustáceos acaba com ele, e até outros camarões podem ser ameaça. Por ser minúsculo, é fácil perdê-lo na aclimatação; aclimate por gotejamento num recipiente pequeno e coloque-o direto sobre o hospedeiro. Nunca use cobre.",
+      "feeding": "Alimenta-se no próprio coral, beliscando o muco e a comida presa nos tentáculos. Ao alimentar o hospedeiro com congelados pequenos, como mysis ou alimento fino para corais, o camarão também come.",
+      "behaviour": "Pacífico e discreto, escondido entre os tentáculos do hospedeiro. Casais podem dividir o mesmo hospedeiro. A reprodução em cativeiro não é documentada."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

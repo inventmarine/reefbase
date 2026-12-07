@@ -1,0 +1,108 @@
+{
+  "id": "rhynchocinetes-uritai",
+  "profile": "curated",
+  "scientific_name": "Rhynchocinetes uritai",
+  "authority": "Kubo, 1942",
+  "rank": "species",
+  "family": "Rhynchocinetidae",
+  "worms_aphia_id": 514386,
+  "other_names": [
+    {
+      "name": "Hinge-beak Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hinge Back Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camel Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão-camelo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Rhynchocinetes"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hinge-beak Shrimp"
+      ],
+      "summary": "Peaceful, group-living hinge-beak shrimp that is easy to keep but nips zoanthids, soft corals and small anemones.",
+      "description": "This is the other camel shrimp: shops sell it under the same name as Rhynchocinetes durbanensis, and the two are hard to tell apart. Like all hinge-beak shrimp it has a long, toothed beak that is jointed at its base and can be raised and lowered. Keepers like it for the same reasons as its relative: it is cheap, tough and lively in a group. It lives in the western Pacific, from Japan and Korea southward, sheltering in rocky crevices by day. Besides Rhynchocinetes durbanensis it is also confused with the peppermint shrimp.",
+      "care": "Hardy and easy to feed, it suits a mature tank of 75 litres or more with plenty of rock to hide in. All specimens are wild-collected. It is happiest in a small group of three to five, and groups squabble far less than most shrimp; a lone animal tends to hide. The thing that most often goes wrong is placing it in a reef with zoanthids, soft corals or small anemones, which it picks at, so it fits best in a fish-only tank with live rock or a reef of hardy stony corals. Acclimate slowly by drip, never use copper in its tank, and expect empty moults every few weeks. Hawkfish, lionfish, triggerfish and large wrasses eat it.",
+      "feeding": "A scavenger that eats almost anything: frozen mysis, brine shrimp, mixed seafood, sinking pellets and flakes. Feed small portions daily or every other day. Well-fed shrimp are less likely to turn to corals and polyps, though feeding does not fully stop the habit.",
+      "behaviour": "Peaceful with fish and with its own kind, it spends the day in a crevice and comes out in numbers when the lights dim or food arrives. It does not clean fish. It nips at zoanthids, soft corals, small anemones and food meant for corals; some keepers use it against small Aiptasia anemones, with mixed results."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-camelo"
+      ],
+      "summary": "Camarão-camelo pacífico, que vive em grupo e é fácil de manter, mas belisca zoantídeos, corais moles e anêmonas pequenas.",
+      "description": "Este é o outro camarão-camelo: as lojas vendem com o mesmo nome do Rhynchocinetes durbanensis, e é difícil distinguir um do outro. Como todo camarão dessa família, tem um bico longo e serrilhado, articulado na base, que pode subir e descer. Os aquaristas gostam dele pelos mesmos motivos do parente: é barato, resistente e animado em grupo. Vive no Pacífico Ocidental, do Japão e da Coreia para o sul, abrigado em fendas das rochas durante o dia. Além do Rhynchocinetes durbanensis, também é confundido com o camarão peppermint.",
+      "care": "Resistente e fácil de alimentar, vai bem em um aquário maduro a partir de 75 litros com bastante rocha para se esconder. Todos os exemplares vêm da natureza. Fica mais à vontade em pequenos grupos de três a cinco, que brigam bem menos que a maioria dos camarões; sozinho, tende a se esconder. O erro mais comum é colocá-lo num reef com zoantídeos, corais moles ou anêmonas pequenas, que ele belisca, por isso combina melhor com um aquário só de peixes com rocha viva ou um reef de corais duros resistentes. Aclimate devagar, por gotejamento, nunca use cobre no aquário dele e conte com mudas vazias a cada poucas semanas. Peixes-falcão (hawkfish), peixes-leão, baiacus-porco (triggers) e bodiões grandes comem esse camarão.",
+      "feeding": "Necrófago que aceita quase tudo: mysis, artêmia e mix de frutos do mar congelados, ração afundante e flocos. Ofereça pequenas porções todo dia ou em dias alternados. Camarões bem alimentados beliscam menos corais e pólipos, mas a alimentação não acaba de vez com o hábito.",
+      "behaviour": "Pacífico com peixes e com outros da mesma espécie, passa o dia numa fenda e sai em grupo quando a luz diminui ou chega comida. Não limpa peixes. Belisca zoantídeos, corais moles, anêmonas pequenas e a comida dos corais; alguns aquaristas usam o camarão contra aiptásias pequenas, com resultados variados."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

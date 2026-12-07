@@ -1,0 +1,113 @@
+{
+  "id": "camposcia-retusa",
+  "profile": "curated",
+  "scientific_name": "Camposcia retusa",
+  "authority": "(Latreille, 1829)",
+  "rank": "species",
+  "family": "Inachidae",
+  "other_names": [
+    {
+      "name": "Spider Decorator Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Velcro Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Decorator Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Caranguejo-aranha decorador",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208891,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Camposcia"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spider Decorator Crab",
+        "Velcro Crab"
+      ],
+      "summary": "Long-legged Indo-Pacific crab that covers its whole body in sponge, algae and debris; fascinating, but often starves without target feeding.",
+      "description": "Few animals take camouflage as far as this one. Every part of its body and legs is covered in hooked hairs, and it dresses itself from head to toe in bits of sponge, algae, hydroids and debris until it looks like a piece of walking rubble. After each moult it picks the old pieces off its discarded shell and replants them on the new one. It lives on reefs across the Indo-Pacific, from the Red Sea to the western Pacific and the Great Barrier Reef, usually in shallow water among rubble and algae, where even experienced divers walk past it. In the trade it is often simply called a decorator crab and confused with the red decorator crab, Schizophrys aspera.",
+      "care": "Best for a keeper with some experience and a calm, mature tank of 75 litres or more. All specimens are wild-collected. It is slow and well hidden, so it loses the race for food against fish and faster crabs, and many quietly starve; that is the thing that most often goes wrong. Keep it with peaceful tankmates only, and never with triggerfish, puffers or large wrasses, which eat it. Provide decorating material such as macroalgae, small sponge pieces and rubble, or it may cut soft corals and zoanthids instead. It moults every few weeks; leave the old shell so it can recover its decorations. Copper kills it; acclimate it slowly.",
+      "feeding": "A scavenger and opportunistic predator. Target-feed small pieces of frozen mysis, chopped seafood or a sinking pellet with tongs or a pipette right in front of it in the evening, three or four times a week. Check that it is actually eating during the first weeks.",
+      "behaviour": "Peaceful, slow and mostly nocturnal; it spends the day motionless among the rocks. It does not bother fish and rarely fights other invertebrates, but keep only one per tank. Breeding does not happen in home aquariums, because the larvae are planktonic."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo-aranha decorador"
+      ],
+      "summary": "Caranguejo de pernas longas do Indo-Pacífico que se cobre inteiro de esponja, alga e detritos; fascinante, mas costuma morrer de fome sem alimentação dirigida.",
+      "description": "Poucos animais levam a camuflagem tão longe. Todo o corpo e as pernas são cobertos de pelos em forma de gancho, e ele se veste da cabeça aos pés com pedaços de esponja, alga, hidroides e detritos até parecer um pedaço de cascalho que anda. Depois de cada muda, tira as peças da casca velha e as replanta na nova. Vive nos recifes de todo o Indo-Pacífico, do Mar Vermelho ao Pacífico ocidental e à Grande Barreira de Corais, geralmente em águas rasas entre cascalho e algas, onde até mergulhadores experientes passam sem vê-lo. No comércio costuma ser chamado só de caranguejo decorador e confundido com o caranguejo decorador vermelho, Schizophrys aspera.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário maduro e tranquilo de 75 litros ou mais. Todos os exemplares vêm da natureza. É lento e bem escondido, perde a disputa pela comida para peixes e caranguejos mais rápidos, e muitos morrem de fome sem ninguém notar; é o erro mais comum. Mantenha-o só com companheiros pacíficos, nunca com peixes-porco (triggers), baiacus ou bodiões grandes, que o comem. Ofereça material para ele se vestir, como macroalgas, pedacinhos de esponja e cascalho, senão ele pode cortar corais moles e zoantídeos. Faz muda a cada poucas semanas; deixe a casca velha para que ele recupere a decoração. O cobre mata; faça a aclimatação lenta.",
+      "feeding": "Necrófago e predador oportunista. Ofereça pedacinhos de mysis congelado, frutos do mar picados ou uma ração afundante com pinça ou pipeta bem na frente dele, ao anoitecer, três ou quatro vezes por semana. Confira se ele está mesmo comendo nas primeiras semanas.",
+      "behaviour": "Pacífico, lento e principalmente noturno; passa o dia imóvel entre as rochas. Não incomoda peixes e raramente briga com outros invertebrados, mas mantenha só um por aquário. Não se reproduz em aquário doméstico, porque as larvas são planctônicas."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "alpheus-soror",
+  "profile": "curated",
+  "scientific_name": "Alpheus soror",
+  "authority": "Bruce, 1999",
+  "rank": "species",
+  "family": "Alpheidae",
+  "other_names": [
+    {
+      "name": "Blue Spot Snapping Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bullseye Pistol Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-pistola olho-de-boi",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 514969,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Alpheus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "hides",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bullseye Snapping Shrimp"
+      ],
+      "summary": "Small, reef-safe pistol shrimp that digs its own burrow under rocks and announces itself with loud clicks from its snapping claw.",
+      "description": "Most people meet this shrimp with their ears first: a sharp crack from the rockwork, loud enough to be heard across the room, that new owners often blame on a cracking heater or a mantis shrimp. The noise comes from one oversized claw that snaps shut so fast it fires a jet of water and a collapsing bubble, which stuns small prey and warns off rivals. Unlike the pistol shrimp sold for goby partnerships, this one is usually kept on its own or as a pair that shares a single tunnel, so it suits tanks without a watchman goby. Reef keepers value it as a tireless digger that turns over the sand under rock ledges and cleans up food that falls into crevices. It is often confused with other small pistol shrimp sold under the same snapping-shrimp names, and by sound alone with mantis shrimp.",
+      "care": "Easy for a beginner in a mature reef tank of 75 litres or more with a sand bed at least 5 cm deep and rock resting firmly on the glass bottom, not on the sand, so its digging cannot topple the aquascape. All animals on sale are wild-collected. Keep one shrimp or a pair; two unrelated adults may fight. It moults regularly and hides for a few days afterwards, which is normal. The thing that most often goes wrong is chemistry: copper kills it, and like other shrimp it needs slow drip acclimation and stable salinity. Hawkfish, triggerfish, large wrasses and dottybacks hunt small shrimp.",
+      "feeding": "A scavenger that takes meaty foods and detritus. Most of what it eats falls into its burrow by chance, but in a clean tank add a few pieces of frozen mysis or a sinking pellet near the burrow entrance every day or two. Feeding is rarely a problem once the shrimp has settled.",
+      "behaviour": "Peaceful toward fish and corals, though it snaps at anything that pokes into its burrow, including small shrimp and the aquarist's fingers. It works mostly out of sight, reshaping its tunnels day and night, and a pair takes turns at the entrance. Breeding in home aquariums is rare and the larvae are not usually raised."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-pistola olho-de-boi"
+      ],
+      "summary": "Pequeno camarão-pistola reef safe que cava a própria toca sob as rochas e se anuncia com estalos altos da garra.",
+      "description": "Quase todo mundo conhece este camarão pelo ouvido: um estalo seco vindo das rochas, alto o bastante para ser ouvido do outro lado da sala, que muitos aquaristas confundem com o vidro do aquecedor rachando ou com um tamarutaca. O som vem de uma garra enorme que fecha tão depressa que dispara um jato de água e uma bolha que implode, atordoando pequenas presas e afastando rivais. Ao contrário dos camarões-pistola vendidos para viver com gobies, este costuma ser mantido sozinho ou em casal dividindo um mesmo túnel, então serve para aquários sem goby vigia. Para quem tem aquário marinho, é um escavador incansável que revira a areia sob as rochas e aproveita a comida que cai nas frestas. É confundido com outros camarões-pistola pequenos vendidos com os mesmos nomes e, só pelo som, com o tamarutaca.",
+      "care": "Fácil para iniciantes num aquário reef maduro a partir de 75 litros, com leito de areia de pelo menos 5 cm e as rochas apoiadas direto no vidro do fundo, não sobre a areia, para que as escavações não derrubem a montagem. Todos os exemplares à venda vêm da natureza. Mantenha um camarão ou um casal; dois adultos estranhos podem brigar. Ele faz a muda com frequência e passa alguns dias escondido depois, o que é normal. O erro mais comum é químico: cobre mata o camarão, e ele precisa de aclimatação lenta por gotejamento e salinidade estável. Peixes-falcão (hawkfish), peixes-porco (triggers), bodiões grandes e pseudochromis caçam camarões pequenos.",
+      "feeding": "Um necrófago que aceita alimentos cárneos e detritos. Boa parte do que come cai por acaso na toca, mas num aquário limpo ofereça alguns mysis congelados ou um grânulo afundante perto da entrada a cada um ou dois dias. Depois de adaptado, raramente dá trabalho para comer.",
+      "behaviour": "Pacífico com peixes e corais, mas estala contra tudo que entra na toca, inclusive camarões pequenos e os dedos do aquarista. Trabalha quase sempre escondido, refazendo os túneis de dia e de noite, e o casal se reveza na entrada. A reprodução em aquário doméstico é rara e as larvas não costumam ser criadas."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

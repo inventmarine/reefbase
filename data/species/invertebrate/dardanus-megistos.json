@@ -1,0 +1,102 @@
+{
+  "id": "dardanus-megistos",
+  "profile": "curated",
+  "scientific_name": "Dardanus megistos",
+  "authority": "(Herbst, 1804)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "White-spotted Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-vermelho-gigante",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208700,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Dardanus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_snails",
+      "eats_small_crustaceans",
+      "eats_small_fish",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Giant Red Hermit Crab"
+      ],
+      "summary": "One of the largest reef hermit crabs; a powerful predator and scavenger for big fish-only tanks, never for reefs.",
+      "description": "This is one of the largest hermit crabs on coral reefs, able to fill a big triton or helmet shell, and it is strong enough to crack open snails and catch sleeping fish. Its size and confidence make it a striking display animal in public aquariums and large predator tanks, where it roams openly instead of hiding. It ranges across the Indo-Pacific from the Red Sea to Hawaii, living on sand and rubble around reefs and seagrass beds. Hobbyists often buy it small without realising how big and destructive it becomes. It is commonly confused with the blue knee hermit crab and other large Dardanus species.",
+      "care": "Suited only to large fish-only or predator tanks of 400 litres or more with robust fish. All specimens are wild-collected. Keep one per tank. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. The usual mistake is adding a juvenile to a reef tank: as it grows it eats snails, crabs, shrimp and small or sleeping fish, and it bulldozes rockwork. It is sensitive to copper like all crustaceans.",
+      "feeding": "An opportunistic predator and scavenger. Feed sinking pellets, frozen mysis or chunks of fish and shellfish two or three times a week; a well-fed crab is less likely to hunt tankmates. It never has feeding problems.",
+      "behaviour": "Aggressive toward anything it can overpower, mostly at night. Two adults fight over shells and should not share a tank. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-vermelho-gigante"
+      ],
+      "summary": "Um dos maiores ermitões de recife; predador e necrófago poderoso para aquários grandes só de peixes, nunca para reef.",
+      "description": "É um dos maiores ermitões dos recifes de coral, capaz de ocupar uma concha grande de tritão ou de capacete, e forte o bastante para quebrar caramujos e pegar peixes dormindo. O tamanho e a confiança o tornam um animal de destaque em aquários públicos e em aquários grandes de predadores, onde passeia à vista em vez de se esconder. Ocorre em todo o Indo-Pacífico, do Mar Vermelho ao Havaí, em fundos de areia e cascalho junto a recifes e pradarias marinhas. Muitos aquaristas o compram pequeno sem saber o quanto ele cresce e destrói. É confundido com o paguro-joelho-azul e outras espécies grandes de Dardanus.",
+      "care": "Indicado apenas para aquários grandes só de peixes ou de predadores, a partir de 400 litros, com peixes robustos. Todos os exemplares vêm da natureza. Mantenha um por aquário. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro comum é colocar um filhote num aquário reef: conforme cresce, ele come caramujos, caranguejos, camarões e peixes pequenos ou adormecidos, e derruba a rochagem. É sensível ao cobre como todo crustáceo.",
+      "feeding": "Predador e necrófago oportunista. Ofereça ração afundante, mysis ou pedaços de peixe e frutos do mar duas ou três vezes por semana; um ermitão bem alimentado caça menos os companheiros. Nunca tem problemas de alimentação.",
+      "behaviour": "Agressivo com tudo o que consegue dominar, principalmente à noite. Dois adultos brigam por conchas e não devem dividir o aquário. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

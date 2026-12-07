@@ -1,0 +1,112 @@
+{
+  "id": "mithraculus-forceps",
+  "profile": "curated",
+  "scientific_name": "Mithraculus forceps",
+  "authority": "A. Milne-Edwards, 1875",
+  "rank": "species",
+  "family": "Mithracidae",
+  "other_names": [
+    {
+      "name": "Red Ridged Clinging Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Mithrax Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Caranguejo mitrax",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Caranguejo-vermelho",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 421988,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Mithraculus"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "nori",
+        "algae",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "pest_control",
+      "hides",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Ridged Clinging Crab",
+        "Red Mithrax Crab"
+      ],
+      "summary": "Small, peaceful Atlantic clinging crab that grazes bubble and hair algae; a staple of the clean-up crew in Brazil and the Caribbean.",
+      "description": "This little crab is one of the few animals that will eat bubble algae, the green marbles that can spread over the rockwork of a reef tank, and that alone earns it a place in many clean-up crews. In Brazil it is the clinging crab most often sold, because it lives along the Brazilian coast as well as in the Caribbean and up to the southeastern United States, hiding in rubble, coral heads and among sponges in shallow water. It has also drawn the interest of researchers, who have raised it from larvae in the laboratory as a candidate for sustainable aquaculture of ornamental crabs. It is closely related to, and often sold beside, the emerald crab, Mithraculus sculptus.",
+      "care": "An easy crab for a beginner with a mature tank of 40 litres or more and plenty of live rock. Specimens in the trade are collected from the wild. One crab is enough for a small tank; in larger tanks several can share the rockwork if there are enough hiding places. It moults every few weeks and leaves a complete empty shell behind. The thing that most often goes wrong is hunger: when algae and leftovers run out, it may start to pick at zoanthids and fleshy corals, so feed it rather than relying on the tank to sustain it. Copper kills it, and it should be acclimated slowly.",
+      "feeding": "Grazes bubble algae, hair algae and the film on rocks, and scavenges leftovers. Supplement with a small piece of nori or an algae pellet two or three times a week, plus an occasional piece of frozen mysis. A well-fed crab is far less likely to nibble corals.",
+      "behaviour": "Shy and peaceful. It clings inside crevices by day and comes out to graze at night. It rarely bothers fish or other invertebrates, though two crabs may squabble over the same cave. Females carry eggs under the abdomen; the larvae are planktonic, and raising them is a laboratory project rather than something done in home tanks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo mitrax"
+      ],
+      "summary": "Caranguejo pequeno e pacífico do Atlântico que come algas-bolha e algas filamentosas; presença comum na equipe de limpeza no Brasil e no Caribe.",
+      "description": "Este caranguejo pequeno é um dos poucos animais que comem algas-bolha (Valonia), aquelas bolinhas verdes que podem tomar as rochas de um aquário marinho, e só isso já garante a ele um lugar em muitas equipes de limpeza. No Brasil é o mitrax mais vendido, porque vive no nosso litoral, além do Caribe e do sudeste dos Estados Unidos, escondido em cascalho, cabeças de coral e entre esponjas em águas rasas. Também chamou a atenção de pesquisadores brasileiros, que o criaram em laboratório desde a larva como candidato à aquicultura sustentável de caranguejos ornamentais. É parente próximo do caranguejo esmeralda, Mithraculus sculptus, e muitas vezes vendido ao lado dele.",
+      "care": "Caranguejo fácil, bom para iniciantes com aquário maduro de 40 litros ou mais e bastante rocha viva. Os exemplares à venda vêm da natureza. Um caranguejo basta para um aquário pequeno; em aquários maiores, vários podem dividir as rochas se houver esconderijos suficientes. Ele faz muda a cada poucas semanas e deixa uma casca inteira vazia. O erro mais comum é a fome: quando as algas e as sobras acabam, ele pode começar a beliscar zoantídeos e corais carnosos, então alimente-o em vez de contar só com o aquário. O cobre mata, e a aclimatação deve ser lenta.",
+      "feeding": "Pasta algas-bolha, algas filamentosas e a película das rochas, e come sobras. Complemente com um pedaço pequeno de nori ou uma ração de algas duas ou três vezes por semana, e de vez em quando um pouco de mysis congelado. Bem alimentado, raramente mexe nos corais.",
+      "behaviour": "Tímido e pacífico. Fica agarrado nas fendas durante o dia e sai para pastar à noite. Quase nunca incomoda peixes ou outros invertebrados, embora dois caranguejos possam disputar a mesma toca. As fêmeas carregam ovos sob o abdômen; as larvas são planctônicas, e criá-las é trabalho de laboratório, não de aquário doméstico."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

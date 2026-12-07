@@ -713,6 +713,623 @@
     "australiae"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "dardanus-sp",
+   "base": "Dardanus hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "dardanus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ancylomenes-holthuisi",
+   "base": "Ancylomenes holthuisi shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "ancylomenes",
+    "holthuisi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenorhynchus-seticornis",
+   "base": "Stenorhynchus seticornis crab",
+   "colour_term": "crab",
+   "match": [
+    "stenorhynchus",
+    "seticornis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "odontodactylus-sp",
+   "base": "Odontodactylus mantis shrimp",
+   "colour_term": "mantis shrimp",
+   "match": [
+    "odontodactylus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenopus-tenuirostris",
+   "base": "Stenopus tenuirostris shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus",
+    "tenuirostris"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenopus-zanzibaricus",
+   "base": "Stenopus zanzibaricus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus",
+    "zanzibaricus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dardanus-guttatus",
+   "base": "Dardanus guttatus hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "dardanus",
+    "guttatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenopus-cyanoscelis",
+   "base": "Stenopus cyanoscelis shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus",
+    "cyanoscelis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "enoplometopus-sp",
+   "base": "Enoplometopus lobster",
+   "colour_term": "lobster",
+   "match": [
+    "enoplometopus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "alpheus-soror",
+   "base": "Alpheus soror shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "alpheus",
+    "soror"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gnathophyllum-americanum",
+   "base": "Gnathophyllum americanum shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "gnathophyllum",
+    "americanum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenopus-sp",
+   "base": "Stenopus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhynchocinetes-durbanensis",
+   "base": "Rhynchocinetes durbanensis shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "rhynchocinetes",
+    "durbanensis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "mithraculus-forceps",
+   "base": "Mithraculus forceps crab",
+   "colour_term": "crab",
+   "match": [
+    "mithraculus",
+    "forceps"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenopus-pyrsonotus",
+   "base": "Stenopus pyrsonotus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus",
+    "pyrsonotus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "odontodactylus-scyllarus",
+   "base": "Odontodactylus scyllarus mantis shrimp",
+   "colour_term": "mantis shrimp",
+   "match": [
+    "odontodactylus",
+    "scyllarus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "allogalathea-elegans",
+   "base": "Allogalathea elegans lobster",
+   "colour_term": "lobster",
+   "match": [
+    "allogalathea",
+    "elegans"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "enoplometopus-daumi",
+   "base": "Enoplometopus daumi lobster",
+   "colour_term": "lobster",
+   "match": [
+    "enoplometopus",
+    "daumi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenorhynchus-sp",
+   "base": "Stenorhynchus crab",
+   "colour_term": "crab",
+   "match": [
+    "stenorhynchus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "clibanarius-tricolor",
+   "base": "Clibanarius tricolor hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "clibanarius",
+    "tricolor"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "calcinus-laevimanus",
+   "base": "Calcinus laevimanus hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "calcinus",
+    "laevimanus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hamopontonia-fungicola",
+   "base": "Hamopontonia fungicola shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "hamopontonia",
+    "fungicola"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "calcinus-elegans",
+   "base": "Calcinus elegans hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "calcinus",
+    "elegans"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "mithraculus-sculptus",
+   "base": "Mithraculus sculptus crab",
+   "colour_term": "crab",
+   "match": [
+    "mithraculus",
+    "sculptus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dardanus-megistos",
+   "base": "Dardanus megistos hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "dardanus",
+    "megistos"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenopus-scutellatus",
+   "base": "Stenopus scutellatus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus",
+    "scutellatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "clibanarius-sp",
+   "base": "Clibanarius hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "clibanarius"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ciliopagurus-strigatus",
+   "base": "Ciliopagurus strigatus hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "ciliopagurus",
+    "strigatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hymenocera-elegans",
+   "base": "Hymenocera elegans shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "hymenocera",
+    "elegans"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hymenocera-picta",
+   "base": "Hymenocera picta shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "hymenocera",
+    "picta"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "urocaridella-antonbruunii",
+   "base": "Urocaridella antonbruunii shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "urocaridella",
+    "antonbruunii"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhynchocinetes-uritai",
+   "base": "Rhynchocinetes uritai shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "rhynchocinetes",
+    "uritai"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "alpheus-bisincisus",
+   "base": "Alpheus bisincisus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "alpheus",
+    "bisincisus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lysmata-kuekenthali",
+   "base": "Lysmata kuekenthali shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "lysmata",
+    "kuekenthali"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gonodactylaceus-sp",
+   "base": "Gonodactylaceus mantis shrimp",
+   "colour_term": "mantis shrimp",
+   "match": [
+    "gonodactylaceus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ancylomenes-magnificus",
+   "base": "Ancylomenes magnificus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "ancylomenes",
+    "magnificus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "schizophrys-aspera",
+   "base": "Schizophrys aspera crab",
+   "colour_term": "crab",
+   "match": [
+    "schizophrys",
+    "aspera"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "panulirus-versicolor",
+   "base": "Panulirus versicolor lobster",
+   "colour_term": "lobster",
+   "match": [
+    "panulirus",
+    "versicolor"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stenorhynchus-debilis",
+   "base": "Stenorhynchus debilis crab",
+   "colour_term": "crab",
+   "match": [
+    "stenorhynchus",
+    "debilis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ancylomenes-pedersoni",
+   "base": "Ancylomenes pedersoni shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "ancylomenes",
+    "pedersoni"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lysmata-wurdemanni",
+   "base": "Lysmata wurdemanni shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "lysmata",
+    "wurdemanni"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lybia-sp",
+   "base": "Lybia crab",
+   "colour_term": "crab",
+   "match": [
+    "lybia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "neopetrolisthes-maculatus",
+   "base": "Neopetrolisthes maculatus crab",
+   "colour_term": "crab",
+   "match": [
+    "neopetrolisthes",
+    "maculatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "neopetrolisthes-ohshimai",
+   "base": "Neopetrolisthes ohshimai crab",
+   "colour_term": "crab",
+   "match": [
+    "neopetrolisthes",
+    "ohshimai"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "petrolisthes-galathinus",
+   "base": "Petrolisthes galathinus crab",
+   "colour_term": "crab",
+   "match": [
+    "petrolisthes",
+    "galathinus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "enoplometopus-occidentalis",
+   "base": "Enoplometopus occidentalis lobster",
+   "colour_term": "lobster",
+   "match": [
+    "enoplometopus",
+    "occidentalis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "percnon-gibbesi",
+   "base": "Percnon gibbesi crab",
+   "colour_term": "crab",
+   "match": [
+    "percnon",
+    "gibbesi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "saron-marmoratus",
+   "base": "Saron marmoratus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "saron",
+    "marmoratus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paguristes-cadenati",
+   "base": "Paguristes cadenati hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "paguristes",
+    "cadenati"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "thor-amboinensis",
+   "base": "Thor amboinensis shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "thor",
+    "amboinensis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "alpheus-sp",
+   "base": "Alpheus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "alpheus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "alpheus-randalli",
+   "base": "Alpheus randalli shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "alpheus",
+    "randalli"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "camposcia-retusa",
+   "base": "Camposcia retusa crab",
+   "colour_term": "crab",
+   "match": [
+    "camposcia",
+    "retusa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "allogalathea-sp",
+   "base": "Allogalathea lobster",
+   "colour_term": "lobster",
+   "match": [
+    "allogalathea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "manucomplanus-varians",
+   "base": "Manucomplanus varians hermit crab",
+   "colour_term": "hermit crab",
+   "match": [
+    "manucomplanus",
+    "varians"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liomera-sp",
+   "base": "Liomera crab",
+   "colour_term": "crab",
+   "match": [
+    "liomera"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "alpheus-bellulus",
+   "base": "Alpheus bellulus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "alpheus",
+    "bellulus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "leander-plumosus",
+   "base": "Leander plumosus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "leander",
+    "plumosus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "trapezia-sp",
+   "base": "Trapezia crab",
+   "colour_term": "crab",
+   "match": [
+    "trapezia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "anclyomenes-venustus",
+   "base": "Ancylomenes venustus shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "ancylomenes",
+    "venustus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "periclimenes-brevicarpalis",
+   "base": "Periclimenes brevicarpalis shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "periclimenes",
+    "brevicarpalis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "clibanarius-virescens",
+   "base": "Clibanarius virescens",
+   "colour_term": "hermit crab",
+   "match": [
+    "clibanarius",
+    "virescens"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "urocaridella-sp",
+   "base": "Urocaridella shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "urocaridella"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

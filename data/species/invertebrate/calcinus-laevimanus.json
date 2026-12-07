@@ -1,0 +1,102 @@
+{
+  "id": "calcinus-laevimanus",
+  "profile": "curated",
+  "scientific_name": "Calcinus laevimanus",
+  "authority": "(Randall, 1840)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Zebra Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Left-handed Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-zebra",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208669,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Calcinus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dwarf Zebra Hermit Crab"
+      ],
+      "summary": "Small Indo-Pacific hermit crab with one oversized left claw; a hardy algae and detritus grazer for reef tanks.",
+      "description": "Its English nickname, the left-handed hermit crab, comes from its unusual build: the left claw is far bigger than the right and is used to block the shell entrance like a door. It is one of the most abundant hermits of Indo-Pacific tide pools and shallow reef flats, from East Africa to Hawaii, and is a familiar sight to anyone who has turned over rocks on a tropical shore. In reef tanks it is a tough little grazer that cleans rock surfaces and coral bases. It is commonly confused with the blue leg and electric blue hermits.",
+      "care": "Easy and suited to beginners, in reef or fish-only tanks from about 20 litres; keep roughly one per 20 litres so there is enough algae and detritus. All specimens are wild-collected. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. What most often goes wrong is a shortage of shells: a hermit that needs a bigger home may kill a snail to take its shell. Acclimate slowly by drip and never use copper in its tank.",
+      "feeding": "Grazes film algae, hair algae and detritus, and picks up leftover food. In a clean tank, add a pinch of sinking pellets or a small piece of nori two or three times a week so it does not starve. Feeding is rarely a problem.",
+      "behaviour": "Peaceful toward fish and corals. It is a little more assertive than Clibanarius hermits and is more likely to attack snails when shells are scarce. Several can share a tank. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-zebra"
+      ],
+      "summary": "Ermitão pequeno do Indo-Pacífico com uma garra esquerda enorme; pastador resistente de algas e detritos para aquários reef.",
+      "description": "Em inglês ele é chamado de ermitão canhoto por causa da sua anatomia curiosa: a garra esquerda é muito maior que a direita e serve como porta para fechar a entrada da concha. É um dos ermitões mais abundantes das poças de maré e platôs rasos do Indo-Pacífico, da África Oriental ao Havaí, e figura conhecida para quem já virou pedras numa praia tropical. No aquário reef é um pequeno pastador resistente que limpa a superfície das rochas e a base dos corais. É confundido com o ermitão-pata-azul e o ermitão-azul-elétrico.",
+      "care": "Fácil e indicado para iniciantes, em aquários reef ou só de peixes a partir de uns 20 litros; mantenha cerca de um a cada 20 litros para haver alga e detrito suficientes. Todos os exemplares vêm da natureza. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é faltar concha: um ermitão que precisa de casa maior pode matar um caramujo para tomar a concha dele. Aclimate devagar, por gotejamento, e nunca use cobre no aquário.",
+      "feeding": "Pasta alga filamentosa, filme de algas e detritos, e aproveita as sobras de comida. Num aquário muito limpo, ofereça uma pitada de ração afundante ou um pedacinho de nori duas ou três vezes por semana para ele não passar fome. Alimentação raramente é problema.",
+      "behaviour": "Pacífico com peixes e corais. É um pouco mais atrevido que os Clibanarius e tem mais chance de atacar caramujos quando faltam conchas. Vários podem dividir o aquário. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

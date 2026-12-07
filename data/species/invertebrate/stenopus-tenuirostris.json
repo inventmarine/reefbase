@@ -1,0 +1,109 @@
+{
+  "id": "stenopus-tenuirostris",
+  "profile": "curated",
+  "scientific_name": "Stenopus tenuirostris",
+  "authority": "De Man, 1888",
+  "rank": "species",
+  "family": "Stenopodidae",
+  "other_names": [
+    {
+      "name": "Blue Coral Banded Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Banded Coral Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue Boxing Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão-boxeador-azul",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210368,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "max_size_cm": 4,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Boxer Shrimp"
+      ],
+      "summary": "Small, shy boxer shrimp from the Indo-Pacific. Safe with corals, but fights its own kind and may catch tiny crustaceans.",
+      "description": "The only boxer shrimp whose body is blue, and one of the less often seen members of its family in the trade, so it tends to sell out quickly when a shipment arrives. Like its relatives it carries its big third pair of claws raised in front of the body, the pose that gave the boxer shrimps their name. It lives deeper and more hidden than the common banded coral shrimp, in caves and under ledges on reef slopes from East Africa to the western Pacific, and is usually seen in pairs. In the aquarium it is a hardy scavenger that also hunts small bristleworms. It is confused with the banded coral shrimp, Stenopus hispidus, and the gold boxer shrimp, Stenopus zanzibaricus.",
+      "care": "Suits a beginner with a mature reef of 75 litres or more that offers caves and overhangs. All specimens are wild-collected. Keep one or a confirmed pair: two unpaired boxer shrimp fight, and it should not share a tank with other Stenopus species. It is smaller and more timid than the banded coral shrimp and spends much of the day in the rockwork, so it needs places to hide near the front. The most common loss comes from fast acclimation: drip-acclimate over an hour, and never use copper. It moults every few weeks and hides until the new shell hardens; leave the old shell in the tank.",
+      "feeding": "A scavenger that takes small meaty foods: frozen mysis, brine shrimp, chopped seafood and sinking pellets, two or three times a week, placed near its cave if it is shy. It also picks at leftovers and small worms in the rock. Feeding is rarely a problem once it has settled.",
+      "behaviour": "Peaceful toward fish and corals, aggressive toward other boxer shrimp. Pairs share a crevice; the female is the larger animal. It is mostly active at dusk and at night. A pair spawns after the female moults, but the long-lived larvae are not raised in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-boxeador-azul"
+      ],
+      "summary": "Camarão-boxeador pequeno e tímido do Indo-Pacífico. Poupa os corais, mas briga com a própria espécie e pode caçar crustáceos minúsculos.",
+      "description": "É o único camarão-boxeador de corpo azul e um dos membros da família que menos aparecem no comércio, por isso costuma esgotar logo que chega um lote. Como os parentes, carrega o enorme terceiro par de pinças erguido à frente do corpo, a postura que deu nome aos camarões-boxeadores. Vive mais fundo e mais escondido que o Stenopus hispidus, em tocas e sob saliências nas encostas do recife, da África Oriental ao Pacífico Ocidental, e quase sempre aparece em casal. No aquário é um necrófago resistente que também caça pequenos vermes-de-cerdas. É confundido com o Stenopus hispidus e com o Stenopus zanzibaricus.",
+      "care": "Serve para iniciantes com um aquário marinho maduro a partir de 75 litros, com tocas e saliências. Todos os exemplares são coletados na natureza. Mantenha um animal ou um casal já formado: dois boxeadores sem par brigam, e ele não deve dividir o aquário com outras espécies de Stenopus. É menor e mais tímido que o Stenopus hispidus e passa boa parte do dia entre as rochas, então precisa de esconderijos perto da frente do aquário. A perda mais comum vem da aclimatação rápida: aclimate por gotejamento durante uma hora e nunca use cobre. Troca de exoesqueleto a cada poucas semanas e se esconde até a nova carapaça endurecer; deixe a muda velha no aquário.",
+      "feeding": "Necrófago que aceita alimentos cárneos pequenos: mysis, artêmia, frutos do mar picados congelados e ração afundante, duas ou três vezes por semana, colocados perto da toca se ele for tímido. Também cata sobras e pequenos vermes na rocha. Depois de adaptado, raramente dá trabalho para comer.",
+      "behaviour": "Pacífico com peixes e corais, agressivo com outros camarões-boxeadores. O casal divide a mesma fenda; a fêmea é a maior. É ativo principalmente ao entardecer e à noite. O casal desova depois da muda da fêmea, mas as larvas, de vida longa no plâncton, não são criadas em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

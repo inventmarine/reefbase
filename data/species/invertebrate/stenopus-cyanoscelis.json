@@ -1,0 +1,105 @@
+{
+  "id": "stenopus-cyanoscelis",
+  "profile": "curated",
+  "scientific_name": "Stenopus cyanoscelis",
+  "authority": "Goy, 1984",
+  "rank": "species",
+  "family": "Stenopodidae",
+  "other_names": [
+    {
+      "name": "Blue Legged Yellow Coral Banded Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Banded Coral Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão-boxeador-de-pernas-azuis",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210365,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "max_size_cm": 5,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue-legged Boxer Shrimp"
+      ],
+      "summary": "Colourful western Pacific boxer shrimp. Safe with corals and fish, but fights other boxer shrimp and may catch very small crustaceans.",
+      "description": "One of the most colourful boxer shrimps and a regular in Australian and Indonesian shipments, often sold as a matched pair. The species was described in 1984, and its scientific name, meaning blue legs, points to the trait that sets it apart from the other yellow boxer shrimps. Like its relatives it holds its long third claws raised in front of it. It lives in pairs in crevices and under coral heads on reefs of the western Pacific, including the Great Barrier Reef and the Coral Sea. In the aquarium it is as hardy as the banded coral shrimp but usually less bold. It is confused with Stenopus zanzibaricus and Stenopus scutellatus.",
+      "care": "Suitable for a beginner with a mature reef of 75 litres or more and plenty of rockwork. All specimens are wild-collected. Keep one or a known pair; unpaired boxer shrimp fight, and mixing Stenopus species ends the same way. The usual mistake is a quick transfer: drip-acclimate for an hour, keep salinity stable and never dose copper. It moults every few weeks and hides afterwards. Large wrasses, hawkfish, lionfish and triggerfish will eat it.",
+      "feeding": "A scavenger that takes frozen mysis, brine shrimp, chopped seafood and sinking pellets. Feed a small portion every day or every other day, near its cave until it comes out to feed. It also cleans up leftovers. Feeding difficulties are rare.",
+      "behaviour": "Peaceful with fish and corals, aggressive to its own kind. Pairs live together in one crevice and stay mostly hidden by day, coming out at dusk. The female carries eggs after moulting; the larvae are not raised in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-boxeador-de-pernas-azuis"
+      ],
+      "summary": "Camarão-boxeador colorido do Pacífico Ocidental. Poupa corais e peixes, mas briga com outros boxeadores e pode pegar crustáceos muito pequenos.",
+      "description": "Um dos camarões-boxeadores mais coloridos e presença frequente nas remessas da Austrália e da Indonésia, muitas vezes vendido em casal. A espécie foi descrita em 1984, e o nome científico, que quer dizer pernas azuis, aponta o traço que a separa dos outros boxeadores amarelos. Como os parentes, mantém o longo terceiro par de pinças erguido à frente. Vive em casal em fendas e sob cabeças de coral nos recifes do Pacífico Ocidental, incluindo a Grande Barreira de Corais e o Mar de Coral. No aquário é tão resistente quanto o Stenopus hispidus, mas costuma ser menos ousado. É confundido com o Stenopus zanzibaricus e com o Stenopus scutellatus.",
+      "care": "Adequado para iniciantes com um aquário marinho maduro a partir de 75 litros e bastante rocha. Todos os exemplares são coletados na natureza. Mantenha um animal ou um casal conhecido; boxeadores sem par brigam, e misturar espécies de Stenopus termina do mesmo jeito. O erro mais comum é a transferência rápida: aclimate por gotejamento durante uma hora, mantenha a salinidade estável e nunca use cobre. Troca de exoesqueleto a cada poucas semanas e se esconde depois. Bodiões grandes, peixes-falcão, peixes-leão e peixes-porco o comem.",
+      "feeding": "Necrófago que aceita mysis, artêmia, frutos do mar picados congelados e ração afundante. Dê uma porção pequena todo dia ou em dias alternados, perto da toca até ele sair para comer. Também limpa as sobras. Raramente tem dificuldade para se alimentar.",
+      "behaviour": "Pacífico com peixes e corais, agressivo com a própria espécie. O casal vive na mesma fenda e fica quase sempre escondido de dia, saindo ao entardecer. A fêmea carrega os ovos depois da muda; as larvas não são criadas em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "stenopus-scutellatus",
+  "profile": "curated",
+  "scientific_name": "Stenopus scutellatus",
+  "authority": "Rankin, 1898",
+  "rank": "species",
+  "family": "Stenopodidae",
+  "other_names": [
+    {
+      "name": "Gold Banded Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Golden Coral Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-boxeador-dourado",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 421664,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "max_size_cm": 5,
+    "behaviour": [
+      "cleaner",
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Coral Banded Shrimp"
+      ],
+      "summary": "Hardy Caribbean boxer shrimp in gold and red. Safe with corals and fish, but fights other boxer shrimp and may take tiny crustaceans.",
+      "description": "The Atlantic's own gold boxer shrimp, found from Bermuda and Florida through the Caribbean to the coast of Brazil, where it shares reefs with the more widespread banded coral shrimp. Like all boxer shrimps it raises its long third claws in front of its face. Pairs live in crevices on reefs and run cleaning stations for passing fish. It is smaller and usually calmer than the banded coral shrimp and adapts readily to aquarium life, which has made it a common choice for keepers who want a boxer shrimp in warmer colours. It is often confused with the Zanzibar boxer shrimp, Stenopus zanzibaricus, and the blue-legged boxer shrimp, Stenopus cyanoscelis.",
+      "care": "A good beginner shrimp for a mature reef or fish-only tank of 75 litres or more with ledges and caves. All specimens are wild-collected. Keep one or a known pair, without other Stenopus. Unpaired animals fight, and a mismatched pair often ends with one shrimp losing its claws. Drip-acclimate slowly and never use copper; most early losses come from rushed acclimation. It moults regularly and hides for a day or two afterwards. Avoid shrimp-eating fish such as hawkfish, lionfish and large wrasses.",
+      "feeding": "Takes any small meaty food: frozen mysis, brine shrimp, chopped seafood and sinking pellets, every day or every other day. It scavenges leftovers and may pull food from corals. Feeding difficulties are rare.",
+      "behaviour": "Peaceful toward fish and corals, aggressive toward other boxer shrimp. Pairs stay together and share a crevice, and may clean fish that visit. More active at dusk and night but often out by day. The female carries eggs after moulting; the larvae are not reared in home tanks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-boxeador-dourado"
+      ],
+      "summary": "Camarão-boxeador resistente do Caribe, dourado e vermelho. Poupa corais e peixes, mas briga com outros boxeadores e pode pegar crustáceos minúsculos.",
+      "description": "É o boxeador dourado do próprio Atlântico, encontrado das Bermudas e da Flórida, pelo Caribe, até a costa do Brasil, onde divide os recifes com o Stenopus hispidus, mais comum. Como todo camarão-boxeador, ergue o longo terceiro par de pinças diante do rosto. Os casais vivem em fendas e mantêm estações de limpeza para os peixes que passam. É menor e em geral mais calmo que o Stenopus hispidus e se adapta bem ao aquário, o que o tornou uma escolha comum de quem quer um boxeador em cores mais quentes. É muito confundido com o Stenopus zanzibaricus e com o Stenopus cyanoscelis.",
+      "care": "Bom camarão para iniciantes, em aquário marinho maduro, reef ou só de peixes, a partir de 75 litros, com saliências e tocas. Todos os exemplares são coletados na natureza. Mantenha um animal ou um casal conhecido, sem outros Stenopus. Animais sem par brigam, e um casal mal formado costuma terminar com um deles sem pinças. Aclimate devagar, por gotejamento, e nunca use cobre; a maioria das perdas iniciais vem da aclimatação apressada. Troca de exoesqueleto com regularidade e se esconde por um ou dois dias depois. Evite peixes que comem camarão, como peixes-falcão, peixes-leão e bodiões grandes.",
+      "feeding": "Aceita qualquer alimento cárneo pequeno: mysis, artêmia, frutos do mar picados congelados e ração afundante, todo dia ou em dias alternados. Cata sobras e pode puxar comida dos corais. Raramente tem dificuldade para comer.",
+      "behaviour": "Pacífico com peixes e corais, agressivo com outros boxeadores. O casal fica junto e divide uma fenda, e pode limpar os peixes que o visitam. É mais ativo ao entardecer e à noite, mas costuma aparecer de dia. A fêmea carrega os ovos depois da muda; as larvas não são criadas em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

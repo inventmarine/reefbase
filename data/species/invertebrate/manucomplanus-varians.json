@@ -1,0 +1,94 @@
+{
+  "id": "manucomplanus-varians",
+  "profile": "curated",
+  "scientific_name": "Manucomplanus varians",
+  "authority": "(Benedict, 1892)",
+  "rank": "species",
+  "family": "Paguridae",
+  "other_names": [
+    {
+      "name": "Staghorn Hermit",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-chifre-de-veado",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 366522,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Manucomplanus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "phyto",
+        "coral_food",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Staghorn Hermit Crab"
+      ],
+      "summary": "Caribbean hermit crab that lives in a branching hydroid colony instead of a shell; peaceful but hard to keep long-term.",
+      "description": "This hermit crab does not need to change shells: it lives inside a living hydroid colony that grows over its original snail shell and keeps growing with the crab, forming a branching, antler-like home. The partnership is so close that the colony is rarely found without a crab inside. It lives on sandy and rubble bottoms in the Gulf of Mexico and the Caribbean, mostly below the depths that divers usually visit. Reef keepers buy it as a curiosity rather than as clean-up crew. It is sometimes mistaken for a piece of branching coral with a crab hiding in it.",
+      "care": "Best for experienced keepers with a mature, peaceful reef or species tank of 75 litres or more, moderate light and gentle to moderate flow. All specimens are wild-collected. The crab itself is hardy, but the hydroid colony that forms its home often declines in the aquarium, and once it dies back the crab is left without protection. What most often goes wrong is neglecting the colony: it needs fine particulate food and stable water. Never use copper.",
+      "feeding": "The crab scavenges leftovers and takes small meaty foods such as mysis or pellets. The hydroid colony feeds on plankton, so add phytoplankton or fine coral foods several times a week near the colony with the pumps turned down.",
+      "behaviour": "Peaceful and shy; it spends much of the day still and is easy to overlook. It does not harm corals, snails or fish. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-chifre-de-veado"
+      ],
+      "summary": "Ermitão caribenho que vive numa colônia ramificada de hidroides em vez de uma concha; pacífico, mas difícil de manter.",
+      "description": "Este ermitão não precisa trocar de concha: ele mora dentro de uma colônia viva de hidroides que cresce sobre a concha de caramujo original e continua crescendo junto com ele, formando uma casa ramificada, parecida com uma galhada. A parceria é tão estreita que a colônia quase nunca é encontrada sem um ermitão dentro. Vive em fundos de areia e cascalho no Golfo do México e no Caribe, quase sempre abaixo das profundidades que os mergulhadores costumam visitar. Os aquaristas o compram como curiosidade, não para a equipe de limpeza. Às vezes é confundido com um pedaço de coral ramificado com um caranguejo escondido.",
+      "care": "Mais indicado para aquaristas experientes, num aquário reef maduro e tranquilo ou de espécie única a partir de 75 litros, com luz moderada e fluxo suave a moderado. Todos os exemplares vêm da natureza. O ermitão em si é resistente, mas a colônia de hidroides que forma sua casa costuma definhar no aquário, e quando ela morre o ermitão fica sem proteção. O erro mais comum é descuidar da colônia: ela precisa de alimento particulado fino e água estável. Nunca use cobre.",
+      "feeding": "O ermitão aproveita sobras e aceita alimentos cárneos pequenos, como mysis ou ração. A colônia de hidroides se alimenta de plâncton, então ofereça fitoplâncton ou alimento fino para corais várias vezes por semana perto dela, com as bombas desligadas ou reduzidas.",
+      "behaviour": "Pacífico e tímido; passa boa parte do dia parado e passa despercebido. Não faz mal a corais, caramujos ou peixes. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

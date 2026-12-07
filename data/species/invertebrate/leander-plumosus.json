@@ -1,0 +1,99 @@
+{
+  "id": "leander-plumosus",
+  "profile": "curated",
+  "scientific_name": "Leander plumosus",
+  "authority": "Bruce, 1994",
+  "rank": "species",
+  "family": "Palaemonidae",
+  "worms_aphia_id": 514438,
+  "other_names": [
+    {
+      "name": "Duck Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ghost Pipe Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão Pato Donald",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Leander"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 4.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Donald Duck Shrimp"
+      ],
+      "summary": "Small, hairy orange shrimp with a long upturned beak like a duck bill; peaceful and reef safe, but easily bullied or eaten.",
+      "description": "Its name says it all: the long beak on its head curves upward at the tip like a duck's bill, which gave it the nickname Donald Duck shrimp. Keepers like it as an unusual, harmless character for a peaceful reef or nano tank, where it picks its way over rock and among algae. It belongs to the palaemonid shrimps and lives on Indo-West Pacific reefs, among algae, rubble and other cover where its fringe of fine hairs helps it blend in. It is sometimes sold under the unrelated name ghost pipe shrimp, and it is confused with other small palaemonid shrimps.",
+      "care": "Best for a keeper with a mature, peaceful reef of 75 litres or more with plenty of rock, rubble and algae to explore. All specimens are wild-collected. One or a few can be kept together. The thing that most often goes wrong is the company: it is small and slow to compete, so avoid wrasses, hawkfish, dottybacks, large shrimp and crabs, which harass or eat it. Acclimate slowly by drip, keep copper out of the tank, and expect empty moults every few weeks.",
+      "feeding": "A small scavenger and predator of tiny animals. Offer small frozen foods such as mysis, brine shrimp, copepods or a fine mixed blend, and fine sinking pellets, daily or every other day, placing some near it so that faster tankmates do not take it all. A tank with a healthy copepod population helps.",
+      "behaviour": "Peaceful and a little shy. It spends much of its time clambering slowly over rock and algae, picking at the surface. It ignores corals, fish and other invertebrates. Breeding in captivity has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão Pato Donald"
+      ],
+      "summary": "Camarão pequeno, laranja e peludo, com um bico longo e curvado para cima como o de um pato; pacífico e reef safe, mas vulnerável.",
+      "description": "O nome diz tudo: o bico longo da cabeça se curva para cima na ponta como o de um pato, o que lhe rendeu o apelido de camarão Pato Donald. Os aquaristas gostam dele como um personagem diferente e inofensivo para um reef tranquilo ou nano, onde passeia pela rocha e entre as algas. Pertence aos palemonídeos e vive nos recifes do Indo-Pacífico Ocidental, entre algas, cascalho e outros abrigos onde a franja de pelos finos ajuda a camuflá-lo. Às vezes é vendido com o nome, sem relação, de ghost pipe shrimp, e é confundido com outros camarões palemonídeos pequenos.",
+      "care": "Indicado para quem tem um reef maduro e calmo a partir de 75 litros, com bastante rocha, cascalho e algas para explorar. Todos os exemplares vêm da natureza. Pode-se manter um ou alguns juntos. O erro mais comum está nos companheiros: ele é pequeno e lento para disputar comida, então evite bodiões, peixes-falcão (hawkfish), pseudochromis, camarões grandes e caranguejos, que o perseguem ou comem. Aclimate devagar, por gotejamento, não use cobre e conte com mudas vazias a cada poucas semanas.",
+      "feeding": "Pequeno necrófago e predador de animais minúsculos. Ofereça alimentos congelados pequenos, como mysis, artêmia, copépodes ou um mix fino, e ração afundante fina, todo dia ou em dias alternados, deixando um pouco perto dele para que os companheiros mais rápidos não levem tudo. Uma boa população de copépodes ajuda.",
+      "behaviour": "Pacífico e um pouco tímido. Passa boa parte do tempo escalando devagar a rocha e as algas, beliscando a superfície. Ignora corais, peixes e outros invertebrados. A reprodução em cativeiro não foi documentada."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

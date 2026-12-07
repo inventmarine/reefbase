@@ -1,0 +1,111 @@
+{
+  "id": "stenopus-pyrsonotus",
+  "profile": "curated",
+  "scientific_name": "Stenopus pyrsonotus",
+  "authority": "Goy & Devaney, 1980",
+  "rank": "species",
+  "family": "Stenopodidae",
+  "other_names": [
+    {
+      "name": "Cave Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ghost Boxer Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fire-backed Boxer Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-boxeador-fantasma",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210367,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "max_size_cm": 6,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fire-backed Boxer Shrimp"
+      ],
+      "summary": "Rare, cave-dwelling boxer shrimp with a red-striped back. Reef safe with care, shy, and hostile to other boxer shrimp.",
+      "description": "Named in 1980 from Hawaiian specimens, its scientific name means fire back, after the red line along its spine. It is one of the rarest boxer shrimps in the trade and a collector's animal, usually found deep inside caves and under ledges where divers rarely see it, from Hawaii and the central Pacific to the Indian Ocean. Like other boxer shrimps it raises its long third claws in front of the body. Keepers prize it for its glassy, almost ghost-like look and its calm nature, but it spends far more time hidden than its relatives. It is confused with the banded coral shrimp, Stenopus hispidus, and the blue boxer shrimp, Stenopus tenuirostris.",
+      "care": "For a keeper with some experience and a mature reef of 75 litres or more with deep caves and dim corners. All specimens are wild-collected and expensive. Keep one or a known pair, and no other Stenopus. The most common problem is that it is never seen again: give it a cave near the front glass and feed it there. Drip-acclimate slowly, avoid copper, and do not keep it with shrimp-eating fish. Like all shrimp it moults and hides until the new shell hardens.",
+      "feeding": "Takes small meaty foods: frozen mysis, brine shrimp, chopped seafood and sinking pellets. Place food near its cave two or three times a week, ideally after lights-out. It also scavenges at night.",
+      "behaviour": "Peaceful toward fish and corals, aggressive to its own kind. Pairs share a cave and are active mainly at night. The female carries eggs after moulting; the larvae have not been raised in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-boxeador-fantasma"
+      ],
+      "summary": "Camarão-boxeador raro, de caverna, com uma faixa vermelha no dorso. Seguro no reef com cuidado, tímido e hostil a outros boxeadores.",
+      "description": "Descrito em 1980 a partir de exemplares do Havaí, seu nome científico significa dorso de fogo, pela linha vermelha ao longo das costas. É um dos camarões-boxeadores mais raros no comércio e um animal de colecionador, encontrado em geral no fundo de cavernas e sob saliências onde os mergulhadores quase não o veem, do Havaí e do Pacífico Central ao Oceano Índico. Como os outros boxeadores, ergue o longo terceiro par de pinças à frente do corpo. Os aquaristas o valorizam pelo aspecto vítreo, quase fantasmagórico, e pela índole calma, mas ele passa muito mais tempo escondido que os parentes. É confundido com o Stenopus hispidus e com o Stenopus tenuirostris.",
+      "care": "Para quem já tem alguma experiência e um aquário marinho maduro a partir de 75 litros, com tocas fundas e cantos mais escuros. Todos os exemplares são coletados na natureza e custam caro. Mantenha um animal ou um casal conhecido, sem outros Stenopus. O problema mais comum é nunca mais vê-lo: ofereça uma toca perto do vidro da frente e alimente-o ali. Aclimate devagar, por gotejamento, evite cobre e não o mantenha com peixes que comem camarão. Como todo camarão, troca de exoesqueleto e se esconde até a nova carapaça endurecer.",
+      "feeding": "Aceita alimentos cárneos pequenos: mysis, artêmia, frutos do mar picados congelados e ração afundante. Coloque a comida perto da toca duas ou três vezes por semana, de preferência depois de apagar as luzes. À noite também cata sobras.",
+      "behaviour": "Pacífico com peixes e corais, agressivo com a própria espécie. O casal divide uma toca e é ativo principalmente à noite. A fêmea carrega os ovos depois da muda; as larvas não foram criadas em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

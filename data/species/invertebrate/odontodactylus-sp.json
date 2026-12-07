@@ -1,0 +1,118 @@
+{
+  "id": "odontodactylus-sp",
+  "profile": "curated",
+  "scientific_name": "Odontodactylus sp.",
+  "authority": "Bigelow, 1893",
+  "rank": "genus",
+  "family": "Odontodactylidae",
+  "worms_aphia_id": 203960,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Stomatopoda",
+    "genus": "Odontodactylus"
+  },
+  "other_names": [
+    {
+      "name": "Assorted Mantis Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Smashing Mantis Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Tamarutaca",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-louva-a-deus",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "group": "invertebrate",
+  "subgroup": "mantis_shrimp",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii",
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "recommended",
+    "features": [
+      "species_only",
+      "deep_sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Odontodactylus Mantis Shrimp"
+      ],
+      "summary": "Genus of large, colourful smashing mantis shrimp, sold unidentified; each one needs a species tank of its own.",
+      "description": "Odontodactylus is the genus of the peacock mantis shrimp and its relatives: large, bright smashers that break shells with a pair of folded clubs struck at extreme speed. One member, O. scyllarus, has been filmed striking at over 20 metres per second, and the whole group shares the same complex eyes with many colour receptors. Most species live in burrows in sand and rubble on tropical reefs, in the Indo-Pacific and, for a few species such as O. havanensis, in the western Atlantic. Animals sold as assorted mantis shrimp are usually young O. scyllarus, O. latirostris or O. cultrifer, which are hard to tell apart when small. For reef keepers they are intelligent, long-lived pets, but only in their own tank. They are often confused with the smaller Gonodactylus and Gonodactylaceus smashers that arrive as live-rock hitchhikers.",
+      "care": "Only for a keeper ready to set up a species tank: at least 150 litres for the larger species, a deep sand and rubble bottom and a cave or pipe as a burrow. All animals on sale are wild-collected, and the species is often unknown, so plan for an adult of about 18 cm. Keep one per tank. Snails, crabs, shrimp, clams and small fish are all prey. Large animals can chip or crack thin glass and acrylic. It moults every few weeks and hides afterwards. Acclimate slowly by drip and never use copper. The thing that most often goes wrong is buying one for a mixed reef tank.",
+      "feeding": "A hunter of shelled prey. Feed every day or two with pieces of shrimp, clam, mussel, squid or a frozen seafood mix, and now and then a live snail or crab to smash.",
+      "behaviour": "Territorial and aggressive toward other mantis shrimp and toward any animal small enough to eat. It stays in or near its burrow for much of the day and constantly rebuilds it. Captive breeding is not reported for the genus."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tamarutaca Odontodactylus"
+      ],
+      "summary": "Gênero de tamarutacas grandes e coloridas, que quebram conchas e são vendidas sem identificação; cada uma precisa de um aquário só seu.",
+      "description": "Odontodactylus é o gênero da tamarutaca-pavão e de suas parentes: tamarutacas grandes e coloridas que quebram conchas com um par de bastões dobrados, disparados em velocidade extrema. Uma delas, O. scyllarus, foi filmada golpeando a mais de 20 metros por segundo, e o grupo todo tem os mesmos olhos complexos, com muitos receptores de cor. A maioria das espécies vive em tocas na areia e no cascalho de recifes tropicais, no Indo-Pacífico e, no caso de algumas espécies como O. havanensis, no Atlântico ocidental. Os animais vendidos como tamarutaca sortida costumam ser jovens de O. scyllarus, O. latirostris ou O. cultrifer, difíceis de distinguir quando pequenos. Para o aquarista são animais de estimação inteligentes e longevos, mas só num aquário próprio. Costumam ser confundidas com as tamarutacas menores dos gêneros Gonodactylus e Gonodactylaceus, que chegam de carona na rocha viva.",
+      "care": "Só para quem vai montar um aquário específico: pelo menos 150 litros para as espécies maiores, fundo profundo de areia e cascalho e uma toca ou cano como abrigo. Todos os exemplares à venda são coletados na natureza, e a espécie muitas vezes é desconhecida, então conte com um adulto de cerca de 18 cm. Mantenha uma por aquário. Caramujos, caranguejos, camarões, moluscos e peixes pequenos são presas. Animais grandes podem lascar ou trincar vidro fino e acrílico. Faz muda a cada poucas semanas e se esconde depois. Aclimate devagar por gotejamento e nunca use cobre. O erro mais comum é comprá-la para um aquário de recife comunitário.",
+      "feeding": "Caça presas com casca. Alimente a cada um ou dois dias com pedaços de camarão, marisco, mexilhão, lula ou mix congelado de frutos do mar e, de vez em quando, um caramujo ou caranguejo vivo para ela quebrar.",
+      "behaviour": "Territorial e agressiva com outras tamarutacas e com qualquer animal pequeno o bastante para comer. Fica na toca ou perto dela boa parte do dia e a reforma o tempo todo. Não há registro de reprodução em cativeiro no gênero."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

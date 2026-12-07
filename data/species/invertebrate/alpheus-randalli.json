@@ -1,0 +1,107 @@
+{
+  "id": "alpheus-randalli",
+  "profile": "curated",
+  "scientific_name": "Alpheus randalli",
+  "authority": "Banner & Banner, 1980",
+  "rank": "species",
+  "family": "Alpheidae",
+  "other_names": [
+    {
+      "name": "Red Banded Snapping Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red-Banded Pistol Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Candy Cane Pistol Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão-pistola de Randall",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 514953,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Alpheus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "hides",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Randall's Pistol Shrimp"
+      ],
+      "summary": "Small, reef-safe pistol shrimp that shares its burrow with a watchman goby, the shrimp digging while the goby keeps guard.",
+      "description": "This little shrimp is half of a well-documented reef partnership. In the wild it shares a burrow with a small goby, most often a Stonogobiops or Amblyeleotris species: the shrimp, which sees poorly, digs and maintains the tunnel, while the goby rests at the entrance and keeps watch. Whenever the shrimp comes out to push sand, it keeps an antenna on the goby, and a flick of the goby's tail sends both back inside. The species is named after the ichthyologist John E. Randall. For reef keepers, a matched goby and shrimp pair is one of the most rewarding things to watch in a small tank, because the two work in plain sight at the front of the sand bed. It is often confused with other banded pistol shrimp sold as candy cane or tiger pistol shrimp.",
+      "care": "Suitable for a beginner who wants a goby pair in a mature reef tank of 75 litres or more, with at least 5 cm of fine sand mixed with some rubble and the rockwork resting on the bottom glass. All are wild-collected. It does best bought together with its goby, or added after a compatible goby has settled; Stonogobiops gobies are the usual partners. Keep a single shrimp or a pair with one goby. Copper and abrupt salinity changes kill it, so drip-acclimate slowly. Hawkfish, dottybacks, triggerfish and large wrasses will hunt it.",
+      "feeding": "Shares food that drifts into the burrow or that the goby catches, and scavenges leftovers. Feed the tank small frozen foods such as mysis and brine shrimp once or twice a day so that enough settles at the burrow entrance, or target a few pieces there.",
+      "behaviour": "Peaceful and shy, it spends its life inside or right at the mouth of its burrow. It snaps loudly at intruders but is no threat to fish or corals. It digs constantly and may rearrange the sand around the burrow, sometimes undermining small frags. Breeding in captivity is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-pistola de Randall"
+      ],
+      "summary": "Pequeno camarão-pistola reef safe que divide a toca com um goby vigia: o camarão cava e o goby monta guarda.",
+      "description": "Este pequeno camarão é metade de uma parceria bem documentada do recife. Na natureza, divide a toca com um goby pequeno, quase sempre um Stonogobiops ou um Amblyeleotris: o camarão, que enxerga mal, cava e mantém o túnel, enquanto o goby descansa na entrada e vigia. Sempre que sai para empurrar areia, o camarão mantém uma antena encostada no goby, e um movimento da cauda do peixe faz os dois voltarem para dentro. O nome da espécie homenageia o ictiólogo John E. Randall. Para o aquarista, um casal goby e camarão é uma das coisas mais gostosas de observar num aquário pequeno, porque os dois trabalham à vista, na frente do leito de areia. É confundido com outros camarões-pistola listrados vendidos como candy cane ou tigre.",
+      "care": "Indicado para iniciantes que querem montar a dupla com um goby, num aquário reef maduro a partir de 75 litros, com pelo menos 5 cm de areia fina misturada com cascalho e as rochas apoiadas no vidro do fundo. Todos vêm da natureza. O ideal é comprar junto com o goby, ou introduzir depois que um goby compatível estiver adaptado; os Stonogobiops são os parceiros habituais. Mantenha um camarão ou um casal com um goby. Cobre e mudanças bruscas de salinidade o matam, então aclimate devagar por gotejamento. Peixes-falcão (hawkfish), pseudochromis, peixes-porco (triggers) e bodiões grandes vão caçá-lo.",
+      "feeding": "Divide a comida que cai na toca ou que o goby pega, e aproveita restos. Alimente o aquário com congelados pequenos, como mysis e artêmia, uma ou duas vezes ao dia para que caia o suficiente na entrada da toca, ou ofereça alguns pedaços direto ali.",
+      "behaviour": "Pacífico e tímido, passa a vida dentro da toca ou bem na entrada. Estala alto contra invasores, mas não ameaça peixes nem corais. Cava sem parar e pode remexer a areia em volta da toca, às vezes derrubando frags pequenos. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

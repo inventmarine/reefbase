@@ -1,0 +1,100 @@
+{
+  "id": "alpheus-bellulus",
+  "profile": "curated",
+  "scientific_name": "Alpheus bellulus",
+  "authority": "Miya & Miyake, 1969",
+  "rank": "species",
+  "family": "Alpheidae",
+  "other_names": [
+    {
+      "name": "Tiger Pistol Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Symbiosis Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão-pistola tigre",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 514833,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Alpheus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "western_pacific",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "hides",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tiger Snapping Shrimp"
+      ],
+      "summary": "Reef-safe pistol shrimp sold as a partner for watchman gobies; it digs the shared burrow while the goby stands guard.",
+      "description": "Few animals change an aquascape as much as this shrimp: within a day of release it can move several handfuls of sand, carve tunnels under the rocks and pile rubble into a neat entrance that it rebuilds every morning. It is one of the pistol shrimp most often sold to live with watchman gobies of the genera Amblyeleotris and Cryptocentrus. The goby gets a safe home, the shrimp gets an alarm system, and in a tank the pair works in full view, the shrimp bulldozing sand while the goby sits at the door. Its loud snap, made by a claw that closes fast enough to fire a collapsing bubble, is a normal sound in a tank that holds one. It is often confused with Randall's pistol shrimp and other banded pistol shrimp.",
+      "care": "A good beginner's choice in a mature reef tank of 75 litres or more with a deep, mixed bed of sand and rubble, at least 5 cm, and rockwork placed on the bottom glass. All are wild-collected. Buy it with a goby or add it to a tank with a settled Amblyeleotris or Cryptocentrus goby; pairs bought together settle fastest. Expect the sand bed to move constantly and keep loose frags off the sand. Copper and abrupt salinity changes kill it; drip-acclimate slowly. Hawkfish, triggerfish, dottybacks and large wrasses prey on it.",
+      "feeding": "Shares food brought or dropped into the burrow and scavenges detritus. Feed the tank small frozen foods such as mysis and brine shrimp daily, and target a few pieces at the burrow if the goby takes everything.",
+      "behaviour": "Peaceful with fish and corals. It digs day and night and keeps an antenna on its goby when outside the burrow, retreating at the goby's warning. It snaps loudly at intruders and at fingers. Breeding in captivity is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-pistola tigre"
+      ],
+      "summary": "Camarão-pistola reef safe vendido como parceiro de gobies vigias: cava a toca compartilhada enquanto o goby monta guarda.",
+      "description": "Poucos animais mudam tanto a montagem do aquário quanto este camarão: em um dia ele pode mover vários punhados de areia, abrir túneis por baixo das rochas e empilhar cascalho numa entrada caprichada que reconstrói toda manhã. É um dos camarões-pistola mais vendidos para viver com gobies vigias dos gêneros Amblyeleotris e Cryptocentrus. O goby ganha uma casa segura, o camarão ganha um alarme, e no aquário a dupla trabalha à vista: o camarão empurra areia como uma escavadeira enquanto o goby fica na porta. O estalo alto, feito por uma garra que fecha rápido o bastante para disparar uma bolha que implode, é um som normal num aquário que tem um deles. É confundido com o camarão-pistola de Randall e com outros camarões-pistola listrados.",
+      "care": "Boa escolha para iniciantes num aquário reef maduro a partir de 75 litros, com leito profundo de areia e cascalho, de pelo menos 5 cm, e as rochas apoiadas no vidro do fundo. Todos vêm da natureza. Compre junto com um goby ou introduza num aquário com um Amblyeleotris ou Cryptocentrus já adaptado; duplas compradas juntas se acertam mais rápido. Conte com a areia se mexendo o tempo todo e não deixe frags soltos sobre ela. Cobre e mudanças bruscas de salinidade o matam; aclimate devagar por gotejamento. Peixes-falcão (hawkfish), peixes-porco (triggers), pseudochromis e bodiões grandes o caçam.",
+      "feeding": "Divide a comida levada ou que cai na toca e aproveita detritos. Alimente o aquário diariamente com congelados pequenos, como mysis e artêmia, e ofereça alguns pedaços na entrada da toca se o goby pegar tudo.",
+      "behaviour": "Pacífico com peixes e corais. Cava de dia e de noite e mantém uma antena no goby quando está fora da toca, recuando ao sinal de alerta do peixe. Estala alto contra invasores e contra dedos. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

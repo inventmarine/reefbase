@@ -1,0 +1,109 @@
+{
+  "id": "stenorhynchus-debilis",
+  "profile": "curated",
+  "scientific_name": "Stenorhynchus debilis",
+  "authority": "(S. I. Smith, 1871)",
+  "rank": "species",
+  "family": "Inachoididae",
+  "other_names": [
+    {
+      "name": "Panamic Arrow Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pacific Arrow Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Caranguejo-flecha-do-pacífico",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Cangrejo flecha de Panamá",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 441967,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenorhynchus"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pest_control",
+      "conspecific_aggressive",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Panamic Arrow Crab"
+      ],
+      "summary": "Pacific cousin of the Atlantic arrow crab, from the Sea of Cortez to Peru; hunts bristle worms but also small shrimp and small fish.",
+      "description": "Divers in the Sea of Cortez, the Galápagos and along the Pacific coast of Central America know this crab well: it is one of the most photographed small animals on their reefs, standing among the spines of sea urchins or under the tentacles of anemones. It is the eastern Pacific counterpart of the Atlantic arrow crab and shares its habits, including a taste for bristle worms that makes reef keepers want one. It reaches the trade far less often than its Atlantic cousin, mostly from collectors in Mexico. It is easily confused with the Atlantic arrow crab, Stenorhynchus seticornis, and the two are sometimes sold under each other's names.",
+      "care": "Easy to keep in a mature tank of 100 litres or more with plenty of rockwork. All specimens are wild-collected. Keep one per tank; two arrow crabs fight and pull off each other's legs, which grow back over later moults. The shed shell looks like a dead crab and can be left alone. The thing that most often goes wrong is the choice of tankmates: feather dusters, small shrimp and small fish that rest in the open are at risk. Copper kills it, and it should be acclimated slowly by drip.",
+      "feeding": "A night-time scavenger and hunter. Give sinking pellets, frozen mysis or chopped seafood two or three times a week near its shelter after the lights go out, even if it is finding bristle worms. Feeding difficulties are rare.",
+      "behaviour": "Slow-moving and mostly nocturnal. It leaves large fish and corals alone but is aggressive toward other arrow crabs and preys on small invertebrates and small fish. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo-flecha-do-pacífico"
+      ],
+      "summary": "Primo pacífico do caranguejo-aranha do Atlântico, do Mar de Cortez ao Peru; caça vermes-de-fogo, mas também camarões pequenos e peixinhos.",
+      "description": "Quem mergulha no Mar de Cortez, em Galápagos ou na costa pacífica da América Central conhece bem este caranguejo: é um dos animais pequenos mais fotografados desses recifes, parado entre os espinhos de ouriços ou sob os tentáculos de anêmonas. É o equivalente, no Pacífico oriental, do caranguejo-aranha do Atlântico e tem os mesmos hábitos, inclusive o gosto por vermes-de-fogo que faz os aquaristas quererem um. Chega ao comércio bem menos que o primo atlântico, quase sempre por coletores do México. É facilmente confundido com o caranguejo-aranha do Atlântico, Stenorhynchus seticornis, e os dois às vezes são vendidos um com o nome do outro.",
+      "care": "Fácil de manter em aquário maduro de 100 litros ou mais, com bastante rocha. Todos os exemplares vêm da natureza. Mantenha só um por aquário; dois brigam e arrancam as pernas um do outro, que voltam a crescer nas mudas seguintes. A casca da muda parece um caranguejo morto e pode ficar onde está. O erro mais comum é a escolha dos companheiros: espirógrafos, camarões pequenos e peixinhos que descansam fora da toca correm risco. O cobre mata, e a aclimatação deve ser lenta, por gotejamento.",
+      "feeding": "Necrófago e caçador noturno. Ofereça ração afundante, mysis congelado ou frutos do mar picados duas ou três vezes por semana, perto do abrigo, depois que as luzes apagam, mesmo que ele esteja encontrando vermes. Problemas de alimentação são raros.",
+      "behaviour": "Lento e principalmente noturno. Deixa peixes grandes e corais em paz, mas é agressivo com outros caranguejos-flecha e caça invertebrados pequenos e peixinhos. Não é criado em aquário doméstico."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

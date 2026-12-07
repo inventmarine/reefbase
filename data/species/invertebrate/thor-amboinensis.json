@@ -1,0 +1,109 @@
+{
+  "id": "thor-amboinensis",
+  "profile": "curated",
+  "scientific_name": "Thor amboinensis",
+  "authority": "(De Man, 1888)",
+  "rank": "species",
+  "other_names": [
+    {
+      "name": "Sexy Anemone Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Squat Anemone Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão sexy",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 107534,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Thor"
+  },
+  "family": "Thoridae",
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii",
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 2,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hosts_anemone",
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sexy Shrimp"
+      ],
+      "summary": "Tiny shrimp that holds its tail up and sways as it walks; lives in groups around anemones and corals in a nano or reef tank.",
+      "description": "Its trade name comes from the way it moves: it walks with its tail raised high over its back and keeps swaying it from side to side. In the wild it lives in small groups on sea anemones, corals and other cnidarians, and its range is very wide, from the Red Sea across the Indo-Pacific to Hawaii, with populations in the Caribbean too. Its tiny size and lively behaviour suit nano reefs, where a small group can be watched around an anemone or a coral. It is sometimes confused with the anemone shrimps of the genus Ancylomenes, which are clear-bodied and much longer.",
+      "care": "Easy to keep in a mature reef of 75 litres or more with stable water. All specimens are wild-collected. Keep it in a group of three or more; it does not need a host but uses one when it can, and a rock ledge or coral is enough. Its small size is the main risk: almost any fish that eats shrimp, and large wrasses, hawkfish and dottybacks in particular, will hunt it. Some groups pick at zoanthids, soft corals or the tentacles of anemones, so watch them in a mixed reef. Acclimate slowly by drip and never use copper.",
+      "feeding": "Eats almost anything small: frozen mysis and brine shrimp, crushed pellets and flakes, and scraps that settle near its host. Feed small amounts every day or two; a group in a well-fed reef finds plenty.",
+      "behaviour": "Peaceful and social; groups live together without fighting. Females are larger than males. Females carry eggs under the tail; the larvae are planktonic and are rarely raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão sexy"
+      ],
+      "summary": "Camarão minúsculo que anda com a cauda erguida e balançando; vive em grupo em volta de anêmonas e corais num nano ou reef.",
+      "description": "O nome comercial vem do jeito de andar: ele carrega a cauda erguida sobre as costas e não para de balançá-la de um lado para o outro. Na natureza vive em pequenos grupos em anêmonas, corais e outros cnidários, e sua distribuição é muito ampla, do Mar Vermelho ao Havaí, passando por todo o Indo-Pacífico, com populações também no Caribe. O tamanho mínimo e o comportamento animado combinam com nano reefs, onde um grupinho pode ser observado em volta de uma anêmona ou de um coral. Às vezes é confundido com os camarões-de-anêmona do gênero Ancylomenes, que são transparentes e bem mais compridos.",
+      "care": "Fácil de manter num reef maduro a partir de 75 litros com água estável. Todos vêm da natureza. Mantenha em grupo de três ou mais; não precisa de hospedeiro, mas usa um quando pode, e uma saliência de rocha ou um coral já bastam. O tamanho é o maior risco: quase todo peixe que come camarão vai caçá-lo, principalmente bodiões grandes, peixes-falcão e pseudocromis. Alguns grupos beliscam zoantídeos, corais moles ou tentáculos de anêmonas, então observe num reef misto. Aclimate devagar por gotejamento e nunca use cobre.",
+      "feeding": "Come quase tudo que é pequeno: mysis e artêmia congeladas, ração em grânulos ou flocos esmigalhada e restos que caem perto do hospedeiro. Alimente pouco a cada um ou dois dias; num reef bem alimentado o grupo encontra bastante comida.",
+      "behaviour": "Pacífico e social; os grupos vivem juntos sem brigas. As fêmeas são maiores que os machos e carregam os ovos sob a cauda; as larvas são planctônicas e raramente são criadas em casa."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

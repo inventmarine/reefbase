@@ -1,0 +1,104 @@
+{
+  "id": "lysmata-kuekenthali",
+  "profile": "curated",
+  "scientific_name": "Lysmata kuekenthali",
+  "authority": "(De Man, 1902)",
+  "rank": "species",
+  "family": "Lysmatidae",
+  "other_names": [
+    {
+      "name": "Striped Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Striped Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão Kuekenthal",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 515372,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Lysmata"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pest_control",
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Kuekenthal's Cleaner Shrimp"
+      ],
+      "summary": "Indo-Pacific relative of the peppermint shrimp, bought to eat Aiptasia; a peaceful scavenger that may pick at coral polyps when hungry.",
+      "description": "The species name honours the German zoologist Willy Kükenthal, whose collecting trip to the Moluccas in the 1890s supplied the material Johannes de Man used to describe it in 1902. Reef keepers know it as the Indo-Pacific counterpart of the Caribbean peppermint shrimp: it is bought mainly to hunt Aiptasia, the glass anemones that spread over the rock of many reef tanks. Results vary from shrimp to shrimp, and a group usually clears a tank faster than a single animal. Beyond pest control it is a busy, harmless-looking scavenger that cleans up uneaten food in the rockwork and may also groom fish. It is often confused with the peppermint shrimp Lysmata wurdemanni and with the camel shrimp Rhynchocinetes durbanensis, which is a coral nipper.",
+      "care": "Easy for a beginner in a mature reef tank of 75 litres or more with plenty of rockwork. All are wild-collected. One to three shrimp handle Aiptasia in most tanks; a group gets along if the tank has enough hiding places. Do not overfeed the tank while you want it to hunt Aiptasia, but a starving shrimp may turn to zoanthid and soft coral polyps. Like all shrimp it moults regularly, needs slow drip acclimation and dies from copper or sudden salinity swings. Keep it away from hawkfish, triggerfish, dottybacks and large wrasses.",
+      "feeding": "An omnivorous scavenger that eats Aiptasia, leftovers and detritus. If there is little left to eat, give small portions of frozen mysis, brine shrimp or a seafood mix, or a sinking pellet, every day or two. It often steals food meant for corals.",
+      "behaviour": "Peaceful toward fish and other shrimp. It is most active at night and spends the day in crevices, coming out quickly when food goes in. Like other Lysmata, each adult can function as male and female. Captive breeding of this species is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão Kuekenthal"
+      ],
+      "summary": "Parente indo-pacífico do camarão bailarino, comprado para comer Aiptasia; necrófago pacífico que pode beliscar pólipos quando tem fome.",
+      "description": "O nome da espécie homenageia o zoólogo alemão Willy Kükenthal, cuja viagem de coleta às Molucas na década de 1890 forneceu o material que Johannes de Man usou para descrevê-la em 1902. Os aquaristas o conhecem como a versão indo-pacífica do camarão bailarino do Caribe: é comprado principalmente para caçar Aiptasia, as anêmonas-de-vidro que se espalham pelas rochas de muitos aquários reef. O resultado varia de camarão para camarão, e um grupo costuma limpar o aquário mais depressa que um indivíduo sozinho. Além do controle de pragas, é um necrófago ativo que aproveita a comida que sobra entre as rochas e às vezes também limpa os peixes. É confundido com o camarão bailarino, Lysmata wurdemanni, e com o camarão camelo, Rhynchocinetes durbanensis, que belisca corais.",
+      "care": "Fácil para iniciantes num aquário reef maduro a partir de 75 litros, com bastante rocha. Todos vêm da natureza. De um a três camarões dão conta da Aiptasia na maioria dos aquários; um grupo convive bem se houver esconderijos suficientes. Não alimente demais o aquário enquanto quiser que ele cace Aiptasia, mas um camarão faminto pode passar a comer pólipos de zoanthus e corais moles. Como todo camarão, faz a muda regularmente, precisa de aclimatação lenta por gotejamento e morre com cobre ou variações bruscas de salinidade. Mantenha longe de peixes-falcão (hawkfish), peixes-porco (triggers), pseudochromis e bodiões grandes.",
+      "feeding": "Necrófago onívoro que come Aiptasia, sobras e detritos. Se houver pouco o que comer, ofereça pequenas porções de mysis, artêmia ou mix de frutos do mar congelados, ou um grânulo afundante, a cada um ou dois dias. Costuma roubar a comida dos corais.",
+      "behaviour": "Pacífico com peixes e outros camarões. É mais ativo à noite e passa o dia nas frestas, saindo depressa quando a comida entra. Como outros Lysmata, cada adulto pode funcionar como macho e fêmea. A reprodução em cativeiro desta espécie não está estabelecida."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
