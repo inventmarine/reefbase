@@ -320,6 +320,116 @@
     "captain_jerk": "captain jerk palythoa",
     "seduction": "seduction palythoa"
    }
+  },
+  {
+   "id": "heteractis-crispa",
+   "base": "Heteractis crispa sebae anemone",
+   "colour_term": "sebae anemone",
+   "match": [
+    "sebae",
+    "crispa",
+    "leather"
+   ],
+   "filters": "standard:Standard,purple:Purple tips"
+  },
+  {
+   "id": "heteractis-magnifica",
+   "base": "Heteractis magnifica ritteri anemone",
+   "colour_term": "ritteri anemone",
+   "match": [
+    "magnifica",
+    "ritteri",
+    "magnificent"
+   ],
+   "filters": "standard:Standard,red:Red base,purple:Purple base,white:White base"
+  },
+  {
+   "id": "heteractis-malu",
+   "base": "Heteractis malu anemone",
+   "colour_term": "malu anemone",
+   "match": [
+    "malu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "macrodactyla-doreensis",
+   "base": "Macrodactyla doreensis long tentacle anemone",
+   "colour_term": "long tentacle anemone",
+   "match": [
+    "long tentacle",
+    "doreensis",
+    "macrodactyla",
+    "corkscrew",
+    "lta"
+   ],
+   "filters": "standard:Standard,purple:Purple,green:Green"
+  },
+  {
+   "id": "stichodactyla-gigantea",
+   "base": "Stichodactyla gigantea carpet anemone",
+   "colour_term": "gigantea carpet anemone",
+   "match": [
+    "gigantea",
+    "giant carpet"
+   ],
+   "filters": "standard:Standard,purple:Purple,green:Green,blue:Blue"
+  },
+  {
+   "id": "stichodactyla-haddoni",
+   "base": "Stichodactyla haddoni carpet anemone",
+   "colour_term": "haddoni carpet anemone",
+   "match": [
+    "haddoni",
+    "haddon",
+    "saddle carpet"
+   ],
+   "filters": "standard:Standard,green:Green,blue:Blue,red:Red"
+  },
+  {
+   "id": "stichodactyla-tapetum",
+   "base": "Stichodactyla tapetum mini carpet anemone",
+   "colour_term": "mini carpet anemone",
+   "match": [
+    "tapetum",
+    "mini carpet",
+    "mini maxi"
+   ],
+   "filters": "standard:Standard,orange:Orange,green:Green"
+  },
+  {
+   "id": "cryptodendrum-adhaesivum",
+   "base": "Cryptodendrum adhaesivum pizza anemone",
+   "colour_term": "pizza anemone",
+   "match": [
+    "pizza",
+    "cryptodendrum",
+    "adhaesivum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "condylactis-gigantea",
+   "base": "Condylactis gigantea anemone",
+   "colour_term": "condylactis anemone",
+   "match": [
+    "condy",
+    "condylactis",
+    "haitian",
+    "pink tip",
+    "pink-tip"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cerianthus-sp",
+   "base": "Cerianthus tube anemone",
+   "colour_term": "cerianthus tube anemone",
+   "match": [
+    "cerianth",
+    "tube anemone"
+   ],
+   "filters": "standard:Standard,orange:Orange,purple:Purple,black:Black"
   }
  ]
 }
