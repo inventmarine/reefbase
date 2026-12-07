@@ -145,7 +145,8 @@ Every species gets a Variants carousel of Google Images photos, like the yellow 
 - Variants: always `standard` (the usual look), then established strain names (used by several stores or
   hobby-wide, mapped from store marketing names), colours where no strain name covers the look, and life stages
   or sex forms for fish where they look different. Drop variants with fewer than 2 good photos.
-- Show the AI's picks to the user on the review page (`review.py`) before building, unless the user said to skip it.
+- Build straight from the screening agent's picks; the user trusts its judgement and does not review them.
+  `review.py` stays available for a manual check when the user asks for one.
 - If a species has fewer than 4 good photos, write no file.
 
 ## 7. Videos

@@ -27,7 +27,9 @@ Precision matters more than recall: a wrong species on the page is much worse th
 5. **Confidence.** high = clearly right; medium = probably right; low = doubtful (prefer rejecting).
 6. **Logos.** Mark every tile that shows a logo, watermark or store name drawn on the image (`"logo": true`).
    Then count the photos that pass steps 1 to 3 (right species, good quality, not a duplicate), logos included:
-   - **More than 40:** there is an abundance; reject every photo with a logo (reason: "logo; enough clean photos").
+   - **More than 40:** there is an abundance; reject photos with a logo (reason: "logo; enough clean photos"),
+     except in a variant that would be left with fewer than 4 clean photos: there, keep its best logo photos
+     up to 4 (reason starting "kept despite logo").
    - **40 or fewer:** a logo is never a reason to reject.
    Apply this before choosing the best photos per variant.
 

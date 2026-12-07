@@ -26,7 +26,8 @@ Work files go to a private folder outside the repository (`$REEFBASE_PRIVATE_DIR
 4. **Screen.** Give a Claude subagent `screen-brief.md` with the species' look-alikes. It looks at every sheet and
    writes `DIR/<id>/screen-numbers.json` (keep, variant, confidence and reason per tile). In the pilot it never
    kept a wrong species; people mostly corrected variant names.
-5. **Review.** `python3 tools/web_photos/review.py DIR` serves a page on `http://127.0.0.1:8750/`. Check the
+5. **Review (optional).** The screening agent's picks are built as they are. For a manual check,
+   `python3 tools/web_photos/review.py DIR` serves a page on `http://127.0.0.1:8750/`. Check the
    AI's picks, click photos to keep or reject, fix variants ("+ new variant…" adds a named one) and Save. That
    writes `DIR/<id>/curated.json` (and `variants.json` for added names).
 6. **Build.**
