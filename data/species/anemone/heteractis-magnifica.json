@@ -148,5 +148,25 @@
       "colour": "Tentáculos em forma de dedo, bege, oliva ou verde-amarelados, muitas vezes de pontas claras, sobre coluna vermelha, roxa, rosa, azul, verde ou branca."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "heteractis-magnifica-hero-01",
+      "role": "hero",
+      "file": "media/heteractis-magnifica/hero-01-f9d577cf.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A magnificent anemone with a red column and a crown of pale, finger-like tentacles on live rock in a reef aquarium.",
+        "pt-BR": "Uma anêmona magnífica com coluna vermelha e uma coroa de tentáculos claros em forma de dedo sobre rocha viva num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

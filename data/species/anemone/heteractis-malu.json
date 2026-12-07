@@ -139,5 +139,25 @@
       "colour": "Tentáculos curtos e afinados, creme a bege, muitas vezes com pontas magenta, rosa ou roxas; disco claro e coluna creme com linhas finas."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "heteractis-malu-hero-01",
+      "role": "hero",
+      "file": "media/heteractis-malu/hero-01-72e221a6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A delicate anemone with short cream tentacles tipped in magenta, sitting in the sand of a reef aquarium.",
+        "pt-BR": "Uma anêmona malu com tentáculos creme curtos de pontas magenta, assentada na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

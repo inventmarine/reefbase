@@ -143,51 +143,25 @@
       "colour": "Tentáculos longos bege, creme ou marrom-acinzentados, muitas vezes listrados, de pontas claras; coluna vermelha, laranja ou roxa; formas verdes ou roxas."
     }
   },
-  "variants": [
+  "updated_at": "2026-12-07",
+  "media": [
     {
-      "id": "macrodactyla-doreensis--purple",
-      "kind": "morph",
-      "colors": [
-        "purple",
-        "magenta"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Purple Long Tentacle Anemone"
-          ],
-          "summary": "Tentacles tinted purple to magenta along their length, usually over a purple or red column. Otherwise like the standard form."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona LTA roxa"
-          ],
-          "summary": "Tentáculos tingidos de roxo a magenta em todo o comprimento, em geral sobre coluna roxa ou vermelha. No resto igual à forma comum."
-        }
-      }
-    },
-    {
-      "id": "macrodactyla-doreensis--green",
-      "kind": "morph",
-      "colors": [
-        "green",
-        "tan"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Green Long Tentacle Anemone"
-          ],
-          "summary": "Tentacles washed with green, glowing bright green under blue light, over the usual red to orange column."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona LTA verde"
-          ],
-          "summary": "Tentáculos esverdeados, que brilham em verde forte sob luz azul, sobre a coluna vermelha a laranja de sempre."
-        }
+      "id": "macrodactyla-doreensis-hero-01",
+      "role": "hero",
+      "file": "media/macrodactyla-doreensis/hero-01-aae026a8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A long tentacle anemone with curling cream tentacles and an orange foot buried in the sand of a reef aquarium.",
+        "pt-BR": "Uma anêmona de tentáculos longos, com tentáculos creme enrolados e o pé laranja enterrado na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
       }
     }
-  ],
-  "updated_at": "2026-12-07"
+  ]
 }
