@@ -55,6 +55,11 @@ Decide every structured field from the evidence plus your own knowledge of the s
 - `other_names` holds only names of the base species: common names, trade names and names in other languages.
   It never repeats the display name. Morph and locality names go to `variants`. Remove listing titles, breeder line
   names and shop-branded names (®, ™, a shop prefix, "- Wild", "& Shrimp Pair").
+- Never create a variant record without its own hero photo in `media`. The site must never show a text-only variant
+  (a name and a summary with no photo). Juveniles, sexes, colour forms and localities without a photo go in the species
+  text and, when there are at least 2 good web photos, as a chip in the Variants carousel (step 6), never in `variants`.
+  Named zoanthid strains are the only exception (see step 6). When a photo-less variant turns up in an existing record,
+  remove it and alias its id to the species in `site/data/aliases.json`.
 - Variants use the name hobbyists search for: a generic phenotype name (black, snowflake, misbar, longfin...) or an
   established hobby nickname (Black Ice, Frostbite, Lightning, Forest Fire). Drop ® and ™, shop or breeder prefixes,
   and shop- or breeder-branded line suffixes and grade names.
@@ -83,7 +88,7 @@ Write `content.en` and `content.pt-BR`: `common_names`, `summary`, `description`
 - `summary`: one sentence, at most 160 characters. Variant summaries have the same limit.
 - `description`: why this animal is interesting, in plain prose.
   - Open with its most striking fact: fame (films, popularity in the hobby), a remarkable symbiosis, an unusual
-    biology or a reputation. Every species has a different hook; pick the strongest true one.
+    biology or a reputation. Every species has a different hook; pick the strongest one you can back with the evidence or a nameable source.
   - Then what makes it appealing or notable to reef keepers, and its natural history.
   - Name the species it is commonly confused with, by name only, without telling-apart details.
   - Do not describe its looks (colours, bars, fins, size). The photo shows that, and size is in the facts table.
@@ -92,6 +97,11 @@ Write `content.en` and `content.pt-BR`: `common_names`, `summary`, `description`
   light, flow, spacing from neighbours and placement (corals and anemones).
 - `feeding`: what, how often, and any feeding difficulty.
 - `behaviour`: social structure, aggression, and breeding if relevant.
+- **Never make up information.** Every statement comes from the evidence (the facts, the sources, the photos you
+  actually looked at) or is well established and could be backed by a source you can name. Do not invent history,
+  originators, dates, popularity or rankings ("classic", "better-known", "most common", "famous", "first"), links
+  between strains, or comparisons with animals or strains whose look you have not checked. When unsure, leave it out.
+  Subagents that write text get this rule in their brief, and their output is checked for it before publishing.
 - Plain, direct sentences. Metric units. No marketing language. No source names, shop names or prices.
 - pt-BR is written for Brazilian hobbyists, using their usual terms (ração, artêmia, aquário marinho), not a literal translation.
 
@@ -132,8 +142,8 @@ The photo component is `tools/photo/generate.py`. It takes the subject facts, a 
    - wrong anatomy: counts of bars, spots, legs or antennae; fin, tentacle or tip shapes; a look-alike species;
    - anything cut off by the frame edge, including antennae and tail tips;
    - the wrong view for the group (style guide, "Per group");
-   - a second animal or coral in focus, text, hands, or blue-only light;
-   - `near_copy: true`.
+   - a second animal or coral in focus, text, hands, or blue-only light.
+   The similarity score and `near_copy` flag are information for the review, not a reason to reject.
    Framing alone is not a reason to run another round.
 5. If the candidate fails, run again with `--note` naming the defect. At most 3 rounds (3 images).
    If the second 2.1 round still has wrong anatomy, run the third round with `--model gemini-3-pro-image` (Nano Banana Pro).
@@ -163,11 +173,17 @@ a. **Strains, not colours.** The genus record (`zoanthus-sp`, `protopalythoa-sp`
    (Utter Chaos, Rasta, Red People Eater...) as a `morph` variant with its own page, listed on `#/zoanthid-strains`.
    Find strains in the scraped catalogs (names used by 2+ stores) and in the owner's shop; get the strain list
    approved by the user before searching. A new strain is a new variant on the genus record, never a new species.
+c0. **Strain texts describe what the photos show.** Base a strain's look on its photos (the owner's photo first,
+   then the screened web photos), compare it only with strains whose records or photos you checked, and make no claim
+   about a strain's fame, age, origin or relation to another strain unless a source says so.
 b. **Every strain gets a Google Images search.** Each strain is a filter in `species.json` with its own query
    in `queries` ("<strain> zoanthids", or "<strain> palythoa"), so one search per strain, screened and built into the
    genus web-photo file under the morph id (variant slug with `_` for `-`). The strain page shows those photos
    and a "See more on Google" link for the strain; a strain whose search finds no trustworthy photos still shows a
    "Search Google Images" link, so never drop a strain from the record only because its search came back empty.
+c. **No search budget left?** The product photos on the store pages that sell the strain (from the scraped dumps)
+   can stand in: put them in the curated list with `thumb` (a small image URL) instead of `tbn`, keeping `page`,
+   `site` and `title` for attribution. Drop combo packs, duplicates, circle-cropped or vignetted product shots and photos that don't show the strain's polyps.
 
 ## 7. Videos
 
@@ -200,7 +216,7 @@ Facts that apply to every profile. Keep this list current: add a rule when a run
 and edit or delete a rule when it stops being true. State the fact only, not how it was found.
 
 - The schema limits `summary` to 160 characters for species and variants.
-- Visual identification belongs to the photo and to `subject.json`, not to the profile text. Variant summaries are the exception: they describe how the variant looks, because it has no photo yet.
+- Visual identification belongs to the photo and to `subject.json`, not to the profile text. Variant summaries follow the same rule: every variant has its own photo.
 - Anatomical details such as spine counts or edging thickness confuse readers. Use them only in `subject.json`.
 - `context.py` source letters change per species. A letter never identifies the same source across species.
 - The style source (`is_style_source: true`) is used for the look of photos only. Its texts and facts count as evidence like any other source.
@@ -218,13 +234,14 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - The schema has no value for goby–shrimp partnerships, copper sensitivity, moulting, feeding less than daily, or coral propagation by fragging. These go in the text only.
 - The Gemini image API is paid first from the monthly Google AI Pro plan credit (US$10), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem.
 - Image cost at 2K: Nano Banana 2.1 about US$0.05, Nano Banana Pro US$0.134. In the model test 2.1 matched Pro on fish, shrimp and the hammer coral.
+- No invented information, anywhere: no made-up facts, history, originators, popularity, rankings or strain relations. A claim that can't be traced to the evidence, a photo you checked or a nameable source is removed (see step 3). Before publishing, scan the texts for words like "classic", "better-known", "famous", "most common", "original" and check each one.
 - Facts in the text that are not in the evidence must be well established. Dates, counts, named studies and court cases need a source you can name (WoRMS, FishBase, a paper); otherwise leave them out.
 - Fish and invertebrate records have no `growth_rate`, `growth_form`, `aggression` or `fluorescence`; baseline values for them come from shop fields and are dropped. Anemones, corals and clams have no `venomous`.
 - Photosynthetic invertebrates (giant clams) also use `lighting`, `par`, `flow`, `placement` and `supplements`.
 - Baseline `water` blocks are shop boilerplate (22.2–25.6 °C, SG 1.020–1.025). Use the group defaults unless the species really differs.
 - Baseline `native_range` is often empty or wrong: `central_pacific`, `indo_pacific` or `coral_sea` appear for species that do not reach them, and `red_sea` and `indian_ocean` are missing for widespread species. Set it from WoRMS or FishBase on every profile. Invasive ranges (lionfish in the Atlantic) go in the text only.
 - Baseline `other_names` can hold names of other species ("Blue Chromis" is *Chromis cyanea*; "Yellow Scopas Tang" is *Zebrasoma scopas*). Drop them.
-- Species whose sexes look different get one variant of kind `sex` per sex. The photo shows the sex with the most distinctive form.
+- Species whose sexes look different show both sexes as chips in the Variants carousel (step 6). They get a `sex` variant record only when that sex has its own approved hero photo. The species hero shows the sex with the most distinctive form.
 - Behaviour defaults: anthias and cleaner wrasses are `peaceful` with `harem` and `conspecific_aggressive`; tangs are at least `moderate` (white spot and velvet quarantine, algae diet); bicolor blennies are `reef_safe: with_caution` with `nips_corals`.
 - Jumpers: hawkfish (`yes`); tangs, combtooth blennies, firefish and shrimp gobies (at least `recommended`).
 - Feeding intervals longer than a day (adult lionfish, other large predators, corals fed weekly) go in the text, not in `frequency_per_day`. Planktivores and cleaner wrasses eat 3–5 times a day.

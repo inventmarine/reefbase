@@ -138,50 +138,25 @@
       "colour": "Tentáculos curtos e pegajosos, bege, marrons ou oliva, de pontas claras ou azul-esverdeadas, sobre disco muito ondulado; formas roxas, verdes e azuis."
     }
   },
-  "variants": [
+  "updated_at": "2026-12-07",
+  "media": [
     {
-      "id": "stichodactyla-gigantea--purple",
-      "kind": "morph",
-      "colors": [
-        "purple",
-        "pink"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Purple Gigantea Carpet Anemone"
-          ],
-          "summary": "Tentacles and disc in purple to pink-violet, often with paler tips. One of the most sought-after colour forms."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona carpete gigantea roxa"
-          ],
-          "summary": "Tentáculos e disco em roxo a rosa-violeta, muitas vezes de pontas claras. Uma das formas de cor mais procuradas."
-        }
-      }
-    },
-    {
-      "id": "stichodactyla-gigantea--green",
-      "kind": "morph",
-      "colors": [
-        "green"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Green Gigantea Carpet Anemone"
-          ],
-          "summary": "Tentacles in green to lime, glowing strongly under blue light, sometimes with a contrasting disc."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona carpete gigantea verde"
-          ],
-          "summary": "Tentáculos verdes a verde-limão, com brilho forte sob luz azul, às vezes com disco de cor contrastante."
-        }
+      "id": "stichodactyla-gigantea-hero-01",
+      "role": "hero",
+      "file": "media/stichodactyla-gigantea/hero-01-f932ffcd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A bright green giant carpet anemone with a deeply folded, sticky oral disc on sand in a reef aquarium.",
+        "pt-BR": "Uma anêmona-tapete gigante verde vivo, com disco oral pegajoso e muito dobrado, sobre areia num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
       }
     }
-  ],
-  "updated_at": "2026-12-07"
+  ]
 }

@@ -133,5 +133,25 @@
       "colour": "Tentáculos curtos e pegajosos, em geral marrons ou verdes de pontas claras, ao redor de disco plano; formas laranja, vermelhas, roxas, verdes e azuis."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "stichodactyla-tapetum-hero-01",
+      "role": "hero",
+      "file": "media/stichodactyla-tapetum/hero-01-b18a86b2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A mini carpet anemone: a small, flat orange-brown disc of tiny bead-like tentacles with a pale centre, on a rock in a reef aquarium.",
+        "pt-BR": "Uma minicarpete: um disco pequeno e achatado, marrom-alaranjado, de tentáculos minúsculos em forma de conta e centro claro, sobre uma rocha num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

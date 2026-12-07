@@ -1,6 +1,11 @@
 {
   "api_version": 1,
   "aliases": {
+    "acanthurus-tennenti": {
+      "replaced_by": "acanthurus-tennentii",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Acanthurus tennentii; merged into it."
+    },
     "amphiprion-ocellaris--platinum": {
       "replaced_by": "amphiprion-ocellaris--wyoming-white",
       "since": "2026-12-07",
@@ -26,15 +31,85 @@
       "since": "2026-12-07",
       "reason": "Misspelt id: the species is Cryptodendrum adhaesivum."
     },
+    "ctenochaetus-sp": {
+      "replaced_by": "ctenochaetus-striatus",
+      "since": "2026-12-07",
+      "reason": "Genus record whose only listing was Ctenochaetus striatus; merged into it."
+    },
+    "epicystis-crucifer--green": {
+      "replaced_by": "epicystis-crucifer",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "epicystis-crucifer--orange": {
+      "replaced_by": "epicystis-crucifer",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "epicystis-crucifer--rainbow": {
+      "replaced_by": "epicystis-crucifer",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
     "euphyllia-ancora": {
       "replaced_by": "fimbriaphyllia-ancora",
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Euphyllia ancora to Fimbriaphyllia."
     },
+    "macrodactyla-doreensis--green": {
+      "replaced_by": "macrodactyla-doreensis",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "macrodactyla-doreensis--purple": {
+      "replaced_by": "macrodactyla-doreensis",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
     "premnas-biaculeatus": {
       "replaced_by": "amphiprion-biaculeatus",
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Premnas biaculeatus to Amphiprion."
+    },
+    "protopalythoa-sp--nuclear-death": {
+      "replaced_by": "zoanthus-sp--nuclear-death",
+      "since": "2026-12-07",
+      "reason": "Nuclear Death is a Zoanthus strain; it moved from Palythoa to Zoanthus."
+    },
+    "protopalythoa-sp--sunny-d": {
+      "replaced_by": "zoanthus-sp--sunny-d",
+      "since": "2026-12-07",
+      "reason": "Sunny D is a Zoanthus strain; it moved from Palythoa to Zoanthus."
+    },
+    "ricordea-sp": {
+      "replaced_by": "ricordea-florida",
+      "since": "2026-12-08",
+      "reason": "Ricordea has only two accepted species (WoRMS). The genus record's listings were Ricordea florida; merged into it."
+    },
+    "stichodactyla-gigantea--green": {
+      "replaced_by": "stichodactyla-gigantea",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-gigantea--purple": {
+      "replaced_by": "stichodactyla-gigantea",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-haddoni--blue": {
+      "replaced_by": "stichodactyla-haddoni",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-haddoni--green": {
+      "replaced_by": "stichodactyla-haddoni",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-haddoni--red": {
+      "replaced_by": "stichodactyla-haddoni",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
     },
     "stichodactyla-sp": {
       "replaced_by": "stichodactyla-haddoni",
@@ -46,10 +121,200 @@
       "since": "2026-12-07",
       "reason": "Former name: Wellsophyllia radiata is a synonym of Trachyphyllia geoffroyi."
     },
-    "protopalythoa-sp--sunny-d": {
-      "replaced_by": "zoanthus-sp--sunny-d",
+    "zebrasoma-desjardini": {
+      "replaced_by": "zebrasoma-desjardinii",
       "since": "2026-12-07",
-      "reason": "Sunny D is a Zoanthus strain; it moved from Palythoa to Zoanthus."
+      "reason": "Misspelled duplicate of Zebrasoma desjardinii; merged into it."
+    },
+    "zebrasoma-sp": {
+      "replaced_by": "zebrasoma-scopas",
+      "since": "2026-12-07",
+      "reason": "Genus record whose only listing was a yellow-phase Zebrasoma scopas; merged into it."
+    },
+    "zebrasoma-veliferum": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-07",
+      "reason": "Zebrasoma veliferum is a synonym of Zebrasoma velifer (WoRMS); merged into it."
+    },
+    "zebrasoma-vliferum": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Zebrasoma velifer; merged into it."
+    },
+    "zoanthus-sp--bam-bam": {
+      "replaced_by": "zoanthus-sp--red-bam-bam",
+      "since": "2026-12-07",
+      "reason": "Bam Bam and Orange Bam Bam are other names for Red Bam Bam; the variant was merged into it."
+    },
+    "entacmaea-quadricolor--rose": {
+      "replaced_by": "entacmaea-quadricolor",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "entacmaea-quadricolor--rainbow": {
+      "replaced_by": "entacmaea-quadricolor",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "entacmaea-quadricolor--forest-fire": {
+      "replaced_by": "entacmaea-quadricolor",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--green": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--gold": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--purple": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--bicolor": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "trachyphyllia-geoffroyi--green": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "trachyphyllia-geoffroyi--red": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "trachyphyllia-geoffroyi--rainbow": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "amphiprion-ocellaris--longfin": {
+      "replaced_by": "amphiprion-ocellaris",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "amphiprion-percula--longfin": {
+      "replaced_by": "amphiprion-percula",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "cryptocentrus-cinctus--brown": {
+      "replaced_by": "cryptocentrus-cinctus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "paracanthurus-hepatus--yellow-belly": {
+      "replaced_by": "paracanthurus-hepatus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "pseudanthias-squamipinnis--female": {
+      "replaced_by": "pseudanthias-squamipinnis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "pseudanthias-squamipinnis--male": {
+      "replaced_by": "pseudanthias-squamipinnis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "tridacna-maxima--blue": {
+      "replaced_by": "tridacna-maxima",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "tridacna-maxima--gold": {
+      "replaced_by": "tridacna-maxima",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "tridacna-maxima--green": {
+      "replaced_by": "tridacna-maxima",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "tridacna-maxima--multicolor": {
+      "replaced_by": "tridacna-maxima",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-coeruleus--juvenile": {
+      "replaced_by": "acanthurus-coeruleus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-olivaceus--juvenile": {
+      "replaced_by": "acanthurus-olivaceus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-pyroferus--half-black-juvenile": {
+      "replaced_by": "acanthurus-pyroferus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-pyroferus--yellow-juvenile": {
+      "replaced_by": "acanthurus-pyroferus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-tristis--eibli-mimic-juvenile": {
+      "replaced_by": "acanthurus-tristis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "ctenochaetus-hawaiiensis--juvenile": {
+      "replaced_by": "ctenochaetus-hawaiiensis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "ctenochaetus-truncatus--yellow-juvenile": {
+      "replaced_by": "ctenochaetus-truncatus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-elegans--female": {
+      "replaced_by": "naso-elegans",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-elegans--male": {
+      "replaced_by": "naso-elegans",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-lituratus--female": {
+      "replaced_by": "naso-lituratus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-lituratus--male": {
+      "replaced_by": "naso-lituratus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "zebrasoma-desjardinii--juvenile": {
+      "replaced_by": "zebrasoma-desjardinii",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "zebrasoma-scopas--yellow": {
+      "replaced_by": "zebrasoma-scopas",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "zebrasoma-velifer--juvenile": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
     }
   }
 }

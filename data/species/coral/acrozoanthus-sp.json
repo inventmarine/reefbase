@@ -1,0 +1,150 @@
+{
+  "id": "acrozoanthus-sp",
+  "profile": "curated",
+  "scientific_name": "Acrozoanthus sp.",
+  "authority": "Saville-Kent, 1893",
+  "rank": "genus",
+  "family": "Zoanthidae",
+  "worms_aphia_id": 267196,
+  "other_names": [
+    {
+      "name": "Stick Polyp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Tree Polyp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Worm Tube Zoanthid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pólipo-de-tubo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Zoantharia",
+    "genus": "Acrozoanthus"
+  },
+  "group": "coral",
+  "subgroup": "zoanthid_palythoa",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "olive_green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "frozen_mysis",
+        "frozen_brine",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Stick Polyp",
+        "Tree Polyp"
+      ],
+      "summary": "Zoanthid that grows only on the branching tubes of a eunicid worm. Pretty on a sand bed, but often declines: for experienced keepers.",
+      "description": "Acrozoanthus is a zoanthid with an unusual home: its polyps grow on the tall, parchment-like tubes built by a large eunicid polychaete worm, and the genus is known nowhere else. The worm builds a branching tube that stands up from muddy sand, and the zoanthid colony covers it, so the whole thing looks like a small brown tree full of polyps. It is found in turbid, sheltered inshore waters of the central Indo-West Pacific, including north-eastern Australia, where it was first described from the Great Barrier Reef region. Only one species is described, Acrozoanthus australiae, and the trade animals are very probably that species, but they are listed here at genus level because they cannot be identified with certainty from a photo. Every specimen sold is wild-collected.",
+      "care": "For experienced keepers with a mature reef tank of 100 litres or more and a deep sand bed. The colony depends on its tube: push the base of the tube a few centimetres into the sand so it stands upright, as it grew, rather than wedging it into rock. If the worm is still alive inside, it needs to be left alone and fed; if the tube is empty, it slowly rots and the colony usually declines with it, which is the most common reason these polyps are lost. Give moderate to high light, about 100 to 250 PAR, and low to moderate flow, because it comes from calm, silty water. Feed regularly. Keep water parameters steady with some measurable nitrate and phosphate. Treat it like any zoanthid that may contain palytoxin, even though this genus has not been well studied: wear gloves and eye protection when handling it, and wash your hands afterwards.",
+      "feeding": "Light alone is often not enough. Broadcast coral food or rotifers several times a week, and target-feed small pieces of mysis or brine shrimp onto the polyps once or twice a week. If the tube worm is alive, a little food dropped near the tube opening feeds it as well; it may reach out at night to grab food.",
+      "behaviour": "The polyps have long, thin tentacles, longer than those of most Zoanthus, and they close quickly when touched or when the tube is moved. The worm, if present, is shy and mostly active at night. Neither has sweeper tentacles, and the colony does not spread onto rock, so it is peaceful toward other corals; keep it at least 10 cm from corals with strong stings. Fish that pick at polyps, such as some angelfish and butterflyfish, can damage it.",
+      "colour": "Tan to brown discs and columns on a dark brown tube; long, thin, light brown tentacles. Some colonies show a faint olive-green tint on the disc."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pólipo-de-tubo",
+        "Stick Polyp"
+      ],
+      "summary": "Zoantídeo que só cresce nos tubos ramificados de um verme eunicídeo. Bonito no substrato, mas costuma definhar: para aquaristas experientes.",
+      "description": "O Acrozoanthus é um zoantídeo com uma casa incomum: seus pólipos crescem sobre os tubos altos, com aspecto de pergaminho, construídos por um grande verme poliqueta eunicídeo, e o gênero não é conhecido em nenhum outro lugar. O verme constrói um tubo ramificado que sai da areia lodosa, e a colônia do zoantídeo o recobre, de modo que o conjunto parece uma pequena árvore marrom cheia de pólipos. Vive em águas costeiras turvas e protegidas do Indo-Pacífico Ocidental central, incluindo o nordeste da Austrália, onde foi descrito pela primeira vez, na região da Grande Barreira de Corais. Só uma espécie está descrita, Acrozoanthus australiae, e os animais do comércio muito provavelmente são essa espécie, mas aparecem aqui no nível de gênero porque não podem ser identificados com certeza por uma foto. Todo exemplar vendido vem da natureza.",
+      "care": "Para aquaristas experientes, com aquário marinho maduro a partir de 100 litros e substrato de areia profundo. A colônia depende do tubo: enterre a base do tubo alguns centímetros na areia para que fique em pé, como crescia, em vez de prendê-lo na rocha. Se o verme ainda estiver vivo lá dentro, precisa ser deixado em paz e alimentado; se o tubo estiver vazio, ele apodrece aos poucos e a colônia geralmente definha junto, que é o motivo mais comum de perda desses pólipos. Ofereça luz de moderada a alta, de 100 a 250 de PAR, e fluxo de fraco a moderado, porque ele vem de águas calmas e com sedimento. Alimente com regularidade. Mantenha os parâmetros estáveis, com nitrato e fosfato mensuráveis. Trate-o como qualquer zoantídeo que pode conter palitoxina, embora o gênero tenha sido pouco estudado: use luvas e proteção para os olhos ao manuseá-lo e lave as mãos depois.",
+      "feeding": "Só a luz muitas vezes não basta. Ofereça alimento para corais em pó ou rotíferos várias vezes por semana e, uma ou duas vezes por semana, pequenos pedaços de mysis ou artêmia direto sobre os pólipos. Se o verme do tubo estiver vivo, um pouco de comida perto da abertura do tubo também o alimenta; ele pode sair à noite para pegar alimento.",
+      "behaviour": "Os pólipos têm tentáculos longos e finos, mais longos que os da maioria dos Zoanthus, e se fecham rápido ao toque ou quando o tubo é mexido. O verme, se presente, é tímido e ativo principalmente à noite. Nenhum dos dois tem tentáculos varredores, e a colônia não se espalha para a rocha, por isso é pacífica com outros corais; mantenha-a a pelo menos 10 cm de corais que queimam forte. Peixes que beliscam pólipos, como alguns peixes-anjo e peixes-borboleta, podem danificá-la.",
+      "colour": "Discos e colunas bege a marrons sobre um tubo marrom-escuro; tentáculos longos, finos e marrom-claros. Algumas colônias têm leve tom verde-oliva no disco."
+    }
+  },
+  "media": [
+    {
+      "id": "acrozoanthus-sp-hero-01",
+      "role": "hero",
+      "file": "media/acrozoanthus-sp/hero-01-876df9fd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Stick zoanthid: tan polyps with fine tentacles lining a forked brown worm tube that stands upright in the sand of a reef aquarium.",
+        "pt-BR": "Zoantídeo-de-tubo: pólipos bege de tentáculos finos cobrindo um tubo de verme marrom e bifurcado, em pé na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-07"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "acanthurus-japonicus",
+  "profile": "curated",
+  "scientific_name": "Acanthurus japonicus",
+  "authority": "(Schmidt, 1931)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Japan Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Powder Brown Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "White-faced Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tang powder brown",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 21,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Powder Brown Tang"
+      ],
+      "summary": "Western Pacific surgeonfish, a hardier relative of the powder blue. It needs a long tank, quarantine, plenty of algae and no similar tangs.",
+      "description": "The Pacific member of a trio of close relatives, alongside the powder blue tang of the Indian Ocean and the widespread gold rim tang, and the one keepers describe as more forgiving than the powder blue. Its scientific name points to Japan, but most of its range lies further south: it lives from Indonesia and the Philippines north to the Ryukyu Islands of southern Japan, grazing algae on clear, shallow reef flats and upper reef slopes. In the aquarium it is valued as a steady grazer that keeps rock clear of film and filamentous algae without bothering corals, clams or shrimps, and that copes better than the powder blue with the move from the ocean to a home tank. It is still a wild-caught surgeonfish, with the same need for space and the same weakness for white spot. In shops it is confused with the gold rim tang (Acanthurus nigricans), sometimes sold under its name, and with the powder blue tang (Acanthurus leucosternon).",
+      "care": "For keepers who have kept tangs before, in a mature tank of at least 600 litres and about 180 cm in length with open swimming space, strong flow and rock to graze. All specimens are wild-caught. The first weeks are the risky part: white spot (Cryptocaryon) and refusing food are what most often go wrong, so quarantine each new fish for at least four weeks and move it on only once it eats well. Keep one per tank, and avoid adding it to a tank that already holds a gold rim or powder blue tang. Poor water and a diet short of algae lead to head and lateral line erosion. A lid or mesh cover is recommended, because tangs can jump.",
+      "feeding": "An algae grazer that eats through the day. Keep nori or another marine seaweed on a clip available daily and give two or three small meals of a herbivore pellet or flake. Thawed mysis or a mixed frozen food a few times a week helps keep it in condition. A new fish that is slow to eat often starts by picking at the seaweed and the algae on the rock.",
+      "behaviour": "Gets on with most fish from other families. It chases other tangs, mainly Acanthurus of a similar shape, and lashes out at them with the sharp spine on each side of its tail base. If more than one tang is planned, add them together into a very large tank. It spends the day swimming and picking at the rock and rests in a crevice at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Powder brown tang"
+      ],
+      "summary": "Cirurgião do Pacífico ocidental, parente mais resistente do powder blue. Precisa de aquário longo, quarentena, muita alga e nenhum cirurgião parecido.",
+      "description": "É o representante do Pacífico de um trio de parentes próximos, junto com o powder blue tang do oceano Índico e o gold rim tang, de distribuição ampla, e o que os aquaristas costumam apontar como mais tolerante que o powder blue. O nome científico lembra o Japão, mas a maior parte da sua área fica mais ao sul: vive da Indonésia e das Filipinas até as Ilhas Ryukyu, no sul do Japão, raspando algas em platôs rasos de água clara e no alto das encostas de recife. No aquário é apreciado como um raspador constante, que mantém as rochas livres de filmes e algas filamentosas sem incomodar corais, tridacnas ou camarões, e que aguenta melhor que o powder blue a passagem do mar para o aquário. Continua sendo um cirurgião selvagem, com a mesma necessidade de espaço e a mesma fraqueza para o íctio. Nas lojas é confundido com o gold rim tang (Acanthurus nigricans), às vezes vendido com o nome dele, e com o powder blue tang (Acanthurus leucosternon).",
+      "care": "Para quem já manteve cirurgiões, num aquário maduro de pelo menos 600 litros e cerca de 180 cm de comprimento, com espaço livre para nadar, fluxo forte e rocha para raspar. Todos os exemplares são selvagens. As primeiras semanas são a fase de risco: íctio (Cryptocaryon) e recusa de alimento são os problemas mais comuns, então faça quarentena de pelo menos quatro semanas e só transfira o peixe quando estiver comendo bem. Mantenha um por aquário e evite colocá-lo onde já existe um gold rim ou um powder blue. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Vale ter tampa ou tela, porque cirurgiões podem pular.",
+      "feeding": "Raspador de algas que come o dia inteiro. Deixe nori ou outra alga marinha num prendedor todos os dias e ofereça duas ou três refeições pequenas de ração em grânulos ou flocos para herbívoros. Mysis ou mix de congelados descongelados algumas vezes por semana ajudam a manter a forma. Um peixe novo que demora a comer costuma começar beliscando a alga do prendedor e as algas da rocha.",
+      "behaviour": "Convive bem com a maioria dos peixes de outras famílias. Persegue outros cirurgiões, principalmente Acanthurus de formato parecido, e os golpeia com o espinho afiado de cada lado da base da cauda. Se a ideia é ter mais de um cirurgião, coloque-os juntos num aquário muito grande. Passa o dia nadando e beliscando as rochas e descansa numa fenda à noite. Não se reproduz em aquários."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-japonicus-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-japonicus/hero-01-71b1b28c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Powder brown tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Powder brown tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}
