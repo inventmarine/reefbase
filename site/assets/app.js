@@ -522,7 +522,7 @@
             <div class="hero-img">${m ? `<div class="art photo" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || name)}" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}</div>
             <p class="note">${m ? mediaNote(m) : 'No photo of this variant yet.'}</p>
           </div>
-          ${m ? '' : '<div class="sp-web" id="webPhotos"></div>'}
+          <div class="sp-web" id="webPhotos"></div>
           ${aka.length ? `<div class="sp-names panel"><h2>Also sold as</h2><div class="names">${aka.map(({ n, lang }) => `<span>${esc(n)}${lang ? `<i>${esc(lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${designer ? 'Designer clownfish' : zoaStrain ? 'Zoanthid strain' : 'Variant'}</span>
@@ -530,6 +530,7 @@
             <div class="sci">${esc(s.scientific_name)} · variant of <a href="#/s/${s.id}">${esc(s.name)}</a></div>
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
+            ${v.originator ? `<p class="originator">Strain originated by ${v.originator.url ? `<a href="${esc(v.originator.url)}" target="_blank" rel="noopener">${esc(v.originator.name)}</a>` : esc(v.originator.name)}</p>` : ''}
             ${en.description ? `<div class="panel prose-panel"><h2>${sessile ? 'About this strain' : 'How it differs from the wild form'}</h2><p>${esc(en.description)}</p></div>` : ''}
             <div class="panel prose-panel"><h2>Care</h2><p>${over.length ? `This variant differs from the species in: ${over.map(esc).join('; ')}. ` : ''}Tank, feeding and behaviour are the same as for the ${esc(s.name.toLowerCase())}.</p>
               <p><a class="btn ghost" href="#/s/${s.id}">${esc(s.name)} care guide →</a></p></div>
@@ -539,8 +540,8 @@
         ${sibs.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(s.name.toLowerCase())} variants</h2><div class="vgrid">${sibs.map((x) => vcard(s, x)).join('')}</div></section>` : ''}
       </div>`;
     fillVcardThumbs(app);
-    // Strains without a photo of their own show their web photos in place of the empty photo slot.
-    if (!m) window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug }).then((n) => { if (n) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
+    // Web photos of the strain show under its own photo; a strain without one shows them in place of the empty slot.
+    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
   }
 
   // Every designer clownfish morph, grouped by parent species, plus the hybrid crosses.
