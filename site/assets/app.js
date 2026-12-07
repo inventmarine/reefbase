@@ -592,7 +592,7 @@
       <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. Curated profiles have full texts in English and Portuguese and their own photo; the other records are basic fact records, with a short summary generated from the facts and a placeholder illustration.</p>
       <h2>Photos from the web</h2><p>Some species pages have a <b>Variants</b> carousel with real photos found through Google Images, to show how much one species varies in colour and named strains. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
       <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on ReefBase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from ReefBase at any time.</p>
-      <h2>Status</h2><p>This is a preview build. Most records are basic fact records drawn from reference data and are being replaced by curated profiles one by one; their facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
+      <h2>Status</h2><p>This is a beta version. Most records are basic fact records drawn from reference data and are being replaced by curated profiles one by one; their facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;
   }
   function contribute() {
@@ -616,7 +616,6 @@
           ${ok('At least 1200 px on the short side, JPEG, PNG, HEIC or WebP')}
           ${no('Photos you did not take yourself, including store or website photos')}
           ${no('People, faces, hands, text, logos or watermarks')}
-          ${no('Edited colours or AI-generated or AI-enhanced images')}
         </ul>
         <h3>The terms, in plain words</h3>
         <ul>
@@ -741,7 +740,7 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
   $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); location.hash = '#/search' + (q ? '?q=' + encodeURIComponent(q) : ''); };
   loadIndex().then((idx) => {
     $('#catnavInner').innerHTML = idx.categories.map((c) => `<a href="#/c/${c.id}" data-id="${c.id}">${esc(c.label)}<span>${c.count}</span></a>`).join('') + '<a href="#/search" data-id="all">All species</a>';
-    $('#statusNote').textContent = `Preview build · data updated ${idx.updated_at}`;
+    $('#statusNote').innerHTML = 'Beta version · the catalog is under construction. Check <a href="#/contribute">how to contribute</a>.';
   }).catch(() => {});
   lastPath = location.hash.split('?')[0];
   route();
