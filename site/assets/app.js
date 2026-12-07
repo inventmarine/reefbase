@@ -56,8 +56,10 @@
     if (ms.length < 2) return '';
     return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}" data-note="${esc(mediaNote(m))}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
   };
-  // In-page jumps (hash links would trigger the router): <a data-jump="section-id">.
+  // In-page jumps (hash links would trigger the router): any element with data-jump="section-id".
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches?.('div[data-jump]')) e.target.click(); });
   document.addEventListener('click', (e) => {
+    if (e.target.closest('a[href]:not([data-jump])')) return; // a real link inside a jump card
     const j = e.target.closest('[data-jump]');
     const t = j && document.getElementById(j.dataset.jump);
     if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
@@ -375,9 +377,9 @@
     app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Contribute</div><h1>How to contribute</h1><p>reefbase grows with photos and profiles from reef keepers. Here is how to add yours.</p></div></div>
     <div class="wrap">
       <div class="c-ways">
-        <a class="c-way" href="#/contribute" data-jump="photos"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></a>
-        <a class="c-way" href="#/contribute" data-jump="profiles"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile, and send it as a pull request.</span></a>
-        <a class="c-way" href="#/contribute" data-jump="fixes"><b>Fix a fact</b><span>Found a wrong care level, size or name? Tell us, or change the JSON record yourself.</span></a>
+        <div class="c-way" data-jump="photos" role="link" tabindex="0"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></div>
+        <div class="c-way" data-jump="profiles" role="link" tabindex="0"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile, and send it as a pull request.</span></div>
+        <div class="c-way" data-jump="fixes" role="link" tabindex="0"><b>Fix a fact</b><span>Found a wrong care level, size or name? Tell us, or change the JSON record yourself with a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>.</span></div>
       </div>
       <div class="prose">
         <h2 id="photos">Share your photos</h2>
@@ -414,7 +416,7 @@
         <p>Generating the hero image needs a Google Gemini API key and costs about US$0.05 per image. You can skip the image: send the text only, and the image is made after the merge.</p>
 
         <h2 id="fixes">Fix a fact</h2>
-        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a pull request. Records must pass <code>schema/species.schema.json</code>.</p>
+        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <code>schema/species.schema.json</code>.</p>
 
         <h2>House rules</h2>
         <ul>

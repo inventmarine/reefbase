@@ -378,7 +378,9 @@ body.wp-noscroll { overflow: hidden; }
 .c-way:first-child { border-top-color: var(--orange); }
 .c-way:hover { transform: translateY(-2px); }
 .c-way b { display: block; font: 800 18px var(--display); color: var(--navy); margin-bottom: 6px; }
+.c-way { cursor: pointer; }
 .c-way span { font-size: 14px; color: var(--muted); }
+.c-way span a { color: var(--navy); font-weight: 600; }
 .prose h3 { font: 800 16px var(--display); color: var(--navy); margin: 18px 0 6px; }
 .prose h2[id] { scroll-margin-top: 140px; }
 .c-list { list-style: none; padding: 0; }
