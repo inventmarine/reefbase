@@ -79,11 +79,11 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 144,
+      "count": 145,
       "variants": 209,
       "profiles": {
         "basic": 137,
-        "curated": 7
+        "curated": 8
       },
       "subgroups": {
         "lps": 55,
@@ -91,7 +91,7 @@
         "soft": 27,
         "other": 23,
         "zoanthid_palythoa": 4,
-        "mushroom": 2,
+        "mushroom": 3,
         "gorgonian": 1,
         "non_photosynthetic": 1
       }
@@ -162,7 +162,7 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1236,
+      "count": 1237,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
@@ -178,14 +178,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 105,
+      "count": 106,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 35,
+      "count": 36,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
