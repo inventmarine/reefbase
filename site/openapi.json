@@ -1,0 +1,310 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ReefBase API",
+    "version": "1",
+    "summary": "Static JSON files of the ReefBase reef livestock catalog.",
+    "description": "Read-only static files served by GitHub Pages; the website reads the same files. Paths in the data are relative to the server URL. See https://inventmarine.github.io/reefbase/#/developers .",
+    "license": {
+      "name": "Data CC BY 4.0, code MIT",
+      "identifier": "CC-BY-4.0"
+    }
+  },
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "servers": [
+    {
+      "url": "https://inventmarine.github.io/reefbase"
+    }
+  ],
+  "paths": {
+    "/data/index.json": {
+      "get": {
+        "summary": "Manifest",
+        "description": "API version, update date, license, schema links, category files and counts.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://inventmarine.github.io/reefbase/schema/index.schema.json"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/changes.json": {
+      "get": {
+        "summary": "Changes listing",
+        "description": "Every live id with category, profile, updated_at, content hash and variant ids, plus retired ids.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://inventmarine.github.io/reefbase/schema/changes.schema.json"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/aliases.json": {
+      "get": {
+        "summary": "Aliases",
+        "description": "Retired id to live id (or null).",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://inventmarine.github.io/reefbase/schema/aliases.schema.json"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/defaults.json": {
+      "get": {
+        "summary": "Group defaults",
+        "description": "Typical water parameters per group.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/fish.json": {
+      "get": {
+        "summary": "Fish records",
+        "description": "All fish records with their variants.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "https://inventmarine.github.io/reefbase/schema/species.schema.json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/coral.json": {
+      "get": {
+        "summary": "Coral records",
+        "description": "All coral records with their variants.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "https://inventmarine.github.io/reefbase/schema/species.schema.json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/invertebrate.json": {
+      "get": {
+        "summary": "Invertebrate records",
+        "description": "All invertebrate records with their variants.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "https://inventmarine.github.io/reefbase/schema/species.schema.json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/anemone.json": {
+      "get": {
+        "summary": "Anemone records",
+        "description": "All anemone records with their variants.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "https://inventmarine.github.io/reefbase/schema/species.schema.json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/macroalgae.json": {
+      "get": {
+        "summary": "Macroalgae records",
+        "description": "All macroalgae records with their variants.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "https://inventmarine.github.io/reefbase/schema/species.schema.json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/web-photos/index.json": {
+      "get": {
+        "summary": "Species with web photos",
+        "description": "Third-party material: links only.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "species": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/web-photos/{id}.json": {
+      "get": {
+        "summary": "Web photos of one species",
+        "description": "Third-party material: links to photos owned by others, with attribution.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://inventmarine.github.io/reefbase/schema/web-photos.schema.json"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "Species id, as listed in the index file",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          }
+        ]
+      }
+    },
+    "/data/videos/index.json": {
+      "get": {
+        "summary": "Species with videos",
+        "description": "Third-party material: YouTube ids only.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "species": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/videos/{id}.json": {
+      "get": {
+        "summary": "Videos of one species",
+        "description": "Third-party material: YouTube video ids and attribution.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://inventmarine.github.io/reefbase/schema/videos.schema.json"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "Species id, as listed in the index file",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

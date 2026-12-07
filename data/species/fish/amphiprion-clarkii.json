@@ -1,0 +1,181 @@
+{
+  "id": "amphiprion-clarkii",
+  "profile": "curated",
+  "scientific_name": "Amphiprion clarkii",
+  "authority": "(Bennett, 1830)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Clark's Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowtail Clownfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Palhaço clarkii",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Pez payaso de Clark",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Clarkii Clownfish"
+      ],
+      "summary": "Hardy, widespread clownfish with yellow fins and a dark body, the least fussy of all about which anemone it lives in.",
+      "description": "The most widespread clownfish and the least choosy: it is known from all ten anemone species that host clownfish, which helps explain a range from the Persian Gulf to Japan and Australia. Its colour changes across that range, from mostly orange fish to nearly black ones with yellow fins. For keepers that adaptability means a tough, active fish that settles quickly and often adopts whatever anemone or coral is on offer. Captive-bred fish are common, including the pearl-eye form. It is easily confused with the sebae, two-band and Allard's clownfish.",
+      "care": "An easy, hardy clownfish for a tank of 100 litres or more. It is bolder and more active than the ocellaris and needs more swimming room. Keep one pair per tank and choose captive-bred fish where possible. It will host in most anemones, but an anemone is optional; set the tank up for the anemone first if you add one. It can bully small or timid fish, so pick tankmates that can hold their own.",
+      "feeding": "An omnivore that takes almost anything. Feed small portions two or three times a day, mixing marine pellets or flakes with thawed frozen foods such as mysis and brine shrimp, plus some algae-based food.",
+      "behaviour": "Lives in pairs with the usual clownfish hierarchy: the largest fish is the female, the next the breeding male. More assertive than the ocellaris, it defends its home spot vigorously and does not tolerate other clownfish. Pairs breed readily in captivity and lay their eggs on rock near their host."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço clarkii"
+      ],
+      "summary": "Palhaço resistente e muito difundido, de nadadeiras amarelas e corpo escuro, o menos exigente de todos quanto à anêmona.",
+      "description": "É o palhaço mais difundido e o menos exigente: vive com todas as dez espécies de anêmona que hospedam palhaços, o que ajuda a explicar uma distribuição que vai do Golfo Pérsico ao Japão e à Austrália. A cor muda ao longo dessa área, de peixes quase todo laranja a outros quase pretos de nadadeiras amarelas. Para o aquarista, essa adaptabilidade significa um peixe resistente e ativo, que se adapta rápido e muitas vezes adota a anêmona ou o coral que houver. Exemplares de cativeiro são comuns, inclusive a forma pearl-eye. É facilmente confundido com o palhaço sebae, o de duas faixas e o allardi.",
+      "care": "Um palhaço fácil e resistente para aquários a partir de 100 litros. É mais ousado e ativo que o ocellaris e precisa de mais espaço para nadar. Mantenha um casal por aquário e prefira peixes de cativeiro. Aceita a maioria das anêmonas, mas a anêmona é opcional; se for colocar uma, monte o aquário pensando nela primeiro. Pode intimidar peixes pequenos ou tímidos, então escolha companheiros que saibam se defender.",
+      "feeding": "Onívoro que aceita quase tudo. Ofereça pequenas porções duas ou três vezes ao dia, alternando ração marinha em grânulos ou flocos com congelados descongelados como mysis e artêmia, e um pouco de alimento à base de algas.",
+      "behaviour": "Vive em casais com a hierarquia típica dos palhaços: o maior é a fêmea e o seguinte o macho reprodutor. Mais assertivo que o ocellaris, defende o seu canto com vigor e não tolera outros palhaços. Casais se reproduzem com facilidade em cativeiro e põem os ovos na rocha perto da hospedeira."
+    }
+  },
+  "variants": [
+    {
+      "id": "amphiprion-clarkii--pearl-eye",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "brown",
+        "orange",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Pearl-Eye Clarkii Clownfish"
+          ],
+          "summary": "Clarkii with the usual dark body, white bars and yellow fins, but with eyes that look solid dark with a pearly sheen.",
+          "description": "Pearl-eye is a captive-bred trait that changes only the eye: the coloured iris is replaced by a dark eye with a pale, pearly shine, which gives the fish an unusual stare. Body colour and bars are the same as in the normal clarkii, and the same trait is bred in other clownfish, such as the two-band clownfish."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palhaço clarkii pearl-eye"
+          ],
+          "summary": "Clarkii com o corpo escuro, as faixas brancas e as nadadeiras amarelas de sempre, mas com olhos que parecem escuros por inteiro, com brilho perolado.",
+          "description": "Pearl-eye é uma característica de criação que muda apenas o olho: a íris colorida dá lugar a um olho escuro com brilho claro e perolado, o que dá ao peixe um olhar diferente. A cor do corpo e as faixas são iguais às do clarkii normal, e a mesma característica é criada em outros palhaços, como o palhaço de duas faixas."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-clarkii--pearl-eye-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-clarkii/variant-pearl-eye-84de99f8.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Pearl-Eye Clarkii Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Palhaço clarkii pearl-eye diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "amphiprion-clarkii-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-clarkii/hero-01-8541e570.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Clarkii clownfish with a dark body, three white bars and yellow fins in front of a magnificent anemone.",
+        "pt-BR": "Palhaço clarkii de corpo escuro, três faixas brancas e nadadeiras amarelas diante de uma anêmona magnífica."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

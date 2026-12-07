@@ -1,10 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://reefbase.dev/schema/species.schema.json",
+  "$id": "https://inventmarine.github.io/reefbase/schema/species.schema.json",
   "title": "ReefBase species",
   "type": "object",
   "required": [
     "id",
+    "profile",
     "scientific_name",
     "rank",
     "family",
@@ -15,7 +16,15 @@
   "additionalProperties": false,
   "properties": {
     "id": {
-      "$ref": "#/$defs/slug"
+      "$ref": "#/$defs/slug",
+      "description": "Permanent identifier. Once published it never changes and is never deleted; a retired id is listed in data/aliases.json. Variant ids are <species-id>--<variant-slug>."
+    },
+    "profile": {
+      "enum": [
+        "curated",
+        "basic"
+      ],
+      "description": "How complete the record is. curated: a hand-written profile (data/species/<group>/<id>.json) with texts in several languages, checked facts and usually a ReefBase photo. basic: a fact record generated from reference data, with a template summary and no photo yet."
     },
     "scientific_name": {
       "type": "string"
@@ -41,7 +50,8 @@
       "type": "array",
       "items": {
         "type": "string"
-      }
+      },
+      "description": "Former or alternative scientific names. Each one slugified is either this record's own id or an alias of it in data/aliases.json."
     },
     "other_names": {
       "type": "array",
@@ -192,7 +202,8 @@
     },
     "updated_at": {
       "type": "string",
-      "format": "date"
+      "format": "date",
+      "description": "Date the record (including its variants) last changed. Maintained by scripts/update_api.py from a content hash, so it changes exactly when the record does."
     },
     "tank_requirements": {
       "$ref": "#/$defs/tank_requirements"
@@ -783,5 +794,6 @@
         }
       }
     }
-  }
+  },
+  "description": "One species (or genus-level sp. entry or hybrid) in the ReefBase catalog, as published in data/<category>.json. Media file paths are relative to the API base URL in data/index.json."
 }
