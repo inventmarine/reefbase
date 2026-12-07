@@ -256,7 +256,7 @@ body { overflow-x: hidden; }
 /* generated photos (square source, cropped to the frame) */
 .art.photo { background: #0c2742; overflow: hidden; }
 .art.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.sp .hero-img .art.photo { aspect-ratio: 1/1; }
+.sp .hero-img .art.photo { aspect-ratio: var(--ar, 1/1); max-height: 640px; } /* the photo's own shape; the cap keeps tall photos in check */
 .prose-panel p { margin: 0; line-height: 1.6; color: var(--ink, #1b2a3a); }
 .typ { font-size: 11px; color: var(--muted, #6b7a8a); margin-left: 6px; text-transform: uppercase; letter-spacing: .04em; }
 .sp-info .auth { font-style: normal; font-size: .85em; color: var(--muted, #6b7a8a); }
