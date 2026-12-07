@@ -190,7 +190,7 @@
     "zoa",
     "zoanth"
    ],
-   "filters": "standard:Standard,purple_monster:Purple Monster,rasta:Rasta,utter_chaos:Utter Chaos,eagle_eye:Eagle Eye,radioactive_dragon_eye:Radioactive Dragon Eye,everlasting_gobstopper:Everlasting Gobstopper,fire_and_ice:Fire and Ice,mandarin_orange:Mandarin Orange,kedd_s_reds:Kedd's Reds,rainbow_infusion:Rainbow Infusion,frankie_s_flu:Frankie's Flu,gorilla_nipple:Gorilla Nipple,la_lakers:LA Lakers,my_clementine:My Clementine,green:Green",
+   "filters": "standard:Standard,purple_monster:Purple Monster,rasta:Rasta,utter_chaos:Utter Chaos,eagle_eye:Eagle Eye,radioactive_dragon_eye:Radioactive Dragon Eye,everlasting_gobstopper:Everlasting Gobstopper,fire_and_ice:Fire and Ice,mandarin_orange:Mandarin Orange,kedd_s_reds:Kedd's Reds,rainbow_infusion:Rainbow Infusion,frankie_s_flu:Frankie's Flu,gorilla_nipple:Gorilla Nipple,la_lakers:LA Lakers,my_clementine:My Clementine,aoi:AOI,magician:Magician,pink_zipper:Pink Zipper,ko_nightmares:KO Nightmares,blue_hornet:Blue Hornet,scrambled_eggs:Scrambled Eggs,red_bam_bam:Red Bam Bam,sunny_d:Sunny D,pinwheel:Pinwheel,toxic_revenge:Toxic Revenge,candy_apple_orange:Candy Apple Orange,bbeb_blondie:Blondie (BEBB),alien_antivenom:Alien Antivenom,bob_marley:Bob Marley,fruit_loop:Fruit Loop,gatorade:Gatorade,jungle_juice:Jungle Juice,rainbow_raptor:Rainbow Raptor,aphrodite:Aphrodite,awesome_blossom:Awesome Blossom,bloodsucker:Bloodsucker,blowpop:Blowpop,blue_tubbs:Blue Tubbs,darth_maul:Darth Maul,king_midas:King Midas,kryptonite:Kryptonite,nirvana:Nirvana,pandora:Pandora,pink_krakatoa:Pink Krakatoa,playboy_bunny:Playboy Bunny,red_hornet:Red Hornet,sakura_sunrise:Sakura Sunrise,stratosphere:Stratosphere,whammin_watermelon:Whammin Watermelon,green:Green",
    "queries": {
     "purple_monster": "purple monster zoanthids",
     "rasta": "rasta zoanthids",
@@ -205,7 +205,41 @@
     "frankie_s_flu": "frankies flu zoanthids",
     "gorilla_nipple": "gorilla nipple zoanthids",
     "la_lakers": "la lakers zoanthids",
-    "my_clementine": "my clementine zoanthids"
+    "my_clementine": "my clementine zoanthids",
+    "aoi": "aoi zoanthids",
+    "magician": "magician zoanthids",
+    "pink_zipper": "pink zipper zoanthids",
+    "ko_nightmares": "ko nightmares zoanthids",
+    "blue_hornet": "blue hornet zoanthids",
+    "scrambled_eggs": "scrambled eggs zoanthids",
+    "red_bam_bam": "red bam bam zoanthids",
+    "sunny_d": "sunny d zoanthids",
+    "pinwheel": "pinwheel zoanthids",
+    "toxic_revenge": "toxic revenge zoanthids",
+    "candy_apple_orange": "candy apple orange zoanthids",
+    "bbeb_blondie": "blue eyed blonde zoanthids",
+    "alien_antivenom": "alien antivenom zoanthids",
+    "bob_marley": "bob marley zoanthids",
+    "fruit_loop": "fruit loop zoanthids",
+    "gatorade": "gatorade zoanthids",
+    "jungle_juice": "jungle juice zoanthids",
+    "rainbow_raptor": "rainbow raptor zoanthids",
+    "aphrodite": "aphrodite zoanthids",
+    "awesome_blossom": "awesome blossom zoanthids",
+    "bloodsucker": "bloodsucker zoanthids",
+    "blowpop": "blowpop zoanthids",
+    "blue_tubbs": "blue tubbs zoanthids",
+    "darth_maul": "darth maul zoanthids",
+    "king_midas": "king midas zoanthids",
+    "kryptonite": "kryptonite zoanthids",
+    "nirvana": "nirvana zoanthids",
+    "pandora": "pandora zoanthids",
+    "pink_krakatoa": "pink krakatoa zoanthids",
+    "playboy_bunny": "playboy bunny zoanthids",
+    "red_hornet": "red hornet zoanthids",
+    "sakura_sunrise": "sakura sunrise zoanthids",
+    "stratosphere": "stratosphere zoanthids",
+    "whammin_watermelon": "whammin watermelon zoanthids"
    }
   },
   {
@@ -278,13 +312,12 @@
     "button polyp",
     "zoa"
    ],
-   "filters": "standard:Standard,red_people_eater:Red People Eater,purple_people_eater:Purple People Eater,captain_america:Captain America,captain_jerk:Captain Jerk,sunny_d:Sunny D,seduction:Seduction",
+   "filters": "standard:Standard,red_people_eater:Red People Eater,purple_people_eater:Purple People Eater,captain_america:Captain America,captain_jerk:Captain Jerk,seduction:Seduction",
    "queries": {
     "red_people_eater": "red people eater palythoa",
     "purple_people_eater": "purple people eater palythoa",
     "captain_america": "captain america palythoa",
     "captain_jerk": "captain jerk palythoa",
-    "sunny_d": "sunny d palythoa",
     "seduction": "seduction palythoa"
    }
   }

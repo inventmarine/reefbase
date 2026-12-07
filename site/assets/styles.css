@@ -154,6 +154,8 @@ body { overflow-x: hidden; }
 .sp h1 { font: 900 40px/1.05 var(--display); color: var(--navy); margin: 6px 0 2px; letter-spacing: -1px; }
 .sp .sci { font-style: italic; color: var(--muted); font-size: 17px; }
 .sp .summary { font-size: 16.5px; margin: 16px 0; }
+.sp .originator { margin: -6px 0 16px; color: var(--muted); font-size: 14.5px; }
+.sp .originator a { color: var(--navy); font-weight: 600; }
 .statgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0; }
 .stat { background: #fff; border-radius: 14px; padding: 12px 14px; box-shadow: var(--shadow); }
 .stat small { display: block; color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: .6px; font-weight: 600; }
