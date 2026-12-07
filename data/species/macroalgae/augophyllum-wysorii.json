@@ -86,5 +86,25 @@
       "behaviour": "Não queima corais. Uma touceira grande pode fazer sombra aos corais que estão embaixo, então pode regularmente. Ela não se espalha pela rocha, mas pedaços soltos podem se prender em outro lugar e crescer. Peixes e invertebrados herbívoros a tratam como alimento."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "augophyllum-wysorii-hero-01",
+      "role": "hero",
+      "file": "media/augophyllum-wysorii/hero-01-1982f93d.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": {
+        "en": "Close-up of a dense, ruffled bush of deep red Atomic Broccoli macroalga, its fronds sparkling with fine orange specks, in a reef aquarium.",
+        "pt-BR": "Close de uma moita densa e crespa de Atomic Broccoli, macroalga vermelho-escura com frondes salpicadas de pontinhos laranja brilhantes, num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "user-supplied",
+        "prompt_id": "user-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }
