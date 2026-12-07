@@ -207,27 +207,7 @@
           ],
           "summary": "Tentáculos e disco oral de vermelho-rosado a rosa, às vezes com centro verde. Muito propagada em clones."
         }
-      },
-      "media": [
-        {
-          "id": "entacmaea-quadricolor--rose-hero-01",
-          "role": "hero",
-          "file": "media/entacmaea-quadricolor/variant-rose-9a353428.webp",
-          "width": 1200,
-          "height": 1200,
-          "alt": {
-            "en": "Rose bubble tip anemone with rose-pink disc and round, glossy pink bulb tentacles, set in a crevice of live rock.",
-            "pt-BR": "Anêmona BTA rosa com disco rosado e tentáculos em bolha redondos e brilhantes, presa em uma fenda de rocha viva."
-          },
-          "license": "CC-BY-4.0",
-          "generation": {
-            "model": "gemini-nano-banana-2.1",
-            "prompt_id": "catalog-hero-v2",
-            "generated_at": "2026-12-07",
-            "status": "approved"
-          }
-        }
-      ]
+      }
     },
     {
       "id": "entacmaea-quadricolor--rainbow",
@@ -250,27 +230,7 @@
           ],
           "summary": "Várias cores ao mesmo tempo: tentáculos laranja ou vermelhos que passam a verde ou amarelo perto do disco."
         }
-      },
-      "media": [
-        {
-          "id": "entacmaea-quadricolor--rainbow-hero-01",
-          "role": "hero",
-          "file": "media/entacmaea-quadricolor/variant-rainbow-2466162f.webp",
-          "width": 1200,
-          "height": 1200,
-          "alt": {
-            "en": "Rainbow bubble tip anemone with orange outer bulbs shading to yellow and green toward a green, red-striped disc, on live rock.",
-            "pt-BR": "Anêmona BTA rainbow com bolhas externas laranja passando a amarelo e verde até o disco verde com listras vermelhas, sobre rocha viva."
-          },
-          "license": "CC-BY-4.0",
-          "generation": {
-            "model": "gemini-nano-banana-2.1",
-            "prompt_id": "catalog-hero-v2",
-            "generated_at": "2026-12-07",
-            "status": "approved"
-          }
-        }
-      ]
+      }
     },
     {
       "id": "entacmaea-quadricolor--forest-fire",
@@ -294,27 +254,7 @@
           ],
           "summary": "Disco e hastes dos tentáculos verde-neon, com bolhas laranja-avermelhadas e pontas rosa. Linhagem clonal cultivada, vendida como mudas."
         }
-      },
-      "media": [
-        {
-          "id": "entacmaea-quadricolor--forest-fire-hero-01",
-          "role": "hero",
-          "file": "media/entacmaea-quadricolor/variant-forest-fire-54c144bf.webp",
-          "width": 1200,
-          "height": 1200,
-          "alt": {
-            "en": "Forest Fire bubble tip anemone with neon green disc and stalks under bright orange-red bulbs with pink tips, on live rock.",
-            "pt-BR": "Anêmona BTA Forest Fire com disco e hastes verde-neon e bolhas laranja-avermelhadas de pontas rosa, sobre rocha viva."
-          },
-          "license": "CC-BY-4.0",
-          "generation": {
-            "model": "gemini-nano-banana-2.1",
-            "prompt_id": "catalog-hero-v2",
-            "generated_at": "2026-12-07",
-            "status": "approved"
-          }
-        }
-      ]
+      }
     }
   ],
   "updated_at": "2026-12-07",
