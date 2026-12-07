@@ -516,6 +516,9 @@ body.wp-noscroll { overflow: hidden; }
 .sp { grid-template-areas: "img info" "var info" "web info" "vid info" "names info" "rest info"; grid-template-rows: auto auto auto auto auto 1fr; }
 .sp-var { grid-area: var; min-width: 0; }
 .sp-var .panel { margin-top: 18px; }
+.var-more { margin-top: 14px; text-align: center; }
+.var-more button.panel-link { background: none; border: 0; cursor: pointer; font: inherit; color: var(--orange); font-weight: 700; }
+.vgrid > [hidden] { display: none; }
 @media (max-width: 900px) { .sp { grid-template-areas: "img" "info" "var" "web" "vid" "names"; grid-template-rows: auto; } .sp-var .panel { margin-top: 0; } }
 
 /* ---------- species and variant pages: "Suggest an improvement" link to a prefilled GitHub issue */
