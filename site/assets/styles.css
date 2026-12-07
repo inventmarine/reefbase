@@ -528,3 +528,8 @@ body.wp-noscroll { overflow: hidden; }
 .improve b { font-weight: 600; }
 .improve:hover { background: #fff; border-color: var(--teal); }
 .improve:hover b { text-decoration: underline; }
+
+/* sectioned category listing (invertebrates): one section per group */
+.lsec { margin: 4px 0 34px; }
+.lsec .panel-head h2 { font: 800 22px var(--display); color: var(--navy); }
+.lsec .panel-head h2 small { font: 600 14px var(--body, inherit); color: var(--muted); margin-left: 4px; }

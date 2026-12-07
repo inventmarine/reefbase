@@ -1609,6 +1609,18 @@
     "luzonichthys"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "amplexidiscus-fenestrafer",
+   "base": "Amplexidiscus fenestrafer elephant ear mushroom",
+   "colour_term": "elephant ear mushroom coral",
+   "match": [
+    "amplexidiscus",
+    "elephant ear",
+    "fenestrafer",
+    "giant cup"
+   ],
+   "filters": "standard:Standard,green:Green"
   }
  ]
 }
