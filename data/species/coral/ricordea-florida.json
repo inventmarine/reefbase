@@ -1,0 +1,126 @@
+{
+  "id": "ricordea-florida",
+  "profile": "curated",
+  "scientific_name": "Ricordea florida",
+  "authority": "Duchassaing & Michelotti, 1860",
+  "rank": "species",
+  "family": "Ricordeidae",
+  "worms_aphia_id": 290995,
+  "other_names": [
+    {
+      "name": "Florida Ricordea",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ricordea Mushroom",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ricordea",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Cogumelo ricordea",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Ricordea",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Corallimorpharia",
+    "genus": "Ricordea"
+  },
+  "group": "coral",
+  "subgroup": "mushroom",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "orange",
+    "blue",
+    "purple"
+  ],
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 7.5,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 30,
+      "max": 150
+    },
+    "flow": "low",
+    "growth_rate": "slow",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ricordea Florida"
+      ],
+      "summary": "Hardy Caribbean mushroom coral whose disc is covered in short, rounded tentacles. Easy to keep under modest light and low flow.",
+      "description": "Its genus has only two accepted species, one on each side of the world: this one lives in the tropical western Atlantic, the Caribbean and the Gulf of Mexico, and its relative Ricordea yuma lives in the Indo-Pacific. Like other mushroom corals it is a corallimorph, sometimes called a false coral: it builds no skeleton, but its internal anatomy is the same as that of the stony corals. Reef keepers value it for its bright colours and strong fluorescence, and because it is hardy and asks little light. In the wild it lives on the inner parts of reefs, mostly in shallow water among rocks and in pools, as single polyps or small groups. Its tissue hosts symbiotic algae (zooxanthellae) that supply sugars made by photosynthesis. It multiplies by splitting along its mouth, by small fragments released from its foot that grow into new polyps, and sexually through a swimming larva. Wild populations are assessed as vulnerable. It is commonly confused with Ricordea yuma.",
+      "care": "A good first coral that does well in nearly any reef tank. It has been propagated widely in captivity, and aquacultured polyps are easy to find. It needs little light: it extends more under subdued light and often shows stronger colours under brighter light, so low to moderate light (about 30 to 150 PAR) suits it. Keep it in a low-flow part of the tank, on the sand or low on the rock. The most common problem is too much flow: the polyp stops extending, and it can let go of the rock and blow around the tank. Put a loose polyp among rubble in a low-flow spot until it attaches again.",
+      "feeding": "It gets much of its energy from its symbiotic algae and needs no feeding to survive. It also catches small prey with its tentacles and takes up dissolved organic matter, and it may benefit from small pieces of meaty food, such as mysis or a fine coral food, placed on the disc from time to time.",
+      "behaviour": "Peaceful. Its tentacles carry stinging cells, but its sting is weaker than that of most corals. It reproduces by splitting and by fragments from its foot, so a single polyp can slowly become a small group.",
+      "colour": "Disc covered in short rounded tentacles, green, orange, blue, purple or yellow; tentacle tips and mouth often in contrasting colours, as in 'rainbow' forms."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ricordea florida"
+      ],
+      "summary": "Cogumelo resistente do Caribe com o disco coberto de tentáculos curtos e arredondados. Fácil de manter com luz moderada e pouco fluxo.",
+      "description": "O gênero tem só duas espécies aceitas, uma de cada lado do mundo: esta vive no Atlântico ocidental tropical, no Caribe e no Golfo do México, e a parente Ricordea yuma vive no Indo-Pacífico. Como os outros cogumelos, é um corallimorpharia, às vezes chamado de falso coral: não forma esqueleto, mas tem a mesma anatomia interna dos corais duros. Os aquaristas gostam dela pelas cores vivas, pela fluorescência forte e por ser resistente e pedir pouca luz. Na natureza vive no interior dos recifes, geralmente em águas rasas, áreas rochosas e poças, sozinha ou em pequenos grupos. Os tecidos abrigam algas simbiontes (zooxantelas) que fornecem açúcares produzidos pela fotossíntese. Ela se multiplica dividindo-se ao longo da boca, por pequenos fragmentos que se soltam do pé e viram novos pólipos, e sexualmente por meio de uma larva nadadora. As populações selvagens são avaliadas como vulneráveis. É confundida com a Ricordea yuma.",
+      "care": "Um ótimo primeiro coral, que vai bem em quase qualquer aquário marinho. É propagada em larga escala em cativeiro, e pólipos de aquicultura são fáceis de encontrar. Pede pouca luz: abre mais sob luz fraca e costuma mostrar cores mais fortes sob luz mais intensa, então luz de baixa a moderada (cerca de 30 a 150 de PAR) é adequada. Mantenha-a numa parte do aquário com pouco fluxo, na areia ou na parte baixa da rocha. O problema mais comum é fluxo demais: o pólipo deixa de abrir e pode se soltar da rocha e sair rolando pelo aquário. Coloque um pólipo solto entre cascalho, num lugar de pouco fluxo, até ele se fixar de novo.",
+      "feeding": "Tira boa parte da energia das algas simbiontes e não precisa ser alimentada para sobreviver. Também captura pequenas presas com os tentáculos e absorve matéria orgânica dissolvida, e pode se beneficiar de pedacinhos de alimento carnoso, como mysis ou um alimento fino para corais, colocados sobre o disco de vez em quando.",
+      "behaviour": "Pacífica. Os tentáculos têm células urticantes, mas a queimadura é mais fraca que a da maioria dos corais. Reproduz-se por divisão e por fragmentos do pé, então um único pólipo pode virar aos poucos um pequeno grupo.",
+      "colour": "Disco coberto de tentáculos curtos e arredondados, verde, laranja, azul, roxo ou amarelo; pontas e boca muitas vezes de outra cor, como nas formas 'rainbow'."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}
