@@ -498,9 +498,9 @@
             ${s.synonyms?.length ? `<div class="formerly">formerly <i>${s.synonyms.map(esc).join('</i>, <i>')}</i></div>` : ''}
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
-            ${improveLink({ title: s.name, id: s.id, sci: s.scientific_name })}
             <div class="pcard">${rows}</div>
             ${texts}
+            ${improveLink({ title: s.name, id: s.id, sci: s.scientific_name })}
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${s.id}</code></p>
           </div>
         </div>
@@ -573,10 +573,10 @@
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
             ${v.originator ? `<p class="originator">Strain originated by ${v.originator.url ? `<a href="${esc(v.originator.url)}" target="_blank" rel="noopener">${esc(v.originator.name)}</a>` : esc(v.originator.name)}</p>` : ''}
-            ${improveLink({ title: `${name}, variant of ${s.name}`, id: v.id, sci: s.scientific_name })}
             ${en.description ? `<div class="panel prose-panel"><h2>${sessile ? 'About this strain' : 'How it differs from the wild form'}</h2><p>${esc(en.description)}</p></div>` : ''}
             <div class="panel prose-panel"><h2>Care</h2><p>${over.length ? `This variant differs from the species in: ${over.map(esc).join('; ')}. ` : ''}Tank, feeding and behaviour are the same as for the ${esc(s.name.toLowerCase())}.</p>
               <p><a class="btn ghost" href="#/s/${s.id}">${esc(s.name)} care guide →</a></p></div>
+            ${improveLink({ title: `${name}, variant of ${s.name}`, id: v.id, sci: s.scientific_name })}
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${v.id}</code></p>
           </div>
         </div>
@@ -682,7 +682,7 @@
         <p>Generating the hero image needs a Google Gemini API key and costs about US$0.05 per image. You can skip the image: send the text only, and the image is made after the merge.</p>
 
         <h2 id="fixes">Fix a fact</h2>
-        <p>Spotted a mistake? Use the <b>Suggest an improvement</b> button under the summary on any species or variant page: it opens a GitHub issue with the page, the id and the scientific name already filled in, so you only write what is wrong, the correction and your source. AI can make mistakes, and most texts here were drafted with it, so these reports matter.</p>
+        <p>Spotted a mistake? Use the <b>Suggest an improvement</b> button above the data link on any species or variant page: it opens a GitHub issue with the page, the id and the scientific name already filled in, so you only write what is wrong, the correction and your source. AI can make mistakes, and most texts here were drafted with it, so these reports matter.</p>
         <p>Each species page links to its JSON record at the bottom. To change it yourself, edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <a href="schema/species.schema.json"><code>site/schema/species.schema.json</code></a>.</p>
 
         <h2>House rules</h2>
