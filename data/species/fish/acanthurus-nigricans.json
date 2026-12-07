@@ -102,5 +102,25 @@
       "behaviour": "Pacífico com a maioria dos peixes de outras famílias e intolerante com outros cirurgiões, principalmente Acanthurus de corpo parecido. Defende seu espaço com o espinho afiado de cada lado da base da cauda. Num aquário muito grande, vários cirurgiões podem conviver se entrarem todos no mesmo dia. Nada sem parar na água aberta e descansa entre as rochas à noite. Não se reproduz em aquários."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-nigricans-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-nigricans/hero-01-e81cc008.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Gold rim tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Gold rim tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

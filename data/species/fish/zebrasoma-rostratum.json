@@ -99,5 +99,25 @@
       "behaviour": "Convive bem com a maioria dos peixes de outras famílias, mas não tolera outros cirurgiões de formato parecido, por isso deve entrar por último numa comunidade que já tenha cirurgiões. Pode golpear rivais com o espinho da cauda, que corta peixes e mãos. Nada e pasta ao longo das rochas durante o dia e dorme numa fenda. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "zebrasoma-rostratum-hero-01",
+      "role": "hero",
+      "file": "media/zebrasoma-rostratum/hero-01-1674cab4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Longnose sailfin tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Longnose sailfin tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3-pro-image",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

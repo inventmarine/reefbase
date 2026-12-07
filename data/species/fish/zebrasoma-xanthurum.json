@@ -100,5 +100,25 @@
       "behaviour": "Tranquilo com a maioria dos peixes de outras famílias, mas ataca outros cirurgiões, principalmente outros Zebrasoma e os da própria espécie, e tolera esses peixes menos que a maioria dos parentes. Pode golpear com o espinho da cauda, que corta peixes e mãos, então use o puçá com cuidado. Patrulha o aquário durante o dia e se enfia numa fenda para dormir. Peixes novos costumam se esconder nos primeiros dias. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "zebrasoma-xanthurum-hero-01",
+      "role": "hero",
+      "file": "media/zebrasoma-xanthurum/hero-01-d3ba9e3f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Purple tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Purple tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

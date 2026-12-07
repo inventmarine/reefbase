@@ -101,5 +101,25 @@
       "behaviour": "Comporta-se como os pais: tolera a maioria dos peixes de outras famílias e é agressivo com outros cirurgiões, principalmente Acanthurus de formato parecido, que ataca com o espinho afiado de cada lado da base da cauda. Nada pela água aberta o dia todo e descansa entre as rochas à noite. Não se reproduz em aquários."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-leucosternon-x-nigricans-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-leucosternon-x-nigricans/hero-01-9dda8b4d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Powder blue x gold rim hybrid tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Híbrido powder blue x gold rim nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }
