@@ -215,7 +215,7 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Jumpers: hawkfish (`yes`); tangs, combtooth blennies, firefish and shrimp gobies (at least `recommended`).
 - Feeding intervals longer than a day (adult lionfish, other large predators, corals fed weekly) go in the text, not in `frequency_per_day`. Planktivores and cleaner wrasses eat 3–5 times a day.
 - `reproduction` is left out when captive rearing of the species cannot be confirmed.
-- WoRMS families that differ from the trade: Grammatidae (not Grammidae), Lysmatidae (*Lysmata*), Cardiidae (*Tridacna*), Merulinidae (*Trachyphyllia*; synonym *Wellsophyllia radiata*).
+- WoRMS families that differ from the trade: Grammatidae (not Grammidae), Lysmatidae (*Lysmata*), Cardiidae (*Tridacna*), Merulinidae (*Trachyphyllia*; synonym *Wellsophyllia radiata*), Sphenopidae (*Palythoa*, not Zoanthidae; *Protopalythoa* is a synonym of *Palythoa*).
 - *Stenopus* is not a caridean shrimp: its third leg pair is enlarged into long banded claws, and its antennae are several times the body length.
 - Gemini draws deep, short bodies for long-bodied fish (blennies) unless the proportions come first in `appearance` and the style references have the same long, low shape.
 - A giant clam is shown broadside with its long axis left to right; seen end-on it renders as a tall V.
@@ -224,3 +224,6 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Style-source photos of anthias, corals and anemones have blue-water or blue-lit black backgrounds, so they are not usable as style references.
 - The Gemini project has a monthly spend cap. HTTP 429 "rate-limited to prevent exceeding its monthly spending cap" means the cap is reached.
 - Photos supplied as references are never edited, cropped, flipped or de-watermarked into catalog images. They are only used as `--subject-ref`, and the published image is a new generation that passes the near-copy check.
+- Named zoanthid strains (*Zoanthus*, *Palythoa*) are variants of the genus record with no `media`; the variant page shows the strain's web photos. Variant slugs equal the web-photo morph ids with `_` replaced by `-`. People Eater strains are *Palythoa*.
+- `protopalythoa-sp` was published before WoRMS's *Palythoa* name was applied, so it keeps its id and holds *Palythoa* sp.
+- The merged dump can be out of step with the published data, so `build_temp_data.py` may drop published ids and fail `update_api.py`. Then splice the curated record into its `site/data/<group>.json` (replacing the record with the same id, sorted by display name) and run `update_api.py`.

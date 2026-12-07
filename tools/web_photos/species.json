@@ -186,14 +186,11 @@
    "base": "Zoanthus zoanthid coral",
    "colour_term": "zoanthids",
    "match": [
-    "paly",
-    "palythoa",
-    "people eater",
     "polyp",
     "zoa",
     "zoanth"
    ],
-   "filters": "standard:Standard,purple_monster:Purple Monster,rasta:Rasta,utter_chaos:Utter Chaos,eagle_eye:Eagle Eye,radioactive_dragon_eye:Radioactive Dragon Eye,everlasting_gobstopper:Everlasting Gobstopper,fire_and_ice:Fire and Ice,mandarin_orange:Mandarin Orange,kedd_s_reds:Kedd's Reds,rainbow_infusion:Rainbow Infusion,red_people_eater:Red People Eater,purple_people_eater:Purple People Eater,frankie_s_flu:Frankie's Flu,gorilla_nipple:Gorilla Nipple,la_lakers:LA Lakers,my_clementine:My Clementine,green:Green",
+   "filters": "standard:Standard,purple_monster:Purple Monster,rasta:Rasta,utter_chaos:Utter Chaos,eagle_eye:Eagle Eye,radioactive_dragon_eye:Radioactive Dragon Eye,everlasting_gobstopper:Everlasting Gobstopper,fire_and_ice:Fire and Ice,mandarin_orange:Mandarin Orange,kedd_s_reds:Kedd's Reds,rainbow_infusion:Rainbow Infusion,frankie_s_flu:Frankie's Flu,gorilla_nipple:Gorilla Nipple,la_lakers:LA Lakers,my_clementine:My Clementine,green:Green",
    "queries": {
     "purple_monster": "purple monster zoanthids",
     "rasta": "rasta zoanthids",
@@ -205,8 +202,6 @@
     "mandarin_orange": "mandarin orange zoanthids",
     "kedd_s_reds": "kedds reds zoanthids",
     "rainbow_infusion": "rainbow infusion zoanthids",
-    "red_people_eater": "red people eater zoanthids",
-    "purple_people_eater": "purple people eater zoanthids",
     "frankie_s_flu": "frankies flu zoanthids",
     "gorilla_nipple": "gorilla nipple zoanthids",
     "la_lakers": "la lakers zoanthids",
@@ -270,6 +265,28 @@
     "zebrasoma"
    ],
    "filters": "standard:Adult,juvenile:Juvenile,night:Night colours"
+  },
+  {
+   "id": "protopalythoa-sp",
+   "base": "Palythoa paly coral",
+   "colour_term": "palythoa",
+   "match": [
+    "paly",
+    "palythoa",
+    "protopalythoa",
+    "people eater",
+    "button polyp",
+    "zoa"
+   ],
+   "filters": "standard:Standard,red_people_eater:Red People Eater,purple_people_eater:Purple People Eater,captain_america:Captain America,captain_jerk:Captain Jerk,sunny_d:Sunny D,seduction:Seduction",
+   "queries": {
+    "red_people_eater": "red people eater palythoa",
+    "purple_people_eater": "purple people eater palythoa",
+    "captain_america": "captain america palythoa",
+    "captain_jerk": "captain jerk palythoa",
+    "sunny_d": "sunny d palythoa",
+    "seduction": "seduction palythoa"
+   }
   }
  ]
 }

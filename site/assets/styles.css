@@ -504,3 +504,7 @@ body.wp-noscroll { overflow: hidden; }
   .api-table td { border: 0; padding: 2px 0; }
   .api-table td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* ---------- Species page: banner to the strain or morph collection */
+.sp-promo { padding-top: 14px; }
+.sp-promo .promo { margin-bottom: 0; }
