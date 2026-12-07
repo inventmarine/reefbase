@@ -42,6 +42,8 @@
   };
   const art = (group, cls = '') => `<div class="art g-${group} ${cls}">${ART[group] || ART.fish}</div>`;
   const heroOf = (s) => (s.media || []).find((m) => m.role === 'hero');
+  // The photo's own aspect ratio; the species-page photo slot reads it as --ar (square when the size is unknown).
+  const ratio = (m) => `${m.width || 1200} / ${m.height || 1200}`;
   const LICENCE = { 'CC-BY-4.0': 'CC BY 4.0' };
   // Caption for one photo: the photographer's credit for a real photo, otherwise the AI-generated label.
   const mediaNote = (m) => {
@@ -72,7 +74,7 @@
     return `<a class="vcard" href="${vHref(s, v)}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}
       <span class="vc-b"><b>${esc(vName(v))}</b>${showParent ? `<small>${esc(s.name)}</small>` : ''}</span></a>`;
   };
-  const thumb = (s, { m, label }, on, cls = 'gal-t') => `<button class="${cls}${on ? ' on' : ''}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}" data-label="${esc(label)}" data-note="${esc(mediaNote(m))}"${label ? ` title="${esc(label)}"` : ''}><img src="${esc(m.file)}" alt="" loading="lazy"></button>`;
+  const thumb = (s, { m, label }, on, cls = 'gal-t') => `<button class="${cls}${on ? ' on' : ''}" data-src="${esc(m.file)}" data-ar="${ratio(m)}" data-alt="${esc(m.alt?.en || s.name)}" data-label="${esc(label)}" data-note="${esc(mediaNote(m))}"${label ? ` title="${esc(label)}"` : ''}><img src="${esc(m.file)}" alt="" loading="lazy"></button>`;
   const gallery = (s) => {
     const ps = photosOf(s);
     if (ps.length < 2) return '';
@@ -91,7 +93,7 @@
     if (!b) return;
     const sp = document.querySelector('.sp-img');
     const img = sp?.querySelector('.hero-img img');
-    if (img) { img.src = b.dataset.src; img.alt = b.dataset.alt; }
+    if (img) { img.src = b.dataset.src; img.alt = b.dataset.alt; img.parentElement.style.setProperty('--ar', b.dataset.ar); }
     const note = sp?.querySelector('.note');
     if (note && b.dataset.note) note.innerHTML = b.dataset.note;
     sp?.querySelectorAll('.gal-t').forEach((x) => x.classList.toggle('on', x.dataset.src === b.dataset.src));
@@ -101,7 +103,7 @@
   });
   const pic = (s, cls = '') => {
     const m = heroOf(s);
-    return m ? `<div class="art photo ${cls}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group, cls);
+    return m ? `<div class="art photo ${cls}" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group, cls);
   };
 
   // ---------- data
@@ -447,7 +449,7 @@
         <div class="crumbs" style="color:var(--muted);padding-top:20px">${crumb('#/', 'Home')} / ${crumb(`#/c/${s.group}`, INDEX.categories.find((x) => x.id === s.group)?.label || s.group)} / ${designer ? crumb('#/designer-clownfish', 'Designer clownfish') : crumb(`#/c/${s.group}?sub=${s.subgroup}`, subLabel(s.subgroup))} / ${crumb(`#/s/${s.id}`, s.name)}</div>
         <div class="sp">
           <div class="sp-img">
-            <div class="hero-img">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || name)}" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}</div>
+            <div class="hero-img">${m ? `<div class="art photo" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || name)}" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}</div>
             <p class="note">${m ? mediaNote(m) : 'No photo of this variant yet.'}</p>
           </div>
           ${aka.length ? `<div class="sp-names panel"><h2>Also sold as</h2><div class="names">${aka.map(({ n, lang }) => `<span>${esc(n)}${lang ? `<i>${esc(lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
