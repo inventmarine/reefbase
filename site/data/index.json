@@ -82,8 +82,8 @@
       "count": 144,
       "variants": 202,
       "profiles": {
-        "basic": 136,
-        "curated": 8
+        "basic": 135,
+        "curated": 9
       },
       "subgroups": {
         "lps": 55,
@@ -162,7 +162,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 63,
+      "count": 64,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -172,7 +172,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 91,
+      "count": 92,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
