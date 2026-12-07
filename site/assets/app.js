@@ -19,6 +19,14 @@
     dwarf_angelfish: 'Dwarf angelfish', seahorse_pipefish: 'Seahorses & pipefish', shark_ray: 'Sharks & rays', sps: 'SPS', lps: 'LPS',
     soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', non_photosynthetic: 'Non-photosynthetic',
     host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
+    shrimp: 'Shrimp', mantis_shrimp: 'Mantis shrimp', lobster: 'Lobsters', crab: 'Crabs', hermit_crab: 'Hermit crabs', snail: 'Snails',
+    starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Clams & scallops',
+    cephalopod: 'Octopus & squid', worm: 'Tube worms', jellyfish: 'Jellyfish', sponge: 'Sponges', tunicate: 'Sea squirts',
+  };
+  // categories whose listing is shown in sections, one per subgroup, in this order (unlisted subgroups follow, 'other' last)
+  const SECTIONS = {
+    invertebrate: ['shrimp', 'crab', 'hermit_crab', 'lobster', 'mantis_shrimp', 'snail', 'starfish', 'brittle_star', 'urchin', 'cucumber',
+      'clam', 'nudibranch_slug', 'cephalopod', 'worm', 'jellyfish', 'sponge', 'tunicate'],
   };
   const RANGE = {
     indo_pacific: 'Indo-Pacific', western_pacific: 'Western Pacific', central_pacific: 'Central Pacific', eastern_pacific: 'Eastern Pacific',
@@ -338,6 +346,18 @@
 
     let shown = 0;
     const PAGE = 48;
+    // sectioned listing: one section per subgroup while no group filter is chosen
+    const order = SECTIONS[cat];
+    const sectioned = !isSearch && order && !sel.sub.size && list.length > 0;
+    const sectionsHtml = () => {
+      const by = {};
+      list.forEach((s) => { const k = s.subgroup || 'other'; (by[k] = by[k] || []).push(s); });
+      const rank = (k) => (k === 'other' ? 1e9 : order.includes(k) ? order.indexOf(k) : order.length);
+      return Object.keys(by).sort((a, b) => rank(a) - rank(b) || subLabel(a).localeCompare(subLabel(b))).map((k) => `
+        <section class="lsec"><div class="panel-head"><h2>${esc(subLabel(k))} <small>${by[k].length}</small></h2>
+        <a class="panel-link" href="#/c/${cat}?sub=${esc(k)}">Only ${esc(subLabel(k).toLowerCase())} →</a></div>
+        <div class="grid">${by[k].map(card).join('')}</div></section>`).join('');
+    };
     const vhits = isSearch ? variantHits(all, q) : [];
     const designer = designerOf(all);
     const strains = strainsOf(all);
@@ -359,16 +379,19 @@
               <select id="sort"><option value="name">Name A–Z</option><option value="sci">Scientific name</option><option value="size">Adult size ↑</option><option value="tank">Minimum tank ↑</option></select>
             </span>
           </div>
-          <div class="grid" id="grid"></div>
+          ${sectioned ? `<div id="sections">${sectionsHtml()}</div>` : '<div class="grid" id="grid"></div>'}
           ${list.length ? '' : '<div class="empty">Nothing matches these filters.</div>'}
           <div class="more"><button class="btn ghost" id="more" hidden>Show more</button></div>
         </div>
       </div>`;
     if (vhits.length) fillVcardThumbs(app);
     $('#sort').value = sort;
-    const grid = $('#grid'), more = $('#more');
-    const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; fillVcardThumbs(grid); };
-    page(); more.onclick = page;
+    if (sectioned) fillVcardThumbs($('#sections'));
+    else {
+      const grid = $('#grid'), more = $('#more');
+      const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; fillVcardThumbs(grid); };
+      page(); more.onclick = page;
+    }
 
     const go = (mut) => {
       const p = new URLSearchParams(params); mut(p);
