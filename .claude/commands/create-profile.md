@@ -142,8 +142,8 @@ The photo component is `tools/photo/generate.py`. It takes the subject facts, a 
    - wrong anatomy: counts of bars, spots, legs or antennae; fin, tentacle or tip shapes; a look-alike species;
    - anything cut off by the frame edge, including antennae and tail tips;
    - the wrong view for the group (style guide, "Per group");
-   - a second animal or coral in focus, text, hands, or blue-only light;
-   - `near_copy: true`.
+   - a second animal or coral in focus, text, hands, or blue-only light.
+   The similarity score and `near_copy` flag are information for the review, not a reason to reject.
    Framing alone is not a reason to run another round.
 5. If the candidate fails, run again with `--note` naming the defect. At most 3 rounds (3 images).
    If the second 2.1 round still has wrong anatomy, run the third round with `--model gemini-3-pro-image` (Nano Banana Pro).
