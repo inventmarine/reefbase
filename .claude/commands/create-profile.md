@@ -83,7 +83,7 @@ Write `content.en` and `content.pt-BR`: `common_names`, `summary`, `description`
 - `summary`: one sentence, at most 160 characters. Variant summaries have the same limit.
 - `description`: why this animal is interesting, in plain prose.
   - Open with its most striking fact: fame (films, popularity in the hobby), a remarkable symbiosis, an unusual
-    biology or a reputation. Every species has a different hook; pick the strongest true one.
+    biology or a reputation. Every species has a different hook; pick the strongest one you can back with the evidence or a nameable source.
   - Then what makes it appealing or notable to reef keepers, and its natural history.
   - Name the species it is commonly confused with, by name only, without telling-apart details.
   - Do not describe its looks (colours, bars, fins, size). The photo shows that, and size is in the facts table.
@@ -92,6 +92,11 @@ Write `content.en` and `content.pt-BR`: `common_names`, `summary`, `description`
   light, flow, spacing from neighbours and placement (corals and anemones).
 - `feeding`: what, how often, and any feeding difficulty.
 - `behaviour`: social structure, aggression, and breeding if relevant.
+- **Never make up information.** Every statement comes from the evidence (the facts, the sources, the photos you
+  actually looked at) or is well established and could be backed by a source you can name. Do not invent history,
+  originators, dates, popularity or rankings ("classic", "better-known", "most common", "famous", "first"), links
+  between strains, or comparisons with animals or strains whose look you have not checked. When unsure, leave it out.
+  Subagents that write text get this rule in their brief, and their output is checked for it before publishing.
 - Plain, direct sentences. Metric units. No marketing language. No source names, shop names or prices.
 - pt-BR is written for Brazilian hobbyists, using their usual terms (ração, artêmia, aquário marinho), not a literal translation.
 
@@ -163,6 +168,9 @@ a. **Strains, not colours.** The genus record (`zoanthus-sp`, `protopalythoa-sp`
    (Utter Chaos, Rasta, Red People Eater...) as a `morph` variant with its own page, listed on `#/zoanthid-strains`.
    Find strains in the scraped catalogs (names used by 2+ stores) and in the owner's shop; get the strain list
    approved by the user before searching. A new strain is a new variant on the genus record, never a new species.
+c0. **Strain texts describe what the photos show.** Base a strain's look on its photos (the owner's photo first,
+   then the screened web photos), compare it only with strains whose records or photos you checked, and make no claim
+   about a strain's fame, age, origin or relation to another strain unless a source says so.
 b. **Every strain gets a Google Images search.** Each strain is a filter in `species.json` with its own query
    in `queries` ("<strain> zoanthids", or "<strain> palythoa"), so one search per strain, screened and built into the
    genus web-photo file under the morph id (variant slug with `_` for `-`). The strain page shows those photos
@@ -221,6 +229,7 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - The schema has no value for goby–shrimp partnerships, copper sensitivity, moulting, feeding less than daily, or coral propagation by fragging. These go in the text only.
 - The Gemini image API is paid first from the monthly Google AI Pro plan credit (US$10), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem.
 - Image cost at 2K: Nano Banana 2.1 about US$0.05, Nano Banana Pro US$0.134. In the model test 2.1 matched Pro on fish, shrimp and the hammer coral.
+- No invented information, anywhere: no made-up facts, history, originators, popularity, rankings or strain relations. A claim that can't be traced to the evidence, a photo you checked or a nameable source is removed (see step 3). Before publishing, scan the texts for words like "classic", "better-known", "famous", "most common", "original" and check each one.
 - Facts in the text that are not in the evidence must be well established. Dates, counts, named studies and court cases need a source you can name (WoRMS, FishBase, a paper); otherwise leave them out.
 - Fish and invertebrate records have no `growth_rate`, `growth_form`, `aggression` or `fluorescence`; baseline values for them come from shop fields and are dropped. Anemones, corals and clams have no `venomous`.
 - Photosynthetic invertebrates (giant clams) also use `lighting`, `par`, `flow`, `placement` and `supplements`.
