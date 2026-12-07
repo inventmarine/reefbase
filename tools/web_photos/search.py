@@ -2,7 +2,8 @@
 """Search Google Images (through SerpApi) for web-photo candidates.
 
 For each species in the config: one search for "base", plus one per colour filter ("<colour> <colour_term>").
-Raw responses are cached in OUT/<id>/raw/, so a re-run never spends a search twice.
+Raw responses are cached in OUT/<id>/raw/, so a re-run never spends a search twice; cached searches that are no
+longer in the config still contribute their results.
 
 Output  OUT/<id>/candidates.json  in the extract.js format (morph empty, query_morph = the colour searched),
         after dropping: duplicates, titles that name none of "match", and sources matching --exclude-names.
@@ -19,6 +20,8 @@ def queries(sp):
     qs = [('', sp['base'])]
     for f in sp['filters'].split(','):
         fid, label = f.split(':', 1)
+        if fid in sp.get('queries', {}):  # strain names and other filters with their own search
+            qs.append((fid, sp['queries'][fid])); continue
         if fid == 'standard':  # the typical look: covered by the base search
             continue
         word = re.split(r'[ &]', label.strip())[0].lower()
@@ -48,8 +51,10 @@ def main():
         raw_dir = os.path.join(a.out, sp['id'], 'raw'); os.makedirs(raw_dir, exist_ok=True)
         cands, seen, stats = [], set(), {'results': 0, 'dup': 0, 'title': 0, 'excluded': 0}
         match = [m.lower() for m in sp['match']]
-        for morph, q in queries(sp):
-            path = os.path.join(raw_dir, re.sub(r'[^a-z0-9]+', '-', q.lower()).strip('-') + '.json')
+        plan = [(m, q, os.path.join(raw_dir, re.sub(r'[^a-z0-9]+', '-', q.lower()).strip('-') + '.json')) for m, q in queries(sp)]
+        planned = {p for _, _, p in plan}  # earlier searches no longer in the config still add their (free) results
+        plan += [('', '', os.path.join(raw_dir, f)) for f in sorted(os.listdir(raw_dir)) if f.endswith('.json') and os.path.join(raw_dir, f) not in planned]
+        for morph, q, path in plan:
             if not os.path.exists(path):
                 if a.dry_run:
                     print('  would search:', q); spent += 1; continue

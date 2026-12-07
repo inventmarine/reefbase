@@ -16,7 +16,7 @@ Precision matters more than recall: a wrong species on the page is much worse th
    its structure, natural-looking colour (normal reef lighting or moderate blue). Reject: illustrations,
    diagrams, AI art, skeletons only, collages of several specimens, frag trays or full tanks where the target
    is small, heavily blurred photos, and photos where blue actinic light hides the real colour.
-   Small store watermarks are acceptable.
+   Do not judge logos here; step 6 does.
 3. **Duplicates.** If several tiles show the same specimen (same shape and pattern, even when cropped or
    lit differently), keep only the best one.
 4. **Variant.** For kept photos, pick one filter id from the species' filter list. Use `standard` for the
@@ -25,6 +25,13 @@ Precision matters more than recall: a wrong species on the page is much worse th
    tissue as it would look under normal reef light. Use rainbow or multicolour only for three or more
    distinct colours. Ignore the searched colour if the photo shows something else.
 5. **Confidence.** high = clearly right; medium = probably right; low = doubtful (prefer rejecting).
+6. **Logos.** Mark every tile that shows a logo, watermark or store name drawn on the image (`"logo": true`).
+   Then count the photos that pass steps 1 to 3 (right species, good quality, not a duplicate), logos included:
+   - **More than 40:** there is an abundance; reject photos with a logo (reason: "logo; enough clean photos"),
+     except in a variant that would be left with fewer than 4 clean photos: there, keep its best logo photos
+     up to 4 (reason starting "kept despite logo").
+   - **40 or fewer:** a logo is never a reason to reject.
+   Apply this before choosing the best photos per variant.
 
 Aim for the best 4 to 10 photos per colour, not every acceptable one. When a colour has many good photos,
 keep the most distinct specimens.
@@ -33,11 +40,11 @@ keep the most distinct specimens.
 Write `DIR/<id>/screen-numbers.json`, with one entry for **every** tile number:
 
 ```json
-{"1": {"keep": true, "morph": "green", "confidence": "high", "reason": "neon green, sharp, single specimen"},
- "2": {"keep": false, "morph": "", "confidence": "high", "reason": "frogspawn, not hammer"}}
+{"1": {"keep": true, "morph": "green", "confidence": "high", "logo": false, "reason": "neon green, sharp, single specimen"},
+ "2": {"keep": false, "morph": "", "confidence": "high", "logo": true, "reason": "frogspawn, not hammer"}}
 ```
 
 Keep each reason under 12 words. Write the file with a short Python one-off or the Write tool, and check that
 it is valid JSON with one entry per tile. Do not change any other file.
 
-Finally reply with one line per species: `<id>: kept N of M (per colour: ...); main rejection reasons; doubts`.
+Finally reply with one line per species: `<id>: kept N of M (per colour: ...); passing photos P, logo rule applied yes/no; main rejection reasons; doubts`.
