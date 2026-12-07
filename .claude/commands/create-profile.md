@@ -170,7 +170,7 @@ b. **Every strain gets a Google Images search.** Each strain is a filter in `spe
    "Search Google Images" link, so never drop a strain from the record only because its search came back empty.
 c. **No search budget left?** The product photos on the store pages that sell the strain (from the scraped dumps)
    can stand in: put them in the curated list with `thumb` (a small image URL) instead of `tbn`, keeping `page`,
-   `site` and `title` for attribution. Drop combo packs, duplicates and photos that don't show the strain's polyps.
+   `site` and `title` for attribution. Drop combo packs, duplicates, circle-cropped or vignetted product shots and photos that don't show the strain's polyps.
 
 ## 7. Videos
 

@@ -14,7 +14,8 @@ Precision matters more than recall: a wrong species on the page is much worse th
    species of that genus counts. Watch the look-alikes named in your task.
 2. **Photo quality.** Keep: one specimen, or one colony, filling a good part of the frame, sharp enough to see
    its structure, natural-looking colour (normal reef lighting or moderate blue). Reject: illustrations,
-   diagrams, AI art, skeletons only, collages of several specimens, frag trays or full tanks where the target
+   diagrams, AI art, 3D models, skeletons only, collages of several specimens, photos cropped into a circle or with a
+   round vignette (small thumbnails hide this: check the original when a store shows products on round backgrounds), frag trays or full tanks where the target
    is small, heavily blurred photos, and photos where blue actinic light hides the real colour.
    Do not judge logos here; step 6 does.
 3. **Duplicates.** If several tiles show the same specimen (same shape and pattern, even when cropped or
