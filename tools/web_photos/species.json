@@ -1,0 +1,240 @@
+{
+ "about": "Search settings per species. 'base' is searched as is; each filter except 'standard' adds one search '<first word of label> <colour_term>'. 'match' are name fragments: a result whose page title contains none of them is dropped before screening. 'filters' are the variant chips (id:Label); variants may be colours, established strain names or life stages.",
+ "species": [
+  {
+   "id": "trachyphyllia-geoffroyi",
+   "base": "Trachyphyllia geoffroyi coral",
+   "colour_term": "trachyphyllia coral",
+   "match": [
+    "trachy",
+    "wellso",
+    "open brain",
+    "folded brain"
+   ],
+   "filters": "standard:Standard,green:Green,red:Red,orange:Orange,pink:Pink,blue:Blue & purple,rainbow:Rainbow"
+  },
+  {
+   "id": "fimbriaphyllia-ancora",
+   "base": "Fimbriaphyllia ancora hammer coral",
+   "colour_term": "hammer coral",
+   "match": [
+    "hammer",
+    "ancora",
+    "anchor"
+   ],
+   "filters": "standard:Standard,green:Green,gold:Gold,purple:Purple,multicolour:Multicolour"
+  },
+  {
+   "id": "euphyllia-glabrescens",
+   "base": "Euphyllia glabrescens torch coral",
+   "colour_term": "torch coral",
+   "match": [
+    "torch",
+    "glabrescens"
+   ],
+   "filters": "standard:Standard,gold:Gold,green:Green,purple:Purple tips,multicolour:Multicolour"
+  },
+  {
+   "id": "duncanopsammia-axifuga",
+   "base": "Duncanopsammia axifuga duncan coral",
+   "colour_term": "duncan coral",
+   "match": [
+    "duncan",
+    "axifuga",
+    "whisker"
+   ],
+   "filters": "standard:Standard,green:Green,purple:Purple,blue:Blue"
+  },
+  {
+   "id": "acanthastrea-echinata",
+   "base": "Acanthastrea echinata coral",
+   "colour_term": "acanthastrea echinata",
+   "match": [
+    "acan",
+    "echinata"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green,orange:Orange,purple:Purple,rainbow:Rainbow"
+  },
+  {
+   "id": "homophyllia-australis",
+   "base": "Homophyllia australis scolymia coral",
+   "colour_term": "australian scolymia",
+   "match": [
+    "scoly",
+    "homophyllia",
+    "australis"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green,orange:Orange,rainbow:Rainbow"
+  },
+  {
+   "id": "cynarina-lacrymalis",
+   "base": "Cynarina lacrymalis button coral",
+   "colour_term": "cynarina coral",
+   "match": [
+    "cynarina",
+    "button",
+    "lacrymalis"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green,pink:Pink"
+  },
+  {
+   "id": "lobophyllia-hemprichii",
+   "base": "Lobophyllia hemprichii lobo coral",
+   "colour_term": "lobophyllia coral",
+   "match": [
+    "lobo",
+    "lobophyllia",
+    "hemprichii"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green,orange:Orange,rainbow:Rainbow"
+  },
+  {
+   "id": "catalaphyllia-jardinei",
+   "base": "Catalaphyllia jardinei elegance coral",
+   "colour_term": "elegance coral",
+   "match": [
+    "elegance",
+    "catalaphyllia",
+    "jardinei"
+   ],
+   "filters": "standard:Standard,green:Green,pink:Pink tips,purple:Purple"
+  },
+  {
+   "id": "caulastrea-furcata",
+   "base": "Caulastrea furcata candy cane coral",
+   "colour_term": "candy cane coral",
+   "match": [
+    "caulastrea",
+    "candy cane",
+    "trumpet",
+    "furcata"
+   ],
+   "filters": "standard:Standard,green:Green,brown:Brown,teal:Teal"
+  },
+  {
+   "id": "blastomussa-wellsi",
+   "base": "Blastomussa wellsi coral",
+   "colour_term": "blastomussa wellsi",
+   "match": [
+    "blasto",
+    "wellsi"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green,pink:Pink"
+  },
+  {
+   "id": "favia-sp",
+   "base": "Favia coral",
+   "colour_term": "favia coral",
+   "match": [
+    "favia",
+    "moon",
+    "brain",
+    "dipsastraea"
+   ],
+   "filters": "standard:Standard,green:Green,red:Red,orange:Orange,multicolour:Multicolour"
+  },
+  {
+   "id": "goniopora-sp",
+   "base": "Goniopora coral",
+   "colour_term": "goniopora coral",
+   "match": [
+    "goniopora",
+    "flower pot",
+    "flowerpot"
+   ],
+   "filters": "standard:Standard,green:Green,red:Red,purple:Purple,yellow:Yellow"
+  },
+  {
+   "id": "acropora-millepora",
+   "base": "Acropora millepora coral",
+   "colour_term": "acropora millepora",
+   "match": [
+    "millepora",
+    "acro",
+    "milli"
+   ],
+   "filters": "standard:Standard,green:Green,purple:Purple,orange:Orange,blue:Blue"
+  },
+  {
+   "id": "montipora-capricornis",
+   "base": "Montipora capricornis coral",
+   "colour_term": "montipora capricornis",
+   "match": [
+    "montipora",
+    "monti",
+    "capricornis",
+    "cap"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green,purple:Purple,orange:Orange"
+  },
+  {
+   "id": "zoanthus-sp",
+   "base": "Zoanthus zoanthid coral",
+   "colour_term": "zoanthids",
+   "match": [
+    "zoa",
+    "zoanth",
+    "polyp"
+   ],
+   "filters": "standard:Standard,orange:Orange,green:Green,red:Red,purple:Purple,rainbow:Rainbow"
+  },
+  {
+   "id": "ricordea-yuma",
+   "base": "Ricordea yuma mushroom",
+   "colour_term": "ricordea yuma",
+   "match": [
+    "ricordea",
+    "yuma",
+    "rico"
+   ],
+   "filters": "standard:Standard,orange:Orange,green:Green,blue:Blue,rainbow:Rainbow"
+  },
+  {
+   "id": "actinodiscus-sp",
+   "base": "Discosoma mushroom coral",
+   "colour_term": "discosoma mushroom",
+   "match": [
+    "mushroom",
+    "discosoma",
+    "actinodiscus",
+    "shroom"
+   ],
+   "filters": "standard:Standard,red:Red,blue:Blue,green:Green,striped:Striped"
+  },
+  {
+   "id": "entacmaea-quadricolor",
+   "base": "Entacmaea quadricolor bubble tip anemone",
+   "colour_term": "bubble tip anemone",
+   "match": [
+    "bubble",
+    "bta",
+    "quadricolor",
+    "anemone"
+   ],
+   "filters": "standard:Standard,rose:Rose,green:Green,tan:Tan,rainbow:Rainbow"
+  },
+  {
+   "id": "epicystis-crucifer",
+   "base": "Epicystis crucifer rock flower anemone",
+   "colour_term": "rock flower anemone",
+   "match": [
+    "rock flower",
+    "epicystis",
+    "crucifer",
+    "rfa"
+   ],
+   "filters": "standard:Standard,orange:Orange,purple:Purple,green:Green,rainbow:Rainbow"
+  },
+  {
+   "id": "zebrasoma-flavescens",
+   "base": "Zebrasoma flavescens yellow tang",
+   "colour_term": "yellow tang",
+   "match": [
+    "yellow tang",
+    "flavescens",
+    "zebrasoma"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile,night:Night colours"
+  }
+ ]
+}
