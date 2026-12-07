@@ -100,5 +100,25 @@
       "behaviour": "Não queima corais. Uma touceira grande pode fazer sombra aos corais que estão embaixo, então pode regularmente. Ela não se espalha sozinha pela rocha, mas pedaços soltos podem se prender em outro lugar e crescer. Muitos peixes e invertebrados herbívoros a tratam como alimento."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "halymenia-sp-hero-01",
+      "role": "hero",
+      "file": "media/halymenia-sp/hero-01-ae3ad57a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dragon's Breath: a bushy, flame-like tuft of finely divided red-orange blades on a small rock in a reef aquarium.",
+        "pt-BR": "Dragon's Breath: um tufo em forma de chama, de lâminas vermelho-alaranjadas finamente recortadas, sobre uma pequena rocha num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

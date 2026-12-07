@@ -98,5 +98,25 @@
       "behaviour": "Prende-se na areia e se espalha para os lados pelos estolões, ocupando qualquer substrato livre e iluminado. Tapetes densos sombreiam a areia e disputam nutrientes com as algas indesejadas. Cirurgiões, peixes-coelho e alguns peixes-anjo comem a alga mesmo com as defesas químicas, por isso ela é cultivada fora do alcance deles. Rebrota de qualquer pedaço de estolão que ficar para trás."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "caulerpa-prolifera-hero-01",
+      "role": "hero",
+      "file": "media/caulerpa-prolifera/hero-01-9da710fd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Smooth, flat green blades of Caulerpa prolifera rising from a creeping runner over pale sand in a reef aquarium.",
+        "pt-BR": "Lâminas verdes, lisas e achatadas de Caulerpa prolifera saindo de um estolão rasteiro sobre areia clara num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

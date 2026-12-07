@@ -98,5 +98,25 @@
       "behaviour": "No ritmo lento em que cresce, não queima nem faz sombra aos corais. Não se espalha pela rocha e só se multiplica quando um pedaço quebrado se fixa em outro lugar, o que é raro. Peixes e invertebrados que pastam algas a tratam como alimento."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "botryocladia-occidentalis-hero-01",
+      "role": "hero",
+      "file": "media/botryocladia-occidentalis/hero-01-7eb5100a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red grape algae: clusters of glossy red oval bladders on short branched stalks, growing on a dark rock on sand in a reef aquarium.",
+        "pt-BR": "Alga uva vermelha: cachos de vesículas ovais vermelhas e brilhantes em hastes curtas e ramificadas, sobre uma rocha escura na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

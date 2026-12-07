@@ -100,5 +100,25 @@
       "behaviour": "No refúgio não queima nem faz sombra nos corais. É um dos alimentos preferidos de cirurgiões, peixes-coelho, ouriços e lebres-do-mar. Espalha-se por fragmentos e esporos, e novas culturas começam de um pedaço rasgado de folha."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "ulva-sp-hero-01",
+      "role": "hero",
+      "file": "media/ulva-sp/hero-01-2f2ebb30.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Thin, translucent, bright-green ruffled sheets of sea lettuce attached to a small rock on sand in a reef aquarium.",
+        "pt-BR": "Folhas finas, translúcidas e onduladas de alface-do-mar verde vivo presas a uma pequena rocha na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

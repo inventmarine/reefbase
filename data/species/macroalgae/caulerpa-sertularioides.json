@@ -95,5 +95,25 @@
       "behaviour": "Espalha-se rápido pelos estolões sobre areia, cascalho e rocha e pode abafar corais lentos. As defesas químicas, principalmente a caulerpenina, afastam muitos herbívoros, mas cirurgiões, peixes-coelho e alguns peixes-anjo comem com vontade, e muitos aquaristas a cultivam no refúgio para alimentá-los. Qualquer fragmento pode rebrotar."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "caulerpa-sertularioides-hero-01",
+      "role": "hero",
+      "file": "media/caulerpa-sertularioides/hero-01-3c64ffd2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Feather Caulerpa: soft green feather-shaped fronds standing up from a runner on pale sand in a reef aquarium.",
+        "pt-BR": "Caulerpa pena: frondes verdes e macias em forma de pena erguidas de um estolão sobre areia clara num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

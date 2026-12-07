@@ -93,5 +93,25 @@
       "behaviour": "Espalha-se por estolões sobre rocha e areia, mas mais devagar que as parentes. As defesas químicas, principalmente a caulerpenina, afastam muitos herbívoros, mas cirurgiões e peixes-coelho ainda comem, então convive melhor com peixes que não comem algas. Pedaços soltos podem enraizar e formar novas touceiras."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "caulerpa-serrulata-hero-01",
+      "role": "hero",
+      "file": "media/caulerpa-serrulata/hero-01-008b5b51.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Ribbon Caulerpa: narrow, twisted green blades with saw-toothed edges rising from a runner over a rock in a reef aquarium.",
+        "pt-BR": "Caulerpa fita: lâminas verdes estreitas e torcidas, de bordas serrilhadas, saindo de um estolão sobre uma rocha num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

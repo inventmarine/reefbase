@@ -95,5 +95,25 @@
       "behaviour": "Avança sobre rocha e substrato pelos estolões e pode crescer por cima de corais lentos e sombreá-los. As defesas químicas, principalmente a caulerpenina, afastam muitos herbívoros, mas cirurgiões, peixes-coelho e alguns peixes-anjo comem com vontade, então ela raramente dura num display com eles. Pedaços que se soltam se fixam e crescem onde caírem."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "caulerpa-racemosa-hero-01",
+      "role": "hero",
+      "file": "media/caulerpa-racemosa/hero-01-0cde578b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Grape Caulerpa: upright green stalks covered in small round grape-like branchlets, growing over a rock on sand in a reef aquarium.",
+        "pt-BR": "Caulerpa uva: hastes verdes eretas cobertas de pequenos ramos redondos em forma de uva, crescendo sobre uma rocha na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

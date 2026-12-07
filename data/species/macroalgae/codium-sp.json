@@ -100,5 +100,25 @@
       "behaviour": "Não queima nem faz sombra nos corais, a menos que cresça por cima deles. Cirurgiões, peixes-coelho e ouriços podem pastar nela, e lesmas sugadoras que chegam junto podem danificá-la. Propaga-se cortando um ramo e prendendo-o numa rocha, onde ele forma um novo apressório."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "codium-sp-hero-01",
+      "role": "hero",
+      "file": "media/codium-sp/hero-01-9409dfd3.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A dark-green Codium bush of velvety, round, forking branches growing from live rock on sand in a reef aquarium.",
+        "pt-BR": "Um tufo verde-escuro de Codium, com ramos aveludados, roliços e bifurcados, crescendo de uma rocha viva na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

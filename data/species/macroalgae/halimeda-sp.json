@@ -114,5 +114,25 @@
       "behaviour": "Não queima corais e raramente cresce rápido o bastante para fazer sombra neles. A maioria dos peixes a ignora, embora alguns cirurgiões, peixes-coelho e ouriços belisquem os segmentos novos. Espalha-se por estolões na areia e por cadeias de segmentos que caem e se enraízam onde param; os aquaristas propagam cortando uma cadeia de segmentos e encaixando-a na rocha ou na areia."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "halimeda-sp-hero-01",
+      "role": "hero",
+      "file": "media/halimeda-sp/hero-01-ab3eccae.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Halimeda: chains of small, flat, calcified green segments branching from a short stalk in the sand of a reef aquarium.",
+        "pt-BR": "Halimeda: cadeias de pequenos segmentos verdes, achatados e calcificados, ramificando de uma haste curta na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

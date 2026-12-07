@@ -116,5 +116,25 @@
       "behaviour": "Não queima nem faz sombra nos corais e não tem estolões que subam pelas rochas. Peixes herbívoros comem com vontade, por isso ela costuma ser cultivada fora do alcance deles e oferecida à mão ou num prendedor. Só se espalha por pedaços quebrados, e novas mudas se fazem separando um tufo em partes."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "gracilaria-sp-hero-01",
+      "role": "hero",
+      "file": "media/gracilaria-sp/hero-01-d154b2c2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A bushy tuft of thin, cylindrical, wine-red Gracilaria branches on pale sand in a reef aquarium.",
+        "pt-BR": "Um tufo denso de ramos finos, cilíndricos e vermelho-vinho de gracilária sobre areia clara num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }
