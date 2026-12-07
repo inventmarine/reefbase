@@ -1275,6 +1275,16 @@
     "black barred"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "ricordea-florida",
+   "base": "Ricordea florida coral",
+   "colour_term": "ricordea florida",
+   "match": [
+    "ricordea",
+    "florida"
+   ],
+   "filters": "standard:Standard,orange:Orange,rainbow:Rainbow,blue:Blue,pink:Pink & Purple"
   }
  ]
 }
