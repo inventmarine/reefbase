@@ -5,6 +5,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const getJSON = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
   let INDEX = null;
+  const CHIPS_SHOWN = 8; // "All" plus 7 variants; the rest behind "+N more"
   const docs = {};
 
   async function mount(speciesId, el) {
@@ -28,8 +29,8 @@
           <h2 id="wpTitle">Variants</h2>
           <span class="wp-src"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Google Images</span>
         </div>
-        <p class="wp-lead">Real photos of this coral from around the web. Tap one to enlarge it and visit the page it comes from.</p>
-        ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by variant">${filters.map((f) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}">${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}</div>` : ''}
+        <p class="wp-lead">Real photos of this species from around the web. Tap one to enlarge it and visit the page it comes from.</p>
+        ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by variant">${filters.map((f, i) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}"${i >= CHIPS_SHOWN && filters.length > CHIPS_SHOWN + 1 ? ' class="wp-extra"' : ''}>${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}${filters.length > CHIPS_SHOWN + 1 ? `<button type="button" class="wp-toggle" aria-expanded="false">+${filters.length - CHIPS_SHOWN} more</button>` : ''}</div>` : ''}
         <div class="wp-car">
           <button type="button" class="wp-nav prev" aria-label="Previous photos">‹</button>
           <div class="wp-track" tabindex="0" aria-label="Photos"></div>
@@ -59,6 +60,13 @@
       requestAnimationFrame(updateNav);
     };
     el.querySelector('.wp-chips')?.addEventListener('click', (e) => {
+      const t = e.target.closest('.wp-toggle');
+      if (t) {
+        const open = e.currentTarget.classList.toggle('open');
+        t.setAttribute('aria-expanded', open);
+        t.textContent = open ? 'Show fewer' : `+${filters.length - CHIPS_SHOWN} more`;
+        return;
+      }
       const b = e.target.closest('[data-morph]'); if (!b) return;
       state.morph = b.dataset.morph;
       el.querySelectorAll('.wp-chips button').forEach((x) => x.setAttribute('aria-pressed', x === b));

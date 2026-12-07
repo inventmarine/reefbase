@@ -302,7 +302,10 @@ body { overflow-x: hidden; }
 .wp-head h2 { margin: 0; }
 .wp-src { display: inline-flex; align-items: center; gap: 6px; font: 600 12px var(--body); color: var(--muted); background: #f3f1ec; padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
 .wp-lead { color: var(--muted); font-size: 13.5px; margin: 4px 0 12px; }
-.wp-chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.wp-chips { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 2px; }
+.wp-chips button.wp-extra { display: none; }
+.wp-chips.open button.wp-extra { display: inline-block; }
+.wp-chips button.wp-toggle { border-style: dashed; color: var(--navy); }
 .wp-chips::-webkit-scrollbar { display: none; }
 .wp-chips button { flex: none; border: 1.5px solid var(--line); background: #fff; color: var(--ink); border-radius: 99px; padding: 5px 12px; font: 600 13px var(--body); cursor: pointer; }
 .wp-chips button span { color: var(--muted); font-weight: 500; margin-left: 2px; }
