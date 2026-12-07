@@ -303,19 +303,17 @@
     {
       "id": "protopalythoa-sp-hero-01",
       "role": "hero",
-      "file": "media/protopalythoa-sp/hero-01-5aca94b6.webp",
-      "width": 1200,
-      "height": 1200,
+      "file": "media/protopalythoa-sp/hero-01-c01a62f1.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": {
-        "en": "Colony of large brown Palythoa polyps with long tentacles and faint green centres on a sandy rock in a reef aquarium.",
-        "pt-BR": "Colônia de grandes pólipos marrons de Palythoa, com tentáculos longos e centro levemente verde, sobre uma rocha arenosa num aquário marinho."
+        "en": "Close-up of Palythoa polyps: broad neon-green discs with fine radiating lines, ringed by green tentacles with dark red-brown bases.",
+        "pt-BR": "Close de pólipos de Palythoa: discos largos verde-neon com linhas finas radiais, rodeados de tentáculos verdes de base vermelho-escura."
       },
       "license": "CC-BY-4.0",
-      "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "catalog-hero-v2",
-        "generated_at": "2026-12-07",
-        "status": "approved"
+      "credit": {
+        "name": "Franklin Dattein",
+        "contributed_at": "2026-12-07"
       }
     }
   ],
