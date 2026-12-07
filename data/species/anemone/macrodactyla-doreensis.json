@@ -143,52 +143,6 @@
       "colour": "Tentáculos longos bege, creme ou marrom-acinzentados, muitas vezes listrados, de pontas claras; coluna vermelha, laranja ou roxa; formas verdes ou roxas."
     }
   },
-  "variants": [
-    {
-      "id": "macrodactyla-doreensis--purple",
-      "kind": "morph",
-      "colors": [
-        "purple",
-        "magenta"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Purple Long Tentacle Anemone"
-          ],
-          "summary": "Tentacles tinted purple to magenta along their length, usually over a purple or red column. Otherwise like the standard form."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona LTA roxa"
-          ],
-          "summary": "Tentáculos tingidos de roxo a magenta em todo o comprimento, em geral sobre coluna roxa ou vermelha. No resto igual à forma comum."
-        }
-      }
-    },
-    {
-      "id": "macrodactyla-doreensis--green",
-      "kind": "morph",
-      "colors": [
-        "green",
-        "tan"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Green Long Tentacle Anemone"
-          ],
-          "summary": "Tentacles washed with green, glowing bright green under blue light, over the usual red to orange column."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona LTA verde"
-          ],
-          "summary": "Tentáculos esverdeados, que brilham em verde forte sob luz azul, sobre a coluna vermelha a laranja de sempre."
-        }
-      }
-    }
-  ],
   "updated_at": "2026-12-07",
   "media": [
     {

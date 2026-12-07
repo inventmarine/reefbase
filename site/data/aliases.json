@@ -26,15 +26,70 @@
       "since": "2026-12-07",
       "reason": "Misspelt id: the species is Cryptodendrum adhaesivum."
     },
+    "epicystis-crucifer--green": {
+      "replaced_by": "epicystis-crucifer",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "epicystis-crucifer--orange": {
+      "replaced_by": "epicystis-crucifer",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "epicystis-crucifer--rainbow": {
+      "replaced_by": "epicystis-crucifer",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
     "euphyllia-ancora": {
       "replaced_by": "fimbriaphyllia-ancora",
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Euphyllia ancora to Fimbriaphyllia."
     },
+    "macrodactyla-doreensis--green": {
+      "replaced_by": "macrodactyla-doreensis",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "macrodactyla-doreensis--purple": {
+      "replaced_by": "macrodactyla-doreensis",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
     "premnas-biaculeatus": {
       "replaced_by": "amphiprion-biaculeatus",
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Premnas biaculeatus to Amphiprion."
+    },
+    "protopalythoa-sp--sunny-d": {
+      "replaced_by": "zoanthus-sp--sunny-d",
+      "since": "2026-12-07",
+      "reason": "Sunny D is a Zoanthus strain; it moved from Palythoa to Zoanthus."
+    },
+    "stichodactyla-gigantea--green": {
+      "replaced_by": "stichodactyla-gigantea",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-gigantea--purple": {
+      "replaced_by": "stichodactyla-gigantea",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-haddoni--blue": {
+      "replaced_by": "stichodactyla-haddoni",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-haddoni--green": {
+      "replaced_by": "stichodactyla-haddoni",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
+    },
+    "stichodactyla-haddoni--red": {
+      "replaced_by": "stichodactyla-haddoni",
+      "since": "2026-12-07",
+      "reason": "text-only colour variant removed"
     },
     "stichodactyla-sp": {
       "replaced_by": "stichodactyla-haddoni",
@@ -45,11 +100,6 @@
       "replaced_by": "trachyphyllia-geoffroyi",
       "since": "2026-12-07",
       "reason": "Former name: Wellsophyllia radiata is a synonym of Trachyphyllia geoffroyi."
-    },
-    "protopalythoa-sp--sunny-d": {
-      "replaced_by": "zoanthus-sp--sunny-d",
-      "since": "2026-12-07",
-      "reason": "Sunny D is a Zoanthus strain; it moved from Palythoa to Zoanthus."
     }
   }
 }
