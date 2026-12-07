@@ -5,7 +5,7 @@ argument-hint: <species-id> [--text-only | --photo-only | --web-photos-only | --
 
 Create the ReefBase profile for species `$ARGUMENTS` (a baseline id; it may be an old genus name).
 
-The output is `data/species/<group>/<id>.json` (valid against `schema/species.schema.json`)
+The output is `data/species/<group>/<id>.json` (valid against `site/schema/species.schema.json`)
 and `site/media/<id>/hero-01-<hash8>.webp` (the content hash in the name changes the URL when a photo is replaced). Work in the order below. Stop and report if a step fails.
 
 ## 0. Preconditions
@@ -39,10 +39,16 @@ Decide every structured field from the evidence plus your own knowledge of the s
   `expert` = most specimens die in captivity even with good care.
 - Correct values that are wrong for the species even if all sources agree.
 - `scientific_name`, `authority`, `family` and `taxonomy` follow the accepted name in WoRMS.
-- The `id` is the slug of the accepted scientific name (`fimbriaphyllia-ancora`). When WoRMS has moved the species, write
-  the record under the new id and file name, put the old combination in `synonyms` and in `other_names` with kind
-  `former`, and rename `site/media/<old-id>/` to the new id. Old ids get no redirect. `build_temp_data.py` and the
-  normalizer read `synonyms`, so listings and the generated record under the old name fold into the new id.
+- Ids are permanent: once published, an id never changes and is never deleted (apps store them; see `docs/api.md`).
+  A new record's `id` is the slug of the accepted scientific name at creation time (`fimbriaphyllia-ancora`).
+  When WoRMS has moved a species that already has a record, keep its id and file name, update `scientific_name`,
+  `authority`, `family` and `taxonomy`, and put the old combination in `synonyms` and in `other_names` with kind
+  `former`. When the baseline id is an old name with no published record yet, write the record under the accepted
+  name and add the old id to `site/data/aliases.json` (`replaced_by` the new id); every synonym, slugified, must be
+  the record's own id or an alias of it. `build_temp_data.py` and the normalizer read `synonyms`, so listings and the
+  generated record under the old name fold into the record. A published record that has to go (duplicate, bogus)
+  is removed only with an alias entry; `scripts/update_api.py` refuses otherwise.
+- Set `"profile": "curated"` (right after `id`).
 - Check `native_range` against WoRMS or FishBase. Baseline ranges can be wrong.
 - `min_tank_size` is in litres and rounded to 5 L (to 10 L above 100 L).
 - `max_size_cm` is the typical adult size in aquariums (colony diameter for corals). Mention the wild maximum in the text only if it differs a lot.
@@ -93,7 +99,7 @@ Write `content.en` and `content.pt-BR`: `common_names`, `summary`, `description`
 
 - `python3 tools/profile/check_originality.py data/species/<group>/<id>.json $REEFBASE_PRIVATE_DIR/profile-work/<id>/context.json`
   must print OK. If it fails, rewrite the reported passages.
-- Validate the record against `schema/species.schema.json` (Draft 2020-12) with `jsonschema`.
+- Validate the record against `site/schema/species.schema.json` (Draft 2020-12) with `jsonschema`.
 
 ## 5. Photo
 
@@ -163,6 +169,8 @@ loaded inline like the Gemini key), then choose the videos and write `site/data/
 ## 8. Site
 
 - `python3 scripts/build_temp_data.py $REEFBASE_PRIVATE_DIR/dumps/_merged/species.json`. Curated records replace the generated ones.
+  It ends by running `scripts/update_api.py`, which sets `updated_at`, rewrites `site/data/changes.json` and the manifest
+  `site/data/index.json`, and copies `updated_at` back into the profile file. `python3 scripts/update_api.py --check` must print `API OK`.
 - Open `#/s/<id>` on the local site and check the photo, the texts, the tables, the Variants carousel (open one photo) and the Videos panel (press one card).
 - Run the source-name check before staging: `git diff --cached` (except the attribution files in `site/data/web-photos/` and `site/data/videos/`) must not contain any pattern from
   `$REEFBASE_PRIVATE_DIR/.blocked-names`. The pre-commit hook enforces this.

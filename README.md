@@ -9,15 +9,43 @@ made for ReefBase.
 | Path | What |
 |---|---|
 | `docs/data-model.md` | The data model: species, variants, care, tank requirements, content, media |
-| `schema/species.schema.json` | JSON Schema every species record must pass |
-| `data/species/<group>/<id>.json` | The curated catalog (one file per species) |
+| `docs/api.md` | The public JSON API: files, ids, sync, license |
+| `site/schema/*.schema.json` | JSON Schemas, published with the site (species records, manifest, changes, aliases, web photos, videos) |
+| `data/species/<group>/<id>.json` | Curated profiles (one file per species), copied into the category files |
 | `site/` | The static website (GitHub Pages), no build step |
-| `site/data/<category>.json` | **Temporary** test data store used by the site while the curated catalog is written |
-| `scripts/build_temp_data.py` | Regenerates the temporary data store from a merged baseline file |
+| `site/data/index.json` | API manifest: version, date, license, schemas, files and counts |
+| `site/data/<category>.json` | The catalog, one file per category: `curated` profiles plus `basic` generated fact records |
+| `site/data/changes.json`, `site/data/aliases.json` | Sync listing (ids, dates, hashes) and retired ids |
+| `scripts/update_api.py` | Updates `updated_at`, `changes.json` and the manifest; `--check` is the CI check |
+| `scripts/build_temp_data.py` | Rebuilds the category files from a merged baseline file and the curated profiles |
 | `site/data/web-photos/<id>.json` | Curated web photos for a species' Variants carousel (links only) |
 | `tools/web_photos/` | Collects and builds those web-photo files from Google Images |
 | `site/data/videos/<id>.json` | Hand-picked YouTube videos for a species' Videos panel (ids and attribution only) |
-| `schema/videos.schema.json` | JSON Schema for those video files |
+
+## Public API
+
+The JSON files the site loads are a public API for apps (livestock and tank journals, for example)
+and AI agents. Start from the manifest:
+
+```sh
+curl -s https://inventmarine.github.io/reefbase/data/index.json
+```
+
+- Base URL `https://inventmarine.github.io/reefbase/`; every path in the data is relative to it.
+- One file per category (`data/fish.json`, …), `data/changes.json` to sync cheaply, `data/aliases.json`
+  for retired ids. Schemas at `schema/*.schema.json`, plus `openapi.json` and `llms.txt`.
+- Ids are permanent; `api_version` goes up only on breaking changes.
+- Details: [`docs/api.md`](docs/api.md) and the site's [Developers page](https://inventmarine.github.io/reefbase/#/developers).
+
+After changing anything in `site/data/` or `data/species/`, run `python3 scripts/update_api.py`
+and commit what it writes; CI runs it with `--check`.
+
+## License
+
+Data, texts and ReefBase's own images: [CC BY 4.0](LICENSE-DATA). Credit as
+"Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/". Code: [MIT](LICENSE).
+Web photos (`site/data/web-photos/`), videos (`site/data/videos/`) and contributed photos keep
+their owners' rights and are not covered; see `LICENSE-DATA`.
 
 ## Run the site locally
 
@@ -30,6 +58,6 @@ The site fetches its JSON, so open it over HTTP rather than as a `file://` page.
 
 ## Deploy
 
-`.github/workflows/pages.yml` validates `site/data/*.json` against the schema and
-publishes `site/` to GitHub Pages on every push to `main`. In the repository
+`.github/workflows/pages.yml` runs `scripts/update_api.py --check` on every pull request and
+push, and publishes `site/` (data, schemas and all) to GitHub Pages on every push to `main`. In the repository
 settings, set **Pages → Source** to **GitHub Actions** once.

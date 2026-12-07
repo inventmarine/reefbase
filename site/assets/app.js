@@ -1,4 +1,5 @@
-/* ReefBase static site: hash router + JSON data store (site/data/*.json). No build step. */
+/* ReefBase static site: hash router over the public JSON API (site/data/*.json, see docs/api.md). No build step.
+   The site reads exactly the files apps read: data/index.json, then each category's path, aliases.json for retired ids. */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const app = $('#app');
@@ -116,10 +117,25 @@
   const loadCat = async (id) => {
     if (!cache[id]) {
       const c = (await loadIndex()).categories.find((x) => x.id === id);
-      cache[id] = c ? (await getJSON('data/' + c.file)).map(prep) : [];
+      cache[id] = c ? (await getJSON(c.path)).map(prep) : [];
     }
     return cache[id];
   };
+  // Retired ids (data/aliases.json): old id -> live species or variant id, or null when withdrawn.
+  let ALIASES = null;
+  const loadAliases = async () => (ALIASES ||= (await getJSON('data/aliases.json').catch(() => ({ aliases: {} }))).aliases);
+  const idHref = (id) => { const [sp, v] = id.split('--'); return v ? `#/s/${sp}/v/${v}` : `#/s/${sp}`; };
+  // Sends #/s/<old-id> (or a variant under it) to the live page; true when it did.
+  async function followAlias(ids) {
+    const al = await loadAliases();
+    const hit = ids.find((x) => x && al[x]);
+    if (!hit) return false;
+    const a = al[hit];
+    if (a.replaced_by) { location.replace(idHref(a.replaced_by)); return true; }
+    setTitle('Removed');
+    app.innerHTML = `<div class="wrap"><div class="empty" style="margin:40px 0">The record <code>${esc(hit)}</code> was removed on ${esc(a.since)}: ${esc(a.reason)} <a href="#/">Go home</a></div></div>`;
+    return true;
+  }
   const loadAll = async () => (await Promise.all((await loadIndex()).categories.map((c) => loadCat(c.id)))).flat();
   function prep(s) {
     s.name = s.content?.en?.common_names?.[0] || s.scientific_name;
@@ -209,7 +225,7 @@
       <p class="lead">Good first fish for a reef tank.</p>
       <div class="grid">${easy.slice().sort(byPhoto).slice(0, 8).map(card).join('')}</div>
     </div></section>
-    <section class="section h-data"><div class="wrap"><p>${total.toLocaleString()} species · ${idx.categories.length} categories · open JSON at <a href="data/index.json">data/index.json</a> · updated ${esc(idx.generated_at || '')}</p></div></section>`;
+    <section class="section h-data"><div class="wrap"><p>${total.toLocaleString()} species · ${idx.categories.length} categories · open JSON at <a href="data/index.json">data/index.json</a> · updated ${esc(idx.updated_at || '')} · <a href="#/developers">API for developers</a></p></div></section>`;
   }
 
   const FILTERS = [
@@ -333,7 +349,7 @@
   async function species(id) {
     const all = await loadAll();
     const s = all.find((x) => x.id === id);
-    if (!s) return notFound();
+    if (!s) return (await followAlias([id])) || notFound();
     const c = s.care || {}, t = s.tank_requirements || {}, en = s.content?.en || {};
     const isCoral = ['coral', 'anemone'].includes(s.group);
     setTitle(s.name); setActiveNav(s.group);
@@ -425,7 +441,14 @@
     const all = await loadAll();
     const s = all.find((x) => x.id === id);
     const v = s && (s.variants || []).find((x) => vSlug(s, x) === slug);
-    if (!v) return notFound();
+    if (!v) {
+      if (await followAlias([`${id}--${slug}`])) return;
+      // A retired species id with the variant now under the replacing species.
+      const a = (await loadAliases())[id];
+      const t = a?.replaced_by && all.find((x) => x.id === a.replaced_by);
+      if (t && (t.variants || []).some((x) => x.id === `${t.id}--${slug}`)) return location.replace(`#/s/${t.id}/v/${slug}`);
+      return (await followAlias([id])) || notFound();
+    }
     const en = v.content?.en || {}, pt = v.content?.['pt-BR'] || {};
     const name = vName(v), m = heroOf(v);
     const designer = s.subgroup === 'clownfish' && isMorph(v);
@@ -494,11 +517,11 @@
     app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About ReefBase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
     <div class="wrap"><div class="prose">
       <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
-      <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the ReefBase species schema in the repository (<code>schema/species.schema.json</code>).</p>
-      <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
+      <h2>Open data</h2><p>The catalog is plain JSON, and those files are a public API: this website reads the same files apps do. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the <a href="schema/species.schema.json">ReefBase species schema</a>. Data, texts and ReefBase's own images are licensed CC BY 4.0, the code MIT. See <a href="#/developers">Developers</a> for how to use them in an app.</p>
+      <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. Curated profiles have full texts in English and Portuguese and their own photo; the other records are basic fact records, with a short summary generated from the facts and a placeholder illustration.</p>
       <h2>Photos from the web</h2><p>Some species pages have a <b>Variants</b> carousel with real photos found through Google Images, to show how much one species varies in colour and named strains. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
       <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on ReefBase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from ReefBase at any time.</p>
-      <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
+      <h2>Status</h2><p>This is a preview build. Most records are basic fact records drawn from reference data and are being replaced by curated profiles one by one; their facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;
   }
   function contribute() {
@@ -546,7 +569,7 @@
         <p>Generating the hero image needs a Google Gemini API key and costs about US$0.05 per image. You can skip the image: send the text only, and the image is made after the merge.</p>
 
         <h2 id="fixes">Fix a fact</h2>
-        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <code>schema/species.schema.json</code>.</p>
+        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <a href="schema/species.schema.json"><code>site/schema/species.schema.json</code></a>.</p>
 
         <h2>House rules</h2>
         <ul>
@@ -556,6 +579,59 @@
         </ul>
       </div>
     </div>`;
+  }
+  // Developers: the JSON files are the API. Counts and dates come from the live manifest.
+  async function developers() {
+    const idx = await loadIndex();
+    setTitle('Developers'); setActiveNav('');
+    const B = idx.base_url;
+    const row = (path, what, n) => `<tr><td><a href="${esc(path)}"><code>${esc(path)}</code></a></td><td>${what}</td><td>${n == null ? '' : n.toLocaleString()}</td></tr>`;
+    const pre = (t) => `<pre><code>${esc(t)}</code></pre>`;
+    const f = idx.files;
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Developers</div><h1>Developers and AI agents</h1><p>The catalog is a public API made of static JSON files. This website reads exactly the files your app reads.</p></div></div>
+    <div class="wrap"><div class="prose dev">
+      <h2>Base URL</h2>
+      <p><code>${esc(B)}</code> · API version <b>${idx.api_version}</b> · data updated ${esc(idx.updated_at)}</p>
+      <p>Every path in the API, including the <code>file</code> of a media item, is relative to the base URL: a full URL is <code>base_url + path</code>. No key, no sign-up. Files are served with CORS (<code>Access-Control-Allow-Origin: *</code>), gzip and ETags.</p>
+      <h2>Files</h2>
+      <div class="api-wrap"><table class="api-table"><thead><tr><th>Path</th><th>What</th><th>Records</th></tr></thead><tbody>
+        ${row('data/index.json', 'Manifest: version, date, license, schemas, files and counts. Start here.')}
+        ${idx.categories.map((c) => row(c.path, `${esc(c.label)}: one array of species records with their variants (${Object.entries(c.profiles).map(([k, n]) => `${n} ${k}`).join(', ')})`, c.count)).join('')}
+        ${row(f.changes.path, 'Every live id with its category, <code>updated_at</code>, a content hash and variant ids, plus retired ids. Use it to sync.', f.changes.count)}
+        ${row(f.aliases.path, 'Retired id → live id (or <code>null</code>).', f.aliases.count)}
+        ${row(f.defaults.path, 'Water parameters per group, for records that do not list their own.')}
+        ${row(f.web_photos.path, 'Species with web photos at <code>data/web-photos/&lt;id&gt;.json</code> (third-party, links only).', f.web_photos.count)}
+        ${row(f.videos.path, 'Species with videos at <code>data/videos/&lt;id&gt;.json</code> (third-party, YouTube ids only).', f.videos.count)}
+      </tbody></table></div>
+      <p>JSON Schemas (Draft 2020-12): ${Object.entries(idx.schemas).map(([k, p]) => `<a href="${esc(p)}">${esc(k)}</a>`).join(' · ')}. Also: <a href="openapi.json">openapi.json</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/inventmarine/reefbase/blob/main/docs/api.md" target="_blank" rel="noopener">docs/api.md</a>.</p>
+      <h2>Records</h2>
+      <p>A record is one species (or a genus-level <i>sp.</i> entry, or a hybrid) with its care facts, names and texts per language, media and nested <code>variants</code> (colour morphs, cultivars, sexes). The field <code>profile</code> says how complete it is: <code>curated</code> is a hand-written profile with checked facts, texts in English and Portuguese and usually a photo; <code>basic</code> is a fact record generated from reference data with a template summary. The display name is <code>content.&lt;locale&gt;.common_names[0]</code>. Units are metric. See the <a href="https://github.com/inventmarine/reefbase/blob/main/docs/data-model.md" target="_blank" rel="noopener">data model</a>.</p>
+      <h2>Fetch</h2>
+      ${pre(`const BASE = '${B}';
+const index = await (await fetch(BASE + 'data/index.json')).json();
+const fish = await (await fetch(BASE + index.categories.find((c) => c.id === 'fish').path)).json();
+const clown = fish.find((s) => s.id === 'amphiprion-ocellaris');
+const hero = clown.media.find((m) => m.role === 'hero');
+console.log(clown.content.en.common_names[0], hero && BASE + hero.file);`)}
+      ${pre(`curl -s ${B}data/index.json
+curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-ocellaris")'`)}
+      <h2>Keeping a copy in sync</h2>
+      <ol>
+        <li>Download the category files once and store the records. Store ReefBase ids in your own data (a livestock entry points to <code>amphiprion-ocellaris</code> or a variant such as <code>amphiprion-ocellaris--snowflake</code>).</li>
+        <li>Later, fetch <code>data/changes.json</code> (about 30 kB gzipped). Re-download only the categories that hold a record whose <code>hash</code> differs from yours, or that has an id you do not have. Send the stored <code>ETag</code> as <code>If-None-Match</code> to get a cheap <code>304</code> when nothing changed.</li>
+        <li>Resolve any stored id that is no longer live through <code>data/aliases.json</code> (also listed in <code>changes.json</code> under <code>removed</code>). An alias always points straight to a live id, or to <code>null</code> when a record was withdrawn with nothing to replace it.</li>
+        <li>Check <code>api_version</code> in the manifest. It only goes up on a breaking change; new fields, files and enum values can appear at any time, so ignore what you do not know.</li>
+      </ol>
+      <h2>Ids are permanent</h2>
+      <p>A species or variant id, once published, never changes and is never deleted. When a species is reclassified, it keeps its id, and the new name goes in <code>scientific_name</code> while the old one moves to <code>synonyms</code> and <code>other_names</code> (kind <code>former</code>). Ids changed or removed before this rule are in <code>aliases.json</code>, and the website follows them too: <a href="#/s/premnas-biaculeatus"><code>#/s/premnas-biaculeatus</code></a> opens the maroon clownfish.</p>
+      <h2>License and attribution</h2>
+      <p>Data, texts and ReefBase's own images (media items with <code>generation</code>) are licensed <a href="${esc(idx.license.data.url)}" target="_blank" rel="noopener">CC BY 4.0</a>; the code is <a href="${esc(idx.license.code.url)}" target="_blank" rel="noopener">MIT</a>. Credit ReefBase where you show the data, for example: <code>${esc(idx.license.attribution)}</code>.</p>
+      <p><b>Third-party material is not covered.</b> ${esc(idx.license.third_party)}</p>
+      <h2>Caching and fair use</h2>
+      <p>The API is a set of static files on GitHub Pages: there are no rate limits of our own, but GitHub's limits for Pages apply, and responses are cached for about 10 minutes. Data changes a few times a week at most. Please cache locally and sync at most daily instead of fetching on every app start, and do not hotlink large numbers of images from end-user devices without caching them.</p>
+      <h2>For AI agents</h2>
+      <p>Read <a href="llms.txt"><code>llms.txt</code></a>, then the manifest. For a single species, look its id up in <code>changes.json</code> to find its category file.</p>
+    </div></div>`;
   }
   function notFound() { setTitle('Not found'); app.innerHTML = '<div class="wrap"><div class="empty" style="margin:40px 0">Not found. <a href="#/">Go home</a></div></div>'; }
 
@@ -573,6 +649,7 @@
       else if (parts[0] === 'designer-clownfish') await designerPage();
       else if (parts[0] === 'about') about();
       else if (parts[0] === 'contribute') contribute();
+      else if (parts[0] === 'developers') await developers();
       else notFound();
     } catch (e) {
       console.error(e);
@@ -592,7 +669,7 @@
   $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); location.hash = '#/search' + (q ? '?q=' + encodeURIComponent(q) : ''); };
   loadIndex().then((idx) => {
     $('#catnavInner').innerHTML = idx.categories.map((c) => `<a href="#/c/${c.id}" data-id="${c.id}">${esc(c.label)}<span>${c.count}</span></a>`).join('') + '<a href="#/search" data-id="all">All species</a>';
-    if (idx.status === 'temporary') $('#statusNote').textContent = 'Preview build · temporary test data';
+    $('#statusNote').textContent = `Preview build · data updated ${idx.updated_at}`;
   }).catch(() => {});
   lastPath = location.hash.split('?')[0];
   route();

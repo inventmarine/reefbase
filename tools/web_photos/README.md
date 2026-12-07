@@ -52,3 +52,5 @@ For a one-off without an API key, `extract.js` copies the results of a Google Im
   stop loading, refresh the species.
 - `extract.js` reads Google's undocumented page data. If it copies 0 results, Google has changed its format.
 - To remove a photo on request, delete its entry from the species file (or from `curated.json` and rebuild).
+
+After adding or removing a file, run `python3 scripts/update_api.py` so the API manifest counts stay right (CI checks them).
