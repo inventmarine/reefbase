@@ -1,0 +1,210 @@
+{
+  "id": "stichodactyla-haddoni",
+  "profile": "curated",
+  "scientific_name": "Stichodactyla haddoni",
+  "authority": "(Saville-Kent, 1893)",
+  "rank": "species",
+  "family": "Stichodactylidae",
+  "worms_aphia_id": 291134,
+  "other_names": [
+    {
+      "name": "Haddon's Carpet Anemone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saddle Carpet Anemone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Haddoni Carpet",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Anêmona carpete haddoni",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Anêmona carpete",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Anémona alfombra de Haddon",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Actiniaria",
+    "genus": "Stichodactyla"
+  },
+  "group": "anemone",
+  "subgroup": "host_anemone",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "grey",
+    "tan",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "features": [
+      "mature_tank",
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "stings",
+      "eats_small_fish",
+      "eats_ornamental_shrimp"
+    ],
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 50,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 450
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "solitary"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 30
+    },
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Haddon's Carpet Anemone"
+      ],
+      "summary": "A large, flat carpet anemone of sand bottoms with very short, sticky tentacles. Hosts saddleback and Clark's clownfish; catches fish.",
+      "description": "A carpet anemone that lies flat on the sand like a rug, with its edges folded into a few broad waves, and with tentacles so short and sticky that it feels like Velcro. It is the usual host of the saddleback clownfish, which is rarely found anywhere else, and of Clark's clownfish, and it is one of the few anemones that regularly catches and eats fish. When threatened it can pull its whole disc into the sand in seconds. It is the hardiest of the carpet anemones in aquariums, which is why it is the one most often kept, but it still asks for a large tank and a deep sand bed. It lives on sand and rubble bottoms and seagrass beds from the Red Sea and East Africa to Fiji and northern Australia. It is commonly confused with the giant carpet anemone, Stichodactyla gigantea, and Mertens' carpet anemone, Stichodactyla mertensii.",
+      "care": "For experienced keepers with a stable tank of at least 300 litres and a sand bed 10 cm deep or more, ideally with a rock under the sand for the foot. Give it moderate to strong light, around 200 to 450 PAR, and moderate flow. Cover all intakes. Keep only fish too large and quick to be caught; small gobies, firefish, shrimp and slow fish are at risk. Leave 30 cm between it and corals. Choose a specimen with a firm foot, closed mouth and good colour. The most common problem is a tank too small for its eventual size, which leaves it touching rock and corals and stinging everything nearby.",
+      "feeding": "Feed pieces of mysis, krill, silverside or chopped seafood two or three times a week; it folds food into its mouth quickly. Regular feeding keeps it from hunting tankmates as eagerly.",
+      "behaviour": "Its sticky tentacles catch and digest fish, shrimp and crabs that touch it, so tankmates must be chosen with care. It stings corals in contact. Once it has settled in the sand it usually stays put. Saddleback, Clark's and many tank-raised clownfish accept it, including ocellaris. Keep it as the only anemone species in the tank. It has not been bred in captivity.",
+      "colour": "Very short, bead-like tentacles in green, grey, tan or cream, often with white or coloured tentacles in patches or rays; disc folded at the edge."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anêmona carpete haddoni"
+      ],
+      "summary": "Grande anêmona carpete de fundo de areia, com tentáculos muito curtos e pegajosos. Hospeda os palhaços polymnus e clarkii; captura peixes.",
+      "description": "Uma anêmona carpete que fica estendida na areia como um tapete, com as bordas dobradas em poucas ondas largas e tentáculos tão curtos e pegajosos que parecem velcro. É a hospedeira habitual do palhaço polymnus, que quase não vive em outra anêmona, e do palhaço clarkii, e é uma das poucas anêmonas que capturam e comem peixes com frequência. Quando ameaçada, consegue recolher o disco inteiro para dentro da areia em segundos. É a mais resistente das carpetes em aquário, por isso é a mais mantida, mas ainda pede aquário grande e camada funda de areia. Vive em fundos de areia e cascalho e em bancos de capim marinho do Mar Vermelho e da África Oriental até Fiji e o norte da Austrália. É confundida com a anêmona carpete gigantea, Stichodactyla gigantea, e a carpete de Mertens, Stichodactyla mertensii.",
+      "care": "Para aquaristas experientes, com aquário estável a partir de 300 litros e camada de areia de 10 cm ou mais, de preferência com uma rocha sob a areia para o pé. Ofereça luz de moderada a forte, entre 200 e 450 de PAR, e fluxo moderado. Proteja todas as entradas. Mantenha só peixes grandes e rápidos demais para serem pegos; gobies pequenos, firefish, camarões e peixes lentos correm risco. Deixe 30 cm entre ela e os corais. Escolha um exemplar de pé firme, boca fechada e boa cor. O problema mais comum é um aquário pequeno demais para o tamanho que ela alcança, o que a deixa encostada em rochas e corais, queimando tudo ao redor.",
+      "feeding": "Ofereça pedaços de mysis, krill, silverside ou fruto do mar picado duas ou três vezes por semana; ela dobra o alimento até a boca depressa. Alimentação regular faz com que ela cace menos os companheiros.",
+      "behaviour": "Os tentáculos pegajosos capturam e digerem peixes, camarões e caranguejos que encostam nela, então os companheiros precisam ser escolhidos com cuidado. Queima os corais em contato. Depois de se fixar na areia, em geral não se desloca mais. Palhaços polymnus, clarkii e muitos criados em cativeiro a aceitam, incluindo o ocellaris. Mantenha-a como única espécie de anêmona do aquário. Não foi reproduzida em cativeiro.",
+      "colour": "Tentáculos curtíssimos, como contas, verdes, cinza, bege ou creme, muitas vezes com manchas ou raios de tentáculos brancos ou coloridos; borda dobrada."
+    }
+  },
+  "variants": [
+    {
+      "id": "stichodactyla-haddoni--green",
+      "kind": "morph",
+      "colors": [
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Haddon's Carpet Anemone"
+          ],
+          "summary": "Tentacles in bright to metallic green, glowing strongly under blue light. The most common colour form in the trade."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anêmona carpete haddoni verde"
+          ],
+          "summary": "Tentáculos verde vivo a verde metálico, com brilho forte sob luz azul. A forma de cor mais comum no comércio."
+        }
+      }
+    },
+    {
+      "id": "stichodactyla-haddoni--blue",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "turquoise"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Blue Haddon's Carpet Anemone"
+          ],
+          "summary": "Tentacles in blue to turquoise, sometimes with a paler disc. Rarer than the green form."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anêmona carpete haddoni azul"
+          ],
+          "summary": "Tentáculos azuis a turquesa, às vezes com disco mais claro. Mais rara que a forma verde."
+        }
+      }
+    },
+    {
+      "id": "stichodactyla-haddoni--red",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Red Haddon's Carpet Anemone"
+          ],
+          "summary": "Tentacles in deep red to orange-red, sometimes with a green or yellow centre. Rare and much sought after; sold as red or metallic red carpets."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anêmona carpete haddoni vermelha"
+          ],
+          "summary": "Tentáculos vermelho-escuros a vermelho-alaranjados, às vezes com centro verde ou amarelo. Rara e muito procurada; vendida como carpete red."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-07"
+}

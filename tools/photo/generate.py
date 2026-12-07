@@ -45,7 +45,7 @@ def img_part(path, max_px=1024):
     return {'inlineData': {'mimeType': 'image/jpeg', 'data': base64.b64encode(b.getvalue()).decode()}}
 
 
-def build_prompt(subject, style_text, n_style, n_subject):
+def build_prompt(subject, style_text, n_style, n_subject, subject_ref_mode='anatomy'):
     s = subject
     name = s['common_name'] + (f" ({s['variant']} variant)" if s.get('variant') else '')
     lines = []
@@ -53,7 +53,13 @@ def build_prompt(subject, style_text, n_style, n_subject):
         lines.append(f'The first {n_style} attached image(s) are STYLE REFERENCES. Match their photographic look only: '
                      'lighting, depth of field, background treatment, framing and colour grading. They show other animals; '
                      'do not copy their animal, pose, background layout or any detail.')
-    if n_subject:
+    if n_subject and subject_ref_mode == 'faithful':
+        # Styles with `subject_ref_mode: faithful` (macroalgae): the reference is the specimen to re-photograph.
+        lines.append(f'The next {n_subject} attached image(s) show the SUBJECT SPECIES. Re-photograph that same kind of '
+                     'specimen as a new photo: keep its growth form, density, branching, frond or segment shapes, '
+                     'texture and true colours close to the reference, but do not copy it pixel for pixel. Follow the '
+                     'STYLE GUIDE for viewpoint, mirroring, background and light.')
+    elif n_subject:
         lines.append(f'The next {n_subject} attached image(s) show the SUBJECT SPECIES. Use them only to get anatomy, '
                      'proportions, markings and colours right. Do not copy their pose, background, framing or lighting. '
                      'Create a new, original photograph.')
@@ -113,7 +119,7 @@ def prep(subject, style, style_ref, subject_ref, note=''):
     if isinstance(subject, str): subject = json.load(open(subject))
     meta, style_text = load_style(style)
     sr, ur = style_ref[:3], subject_ref[:3]
-    prompt = build_prompt(subject, style_text, len(sr), len(ur))
+    prompt = build_prompt(subject, style_text, len(sr), len(ur), meta.get('subject_ref_mode', 'anatomy'))
     if note: prompt += '\n\nCORRECTION FOR THIS RUN: ' + note
     parts = [img_part(p) for p in sr + ur] + [{'text': prompt}]
     ref_images = [Image.open(p).convert('RGB') for p in sr + ur]

@@ -127,15 +127,14 @@
       "label": "Anemones",
       "path": "data/anemone.json",
       "file": "anemone.json",
-      "count": 13,
-      "variants": 4,
+      "count": 12,
+      "variants": 14,
       "profiles": {
-        "basic": 12,
-        "curated": 1
+        "curated": 12
       },
       "subgroups": {
-        "host_anemone": 11,
-        "other": 2
+        "host_anemone": 8,
+        "other": 4
       }
     },
     {
@@ -143,26 +142,27 @@
       "label": "Macroalgae",
       "path": "data/macroalgae.json",
       "file": "macroalgae.json",
-      "count": 1,
+      "count": 12,
       "variants": 0,
       "profiles": {
-        "curated": 1
+        "curated": 12
       },
       "subgroups": {
-        "refugium": 1
+        "display": 8,
+        "refugium": 4
       }
     }
   ],
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1228,
+      "count": 1238,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 6,
+      "count": 10,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -172,14 +172,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 22,
+      "count": 43,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 2,
+      "count": 8,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
