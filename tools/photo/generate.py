@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""reefbase photo generator: one self-contained component.
+"""ReefBase photo generator: one self-contained component.
 
 Inputs
   --subject  subject.json  facts about the animal (see SUBJECT below)

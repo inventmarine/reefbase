@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://reefbase/schema/web-photos.schema.json",
-  "title": "reefbase web photos",
-  "description": "Curated image-search results shown in a species page's Colour variants carousel. The photos belong to their owners; reefbase stores only links. Written by tools/web_photos/build.py.",
+  "title": "ReefBase web photos",
+  "description": "Curated image-search results shown in a species page's Colour variants carousel. The photos belong to their owners; ReefBase stores only links. Written by tools/web_photos/build.py.",
   "type": "object",
   "required": ["species_id", "source", "query", "retrieved", "filters", "photos"],
   "additionalProperties": false,
