@@ -1,4 +1,4 @@
-# Web photos: the Colour variants carousel
+# Web photos: the Variants carousel
 
 A species page can show a carousel of real photos from Google Images, filtered by colour, so readers
 see how much one species varies. ReefBase stores links only: the carousel shows Google's thumbnail, the
@@ -22,12 +22,11 @@ The site reads `site/data/web-photos/<id>.json`; the format is in `docs/data-mod
    ```sh
    python3 tools/web_photos/build.py trachyphyllia-geoffroyi curated.json \
        --query "Trachyphyllia geoffroyi coral" \
-       --filters "green:Green,red:Red,orange:Orange,pink:Pink,blue:Blue & purple,rainbow:Rainbow" \
-       --exclude-names "$PRIVATE_LIST"
+       --filters "green:Green,red:Red,orange:Orange,pink:Pink,blue:Blue & purple,rainbow:Rainbow"
    ```
 
-   `--exclude-names` takes the private list of reference sources (one regular expression per line). Photos from those
-   sources are dropped, so the file passes the commit guard. The script removes tracking parameters from
+   Every photo keeps its attribution (site name and page link), whatever the site. `--exclude-names` (a file of
+   regular expressions) is only for dropping sites you do not want to show. The script removes tracking parameters from
    page links, drops duplicates, interleaves the morphs for the "All" view and adds the species to `index.json`.
 5. **Check.** Serve `site/`, open the species page and click through a few photos. Then commit.
 

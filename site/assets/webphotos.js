@@ -1,4 +1,4 @@
-/* ReefBase "Colour variants" carousel: curated image-search photos of a species (site/data/web-photos/<id>.json).
+/* ReefBase "Variants" carousel: curated image-search photos of a species (site/data/web-photos/<id>.json).
    Thumbnails come from the search engine, the enlarged view hotlinks the original image, and every photo
    links to the page it appears on. Nothing is copied to ReefBase. */
 (() => {
@@ -25,11 +25,11 @@
     el.innerHTML = `
       <section class="panel wp" aria-labelledby="wpTitle">
         <div class="wp-head">
-          <h2 id="wpTitle">Colour variants</h2>
+          <h2 id="wpTitle">Variants</h2>
           <span class="wp-src"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Google Images</span>
         </div>
         <p class="wp-lead">Real photos of this coral from around the web. Tap one to enlarge it and visit the page it comes from.</p>
-        ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by colour">${filters.map((f) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}">${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}</div>` : ''}
+        ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by variant">${filters.map((f) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}">${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}</div>` : ''}
         <div class="wp-car">
           <button type="button" class="wp-nav prev" aria-label="Previous photos">‹</button>
           <div class="wp-track" tabindex="0" aria-label="Photos"></div>
