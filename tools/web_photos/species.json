@@ -1,5 +1,5 @@
 {
- "about": "Search settings per species. 'base' is searched as is; each filter except 'standard' adds one search '<first word of label> <colour_term>'. 'match' are name fragments: a result whose page title contains none of them is dropped before screening. 'filters' are the variant chips (id:Label); variants may be colours, established strain names or life stages.",
+ "about": "Search settings per species. 'base' is searched as is; each filter except 'standard' adds one search '<first word of label> <colour_term>'. 'match' are name fragments: a result whose page title contains none of them is dropped before screening. 'filters' are the variant chips (id:Label); variants may be colours, established strain names or life stages. 'queries' (optional) gives the search for a filter when the default '<first word> <colour_term>' would be wrong, e.g. strain names; filters without a query and whose default search was already run cost nothing.",
  "species": [
   {
    "id": "trachyphyllia-geoffroyi",
@@ -11,7 +11,7 @@
     "open brain",
     "folded brain"
    ],
-   "filters": "standard:Standard,green:Green,red:Red,orange:Orange,pink:Pink,blue:Blue & purple,rainbow:Rainbow"
+   "filters": "standard:Standard,neon_green:Neon Green,red:Red,pink:Pink,blue:Blue & Teal,rainbow:Rainbow,rim:Rim,orange:Orange"
   },
   {
    "id": "fimbriaphyllia-ancora",
@@ -22,7 +22,7 @@
     "ancora",
     "anchor"
    ],
-   "filters": "standard:Standard,green:Green,gold:Gold,purple:Purple,multicolour:Multicolour"
+   "filters": "standard:Standard,neon_green:Neon Green,green_splatter:Green Splatter,gold:Gold,gold_tip:Gold Tip,rose_gold:Rose Gold,purple:Purple,purple_tip:Purple Tip,rainbow:Rainbow"
   },
   {
    "id": "euphyllia-glabrescens",
@@ -32,7 +32,15 @@
     "torch",
     "glabrescens"
    ],
-   "filters": "standard:Standard,gold:Gold,green:Green,purple:Purple tips,multicolour:Multicolour"
+   "filters": "standard:Standard,gold:Gold,holy_grail:Holy Grail,purple_tip:Purple Tip,tiger:Tiger,purple:Purple,neon_green:Neon Green,cotton_candy:Cotton Candy,ny_knicks:NY Knicks,multicolour:Multicolour",
+   "queries": {
+    "holy_grail": "holy grail torch coral",
+    "purple_tip": "purple tip torch coral",
+    "tiger": "tiger torch coral",
+    "neon_green": "neon green torch coral",
+    "cotton_candy": "cotton candy torch coral",
+    "ny_knicks": "ny knicks torch coral"
+   }
   },
   {
    "id": "duncanopsammia-axifuga",
@@ -53,7 +61,7 @@
     "acan",
     "echinata"
    ],
-   "filters": "standard:Standard,red:Red,green:Green,orange:Orange,purple:Purple,rainbow:Rainbow"
+   "filters": "standard:Standard,rainbow:Rainbow,orange:Orange,green:Green,purple:Purple,red:Red"
   },
   {
    "id": "homophyllia-australis",
@@ -64,7 +72,13 @@
     "homophyllia",
     "australis"
    ],
-   "filters": "standard:Standard,red:Red,green:Green,orange:Orange,rainbow:Rainbow"
+   "filters": "standard:Standard,bleeding_apple:Bleeding Apple,ufo:UFO,superman:Superman,warpaint:Warpaint,neon_green:Neon Green,red:Red,orange:Orange,rainbow:Rainbow",
+   "queries": {
+    "bleeding_apple": "bleeding apple scolymia",
+    "ufo": "ufo scolymia",
+    "superman": "superman scolymia",
+    "warpaint": "warpaint scolymia"
+   }
   },
   {
    "id": "cynarina-lacrymalis",
@@ -131,7 +145,7 @@
     "brain",
     "dipsastraea"
    ],
-   "filters": "standard:Standard,green:Green,red:Red,orange:Orange,multicolour:Multicolour"
+   "filters": "standard:Standard,green:Green,red:Red,orange:Orange,multicolour:Multicolour,dragon_soul:Dragon Soul"
   },
   {
    "id": "goniopora-sp",
@@ -172,11 +186,27 @@
    "base": "Zoanthus zoanthid coral",
    "colour_term": "zoanthids",
    "match": [
+    "polyp",
     "zoa",
-    "zoanth",
-    "polyp"
+    "zoanth"
    ],
-   "filters": "standard:Standard,orange:Orange,green:Green,red:Red,purple:Purple,rainbow:Rainbow"
+   "filters": "standard:Standard,purple_monster:Purple Monster,rasta:Rasta,utter_chaos:Utter Chaos,eagle_eye:Eagle Eye,radioactive_dragon_eye:Radioactive Dragon Eye,everlasting_gobstopper:Everlasting Gobstopper,fire_and_ice:Fire and Ice,mandarin_orange:Mandarin Orange,kedd_s_reds:Kedd's Reds,rainbow_infusion:Rainbow Infusion,frankie_s_flu:Frankie's Flu,gorilla_nipple:Gorilla Nipple,la_lakers:LA Lakers,my_clementine:My Clementine,green:Green",
+   "queries": {
+    "purple_monster": "purple monster zoanthids",
+    "rasta": "rasta zoanthids",
+    "utter_chaos": "utter chaos zoanthids",
+    "eagle_eye": "eagle eye zoanthids",
+    "radioactive_dragon_eye": "radioactive dragon eye zoanthids",
+    "everlasting_gobstopper": "everlasting gobstopper zoanthids",
+    "fire_and_ice": "fire and ice zoanthids",
+    "mandarin_orange": "mandarin orange zoanthids",
+    "kedd_s_reds": "kedds reds zoanthids",
+    "rainbow_infusion": "rainbow infusion zoanthids",
+    "frankie_s_flu": "frankies flu zoanthids",
+    "gorilla_nipple": "gorilla nipple zoanthids",
+    "la_lakers": "la lakers zoanthids",
+    "my_clementine": "my clementine zoanthids"
+   }
   },
   {
    "id": "ricordea-yuma",
@@ -211,7 +241,7 @@
     "quadricolor",
     "anemone"
    ],
-   "filters": "standard:Standard,rose:Rose,green:Green,tan:Tan,rainbow:Rainbow"
+   "filters": "standard:Standard,rose:Rose,green:Green,tan:Tan,rainbow:Rainbow,red:Red"
   },
   {
    "id": "epicystis-crucifer",
@@ -235,6 +265,28 @@
     "zebrasoma"
    ],
    "filters": "standard:Adult,juvenile:Juvenile,night:Night colours"
+  },
+  {
+   "id": "protopalythoa-sp",
+   "base": "Palythoa paly coral",
+   "colour_term": "palythoa",
+   "match": [
+    "paly",
+    "palythoa",
+    "protopalythoa",
+    "people eater",
+    "button polyp",
+    "zoa"
+   ],
+   "filters": "standard:Standard,red_people_eater:Red People Eater,purple_people_eater:Purple People Eater,captain_america:Captain America,captain_jerk:Captain Jerk,sunny_d:Sunny D,seduction:Seduction",
+   "queries": {
+    "red_people_eater": "red people eater palythoa",
+    "purple_people_eater": "purple people eater palythoa",
+    "captain_america": "captain america palythoa",
+    "captain_jerk": "captain jerk palythoa",
+    "sunny_d": "sunny d palythoa",
+    "seduction": "seduction palythoa"
+   }
   }
  ]
 }
