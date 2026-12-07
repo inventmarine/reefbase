@@ -1,0 +1,323 @@
+{
+  "id": "protopalythoa-sp",
+  "profile": "curated",
+  "scientific_name": "Palythoa sp.",
+  "authority": "Lamouroux, 1816",
+  "rank": "genus",
+  "synonyms": [
+    "Protopalythoa sp."
+  ],
+  "family": "Sphenopidae",
+  "worms_aphia_id": 205785,
+  "other_names": [
+    {
+      "name": "Palys",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Button Polyps",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Paly",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Protopalythoa",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Palys",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Baba-de-boi",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Pólipo botão",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Zoantharia",
+    "genus": "Palythoa"
+  },
+  "group": "coral",
+  "subgroup": "zoanthid_palythoa",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii",
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "frozen_brine",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "high"
+    },
+    "par": {
+      "min": 50,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "colonial_polyps",
+      "mat"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Palythoa",
+        "Palys",
+        "Button Polyps"
+      ],
+      "summary": "Large-polyp zoanthid that spreads fast and tolerates a wide range of light. Very easy, but rich in palytoxin: handle with care.",
+      "description": "Palythoa gave its name to palytoxin, one of the most potent natural toxins known. In Hawaii a Palythoa growing in a single tide pool was known as limu make o Hāna, the deadly seaweed of Hāna, and the toxin was later isolated from it. That reputation follows the genus into the hobby, where it is also one of the easiest and most rewarding corals to grow: large, open polyps, colours that range from plain brown to neon strains, and colonies that spread over the rock within months. In the wild, Palythoa covers shallow reef flats and rocky shores in warm seas worldwide; on the intertidal reefs of north-eastern Brazil it is one of the dominant animals, and Brazilian divers and fishermen know it as baba-de-boi. Most species build sand grains and shell fragments into the wall of their column, which makes the polyps feel gritty. Species with separate polyps were long placed in Protopalythoa, and the trade still uses that name, but WoRMS now treats Protopalythoa as part of Palythoa. It is commonly confused with Zoanthus and, in photos, with Duncan coral.",
+      "care": "Suits beginners with a reef tank of 60 litres or more, as long as they respect the toxin. Most named strains are aquacultured; plain brown colonies are often wild-collected. It tolerates low to high light, about 50 to 250 PAR, and moderate to strong flow that keeps the discs clean. Place it low or mid-height, on a rock you can isolate, at least 15 cm from other corals: colonies grow fast and can take over a tank. No special supplements are needed; regular water changes replace the trace elements it uses. The thing that most often goes wrong is the keeper’s own safety. Wear gloves and eye protection when fragging or moving it, cut frags under water, never scrub, boil or pressure-wash a rock with Palythoa on it, and wash your hands afterwards: palytoxin causes serious poisoning through cuts, the eyes or inhaled spray. Dip new frags against nudibranchs, sea spiders and pyramid snails.",
+      "feeding": "Light provides most of its food, but Palythoa feeds more eagerly than Zoanthus. Broadcast coral food or rotifers, or a little mysis or baby brine placed on the discs once or twice a week, speeds growth. Feeding is optional for a colony under good light.",
+      "behaviour": "It has no sweeper tentacles, but colonies spread quickly and overgrow slower corals, so it is semi-aggressive in practice. Neighbouring strains compete where they meet. It multiplies by budding new polyps from the shared base, so frags are easy to cut. Some angelfish, butterflyfish and hermit crabs nip it.",
+      "colour": "Wild form: tan to brown column, brown face with paler radial lines and a faint green zone, light brown tentacles. Strains add red, purple, yellow and teal."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palythoa",
+        "Palys",
+        "Pólipos botão"
+      ],
+      "summary": "Zoantídeo de pólipo grande que se espalha rápido e tolera luz variada. Muito fácil, mas rico em palitoxina: manuseie com cuidado.",
+      "description": "O Palythoa deu nome à palitoxina, uma das toxinas naturais mais potentes que se conhecem. No Havaí, um Palythoa que crescia numa única poça de maré era chamado de limu make o Hāna, a alga mortal de Hāna, e a toxina foi isolada mais tarde a partir dele. Essa fama acompanha o gênero no aquarismo, onde ele também é um dos corais mais fáceis e gratificantes de cultivar: pólipos grandes e abertos, cores que vão do marrom simples a linhagens neon, e colônias que cobrem a rocha em poucos meses. Na natureza, o Palythoa cobre planícies rasas de recife e costões rochosos de mares quentes do mundo todo; nos recifes de entremarés do Nordeste brasileiro é um dos animais dominantes, conhecido por mergulhadores e pescadores como baba-de-boi. A maioria das espécies incorpora grãos de areia e pedaços de concha na parede da coluna, o que deixa os pólipos ásperos ao toque. As espécies de pólipos separados ficaram por muito tempo no gênero Protopalythoa, nome que o comércio ainda usa, mas o WoRMS hoje trata Protopalythoa como parte de Palythoa. É confundido com Zoanthus e, em fotos, com o coral Duncan.",
+      "care": "Indicado para iniciantes com aquário marinho a partir de 60 litros, desde que respeitem a toxina. A maioria das linhagens com nome é de aquicultura; colônias marrons simples costumam vir da natureza. Tolera luz de baixa a alta, de 50 a 250 de PAR, e fluxo de moderado a forte, que mantém os discos limpos. Coloque na parte baixa ou média da rocha, de preferência numa rocha que possa ser isolada, a pelo menos 15 cm de outros corais: as colônias crescem rápido e podem tomar conta do aquário. Não precisa de suplementos especiais; TPAs regulares repõem os elementos-traço que ele consome. O problema mais comum é a segurança do próprio aquarista. Use luvas e proteção nos olhos ao fazer mudas ou mudá-lo de lugar, corte as mudas debaixo d’água, nunca escove, ferva ou lave com jato uma rocha com Palythoa e lave as mãos depois: a palitoxina causa intoxicação grave por cortes, pelos olhos ou por respingos inalados. Faça banho nas mudas novas contra nudibrânquios, aranhas-do-mar e caramujos piramidais.",
+      "feeding": "A luz fornece a maior parte do alimento, mas o Palythoa come com mais vontade que o Zoanthus. Alimento para corais em pó, rotíferos ou um pouco de mysis ou náuplios de artêmia sobre os discos, uma ou duas vezes por semana, aceleram o crescimento. Com boa luz, alimentar é opcional.",
+      "behaviour": "Não tem tentáculos varredores, mas as colônias se espalham rápido e cobrem corais mais lentos, então na prática é semiagressivo. Linhagens vizinhas disputam espaço onde se encontram. Multiplica-se formando novos pólipos a partir da base comum, por isso é fácil fazer mudas. Alguns peixes-anjo, peixes-borboleta e ermitões o beliscam.",
+      "colour": "Selvagem: coluna bege a marrom, rosto marrom com linhas radiais claras e leve tom verde, tentáculos marrom-claros. Linhagens: vermelho, roxo, amarelo, turquesa."
+    }
+  },
+  "variants": [
+    {
+      "id": "protopalythoa-sp--red-people-eater",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "purple",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Red People Eater Palythoa",
+            "Red People Eaters",
+            "Red PE"
+          ],
+          "summary": "Red to maroon face with purple tones and a thin neon-green line around the mouth, on a red-brown skirt of tentacles.",
+          "description": "People Eater is a hobby name for a family of Palythoa strains that all share a thin neon-green line around the mouth; the name plays on the genus’s reputation for palytoxin. Red People Eater is the classic, most common member of the family. Purple People Eater has a purple face; other People Eater strains, such as Magician, Hawaiian and Seduction, add pale blue, pink or white patches. The small-polyped Kedd’s Reds zoanthid is also red but lacks the green mouth line. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Paly Red People Eater",
+            "Red PE"
+          ],
+          "summary": "Rosto de vermelho a vinho com tons roxos e uma linha fina verde-neon em volta da boca, sobre saia de tentáculos marrom-avermelhada.",
+          "description": "People Eater é um nome do hobby para uma família de linhagens de Palythoa que têm em comum uma linha fina verde-neon em volta da boca; o nome brinca com a fama de palitoxina do gênero. O Red People Eater é o membro clássico e mais comum da família. O Purple People Eater tem o rosto roxo; outras linhagens People Eater, como Magician, Hawaiian e Seduction, somam manchas azul-claras, rosa ou brancas. O zoantídeo Kedd’s Reds, de pólipos pequenos, também é vermelho, mas não tem a linha verde na boca. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--purple-people-eater",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "red",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Purple People Eater Palythoa",
+            "Purple People Eaters",
+            "Purple PE"
+          ],
+          "summary": "Purple to violet face, often with darker radial lines, a neon-green mouth line and a purple to red-brown skirt.",
+          "description": "People Eater is a hobby name for a family of Palythoa strains that all share a thin neon-green line around the mouth; the name plays on the genus’s reputation for palytoxin. This one is named after the 1950s novelty song “The Purple People Eater” for its purple face. It is the purple counterpart of Red People Eater, and colonies of the two can look alike under strong blue light. Some stony corals are also sold as Purple People Eater; they are different animals. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Paly Purple People Eater",
+            "Purple PE"
+          ],
+          "summary": "Rosto de roxo a violeta, muitas vezes com linhas radiais mais escuras, linha verde-neon na boca e saia de roxa a marrom-avermelhada.",
+          "description": "People Eater é um nome do hobby para uma família de linhagens de Palythoa que têm em comum uma linha fina verde-neon em volta da boca; o nome brinca com a fama de palitoxina do gênero. Este leva o nome da canção cômica dos anos 1950 “The Purple People Eater”, pelo rosto roxo. É a versão roxa do Red People Eater, e colônias dos dois podem parecer iguais sob luz azul forte. Alguns corais duros também são vendidos como Purple People Eater; são outros animais. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--captain-america",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Captain America Palythoa",
+            "Captain America Palys"
+          ],
+          "summary": "Red-orange to purple-red face with a bright green mouth, framed by teal to blue-green tentacles.",
+          "description": "The name refers to the red, white and blue costume of the comic-book hero: a red face set against cool blue-green tentacles. It is compared with the People Eater strains, which also have red faces but a thin green line instead of a solid green mouth, and with Captain Jerk, which has a yellow-green face. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Paly Captain America"
+          ],
+          "summary": "Rosto de vermelho-alaranjado a vermelho-arroxeado com boca verde viva, emoldurado por tentáculos de turquesa a verde-azulado.",
+          "description": "O nome se refere ao uniforme vermelho, branco e azul do herói dos quadrinhos: um rosto vermelho contra tentáculos frios azul-esverdeados. É comparado às linhagens People Eater, que também têm rosto vermelho, mas com uma linha verde fina em vez da boca toda verde, e ao Captain Jerk, de rosto verde-amarelado. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--captain-jerk",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green",
+        "teal",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Captain Jerk Palythoa",
+            "Captain Jerk Palys"
+          ],
+          "summary": "Yellow-orange to olive-green face with a blue mouth and long, flowing teal tentacles.",
+          "description": "A hobby nickname for a large Palythoa with a warm yellow-green face and long teal tentacles that wave in the flow. It is compared with Captain America, which has a red face, and with Sunny D, which has a brighter yellow face and a purple-brown skirt. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Paly Captain Jerk"
+          ],
+          "summary": "Rosto de amarelo-alaranjado a verde-oliva com boca azul e tentáculos turquesa longos e soltos.",
+          "description": "Apelido do hobby para um Palythoa grande, de rosto quente verde-amarelado e tentáculos turquesa longos que ondulam com o fluxo. É comparado ao Captain America, de rosto vermelho, e ao Sunny D, de rosto amarelo mais vivo e saia roxo-acastanhada. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--seduction",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "white",
+        "blue",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Seduction Palythoa",
+            "Seduction People Eater",
+            "Seduction PE"
+          ],
+          "summary": "Red and white streaked face with blue undertones, a neon-green mouth line and teal-tipped tentacles.",
+          "description": "People Eater is a hobby name for a family of Palythoa strains that all share a thin neon-green line around the mouth; the name plays on the genus’s reputation for palytoxin. Seduction is one of the more colourful members: its face is splashed with red and white over a bluish base. Red People Eater has a plainer red face; Captain America has a solid green mouth instead of a green line. Like every zoanthid strain name, it is a trade name applied loosely: colonies sold under it vary, and photos and colours change a lot with the lighting, so judge the polyps rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Paly Seduction",
+            "Seduction PE"
+          ],
+          "summary": "Rosto com riscos vermelhos e brancos sobre fundo azulado, linha verde-neon na boca e tentáculos de ponta turquesa.",
+          "description": "People Eater é um nome do hobby para uma família de linhagens de Palythoa que têm em comum uma linha fina verde-neon em volta da boca; o nome brinca com a fama de palitoxina do gênero. O Seduction é um dos membros mais coloridos: o rosto tem respingos vermelhos e brancos sobre uma base azulada. O Red People Eater tem rosto vermelho mais uniforme; o Captain America tem a boca toda verde em vez de uma linha verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
+        }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "protopalythoa-sp-hero-01",
+      "role": "hero",
+      "file": "media/protopalythoa-sp/hero-01-5aca94b6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Colony of large brown Palythoa polyps with long tentacles and faint green centres on a sandy rock in a reef aquarium.",
+        "pt-BR": "Colônia de grandes pólipos marrons de Palythoa, com tentáculos longos e centro levemente verde, sobre uma rocha arenosa num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-07"
+}
