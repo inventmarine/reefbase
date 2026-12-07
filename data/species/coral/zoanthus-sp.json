@@ -825,22 +825,28 @@
       "colors": [
         "red",
         "orange",
+        "pink",
         "brown"
       ],
       "content": {
         "en": {
           "common_names": [
-            "Red Bam Bam Zoanthids"
+            "Red Bam Bam Zoanthids",
+            "Bam Bam",
+            "Orange Bam Bam",
+            "Bam Bams"
           ],
-          "summary": "Red to red-orange face around dark brown centres; a fast grower that forms dense, carpet-like mats.",
-          "description": "Despite the shared name, it looks quite different from the strain sold as Bam Bam (or Orange Bam Bam), which has a pink to salmon face and bright orange tentacles: the face is red to red-orange and the centres are dark brown, giving a colony a warm, dotted look. It spreads quickly into tight mats. KO Nightmares is similar but more orange, with green-yellow tentacle tips, and Kedd’s Reds has a purple to blue centre instead of brown. Trade names drift between sellers and reds look different under every light, so check the colony itself."
+          "summary": "Red-orange to salmon face with dark brown centres and orange tentacles; a fast grower that forms dense mats.",
+          "description": "Also sold as plain Bam Bam or Orange Bam Bam. The face ranges from red-orange to salmon pink, the centres are dark brown, and a fringe of orange tentacles frames each polyp, giving a colony a warm, dotted look. It spreads quickly into tight mats. KO Nightmares is similar but more orange, with green-yellow tentacle tips, and Kedd’s Reds has a purple to blue centre instead of brown. Trade names drift between sellers and reds look different under every light, so check the colony itself."
         },
         "pt-BR": {
           "common_names": [
-            "Zoa Red Bam Bam"
+            "Zoa Red Bam Bam",
+            "Zoa Bam Bam",
+            "Zoa Orange Bam Bam"
           ],
-          "summary": "Face vermelha a vermelho-alaranjada em volta de centros marrom-escuros; cresce rápido e forma tapetes densos.",
-          "description": "Apesar do nome parecido, é bem diferente da linhagem vendida como Bam Bam (ou Orange Bam Bam), de face rosa a salmão e tentáculos laranja vivos: a face é vermelha a vermelho-alaranjada e os centros são marrom-escuros, o que dá à colônia um aspecto quente e pontilhado. Espalha-se rápido formando tapetes fechados. O KO Nightmares é parecido, mas mais laranja e com pontas dos tentáculos verde-amareladas, e o Kedd’s Reds tem centro roxo a azul em vez de marrom. Os nomes comerciais mudam de um vendedor para outro e o vermelho muda com cada luz, então confira a própria colônia."
+          "summary": "Rosto vermelho-alaranjado a salmão com centros marrom-escuros e tentáculos laranja; cresce rápido em tapetes densos.",
+          "description": "Também vendido só como Bam Bam ou Orange Bam Bam. O rosto vai do vermelho-alaranjado ao rosa-salmão, os centros são marrom-escuros e uma franja de tentáculos laranja emoldura cada pólipo, o que dá à colônia um aspecto quente e pontilhado. Espalha-se rápido formando tapetes fechados. O KO Nightmares é parecido, mas mais laranja e com pontas dos tentáculos verde-amareladas, e o Kedd’s Reds tem centro roxo a azul em vez de marrom. Os nomes comerciais mudam de um vendedor para outro e o vermelho muda com cada luz, então confira a própria colônia."
         }
       },
       "media": [
@@ -1868,33 +1874,6 @@
       }
     },
     {
-      "id": "zoanthus-sp--bam-bam",
-      "kind": "morph",
-      "colors": [
-        "orange",
-        "pink",
-        "blue"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Bam Bam Zoanthids",
-            "Bam Bams",
-            "Orange Bam Bam"
-          ],
-          "summary": "Pink to salmon-orange face with a blue-violet ring, framed by bright orange tentacles.",
-          "description": "The face is pink to salmon orange, often paler at the centre, and a blue to violet ring separates it from a thick fringe of bright orange tentacles; a colony looks like a mat of pink discs in orange frames. Some sellers list it as Orange Bam Bam. Red Bam Bam has a red face with dark brown centres, and Lorax shares the orange tentacles but has a blue-purple face with a yellow centre. The label is applied loosely, and the pink shifts towards orange under warmer light."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Zoa Bam Bam"
-          ],
-          "summary": "Face rosa a laranja-salmão com anel azul-violeta, emoldurada por tentáculos laranja vivo.",
-          "description": "A face é rosa a laranja-salmão, muitas vezes mais clara no centro, e um anel azul a violeta a separa de uma franja grossa de tentáculos laranja vivo; a colônia parece um tapete de discos rosa em molduras laranja. Também aparece como Orange Bam Bam. O Red Bam Bam tem face vermelha com centros marrom-escuros, e o Lorax divide os tentáculos laranja, mas tem face azul-arroxeada com centro amarelo. O rótulo é usado de forma livre, e o rosa puxa para o laranja sob luz mais quente."
-        }
-      }
-    },
-    {
       "id": "zoanthus-sp--radioactive-campfire",
       "kind": "morph",
       "colors": [
@@ -2228,14 +2207,14 @@
             "YBR"
           ],
           "summary": "Red-orange face with a purple mouth inside a blue ring, framed by yellow to gold tentacles.",
-          "description": "The face is a solid red-orange with fine radial texture and a small purple-blue mouth, edged by a bright blue ring, and the tentacles are yellow to gold, so each polyp looks like a red disc on a yellow road. Wonder Woman has a blue-purple centre with orange-red stripes instead of a solid red face, and Bam Bam has a pinker face with orange tentacles. The label is applied loosely, and the red face shifts to orange under warmer light."
+          "description": "The face is a solid red-orange with fine radial texture and a small purple-blue mouth, edged by a bright blue ring, and the tentacles are yellow to gold, so each polyp looks like a red disc on a yellow road. Wonder Woman has a blue-purple centre with orange-red stripes instead of a solid red face, and Red Bam Bam has a red-orange face with dark brown centres. The label is applied loosely, and the red face shifts to orange under warmer light."
         },
         "pt-BR": {
           "common_names": [
             "Zoa Yellow Brick Road"
           ],
           "summary": "Face laranja-avermelhada com boca roxa dentro de um anel azul, emoldurada por tentáculos amarelos a dourados.",
-          "description": "A face é laranja-avermelhada uniforme, com textura radial fina e uma pequena boca azul-arroxeada, contornada por um anel azul vivo, e os tentáculos são amarelos a dourados; cada pólipo parece um disco vermelho numa estrada amarela. O Wonder Woman tem centro azul-arroxeado com listras laranja-avermelhadas em vez de face vermelha sólida, e o Bam Bam tem face mais rosada com tentáculos laranja. O rótulo é usado de forma livre, e a face vermelha puxa para o laranja sob luz mais quente."
+          "description": "A face é laranja-avermelhada uniforme, com textura radial fina e uma pequena boca azul-arroxeada, contornada por um anel azul vivo, e os tentáculos são amarelos a dourados; cada pólipo parece um disco vermelho numa estrada amarela. O Wonder Woman tem centro azul-arroxeado com listras laranja-avermelhadas em vez de face vermelha sólida, e o Red Bam Bam tem face vermelho-alaranjada com centros marrom-escuros. O rótulo é usado de forma livre, e a face vermelha puxa para o laranja sob luz mais quente."
         }
       }
     },
@@ -2569,14 +2548,14 @@
             "Lorax Zoanthids"
           ],
           "summary": "Blue-purple face with a yellow to pale teal centre, framed by thick bright orange tentacles.",
-          "description": "The face is blue to purple, brightening to a yellow or pale teal centre, and it is framed by thick, bright orange tentacles, so a colony looks like a shaggy orange carpet with blue eyes. Bam Bam has similar orange tentacles but a pink to salmon face, and Superman has longer red-orange tentacles over a lavender-blue face. The label is used loosely, and under bluer light the centre loses its yellow and turns teal."
+          "description": "The face is blue to purple, brightening to a yellow or pale teal centre, and it is framed by thick, bright orange tentacles, so a colony looks like a shaggy orange carpet with blue eyes. Red Bam Bam has similar orange tentacles but a red-orange to salmon face with dark centres, and Superman has longer red-orange tentacles over a lavender-blue face. The label is used loosely, and under bluer light the centre loses its yellow and turns teal."
         },
         "pt-BR": {
           "common_names": [
             "Zoa Lorax"
           ],
           "summary": "Face azul-arroxeada com centro amarelo a verde-azulado claro, emoldurada por tentáculos grossos laranja vivo.",
-          "description": "A face é azul a roxa e clareia para um centro amarelo ou verde-azulado claro, emoldurada por tentáculos grossos laranja vivo; a colônia parece um tapete laranja felpudo com olhos azuis. O Bam Bam tem tentáculos laranja parecidos, mas face rosa a salmão, e o Superman tem tentáculos vermelho-alaranjados mais longos sobre face azul-lavanda. O rótulo é usado de forma livre, e sob luz mais azul o centro perde o amarelo e fica verde-azulado."
+          "description": "A face é azul a roxa e clareia para um centro amarelo ou verde-azulado claro, emoldurada por tentáculos grossos laranja vivo; a colônia parece um tapete laranja felpudo com olhos azuis. O Red Bam Bam tem tentáculos laranja parecidos, mas face vermelho-alaranjada a salmão com centros escuros, e o Superman tem tentáculos vermelho-alaranjados mais longos sobre face azul-lavanda. O rótulo é usado de forma livre, e sob luz mais azul o centro perde o amarelo e fica verde-azulado."
         }
       }
     },
