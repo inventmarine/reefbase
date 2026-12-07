@@ -42,17 +42,35 @@
   };
   const art = (group, cls = '') => `<div class="art g-${group} ${cls}">${ART[group] || ART.fish}</div>`;
   const heroOf = (s) => (s.media || []).find((m) => m.role === 'hero');
+  const LICENCE = { 'CC-BY-4.0': 'CC BY 4.0' };
+  // Caption for one photo: the photographer's credit for a real photo, otherwise the AI-generated label.
+  const mediaNote = (m) => {
+    if (!m) return 'Illustration placeholder. ReefBase\'s own artwork for this species is on the way.';
+    const lic = esc(LICENCE[m.license] || m.license);
+    if (m.credit) { const n = esc(m.credit.name); return `Photo by ${m.credit.url ? `<a href="${esc(m.credit.url)}" target="_blank" rel="noopener">${n}</a>` : n} (${lic}).`; }
+    return `AI-generated image (${lic}).`;
+  };
   // Thumbnails of the hero and gallery photos; clicking one shows it in the main photo slot.
   const gallery = (s) => {
     const ms = (s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery');
     if (ms.length < 2) return '';
-    return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
+    return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}" data-note="${esc(mediaNote(m))}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
   };
+  // In-page jumps (hash links would trigger the router): any element with data-jump="section-id".
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches?.('div[data-jump]')) e.target.click(); });
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('a[href]:not([data-jump])')) return; // a real link inside a jump card
+    const j = e.target.closest('[data-jump]');
+    const t = j && document.getElementById(j.dataset.jump);
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
   document.addEventListener('click', (e) => {
     const b = e.target.closest('.gal-t');
     if (!b) return;
     const img = b.closest('.sp-img').querySelector('.hero-img img');
     if (img) { img.src = b.dataset.src; img.alt = b.dataset.alt; }
+    const note = b.closest('.sp-img').querySelector('.note');
+    if (note) note.innerHTML = b.dataset.note;
     b.parentElement.querySelectorAll('.gal-t').forEach((x) => x.classList.toggle('on', x === b));
   });
   const pic = (s, cls = '') => {
@@ -319,7 +337,7 @@
           <div class="sp-img">
             <div class="hero-img">${pic(s)}</div>
             ${gallery(s)}
-            ${heroOf(s) ? `<p class="note">AI-generated image (${esc(heroOf(s).license)}).</p>` : '<p class="note">Illustration placeholder. ReefBase\'s own artwork for this species is on the way.</p>'}
+            <p class="note">${mediaNote(heroOf(s))}</p>
           </div>
           <div class="sp-web" id="webPhotos"></div>
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
@@ -348,9 +366,66 @@
       <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
       <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the ReefBase species schema in the repository (<code>schema/species.schema.json</code>).</p>
       <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
-      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, open an issue on GitHub.</p>
-      <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome as pull requests.</p>
+      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
+      <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on ReefBase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from ReefBase at any time.</p>
+      <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;
+  }
+  function contribute() {
+    setTitle('Contribute'); setActiveNav('');
+    const ok = (t) => `<li class="c-ok">${t}</li>`, no = (t) => `<li class="c-no">${t}</li>`;
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Contribute</div><h1>How to contribute</h1><p>ReefBase grows with photos and profiles from reef keepers. Here is how to add yours.</p></div></div>
+    <div class="wrap">
+      <div class="c-ways">
+        <div class="c-way" data-jump="photos" role="link" tabindex="0"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></div>
+        <div class="c-way" data-jump="profiles" role="link" tabindex="0"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile, and send it as a pull request.</span></div>
+        <div class="c-way" data-jump="fixes" role="link" tabindex="0"><b>Fix a fact</b><span>Found a wrong care level, size or name? Tell us, or change the JSON record yourself with a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>.</span></div>
+      </div>
+      <div class="prose">
+        <h2 id="photos">Share your photos</h2>
+        <p>Every photo is checked by a person before it appears on the site. Accepted photos are published under your name.</p>
+        <h3>What makes a good catalog photo</h3>
+        <ul class="c-list">
+          ${ok('One animal or one coral colony, sharp, filling most of the frame')}
+          ${ok('Daylight or white light, or say in the notes that the photo is blue-lit')}
+          ${ok('Fish and shrimp from the side; corals from the side or at a low angle')}
+          ${ok('At least 1200 px on the short side, JPEG, PNG, HEIC or WebP')}
+          ${no('Photos you did not take yourself, including store or website photos')}
+          ${no('People, faces, hands, text, logos or watermarks')}
+          ${no('Edited colours or AI-generated or AI-enhanced images')}
+        </ul>
+        <h3>The terms, in plain words</h3>
+        <ul>
+          <li>You took the photo, or you have the photographer's permission to share it under these terms.</li>
+          <li>You keep the copyright. You license the photo to everyone under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, the same licence as the rest of ReefBase, credited to the name you give. This licence cannot be withdrawn for copies already made, but we remove a photo from ReefBase if you ask.</li>
+          <li>We may crop, resize and compress your photo, and we may decline it without giving a reason.</li>
+          <li>We remove location and camera data (EXIF) from every photo before it is stored.</li>
+          <li>If you see your own photo here without permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a> and we take it down.</li>
+        </ul>
+        <p class="c-soon"><b>Uploading from this site is coming soon.</b> Until then, photos are accepted as pull requests (see below): add the image to <code>contrib/photos/&lt;species-id&gt;/</code> with a short note of your credit name and the licence.</p>
+
+        <h2 id="profiles">Write species profiles with Claude Code</h2>
+        <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text and metric units.</p>
+        <ol class="c-steps">
+          <li>Fork and clone the ReefBase repository, and install Claude Code.</li>
+          <li>Pick a species that has no profile yet. Its id is the last part of its page address, for example <code>chaetomorpha-sp</code>.</li>
+          <li>In the repository, run <code>/create-profile &lt;species-id&gt;</code>. Claude researches the species, writes <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and checks it against the schema and for originality.</li>
+          <li>Read what it wrote. You are the reviewer: correct anything you know is wrong from your own experience.</li>
+          <li>Open a pull request. A maintainer reviews it before it goes live.</li>
+        </ol>
+        <p>Generating the hero image needs a Google Gemini API key and costs about US$0.05 per image. You can skip the image: send the text only, and the image is made after the merge.</p>
+
+        <h2 id="fixes">Fix a fact</h2>
+        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <code>schema/species.schema.json</code>.</p>
+
+        <h2>House rules</h2>
+        <ul>
+          <li>No shop names, prices or links in texts, records or photos.</li>
+          <li>Write facts that a typical hobbyist can rely on. When sources disagree, say which value you chose and why in the pull request.</li>
+          <li>Be kind in reviews and issues.</li>
+        </ul>
+      </div>
+    </div>`;
   }
   function notFound() { setTitle('Not found'); app.innerHTML = '<div class="wrap"><div class="empty" style="margin:40px 0">Not found. <a href="#/">Go home</a></div></div>'; }
 
@@ -365,6 +440,7 @@
       else if (parts[0] === 'search') await listing(null, params, true);
       else if (parts[0] === 's') await species(parts[1]);
       else if (parts[0] === 'about') about();
+      else if (parts[0] === 'contribute') contribute();
       else notFound();
     } catch (e) {
       console.error(e);
