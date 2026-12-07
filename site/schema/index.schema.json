@@ -134,6 +134,10 @@
             "pattern": "^[a-z0-9][a-z0-9._/-]*$",
             "description": "Relative to base_url"
           },
+          "file": {
+            "type": "string",
+            "description": "Deprecated: the same file name relative to data/. Kept so older clients keep working; use path."
+          },
           "count": {
             "type": "integer",
             "minimum": 0,
