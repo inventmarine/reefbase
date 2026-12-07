@@ -79,10 +79,10 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 145,
+      "count": 144,
       "variants": 202,
       "profiles": {
-        "basic": 137,
+        "basic": 136,
         "curated": 8
       },
       "subgroups": {
@@ -90,7 +90,7 @@
         "sps": 31,
         "soft": 25,
         "other": 23,
-        "mushroom": 5,
+        "mushroom": 4,
         "zoanthid_palythoa": 4,
         "gorgonian": 1,
         "non_photosynthetic": 1
@@ -156,13 +156,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1233,
+      "count": 1232,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 62,
+      "count": 63,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },

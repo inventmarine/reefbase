@@ -82,8 +82,9 @@ def main(src):
     recs = json.load(open(src))
     today = datetime.date.today().isoformat()
     by = collections.defaultdict(list)
+    retired = set(json.load(open(os.path.join(OUT, 'aliases.json')))['aliases'])
     for r in recs:
-        if r.get('group') not in GROUPS: continue
+        if r.get('group') not in GROUPS or r['id'] in retired: continue
         if r.get('scientific_name', '').split(' ')[0] in SUBGROUP_BY_GENUS:
             r = {**r, 'subgroup': SUBGROUP_BY_GENUS[r['scientific_name'].split(' ')[0]]}
         pub = {k: r[k] for k in PUBLIC if r.get(k) not in (None, [], {})}
