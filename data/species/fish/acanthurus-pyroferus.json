@@ -103,55 +103,6 @@
       "behaviour": "Pacífico com a maioria dos peixes de outras famílias, mas defende seu espaço contra outros cirurgiões, principalmente outros Acanthurus e peixes de formato parecido. Os adultos vivem sozinhos na natureza, e um por aquário é o ideal. Passa boa parte do dia raspando as rochas. Não se reproduz em aquários domésticos."
     }
   },
-  "variants": [
-    {
-      "id": "acanthurus-pyroferus--yellow-juvenile",
-      "kind": "life_stage",
-      "origin_type": "wild",
-      "colors": [
-        "yellow",
-        "blue"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Yellow Mimic Tang",
-            "Lemonpeel Mimic Tang"
-          ],
-          "summary": "Juvenile in bright yellow with blue rings around the eyes, copying the lemonpeel or Herald's angelfish. It darkens to the adult form as it grows."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Mimic tang amarelo"
-          ],
-          "summary": "Jovem amarelo vivo com anéis azuis em volta dos olhos, imitando o lemonpeel ou o herald angelfish. Escurece até a forma adulta ao crescer."
-        }
-      }
-    },
-    {
-      "id": "acanthurus-pyroferus--half-black-juvenile",
-      "kind": "life_stage",
-      "origin_type": "wild",
-      "colors": [
-        "cream",
-        "black"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Half Black Mimic Tang"
-          ],
-          "summary": "Juvenile with a pale front half and a dark rear half, copying the half-black angelfish. It changes to the adult form as it grows."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Mimic tang half black"
-          ],
-          "summary": "Jovem com a metade da frente clara e a de trás escura, imitando o half-black angelfish. Muda para a forma adulta ao crescer."
-        }
-      }
-    }
-  ],
   "updated_at": "2026-12-08",
   "media": [
     {

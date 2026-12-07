@@ -38,7 +38,7 @@
       "path": "data/fish.json",
       "file": "fish.json",
       "count": 864,
-      "variants": 47,
+      "variants": 27,
       "profiles": {
         "basic": 795,
         "curated": 69
@@ -80,7 +80,7 @@
       "path": "data/coral.json",
       "file": "coral.json",
       "count": 145,
-      "variants": 209,
+      "variants": 202,
       "profiles": {
         "basic": 137,
         "curated": 8
@@ -102,7 +102,7 @@
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
       "count": 200,
-      "variants": 4,
+      "variants": 0,
       "profiles": {
         "basic": 196,
         "curated": 4
@@ -128,7 +128,7 @@
       "path": "data/anemone.json",
       "file": "anemone.json",
       "count": 12,
-      "variants": 4,
+      "variants": 1,
       "profiles": {
         "curated": 12
       },
@@ -162,7 +162,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 28,
+      "count": 62,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
