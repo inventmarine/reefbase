@@ -49,8 +49,16 @@ Decide every structured field from the evidence plus your own knowledge of the s
 - `other_names` holds only names of the base species: common names, trade names and names in other languages.
   It never repeats the display name. Morph and locality names go to `variants`. Remove listing titles, breeder line
   names and shop-branded names (®, ™, a shop prefix, "- Wild", "& Shrimp Pair").
-- Variants use generic phenotype names (black, snowflake, platinum, misbar, longfin...).
-  Never use a breeder's or a shop's trademarked line name.
+- Variants use the name hobbyists search for: a generic phenotype name (black, snowflake, misbar, longfin...) or an
+  established hobby nickname (Black Ice, Frostbite, Lightning, Forest Fire). Drop ® and ™, shop or breeder prefixes,
+  and shop- or breeder-branded line suffixes and grade names.
+- One variant per morph family. Modifiers (black, extreme, semi, special, bullet holes, wide-bar, longfin when combined
+  with a pattern) are not variants of their own: list the combined names in the variant's `content.<lang>.common_names`
+  (the first is the display name) and explain the modifiers in its `description`.
+- A variant's `content.<lang>.description` says how it differs from the wild form; the site shows it on the variant page.
+  Care, tank and behaviour stay on the species; a variant sets `care` or `tank_requirements` only when they really differ.
+- Crosses between two species (ocellaris x percula) get their own record with `rank: "hybrid"` and `hybrid_of`,
+  in the group folder of the parents. Their morphs are variants of the hybrid record.
 - `data/defaults.json` holds the water ranges per group. Leave `tank_requirements.water` out when the species fits them.
 - Fields by group:
   - Fish: `swim_zone`, `lid_required`, `venomous`, `behaviour`.

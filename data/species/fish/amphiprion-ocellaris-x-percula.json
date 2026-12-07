@@ -1,0 +1,332 @@
+{
+  "id": "amphiprion-ocellaris-x-percula",
+  "scientific_name": "Amphiprion ocellaris x percula",
+  "rank": "hybrid",
+  "hybrid_of": [
+    "amphiprion-ocellaris",
+    "amphiprion-percula"
+  ],
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Ocellaris x Percula Hybrid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Percula x Ocellaris Hybrid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Percularis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço percularis",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "easy_captive_breeding"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Percularis Clownfish"
+      ],
+      "summary": "Captive-bred cross of the ocellaris and the true percula, kept like either parent and the base of many designer forms.",
+      "description": "A hybrid of the two clownfish behind Nemo, the ocellaris and the true percula. The two species are so close that they cross readily in hatcheries, and breeders use the cross to combine patterns from both sides, which is how forms such as Mochaccino, Snow Onyx and the storm hybrids came about. The cross is made in both directions, with either species as the mother, and the trade uses the same names for both. Plain percularis look much like either parent, so they are easily confused with the ocellaris and the percula.",
+      "care": "As easy as its parents: a hardy, captive-bred fish for a cycled tank of 75 litres or more that eats prepared food from the start. Keep one pair per tank. An anemone is welcome but not needed. Because the fish are hybrids, keep them apart from pure ocellaris or percula pairs if you plan to breed those.",
+      "feeding": "An omnivore with a healthy appetite. Feed small portions two or three times a day, mixing marine pellets or flakes with thawed frozen mysis and brine shrimp and a little algae-based food.",
+      "behaviour": "Behaves like its parents: a pair forms a strict pecking order with the larger fish as the female, defends a small territory and leaves other fish alone outside it. Two unrelated adults will fight, so start with a pair or two young fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço percularis"
+      ],
+      "summary": "Cruzamento de cativeiro entre o ocellaris e o percula verdadeiro, mantido como qualquer um dos pais e base de muitas formas de criador.",
+      "description": "Um híbrido dos dois palhaços por trás do Nemo, o ocellaris e o percula verdadeiro. As duas espécies são tão próximas que cruzam com facilidade nos criadouros, e os criadores usam o cruzamento para juntar padrões dos dois lados, de onde vieram formas como mochaccino, snow onyx e os híbridos storm. O cruzamento é feito nos dois sentidos, com qualquer uma das espécies como mãe, e o comércio usa os mesmos nomes para ambos. Percularis comuns se parecem muito com os pais, por isso são facilmente confundidos com o ocellaris e o percula.",
+      "care": "Tão fácil quanto os pais: um peixe de cativeiro, resistente, para aquários ciclados a partir de 75 litros, que aceita ração desde o início. Mantenha um casal por aquário. A anêmona é bem-vinda, mas não necessária. Por serem híbridos, mantenha-os longe de casais puros de ocellaris ou percula se pretende reproduzir esses.",
+      "feeding": "Onívoro de bom apetite. Ofereça pequenas porções duas ou três vezes ao dia, alternando ração marinha em grânulos ou flocos com mysis e artêmia congeladas e um pouco de alimento à base de algas.",
+      "behaviour": "Comporta-se como os pais: o casal forma uma hierarquia rígida em que o maior é a fêmea, defende um pequeno território e ignora os outros peixes fora dali. Dois adultos sem parentesco brigam, então comece com um casal ou com dois jovens."
+    }
+  },
+  "variants": [
+    {
+      "id": "amphiprion-ocellaris-x-percula--mochaccino",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "brown",
+        "orange",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Mochaccino Percularis Clownfish",
+            "Mochaccino Misbar",
+            "Lightning Mochaccino",
+            "Nearly Naked Mochaccino",
+            "Naked Mochaccino"
+          ],
+          "summary": "Caramel-brown hybrid with reduced white: a broken head bar and a short saddle below the dorsal fin, or less.",
+          "description": "Mochaccinos combine the mocha colour of the ocellaris with percula lines, giving a caramel to milk-chocolate body that grades to orange on the face. The white is reduced: misbar fish keep a broken head bar and a short saddle, nearly naked and naked fish keep little or none, and lightning mochaccinos have narrow, forked white streaks."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Percularis mochaccino",
+            "Mochaccino"
+          ],
+          "summary": "Híbrido marrom-caramelo com pouco branco: faixa da cabeça interrompida e uma sela curta abaixo da dorsal, ou menos.",
+          "description": "O mochaccino junta a cor mocha do ocellaris com linhagens de percula, resultando num corpo caramelo a chocolate ao leite que clareia para laranja no rosto. O branco é reduzido: o misbar mantém a faixa da cabeça interrompida e uma sela curta, o nearly naked e o naked ficam com pouco ou nenhum branco, e o lightning mochaccino tem riscos brancos estreitos e ramificados."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris-x-percula--mochaccino-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris-x-percula/variant-mochaccino-da4dcf8e.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Mochaccino Percularis Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percularis mochaccino diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris-x-percula--storm",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "white",
+        "black",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Storm Percularis Clownfish",
+            "Picasso Storm",
+            "Picasso Super Storm",
+            "Platinum Storm",
+            "Platinum Super Storm",
+            "Supercell"
+          ],
+          "summary": "Hybrid with a mostly white body splashed with black spots and patches, plus orange on the face and fins.",
+          "description": "These hybrids cross storm ocellaris with picasso or platinum percula. The result is mostly white, with black spots, dots and blotches scattered over it and orange on the face and fins. Platinum storms are the whitest, picasso storms keep some orange islands, and super storm and supercell fish carry the most black."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Percularis storm",
+            "Picasso storm",
+            "Platinum storm"
+          ],
+          "summary": "Híbrido de corpo quase todo branco salpicado de pintas e manchas pretas, com laranja no rosto e nas nadadeiras.",
+          "description": "Esses híbridos cruzam ocellaris storm com percula picasso ou platinum. O resultado é quase todo branco, com pintas, pontos e manchas pretas espalhadas e laranja no rosto e nas nadadeiras. O platinum storm é o mais branco, o picasso storm conserva algumas ilhas laranja, e o super storm e o supercell têm mais preto."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris-x-percula--storm-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris-x-percula/variant-storm-39cc5891.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Storm Percularis Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percularis storm diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris-x-percula--snow-onyx",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "white",
+        "orange",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Snow Onyx Percularis Clownfish",
+            "Snow Onyx Extreme",
+            "Snow Onyx Special"
+          ],
+          "summary": "Hybrid with wide, merged white bars edged in heavy black on an orange body, from snowflake ocellaris and onyx percula.",
+          "description": "Snow Onyx crosses a snowflake ocellaris with an onyx percula. The white bars are broad and partly merged, with irregular edges from the snowflake parent, and the heavy black of the onyx outlines the white and edges the fins. Extreme fish have the most merged white, special fish fall between."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Percularis snow onyx",
+            "Snow onyx"
+          ],
+          "summary": "Híbrido com faixas brancas largas e unidas, contornadas de preto forte sobre o corpo laranja, de ocellaris snowflake e percula onyx.",
+          "description": "O snow onyx cruza um ocellaris snowflake com um percula onyx. As faixas brancas são largas e em parte unidas, com bordas irregulares herdadas do snowflake, e o preto forte do onyx contorna o branco e as nadadeiras. O extreme tem mais branco unido, e o special fica no meio-termo."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris-x-percula--snow-onyx-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris-x-percula/variant-snow-onyx-93a38512.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Snow Onyx Percularis Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percularis snow onyx diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris-x-percula--picasso",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "white",
+        "orange",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Picasso Percularis Clownfish",
+            "Percularis Picasso Semi",
+            "Percularis Snowflake",
+            "Picassnow"
+          ],
+          "summary": "Hybrid whose white bars spread into large irregular patches with black rims, like a picasso percula.",
+          "description": "Picasso percularis show the spreading white of picasso percula or snowflake ocellaris on a hybrid body: large white fields with orange islands rimmed in black. Semi fish show it partly or on one side. Percularis snowflakes have more jagged edges, from the snowflake side."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Percularis picasso",
+            "Percularis snowflake"
+          ],
+          "summary": "Híbrido em que as faixas brancas se espalham em grandes manchas irregulares com borda preta, como no percula picasso.",
+          "description": "O percularis picasso mostra o branco espalhado do percula picasso ou do ocellaris snowflake num corpo híbrido: grandes campos brancos com ilhas laranja contornadas de preto. O semi mostra o padrão só em parte ou de um lado. O percularis snowflake tem bordas mais recortadas, herdadas do lado snowflake."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris-x-percula--picasso-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris-x-percula/variant-picasso-6cc6380a.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Picasso Percularis Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percularis picasso diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "amphiprion-ocellaris-x-percula-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-ocellaris-x-percula/hero-01-09f4d56c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Percularis clownfish with three black-edged white bars in front of a magnificent anemone.",
+        "pt-BR": "Palhaço percularis com três faixas brancas de borda preta diante de uma anêmona magnífica."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

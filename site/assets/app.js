@@ -50,13 +50,27 @@
     if (m.credit) { const n = esc(m.credit.name); return `Photo by ${m.credit.url ? `<a href="${esc(m.credit.url)}" target="_blank" rel="noopener">${n}</a>` : n} (${lic}).`; }
     return `AI-generated image (${lic}).`;
   };
+  // Species with this many variants or more show them as a photo grid of linked cards instead of a table.
+  const GRID_MIN = 6;
   // Thumbnails of the hero and gallery photos, then one photo per colour variant; clicking one shows it in the main photo slot.
+  // Species with a variant grid leave the variant photos out of the gallery: the grid already shows them.
   const photosOf = (s) => {
     const seen = new Set();
+    const vs = (s.variants || []).length >= GRID_MIN ? [] : s.variants || [];
     return [
       ...(s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery').map((m) => ({ m, label: '' })),
-      ...(s.variants || []).flatMap((v) => (v.media || []).filter((m) => m.role === 'hero').map((m) => ({ m, label: v.content?.en?.common_names?.[0] || v.id }))),
+      ...vs.flatMap((v) => (v.media || []).filter((m) => m.role === 'hero').map((m) => ({ m, label: v.content?.en?.common_names?.[0] || v.id }))),
     ].filter(({ m }) => !seen.has(m.file) && seen.add(m.file)); // a variant may reuse the species photo
+  };
+  const vSlug = (s, v) => v.id.slice(s.id.length + 2);
+  const vName = (v) => v.content?.en?.common_names?.[0] || v.id;
+  const vHref = (s, v) => `#/s/${s.id}/v/${vSlug(s, v)}`;
+  const isMorph = (v) => v.kind === 'morph';
+  // One variant as a photo card linking to its own page.
+  const vcard = (s, v, showParent = false) => {
+    const m = heroOf(v);
+    return `<a class="vcard" href="${vHref(s, v)}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}
+      <span class="vc-b"><b>${esc(vName(v))}</b>${showParent ? `<small>${esc(s.name)}</small>` : ''}</span></a>`;
   };
   const thumb = (s, { m, label }, on, cls = 'gal-t') => `<button class="${cls}${on ? ' on' : ''}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}" data-label="${esc(label)}" data-note="${esc(mediaNote(m))}"${label ? ` title="${esc(label)}"` : ''}><img src="${esc(m.file)}" alt="" loading="lazy"></button>`;
   const gallery = (s) => {
@@ -108,8 +122,21 @@
   function prep(s) {
     s.name = s.content?.en?.common_names?.[0] || s.scientific_name;
     s._hay = [s.name, s.scientific_name, ...(s.synonyms || []), s.family, s.subgroup, ...(s.other_names || []).map((n) => n.name)].join(' ').toLowerCase();
+    // Each variant is searchable by every name it is sold under, in every language, plus its parent's names.
+    (s.variants || []).forEach((v) => {
+      v._hay = [...Object.values(v.content || {}).flatMap((c) => c.common_names || []), s.name, s.scientific_name].join(' ').toLowerCase();
+    });
+    s._hay += ' ' + (s.variants || []).map((v) => v._hay).join(' ');
     return s;
   }
+  // Variants whose names contain every search word, best matches (the query inside the display name) first.
+  const variantHits = (all, q) => {
+    const words = q.split(/\s+/).filter(Boolean);
+    if (!words.length) return [];
+    const hits = all.flatMap((s) => (s.variants || []).filter((v) => words.every((w) => v._hay.includes(w))).map((v) => ({ s, v })));
+    const score = ({ v }) => (vName(v).toLowerCase().includes(q) ? 0 : 1);
+    return hits.sort((a, b) => score(a) - score(b));
+  };
 
   // ---------- components
   function card(s) {
@@ -123,6 +150,15 @@
       ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
   }
+  // The designer clownfish collection: clownfish with captive-bred morphs, the species with the most morphs first.
+  const designerOf = (all) => {
+    const groups = all.filter((s) => s.subgroup === 'clownfish' && (s.variants || []).some(isMorph))
+      .map((s) => ({ s, vs: s.variants.filter(isMorph) }))
+      .sort((a, b) => b.vs.length - a.vs.length || a.s.name.localeCompare(b.s.name));
+    const count = groups.reduce((n, g) => n + g.vs.length, 0);
+    const cover = groups.flatMap((g) => g.vs).map(heroOf).find(Boolean);
+    return { groups, count, cover };
+  };
   const setActiveNav = (id) => document.querySelectorAll('#catnavInner a').forEach((a) => a.classList.toggle('on', a.dataset.id === id));
   const setTitle = (t) => (document.title = t ? `${t} · ReefBase` : 'ReefBase · open reef livestock catalog');
 
@@ -219,12 +255,17 @@
 
     let shown = 0;
     const PAGE = 48;
+    const vhits = isSearch ? variantHits(all, q) : [];
+    const designer = designerOf(all);
+    const promo = !isSearch && cat === 'fish' && designer.count && (!sel.sub.size || sel.sub.has('clownfish'))
+      ? `<a class="promo" href="#/designer-clownfish">${designer.cover ? `<img src="${esc(designer.cover.file)}" alt="" loading="lazy">` : ''}<span><b>Designer clownfish</b><small>${designer.count} captive-bred morphs of ${designer.groups.length} clownfish, with a photo of each</small></span><i aria-hidden="true">→</i></a>` : '';
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
       <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
+      ${vhits.length ? `<div class="wrap"><section class="vhits"><h2>Morphs and variants <small>${vhits.length}</small></h2><div class="vgrid">${vhits.slice(0, 12).map(({ s, v }) => vcard(s, v, true)).join('')}</div></section></div>` : ''}
       <div class="wrap listing">
         <aside class="filters" id="filters">${filterHtml}<button class="btn ghost reset" id="reset">Clear filters</button></aside>
-        <div>
+        <div>${promo}
           <div class="toolbar">
             <button class="btn ghost filter-toggle" id="ftoggle">Filters</button>
             <span class="count">${list.length} of ${all.length} species</span>
@@ -340,7 +381,11 @@
     ].filter(Boolean).join('');
     const TEXTS = [['description', 'Overview'], ['care', 'Care'], ['feeding', 'Feeding'], ['behaviour', 'Behaviour']];
     const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
-    const variants = (s.variants || []).length ? `<div class="panel"><h2>Variants</h2><table class="var-table">${s.variants.map((v) => { const m = (v.media || []).find((x) => x.role === 'hero'); const name = v.content?.en?.common_names?.[0] || v.id; return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${esc(name)}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>` : '';
+    const vs = s.variants || [];
+    const toCollection = s.subgroup === 'clownfish' && vs.some(isMorph) ? '<a class="panel-link" href="#/designer-clownfish">All designer clownfish →</a>' : '';
+    const variants = !vs.length ? '' : vs.length >= GRID_MIN
+      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></div>`
+      : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vs.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
     const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
       <div class="wrap">
@@ -371,6 +416,75 @@
       </div>`;
     window.WebPhotos?.mount(s.id, $('#webPhotos'));
     window.Videos?.mount(s.id, $('#videos'));
+  }
+
+  // One variant: its photo, names, how it differs from the wild form, and a link back to the species for care.
+  async function variantPage(id, slug) {
+    const all = await loadAll();
+    const s = all.find((x) => x.id === id);
+    const v = s && (s.variants || []).find((x) => vSlug(s, x) === slug);
+    if (!v) return notFound();
+    const en = v.content?.en || {}, pt = v.content?.['pt-BR'] || {};
+    const name = vName(v), m = heroOf(v);
+    const designer = s.subgroup === 'clownfish' && isMorph(v);
+    setTitle(name); setActiveNav(s.group);
+    const KIND = { morph: 'Bred morph', cultivar: 'Cultivar', life_stage: 'Life stage', sex: 'Sex', locality: 'Locality form' };
+    const chips = [
+      v.kind && `<span class="chip">${KIND[v.kind] || cap(v.kind)}</span>`,
+      v.origin_type && `<span class="chip">${LABEL.origin[v.origin_type]}</span>`,
+      s.rank === 'hybrid' && '<span class="chip warn">Hybrid</span>',
+    ].filter(Boolean).join('');
+    const aka = [...(en.common_names || []).slice(1).map((n) => ({ n })), ...(pt.common_names || []).map((n) => ({ n, lang: 'pt-BR' }))];
+    const over = [
+      v.care?.care_level && `Care level: ${lvl(v.care.care_level, LABEL.care_level)}`,
+      v.care?.max_size_cm && `Adult size: ${v.care.max_size_cm} cm`,
+      v.tank_requirements?.min_tank_size && `Minimum tank: ${litres(v.tank_requirements.min_tank_size)} litres`,
+    ].filter(Boolean);
+    const sibs = (s.variants || []).filter((x) => x !== v);
+    const crumb = (h, t) => `<a href="${h}" style="color:var(--navy)">${esc(t)}</a>`;
+    app.innerHTML = `
+      <div class="wrap">
+        <div class="crumbs" style="color:var(--muted);padding-top:20px">${crumb('#/', 'Home')} / ${crumb(`#/c/${s.group}`, INDEX.categories.find((x) => x.id === s.group)?.label || s.group)} / ${designer ? crumb('#/designer-clownfish', 'Designer clownfish') : crumb(`#/c/${s.group}?sub=${s.subgroup}`, subLabel(s.subgroup))} / ${crumb(`#/s/${s.id}`, s.name)}</div>
+        <div class="sp">
+          <div class="sp-img">
+            <div class="hero-img">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || name)}" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}</div>
+            <p class="note">${m ? mediaNote(m) : 'No photo of this variant yet.'}</p>
+          </div>
+          ${aka.length ? `<div class="sp-names panel"><h2>Also sold as</h2><div class="names">${aka.map(({ n, lang }) => `<span>${esc(n)}${lang ? `<i>${esc(lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
+          <div class="sp-info">
+            <span class="eyebrow">${designer ? 'Designer clownfish' : 'Variant'}</span>
+            <h1>${esc(name)}</h1>
+            <div class="sci">${esc(s.scientific_name)} · variant of <a href="#/s/${s.id}">${esc(s.name)}</a></div>
+            ${chips ? `<div class="chips">${chips}</div>` : ''}
+            ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
+            ${en.description ? `<div class="panel prose-panel"><h2>How it differs from the wild form</h2><p>${esc(en.description)}</p></div>` : ''}
+            <div class="panel prose-panel"><h2>Care</h2><p>${over.length ? `This variant differs from the species in: ${over.map(esc).join('; ')}. ` : ''}Tank, feeding and behaviour are the same as for the ${esc(s.name.toLowerCase())}.</p>
+              <p><a class="btn ghost" href="#/s/${s.id}">${esc(s.name)} care guide →</a></p></div>
+            <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${v.id}</code></p>
+          </div>
+        </div>
+        ${sibs.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(s.name.toLowerCase())} variants</h2><div class="vgrid">${sibs.map((x) => vcard(s, x)).join('')}</div></section>` : ''}
+      </div>`;
+  }
+
+  // Every designer clownfish morph, grouped by parent species, plus the hybrid crosses.
+  async function designerPage() {
+    const all = await loadAll();
+    const { groups, count } = designerOf(all);
+    const hybrids = all.filter((s) => s.subgroup === 'clownfish' && s.rank === 'hybrid' && (heroOf(s) || s.content?.en?.description));
+    setTitle('Designer clownfish'); setActiveNav('fish');
+    const jump = groups.map(({ s, vs }) => `<button class="chip" data-jump="dc-${s.id}">${esc(s.name)}<small>${vs.length}</small></button>`).join('');
+    app.innerHTML = `
+      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/fish">Fish</a> / <a href="#/c/fish?sub=clownfish">Clownfish</a> / Designer clownfish</div>
+        <h1>Designer clownfish</h1>
+        <p>${count} captive-bred colour and pattern morphs, grouped by species. A morph is cared for exactly like its species; open one to see how it differs from the wild form.</p></div></div>
+      <div class="wrap dc">
+        <div class="chips dc-jump">${jump}${hybrids.length ? '<button class="chip" data-jump="dc-hybrids">Hybrid crosses</button>' : ''}</div>
+        ${groups.map(({ s, vs }) => `<section class="dc-sec" id="dc-${s.id}">
+          <div class="dc-head"><h2><a href="#/s/${s.id}">${esc(s.name)}</a></h2><span class="sci">${esc(s.scientific_name)}</span>${s.rank === 'hybrid' ? '<span class="chip warn">Hybrid</span>' : ''}<a class="panel-link" href="#/s/${s.id}">Species and care →</a></div>
+          <div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></section>`).join('')}
+        ${hybrids.length ? `<section class="dc-sec" id="dc-hybrids"><div class="dc-head"><h2>Hybrid crosses</h2><span class="sci">crosses between two clownfish species</span></div><div class="grid">${hybrids.map(card).join('')}</div></section>` : ''}
+      </div>`;
   }
 
   function about() {
@@ -452,7 +566,9 @@
       if (!parts.length) await home();
       else if (parts[0] === 'c') await listing(parts[1], params, false);
       else if (parts[0] === 'search') await listing(null, params, true);
+      else if (parts[0] === 's' && parts[2] === 'v') await variantPage(parts[1], parts[3]);
       else if (parts[0] === 's') await species(parts[1]);
+      else if (parts[0] === 'designer-clownfish') await designerPage();
       else if (parts[0] === 'about') about();
       else if (parts[0] === 'contribute') contribute();
       else notFound();

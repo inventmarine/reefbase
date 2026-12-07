@@ -1,0 +1,178 @@
+{
+  "id": "amphiprion-bicinctus",
+  "scientific_name": "Amphiprion bicinctus",
+  "authority": "Rüppell, 1830",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Two-band Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Sea Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Bicinctus Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço do Mar Vermelho",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Two-band Clownfish"
+      ],
+      "summary": "The clownfish of the Red Sea: a sturdy, active fish with two white bars and yellow fins, now widely bred in captivity.",
+      "description": "The only clownfish of the Red Sea, where divers meet it in carpet, bubble-tip and other host anemones; elsewhere it is found only around the Chagos Archipelago. Captive breeding has made it easy to find, along with designer forms such as the pearl-eye. For reef keepers it is a robust, active clownfish that is larger than the ocellaris. It is often confused with the clarkii and Allard's clownfish.",
+      "care": "Easy to keep when captive-bred, in a tank of 100 litres or more. Wild-caught fish travel far and can arrive stressed, so captive-bred fish are the better choice. Keep a single pair per tank. An anemone is optional; if you add one, set the tank up for the anemone first. It is more assertive than the ocellaris, so avoid very shy tankmates.",
+      "feeding": "An omnivore that eats readily. Offer small portions two or three times a day: marine pellets or flakes and thawed frozen foods such as mysis and brine shrimp, with some algae-based food.",
+      "behaviour": "Forms a pair with the usual clownfish hierarchy, the largest fish being the female. It defends its anemone or cave firmly and does not tolerate other clownfish. Captive pairs breed and lay eggs on rock next to their host."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço de duas faixas"
+      ],
+      "summary": "O palhaço do Mar Vermelho: peixe robusto e ativo, com duas faixas brancas e nadadeiras amarelas, hoje muito criado em cativeiro.",
+      "description": "É o único palhaço do Mar Vermelho, onde os mergulhadores o encontram em anêmonas carpete, bubble-tip e outras hospedeiras; fora dali só aparece em torno do Arquipélago de Chagos. A criação em cativeiro o tornou fácil de achar, junto com formas de criador como o pearl-eye. Para o aquarista, é um palhaço robusto e ativo, maior que o ocellaris. É muitas vezes confundido com o clarkii e o allardi.",
+      "care": "Fácil de manter quando criado em cativeiro, em aquários a partir de 100 litros. Peixes selvagens viajam muito e podem chegar estressados, por isso os de cativeiro são a melhor escolha. Mantenha um único casal por aquário. A anêmona é opcional; se for colocar uma, monte o aquário pensando nela primeiro. É mais assertivo que o ocellaris, então evite companheiros muito tímidos.",
+      "feeding": "Onívoro que come bem. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos e congelados descongelados como mysis e artêmia, com um pouco de alimento à base de algas.",
+      "behaviour": "Forma casal com a hierarquia típica dos palhaços, sendo o maior a fêmea. Defende com firmeza a sua anêmona ou toca e não tolera outros palhaços. Casais em cativeiro se reproduzem e põem os ovos na rocha ao lado da hospedeira."
+    }
+  },
+  "variants": [
+    {
+      "id": "amphiprion-bicinctus--pearl-eye",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "orange",
+        "yellow",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Pearl-Eye Two-Band Clownfish",
+            "Bicinctus Pearl-Eye"
+          ],
+          "summary": "Two-band clownfish with the usual two white bars and yellow fins, but with eyes that look solid dark with a pearly sheen.",
+          "description": "Pearl-eye is a captive-bred trait that changes only the eye: the coloured iris is replaced by a dark eye with a pale, pearly shine. Body colour and bars are the same as in the normal two-band clownfish, and the same trait is bred in the clarkii clownfish."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palhaço bicinctus pearl-eye"
+          ],
+          "summary": "Palhaço de duas faixas com as duas faixas brancas e as nadadeiras amarelas de sempre, mas com olhos que parecem escuros por inteiro, com brilho perolado.",
+          "description": "Pearl-eye é uma característica de criação que muda apenas o olho: a íris colorida dá lugar a um olho escuro com brilho claro e perolado. A cor do corpo e as faixas são iguais às do bicinctus normal, e a mesma característica é criada no palhaço clarkii."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-bicinctus--pearl-eye-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-bicinctus/variant-pearl-eye-fe418e31.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Pearl-Eye Two-Band Clownfish in front of a bubble-tip anemone in a reef aquarium.",
+            "pt-BR": "Palhaço bicinctus pearl-eye diante de uma anêmona bubble-tip em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "amphiprion-bicinctus-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-bicinctus/hero-01-31b6d217.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Two-band clownfish with two white bars and yellow fins in front of a bubble-tip anemone.",
+        "pt-BR": "Palhaço de duas faixas com duas faixas brancas e nadadeiras amarelas diante de uma anêmona bubble-tip."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}
