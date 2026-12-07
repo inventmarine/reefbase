@@ -75,14 +75,16 @@
     return `<a class="vcard" href="${vHref(s, v)}" data-sp="${esc(s.id)}" data-slug="${esc(vSlug(s, v))}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}
       <span class="vc-b"><b>${esc(vName(v))}</b>${showParent ? `<small>${esc(s.name)}</small>` : ''}</span></a>`;
   };
-  // Variant cards with no photo of their own (named coral strains) show the first web photo of that variant.
+  // Cards with no photo of their own show the first web photo: a variant card (named coral strains) that of its
+  // variant, a species card (species with no hero, such as the macroalgae) the first standard photo of the species.
   const fillVcardThumbs = async (root) => {
-    const cards = [...root.querySelectorAll('a.vcard[data-sp]')].filter((a) => !a.querySelector('.photo'));
+    const cards = [...root.querySelectorAll('a.vcard[data-sp], a.card[data-sp]')].filter((a) => !a.querySelector('.photo'));
+    const pick = (t, a) => (a.dataset.slug ? t[a.dataset.slug] : t.standard || Object.values(t)[0]);
     for (const sp of new Set(cards.map((a) => a.dataset.sp))) {
       const t = await window.WebPhotos?.thumbs(sp);
       if (!t) continue;
-      cards.filter((a) => a.dataset.sp === sp && t[a.dataset.slug]).forEach((a) => {
-        const p = t[a.dataset.slug], ph = a.querySelector('.art');
+      cards.filter((a) => a.dataset.sp === sp && pick(t, a)).forEach((a) => {
+        const p = pick(t, a), ph = a.querySelector('.art');
         if (ph) ph.outerHTML = `<div class="art photo web"><img src="${esc(p.thumb)}" alt="${esc(p.title || '')}" loading="lazy" referrerpolicy="no-referrer"></div>`;
       });
     }
@@ -175,7 +177,7 @@
     if (c.care_level) facts.push(`<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>`);
     if (c.max_size_cm) facts.push(`<span class="fact">${c.max_size_cm} cm</span>`);
     if (t.min_tank_size) facts.push(`<span class="fact">≥ ${litres(t.min_tank_size)} L</span>`);
-    return `<a class="card" href="#/s/${s.id}">
+    return `<a class="card" href="#/s/${s.id}"${heroOf(s) ? '' : ` data-sp="${esc(s.id)}"`}>
       <div style="position:relative">${pic(s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
       ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
@@ -325,7 +327,7 @@
     if (vhits.length) fillVcardThumbs(app);
     $('#sort').value = sort;
     const grid = $('#grid'), more = $('#more');
-    const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; };
+    const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; fillVcardThumbs(grid); };
     page(); more.onclick = page;
 
     const go = (mut) => {
@@ -464,6 +466,17 @@
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
     window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
+    if (!heroOf(s)) window.WebPhotos?.thumbs(s.id).then((t) => {
+      const p = t && (t.standard || Object.values(t)[0]);
+      const box = app.querySelector('.sp-img');
+      if (!p || !box?.isConnected) return;
+      const ar = p.width && p.height ? `${p.width}/${p.height}` : '4/3';
+      box.querySelector('.hero-img').innerHTML = `<a class="art photo web" style="--ar:${ar}" href="${esc(p.page)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.title || s.name)}" referrerpolicy="no-referrer"></a>`;
+      const img = box.querySelector('.hero-img img');
+      img.addEventListener('error', () => { if (img.src !== p.thumb) img.src = p.thumb; }, { once: true });
+      box.querySelector('.note').innerHTML = `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo; more under Variants.`;
+    });
     fillVcardThumbs(app);
     window.Videos?.mount(s.id, $('#videos'));
   }
