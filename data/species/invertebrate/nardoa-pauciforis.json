@@ -89,5 +89,25 @@
       "behaviour": "Pacífica e lenta, ativa à vista. Não faz mal a corais, peixes ou crustáceos. Pode soltar braços sob estresse."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "nardoa-pauciforis-hero-01",
+      "role": "hero",
+      "file": "media/nardoa-pauciforis/hero-01-d4be7612.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Olive Sea Star (Nardoa tuberculata) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-oliva (Nardoa tuberculata) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

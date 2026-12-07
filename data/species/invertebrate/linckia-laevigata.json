@@ -103,5 +103,25 @@
       "behaviour": "Pacífica e lenta, anda exposta sobre rochas e areia, muitas vezes de dia. Não faz mal a corais, tridacnas, peixes ou crustáceos. Várias podem dividir um aquário grande, mas cada uma precisa da sua área para se alimentar. Solta braços quando estressada, e um braço solto pode virar uma nova estrela."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "linckia-laevigata-hero-01",
+      "role": "hero",
+      "file": "media/linckia-laevigata/hero-01-b2c5bc3d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blue Linckia Sea Star (Linckia laevigata) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-azul (Linckia laevigata) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -104,7 +104,26 @@
       "behaviour": "Pacífico e tímido. Quase nunca sai do hospedeiro e se move devagar, balançando entre os tentáculos. Casais são comuns e dividem o mesmo hospedeiro. As fêmeas carregam os ovos sob a cauda; as larvas vivem no plâncton e não são criadas em aquários domésticos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "ancylomenes-holthuisi-hero-01",
+      "role": "hero",
+      "file": "media/ancylomenes-holthuisi/hero-01-120b6975.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Holthuis Anemone Shrimp (Ancylomenes holthuisi) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-de-anêmona de Holthuis (Ancylomenes holthuisi) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "antigravity-image-generator",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
   "synonyms": [
     "Periclimenes holthuisi"
   ],

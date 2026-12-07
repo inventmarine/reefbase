@@ -100,6 +100,25 @@
       "behaviour": "Pacífico e tímido, fica muito tempo no mesmo poleiro, agarrado com as patas e com as garras longas para a frente. Ignora corais e peixes. A reprodução em cativeiro não foi documentada."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "allogalathea-elegans-hero-01",
+      "role": "hero",
+      "file": "media/allogalathea-elegans/hero-01-0c9e62a3.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Crinoid Squat Lobster (Allogalathea elegans) on live rock in a reef aquarium.",
+        "pt-BR": "Lagostim-de-crinoide (Allogalathea elegans) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-08"
 }

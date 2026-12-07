@@ -85,5 +85,25 @@
       "behaviour": "Lenta, pacífica e, pelo que se sabe, inofensiva para peixes e corais. Anda por rochas e cascalho. Não foi reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "iconaster-longimanus-hero-01",
+      "role": "hero",
+      "file": "media/iconaster-longimanus/hero-01-2aee1553.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Double Sea Star (Iconaster longimanus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela Iconaster (Iconaster longimanus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

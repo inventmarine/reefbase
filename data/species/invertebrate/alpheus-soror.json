@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com peixes e corais, mas estala contra tudo que entra na toca, inclusive camarões pequenos e os dedos do aquarista. Trabalha quase sempre escondido, refazendo os túneis de dia e de noite, e o casal se reveza na entrada. A reprodução em aquário doméstico é rara e as larvas não costumam ser criadas."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "alpheus-soror-hero-01",
+      "role": "hero",
+      "file": "media/alpheus-soror/hero-01-c7285480.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Bullseye Snapping Shrimp (Alpheus soror) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-pistola olho-de-boi (Alpheus soror) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

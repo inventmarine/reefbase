@@ -103,5 +103,25 @@
       "behaviour": "Pacífico e sociável; grupos convivem bem em aquários com bastante rocha. Passa o dia escondido nas frestas e sai à noite ou na hora da comida. De vez em quando limpa peixes como um camarão cleaner, mas é sobretudo necrófago. Casais desovam com frequência em aquários domésticos, mas as larvas raramente são criadas fora de sistemas dedicados."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "lysmata-wurdemanni-hero-01",
+      "role": "hero",
+      "file": "media/lysmata-wurdemanni/hero-01-52be8fa7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Peppermint Shrimp (Lysmata wurdemanni) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão bailarino (Lysmata wurdemanni) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "antigravity-image-generator",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

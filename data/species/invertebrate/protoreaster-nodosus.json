@@ -91,5 +91,25 @@
       "behaviour": "Lenta e inofensiva para os peixes. Anda pela areia e pelas rochas de dia e de noite e às vezes sobe no vidro. Várias podem dividir um aquário grande. Não foi reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "protoreaster-nodosus-hero-01",
+      "role": "hero",
+      "file": "media/protoreaster-nodosus/hero-01-93a3c8d1.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Chocolate Chip Sea Star (Protoreaster nodosus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar chocolate chip (Protoreaster nodosus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

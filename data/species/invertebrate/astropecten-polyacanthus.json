@@ -114,5 +114,25 @@
       "behaviour": "Pacífica com peixes e corais. Passa o dia enterrada e sai para caçar à noite, por isso quase não é vista. Come caramujos, bivalves e pequenos crustáceos da areia e pode pegar caramujos ornamentais que dormem enterrados, como os Nassarius. Mantenha apenas uma."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "astropecten-polyacanthus-hero-01",
+      "role": "hero",
+      "file": "media/astropecten-polyacanthus/hero-01-324bd993.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sand Sifting Sea Star (Astropecten polyacanthus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar peneiradora (Astropecten polyacanthus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

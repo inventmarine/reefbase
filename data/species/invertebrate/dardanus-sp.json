@@ -94,5 +94,25 @@
       "behaviour": "Tolera peixes, mas não invertebrados pequenos, e dois da mesma espécie brigam por conchas. Fica ativo de dia e de noite. Não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "dardanus-sp-hero-01",
+      "role": "hero",
+      "file": "media/dardanus-sp/hero-01-e265863d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Anemone Hermit Crab (Dardanus sp.) on live rock in a reef aquarium.",
+        "pt-BR": "Paguro-anêmona (Dardanus sp.) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "antigravity-image-generator",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

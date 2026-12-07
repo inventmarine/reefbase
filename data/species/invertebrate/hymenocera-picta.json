@@ -108,5 +108,25 @@
       "behaviour": "Vive em casais fiéis que dividem a toca e caçam juntos. É pacífico com peixes, corais, tridacnas e outros camarões. É ativo sobretudo à noite e no começo da manhã. A fêmea desova a cada poucas semanas; as larvas já foram criadas em laboratórios comerciais, mas são muito difíceis de criar em casa."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "hymenocera-picta-hero-01",
+      "role": "hero",
+      "file": "media/hymenocera-picta/hero-01-97d9632b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Harlequin Shrimp (Hymenocera picta) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-arlequim (Hymenocera picta) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

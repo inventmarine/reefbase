@@ -101,5 +101,25 @@
       "behaviour": "Pacífica e lenta. Não faz mal a corais, peixes ou crustáceos e fica ativa à vista durante o dia. Como as Linckia, pode soltar braços quando estressada."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "linckia-teres-hero-01",
+      "role": "hero",
+      "file": "media/linckia-teres/hero-01-061f00cd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Purple Leiaster Sea Star (Leiaster teres) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-roxa (Leiaster teres) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

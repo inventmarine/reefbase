@@ -79,5 +79,25 @@
       "behaviour": "Pacífica com peixes, camarões e corais. Pode comer pequenas esponjas e outros animais incrustantes da rocha, por isso é segura para recife com cautela. Anda devagar pela rocha de dia e de noite."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "echinaster-echinophorus-hero-01",
+      "role": "hero",
+      "file": "media/echinaster-echinophorus/hero-01-3f040819.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red Thorny Sea Star (Echinaster echinophorus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar espinhosa (Echinaster echinophorus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

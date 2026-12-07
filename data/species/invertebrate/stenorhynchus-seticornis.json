@@ -118,5 +118,25 @@
       "behaviour": "Mais ativo ao entardecer e à noite, quando anda devagar pelas rochas sondando cada fenda. Ignora peixes grandes e a maioria dos corais, mas é agressivo com outros caranguejos-aranha e pode matar crustáceos pequenos e peixinhos. As fêmeas carregam ovos laranja sob o abdômen, e as larvas vivem no plâncton; não são criadas em aquário doméstico."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "stenorhynchus-seticornis-hero-01",
+      "role": "hero",
+      "file": "media/stenorhynchus-seticornis/hero-01-ad85b4e7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Arrow Crab (Stenorhynchus seticornis) on live rock in a reef aquarium.",
+        "pt-BR": "Caranguejo-aranha (Stenorhynchus seticornis) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "antigravity-image-generator",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -94,5 +94,25 @@
       "behaviour": "Pacífico com peixes, corais e camarões. Vários podem viver juntos, embora briguem por conchas e possam se matar quando elas faltam. Andam pelas rochas de dia e de noite. As larvas são planctônicas e a espécie não é reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "clibanarius-tricolor-hero-01",
+      "role": "hero",
+      "file": "media/clibanarius-tricolor/hero-01-7a3a9c9c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dwarf Blue Leg Hermit Crab (Clibanarius tricolor) on live rock in a reef aquarium.",
+        "pt-BR": "Ermitão-pata-azul (Clibanarius tricolor) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

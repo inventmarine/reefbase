@@ -105,6 +105,25 @@
       "behaviour": "Pacífico com peixes e com outros da mesma espécie, passa o dia numa fenda e sai em grupo quando a luz diminui ou chega comida. Não limpa peixes. Belisca zoantídeos, corais moles, anêmonas pequenas e a comida dos corais; alguns aquaristas usam o camarão contra aiptásias pequenas, com resultados variados."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "rhynchocinetes-durbanensis-hero-01",
+      "role": "hero",
+      "file": "media/rhynchocinetes-durbanensis/hero-01-f538f03b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Camel Shrimp (Rhynchocinetes durbanensis) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-camelo (Rhynchocinetes durbanensis) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-08"
 }

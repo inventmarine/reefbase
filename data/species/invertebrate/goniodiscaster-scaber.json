@@ -86,5 +86,25 @@
       "behaviour": "Lenta e inofensiva para os peixes. Anda por areia e rochas de dia e de noite. Não foi reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "goniodiscaster-scaber-hero-01",
+      "role": "hero",
+      "file": "media/goniodiscaster-scaber/hero-01-fc18accc.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red Biscuit Sea Star (Goniodiscaster scaber) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-biscoito-vermelha (Goniodiscaster scaber) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

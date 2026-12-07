@@ -101,7 +101,26 @@
       "behaviour": "Pacífico. Agita as antenas e balança o corpo para chamar os peixes, e pode até tentar limpar a mão do aquarista. Casais dividem o hospedeiro. A fêmea carrega os ovos sob a cauda; as larvas são planctônicas e não são criadas em casa."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "ancylomenes-pedersoni-hero-01",
+      "role": "hero",
+      "file": "media/ancylomenes-pedersoni/hero-01-f9e882bc.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pederson Cleaner Shrimp (Ancylomenes pedersoni) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-limpador de Pederson (Ancylomenes pedersoni) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
   "synonyms": [
     "Periclimenes pedersoni"
   ],

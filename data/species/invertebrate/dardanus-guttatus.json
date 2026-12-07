@@ -91,5 +91,25 @@
       "behaviour": "Ignora a maioria dos peixes, mas caça invertebrados pequenos, principalmente à noite. Dois adultos brigam por conchas. Não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "dardanus-guttatus-hero-01",
+      "role": "hero",
+      "file": "media/dardanus-guttatus/hero-01-2585d60f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blue Knee Hermit Crab (Dardanus guttatus) on live rock in a reef aquarium.",
+        "pt-BR": "Paguro-joelho-azul (Dardanus guttatus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

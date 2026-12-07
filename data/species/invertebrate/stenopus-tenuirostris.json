@@ -105,5 +105,25 @@
       "behaviour": "Pacífico com peixes e corais, agressivo com outros camarões-boxeadores. O casal divide a mesma fenda; a fêmea é a maior. É ativo principalmente ao entardecer e à noite. O casal desova depois da muda da fêmea, mas as larvas, de vida longa no plâncton, não são criadas em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "stenopus-tenuirostris-hero-01",
+      "role": "hero",
+      "file": "media/stenopus-tenuirostris/hero-01-afc07c2c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blue Boxer Shrimp (Stenopus tenuirostris) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-boxeador-azul (Stenopus tenuirostris) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "antigravity-image-generator",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

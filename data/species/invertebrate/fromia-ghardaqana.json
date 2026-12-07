@@ -85,5 +85,25 @@
       "behaviour": "Lenta e pacífica. Ignora corais, tridacnas, peixes e outros invertebrados, e percorre rocha e vidro a qualquer hora, muitas vezes descansando numa fenda. Convive com a maioria dos animais de recife, mas é presa do camarão-arlequim e pode ser beliscada por ermitões grandes, baiacus e peixes-porco. Não foi reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "fromia-ghardaqana-hero-01",
+      "role": "hero",
+      "file": "media/fromia-ghardaqana/hero-01-dd5290b2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Royal Tile Sea Star (Fromia ghardaqana) on rock in a reef aquarium.",
+        "pt-BR": "Estrela Fromia do mar Vermelho (Fromia ghardaqana) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

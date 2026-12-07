@@ -104,6 +104,25 @@
       "behaviour": "Pacífico e social; os grupos vivem juntos sem brigas. As fêmeas são maiores que os machos e carregam os ovos sob a cauda; as larvas são planctônicas e raramente são criadas em casa."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "thor-amboinensis-hero-01",
+      "role": "hero",
+      "file": "media/thor-amboinensis/hero-01-d5d60281.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sexy Shrimp (Thor amboinensis) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão sexy (Thor amboinensis) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-08"
 }

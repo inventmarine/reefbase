@@ -92,5 +92,25 @@
       "behaviour": "Pacífico com peixes, corais e outros invertebrados, mas afasta outro caranguejo-porcelana que tente dividir a sua fresta. É mais ativo ao entardecer e à noite. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "petrolisthes-galathinus-hero-01",
+      "role": "hero",
+      "file": "media/petrolisthes-galathinus/hero-01-f61fc39d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Banded Porcelain Crab (Petrolisthes galathinus) on live rock in a reef aquarium.",
+        "pt-BR": "Caranguejo-porcelana-listrado (Petrolisthes galathinus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

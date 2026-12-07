@@ -101,5 +101,25 @@
       "behaviour": "Pacífico com peixes e corais, agressivo com a própria espécie. O casal vive na mesma fenda e fica quase sempre escondido de dia, saindo ao entardecer. A fêmea carrega os ovos depois da muda; as larvas não são criadas em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "stenopus-cyanoscelis-hero-01",
+      "role": "hero",
+      "file": "media/stenopus-cyanoscelis/hero-01-11f489c8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blue-legged Boxer Shrimp (Stenopus cyanoscelis) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-boxeador-de-pernas-azuis (Stenopus cyanoscelis) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com peixes e corais, mas defende a toca com estalos fortes, que podem assustar peixes pequenos e machucar um dedo descuidado. Cava o tempo todo e pode deslocar frags ou caramujos que estejam sobre a areia. Se houver um goby simbionte, os dois podem dividir a toca: o goby vigia enquanto o camarão cava. A reprodução em cativeiro não está estabelecida."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "alpheus-bisincisus-hero-01",
+      "role": "hero",
+      "file": "media/alpheus-bisincisus/hero-01-e4acc7f0.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Japanese Snapping Shrimp (Alpheus bisincisus) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-pistola japonês (Alpheus bisincisus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

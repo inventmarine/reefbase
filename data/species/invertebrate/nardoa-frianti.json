@@ -83,5 +83,25 @@
       "behaviour": "Lenta e pacífica. Ignora corais, tridacnas, peixes e outros invertebrados, e passa boa parte do tempo andando pela rocha ou encaixada numa fenda. Camarões-arlequim, ermitões grandes, baiacus e peixes-porco podem atacá-la. Não foi reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "nardoa-frianti-hero-01",
+      "role": "hero",
+      "file": "media/nardoa-frianti/hero-01-5c276dc2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pebbled Sea Star (Nardoa frianti) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar Nardoa (Nardoa frianti) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

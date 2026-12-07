@@ -103,5 +103,25 @@
       "behaviour": "Pacífico e tímido, passa a vida dentro da toca ou bem na entrada. Estala alto contra invasores, mas não ameaça peixes nem corais. Cava sem parar e pode remexer a areia em volta da toca, às vezes derrubando frags pequenos. A reprodução em cativeiro não está estabelecida."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "alpheus-randalli-hero-01",
+      "role": "hero",
+      "file": "media/alpheus-randalli/hero-01-38bc1522.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Randall's Pistol Shrimp (Alpheus randalli) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-pistola de Randall (Alpheus randalli) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

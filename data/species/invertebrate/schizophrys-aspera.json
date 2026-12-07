@@ -103,5 +103,25 @@
       "behaviour": "Pacífico com peixes e com a maioria dos invertebrados, ativo principalmente ao entardecer e à noite. Anda devagar e confia mais na camuflagem que na velocidade. Dois caranguejos decoradores podem brigar. As fêmeas carregam ovos sob o abdômen, e as larvas planctônicas não são criadas em casa."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "schizophrys-aspera-hero-01",
+      "role": "hero",
+      "file": "media/schizophrys-aspera/hero-01-319b4fd9.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red Decorator Crab (Schizophrys aspera) on live rock in a reef aquarium.",
+        "pt-BR": "Caranguejo decorador vermelho (Schizophrys aspera) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
