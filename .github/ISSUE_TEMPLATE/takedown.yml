@@ -1,5 +1,5 @@
 name: Takedown request
-description: A photo or text on reefbase is yours and was published without your permission.
+description: A photo or text on ReefBase is yours and was published without your permission.
 title: "Takedown: "
 labels: ["takedown"]
 body:
@@ -7,7 +7,7 @@ body:
     id: page
     attributes:
       label: Page
-      description: The reefbase page address, for example https://.../#/s/amphiprion-ocellaris
+      description: The ReefBase page address, for example https://.../#/s/amphiprion-ocellaris
     validations:
       required: true
   - type: textarea

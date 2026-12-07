@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://reefbase.dev/schema/species.schema.json",
-  "title": "reefbase species",
+  "title": "ReefBase species",
   "type": "object",
   "required": [
     "id",

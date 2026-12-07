@@ -1,4 +1,4 @@
-/* reefbase static site: hash router + JSON data store (site/data/*.json). No build step. */
+/* ReefBase static site: hash router + JSON data store (site/data/*.json). No build step. */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const app = $('#app');
@@ -45,7 +45,7 @@
   const LICENCE = { 'CC-BY-4.0': 'CC BY 4.0' };
   // Caption for one photo: the photographer's credit for a real photo, otherwise the AI-generated label.
   const mediaNote = (m) => {
-    if (!m) return 'Illustration placeholder. reefbase\'s own artwork for this species is on the way.';
+    if (!m) return 'Illustration placeholder. ReefBase\'s own artwork for this species is on the way.';
     const lic = esc(LICENCE[m.license] || m.license);
     if (m.credit) { const n = esc(m.credit.name); return `Photo by ${m.credit.url ? `<a href="${esc(m.credit.url)}" target="_blank" rel="noopener">${n}</a>` : n} (${lic}).`; }
     return `AI-generated image (${lic}).`;
@@ -112,7 +112,7 @@
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
   }
   const setActiveNav = (id) => document.querySelectorAll('#catnavInner a').forEach((a) => a.classList.toggle('on', a.dataset.id === id));
-  const setTitle = (t) => (document.title = t ? `${t} · reefbase` : 'reefbase · open reef livestock catalog');
+  const setTitle = (t) => (document.title = t ? `${t} · ReefBase` : 'ReefBase · open reef livestock catalog');
 
   // ---------- pages
   async function home() {
@@ -151,7 +151,7 @@
     </div></section>
     <section class="section"><div class="wrap">
       <div class="section-head"><h2>Photographed species</h2><a href="#/search?photo=yes">See all with photos →</a></div>
-      <p class="lead">Profiles with reefbase's own photos and full care notes.</p>
+      <p class="lead">Profiles with ReefBase's own photos and full care notes.</p>
       <div class="grid">${photographed.map(card).join('')}</div>
     </div></section>
     <section class="section"><div class="wrap">
@@ -361,20 +361,20 @@
 
   function about() {
     setTitle('About'); setActiveNav('');
-    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About reefbase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About ReefBase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
     <div class="wrap"><div class="prose">
-      <h2>What it is</h2><p>reefbase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
-      <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the reefbase species schema in the repository (<code>schema/species.schema.json</code>).</p>
-      <h2>Original content</h2><p>Descriptions and images are written and generated for reefbase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
-      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not reefbase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
-      <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on reefbase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from reefbase at any time.</p>
+      <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
+      <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the ReefBase species schema in the repository (<code>schema/species.schema.json</code>).</p>
+      <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
+      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
+      <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on ReefBase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from ReefBase at any time.</p>
       <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;
   }
   function contribute() {
     setTitle('Contribute'); setActiveNav('');
     const ok = (t) => `<li class="c-ok">${t}</li>`, no = (t) => `<li class="c-no">${t}</li>`;
-    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Contribute</div><h1>How to contribute</h1><p>reefbase grows with photos and profiles from reef keepers. Here is how to add yours.</p></div></div>
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Contribute</div><h1>How to contribute</h1><p>ReefBase grows with photos and profiles from reef keepers. Here is how to add yours.</p></div></div>
     <div class="wrap">
       <div class="c-ways">
         <div class="c-way" data-jump="photos" role="link" tabindex="0"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></div>
@@ -397,7 +397,7 @@
         <h3>The terms, in plain words</h3>
         <ul>
           <li>You took the photo, or you have the photographer's permission to share it under these terms.</li>
-          <li>You keep the copyright. You license the photo to everyone under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, the same licence as the rest of reefbase, credited to the name you give. This licence cannot be withdrawn for copies already made, but we remove a photo from reefbase if you ask.</li>
+          <li>You keep the copyright. You license the photo to everyone under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, the same licence as the rest of ReefBase, credited to the name you give. This licence cannot be withdrawn for copies already made, but we remove a photo from ReefBase if you ask.</li>
           <li>We may crop, resize and compress your photo, and we may decline it without giving a reason.</li>
           <li>We remove location and camera data (EXIF) from every photo before it is stored.</li>
           <li>If you see your own photo here without permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a> and we take it down.</li>
@@ -407,7 +407,7 @@
         <h2 id="profiles">Write species profiles with Claude Code</h2>
         <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text and metric units.</p>
         <ol class="c-steps">
-          <li>Fork and clone the reefbase repository, and install Claude Code.</li>
+          <li>Fork and clone the ReefBase repository, and install Claude Code.</li>
           <li>Pick a species that has no profile yet. Its id is the last part of its page address, for example <code>chaetomorpha-sp</code>.</li>
           <li>In the repository, run <code>/create-profile &lt;species-id&gt;</code>. Claude researches the species, writes <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and checks it against the schema and for originality.</li>
           <li>Read what it wrote. You are the reviewer: correct anything you know is wrong from your own experience.</li>
