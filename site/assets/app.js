@@ -75,6 +75,40 @@
     return `<a class="vcard" href="${vHref(s, v)}" data-sp="${esc(s.id)}" data-slug="${esc(vSlug(s, v))}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}
       <span class="vc-b"><b>${esc(vName(v))}</b>${showParent ? `<small>${esc(s.name)}</small>` : ''}</span></a>`;
   };
+  // A long variant grid in the left column is cut, at a whole row, so the column ends near the bottom of the
+  // right-hand column; a link under it opens the full list. Refits when the photo panels load or the page resizes.
+  function fitVariants(root) {
+    const sp = root.querySelector('.sp'), panel = root.querySelector('.sp-var #variants'), grid = panel?.querySelector('.vgrid');
+    if (!sp || !grid) return;
+    const cards = [...grid.children], more = panel.querySelector('.var-more'), info = sp.querySelector('.sp-info');
+    let all = false;
+    const fit = () => {
+      if (!panel.isConnected) { ro.disconnect(); return; }
+      cards.forEach((c) => { c.hidden = false; });
+      const tops = [...new Set(cards.map((c) => c.offsetTop))];
+      const cols = cards.filter((c) => c.offsetTop === tops[0]).length, rows = tops.length;
+      let keep = cards.length;
+      if (!all && rows > 2) {
+        const twoCol = info.getBoundingClientRect().left > panel.getBoundingClientRect().left + 40;
+        if (!twoCol) keep = cols * 3;
+        else {
+          const left = [...sp.children].filter((el) => el !== info).reduce((m, el) => Math.max(m, el.getBoundingClientRect().bottom), 0);
+          const need = left - (info.lastElementChild || info).getBoundingClientRect().bottom;  // the info box stretches; use its content
+          // Row bottoms vary (long names wrap), so keep the number of rows that brings the column closest to the target.
+          const bottoms = tops.map((t) => Math.max(...cards.filter((c) => c.offsetTop === t).map((c) => c.offsetTop + c.offsetHeight)));
+          let best = rows;
+          for (let r = 2; r <= rows; r++) if (Math.abs(bottoms[rows - 1] - bottoms[r - 1] - need) < Math.abs(bottoms[rows - 1] - bottoms[best - 1] - need)) best = r;
+          keep = cols * best;
+        }
+      }
+      cards.forEach((c, i) => { c.hidden = i >= keep; });
+      more.hidden = keep >= cards.length;
+    };
+    const ro = new ResizeObserver(() => requestAnimationFrame(fit));
+    more.querySelector('button')?.addEventListener('click', () => { all = true; fit(); });
+    [info, sp.querySelector('.sp-web'), sp.querySelector('.sp-vid'), sp.querySelector('.sp-img')].forEach((el) => el && ro.observe(el));
+    fit();
+  }
   // Cards with no photo of their own show the first web photo: a variant card (named coral strains) that of its
   // variant, a species card (species with no hero, such as the macroalgae) the first standard photo of the species.
   const fillVcardThumbs = async (root) => {
@@ -434,7 +468,7 @@
     const topPromo = s.subgroup === ZOA_SUB && vs.some(isMorph) ? strainsPromo(strainsOf(all))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
     const variants = !vs.length ? '' : vs.length >= GRID_MIN
-      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></div>`
+      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${s.subgroup === ZOA_SUB && toCollection ? `<a class="panel-link" href="#/zoanthid-strains">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vs.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
     const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
@@ -466,6 +500,7 @@
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
     window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    fitVariants(app);
     // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
     if (!heroOf(s)) window.WebPhotos?.thumbs(s.id).then((t) => {
       const p = t && (t.standard || Object.values(t)[0]);
