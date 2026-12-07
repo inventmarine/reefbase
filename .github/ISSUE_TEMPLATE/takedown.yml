@@ -1,0 +1,33 @@
+name: Takedown request
+description: A photo or text on reefbase is yours and was published without your permission.
+title: "Takedown: "
+labels: ["takedown"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The reefbase page address, for example https://.../#/s/amphiprion-ocellaris
+    validations:
+      required: true
+  - type: textarea
+    id: item
+    attributes:
+      label: What should be removed
+      description: Which photo or text, and where your original is (a link, if it is online).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: For example "I took this photo and did not submit it", or "I submitted it and want it removed".
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I am the owner of this content, or I am authorised to act for the owner.
+          required: true

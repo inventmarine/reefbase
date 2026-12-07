@@ -701,6 +701,30 @@
         },
         "generation": {
           "$ref": "#/$defs/generation"
+        },
+        "credit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "description": "Photographer credit for a real (non-generated) photo. Contributed photos carry this instead of generation.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Name the contributor asked to be credited as"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "description": "Optional link for the credit"
+            },
+            "contributed_at": {
+              "type": "string",
+              "format": "date"
+            }
+          }
         }
       }
     },

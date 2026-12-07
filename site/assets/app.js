@@ -42,17 +42,33 @@
   };
   const art = (group, cls = '') => `<div class="art g-${group} ${cls}">${ART[group] || ART.fish}</div>`;
   const heroOf = (s) => (s.media || []).find((m) => m.role === 'hero');
+  const LICENCE = { 'CC-BY-4.0': 'CC BY 4.0' };
+  // Caption for one photo: the photographer's credit for a real photo, otherwise the AI-generated label.
+  const mediaNote = (m) => {
+    if (!m) return 'Illustration placeholder. reefbase\'s own artwork for this species is on the way.';
+    const lic = esc(LICENCE[m.license] || m.license);
+    if (m.credit) { const n = esc(m.credit.name); return `Photo by ${m.credit.url ? `<a href="${esc(m.credit.url)}" target="_blank" rel="noopener">${n}</a>` : n} (${lic}).`; }
+    return `AI-generated image (${lic}).`;
+  };
   // Thumbnails of the hero and gallery photos; clicking one shows it in the main photo slot.
   const gallery = (s) => {
     const ms = (s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery');
     if (ms.length < 2) return '';
-    return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
+    return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}" data-note="${esc(mediaNote(m))}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
   };
+  // In-page jumps (hash links would trigger the router): <a data-jump="section-id">.
+  document.addEventListener('click', (e) => {
+    const j = e.target.closest('[data-jump]');
+    const t = j && document.getElementById(j.dataset.jump);
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
   document.addEventListener('click', (e) => {
     const b = e.target.closest('.gal-t');
     if (!b) return;
     const img = b.closest('.sp-img').querySelector('.hero-img img');
     if (img) { img.src = b.dataset.src; img.alt = b.dataset.alt; }
+    const note = b.closest('.sp-img').querySelector('.note');
+    if (note) note.innerHTML = b.dataset.note;
     b.parentElement.querySelectorAll('.gal-t').forEach((x) => x.classList.toggle('on', x === b));
   });
   const pic = (s, cls = '') => {
@@ -319,7 +335,7 @@
           <div class="sp-img">
             <div class="hero-img">${pic(s)}</div>
             ${gallery(s)}
-            ${heroOf(s) ? `<p class="note">AI-generated image (${esc(heroOf(s).license)}).</p>` : '<p class="note">Illustration placeholder. reefbase\'s own artwork for this species is on the way.</p>'}
+            <p class="note">${mediaNote(heroOf(s))}</p>
           </div>
           <div class="sp-web" id="webPhotos"></div>
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
@@ -348,7 +364,8 @@
       <h2>What it is</h2><p>reefbase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
       <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the reefbase species schema in the repository (<code>schema/species.schema.json</code>).</p>
       <h2>Original content</h2><p>Descriptions and images are written and generated for reefbase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
-      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not reefbase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, open an issue on GitHub.</p>
+      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not reefbase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
+      <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on reefbase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from reefbase at any time.</p>
       <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;
   }
@@ -381,7 +398,7 @@
           <li>You keep the copyright. You license the photo to everyone under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, the same licence as the rest of reefbase, credited to the name you give. This licence cannot be withdrawn for copies already made, but we remove a photo from reefbase if you ask.</li>
           <li>We may crop, resize and compress your photo, and we may decline it without giving a reason.</li>
           <li>We remove location and camera data (EXIF) from every photo before it is stored.</li>
-          <li>If you see your own photo here without permission, open an issue or use the contact on the About page, and we take it down.</li>
+          <li>If you see your own photo here without permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a> and we take it down.</li>
         </ul>
         <p class="c-soon"><b>Uploading from this site is coming soon.</b> Until then, photos are accepted as pull requests (see below): add the image to <code>contrib/photos/&lt;species-id&gt;/</code> with a short note of your credit name and the licence.</p>
 
@@ -407,7 +424,6 @@
         </ul>
       </div>
     </div>`;
-    app.querySelectorAll('[data-jump]').forEach((a) => { a.onclick = (e) => { e.preventDefault(); document.getElementById(a.dataset.jump).scrollIntoView({ behavior: 'smooth' }); }; });
   }
   function notFound() { setTitle('Not found'); app.innerHTML = '<div class="wrap"><div class="empty" style="margin:40px 0">Not found. <a href="#/">Go home</a></div></div>'; }
 
