@@ -42,18 +42,30 @@
   };
   const art = (group, cls = '') => `<div class="art g-${group} ${cls}">${ART[group] || ART.fish}</div>`;
   const heroOf = (s) => (s.media || []).find((m) => m.role === 'hero');
-  // Thumbnails of the hero and gallery photos; clicking one shows it in the main photo slot.
+  // Thumbnails of the hero and gallery photos, then one photo per colour variant; clicking one shows it in the main photo slot.
+  const photosOf = (s) => {
+    const seen = new Set();
+    return [
+      ...(s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery').map((m) => ({ m, label: '' })),
+      ...(s.variants || []).flatMap((v) => (v.media || []).filter((m) => m.role === 'hero').map((m) => ({ m, label: v.content?.en?.common_names?.[0] || v.id }))),
+    ].filter(({ m }) => !seen.has(m.file) && seen.add(m.file)); // a variant may reuse the species photo
+  };
+  const thumb = (s, { m, label }, on, cls = 'gal-t') => `<button class="${cls}${on ? ' on' : ''}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}" data-label="${esc(label)}"${label ? ` title="${esc(label)}"` : ''}><img src="${esc(m.file)}" alt="" loading="lazy"></button>`;
   const gallery = (s) => {
-    const ms = (s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery');
-    if (ms.length < 2) return '';
-    return `<div class="gal">${ms.map((m, i) => `<button class="gal-t${i ? '' : ' on'}" data-src="${esc(m.file)}" data-alt="${esc(m.alt?.en || s.name)}"><img src="${esc(m.file)}" alt="" loading="lazy"></button>`).join('')}</div>`;
+    const ps = photosOf(s);
+    if (ps.length < 2) return '';
+    return `<div class="gal">${ps.map((p, i) => thumb(s, p, i === 0)).join('')}</div><p class="gal-cap" hidden></p>`;
   };
   document.addEventListener('click', (e) => {
-    const b = e.target.closest('.gal-t');
+    const b = e.target.closest('.gal-t, .var-t');
     if (!b) return;
-    const img = b.closest('.sp-img').querySelector('.hero-img img');
+    const sp = document.querySelector('.sp-img');
+    const img = sp?.querySelector('.hero-img img');
     if (img) { img.src = b.dataset.src; img.alt = b.dataset.alt; }
-    b.parentElement.querySelectorAll('.gal-t').forEach((x) => x.classList.toggle('on', x === b));
+    sp?.querySelectorAll('.gal-t').forEach((x) => x.classList.toggle('on', x.dataset.src === b.dataset.src));
+    const cap = sp?.querySelector('.gal-cap');
+    if (cap) { cap.textContent = b.dataset.label; cap.hidden = !b.dataset.label; }
+    if (b.classList.contains('var-t')) sp?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   const pic = (s, cls = '') => {
     const m = heroOf(s);
@@ -310,7 +322,7 @@
     ].filter(Boolean).join('');
     const TEXTS = [['description', 'Overview'], ['care', 'Care'], ['feeding', 'Feeding'], ['behaviour', 'Behaviour']];
     const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
-    const variants = (s.variants || []).length ? `<div class="panel"><h2>Variants</h2><table>${s.variants.map((v) => `<tr><td>${esc(v.content?.en?.common_names?.[0] || v.id)}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`).join('')}</table></div>` : '';
+    const variants = (s.variants || []).length ? `<div class="panel"><h2>Variants</h2><table class="var-table">${s.variants.map((v) => { const m = (v.media || []).find((x) => x.role === 'hero'); const name = v.content?.en?.common_names?.[0] || v.id; return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${esc(name)}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>` : '';
     const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
       <div class="wrap">
