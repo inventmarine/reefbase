@@ -1,0 +1,50 @@
+name: Suggest an improvement
+description: Something on a species or variant page is wrong, missing or unclear.
+title: "Improve: "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Most ReefBase texts are written with AI and checked against reference data, so mistakes slip through. Tell us what is wrong and, if you can, where the correct information comes from.
+  - type: input
+    id: page_url
+    attributes:
+      label: Page
+      description: The ReefBase page address. Filled in when you use the button on the page.
+      placeholder: https://inventmarine.github.io/reefbase/#/s/amphiprion-ocellaris
+    validations:
+      required: true
+  - type: input
+    id: species_id
+    attributes:
+      label: Species or variant id
+      description: Shown at the bottom of the page, next to "Data".
+    validations:
+      required: false
+  - type: input
+    id: scientific_name
+    attributes:
+      label: Scientific name
+    validations:
+      required: false
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or missing
+      description: Name the section or fact, for example "Adult size" or the Care text.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (book, paper, link, your own experience)
+      description: Where the correct information comes from. Your own experience keeping it counts.
+    validations:
+      required: false

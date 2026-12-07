@@ -168,6 +168,9 @@ b. **Every strain gets a Google Images search.** Each strain is a filter in `spe
    genus web-photo file under the morph id (variant slug with `_` for `-`). The strain page shows those photos
    and a "See more on Google" link for the strain; a strain whose search finds no trustworthy photos still shows a
    "Search Google Images" link, so never drop a strain from the record only because its search came back empty.
+c. **No search budget left?** The product photos on the store pages that sell the strain (from the scraped dumps)
+   can stand in: put them in the curated list with `thumb` (a small image URL) instead of `tbn`, keeping `page`,
+   `site` and `title` for attribution. Drop combo packs, duplicates and photos that don't show the strain's polyps.
 
 ## 7. Videos
 

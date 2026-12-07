@@ -75,6 +75,40 @@
     return `<a class="vcard" href="${vHref(s, v)}" data-sp="${esc(s.id)}" data-slug="${esc(vSlug(s, v))}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}
       <span class="vc-b"><b>${esc(vName(v))}</b>${showParent ? `<small>${esc(s.name)}</small>` : ''}</span></a>`;
   };
+  // A long variant grid in the left column is cut, at a whole row, so the column ends near the bottom of the
+  // right-hand column; a link under it opens the full list. Refits when the photo panels load or the page resizes.
+  function fitVariants(root) {
+    const sp = root.querySelector('.sp'), panel = root.querySelector('.sp-var #variants'), grid = panel?.querySelector('.vgrid');
+    if (!sp || !grid) return;
+    const cards = [...grid.children], more = panel.querySelector('.var-more'), info = sp.querySelector('.sp-info');
+    let all = false;
+    const fit = () => {
+      if (!panel.isConnected) { ro.disconnect(); return; }
+      cards.forEach((c) => { c.hidden = false; });
+      const tops = [...new Set(cards.map((c) => c.offsetTop))];
+      const cols = cards.filter((c) => c.offsetTop === tops[0]).length, rows = tops.length;
+      let keep = cards.length;
+      if (!all && rows > 2) {
+        const twoCol = info.getBoundingClientRect().left > panel.getBoundingClientRect().left + 40;
+        if (!twoCol) keep = cols * 3;
+        else {
+          const left = [...sp.children].filter((el) => el !== info).reduce((m, el) => Math.max(m, el.getBoundingClientRect().bottom), 0);
+          const need = left - (info.lastElementChild || info).getBoundingClientRect().bottom;  // the info box stretches; use its content
+          // Row bottoms vary (long names wrap), so keep the number of rows that brings the column closest to the target.
+          const bottoms = tops.map((t) => Math.max(...cards.filter((c) => c.offsetTop === t).map((c) => c.offsetTop + c.offsetHeight)));
+          let best = rows;
+          for (let r = 2; r <= rows; r++) if (Math.abs(bottoms[rows - 1] - bottoms[r - 1] - need) < Math.abs(bottoms[rows - 1] - bottoms[best - 1] - need)) best = r;
+          keep = cols * best;
+        }
+      }
+      cards.forEach((c, i) => { c.hidden = i >= keep; });
+      more.hidden = keep >= cards.length;
+    };
+    const ro = new ResizeObserver(() => requestAnimationFrame(fit));
+    more.querySelector('button')?.addEventListener('click', () => { all = true; fit(); });
+    [info, sp.querySelector('.sp-web'), sp.querySelector('.sp-vid'), sp.querySelector('.sp-img')].forEach((el) => el && ro.observe(el));
+    fit();
+  }
   // Cards with no photo of their own show the first web photo: a variant card (named coral strains) that of its
   // variant, a species card (species with no hero, such as the macroalgae) the first standard photo of the species.
   const fillVcardThumbs = async (root) => {
@@ -94,6 +128,12 @@
     const ps = photosOf(s);
     if (ps.length < 2) return '';
     return `<div class="gal">${ps.map((p, i) => thumb(s, p, i === 0)).join('')}</div><p class="gal-cap" hidden></p>`;
+  };
+  // "Suggest an improvement": a GitHub issue form (.github/ISSUE_TEMPLATE/improve-page.yml) prefilled through
+  // query parameters named after the form's field ids. The page URL comes from location, so the local preview works too.
+  const improveLink = ({ title, id, sci }) => {
+    const q = new URLSearchParams({ template: 'improve-page.yml', title: `Improve: ${title} (${id})`, page_url: location.href, species_id: id, scientific_name: sci || '' });
+    return `<a class="improve" href="https://github.com/inventmarine/reefbase/issues/new?${q}" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span><i>AI can make mistakes</i> · <b>Suggest an improvement to this page</b></span></a>`;
   };
   // In-page jumps (hash links would trigger the router): any element with data-jump="section-id".
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches?.('div[data-jump]')) e.target.click(); });
@@ -434,7 +474,7 @@
     const topPromo = s.subgroup === ZOA_SUB && vs.some(isMorph) ? strainsPromo(strainsOf(all))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
     const variants = !vs.length ? '' : vs.length >= GRID_MIN
-      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></div>`
+      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${s.subgroup === ZOA_SUB && toCollection ? `<a class="panel-link" href="#/zoanthid-strains">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vs.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
     const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
@@ -460,12 +500,14 @@
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
             <div class="pcard">${rows}</div>
             ${texts}
+            ${improveLink({ title: s.name, id: s.id, sci: s.scientific_name })}
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${s.id}</code></p>
           </div>
         </div>
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
     window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    fitVariants(app);
     // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
     if (!heroOf(s)) window.WebPhotos?.thumbs(s.id).then((t) => {
       const p = t && (t.standard || Object.values(t)[0]);
@@ -534,6 +576,7 @@
             ${en.description ? `<div class="panel prose-panel"><h2>${sessile ? 'About this strain' : 'How it differs from the wild form'}</h2><p>${esc(en.description)}</p></div>` : ''}
             <div class="panel prose-panel"><h2>Care</h2><p>${over.length ? `This variant differs from the species in: ${over.map(esc).join('; ')}. ` : ''}Tank, feeding and behaviour are the same as for the ${esc(s.name.toLowerCase())}.</p>
               <p><a class="btn ghost" href="#/s/${s.id}">${esc(s.name)} care guide →</a></p></div>
+            ${improveLink({ title: `${name}, variant of ${s.name}`, id: v.id, sci: s.scientific_name })}
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${v.id}</code></p>
           </div>
         </div>
@@ -603,7 +646,7 @@
       <div class="c-ways">
         <div class="c-way" data-jump="photos" role="link" tabindex="0"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></div>
         <div class="c-way" data-jump="profiles" role="link" tabindex="0"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile, and send it as a pull request.</span></div>
-        <div class="c-way" data-jump="fixes" role="link" tabindex="0"><b>Fix a fact</b><span>Found a wrong care level, size or name? Tell us, or change the JSON record yourself with a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>.</span></div>
+        <div class="c-way" data-jump="fixes" role="link" tabindex="0"><b>Fix a fact</b><span>Found a wrong care level, size or name? Use <i>Suggest an improvement</i> on the page, or change the JSON record yourself with a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>.</span></div>
       </div>
       <div class="prose">
         <h2 id="photos">Share your photos</h2>
@@ -639,7 +682,8 @@
         <p>Generating the hero image needs a Google Gemini API key and costs about US$0.05 per image. You can skip the image: send the text only, and the image is made after the merge.</p>
 
         <h2 id="fixes">Fix a fact</h2>
-        <p>Each species page links to its JSON record at the bottom. Open an issue that names the species, the field, the correct value and a source, or edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <a href="schema/species.schema.json"><code>site/schema/species.schema.json</code></a>.</p>
+        <p>Spotted a mistake? Use the <b>Suggest an improvement</b> button above the data link on any species or variant page: it opens a GitHub issue with the page, the id and the scientific name already filled in, so you only write what is wrong, the correction and your source. AI can make mistakes, and most texts here were drafted with it, so these reports matter.</p>
+        <p>Each species page links to its JSON record at the bottom. To change it yourself, edit <code>data/species/&lt;group&gt;/&lt;id&gt;.json</code> and open a <a href="https://github.com/inventmarine/reefbase/pulls" target="_blank" rel="noopener">pull request on GitHub</a>. Records must pass <a href="schema/species.schema.json"><code>site/schema/species.schema.json</code></a>.</p>
 
         <h2>House rules</h2>
         <ul>

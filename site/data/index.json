@@ -80,7 +80,7 @@
       "path": "data/coral.json",
       "file": "coral.json",
       "count": 144,
-      "variants": 61,
+      "variants": 210,
       "profiles": {
         "basic": 137,
         "curated": 7
@@ -162,7 +162,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 20,
+      "count": 21,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },

@@ -30,7 +30,7 @@
         "additionalProperties": false,
         "properties": {
           "morph": { "type": "string", "description": "id of one of the filters" },
-          "thumb": { "type": "string", "pattern": "^https://encrypted-tbn\\d\\.gstatic\\.com/" },
+          "thumb": { "type": "string", "pattern": "^https://", "description": "Google thumbnail, or a small image URL from the source page itself" },
           "thumb_width": { "type": ["integer", "null"] },
           "thumb_height": { "type": ["integer", "null"] },
           "image": { "type": "string", "pattern": "^https?://", "description": "the original image, hotlinked in the enlarged view" },

@@ -297,25 +297,156 @@
           "description": "People Eater é um nome do hobby para uma família de linhagens de Palythoa que têm em comum uma linha fina verde-neon em volta da boca; o nome brinca com a fama de palitoxina do gênero. O Seduction é um dos membros mais coloridos: o rosto tem respingos vermelhos e brancos sobre uma base azulada. O Red People Eater tem rosto vermelho mais uniforme; o Captain America tem a boca toda verde em vez de uma linha verde. Como todo nome de linhagem de zoantídeo, é um nome comercial usado de forma livre: as colônias vendidas com ele variam, e as fotos e cores mudam muito com a iluminação, então avalie os pólipos e não o rótulo."
         }
       }
+    },
+    {
+      "id": "protopalythoa-sp--blue-death",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "purple",
+        "teal",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Blue Death Palythoa"
+          ],
+          "summary": "Large blue to violet Palythoa with fine radial lines, a small yellow-green mouth and teal-green tentacle tips.",
+          "description": "Large Palythoa polyps with a blue to violet face finely lined from rim to centre, a small yellow-green mouth and a ring of short tentacles tipped in teal to green. A colony is an almost solid sheet of blue. Purple People Eater is more violet, with a neon-green line around the mouth, and Blue Orgasm is a Zoanthus with a much brighter green skirt. Like other Palythoa, it can carry palytoxin, so handle it with gloves. The blue is strongest under actinic light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palythoa Blue Death"
+          ],
+          "summary": "Palythoa grande azul a violeta com linhas radiais finas, boca pequena verde-amarelada e pontas de tentáculo verde-azuladas.",
+          "description": "Pólipos grandes de Palythoa com rosto azul a violeta, riscado de linhas finas da borda ao centro, boca pequena verde-amarelada e um anel de tentáculos curtos com pontas verde-azuladas a verdes. A colônia forma um tapete quase todo azul. O Purple People Eater é mais violeta, com linha verde-neon em volta da boca, e o Blue Orgasm é um Zoanthus com saia verde bem mais viva. Como outros Palythoa, pode ter palitoxina, então use luvas. O azul fica mais forte sob luz actínica."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--green-implosion",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "brown"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Implosion Palythoa"
+          ],
+          "summary": "Large neon-green Palythoa polyps with fine darker radial lines on the face, long green tentacles and a thin reddish-brown edge.",
+          "description": "A Palythoa with large, flat polyps: the face is a glowing neon green scored with fine darker radial lines that seem to pull in toward the small mouth, which suits the name, and the long tentacles are green over a thin reddish-brown edge. The People Eaters and Captain America have red or purple faces with green only at the mouth; Captain Jerk has a duller olive face and teal tentacles. Palythoa trade names are applied loosely, and the green is most intense under blue light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palythoa Green Implosion"
+          ],
+          "summary": "Pólipos grandes de Palythoa verde-neon, com linhas radiais finas mais escuras na face, tentáculos verdes longos e borda fina marrom-avermelhada.",
+          "description": "Um Palythoa de pólipos grandes e achatados: a face é verde-neon brilhante, riscada por linhas radiais finas e mais escuras que parecem convergir para a boca pequena, o que combina com o nome, e os tentáculos longos são verdes sobre uma borda fina marrom-avermelhada. Os People Eaters e o Captain America têm face vermelha ou roxa, com verde só na boca; o Captain Jerk tem face oliva mais apagada e tentáculos verde-azulados. Os nomes comerciais de Palythoa são usados de forma livre, e o verde fica mais intenso sob luz azul."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--peacock",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "teal",
+        "green",
+        "pink",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Peacock Palythoa"
+          ],
+          "summary": "Aqua-blue Palythoa face with fine stripes, a green ring and a pink-red mouth, edged by long, spiky blue tentacles.",
+          "description": "A Palythoa with large polyps: the mouth is pink to red, circled by a bright green to yellow ring, and the rest of the face is aqua to sky blue with fine radial stripes, edged by long, slender blue to purple tentacles, much like the eye of a peacock feather. Seduction has red and white streaks on its face instead; Captain America has a solid green mouth on a red face. Palythoa names are applied loosely, and the blue looks paler under white light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palythoa Peacock"
+          ],
+          "summary": "Face de Palythoa azul-piscina com listras finas, anel verde e boca rosa-avermelhada, com tentáculos azuis longos e pontudos.",
+          "description": "Um Palythoa de pólipos grandes: a boca é rosa a vermelha, cercada por um anel verde a amarelo vivo, e o resto da face é azul-piscina a azul-celeste com listras radiais finas, contornada por tentáculos longos e finos azuis a roxos, lembrando o olho de uma pena de pavão. O Seduction tem riscos vermelhos e brancos na face; o Captain America tem boca toda verde sobre face vermelha. Os nomes de Palythoa são usados de forma livre, e o azul parece mais claro sob luz branca."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--beauty-and-the-beast",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "yellow",
+        "teal",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Beauty and the Beast Palythoa",
+            "Beauty and the Beast Palys"
+          ],
+          "summary": "Large pink face streaked with radiating lines, a yellow ring around a teal mouth, and short teal-green tentacles.",
+          "description": "A large Palythoa with a pink to rose face streaked by fine radiating lines, a yellow to gold ring around a teal-green mouth, and a skirt of short, wavy teal tentacles. Captain Jerk also has teal tentacles but a yellow-orange to olive face; Seduction has a red-and-white streaked face with a green mouth line. The name is applied loosely, and the pink face can look lilac under actinic light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palythoa Beauty and the Beast"
+          ],
+          "summary": "Face rosa grande riscada de linhas radiais, anel amarelo em volta de uma boca verde-azulada e tentáculos curtos verde-azulados.",
+          "description": "Um Palythoa grande de face rosa riscada de linhas finas radiais, com anel amarelo a dourado em volta de uma boca verde-azulada e saia de tentáculos curtos e ondulados verde-azulados. O Captain Jerk também tem tentáculos verde-azulados, mas face amarelo-alaranjada a oliva; o Seduction tem face riscada de vermelho e branco com linha verde na boca. O nome é usado de forma livre, e a face rosa pode parecer lilás sob luz actínica."
+        }
+      }
+    },
+    {
+      "id": "protopalythoa-sp--hawaiian-people-eater",
+      "kind": "morph",
+      "colors": [
+        "tan",
+        "pink",
+        "green",
+        "teal",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Hawaiian People Eater Palythoa",
+            "Hawaiian PE"
+          ],
+          "summary": "Pale tan to pink striped face around a dark disc and neon-green mouth line, with teal-green tentacles.",
+          "description": "A member of the People Eater Palythoa family: the face is streaked in pale tan to pinkish rays around a dark grey-violet disc, with the family’s bright neon-green line at the mouth, and a skirt of teal-green tentacles. Red People Eater has a solid red to maroon face, and Seduction streaks its face in red and white. Like other People Eater names it is applied loosely, and the pale rays can look pink or grey depending on the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Palythoa Hawaiian People Eater",
+            "Hawaiian PE"
+          ],
+          "summary": "Face listrada bege-clara a rosada em volta de um disco escuro e linha verde-neon na boca, com tentáculos verde-azulados.",
+          "description": "Um membro da família People Eater de Palythoa: a face é riscada de raios bege-claros a rosados em volta de um disco cinza-violeta escuro, com a linha verde-neon na boca típica da família, e a saia é de tentáculos verde-azulados. O Red People Eater tem face vermelha a vinho uniforme, e o Seduction risca a face de vermelho e branco. Como outros nomes People Eater, é usado de forma livre, e os raios claros podem parecer rosa ou cinza conforme a luz."
+        }
+      }
     }
   ],
   "media": [
     {
       "id": "protopalythoa-sp-hero-01",
       "role": "hero",
-      "file": "media/protopalythoa-sp/hero-01-5aca94b6.webp",
-      "width": 1200,
-      "height": 1200,
+      "file": "media/protopalythoa-sp/hero-01-c01a62f1.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": {
-        "en": "Colony of large brown Palythoa polyps with long tentacles and faint green centres on a sandy rock in a reef aquarium.",
-        "pt-BR": "Colônia de grandes pólipos marrons de Palythoa, com tentáculos longos e centro levemente verde, sobre uma rocha arenosa num aquário marinho."
+        "en": "Close-up of Palythoa polyps: broad neon-green discs with fine radiating lines, ringed by green tentacles with dark red-brown bases.",
+        "pt-BR": "Close de pólipos de Palythoa: discos largos verde-neon com linhas finas radiais, rodeados de tentáculos verdes de base vermelho-escura."
       },
       "license": "CC-BY-4.0",
-      "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "catalog-hero-v2",
-        "generated_at": "2026-12-07",
-        "status": "approved"
+      "credit": {
+        "name": "Franklin Dattein",
+        "contributed_at": "2026-12-07"
       }
     }
   ],
