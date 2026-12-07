@@ -1,4 +1,4 @@
-/* reefbase static site: hash router + JSON data store (site/data/*.json). No build step. */
+/* ReefBase static site: hash router + JSON data store (site/data/*.json). No build step. */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const app = $('#app');
@@ -94,7 +94,7 @@
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
   }
   const setActiveNav = (id) => document.querySelectorAll('#catnavInner a').forEach((a) => a.classList.toggle('on', a.dataset.id === id));
-  const setTitle = (t) => (document.title = t ? `${t} · reefbase` : 'reefbase · open reef livestock catalog');
+  const setTitle = (t) => (document.title = t ? `${t} · ReefBase` : 'ReefBase · open reef livestock catalog');
 
   // ---------- pages
   async function home() {
@@ -133,7 +133,7 @@
     </div></section>
     <section class="section"><div class="wrap">
       <div class="section-head"><h2>Photographed species</h2><a href="#/search?photo=yes">See all with photos →</a></div>
-      <p class="lead">Profiles with reefbase's own photos and full care notes.</p>
+      <p class="lead">Profiles with ReefBase's own photos and full care notes.</p>
       <div class="grid">${photographed.map(card).join('')}</div>
     </div></section>
     <section class="section"><div class="wrap">
@@ -319,7 +319,7 @@
           <div class="sp-img">
             <div class="hero-img">${pic(s)}</div>
             ${gallery(s)}
-            ${heroOf(s) ? `<p class="note">AI-generated image (${esc(heroOf(s).license)}).</p>` : '<p class="note">Illustration placeholder. reefbase\'s own artwork for this species is on the way.</p>'}
+            ${heroOf(s) ? `<p class="note">AI-generated image (${esc(heroOf(s).license)}).</p>` : '<p class="note">Illustration placeholder. ReefBase\'s own artwork for this species is on the way.</p>'}
           </div>
           <div class="sp-web" id="webPhotos"></div>
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
@@ -343,12 +343,12 @@
 
   function about() {
     setTitle('About'); setActiveNav('');
-    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About reefbase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
+    app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About ReefBase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
     <div class="wrap"><div class="prose">
-      <h2>What it is</h2><p>reefbase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
-      <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the reefbase species schema in the repository (<code>schema/species.schema.json</code>).</p>
-      <h2>Original content</h2><p>Descriptions and images are written and generated for reefbase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
-      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not reefbase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, open an issue on GitHub.</p>
+      <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
+      <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the ReefBase species schema in the repository (<code>schema/species.schema.json</code>).</p>
+      <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
+      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, open an issue on GitHub.</p>
       <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome as pull requests.</p>
     </div></div>`;
   }

@@ -1,8 +1,8 @@
-# reefbase
+# ReefBase
 
 An open, community-built catalog of reef aquarium livestock (equipment to follow).
 Each species has structured care facts in metric units, plus texts and images
-made for reefbase.
+made for ReefBase.
 
 ## Layout
 

@@ -1,7 +1,7 @@
 # Web photos: the Colour variants carousel
 
 A species page can show a carousel of real photos from Google Images, filtered by colour, so readers
-see how much one species varies. reefbase stores links only: the carousel shows Google's thumbnail, the
+see how much one species varies. ReefBase stores links only: the carousel shows Google's thumbnail, the
 enlarged view loads the original image from its site, and every photo links to the page it comes from.
 The site reads `site/data/web-photos/<id>.json`; the format is in `docs/data-model.md` ("Web photos").
 
