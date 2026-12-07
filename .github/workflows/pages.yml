@@ -52,6 +52,18 @@ jobs:
               for m in errs:
                   bad += 1
                   print(f"{f}: {m}")
+          vv = jsonschema.Draft202012Validator(json.load(open('schema/videos.schema.json')))
+          vlisted = set(json.load(open('site/data/videos/index.json'))['species']) if glob.glob('site/data/videos/index.json') else set()
+          for f in sorted(glob.glob('site/data/videos/*.json')):
+              if f.endswith('index.json'):
+                  continue
+              doc = json.load(open(f))
+              errs = [e.message for e in vv.iter_errors(doc)]
+              if doc.get('species_id') not in vlisted:
+                  errs.append('species_id missing from videos/index.json')
+              for m in errs:
+                  bad += 1
+                  print(f"{f}: {m}")
           sys.exit(1 if bad else 0)
           PY
       - uses: actions/configure-pages@v5

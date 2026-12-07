@@ -14,8 +14,10 @@ made for ReefBase.
 | `site/` | The static website (GitHub Pages), no build step |
 | `site/data/<category>.json` | **Temporary** test data store used by the site while the curated catalog is written |
 | `scripts/build_temp_data.py` | Regenerates the temporary data store from a merged baseline file |
-| `site/data/web-photos/<id>.json` | Curated web photos for a species' Colour variants carousel (links only) |
+| `site/data/web-photos/<id>.json` | Curated web photos for a species' Variants carousel (links only) |
 | `tools/web_photos/` | Collects and builds those web-photo files from Google Images |
+| `site/data/videos/<id>.json` | Hand-picked YouTube videos for a species' Videos panel (ids and attribution only) |
+| `schema/videos.schema.json` | JSON Schema for those video files |
 
 ## Run the site locally
 

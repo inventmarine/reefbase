@@ -152,10 +152,10 @@ Every text block records which model wrote it and its review status.
 Prompts are versioned templates (`prompt_id`) kept in `prompts/`, so a style
 change can be re-run over the whole catalog.
 
-## Web photos (Colour variants)
+## Web photos (Variants)
 
 Some species vary so much in colour that one hero photo cannot show them. Their pages get a
-**Colour variants** carousel of real photos found through Google Images. These photos are not
+**Variants** carousel of real photos found through Google Images. These photos are not
 ReefBase content: the site stores only links, shows the search engine's thumbnail, hotlinks the
 original in the enlarged view and always links to the page the photo appears on.
 
@@ -178,9 +178,35 @@ listed in `site/data/web-photos/index.json`. Species without a file show no caro
 `filters` are the colour chips, in display order; every photo's `morph` is one of them. Filters are
 free per species and do not have to match `variants`. Curate with `tools/web_photos/` (see its README).
 
-These files are the one place where store and site names are allowed in the repository, as
-attribution for photos shown on the site. Sources on the private reference list are still excluded
-(`build.py --exclude-names`).
+These files, and the video files below, are the one place where store and site names are allowed in the
+repository: they are the attribution shown with each photo, and every photo keeps it.
+
+## Videos
+
+A species page can show a short **Videos** panel: four to eight YouTube videos specifically about
+that animal (care, feeding, behaviour, disease, breeding, a good species spotlight) from established
+reef channels, public aquariums or researchers. The list is curated by hand; precision matters more
+than recall, so shorts, tank tours, compilations, re-uploads and sales listings are left out.
+
+One file per species, `site/data/videos/<id>.json` (schema `schema/videos.schema.json`), listed in
+`site/data/videos/index.json`. Species without a file show no panel.
+
+```json
+{
+  "species_id": "zebrasoma-flavescens",
+  "retrieved": "2026-12-07",
+  "videos": [{"id": "RP44G2mWu8o", "title": "Keeping a Yellow Tang", "channel": "MileHighReefers",
+              "channel_url": "https://www.youtube.com/@MileHighReefers", "lang": "en",
+              "duration": "9:18", "published": "2017-07-10",
+              "why": "A practical care guide: tank, diet and temperament."}]
+}
+```
+
+`id` is the YouTube video id, `lang` the spoken language (BCP 47: `en`, `pt-BR`, ...), `duration`
+`m:ss` or `h:mm:ss`, `published` a date or a year, and `why` one short line on why it is worth
+watching. `retrieved` is when the list was last checked. ReefBase stores only ids and attribution:
+cards show YouTube's still thumbnail, and the player (`youtube-nocookie.com`) loads only when the
+visitor presses play.
 
 ## Group defaults
 
