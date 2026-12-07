@@ -259,7 +259,7 @@ def main():
         items = data[c]
         subs = collections.Counter(i.get('subgroup') or 'other' for i in items)
         manifest['categories'].append({
-            'id': c, 'label': CATEGORIES[c], 'path': f'data/{c}.json', 'count': len(items),
+            'id': c, 'label': CATEGORIES[c], 'path': f'data/{c}.json', 'file': f'{c}.json', 'count': len(items),
             'variants': sum(len(i.get('variants', [])) for i in items),
             'profiles': dict(sorted(collections.Counter(i.get('profile') for i in items).items())),
             'subgroups': dict(sorted(subs.items(), key=lambda kv: (-kv[1], kv[0]))),
@@ -316,6 +316,8 @@ def main():
     outputs = {os.path.join(DATA, f'{c}.json'): dump_category(data[c]) for c in cats}
     outputs[changes_path] = dump_changes(changes)
     outputs[os.path.join(DATA, 'index.json')] = dump_pretty(manifest)
+    html_path = os.path.join(SITE, 'index.html')
+    outputs[html_path] = stamp_assets(open(html_path, encoding='utf-8').read())
     for sid, (f, cr) in curated.items():
         site_rec = next(r for r in data[cr['group']] if r['id'] == sid) if cr.get('group') in data and sid in species_ids else None
         if site_rec and {k: v for k, v in cr.items() if k != 'updated_at'} == {k: v for k, v in site_rec.items() if k != 'updated_at'}:
@@ -346,6 +348,18 @@ def main():
             print(f'wrote {rel(p)}')
         print(f'{len(species_ids)} species, {len(variant_ids)} variants, {len(aliases)} aliases; '
               f'{len([s for s in stale if s.startswith(tuple(cats))])} updated_at changed.')
+
+
+def stamp_assets(html):
+    """Give every local script, stylesheet and icon in index.html a ?v=<content hash> query, so a browser that
+    cached an older copy (GitHub Pages allows 10 minutes) always loads the code that matches the current data."""
+    def repl(m):
+        path = os.path.join(SITE, m.group(2))
+        if not os.path.exists(path):
+            return m.group(0)
+        h = hashlib.sha256(open(path, 'rb').read()).hexdigest()[:8]
+        return f'{m.group(1)}{m.group(2)}?v={h}"'
+    return re.sub(r'((?:src|href)=")(assets/[\w./-]+\.(?:js|css|svg))(?:\?v=[\w]+)?"', repl, html)
 
 
 if __name__ == '__main__':

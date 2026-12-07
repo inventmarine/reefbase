@@ -36,6 +36,7 @@
       "id": "fish",
       "label": "Fish",
       "path": "data/fish.json",
+      "file": "fish.json",
       "count": 870,
       "variants": 33,
       "profiles": {
@@ -77,6 +78,7 @@
       "id": "coral",
       "label": "Corals",
       "path": "data/coral.json",
+      "file": "coral.json",
       "count": 144,
       "variants": 7,
       "profiles": {
@@ -98,6 +100,7 @@
       "id": "invertebrate",
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
+      "file": "invertebrate.json",
       "count": 200,
       "variants": 4,
       "profiles": {
@@ -123,6 +126,7 @@
       "id": "anemone",
       "label": "Anemones",
       "path": "data/anemone.json",
+      "file": "anemone.json",
       "count": 13,
       "variants": 4,
       "profiles": {
@@ -138,6 +142,7 @@
       "id": "macroalgae",
       "label": "Macroalgae",
       "path": "data/macroalgae.json",
+      "file": "macroalgae.json",
       "count": 1,
       "variants": 0,
       "profiles": {
