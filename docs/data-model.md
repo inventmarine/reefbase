@@ -152,6 +152,24 @@ Every text block records which model wrote it and its review status.
 Prompts are versioned templates (`prompt_id`) kept in `prompts/`, so a style
 change can be re-run over the whole catalog.
 
+A real photo contributed by a reef keeper has `credit` instead of `generation`:
+
+```json
+{
+  "id": "amphiprion-ocellaris-gallery-02",
+  "role": "gallery",
+  "file": "media/amphiprion-ocellaris/gallery-02-<hash8>.webp",
+  "alt": {"en": "...", "pt-BR": "..."},
+  "license": "CC-BY-4.0",
+  "credit": {"name": "Jane Reefer", "url": "https://example.org", "contributed_at": "2026-12-08"}
+}
+```
+
+The site captions it "Photo by Jane Reefer (CC BY 4.0)". The photographer keeps the copyright and
+licenses the photo under CC BY 4.0. Only the credit name and optional link are stored: never an
+email address or other contact data, because git history is permanent. Location and camera
+metadata (EXIF) are removed before the file is committed.
+
 ## Web photos (Colour variants)
 
 Some species vary so much in colour that one hero photo cannot show them. Their pages get a
