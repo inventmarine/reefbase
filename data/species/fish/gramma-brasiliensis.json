@@ -1,0 +1,116 @@
+{
+  "id": "gramma-brasiliensis",
+  "profile": "curated",
+  "scientific_name": "Gramma brasiliensis",
+  "authority": "Sazima, Gasparini & Moura, 1998",
+  "rank": "species",
+  "family": "Grammatidae",
+  "other_names": [
+    {
+      "name": "Brazilian Basslet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gramma brasileiro",
+      "lang": "pt",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gramma"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Brazilian Gramma"
+      ],
+      "summary": "Small cave-dwelling basslet found only in Brazil. Hardy and peaceful with other species, but rarely sold because wild capture is banned.",
+      "description": "A fish that hid in plain sight. Divers along the Brazilian coast knew it well, yet it was not named as a species of its own until 1998; before that, these fish were simply counted as royal grammas. It is found only in Brazil, on reefs and rocky bottoms of the mainland coast and on coastal and oceanic islands, mostly between 3 and 22 metres deep. Like its relatives it lives in small caves and under ledges, alone or in groups of up to four, and often swims upside down with its belly toward the rock above. It picks plankton from the water in front of its shelter and now and then cleans parasites off larger fish such as chromis and grunts. For reef keepers it offers everything that made the genus popular: it stays small, ignores corals and invertebrates, and is tough once settled. The catch is supply. Brazil has banned the capture of wild fish of this species for the aquarium trade, so legal specimens are scarce. It is most often confused with the royal gramma, Gramma loreto.",
+      "care": "A hardy fish for a reef or fish-only tank of 110 litres or more, with rockwork that has caves and overhangs. Only wild-caught fish have reached the trade, and since Brazil banned their capture for aquariums, check where a fish comes from before buying. Keep one per tank unless you have a known pair or a large tank with many separate caves; two males fight. The most common losses are jumping in the first days and stress from being moved, so cover the tank and give a new fish a quiet start with plenty of cover. Add it before very territorial fish such as dottybacks.",
+      "feeding": "A carnivore that feeds on plankton drifting past its cave. Offer thawed frozen mysis, brine shrimp or a mixed meaty food once or twice a day, along with small pellets or marine flake, which settled fish usually accept. It seldom leaves its shelter to chase food, so let food drift near the entrance and keep fast eaters from taking it all. It may eat very small shrimp.",
+      "behaviour": "Peaceful toward most other fish, but it guards its cave and the area in front of it with gaping and short charges. It is aggressive toward its own kind and other basslets, and slightly more territorial than the royal gramma. It spends much of its time upside down or sideways under overhangs. In the wild it sometimes acts as a cleaner for larger fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Gramma brasileiro"
+      ],
+      "summary": "Pequeno basslet de toca, encontrado só no Brasil. Resistente e pacífico com outras espécies, mas raro no comércio porque a captura é proibida.",
+      "description": "Um peixe que passou despercebido diante de todos. Mergulhadores conheciam bem esse peixe na costa brasileira, mas ele só foi descrito como espécie própria em 1998; antes disso, era tratado como royal gramma. Ocorre apenas no Brasil, em recifes e costões rochosos do litoral e de ilhas costeiras e oceânicas, principalmente entre 3 e 22 metros de profundidade. Como os parentes, vive em pequenas tocas e sob lajes, sozinho ou em grupos de até quatro, e muitas vezes nada de cabeça para baixo, com a barriga voltada para a rocha acima. Captura plâncton na água diante do abrigo e, de vez em quando, limpa parasitas de peixes maiores, como castanhetas e corcorocas. Para o aquarista marinho, reúne o que tornou o gênero popular: continua pequeno, não mexe com corais nem invertebrados e é resistente depois de adaptado. O problema é a oferta. O Brasil proibiu a captura de exemplares selvagens da espécie para a aquariofilia, então exemplares legais são raros. É mais confundido com o royal gramma, Gramma loreto.",
+      "care": "Peixe resistente para aquário marinho, reef ou só de peixes, a partir de 110 litros, com rochas que formem tocas e saliências. Só exemplares selvagens chegaram ao comércio e, como a captura para aquários é proibida no Brasil, confirme a origem antes de comprar. Mantenha um por aquário, a não ser que seja um casal formado ou um aquário grande com várias tocas separadas; dois machos brigam. As perdas mais comuns são saltos nos primeiros dias e o estresse do transporte, então tampe o aquário e dê ao peixe novo um começo tranquilo, com bastante abrigo. Coloque-o antes de peixes muito territoriais, como os dottybacks.",
+      "feeding": "Carnívoro que se alimenta do plâncton que passa diante da toca. Ofereça mysis, artêmia ou mix carnívoro congelados e descongelados uma ou duas vezes ao dia, além de ração em grânulos pequenos ou flocos, que os peixes já adaptados costumam aceitar. Raramente sai do abrigo para buscar comida, então deixe o alimento passar perto da entrada e não deixe os peixes mais rápidos comerem tudo. Pode comer camarões muito pequenos.",
+      "behaviour": "Pacífico com a maioria dos peixes, mas defende a toca e a área à frente dela abrindo a boca e dando investidas curtas. É agressivo com outros da mesma espécie e com outros basslets, e um pouco mais territorial que o royal gramma. Passa boa parte do tempo de cabeça para baixo ou de lado sob as saliências. Na natureza, às vezes limpa peixes maiores."
+    }
+  },
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "gramma-brasiliensis-hero-01",
+      "role": "hero",
+      "file": "media/gramma-brasiliensis/hero-01-fc907d58.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Brazilian gramma hovering in front of rockwork above pale sand in a reef aquarium.",
+        "pt-BR": "Gramma brasileiro pairando diante das rochas, acima da areia clara, em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "id": "duncanopsammia-axifuga",
+  "profile": "curated",
   "scientific_name": "Duncanopsammia axifuga",
   "authority": "(Milne Edwards & Haime, 1848)",
   "rank": "species",
@@ -127,22 +128,21 @@
       "colour": "Hastes verde-limão sob pólipos fofos com tentáculos do verde-acinzentado ao azul-violeta intenso, em torno de um centro claro."
     }
   },
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "media": [
     {
       "id": "duncanopsammia-axifuga-hero-01",
       "role": "hero",
-      "file": "media/duncanopsammia-axifuga/hero-01-41276994.webp",
-      "width": 1200,
-      "height": 1200,
+      "file": "media/duncanopsammia-axifuga/hero-01-aa7b3911.webp",
+      "width": 1264,
+      "height": 848,
       "alt": {
-        "en": "Dense Duncan coral colony with fluffy blue-violet polyps on lime-green stalks, on live rock in a reef aquarium.",
-        "pt-BR": "Colônia densa de coral duncan com pólipos azul-violeta sobre hastes verde-limão, em rocha viva num aquário marinho."
+        "en": "Branching Duncan coral colony with lime-green stalks and lavender-tipped polyps with green centres, under reef lighting.",
+        "pt-BR": "Colônia ramificada de coral duncan com hastes verde-limão e pólipos de pontas lavanda e centro verde, sob iluminação de aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
-        "model": "gemini-3-pro-image-preview",
-        "prompt_id": "catalog-hero-v2",
+        "model": "user-supplied",
         "generated_at": "2026-12-07",
         "status": "approved"
       }

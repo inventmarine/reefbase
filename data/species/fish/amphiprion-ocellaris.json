@@ -1,5 +1,6 @@
 {
   "id": "amphiprion-ocellaris",
+  "profile": "curated",
   "scientific_name": "Amphiprion ocellaris",
   "authority": "Cuvier, 1830",
   "rank": "species",
@@ -131,25 +132,205 @@
     {
       "id": "amphiprion-ocellaris--black",
       "kind": "morph",
-      "origin_type": "captive_bred",
       "colors": [
         "black",
-        "white"
+        "white",
+        "orange"
       ],
       "content": {
         "en": {
           "common_names": [
-            "Black Ocellaris Clownfish"
+            "Black Ocellaris Clownfish",
+            "Darwin Black Ocellaris",
+            "Black and White Ocellaris",
+            "Black Wide-Bar Ocellaris",
+            "Black Roundtail Longfin Ocellaris"
           ],
-          "summary": "Black body with the usual three white bands, sometimes with an orange face. A naturally dark population lives off northern Australia."
+          "summary": "Black body with the usual three white bands, sometimes with an orange face. A naturally dark population lives off northern Australia.",
+          "description": "The black and white ocellaris is the one designer colour that also occurs in the wild, in a population off Darwin in northern Australia, and captive lines descend from it. Young fish start orange and darken over several months, and many adults keep an orange or brown face. Wide-bar fish have broader white bars. Black is also the base colour of several other morphs, such as Black Ice, Midnight, Lightning and Domino, which are listed under their own names."
         },
         "pt-BR": {
           "common_names": [
-            "Ocellaris preto"
+            "Ocellaris preto",
+            "Ocellaris black",
+            "Ocellaris Darwin",
+            "Ocellaris preto wide-bar"
           ],
-          "summary": "Corpo preto com as três faixas brancas, às vezes com o rosto laranja. Há uma população naturalmente escura no norte da Austrália."
+          "summary": "Corpo preto com as três faixas brancas, às vezes com o rosto laranja. Há uma população naturalmente escura no norte da Austrália.",
+          "description": "O ocellaris preto e branco é a única cor de criação que também existe na natureza, numa população perto de Darwin, no norte da Austrália, e as linhagens de cativeiro vêm dela. Os filhotes nascem laranja e escurecem ao longo de alguns meses, e muitos adultos mantêm o rosto laranja ou marrom. Os peixes wide-bar têm faixas brancas mais largas. O preto também é a base de outras formas, como black ice, midnight, lightning e domino, que aparecem com nome próprio."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--black-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-black-caef0164.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Black Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris preto diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--midnight",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "black",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Midnight Ocellaris Clownfish",
+            "Black Midnight Ocellaris",
+            "Chocolate Midnight Ocellaris"
+          ],
+          "summary": "All-black ocellaris with no white bars, often with a dark orange or brown face. The darkest of the black forms.",
+          "description": "Midnight fish are black ocellaris bred until the white bars disappeared completely. Juveniles are brownish orange and darken as they grow, so the final colour shows only in older fish. Chocolate midnights keep a warmer brown tone. A midnight with a few white spots is sold as a Domino, and one with thin white streaks as a Lightning; both are listed separately."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris midnight",
+            "Ocellaris midnight chocolate"
+          ],
+          "summary": "Ocellaris todo preto, sem faixas brancas, muitas vezes com o rosto laranja-escuro ou marrom. A mais escura das formas pretas.",
+          "description": "O midnight é um ocellaris preto selecionado até as faixas brancas sumirem por completo. Os jovens são laranja-amarronzados e escurecem com o crescimento, então a cor final só aparece em peixes mais velhos. O midnight chocolate mantém um tom marrom mais quente. Um midnight com algumas pintas brancas é vendido como domino, e um com riscos brancos finos como lightning; os dois aparecem separados."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--midnight-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-midnight-f11ea57d.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Midnight Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris midnight diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--chocolate",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "brown",
+        "white",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Chocolate Ocellaris Clownfish",
+            "Wide-Bar Chocolate Ocellaris",
+            "Chocolate Roundtail Longfin Ocellaris"
+          ],
+          "summary": "Dark chocolate-brown body with three white bars and an orange-brown face. A warmer, browner version of the black ocellaris.",
+          "description": "Chocolate ocellaris are bred from black lines but never turn fully black: the body stays a deep brown, with orange showing on the face, the fins and the belly. The bars are normal, or broader in wide-bar fish. Chocolate is also a base colour for other morphs, such as Chocolate Mocha, Chocolate Domino and Chocolate Midnight, which are listed under those patterns."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris chocolate",
+            "Ocellaris chocolate wide-bar"
+          ],
+          "summary": "Corpo marrom-chocolate escuro com três faixas brancas e rosto laranja-amarronzado. Uma versão mais quente e marrom do ocellaris preto.",
+          "description": "O ocellaris chocolate vem de linhagens pretas, mas nunca fica totalmente preto: o corpo continua marrom-escuro, com laranja no rosto, nas nadadeiras e na barriga. As faixas são normais, ou mais largas nos peixes wide-bar. O chocolate também é base para outras formas, como chocolate mocha, chocolate domino e chocolate midnight, que aparecem junto desses padrões."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--chocolate-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-chocolate-2e427998.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Chocolate Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris chocolate diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--mocha",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "brown",
+        "white",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Mocha Ocellaris Clownfish",
+            "Caramel Mocha Ocellaris",
+            "Chocolate Mocha Ocellaris",
+            "Sunset Mocha Ocellaris",
+            "Mocha Wide-Bar Ocellaris",
+            "Mocha Roundtail Longfin Ocellaris"
+          ],
+          "summary": "Caramel to coffee-brown body with three white bars, between the orange and the black ocellaris in colour.",
+          "description": "Mocha comes from crossing orange and black ocellaris, and its colour sits between the two: a warm caramel or coffee-brown body with the normal three white bars and dark fin edges. Chocolate mochas are darker, sunset mochas show more orange on the face and fins. Mocha is also the base colour for other patterns, such as Mocha Storm, MochaVinci and Ice Mocha, which are listed under those patterns."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris mocha",
+            "Ocellaris mocha caramel",
+            "Ocellaris chocolate mocha",
+            "Ocellaris sunset mocha"
+          ],
+          "summary": "Corpo caramelo a marrom-café com três faixas brancas, com cor entre o ocellaris laranja e o preto.",
+          "description": "O mocha vem do cruzamento entre ocellaris laranja e preto, e a cor fica entre os dois: corpo caramelo ou marrom-café, com as três faixas brancas normais e bordas escuras nas nadadeiras. O chocolate mocha é mais escuro, e o sunset mocha mostra mais laranja no rosto e nas nadadeiras. O mocha também é base para outros padrões, como mocha storm, mochavinci e ice mocha, listados junto desses padrões."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--mocha-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-mocha-dc77555f.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Mocha Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris mocha diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
       "id": "amphiprion-ocellaris--snowflake",
@@ -163,20 +344,153 @@
       "content": {
         "en": {
           "common_names": [
-            "Snowflake Ocellaris Clownfish"
+            "Snowflake Ocellaris Clownfish",
+            "Black Snowflake Ocellaris",
+            "Fancy Snowflake Ocellaris",
+            "Snowflake Extreme Ocellaris",
+            "Snowflake Special Ocellaris",
+            "Snowflake with Bullet Holes",
+            "Snowflake Roundtail Longfin Ocellaris"
           ],
-          "summary": "Bred form whose white bands spread and merge into irregular blotches, so no two fish look alike."
+          "summary": "Bred form whose white bands spread and merge into irregular blotches with jagged edges, so no two fish look alike.",
+          "description": "Snowflakes have white bars that spread into irregular shapes with jagged edges and small white islands. Breeders grade them by how far the white spreads: in an extreme fish all three bars meet on both sides, while special or premium fish have the first two bars joined. Bullet holes are small black dots inside the white. Black snowflakes show the same pattern on a black body. The pattern settles only when the fish is a few months old."
         },
         "pt-BR": {
           "common_names": [
-            "Ocellaris snowflake"
+            "Ocellaris snowflake",
+            "Ocellaris snowflake preto",
+            "Ocellaris snowflake extreme"
           ],
-          "summary": "Forma de criação em que as faixas brancas se alargam e se fundem em manchas irregulares, de modo que nenhum peixe é igual ao outro."
+          "summary": "Forma de criação em que as faixas brancas se alargam e se fundem em manchas irregulares de borda recortada, de modo que nenhum peixe é igual ao outro.",
+          "description": "No snowflake, as faixas brancas se espalham em formas irregulares, com bordas recortadas e pequenas ilhas brancas. Os criadores classificam os peixes pelo quanto o branco se espalha: no extreme as três faixas se encontram dos dois lados, e no special ou premium as duas primeiras faixas se unem. Bullet holes são pontinhos pretos dentro do branco. O snowflake preto tem o mesmo desenho sobre o corpo preto. O padrão só se firma quando o peixe tem alguns meses."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--snowflake-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-snowflake-e4da1d0e.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Snowflake Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris snowflake diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
-      "id": "amphiprion-ocellaris--platinum",
+      "id": "amphiprion-ocellaris--black-ice",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "white",
+        "orange",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Black Ice Ocellaris Clownfish",
+            "Blacker Ice Ocellaris",
+            "Extreme Black Ice Ocellaris",
+            "Ice Mocha Ocellaris",
+            "Black Ice with Bullet Holes",
+            "Black Ice Roundtail Longfin Ocellaris"
+          ],
+          "summary": "Large white patches with thick black outlines on a deep orange body. A cross of the black ocellaris and the snowflake.",
+          "description": "Black Ice comes from crossing a black ocellaris with a snowflake. The white areas are large and fairly smooth-edged, and the black edging inherited from the black parent outlines every patch. Blacker ice fish, crossed back to black, have a black body between the white areas; extreme fish have the bars merged on both sides. Ice Mocha is the same pattern on a mocha body."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris black ice",
+            "Ocellaris blacker ice",
+            "Ocellaris ice mocha"
+          ],
+          "summary": "Grandes manchas brancas contornadas de preto grosso sobre o corpo laranja-escuro. Cruzamento do ocellaris preto com o snowflake.",
+          "description": "O black ice vem do cruzamento de um ocellaris preto com um snowflake. As áreas brancas são grandes e de borda mais lisa, e o contorno preto herdado do pai preto envolve cada mancha. O blacker ice, cruzado de volta com o preto, tem o corpo preto entre as áreas brancas; no extreme as faixas se unem dos dois lados. O ice mocha é o mesmo padrão sobre o corpo mocha."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--black-ice-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-black-ice-a8b1ba79.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Black Ice Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris black ice diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--frostbite",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "white",
+        "orange",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Frostbite Ocellaris Clownfish",
+            "Black Frostbite Ocellaris",
+            "Mocha Frostbite Ocellaris",
+            "Frostbite Roundtail Longfin Ocellaris"
+          ],
+          "summary": "Mostly white body with an orange face, dark-edged fins and black spots or smudges scattered over the white.",
+          "description": "Frostbite comes from crossing a nearly all-white line with snowflake-type fish. The orange shrinks to the face and fins, the body turns mostly white, and black spots or smudges appear on the white, often more of them as the fish ages. Breeders sell several grades by the amount of white and black. Black and mocha frostbites have darker fins and face from their black or mocha parent."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris frostbite",
+            "Ocellaris frostbite preto"
+          ],
+          "summary": "Corpo quase todo branco, rosto laranja, nadadeiras com borda escura e pintas ou manchas pretas espalhadas pelo branco.",
+          "description": "O frostbite vem do cruzamento de uma linhagem quase toda branca com peixes do tipo snowflake. O laranja fica restrito ao rosto e às nadadeiras, o corpo fica quase todo branco e surgem pintas ou manchas pretas sobre o branco, muitas vezes em maior número com a idade. Os criadores vendem várias classes conforme a quantidade de branco e preto. O frostbite preto e o mocha têm nadadeiras e rosto mais escuros, herdados do pai preto ou mocha."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--frostbite-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-frostbite-0bd7dfff.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Frostbite Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris frostbite diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--wyoming-white",
       "kind": "morph",
       "origin_type": "captive_bred",
       "colors": [
@@ -186,17 +500,302 @@
       "content": {
         "en": {
           "common_names": [
-            "Platinum Ocellaris Clownfish"
+            "Wyoming White Ocellaris Clownfish",
+            "Platinum Ocellaris Clownfish",
+            "Black Wyoming White Ocellaris",
+            "Wyoming White Black-Eared Ocellaris",
+            "White Roundtail Longfin Ocellaris"
           ],
-          "summary": "Bred form that is almost entirely white, with orange limited to the face and fins."
+          "summary": "Almost entirely white body, with orange left only on the face, the tail and the fin tips. The near-white ocellaris.",
+          "description": "Wyoming White is the near-all-white form of the ocellaris: the three bars have spread until they cover the body. Most fish keep an orange face and orange on the tail and fins, and the white can look slightly milky. Black Wyoming Whites carry dark fin edges from a black parent, and black-eared fish have a black patch on the gill cover. Platinum is another name for the same look. Unlike the Frostbite, it has few or no black spots on the white."
         },
         "pt-BR": {
           "common_names": [
-            "Ocellaris platinum"
+            "Ocellaris wyoming white",
+            "Ocellaris platinum",
+            "Ocellaris branco"
           ],
-          "summary": "Forma de criação quase toda branca, com o laranja restrito ao rosto e às nadadeiras."
+          "summary": "Corpo quase todo branco, com laranja apenas no rosto, na cauda e nas pontas das nadadeiras. O ocellaris quase branco.",
+          "description": "O wyoming white é a forma quase toda branca do ocellaris: as três faixas se espalharam até cobrir o corpo. A maioria mantém o rosto laranja e laranja na cauda e nas nadadeiras, e o branco pode parecer leitoso. O wyoming white preto tem bordas escuras nas nadadeiras, herdadas de um pai preto, e o black-eared tem uma mancha preta no opérculo. Platinum é outro nome para o mesmo visual. Ao contrário do frostbite, tem poucas ou nenhuma pinta preta no branco."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--wyoming-white-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-wyoming-white-3558ecd2.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Wyoming White Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris wyoming white diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--davinci",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "orange",
+        "white",
+        "black"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "DaVinci Ocellaris Clownfish",
+            "Gladiator Ocellaris Clownfish",
+            "Fancy White Ocellaris",
+            "MochaVinci Ocellaris",
+            "Black DaVinci Ocellaris",
+            "DaVinci Semi Ocellaris"
+          ],
+          "summary": "Very wide white bars with smooth edges that may join, on an orange body with black fin edges. The smooth-edged cousin of the snowflake.",
+          "description": "DaVinci, Gladiator and Fancy White are names for one smooth-edged type: the white bars are much wider than normal and can join, but their edges stay smooth and rounded instead of jagged like a snowflake. Semi fish show the pattern only partly or on one side, and smudgy fish have grey smudges in the white. MochaVinci is the pattern on a mocha body, Black DaVinci on a black body."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris davinci",
+            "Ocellaris gladiator",
+            "Ocellaris mochavinci"
+          ],
+          "summary": "Faixas brancas muito largas e de borda lisa, que podem se unir, sobre o corpo laranja com bordas pretas. O primo de borda lisa do snowflake.",
+          "description": "Davinci, gladiator e fancy white são nomes do mesmo tipo de borda lisa: as faixas brancas são bem mais largas que o normal e podem se unir, mas as bordas continuam lisas e arredondadas, em vez de recortadas como no snowflake. Os peixes semi mostram o padrão só em parte ou de um lado, e os smudgy têm manchas acinzentadas no branco. O mochavinci é o padrão sobre o corpo mocha, e o davinci preto sobre o corpo preto."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--davinci-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-davinci-9f983b76.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "DaVinci Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris davinci diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--storm",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "white",
+        "black",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Storm Ocellaris Clownfish",
+            "Black Storm Ocellaris",
+            "Orange Storm Ocellaris",
+            "Mocha Storm Ocellaris",
+            "Super Storm Ocellaris",
+            "Snow Storm Ocellaris",
+            "Storm Semi Ocellaris",
+            "Storm Roundtail Longfin Ocellaris"
+          ],
+          "summary": "White-dominated body broken by bold black, orange or caramel patches and dots. Each fish has its own pattern.",
+          "description": "Storm fish carry dark spots, dots and patches scattered through large white areas. Black Storms have black patches, Orange and Mocha Storms orange or caramel ones, all usually rimmed in black. Super Storms show even more white, and the Snow Storm, a cross with snowflake lines, is almost white with dark fins and a touch of colour on the face. Semi fish have a weaker pattern or show it on one side only."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris storm",
+            "Ocellaris black storm",
+            "Ocellaris mocha storm",
+            "Ocellaris snow storm"
+          ],
+          "summary": "Corpo dominado pelo branco, interrompido por manchas e pintas pretas, laranja ou caramelo marcantes. Cada peixe tem um desenho próprio.",
+          "description": "Os peixes storm têm pintas, pontos e manchas escuras espalhados por grandes áreas brancas. O black storm tem manchas pretas, e o orange e o mocha storm manchas laranja ou caramelo, quase sempre contornadas de preto. O super storm mostra ainda mais branco, e o snow storm, cruzado com linhagens snowflake, é quase todo branco, com nadadeiras escuras e um toque de cor no rosto. Os semi têm o padrão mais fraco ou só de um lado."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--storm-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-storm-48e0f06b.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Storm Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris storm diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--lightning",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "black",
+        "white",
+        "brown"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Lightning Ocellaris Clownfish",
+            "Midnight Lightning Ocellaris",
+            "Black Lightning Ocellaris",
+            "Chocolate Midnight Lightning Ocellaris",
+            "Lightning Roundtail Longfin Ocellaris"
+          ],
+          "summary": "Black or chocolate body whose white bars are reduced to thin, forked streaks and specks.",
+          "description": "Lightning ocellaris are dark fish, usually from midnight lines, in which the white shows only as narrow, branching streaks instead of solid bars. The amount and shape of the white vary a lot from fish to fish. The name is shared with the Lightning maroon clownfish, an unrelated mutation in another species."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris lightning",
+            "Ocellaris midnight lightning"
+          ],
+          "summary": "Corpo preto ou chocolate em que as faixas brancas se reduzem a riscos finos e ramificados e pequenos pontos.",
+          "description": "O ocellaris lightning é um peixe escuro, geralmente de linhagens midnight, em que o branco aparece só como riscos estreitos e ramificados, em vez de faixas cheias. A quantidade e o formato do branco variam muito de um peixe para outro. O nome é o mesmo do palhaço maroon lightning, uma mutação sem relação, de outra espécie."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--lightning-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-lightning-6b8e65ac.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Lightning Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris lightning diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--domino",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "black",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Domino Ocellaris Clownfish",
+            "Chocolate Domino Ocellaris",
+            "Domino Roundtail Longfin Ocellaris"
+          ],
+          "summary": "All-black body with one or a few round white spots on the head, the only remains of the bars.",
+          "description": "A Domino is a black or chocolate ocellaris bred for almost no barring: all that is left is one or a few round white spots, usually on the cheek where the head bar would be. The number and position of the dots differ on each side and on each fish. Fish without any white are Midnights."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris domino",
+            "Ocellaris chocolate domino"
+          ],
+          "summary": "Corpo todo preto com uma ou poucas pintas brancas redondas na cabeça, o que sobrou das faixas.",
+          "description": "O domino é um ocellaris preto ou chocolate selecionado para quase não ter faixas: sobra apenas uma ou poucas pintas brancas redondas, em geral na bochecha, onde ficaria a faixa da cabeça. O número e a posição das pintas mudam de um lado para o outro e de peixe para peixe. Peixes sem nenhum branco são midnight."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--domino-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-domino-d704a2b0.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Domino Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris domino diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amphiprion-ocellaris--naked",
+      "kind": "morph",
+      "origin_type": "captive_bred",
+      "colors": [
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Naked Ocellaris Clownfish",
+            "Nearly Naked Ocellaris",
+            "Chocolate Nearly Naked Ocellaris",
+            "Tiger Ocellaris"
+          ],
+          "summary": "Orange ocellaris with no white bars (naked), or only small white traces of them (nearly naked).",
+          "description": "Naked ocellaris lack the white bars entirely and are plain orange with dark fin edges. Nearly naked fish keep small traces, such as a short streak behind the eye or a dot at the top of a bar. Chocolate nearly naked fish show the same reduction on a brown body."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ocellaris naked",
+            "Ocellaris nearly naked",
+            "Ocellaris sem faixas"
+          ],
+          "summary": "Ocellaris laranja sem faixas brancas (naked) ou só com pequenos restos delas (nearly naked).",
+          "description": "O ocellaris naked não tem faixas brancas e é todo laranja, com bordas escuras nas nadadeiras. O nearly naked conserva pequenos restos, como um risco atrás do olho ou um ponto no alto de uma faixa. O chocolate nearly naked mostra a mesma redução sobre o corpo marrom."
+        }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--naked-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-naked-e83b7bd6.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Naked Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris naked diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
       "id": "amphiprion-ocellaris--misbar",
@@ -210,39 +809,77 @@
       "content": {
         "en": {
           "common_names": [
-            "Misbar Ocellaris Clownfish"
+            "Misbar Ocellaris Clownfish",
+            "Orange Misbar Ocellaris",
+            "Black Misbar Ocellaris",
+            "Chocolate Misbar Ocellaris",
+            "Mocha Misbar Ocellaris"
           ],
-          "summary": "Fish whose white bands are broken or stop short of the belly, sometimes differently on each side."
+          "summary": "Fish whose white bands are broken or stop short of the belly, sometimes differently on each side.",
+          "description": "Misbar is a trait rather than a line: one or more bars are broken, shortened or missing, often differently on the two sides. It occurs in every colour form, so the name is combined with the base colour, as in orange, black, chocolate or mocha misbar. Extreme misbars keep very little white. Misbars appear in many batches of normal fish too."
         },
         "pt-BR": {
           "common_names": [
-            "Ocellaris misbar"
+            "Ocellaris misbar",
+            "Ocellaris misbar preto",
+            "Ocellaris mocha misbar"
           ],
-          "summary": "Peixes com faixas brancas interrompidas ou que não chegam à barriga, às vezes de forma diferente em cada lado."
+          "summary": "Peixes com faixas brancas interrompidas ou que não chegam à barriga, às vezes de forma diferente em cada lado.",
+          "description": "Misbar é uma característica, não uma linhagem: uma ou mais faixas são interrompidas, encurtadas ou ausentes, muitas vezes de forma diferente em cada lado. Aparece em todas as cores, por isso o nome vem junto com a cor de base, como misbar laranja, preto, chocolate ou mocha. Os misbar extreme ficam com muito pouco branco. Misbars também surgem em muitas ninhadas de peixes normais."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-ocellaris--misbar-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-ocellaris/variant-misbar-7d7a6813.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Misbar Ocellaris Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Ocellaris misbar diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
       "id": "amphiprion-ocellaris--longfin",
       "kind": "morph",
       "origin_type": "captive_bred",
+      "colors": [
+        "orange",
+        "white",
+        "black"
+      ],
       "content": {
         "en": {
           "common_names": [
-            "Longfin Ocellaris Clownfish"
+            "Roundtail Longfin Ocellaris Clownfish",
+            "Longfin Ocellaris Clownfish",
+            "Orange Roundtail Longfin Ocellaris"
           ],
-          "summary": "Bred form with greatly extended, flowing fins. It swims more slowly and needs calm tankmates and moderate flow."
+          "summary": "Bred form with greatly extended, flowing fins. It swims more slowly and needs calm tankmates and moderate flow.",
+          "description": "Longfins have greatly lengthened dorsal, anal, pelvic and tail fins; roundtail means the tail stays rounded instead of forking. The trait combines with any colour, so there are Snowflake, Black Ice, Frostbite and Wyoming White longfins. The long fins slow the fish down and tempt nippy tankmates, so keep them with peaceful fish and moderate flow."
         },
         "pt-BR": {
           "common_names": [
-            "Ocellaris longfin"
+            "Ocellaris longfin",
+            "Ocellaris roundtail longfin"
           ],
-          "summary": "Forma de criação com nadadeiras muito longas e esvoaçantes. Nada mais devagar e precisa de companheiros calmos e fluxo moderado."
+          "summary": "Forma de criação com nadadeiras muito longas e esvoaçantes. Nada mais devagar e precisa de companheiros calmos e fluxo moderado.",
+          "description": "O longfin tem as nadadeiras dorsal, anal, pélvicas e caudal muito alongadas; roundtail quer dizer que a cauda continua arredondada, sem bifurcar. A característica se combina com qualquer cor, por isso existem longfins snowflake, black ice, frostbite e wyoming white. As nadadeiras longas deixam o peixe mais lento e atraem companheiros beliscadores, então mantenha-o com peixes pacíficos e fluxo moderado."
         }
       }
     }
   ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "media": [
     {
       "id": "amphiprion-ocellaris-hero-01",
