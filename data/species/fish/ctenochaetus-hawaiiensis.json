@@ -1,0 +1,126 @@
+{
+  "id": "ctenochaetus-hawaiiensis",
+  "profile": "curated",
+  "scientific_name": "Ctenochaetus hawaiiensis",
+  "authority": "Randall, 1955",
+  "rank": "species",
+  "worms_aphia_id": 277561,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Hawaiian Bristletooth",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chevron Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ctenochaetus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 640,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "pellet",
+        "flake",
+        "nori",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chevron Tang"
+      ],
+      "summary": "Pacific bristletooth whose juvenile and adult look like two different fish. It grows large, needs a long mature tank and careful quarantine.",
+      "description": "Its young and its adults look so unlike each other that they could pass for two species, and the trade name chevron tang comes from the juvenile pattern. Most fish are sold as small juveniles, and the adult form follows as they grow. It is a bristletooth: instead of biting off algae, it sweeps fine, flexible teeth over rock to collect the film of microalgae and detritus, which makes it a useful surface cleaner that leaves corals and invertebrates alone. In the wild it is an uncommon fish of seaward rocky and coral reefs across Oceania, from Micronesia and Wake Island to the Hawaiian Islands and Pitcairn, usually at 5 to 40 metres. Juveniles settle in fairly deep, coral-rich areas. It is confused with the other bristletooths, such as the kole tang (Ctenochaetus strigosus) and the lined bristletooth (Ctenochaetus striatus).",
+      "care": "A tang for keepers with tang experience and a mature tank of at least 640 litres and about 180 cm in length; the small juvenile grows to about 25 cm, so plan for the adult. All specimens are wild-caught. White spot (Cryptocaryon) and marine velvet are what most often go wrong, so acclimate slowly and give every new fish several weeks of quarantine. A new tank without grazing surfaces is the other common cause of losses. Keep one per tank and avoid other bristletooths. Poor water and a diet short of plant matter lead to head and lateral line erosion. Cover the tank, because a frightened tang can jump.",
+      "feeding": "It grazes the film on rock and glass all day, so a mature tank is part of its diet. Add two or three small meals of a spirulina or seaweed-based pellet or flake, nori on a clip, and thawed mysis or mixed frozen food a few times a week. Its teeth are made for films, not long filaments, so it does little against hair algae.",
+      "behaviour": "Peaceful towards fish from other families and towards corals and invertebrates. It chases other chevron tangs and other bristletooths, and larger adults can bully newly added tangs; the tail spine can cut fish and hands. It spends the day working over the rockwork and sleeps in a crevice. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chevron tang"
+      ],
+      "summary": "Ctenochaetus do Pacífico cujo jovem e adulto parecem dois peixes diferentes. Fica grande e precisa de aquário longo e maduro e de quarentena cuidadosa.",
+      "description": "O jovem e o adulto são tão diferentes que poderiam passar por duas espécies, e o nome comercial chevron tang vem do padrão do jovem. A maioria é vendida ainda pequena, e a forma adulta aparece à medida que cresce. É um Ctenochaetus: em vez de arrancar pedaços de alga, passa sobre a rocha dentes finos e flexíveis, como cerdas de escova, recolhendo o filme de microalgas e detritos, o que faz dele um bom limpador de superfícies que não mexe em corais nem invertebrados. Na natureza é um peixe pouco comum de recifes externos de rocha e coral em toda a Oceania, da Micronésia e da ilha Wake até o Havaí e Pitcairn, em geral entre 5 e 40 metros. Os jovens se fixam em áreas bem fundas e ricas em coral. É confundido com outros Ctenochaetus, como o kole tang (Ctenochaetus strigosus) e o lined bristletooth (Ctenochaetus striatus).",
+      "care": "Cirurgião para quem já manteve cirurgiões, num aquário maduro de pelo menos 640 litros e cerca de 180 cm de comprimento; o jovem pequeno chega a uns 25 cm, então planeje para o adulto. Todos os exemplares vêm da natureza. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns, então aclimate devagar e faça quarentena de algumas semanas com cada peixe novo. Um aquário novo, sem superfícies para raspar, é a outra causa comum de perdas. Mantenha um por aquário e evite outros Ctenochaetus. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Raspa o filme das rochas e do vidro o dia inteiro, então um aquário maduro faz parte da dieta. Ofereça também duas ou três refeições pequenas de ração em grânulos ou flocos à base de spirulina ou algas, nori no prendedor e mysis ou mix de congelados descongelados algumas vezes por semana. Os dentes servem para filmes, não para fios longos, por isso ele faz pouco contra alga cabelo.",
+      "behaviour": "Pacífico com peixes de outras famílias, corais e invertebrados. Persegue outros chevron tangs e outros Ctenochaetus, e adultos grandes podem intimidar cirurgiões recém-chegados; o espinho da cauda corta peixes e mãos. Passa o dia percorrendo as rochas e dorme numa fenda. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "ctenochaetus-hawaiiensis-hero-01",
+      "role": "hero",
+      "file": "media/ctenochaetus-hawaiiensis/hero-01-4cc1f75c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Chevron tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Chevron tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

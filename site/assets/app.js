@@ -295,7 +295,7 @@
 
   const FILTERS = [
     { key: 'photo', title: 'Photo', get: (s) => (heroOf(s) ? 'yes' : null), label: () => 'With photo only' },
-    { key: 'sub', title: 'Group', get: (s) => s.subgroup || 'other', label: subLabel },
+    { key: 'sub', title: 'Group', get: (s) => s.subgroup || 'other', label: subLabel, alpha: true },
     { key: 'care', title: 'Care level', get: (s) => hi(s.care?.care_level), label: (v) => LABEL.care_level[v], order: ['easy', 'moderate', 'difficult', 'expert'] },
     { key: 'reef', title: 'Reef safe', get: (s) => s.care?.reef_safe, label: (v) => LABEL.reef_safe[v], order: ['yes', 'with_caution', 'no'] },
     { key: 'temp', title: 'Temperament', get: (s) => s.care?.temperament, label: (v) => LABEL.temperament[v], order: ['peaceful', 'semi_aggressive', 'aggressive'] },
@@ -331,7 +331,7 @@
     const filterHtml = FILTERS.map((f) => {
       const counts = {};
       all.filter((s) => passes(s, f.key)).forEach((s) => { const v = f.get(s); if (v) counts[v] = (counts[v] || 0) + 1; });
-      const keys = (f.order || Object.keys(counts).sort((a, b) => counts[b] - counts[a])).filter((k) => counts[k] || sel[f.key].has(k));
+      const keys = (f.order || Object.keys(counts).sort(f.alpha ? (a, b) => String(f.label(a)).localeCompare(String(f.label(b))) : (a, b) => counts[b] - counts[a])).filter((k) => counts[k] || sel[f.key].has(k));
       if (!keys.length) return '';
       return `<h3>${f.title}</h3><div class="chips">${keys.map((k) => `<button class="chip ${sel[f.key].has(k) ? 'on' : ''}" data-k="${f.key}" data-v="${esc(k)}">${esc(f.label(k))}<small>${counts[k] || 0}</small></button>`).join('')}</div>`;
     }).join('');
@@ -473,9 +473,11 @@
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
     const topPromo = s.subgroup === ZOA_SUB && vs.some(isMorph) ? strainsPromo(strainsOf(all))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
-    const variants = !vs.length ? '' : vs.length >= GRID_MIN
+    // A variant without its own photo is never shown as a text-only row (strain grids keep theirs).
+    const vrows = vs.filter(heroOf);
+    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length) ? '' : vs.length >= GRID_MIN
       ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${s.subgroup === ZOA_SUB && toCollection ? `<a class="panel-link" href="#/zoanthid-strains">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
-      : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vs.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
+      : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vrows.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
     const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
       <div class="wrap">

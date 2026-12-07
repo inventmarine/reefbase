@@ -151,76 +151,7 @@
       "colour": "Muito variável: verde, vermelho, rosa ou laranja, muitas vezes com borda contrastante e vales mais escuros."
     }
   },
-  "variants": [
-    {
-      "id": "trachyphyllia-geoffroyi--green",
-      "kind": "morph",
-      "colors": [
-        "green"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Green Open Brain Coral"
-          ],
-          "summary": "Tissue in green, often with a darker or paler valley and rim. Glows strongly under blue light."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Trachyphyllia verde"
-          ],
-          "summary": "Tecido verde, muitas vezes com vale e borda mais escuros ou mais claros. Brilha bastante sob luz azul."
-        }
-      }
-    },
-    {
-      "id": "trachyphyllia-geoffroyi--red",
-      "kind": "morph",
-      "colors": [
-        "red",
-        "pink"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Red Open Brain Coral"
-          ],
-          "summary": "Tissue in red to pink, sometimes with a green or blue mouth line. One of the most popular colours."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Trachyphyllia vermelha"
-          ],
-          "summary": "Tecido de vermelho a rosa, às vezes com a linha da boca verde ou azul. Uma das cores mais procuradas."
-        }
-      }
-    },
-    {
-      "id": "trachyphyllia-geoffroyi--rainbow",
-      "kind": "morph",
-      "colors": [
-        "red",
-        "green",
-        "blue",
-        "orange"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Rainbow Open Brain Coral"
-          ],
-          "summary": "Three or more colours, such as red, green, blue and orange, in bands from the rim to the mouth."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Trachyphyllia rainbow"
-          ],
-          "summary": "Três ou mais cores, como vermelho, verde, azul e laranja, em faixas da borda até a boca."
-        }
-      }
-    }
-  ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-08",
   "media": [
     {
       "id": "trachyphyllia-geoffroyi-hero-01",
