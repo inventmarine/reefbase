@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inventmarine.github.io/reefbase/schema/aliases.schema.json",
+  "title": "ReefBase id aliases",
+  "description": "data/aliases.json: ids that were published once and are no longer live, mapped to the live id that replaces them (or null when nothing does). Ids are permanent, so this list only grows. An alias never points to another alias.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "api_version",
+    "aliases"
+  ],
+  "properties": {
+    "api_version": {
+      "type": "integer"
+    },
+    "aliases": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*)?$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "replaced_by",
+          "since",
+          "reason"
+        ],
+        "properties": {
+          "replaced_by": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*)?$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Live species or variant id, or null when the record was withdrawn with no replacement"
+          },
+          "since": {
+            "type": "string",
+            "format": "date",
+            "description": "When the old id stopped being live (or, for a never-published former name, when the alias was added)"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

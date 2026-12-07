@@ -32,14 +32,27 @@ one currency, plus an as-of date) with no per-store detail.
 
 ## Identity and files
 
-- IDs are slugs of the scientific name: `amphiprion-ocellaris`,
-  `acropora-sp`, `acanthurus-leucosternon-x-nigricans`. A variant ID is
-  `<species-id>--<variant-slug>`.
+- A new ID is the slug of the accepted scientific name at creation time:
+  `amphiprion-ocellaris`, `acropora-sp`, `acanthurus-leucosternon-x-nigricans`.
+  A variant ID is `<species-id>--<variant-slug>`.
+- **IDs are permanent.** Once published, a species or variant ID never changes and
+  is never deleted: apps store them. When WoRMS reclassifies a species, keep the ID,
+  update `scientific_name`, `authority`, `family` and `taxonomy`, and put the old
+  name in `synonyms` and in `other_names` with kind `former`. A record that has to
+  go (a duplicate, a bogus record) is listed in `site/data/aliases.json` with the
+  live ID that replaces it, or `null` and a reason. Every synonym, slugified, is the
+  record's own ID or an alias of it. See [`api.md`](api.md).
 - Storage is one JSON file per species, holding its variants:
   `data/species/<group>/<species-id>.json`. Media files go in
-  `media/<species-id>/`. Small files keep PR reviews readable, and a build step
-  packs everything into SQLite and JSON bundles.
-- `schema/species.schema.json` validates every file in CI.
+  `site/media/<species-id>/`. Small files keep PR reviews readable.
+- The published catalog is one file per category, `site/data/<category>.json`,
+  holding each curated profile unchanged plus a generated record for every other
+  species. `profile` says which: `curated` (a file in `data/species/`) or `basic`
+  (a fact record with a template summary, built by `scripts/build_temp_data.py`).
+- `updated_at` is maintained by `scripts/update_api.py` from a content hash: it
+  changes exactly when the record (or one of its variants) changes.
+- `site/schema/species.schema.json` validates every record in CI. The schemas are
+  published with the site at `https://inventmarine.github.io/reefbase/schema/`.
 
 ## Classification
 
@@ -63,6 +76,8 @@ variant can pin one.
 
 | Field | Type | Notes |
 |---|---|---|
+| `id` | slug | permanent (see above) |
+| `profile` | enum | `curated` · `basic`: how complete the record is |
 | `scientific_name` | string | `Genus species`, `Genus sp.` or `Genus a x Genus b` |
 | `rank` | enum | `species` · `genus` · `hybrid` |
 | `family` | string | required, e.g. `Pomacentridae`; higher ranks go in `taxonomy` |
@@ -149,6 +164,9 @@ Every text block records which model wrote it and its review status.
 }
 ```
 
+Media `file` paths are relative to the site's base URL
+(`https://inventmarine.github.io/reefbase/`), which the API manifest repeats as `base_url`.
+
 Prompts are versioned templates (`prompt_id`) kept in `prompts/`, so a style
 change can be re-run over the whole catalog.
 
@@ -165,7 +183,7 @@ A real photo contributed by a reef keeper has `credit` instead of `generation`:
 }
 ```
 
-The site captions it "Photo by Jane Reefer (CC BY 4.0)". The photographer keeps the copyright and
+The site captions it "Photo by Jane Reefer (CC BY 4.0)", and anyone reusing it must credit it the same way. The photographer keeps the copyright and
 licenses the photo under CC BY 4.0. Only the credit name and optional link are stored: never an
 email address or other contact data, because git history is permanent. Location and camera
 metadata (EXIF) are removed before the file is committed.
@@ -177,7 +195,7 @@ Some species vary so much in colour that one hero photo cannot show them. Their 
 ReefBase content: the site stores only links, shows the search engine's thumbnail, hotlinks the
 original in the enlarged view and always links to the page the photo appears on.
 
-One file per species, `site/data/web-photos/<id>.json` (schema `schema/web-photos.schema.json`),
+One file per species, `site/data/web-photos/<id>.json` (schema `site/schema/web-photos.schema.json`),
 listed in `site/data/web-photos/index.json`. Species without a file show no carousel.
 
 ```json
@@ -197,7 +215,9 @@ listed in `site/data/web-photos/index.json`. Species without a file show no caro
 free per species and do not have to match `variants`. Curate with `tools/web_photos/` (see its README).
 
 These files, and the video files below, are the one place where store and site names are allowed in the
-repository: they are the attribution shown with each photo, and every photo keeps it.
+repository: they are the attribution shown with each photo, and every photo keeps it. They are
+**third-party material**: the CC BY 4.0 data license does not cover the photos or videos they link to
+(see `LICENSE-DATA`).
 
 ## Videos
 
@@ -206,7 +226,7 @@ that animal (care, feeding, behaviour, disease, breeding, a good species spotlig
 reef channels, public aquariums or researchers. The list is curated by hand; precision matters more
 than recall, so shorts, tank tours, compilations, re-uploads and sales listings are left out.
 
-One file per species, `site/data/videos/<id>.json` (schema `schema/videos.schema.json`), listed in
+One file per species, `site/data/videos/<id>.json` (schema `site/schema/videos.schema.json`), listed in
 `site/data/videos/index.json`. Species without a file show no panel.
 
 ```json
