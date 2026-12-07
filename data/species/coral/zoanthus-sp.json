@@ -559,19 +559,17 @@
     {
       "id": "zoanthus-sp-hero-01",
       "role": "hero",
-      "file": "media/zoanthus-sp/hero-01-84dfde27.webp",
-      "width": 1200,
-      "height": 1200,
+      "file": "media/zoanthus-sp/hero-01-71125961.webp",
+      "width": 1600,
+      "height": 1066,
       "alt": {
-        "en": "Dome-shaped colony of small Zoanthus polyps with green faces and orange-brown tentacles on a pale rock in a reef aquarium.",
-        "pt-BR": "Colônia em forma de cúpula de pequenos pólipos de Zoanthus, com rosto verde e tentáculos marrom-alaranjados, sobre uma rocha clara num aquário marinho."
+        "en": "Close-up of a Zoanthus colony: dozens of polyps with bright green faces, orange mouths and olive-yellow tentacles, in a reef aquarium.",
+        "pt-BR": "Close de uma colônia de Zoanthus: dezenas de pólipos de rosto verde vivo, boca laranja e tentáculos verde-oliva, num aquário marinho."
       },
       "license": "CC-BY-4.0",
-      "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "catalog-hero-v2",
-        "generated_at": "2026-12-07",
-        "status": "approved"
+      "credit": {
+        "name": "Franklin Dattein",
+        "contributed_at": "2026-12-07"
       }
     }
   ],
