@@ -235,6 +235,118 @@
     "zebrasoma"
    ],
    "filters": "standard:Adult,juvenile:Juvenile,night:Night colours"
+  },
+  {
+   "id": "caulerpa-prolifera",
+   "base": "Caulerpa prolifera macroalgae aquarium",
+   "colour_term": "caulerpa prolifera",
+   "match": [
+    "prolifera",
+    "caulerpa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "caulerpa-racemosa",
+   "base": "Caulerpa racemosa grape caulerpa aquarium",
+   "colour_term": "grape caulerpa",
+   "match": [
+    "racemosa",
+    "grape caulerpa",
+    "caulerpa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "caulerpa-serrulata",
+   "base": "Caulerpa serrulata macroalgae aquarium",
+   "colour_term": "caulerpa serrulata",
+   "match": [
+    "serrulata",
+    "caulerpa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "caulerpa-sertularioides",
+   "base": "Caulerpa sertularioides feather caulerpa",
+   "colour_term": "feather caulerpa",
+   "match": [
+    "sertularioides",
+    "feather",
+    "caulerpa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gracilaria-sp",
+   "base": "Gracilaria red ogo macroalgae aquarium",
+   "colour_term": "gracilaria",
+   "match": [
+    "gracilaria",
+    "ogo"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ulva-sp",
+   "base": "Ulva sea lettuce macroalgae aquarium",
+   "colour_term": "ulva",
+   "match": [
+    "ulva",
+    "sea lettuce"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "codium-sp",
+   "base": "Codium macroalgae aquarium",
+   "colour_term": "codium",
+   "match": [
+    "codium"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "halimeda-sp",
+   "base": "Halimeda macroalgae aquarium",
+   "colour_term": "halimeda",
+   "match": [
+    "halimeda",
+    "cactus",
+    "money plant"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "botryocladia-occidentalis",
+   "base": "Botryocladia red grape macroalgae aquarium",
+   "colour_term": "botryocladia",
+   "match": [
+    "botryocladia",
+    "red grape"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "halymenia-sp",
+   "base": "Halymenia dragon's breath macroalgae",
+   "colour_term": "dragons breath algae",
+   "match": [
+    "halymenia",
+    "dragon"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "augophyllum-wysorii",
+   "base": "atomic broccoli macroalgae",
+   "colour_term": "atomic broccoli",
+   "match": [
+    "broccoli",
+    "augophyllum"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
