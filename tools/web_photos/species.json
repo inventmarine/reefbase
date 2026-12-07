@@ -1902,6 +1902,206 @@
     "black barred"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "linckia-laevigata",
+   "base": "Linckia laevigata starfish",
+   "colour_term": "starfish",
+   "match": [
+    "linckia",
+    "laevigata",
+    "blue linckia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "linckia-teres",
+   "base": "Linckia teres starfish",
+   "colour_term": "starfish",
+   "match": [
+    "linckia",
+    "teres"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "linckia-purpurea",
+   "base": "Linckia purpurea starfish",
+   "colour_term": "starfish",
+   "match": [
+    "linckia",
+    "purpurea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nardoa-galatheae",
+   "base": "Nardoa galatheae starfish",
+   "colour_term": "starfish",
+   "match": [
+    "nardoa",
+    "galatheae"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nardoa-pauciforis",
+   "base": "Nardoa pauciforis starfish",
+   "colour_term": "starfish",
+   "match": [
+    "nardoa",
+    "pauciforis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nardoa-frianti",
+   "base": "Nardoa frianti starfish",
+   "colour_term": "starfish",
+   "match": [
+    "nardoa",
+    "frianti"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "fromia-monilis",
+   "base": "Fromia monilis starfish",
+   "colour_term": "starfish",
+   "match": [
+    "fromia",
+    "monilis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "fromia-indica",
+   "base": "Fromia indica starfish",
+   "colour_term": "starfish",
+   "match": [
+    "fromia",
+    "indica"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "fromia-milleporella",
+   "base": "Fromia milleporella starfish",
+   "colour_term": "starfish",
+   "match": [
+    "fromia",
+    "milleporella"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "fromia-ghardaqana",
+   "base": "Fromia ghardaqana starfish",
+   "colour_term": "starfish",
+   "match": [
+    "fromia",
+    "ghardaqana",
+    "tile"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "protoreaster-nodosus",
+   "base": "Protoreaster nodosus starfish",
+   "colour_term": "starfish",
+   "match": [
+    "protoreaster",
+    "nodosus",
+    "chocolate chip"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "protoreaster-linckii",
+   "base": "Protoreaster linckii starfish",
+   "colour_term": "starfish",
+   "match": [
+    "protoreaster",
+    "linckii",
+    "red knob"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "culcita-novaeguineae",
+   "base": "Culcita novaeguineae starfish",
+   "colour_term": "starfish",
+   "match": [
+    "culcita",
+    "novaeguineae",
+    "cushion"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "iconaster-longimanus",
+   "base": "Iconaster longimanus starfish",
+   "colour_term": "starfish",
+   "match": [
+    "iconaster",
+    "longimanus",
+    "double"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pentagonaster-dubeni",
+   "base": "Pentagonaster dubeni starfish",
+   "colour_term": "starfish",
+   "match": [
+    "pentagonaster",
+    "dubeni",
+    "biscuit"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "goniodiscaster-scaber",
+   "base": "Goniodiscaster scaber starfish",
+   "colour_term": "starfish",
+   "match": [
+    "goniodiscaster",
+    "scaber",
+    "biscuit"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "archaster-typicus",
+   "base": "Archaster typicus starfish",
+   "colour_term": "starfish",
+   "match": [
+    "archaster",
+    "typicus",
+    "sand sifting"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "astropecten-polyacanthus",
+   "base": "Astropecten polyacanthus starfish",
+   "colour_term": "starfish",
+   "match": [
+    "astropecten",
+    "polyacanthus",
+    "sand sifting"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echinaster-echinophorus",
+   "base": "Echinaster echinophorus starfish",
+   "colour_term": "starfish",
+   "match": [
+    "echinaster",
+    "echinophorus"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

@@ -1,0 +1,87 @@
+{
+  "id": "nardoa-frianti",
+  "profile": "curated",
+  "scientific_name": "Nardoa frianti",
+  "authority": "Koehler, 1910",
+  "rank": "species",
+  "family": "Ophidiasteridae",
+  "other_names": [
+    {
+      "name": "Estrela-do-mar Nardoa",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 212312,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Nardoa"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "reef_safe_risks": [],
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "target_feed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pebbled Sea Star"
+      ],
+      "summary": "Long-armed reef star covered in rounded bumps. Harmless to corals, but it needs a big, mature tank to find enough to eat.",
+      "description": "A member of the same family as the blue Linckia star, with the same long, rounded arms but a surface of raised, pebble-like plates. Its range runs from the western Indian Ocean, around the Seychelles, Aldabra and Mauritius, east to Indonesia, the Philippines and New Caledonia. It appears in the trade only now and then, usually from Indonesian or Philippine shipments. Like its relatives it creeps over reef rock grazing the film of algae, detritus and tiny animals on its surface, so it is safe with corals and fish but needs a large area of mature rock. It is often confused with Nardoa galatheae and the Linckia stars.",
+      "care": "For an experienced keeper with a large reef, 300 litres or more, that has been running for at least a year and has plenty of live rock. All specimens are wild-collected, and many arrive weakened by shipping. The most common problem is slow starvation, which shows as shrinking arms and a softening body weeks after purchase; a second is shipping damage that becomes infected. Keep one per tank. Drip-acclimate over at least an hour, keep it under water during the transfer, never use copper, and avoid sudden changes in salinity or temperature.",
+      "feeding": "Grazes biofilm, microalgae and detritus from rock and glass. Some individuals accept a small piece of mysis or shrimp placed under an arm once or twice a week; this helps but does not replace a large area of mature rock.",
+      "behaviour": "Slow and peaceful. It ignores corals, clams, fish and other invertebrates, and spends much of its time moving over rock or tucked into a crevice. Harlequin shrimp, large hermit crabs, puffers and triggerfish can attack it. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar Nardoa"
+      ],
+      "summary": "Estrela de braços longos coberta de saliências arredondadas. Inofensiva para corais, mas precisa de aquário grande e maduro para achar comida.",
+      "description": "É da mesma família da estrela Linckia azul, com os mesmos braços longos e roliços, mas com a superfície coberta de placas elevadas que lembram pedrinhas. Ocorre do oeste do oceano Índico, nas Seychelles, Aldabra e Maurício, até a Indonésia, as Filipinas e a Nova Caledônia. Aparece no comércio só de vez em quando, em geral em lotes da Indonésia ou das Filipinas. Como as parentes, rasteja pela rocha do recife pastando a película de algas, detrito e animais minúsculos da superfície, por isso é segura com corais e peixes, mas precisa de muita rocha madura. É confundida com Nardoa galatheae e com as estrelas Linckia.",
+      "care": "Para aquaristas experientes com um aquário reef grande, de 300 litros ou mais, montado há pelo menos um ano e com bastante rocha viva. Todos os exemplares são de coleta, e muitos chegam enfraquecidos pelo transporte. O problema mais comum é a fome lenta, que aparece como braços encolhendo e corpo amolecendo semanas depois da compra; outro é um ferimento do transporte que infecciona. Mantenha uma por aquário. Faça aclimatação por gotejamento por pelo menos uma hora, mantenha-a dentro d'água na transferência, nunca use cobre e evite mudanças bruscas de salinidade ou temperatura.",
+      "feeding": "Pasta biofilme, microalgas e detrito da rocha e do vidro. Alguns indivíduos aceitam um pedaço pequeno de misis ou camarão colocado sob um braço uma ou duas vezes por semana; isso ajuda, mas não substitui uma boa área de rocha madura.",
+      "behaviour": "Lenta e pacífica. Ignora corais, tridacnas, peixes e outros invertebrados, e passa boa parte do tempo andando pela rocha ou encaixada numa fenda. Camarões-arlequim, ermitões grandes, baiacus e peixes-porco podem atacá-la. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

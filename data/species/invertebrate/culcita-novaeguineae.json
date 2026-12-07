@@ -1,0 +1,95 @@
+{
+  "id": "culcita-novaeguineae",
+  "profile": "curated",
+  "scientific_name": "Culcita novaeguineae",
+  "authority": "Müller & Troschel, 1842",
+  "rank": "species",
+  "family": "Oreasteridae",
+  "other_names": [
+    {
+      "name": "Pincushion Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cushion Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela-almofada",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 212298,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Culcita"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indo_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 550,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "corallivore",
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cushion Sea Star"
+      ],
+      "summary": "Large Indo-Pacific sea star that eats stony corals; for big fish-only systems and experienced keepers.",
+      "description": "A sea star that doubles as a house: the star pearlfish, Carapus mourlani, sometimes lives inside its water-filled body, slipping in through a groove on the underside and coming out to feed, while the small shrimp Periclimenes soror shelters beneath it. Its young look so unlike the adults that several of them were once described as different species, even in another family. It ranges from Madagascar and the Seychelles across the Indo-Pacific to the Philippines, New Guinea, after which it is named, Australia and Hawaii. On the reef it feeds on detritus, small invertebrates and live stony corals. It is commonly confused with other cushion stars of the genus Culcita and with Choriaster granulatus.",
+      "care": "Only for experienced keepers with a fish-only or coral-free tank of 550 litres or more. All are wild-collected. It is not reef safe: it eats stony corals and other sessile invertebrates. The usual failure is slow starvation, because many specimens never switch fully to prepared food. Drip acclimate slowly over an hour or more, keep it under water and keep copper away from it. One per tank.",
+      "feeding": "In the wild it grazes stony corals and detritus. In the aquarium offer pieces of shrimp, mussel and clam under it several times a week and watch that it actually eats; some keepers give it coral fragments to feed on.",
+      "behaviour": "Slow and harmless to fish. It wanders over rock and sand by day and night. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-almofada"
+      ],
+      "summary": "Estrela-do-mar grande do Indo-Pacífico que come corais duros; para sistemas grandes só de peixes e aquaristas experientes.",
+      "description": "Uma estrela-do-mar que também serve de casa: o peixe-pérola Carapus mourlani às vezes vive dentro do corpo dela, cheio de água, entrando por um sulco na parte de baixo e saindo para comer, e o pequeno camarão Periclimenes soror se abriga embaixo dela. Os jovens são tão diferentes dos adultos que vários foram descritos como espécies separadas, até em outra família. Ocorre de Madagascar e Seychelles por todo o Indo-Pacífico até as Filipinas, a Nova Guiné, que dá nome à espécie, a Austrália e o Havaí. No recife come detritos, pequenos invertebrados e corais duros vivos. É confundida com outras estrelas-almofada do gênero Culcita e com Choriaster granulatus.",
+      "care": "Só para aquaristas experientes, em aquário só de peixes ou sem corais a partir de 550 litros. Todas vêm da natureza. Não é reef safe: come corais duros e outros invertebrados fixos. O problema mais comum é a fome lenta, porque muitos exemplares nunca passam a aceitar bem alimento preparado. Faça aclimatação por gotejamento lento por uma hora ou mais, mantenha-a dentro d'água e longe de cobre. Uma por aquário.",
+      "feeding": "Na natureza raspa corais duros e detritos. No aquário ofereça pedaços de camarão, mexilhão e marisco embaixo dela várias vezes por semana e confira se ela come de fato; alguns aquaristas dão fragmentos de coral para ela se alimentar.",
+      "behaviour": "Lenta e inofensiva para os peixes. Anda por rochas e areia de dia e de noite. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

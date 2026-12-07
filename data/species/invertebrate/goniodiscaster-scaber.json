@@ -1,0 +1,90 @@
+{
+  "id": "goniodiscaster-scaber",
+  "profile": "curated",
+  "scientific_name": "Goniodiscaster scaber",
+  "authority": "(Moebius, 1859)",
+  "rank": "species",
+  "family": "Goniasteridae",
+  "other_names": [
+    {
+      "name": "Biscuit Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela-biscoito-vermelha",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 254932,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Goniodiscaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "south_china_sea",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "target_feed",
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Biscuit Sea Star"
+      ],
+      "summary": "Small Southeast Asian sea star of sand and seagrass flats; peaceful with fish but a risk to some sessile invertebrates.",
+      "description": "Most of what is known about this star comes from the shores of Singapore, where it is one of the sea stars most often seen on sandy and silty flats and in seagrass at low tide; records reach Malaysia, Thailand, Vietnam and Indonesia. It was first described in 1859 by Karl Möbius, who placed it in a genus now merged into the cushion stars. Hobbyists buy it as a compact, colourful alternative to the large Protoreaster stars. It is commonly confused with other small biscuit stars, including Pentagonaster duebeni and Fromia species.",
+      "care": "A moderate star for a mature tank of 200 litres or more with an established sand bed. All are wild-collected. It is harmless to fish, but its diet in captivity is not well documented and related stars eat sessile invertebrates, so keep it away from clams, sponges and soft corals or watch it closely. The usual failure is slow starvation. Drip acclimate slowly over an hour or more, keep it under water and never use copper. Keep one per tank.",
+      "feeding": "It forages over sand for detritus and small animals. Target feed small pieces of shrimp, mussel or mysis, or a sinking pellet, two or three times a week, and watch its size.",
+      "behaviour": "Slow and harmless to fish. It moves over sand and rock by day and night. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-biscoito-vermelha"
+      ],
+      "summary": "Pequena estrela-do-mar do Sudeste Asiático de areia e capim-marinho; pacífica com peixes, mas um risco para alguns invertebrados fixos.",
+      "description": "Quase tudo o que se sabe desta estrela vem das praias de Singapura, onde ela é uma das estrelas-do-mar mais vistas em planícies de areia e lodo e em prados de capim-marinho na maré baixa; há registros também na Malásia, na Tailândia, no Vietnã e na Indonésia. Foi descrita em 1859 por Karl Möbius, que a colocou num gênero hoje incorporado ao das estrelas-almofada. Os aquaristas a compram como uma opção compacta e colorida às grandes estrelas do gênero Protoreaster. É confundida com outras pequenas estrelas-biscoito, incluindo Pentagonaster duebeni e espécies de Fromia.",
+      "care": "Estrela de dificuldade moderada para aquário maduro a partir de 200 litros com leito de areia estabelecido. Todas vêm da natureza. É inofensiva para os peixes, mas sua dieta em cativeiro é pouco documentada e estrelas parentes comem invertebrados fixos, então mantenha-a longe de mariscos, esponjas e corais moles ou observe-a de perto. O problema mais comum é a fome lenta. Faça aclimatação por gotejamento lento por uma hora ou mais, mantenha-a dentro d'água e nunca use cobre. Mantenha uma por aquário.",
+      "feeding": "Procura detritos e pequenos animais na areia. Ofereça pequenos pedaços de camarão, mexilhão ou mysis, ou uma ração de fundo, duas ou três vezes por semana, e acompanhe o tamanho dela.",
+      "behaviour": "Lenta e inofensiva para os peixes. Anda por areia e rochas de dia e de noite. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

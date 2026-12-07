@@ -1,0 +1,89 @@
+{
+  "id": "fromia-ghardaqana",
+  "profile": "curated",
+  "scientific_name": "Fromia ghardaqana",
+  "authority": "Mortensen, 1938",
+  "rank": "species",
+  "family": "Goniasteridae",
+  "other_names": [
+    {
+      "name": "Red Sea Tile Starfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela Fromia do mar Vermelho",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 213298,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Fromia"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "reef_safe_risks": [],
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "target_feed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Royal Tile Sea Star"
+      ],
+      "summary": "Red Sea relative of the tile star, peaceful and coral safe. Rarely offered, and like all Fromia it tends to starve in young tanks.",
+      "description": "A sea star known only from the Red Sea: it was described from Ghardaqa, the town now called Hurghada on the Egyptian coast, which gave it its name. It is offered far less often than the Indo-Pacific Fromia stars, so it reaches the hobby as an occasional import rather than a regular one. It lives on coral reefs, grazing the living film on rock, and is as harmless to corals and fish as its relatives. Little has been written about it in aquariums, so its care follows what works for the other Fromia. It is often confused with Fromia monilis and Fromia milleporella.",
+      "care": "For a keeper with a large reef that has been running for at least six months to a year, with plenty of live rock for it to graze. Plan for at least 150 litres. All specimens are wild-collected. The most common problem is slow starvation: the star looks healthy for weeks while it uses up its reserves, then shrinks, loses arm tips and dies. Keep one per tank unless the system is very large, because several Fromia compete for the same thin film of food. Drip-acclimate over at least an hour, keep it under water during the transfer, and never put it in a tank treated with copper; sudden changes in salinity or temperature also kill it.",
+      "feeding": "Grazes the biofilm, microalgae, detritus and tiny encrusting animals on rock and glass, day and night. Feeding it directly rarely works: some individuals accept a small piece of mysis or shrimp placed under one arm once or twice a week, many ignore it. The real food supply is the surface area of mature rock in the tank.",
+      "behaviour": "Slow and peaceful. It ignores corals, clams, fish and other invertebrates, and moves over rock and glass at any hour, often resting in a crevice. It is safe with most reef animals but is eaten by harlequin shrimp and can be picked at by large hermit crabs, puffers and triggerfish. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela Fromia do mar Vermelho"
+      ],
+      "summary": "Parente da estrela-mosaico vinda do mar Vermelho, pacífica e segura com corais. Rara no comércio e, como toda Fromia, morre de fome em aquário novo.",
+      "description": "Estrela-do-mar conhecida só do mar Vermelho: foi descrita a partir de Ghardaqa, a cidade hoje chamada Hurghada, na costa do Egito, que lhe deu o nome. Aparece muito menos que as Fromia do Indo-Pacífico, chegando ao hobby como importação ocasional e não regular. Vive em recifes de coral, pastando a película viva da rocha, e é tão inofensiva para corais e peixes quanto as parentes. Há pouco escrito sobre ela em aquário, então o manejo segue o que funciona para as outras Fromia. É confundida com Fromia monilis e Fromia milleporella.",
+      "care": "Para quem tem um aquário reef grande, montado há pelo menos seis meses a um ano, com bastante rocha viva para ela pastar. Conte com pelo menos 150 litros. Todos os exemplares são de coleta. O problema mais comum é a fome lenta: a estrela parece saudável por semanas enquanto gasta as reservas, depois encolhe, perde as pontas dos braços e morre. Mantenha uma por aquário, a não ser que o sistema seja muito grande, porque várias Fromia disputam a mesma película fina de alimento. Faça aclimatação por gotejamento por pelo menos uma hora, mantenha-a dentro d'água na transferência e nunca a coloque em aquário tratado com cobre; mudanças bruscas de salinidade ou temperatura também a matam.",
+      "feeding": "Pasta o biofilme, as microalgas, o detrito e os animais minúsculos incrustados na rocha e no vidro, de dia e de noite. Alimentar diretamente raramente funciona: alguns indivíduos aceitam um pedaço pequeno de misis ou camarão colocado sob um braço uma ou duas vezes por semana, muitos ignoram. O alimento de verdade vem da superfície de rocha madura do aquário.",
+      "behaviour": "Lenta e pacífica. Ignora corais, tridacnas, peixes e outros invertebrados, e percorre rocha e vidro a qualquer hora, muitas vezes descansando numa fenda. Convive com a maioria dos animais de recife, mas é presa do camarão-arlequim e pode ser beliscada por ermitões grandes, baiacus e peixes-porco. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "astropecten-polyacanthus",
+  "profile": "curated",
+  "scientific_name": "Astropecten polyacanthus",
+  "authority": "Müller & Troschel, 1842",
+  "rank": "species",
+  "family": "Astropectinidae",
+  "other_names": [
+    {
+      "name": "Comb Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sand Sifting Starfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Astropecten Sea Star",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Astropecten polycanthus",
+      "lang": "la",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Estrela-do-mar peneiradora",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 213245,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Paxillosida",
+    "genus": "Astropecten"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "deep_sand_bed",
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails",
+      "eats_clams",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "burrower",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sand Sifting Sea Star",
+        "Comb Sea Star"
+      ],
+      "summary": "Fast-burrowing sand star sold as a sand cleaner; it eats the living fauna of the sand bed and usually starves in all but very large tanks.",
+      "description": "This is one of the few sea stars known to carry tetrodotoxin, the same nerve poison found in pufferfish, which it probably picks up from the snails and other prey it swallows whole. It belongs to the comb stars, a group that lives buried in soft sand and moves far faster than most sea stars, gliding on pointed tube feet instead of suckers. In the wild it ranges from the Red Sea and East Africa across the Indian Ocean to Japan and Australia, on sandy flats and lagoon floors. Reef keepers buy it to turn over the sand bed, but it does this by eating the worms, small snails, bivalves and crustaceans that live in the sand, the same fauna that keeps a sand bed healthy. It is often confused with the sand sea star, Archaster typicus.",
+      "care": "Not a beginner's animal and not a clean-up crew member. It needs a mature tank of at least 300 litres with a large, deep sand bed full of life, and even then one star will slowly empty the bed of the small animals it feeds on. Specimens are wild-collected. Keep one per tank. The usual failure is slow starvation: the star shrinks over months while appearing busy. Acclimate it by slow drip over an hour or more, because sea stars handle salinity swings badly, and keep it away from copper.",
+      "feeding": "Swallows small sand-dwelling animals whole, along with detritus. In most tanks it needs extra food: bury a piece of shrimp, mussel or frozen mysis under it two or three times a week. Watch for a shrinking body and arms, the first sign that it is not finding enough.",
+      "behaviour": "Peaceful toward fish and corals. It spends the day buried and comes up to hunt at night, so it is rarely seen. It eats small snails, clams and tiny crustaceans in the sand and may take ornamental snails that sleep buried, such as Nassarius. Keep only one."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar peneiradora"
+      ],
+      "summary": "Estrela que se enterra rápido, vendida como limpadora de areia; come a fauna viva do substrato e costuma morrer de fome em aquários que não sejam muito grandes.",
+      "description": "É uma das poucas estrelas-do-mar conhecidas por carregar tetrodotoxina, o mesmo veneno do baiacu, que ela provavelmente obtém dos caramujos e outras presas que engole inteiras. Pertence a um grupo de estrelas que vivem enterradas em areia fofa e se movem bem mais rápido que a maioria, deslizando sobre pés ambulacrais pontudos, sem ventosas. Na natureza vai do Mar Vermelho e da África Oriental, pelo Oceano Índico, até o Japão e a Austrália, em fundos arenosos e lagunas. Os aquaristas compram para revirar a areia, mas ela faz isso comendo os vermes, pequenos caramujos, bivalves e crustáceos que vivem no substrato, justamente a fauna que mantém a areia saudável. É confundida com a estrela-de-areia Archaster typicus.",
+      "care": "Não é animal para iniciante nem para equipe de limpeza. Precisa de um aquário maduro de pelo menos 300 litros, com leito de areia grande, profundo e cheio de vida, e mesmo assim uma única estrela esvazia aos poucos a fauna de que se alimenta. Os exemplares são de captura. Mantenha uma por aquário. O problema mais comum é a fome lenta: a estrela encolhe ao longo de meses parecendo ativa. Aclimate por gotejamento lento por uma hora ou mais, porque estrelas toleram mal variações de salinidade, e nunca use cobre.",
+      "feeding": "Engole inteiros pequenos animais da areia, junto com detritos. Na maioria dos aquários precisa de comida extra: enterre um pedaço de camarão, mexilhão ou mysis congelado sob ela duas ou três vezes por semana. Corpo e braços encolhendo são o primeiro sinal de que não está comendo o suficiente.",
+      "behaviour": "Pacífica com peixes e corais. Passa o dia enterrada e sai para caçar à noite, por isso quase não é vista. Come caramujos, bivalves e pequenos crustáceos da areia e pode pegar caramujos ornamentais que dormem enterrados, como os Nassarius. Mantenha apenas uma."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

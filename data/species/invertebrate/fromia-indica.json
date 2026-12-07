@@ -1,0 +1,98 @@
+{
+  "id": "fromia-indica",
+  "profile": "curated",
+  "scientific_name": "Fromia indica",
+  "authority": "(Perrier, 1869)",
+  "rank": "species",
+  "family": "Goniasteridae",
+  "other_names": [
+    {
+      "name": "Red Indica Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Starfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela-do-mar-vermelha",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 368952,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Fromia"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "reef_safe_risks": [],
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "target_feed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Indian Sea Star"
+      ],
+      "summary": "Small red reef star, peaceful and coral safe, but it lives on biofilm and slowly starves in young or small tanks.",
+      "description": "One of the red Fromia stars that fill shop tanks, much of the supply shipped through Sri Lanka. Like other sea stars it can regrow lost arms, and specimens that are regenerating sometimes show six arms instead of five. It lives in lagoons and on outer reefs from the Andaman Sea and Sri Lanka east to Fiji, north to Japan and south to Australia, usually in shallow water. For reef keepers its appeal is a strong colour on an animal small enough for a medium tank that never touches corals; its weakness is a diet of biofilm that most aquariums cannot supply for long. It is often confused with Fromia milleporella.",
+      "care": "For a keeper with a large reef that has been running for at least six months to a year, with plenty of live rock for it to graze. Plan for at least 150 litres; in smaller tanks it runs out of food. All specimens are wild-collected. The most common problem is slow starvation: the star looks healthy for weeks while it uses up its reserves, then shrinks, loses arm tips and dies. Keep one per tank unless the system is very large, because several Fromia compete for the same thin film of food. Drip-acclimate over at least an hour, keep it under water during the transfer, and never put it in a tank treated with copper; sudden changes in salinity or temperature also kill it.",
+      "feeding": "Grazes the biofilm, microalgae, detritus and tiny encrusting animals on rock and glass, day and night. Feeding it directly rarely works: some individuals accept a small piece of mysis or shrimp placed under one arm once or twice a week, many ignore it. The real food supply is the surface area of mature rock in the tank.",
+      "behaviour": "Slow and peaceful. It ignores corals, clams, fish and other invertebrates, and moves over rock and glass at any hour, often resting in a crevice. It is safe with most reef animals but is eaten by harlequin shrimp and can be picked at by large hermit crabs, puffers and triggerfish. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar-vermelha"
+      ],
+      "summary": "Estrela vermelha pequena, pacífica e segura com corais, mas vive de biofilme e morre de fome aos poucos em aquário novo ou pequeno.",
+      "description": "É uma das estrelas Fromia vermelhas que enchem os aquários das lojas, boa parte exportada pelo Sri Lanka. Como outras estrelas-do-mar, regenera braços perdidos, e exemplares em regeneração às vezes aparecem com seis braços em vez de cinco. Vive em lagunas e recifes externos do mar de Andamão e do Sri Lanka até Fiji, ao norte até o Japão e ao sul até a Austrália, em geral em água rasa. Para o aquarista, o atrativo é uma cor forte num animal pequeno o bastante para um aquário médio e que nunca toca nos corais; o ponto fraco é a dieta de biofilme, que a maioria dos aquários não sustenta por muito tempo. É confundida com Fromia milleporella.",
+      "care": "Para quem tem um aquário reef grande, montado há pelo menos seis meses a um ano, com bastante rocha viva para ela pastar. Conte com pelo menos 150 litros; em aquários menores falta comida. Todos os exemplares são de coleta. O problema mais comum é a fome lenta: a estrela parece saudável por semanas enquanto gasta as reservas, depois encolhe, perde as pontas dos braços e morre. Mantenha uma por aquário, a não ser que o sistema seja muito grande, porque várias Fromia disputam a mesma película fina de alimento. Faça aclimatação por gotejamento por pelo menos uma hora, mantenha-a dentro d'água na transferência e nunca a coloque em aquário tratado com cobre; mudanças bruscas de salinidade ou temperatura também a matam.",
+      "feeding": "Pasta o biofilme, as microalgas, o detrito e os animais minúsculos incrustados na rocha e no vidro, de dia e de noite. Alimentar diretamente raramente funciona: alguns indivíduos aceitam um pedaço pequeno de misis ou camarão colocado sob um braço uma ou duas vezes por semana, muitos ignoram. O alimento de verdade vem da superfície de rocha madura do aquário.",
+      "behaviour": "Lenta e pacífica. Ignora corais, tridacnas, peixes e outros invertebrados, e percorre rocha e vidro a qualquer hora, muitas vezes descansando numa fenda. Convive com a maioria dos animais de recife, mas é presa do camarão-arlequim e pode ser beliscada por ermitões grandes, baiacus e peixes-porco. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
