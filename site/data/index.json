@@ -2,7 +2,7 @@
   "name": "ReefBase",
   "description": "Open catalog of reef aquarium livestock: taxonomy, care facts in metric units, texts and images. These static JSON files are the API; the website reads the same files.",
   "api_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "base_url": "https://inventmarine.github.io/reefbase/",
   "docs": {
     "html": "https://inventmarine.github.io/reefbase/#/developers",
@@ -37,11 +37,11 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 870,
-      "variants": 33,
+      "count": 864,
+      "variants": 27,
       "profiles": {
-        "basic": 847,
-        "curated": 23
+        "basic": 795,
+        "curated": 69
       },
       "subgroups": {
         "wrasse": 133,
@@ -49,7 +49,7 @@
         "butterflyfish": 71,
         "goby": 70,
         "damselfish": 55,
-        "tang": 54,
+        "tang": 48,
         "blenny": 42,
         "angelfish": 39,
         "anthias": 34,
@@ -80,18 +80,18 @@
       "path": "data/coral.json",
       "file": "coral.json",
       "count": 144,
-      "variants": 209,
+      "variants": 202,
       "profiles": {
-        "basic": 137,
-        "curated": 7
+        "basic": 136,
+        "curated": 8
       },
       "subgroups": {
         "lps": 55,
         "sps": 31,
-        "soft": 27,
+        "soft": 25,
         "other": 23,
+        "mushroom": 4,
         "zoanthid_palythoa": 4,
-        "mushroom": 2,
         "gorgonian": 1,
         "non_photosynthetic": 1
       }
@@ -102,7 +102,7 @@
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
       "count": 200,
-      "variants": 4,
+      "variants": 0,
       "profiles": {
         "basic": 196,
         "curated": 4
@@ -134,7 +134,7 @@
       "path": "data/anemone.json",
       "file": "anemone.json",
       "count": 12,
-      "variants": 4,
+      "variants": 1,
       "profiles": {
         "curated": 12
       },
@@ -162,13 +162,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1238,
+      "count": 1232,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 22,
+      "count": 63,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -178,14 +178,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 45,
+      "count": 91,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 9,
+      "count": 24,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

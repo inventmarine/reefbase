@@ -713,6 +713,578 @@
     "australiae"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "zebrasoma-desjardinii",
+   "base": "Zebrasoma desjardinii desjardini sailfin tang",
+   "colour_term": "desjardini sailfin tang",
+   "match": [
+    "desjardin",
+    "red sea sailfin",
+    "indian sailfin",
+    "sailfin tang"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "zebrasoma-velifer",
+   "base": "Zebrasoma velifer sailfin tang",
+   "colour_term": "sailfin tang",
+   "match": [
+    "velifer",
+    "sailfin tang",
+    "pacific sailfin"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "zebrasoma-scopas",
+   "base": "Zebrasoma scopas scopas tang",
+   "colour_term": "scopas tang",
+   "match": [
+    "scopas",
+    "brown tang",
+    "twotone tang",
+    "brushtail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zebrasoma-xanthurum",
+   "base": "Zebrasoma xanthurum purple tang",
+   "colour_term": "purple tang",
+   "match": [
+    "xanthurum",
+    "purple tang",
+    "yellowtail tang"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zebrasoma-rostratum",
+   "base": "Zebrasoma rostratum black longnose tang",
+   "colour_term": "black longnose tang",
+   "match": [
+    "rostratum",
+    "black tang",
+    "longnose"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zebrasoma-gemmatum",
+   "base": "Zebrasoma gemmatum gem tang",
+   "colour_term": "gem tang",
+   "match": [
+    "gemmatum",
+    "gem tang",
+    "spotted tang"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-leucosternon",
+   "base": "Acanthurus leucosternon powder blue tang",
+   "colour_term": "powder blue tang",
+   "match": [
+    "leucosternon",
+    "powder blue"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-japonicus",
+   "base": "Acanthurus japonicus powder brown tang",
+   "colour_term": "powder brown tang",
+   "match": [
+    "japonicus",
+    "powder brown",
+    "white-faced",
+    "whitefaced",
+    "gold rim",
+    "goldrim"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-nigricans",
+   "base": "Acanthurus nigricans gold rim tang",
+   "colour_term": "gold rim tang",
+   "match": [
+    "nigricans",
+    "gold rim",
+    "goldrim",
+    "whitecheek",
+    "white cheek",
+    "white-cheek",
+    "velvet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-leucosternon-x-nigricans",
+   "base": "Acanthurus leucosternon x nigricans powder purple tang hybrid",
+   "colour_term": "powder purple tang hybrid",
+   "match": [
+    "powder purple",
+    "hybrid",
+    "leucosternon x",
+    "x nigricans"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "naso-lituratus",
+   "base": "Naso lituratus naso tang",
+   "colour_term": "naso tang",
+   "match": [
+    "lituratus",
+    "naso tang",
+    "orangespine",
+    "orange spine",
+    "lipstick"
+   ],
+   "filters": "standard:Standard,male:Male"
+  },
+  {
+   "id": "naso-elegans",
+   "base": "Naso elegans blonde naso tang",
+   "colour_term": "blonde naso tang",
+   "match": [
+    "elegans",
+    "blonde naso",
+    "blond naso",
+    "elegant unicorn"
+   ],
+   "filters": "standard:Standard,male:Male"
+  },
+  {
+   "id": "naso-brevirostris",
+   "base": "Naso brevirostris spotted unicornfish",
+   "colour_term": "spotted unicornfish",
+   "match": [
+    "brevirostris",
+    "unicorn",
+    "short-nose",
+    "shortnose",
+    "spotted unicorn"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "naso-unicornis",
+   "base": "Naso unicornis bluespine unicornfish",
+   "colour_term": "bluespine unicornfish",
+   "match": [
+    "unicornis",
+    "bluespine",
+    "blue spine",
+    "unicorn"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "naso-vlamingii",
+   "base": "Naso vlamingii vlamingi tang",
+   "colour_term": "vlamingi tang",
+   "match": [
+    "vlaming",
+    "bignose",
+    "big nose",
+    "zebra unicorn"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "acanthurus-achilles",
+   "base": "Acanthurus achilles achilles tang",
+   "colour_term": "achilles tang",
+   "match": [
+    "achilles",
+    "red-tail",
+    "redtail"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "acanthurus-lineatus",
+   "base": "Acanthurus lineatus clown tang",
+   "colour_term": "clown tang",
+   "match": [
+    "lineatus",
+    "clown tang",
+    "lined surgeon",
+    "striped surgeon",
+    "blue-lined",
+    "bluelined",
+    "pyjama",
+    "pajama"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-sohal",
+   "base": "Acanthurus sohal sohal tang",
+   "colour_term": "sohal tang",
+   "match": [
+    "sohal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-coeruleus",
+   "base": "Acanthurus coeruleus atlantic blue tang",
+   "colour_term": "atlantic blue tang",
+   "match": [
+    "coeruleus",
+    "atlantic blue",
+    "blue tang"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "acanthurus-pyroferus",
+   "base": "Acanthurus pyroferus mimic tang",
+   "colour_term": "mimic tang",
+   "match": [
+    "pyroferus",
+    "mimic",
+    "chocolate",
+    "mimic tang"
+   ],
+   "filters": "standard:Standard,yellow_juvenile:Yellow juvenile"
+  },
+  {
+   "id": "ctenochaetus-strigosus",
+   "base": "Ctenochaetus strigosus kole tang",
+   "colour_term": "kole tang",
+   "match": [
+    "strigosus",
+    "kole",
+    "yellow eye",
+    "yelloweye",
+    "goldring",
+    "gold ring",
+    "spotted surgeon"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ctenochaetus-hawaiiensis",
+   "base": "Ctenochaetus hawaiiensis chevron tang",
+   "colour_term": "chevron tang",
+   "match": [
+    "hawaiiensis",
+    "chevron",
+    "black surgeon"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "ctenochaetus-tominiensis",
+   "base": "Ctenochaetus tominiensis tomini tang",
+   "colour_term": "tomini tang",
+   "match": [
+    "tominiensis",
+    "tomini",
+    "flametail",
+    "flame tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ctenochaetus-striatus",
+   "base": "Ctenochaetus striatus striated surgeonfish",
+   "colour_term": "striated surgeonfish",
+   "match": [
+    "striatus",
+    "striated",
+    "striped bristletooth",
+    "lined bristletooth",
+    "orange stripe",
+    "orange-stripe"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ctenochaetus-binotatus",
+   "base": "Ctenochaetus binotatus twospot bristletooth tang",
+   "colour_term": "twospot bristletooth tang",
+   "match": [
+    "binotatus",
+    "two spot",
+    "twospot",
+    "two-spot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ctenochaetus-flavicauda",
+   "base": "Ctenochaetus flavicauda whitetail bristletooth",
+   "colour_term": "whitetail bristletooth",
+   "match": [
+    "flavicauda",
+    "whitetail",
+    "white tail",
+    "white-tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ctenochaetus-truncatus",
+   "base": "Ctenochaetus truncatus gold ring bristletooth",
+   "colour_term": "gold ring bristletooth",
+   "match": [
+    "truncatus",
+    "gold ring",
+    "goldring",
+    "gold-ring",
+    "yellow eye",
+    "yellow-eye"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "prionurus-microlepidotus",
+   "base": "Prionurus microlepidotus australian sawtail",
+   "colour_term": "australian sawtail",
+   "match": [
+    "microlepidotus",
+    "sawtail",
+    "saw tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-chronixis",
+   "base": "Acanthurus chronixis mimic half black tang",
+   "colour_term": "mimic half black tang",
+   "match": [
+    "chronixis",
+    "mimic",
+    "half black",
+    "half-black"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-tristis",
+   "base": "Acanthurus tristis indian ocean mimic tang",
+   "colour_term": "indian ocean mimic tang",
+   "match": [
+    "tristis",
+    "mimic",
+    "indian ocean"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "acanthurus-triostegus",
+   "base": "Acanthurus triostegus convict tang",
+   "colour_term": "convict tang",
+   "match": [
+    "triostegus",
+    "convict",
+    "manini"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-chirurgus",
+   "base": "Acanthurus chirurgus doctorfish",
+   "colour_term": "doctorfish",
+   "match": [
+    "chirurgus",
+    "doctorfish",
+    "doctor fish",
+    "doctor tang"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-dussumieri",
+   "base": "Acanthurus dussumieri eyestripe surgeonfish",
+   "colour_term": "eyestripe surgeonfish",
+   "match": [
+    "dussumieri",
+    "eyestripe",
+    "eye-stripe",
+    "dussumier"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-nigricauda",
+   "base": "Acanthurus nigricauda epaulette surgeonfish",
+   "colour_term": "epaulette surgeonfish",
+   "match": [
+    "nigricauda",
+    "epaulette",
+    "blackstreak",
+    "black streak",
+    "eyeline"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-fowleri",
+   "base": "Acanthurus fowleri fowleri tang",
+   "colour_term": "fowleri tang",
+   "match": [
+    "fowleri",
+    "fowler"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-nigrofuscus",
+   "base": "Acanthurus nigrofuscus lavender tang",
+   "colour_term": "lavender tang",
+   "match": [
+    "nigrofuscus",
+    "lavender",
+    "brown surgeon",
+    "spot-cheeked",
+    "spotcheek"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-tennentii",
+   "base": "Acanthurus tennentii lieutenant tang",
+   "colour_term": "lieutenant tang",
+   "match": [
+    "tennent",
+    "lieutenant",
+    "doubleband",
+    "double band"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-mata",
+   "base": "Acanthurus mata elongate surgeonfish",
+   "colour_term": "elongate surgeonfish",
+   "match": [
+    "acanthurus mata",
+    "mata tang",
+    "elongate surgeon",
+    "yellowmask",
+    "yellow mask"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-guttatus",
+   "base": "Acanthurus guttatus whitespotted surgeonfish",
+   "colour_term": "whitespotted surgeonfish",
+   "match": [
+    "guttatus",
+    "whitespotted",
+    "white-spotted",
+    "white spotted",
+    "mustard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-olivaceus",
+   "base": "Acanthurus olivaceus orange shoulder tang",
+   "colour_term": "orange shoulder tang",
+   "match": [
+    "olivaceus",
+    "orange shoulder",
+    "orangeband",
+    "orange band",
+    "orange-band",
+    "orange-shoulder"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "acanthurus-bariene",
+   "base": "Acanthurus bariene bariene tang",
+   "colour_term": "bariene tang",
+   "match": [
+    "bariene",
+    "black-spot",
+    "blackspot",
+    "roundspot",
+    "eye-spot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-maculiceps",
+   "base": "Acanthurus maculiceps white-freckled surgeonfish",
+   "colour_term": "white-freckled surgeonfish",
+   "match": [
+    "maculiceps",
+    "freckled",
+    "black-eared",
+    "black eared",
+    "spot-face"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-blochii",
+   "base": "Acanthurus blochii ringtail surgeonfish",
+   "colour_term": "ringtail surgeonfish",
+   "match": [
+    "blochii",
+    "ringtail",
+    "ring tail",
+    "ring-tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-thompsoni",
+   "base": "Acanthurus thompsoni thompson's surgeonfish",
+   "colour_term": "thompson's surgeonfish",
+   "match": [
+    "thompson",
+    "chocolate surgeon",
+    "night surgeon",
+    "whitetail surgeon"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-xanthopterus",
+   "base": "Acanthurus xanthopterus yellowfin surgeonfish",
+   "colour_term": "yellowfin surgeonfish",
+   "match": [
+    "xanthopterus",
+    "yellowfin",
+    "yellow fin",
+    "yellow-fin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthurus-polyzona",
+   "base": "Acanthurus polyzona black-barred surgeonfish",
+   "colour_term": "black-barred surgeonfish",
+   "match": [
+    "polyzona",
+    "zebra tang",
+    "black-barred",
+    "blackbarred",
+    "black barred"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ricordea-florida",
+   "base": "Ricordea florida coral",
+   "colour_term": "ricordea florida",
+   "match": [
+    "ricordea",
+    "florida"
+   ],
+   "filters": "standard:Standard,orange:Orange,rainbow:Rainbow,blue:Blue,pink:Pink & Purple"
   }
  ]
 }

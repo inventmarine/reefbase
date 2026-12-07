@@ -108,57 +108,7 @@
       "behaviour": "Pacífico com os outros peixes, fora uma perseguição ocasional a outro pequeno planctívoro. Dentro do grupo, o macho se exibe quase o tempo todo e mantém as fêmeas na linha, e as fêmeas têm sua própria hierarquia. Machos brigam entre si, então mantenha um por grupo num aquário doméstico comum. Os grupos desovam ao entardecer em água aberta, mas as larvas não são criadas em aquários domésticos."
     }
   },
-  "variants": [
-    {
-      "id": "pseudanthias-squamipinnis--female",
-      "kind": "sex",
-      "origin_type": "wild",
-      "colors": [
-        "orange",
-        "yellow",
-        "violet"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Lyretail Anthias Female"
-          ],
-          "summary": "Smaller gold-orange fish with a violet stripe from the eye to the pectoral fin and no long dorsal filament. Most fish in a group are females."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anthias squamipinnis fêmea"
-          ],
-          "summary": "Peixe menor, laranja-dourado, com uma faixa violeta do olho até a nadadeira peitoral e sem o filamento longo na dorsal. A maioria do grupo é fêmea."
-        }
-      }
-    },
-    {
-      "id": "pseudanthias-squamipinnis--male",
-      "kind": "sex",
-      "origin_type": "wild",
-      "colors": [
-        "red",
-        "magenta",
-        "yellow"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Lyretail Anthias Male"
-          ],
-          "summary": "Larger red to magenta fish with a long filament on the dorsal fin, long tail tips and a red patch on the pectoral fin. Usually one per group."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anthias squamipinnis macho"
-          ],
-          "summary": "Peixe maior, vermelho a magenta, com um filamento longo na dorsal, pontas da cauda alongadas e uma mancha vermelha na peitoral. Em geral, um por grupo."
-        }
-      }
-    }
-  ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-08",
   "media": [
     {
       "id": "pseudanthias-squamipinnis-hero-01",

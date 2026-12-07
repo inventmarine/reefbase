@@ -55,6 +55,11 @@ Decide every structured field from the evidence plus your own knowledge of the s
 - `other_names` holds only names of the base species: common names, trade names and names in other languages.
   It never repeats the display name. Morph and locality names go to `variants`. Remove listing titles, breeder line
   names and shop-branded names (®, ™, a shop prefix, "- Wild", "& Shrimp Pair").
+- Never create a variant record without its own hero photo in `media`. The site must never show a text-only variant
+  (a name and a summary with no photo). Juveniles, sexes, colour forms and localities without a photo go in the species
+  text and, when there are at least 2 good web photos, as a chip in the Variants carousel (step 6), never in `variants`.
+  Named zoanthid strains are the only exception (see step 6). When a photo-less variant turns up in an existing record,
+  remove it and alias its id to the species in `site/data/aliases.json`.
 - Variants use the name hobbyists search for: a generic phenotype name (black, snowflake, misbar, longfin...) or an
   established hobby nickname (Black Ice, Frostbite, Lightning, Forest Fire). Drop ® and ™, shop or breeder prefixes,
   and shop- or breeder-branded line suffixes and grade names.
@@ -137,8 +142,8 @@ The photo component is `tools/photo/generate.py`. It takes the subject facts, a 
    - wrong anatomy: counts of bars, spots, legs or antennae; fin, tentacle or tip shapes; a look-alike species;
    - anything cut off by the frame edge, including antennae and tail tips;
    - the wrong view for the group (style guide, "Per group");
-   - a second animal or coral in focus, text, hands, or blue-only light;
-   - `near_copy: true`.
+   - a second animal or coral in focus, text, hands, or blue-only light.
+   The similarity score and `near_copy` flag are information for the review, not a reason to reject.
    Framing alone is not a reason to run another round.
 5. If the candidate fails, run again with `--note` naming the defect. At most 3 rounds (3 images).
    If the second 2.1 round still has wrong anatomy, run the third round with `--model gemini-3-pro-image` (Nano Banana Pro).
@@ -211,7 +216,7 @@ Facts that apply to every profile. Keep this list current: add a rule when a run
 and edit or delete a rule when it stops being true. State the fact only, not how it was found.
 
 - The schema limits `summary` to 160 characters for species and variants.
-- Visual identification belongs to the photo and to `subject.json`, not to the profile text. Variant summaries are the exception: they describe how the variant looks, because it has no photo yet.
+- Visual identification belongs to the photo and to `subject.json`, not to the profile text. Variant summaries follow the same rule: every variant has its own photo.
 - Anatomical details such as spine counts or edging thickness confuse readers. Use them only in `subject.json`.
 - `context.py` source letters change per species. A letter never identifies the same source across species.
 - The style source (`is_style_source: true`) is used for the look of photos only. Its texts and facts count as evidence like any other source.
@@ -236,7 +241,7 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Baseline `water` blocks are shop boilerplate (22.2–25.6 °C, SG 1.020–1.025). Use the group defaults unless the species really differs.
 - Baseline `native_range` is often empty or wrong: `central_pacific`, `indo_pacific` or `coral_sea` appear for species that do not reach them, and `red_sea` and `indian_ocean` are missing for widespread species. Set it from WoRMS or FishBase on every profile. Invasive ranges (lionfish in the Atlantic) go in the text only.
 - Baseline `other_names` can hold names of other species ("Blue Chromis" is *Chromis cyanea*; "Yellow Scopas Tang" is *Zebrasoma scopas*). Drop them.
-- Species whose sexes look different get one variant of kind `sex` per sex. The photo shows the sex with the most distinctive form.
+- Species whose sexes look different show both sexes as chips in the Variants carousel (step 6). They get a `sex` variant record only when that sex has its own approved hero photo. The species hero shows the sex with the most distinctive form.
 - Behaviour defaults: anthias and cleaner wrasses are `peaceful` with `harem` and `conspecific_aggressive`; tangs are at least `moderate` (white spot and velvet quarantine, algae diet); bicolor blennies are `reef_safe: with_caution` with `nips_corals`.
 - Jumpers: hawkfish (`yes`); tangs, combtooth blennies, firefish and shrimp gobies (at least `recommended`).
 - Feeding intervals longer than a day (adult lionfish, other large predators, corals fed weekly) go in the text, not in `frequency_per_day`. Planktivores and cleaner wrasses eat 3–5 times a day.

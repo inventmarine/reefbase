@@ -1,0 +1,126 @@
+{
+  "id": "naso-unicornis",
+  "profile": "curated",
+  "scientific_name": "Naso unicornis",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "worms_aphia_id": 219668,
+  "other_names": [
+    {
+      "name": "Unicorn Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Bluespine Unicorn Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Kala",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Naso"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 2000,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluespine Unicornfish"
+      ],
+      "summary": "One of the largest surgeonfish, a seaweed grazer that outgrows nearly every home aquarium. Only for public-aquarium-scale systems.",
+      "description": "In Hawaii it is the kala, a valued food fish whose tough skin was traditionally stretched over small coconut-shell knee drums. Across its range it browses leafy brown seaweed such as Sargassum in shallow, surge-swept water, and it is often seen in small groups along reef edges and in lagoons. It lives from the Red Sea and East Africa across the Indian Ocean and Pacific to Hawaii and French Polynesia, and wild fish can live for several decades. Reef keepers know it mostly as a juvenile, often sold as the unicorn tang, that grows into one of the largest fish in the family. It is often confused with Naso brevirostris and Naso annulatus.",
+      "care": "Only for public aquariums or private systems of at least 2000 litres and 300 cm in length, with long, open swimming room; wild adults reach about 70 cm and aquarium fish can pass 50 cm. All specimens are wild-caught, usually as small juveniles, and buying one without a plan for the adult is what most often goes wrong. Quarantine every new fish for several weeks against white spot (Cryptocaryon) and marine velvet, and acclimate it slowly. Keep one per tank. A fish this size needs strong flow, high oxygen and powerful filtration, and a diet short of algae leads to head and lateral line erosion. The blades at the tail base are large and fixed in place, so they snag nets and cut hands easily; move it in a container rather than a net. Cover the tank, because a startled tang can jump.",
+      "feeding": "A herbivore with a large appetite. Keep nori or other marine seaweed on a clip for most of the day and give two or three meals of a spirulina- or algae-based pellet or flake. Thawed mysis and mixed frozen seafood a few times a week help it keep weight. It will graze any ornamental macroalgae in the tank.",
+      "behaviour": "Peaceful with most fish from other families and leaves corals and invertebrates alone. It does not tolerate its own kind or other unicornfish in anything but a very large system. A constant swimmer that rests among large rocks at night. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Naso unicornis"
+      ],
+      "summary": "Um dos maiores peixes-cirurgiões, que pasta algas foliáceas e fica grande demais para quase todo aquário. Só para sistemas de aquário público.",
+      "description": "No Havaí é o kala, um peixe de consumo valorizado, cuja pele resistente era usada tradicionalmente no tampo de pequenos tambores de casca de coco tocados sobre o joelho. Em toda a sua área de ocorrência se alimenta de algas pardas foliáceas, como o Sargassum, em águas rasas com arrebentação, e costuma aparecer em pequenos grupos nas bordas de recife e em lagunas. Vive do mar Vermelho e da costa leste da África, pelo Índico e pelo Pacífico, até o Havaí e a Polinésia Francesa, e peixes selvagens podem viver várias décadas. Os aquaristas o conhecem principalmente como filhote, muitas vezes vendido como unicorn tang, que cresce até ser um dos maiores peixes da família. É confundido com frequência com o Naso brevirostris e o Naso annulatus.",
+      "care": "Só para aquários públicos ou sistemas particulares de pelo menos 2000 litros e 300 cm de comprimento, com muito espaço livre para nadar; adultos selvagens chegam a cerca de 70 cm e peixes de aquário podem passar de 50 cm. Todos os exemplares vêm da natureza, em geral como filhotes pequenos, e comprar um sem planejar o tamanho adulto é o erro mais comum. Faça quarentena de algumas semanas com cada peixe novo contra íctio (Cryptocaryon) e oodínio e aclimate devagar. Mantenha um por aquário. Um peixe desse tamanho precisa de fluxo forte, boa oxigenação e filtragem potente, e pouca alga na dieta leva à erosão da cabeça e da linha lateral (HLLE). As lâminas da base da cauda são grandes e fixas, enroscam no puçá e cortam a mão com facilidade; transfira o peixe num recipiente em vez de usar rede. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Herbívoro de grande apetite. Deixe nori ou outra alga marinha num prendedor durante boa parte do dia e ofereça duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas. Mysis e mix de frutos do mar congelados algumas vezes por semana ajudam a manter o peso. Ele come qualquer macroalga ornamental do aquário.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias e não mexe em corais nem invertebrados. Não tolera outros da mesma espécie nem outros peixes-unicórnio, a não ser em sistemas muito grandes. Nada o tempo todo e à noite descansa entre rochas grandes. Não se reproduz em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "naso-unicornis-hero-01",
+      "role": "hero",
+      "file": "media/naso-unicornis/hero-01-4f297c6d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Bluespine unicornfish swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Naso unicornis nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}
