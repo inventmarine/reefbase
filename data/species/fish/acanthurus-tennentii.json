@@ -113,5 +113,25 @@
       "behaviour": "Convive bem com peixes de outras famílias e é mais calmo que a maioria dos Acanthurus grandes, mas ainda defende seu espaço contra outros cirurgiões, principalmente os do mesmo gênero e de formato parecido. O espinho da cauda corta peixes e mãos. Passa o dia nadando de um lado a outro do aquário. Na natureza vive sozinho, em grupos ou em pequenos cardumes. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-tennentii-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-tennentii/hero-01-177d697c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Lieutenant tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Lieutenant tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
