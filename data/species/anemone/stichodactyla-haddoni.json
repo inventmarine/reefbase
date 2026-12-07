@@ -139,72 +139,25 @@
       "colour": "Tentáculos curtíssimos, como contas, verdes, cinza, bege ou creme, muitas vezes com manchas ou raios de tentáculos brancos ou coloridos; borda dobrada."
     }
   },
-  "variants": [
+  "updated_at": "2026-12-07",
+  "media": [
     {
-      "id": "stichodactyla-haddoni--green",
-      "kind": "morph",
-      "colors": [
-        "green"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Green Haddon's Carpet Anemone"
-          ],
-          "summary": "Tentacles in bright to metallic green, glowing strongly under blue light. The most common colour form in the trade."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona carpete haddoni verde"
-          ],
-          "summary": "Tentáculos verde vivo a verde metálico, com brilho forte sob luz azul. A forma de cor mais comum no comércio."
-        }
-      }
-    },
-    {
-      "id": "stichodactyla-haddoni--blue",
-      "kind": "morph",
-      "colors": [
-        "blue",
-        "turquoise"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Blue Haddon's Carpet Anemone"
-          ],
-          "summary": "Tentacles in blue to turquoise, sometimes with a paler disc. Rarer than the green form."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona carpete haddoni azul"
-          ],
-          "summary": "Tentáculos azuis a turquesa, às vezes com disco mais claro. Mais rara que a forma verde."
-        }
-      }
-    },
-    {
-      "id": "stichodactyla-haddoni--red",
-      "kind": "morph",
-      "colors": [
-        "red",
-        "orange"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Red Haddon's Carpet Anemone"
-          ],
-          "summary": "Tentacles in deep red to orange-red, sometimes with a green or yellow centre. Rare and much sought after; sold as red or metallic red carpets."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Anêmona carpete haddoni vermelha"
-          ],
-          "summary": "Tentáculos vermelho-escuros a vermelho-alaranjados, às vezes com centro verde ou amarelo. Rara e muito procurada; vendida como carpete red."
-        }
+      "id": "stichodactyla-haddoni-hero-01",
+      "role": "hero",
+      "file": "media/stichodactyla-haddoni/hero-01-f311afc4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A Haddon's carpet anemone spread flat on sand, its olive disc covered in short tentacles around a pale mouth.",
+        "pt-BR": "Uma anêmona-tapete de Haddon aberta rente à areia, com o disco oliva coberto de tentáculos curtos ao redor da boca clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
       }
     }
-  ],
-  "updated_at": "2026-12-07"
+  ]
 }

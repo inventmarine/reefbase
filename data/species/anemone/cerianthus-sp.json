@@ -140,5 +140,25 @@
       "colour": "Coroa de tentáculos longos e finos, laranja, marrons, roxos, pretos ou creme, muitas vezes listrados, ao redor de tentáculos internos curtos."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "cerianthus-sp-hero-01",
+      "role": "hero",
+      "file": "media/cerianthus-sp/hero-01-51935795.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A tube anemone with a crown of very long, thin cream tentacles and short purple inner tentacles rising from the sand of a reef aquarium.",
+        "pt-BR": "Uma anêmona-de-tubo com uma coroa de tentáculos creme muito longos e finos e tentáculos internos roxos curtos, saindo da areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }
