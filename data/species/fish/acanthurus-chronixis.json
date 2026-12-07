@@ -1,0 +1,103 @@
+{
+  "id": "acanthurus-chronixis",
+  "profile": "curated",
+  "scientific_name": "Acanthurus chronixis",
+  "authority": "Randall, 1960",
+  "rank": "species",
+  "worms_aphia_id": 272959,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Chronixis Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Kapingamarangi Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Half Black Mimic Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chronixis Tang"
+      ],
+      "summary": "Little-known surgeonfish confirmed only from one Micronesian atoll. Fish sold under this name are usually juvenile mimic tangs.",
+      "description": "A surgeonfish known from very few specimens. John Randall described it in 1960 from Kapingamarangi Atoll, in the Caroline Islands, where the type was taken at 6 m over mixed coral and sand in a reef pass, and it has been confirmed from nowhere else; its colours in life have never been recorded. Because its known range is so small, it is listed as Vulnerable on the IUCN Red List. Reports from Japan and Taiwan are thought to be juveniles of the mimic tang (Acanthurus pyroferus), and the same is true of most aquarium fish sold under this name: the half-black juvenile of the mimic tang is sold under this name. Anyone offered one should check the identification. It is confused with Acanthurus pyroferus and with the half-black angelfish (Centropyge vrolikii) that the mimic tang's young copy.",
+      "care": "Almost nothing is known about this species in aquariums, so its care follows that of other algae-grazing Acanthurus of its size. That means a mature reef or fish-only tank of at least 600 litres and about 180 cm in length for a fish that can reach 28 cm, with open swimming room and rock to graze. All specimens are wild-caught. The one thing that most often goes wrong is a wrong identification: most fish sold under this name are mimic tangs, which need the same care but grow less. Quarantine every new fish for several weeks against white spot and velvet. Keep one per tank. Cover the tank, because a frightened tang can jump.",
+      "feeding": "Its natural diet has not been studied. Feed it as other algae-grazing Acanthurus: keep marine algae on offer, such as a sheet of nori on a clip, and give two or three small meals of a seaweed-based pellet or flake, with thawed mysis or mixed frozen food a few times a week.",
+      "behaviour": "Its behaviour has not been described. Like related Acanthurus, expect it to get on with fish from other families but to chase other tangs, above all those of a similar shape, so keep one per tank. The tail spine can cut fish and hands. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chronixis tang"
+      ],
+      "summary": "Cirurgião pouco conhecido, confirmado só num atol da Micronésia. Os peixes vendidos com esse nome costumam ser mimic tangs jovens.",
+      "description": "Um peixe-cirurgião conhecido por pouquíssimos exemplares. John Randall o descreveu em 1960 a partir do atol de Kapingamarangi, nas ilhas Carolinas, onde o exemplar-tipo foi coletado a 6 m, sobre corais e areia, numa passagem do recife, e ele não foi confirmado em nenhum outro lugar; as cores do peixe vivo nunca foram registradas. Por ter uma área de ocorrência conhecida tão pequena, está na categoria Vulnerável da Lista Vermelha da IUCN. Registros do Japão e de Taiwan provavelmente são jovens de mimic tang (Acanthurus pyroferus), e o mesmo vale para a maioria dos peixes de aquário vendidos com esse nome: o jovem half black do mimic tang é vendido com esse nome. Se alguém oferecer um, confira a identificação. É confundido com Acanthurus pyroferus e com o half-black angelfish (Centropyge vrolikii), que os jovens do mimic tang imitam.",
+      "care": "Quase nada se sabe sobre esta espécie em aquário, então os cuidados seguem os de outros Acanthurus raspadores de algas do mesmo porte. Isso significa um aquário maduro, reef ou só de peixes, de pelo menos 600 litros e cerca de 180 cm de comprimento para um peixe que pode chegar a 28 cm, com espaço livre para nadar e rocha para raspar. Todos os exemplares vêm da natureza. O erro mais comum é a identificação errada: a maioria dos peixes vendidos com esse nome é mimic tang, que tem os mesmos cuidados mas cresce menos. Faça quarentena de algumas semanas com cada peixe novo contra íctio e oodínio. Mantenha um por aquário. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "A dieta na natureza não foi estudada. Alimente como os outros Acanthurus raspadores de algas: deixe alga marinha disponível, como uma folha de nori num prendedor, e ofereça duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas, com mysis ou mix de congelados algumas vezes por semana.",
+      "behaviour": "O comportamento não foi descrito. Como nos Acanthurus aparentados, espere que conviva com peixes de outras famílias mas persiga outros cirurgiões, principalmente os de formato parecido, então mantenha um por aquário. O espinho da cauda corta peixes e mãos. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-07"
+}

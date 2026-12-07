@@ -1,0 +1,134 @@
+{
+  "id": "acanthurus-coeruleus",
+  "profile": "curated",
+  "scientific_name": "Acanthurus coeruleus",
+  "authority": "Bloch & Schneider, 1801",
+  "rank": "species",
+  "worms_aphia_id": 159581,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Atlantic Blue Tang",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Caribbean Tang",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue Doctorfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cirurgião-azul",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Cirujano azul",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Atlantic Blue Tang"
+      ],
+      "summary": "Active Atlantic algae grazer that changes colour as it grows. It needs a long tank, quarantine against white spot and plenty of algae.",
+      "description": "A surgeonfish that changes its look completely as it grows, and one of the few tangs native to Brazilian waters. It ranges from New York and Bermuda through the Caribbean and the Gulf of Mexico to Brazil, and it also lives at Ascension Island in the central Atlantic. It feeds entirely on algae over coral reefs, rocky shores and seagrass, usually in small groups, and gathers to spawn in the late afternoon after high tide. At the Fernando de Noronha archipelago, juveniles run cleaning stations together with the doctorfish and the sergeant major, picking algae, loose skin and parasites off green turtles. Reef keepers value it as a reef-safe grazer that keeps film and hair algae down. Its English name is shared with Paracanthurus hepatus, the Pacific blue tang, a different fish, and on the reef it is often confused with the doctorfish (Acanthurus chirurgus) and the ocean surgeon (Acanthurus bahianus).",
+      "care": "A tang for keepers with some experience and a mature tank of at least 680 litres and about 180 cm in length, with open swimming room and rock to graze. All specimens are wild-caught. It grows fast and gets more territorial with age, so a juvenile bought for a smaller tank soon outgrows it. White spot (Cryptocaryon) is what most often goes wrong, so give every new fish several weeks of quarantine. Keep one per tank, and avoid other Acanthurus. Poor water and a diet short of algae lead to head and lateral line erosion. Fish in the wild can reach 39 cm, though 25 cm is a more usual adult size. Cover the tank, because it can jump.",
+      "feeding": "A strict herbivore in the wild. Keep marine algae on offer all day, such as a sheet of nori on a clip, and give two or three small meals of a seaweed-based pellet or flake. Thawed mysis and mixed frozen foods once or twice a week are fine as extras but should not replace the algae. It usually starts eating quickly.",
+      "behaviour": "Peaceful with most fish from other families, but territorial towards other surgeonfish, above all its own kind and other Acanthurus, and less tolerant as it grows. In the wild it lives in small groups and gathers in spawning aggregations; in an aquarium, groups only work in very large systems. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cirurgião-azul"
+      ],
+      "summary": "Cirurgião pastador do Atlântico que muda de cor ao crescer. Precisa de aquário longo, quarentena contra o íctio e bastante alga.",
+      "description": "Um cirurgião que muda completamente de visual ao crescer e um dos poucos nativos do litoral brasileiro. Ocorre de Nova York e das Bermudas, pelo Caribe e pelo golfo do México, até o Brasil, e vive também na ilha de Ascensão, no meio do Atlântico. Come apenas algas em recifes de coral, costões rochosos e bancos de fanerógamas, geralmente em pequenos grupos, e se reúne para desovar no fim da tarde, depois da maré alta. No arquipélago de Fernando de Noronha, os jovens mantêm estações de limpeza junto com o barbeiro e o sargentinho, tirando algas, pele solta e parasitas de tartarugas-verdes. Os aquaristas o valorizam como pastador reef safe que controla filmes e algas filamentosas. O nome em inglês, blue tang, é o mesmo do Paracanthurus hepatus, o blue tang do Pacífico, que é outro peixe, e no recife é confundido com o barbeiro (Acanthurus chirurgus) e o Acanthurus bahianus.",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro de pelo menos 680 litros e cerca de 180 cm de comprimento, com espaço livre para nadar e rocha para raspar. Todos os exemplares vêm da natureza. Cresce rápido e fica mais territorial com a idade, então um jovem comprado para um aquário menor logo fica grande demais. O íctio (Cryptocaryon) é o problema mais comum, então faça quarentena de algumas semanas com cada peixe novo. Mantenha um por aquário e evite outros Acanthurus. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Na natureza pode chegar a 39 cm, mas 25 cm é um tamanho adulto mais comum. Tampe o aquário, porque ele pode pular.",
+      "feeding": "Na natureza é herbívoro estrito. Deixe alga marinha disponível o dia todo, como uma folha de nori presa num prendedor, e ofereça duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas. Mysis e mix de congelados uma ou duas vezes por semana podem entrar como complemento, sem substituir as algas. Costuma começar a comer rápido.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias, mas territorial com outros cirurgiões, principalmente os da mesma espécie e outros Acanthurus, e fica menos tolerante com a idade. Na natureza vive em pequenos grupos e se reúne em agregações para desovar; no aquário, grupos só funcionam em sistemas muito grandes. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-coeruleus-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-coeruleus/hero-01-b4eeb0db.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Atlantic blue tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Cirurgião-azul nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

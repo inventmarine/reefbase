@@ -1,0 +1,121 @@
+{
+  "id": "naso-elegans",
+  "profile": "curated",
+  "scientific_name": "Naso elegans",
+  "authority": "(Rüppell, 1829)",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "worms_aphia_id": 278005,
+  "other_names": [
+    {
+      "name": "Elegant Unicornfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blonde Naso",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blonde Lipstick Tang",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Naso"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blonde Naso Tang"
+      ],
+      "summary": "Large, active Indian Ocean unicornfish that grazes leafy seaweed. It needs a very long tank, careful quarantine and plenty of marine algae.",
+      "description": "For a long time this was not regarded as a species of its own. Indian Ocean unicornfish of this kind were counted as Naso lituratus, the Pacific naso tang, until taxonomists recognised them as a separate species under Rüppell's old name, Naso elegans. The two meet around Indonesia, and the trade still often sells them under shared names. Reef keepers value it as a steady, open-water swimmer that browses seaweed and leaves corals and invertebrates alone. In the wild it lives from the Red Sea and East Africa east to Indonesia, on lagoon and outer reefs, where it feeds mainly on leafy brown algae. Like every surgeonfish it carries a sharp, fixed blade on each side of the tail base. It is confused with Naso lituratus.",
+      "care": "A fish for experienced keepers with a mature reef or fish-only system of at least 1000 litres and about 240 cm in length, with long open swimming lanes; a juvenile soon outgrows a 180 cm tank. All specimens are wild-caught. White spot (Cryptocaryon) and marine velvet are what most often go wrong, so quarantine every new fish for several weeks and acclimate it slowly. Choose an alert, well-fed fish, because a thin one is hard to bring back. Keep one per tank, and only mix it with other large tangs in a very big system where they all go in on the same day. Strong flow, high oxygen and stable water keep it healthy, while a diet short of algae leads to head and lateral line erosion. It eats ornamental macroalgae, so grow those in a refugium. Cover the tank, because a startled tang can jump.",
+      "feeding": "A herbivore that needs a lot of plant food. Keep nori or other marine seaweed on a clip for most of the day and give two or three meals of a spirulina- or algae-based pellet or flake. Thawed mysis and mixed frozen seafood a few times a week help it keep weight but should stay a small part of the diet. Most new fish start eating within a few days.",
+      "behaviour": "Peaceful with most fish from other families. It does not tolerate its own kind or other Naso, Naso lituratus above all, and may chase tangs of a similar shape that are added after it. It swims the open water all day and sleeps in a large cave or overhang. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Naso blonde"
+      ],
+      "summary": "Peixe-unicórnio grande e ativo do oceano Índico, que pasta algas foliáceas. Precisa de aquário bem comprido, quarentena e muita alga marinha.",
+      "description": "Por muito tempo não foi tratado como uma espécie própria. Os peixes-unicórnio desse tipo do oceano Índico eram contados como Naso lituratus, o naso tang do Pacífico, até os taxonomistas reconhecerem que eram outra espécie, com o antigo nome dado por Rüppell, Naso elegans. As duas espécies se encontram na região da Indonésia, e o comércio ainda costuma vendê-las com nomes parecidos. Os aquaristas gostam dele por ser um nadador constante de água aberta, que pasta algas e não mexe em corais nem invertebrados. Na natureza vive do mar Vermelho e da costa leste da África até a Indonésia, em recifes de laguna e externos, onde come principalmente algas pardas foliáceas. Como todo peixe-cirurgião, tem de cada lado da base da cauda uma lâmina fixa e afiada. É confundido com o Naso lituratus.",
+      "care": "Peixe para aquaristas com experiência e um sistema maduro, reef ou só de peixes, de pelo menos 1000 litros e cerca de 240 cm de comprimento, com corredores livres para nadar; um jovem logo fica grande demais para um aquário de 180 cm. Todos os exemplares vêm da natureza. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns, então faça quarentena de algumas semanas com cada peixe novo e aclimate devagar. Escolha um peixe ativo e bem alimentado, porque um exemplar magro é difícil de recuperar. Mantenha um por aquário e só junte com outros cirurgiões grandes num sistema muito grande, com todos entrando no mesmo dia. Fluxo forte, boa oxigenação e água estável mantêm o peixe saudável, e pouca alga na dieta leva à erosão da cabeça e da linha lateral (HLLE). Ele come macroalgas ornamentais, então cultive essas algas no refúgio. Tampe o aquário, porque um cirurgião assustado pode pular.",
+      "feeding": "Herbívoro que precisa de muito alimento vegetal. Deixe nori ou outra alga marinha num prendedor durante boa parte do dia e ofereça duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas. Mysis e mix de frutos do mar congelados algumas vezes por semana ajudam a manter o peso, mas devem ser uma parte pequena da dieta. A maioria dos peixes novos começa a comer em poucos dias.",
+      "behaviour": "Pacífico com a maioria dos peixes de outras famílias. Não tolera outros da mesma espécie nem outros Naso, principalmente o Naso lituratus, e pode perseguir cirurgiões de corpo parecido colocados depois dele. Nada em água aberta o dia todo e dorme numa toca ou saliência grande. Não se reproduz em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "naso-elegans-hero-01",
+      "role": "hero",
+      "file": "media/naso-elegans/hero-01-914882e2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blonde naso tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Naso blonde nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}
