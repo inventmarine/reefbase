@@ -320,10 +320,10 @@ body { overflow-x: hidden; }
 .wp-nav:disabled { opacity: 0; pointer-events: none; }
 .wp-foot { display: flex; justify-content: space-between; align-items: center; gap: 6px 12px; font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; margin-top: 4px; flex-wrap: wrap; }
 .wp-more { color: var(--orange); font: 700 13px var(--body); text-decoration: none; }
-.wp-lb { position: fixed; inset: 0; background: rgba(8, 20, 36, .9); z-index: 100; display: none; place-items: center; padding: 24px 16px; }
+.wp-lb { position: fixed; inset: 0; background: rgba(0, 0, 0, .94); z-index: 100; display: none; place-items: center; padding: 24px 16px; }
 .wp-lb.open { display: grid; }
 .wp-lb figure { --stage-h: min(68vh, 640px); margin: 0; position: relative; width: min(92vw, 860px); }
-.wp-lb-img { display: block; height: var(--stage-h); border-radius: 12px; overflow: hidden; background: #0c2742; }
+.wp-lb-img { display: block; height: var(--stage-h); border-radius: 12px; overflow: hidden; background: #000; }
 .wp-lb-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .wp-lb figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #cfe0f0; font-size: 13px; margin-top: 10px; height: 44px; }
 .wp-lb figcaption > a { flex: none; align-self: center; background: var(--orange); color: #fff; text-decoration: none; font-weight: 700; padding: 8px 14px; border-radius: 99px; }
