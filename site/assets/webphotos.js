@@ -29,7 +29,7 @@
     if (opts.slug) {
       const m = morphOf(opts.slug);
       doc = { ...full, filters: full.filters.filter((f) => f.id === m), photos: full.photos.filter((p) => p.morph === m) };
-      if (!doc.photos.length) return 0;
+      if (!doc.photos.length) { renderSearchOnly(el, doc, opts); return 0; }
     }
     render(el, doc, opts);
     return doc.photos.length;
@@ -41,6 +41,20 @@
     const out = {};
     for (const p of doc?.photos || []) out[p.morph.replace(/_/g, '-')] ||= p;
     return out;
+  }
+
+  // Google Images search for the species, or for one variant of it ("purple monster Zoanthus zoanthid coral").
+  const searchUrl = (doc, label) => 'https://www.google.com/search?udm=2&q=' + encodeURIComponent(label ? `${label} ${doc.query}` : doc.query);
+
+  // A variant with no screened photos still gets a link to search Google Images for it.
+  function renderSearchOnly(el, doc, opts) {
+    if (!opts.label) return;
+    el.innerHTML = `
+      <section class="panel wp">
+        <div class="wp-head"><h2>Photos</h2></div>
+        <p class="wp-lead">No web photos of this ${opts.slug ? 'variant' : 'species'} are on the page yet.</p>
+        <div class="wp-foot"><span></span><a class="wp-more" target="_blank" rel="noopener" href="${esc(searchUrl(doc, opts.label))}">Search Google Images ↗</a></div>
+      </section>`;
   }
 
   function render(el, doc, opts = {}) {
@@ -79,8 +93,7 @@
         </button>`).join('');
       track.scrollLeft = 0;
       const f = doc.filters.find((x) => x.id === state.morph);
-      const q = f ? `${f.label.split(' & ')[0].toLowerCase()} ${doc.query}` : doc.query;
-      el.querySelector('.wp-more').href = 'https://www.google.com/search?udm=2&q=' + encodeURIComponent(q);
+      el.querySelector('.wp-more').href = searchUrl(doc, opts.label || (f ? f.label.split(' & ')[0].toLowerCase() : ''));
       requestAnimationFrame(updateNav);
     };
     el.querySelector('.wp-chips')?.addEventListener('click', (e) => {

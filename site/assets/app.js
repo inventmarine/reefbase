@@ -528,7 +528,7 @@
       </div>`;
     fillVcardThumbs(app);
     // Web photos of the strain show under its own photo; a strain without one shows them in place of the empty slot.
-    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
+    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
   }
 
   // Every designer clownfish morph, grouped by parent species, plus the hybrid crosses.
