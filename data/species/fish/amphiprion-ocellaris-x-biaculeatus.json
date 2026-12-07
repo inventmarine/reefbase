@@ -1,0 +1,121 @@
+{
+  "id": "amphiprion-ocellaris-x-biaculeatus",
+  "scientific_name": "Amphiprion ocellaris x biaculeatus",
+  "rank": "hybrid",
+  "hybrid_of": [
+    "amphiprion-ocellaris",
+    "amphiprion-biaculeatus"
+  ],
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Ocellaris x Maroon Hybrid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mai Tai",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço mai tai",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mai Tai Clownfish"
+      ],
+      "summary": "Rare captive-bred cross of an orange ocellaris and a white-stripe maroon, with a deep red-orange body and three white bars.",
+      "description": "One of the most unlikely clownfish crosses: the small, gentle ocellaris and the large, forceful maroon clownfish, from opposite ends of the group. The cross came from a female orange ocellaris paired with a male white-stripe maroon, and the young combine the two: the colour leans to a deep red-orange between both parents, and the shape is sturdier than an ocellaris. It is produced in small numbers and is easily confused with a dark ocellaris or a young maroon.",
+      "care": "Hardy and eats prepared food, as both parents do. Allow at least 100 litres, because adults grow larger than an ocellaris. Keep it as the only clownfish, or as a pair, and watch for maroon-like territorial behaviour as it grows. An anemone is optional.",
+      "feeding": "An omnivore. Offer small portions two or three times a day of marine pellets or flakes and thawed frozen foods such as mysis and brine shrimp, with some algae-based food.",
+      "behaviour": "Temperament falls between the parents: usually calmer than a maroon, but more assertive than an ocellaris as it matures. It defends its home spot and does not tolerate other clownfish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço mai tai"
+      ],
+      "summary": "Cruzamento raro de cativeiro entre um ocellaris laranja e um maroon de faixas brancas, com corpo vermelho-alaranjado e três faixas brancas.",
+      "description": "Um dos cruzamentos de palhaço mais improváveis: o pequeno e manso ocellaris com o grande e enérgico maroon, de extremos opostos do grupo. O cruzamento veio de uma fêmea de ocellaris laranja com um macho de maroon de faixas brancas, e os filhotes misturam os dois: a cor fica num vermelho-alaranjado intenso entre os pais, e o corpo é mais robusto que o de um ocellaris. É produzido em pequenas quantidades e é facilmente confundido com um ocellaris escuro ou um maroon jovem.",
+      "care": "Resistente e aceita ração, como os dois pais. Reserve pelo menos 100 litros, porque os adultos crescem mais que um ocellaris. Mantenha-o como único palhaço, ou em casal, e observe se surge o comportamento territorial do maroon com o crescimento. A anêmona é opcional.",
+      "feeding": "Onívoro. Ofereça pequenas porções duas ou três vezes ao dia de ração marinha em grânulos ou flocos e congelados descongelados como mysis e artêmia, com um pouco de alimento à base de algas.",
+      "behaviour": "O temperamento fica entre os pais: em geral mais calmo que o maroon, mas mais assertivo que o ocellaris com a idade. Defende o seu canto e não tolera outros palhaços."
+    }
+  },
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "amphiprion-ocellaris-x-biaculeatus-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-ocellaris-x-biaculeatus/hero-01-6a7127ec.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Mai Tai clownfish with a deep red-orange body and three white bars in front of a bubble-tip anemone.",
+        "pt-BR": "Palhaço mai tai de corpo vermelho-alaranjado e três faixas brancas diante de uma anêmona bubble-tip."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

@@ -116,48 +116,101 @@
       "id": "amphiprion-percula--onyx",
       "kind": "morph",
       "colors": [
-        "orange",
         "black",
+        "orange",
         "white"
       ],
       "content": {
         "en": {
           "common_names": [
-            "Onyx Percula Clownfish"
+            "Onyx Percula Clownfish",
+            "Black Onyx Percula",
+            "Onyx Misbar Percula"
           ],
-          "summary": "Form with greatly widened black edging that can cover much of the body. It occurs naturally in Papua New Guinea and is bred in captivity."
+          "summary": "Form with greatly widened black edging that can cover much of the body. It occurs naturally in Papua New Guinea and is bred in captivity.",
+          "description": "Onyx percula have black edging so wide that it spreads over much of the orange, sometimes leaving orange only on the face, belly and fins. The form occurs in wild percula from Papua New Guinea and the Solomon Islands and is widely bred. Onyx misbars have broken bars. Onyx is also the base for other patterns: Onyx Picasso and Onyx Platinum are listed under Picasso and Platinum."
         },
         "pt-BR": {
           "common_names": [
-            "Percula onyx"
+            "Percula onyx",
+            "Percula onyx misbar"
           ],
-          "summary": "Forma com a borda preta muito larga, que pode cobrir boa parte do corpo. Ocorre na natureza em Papua-Nova Guiné e é criada em cativeiro."
+          "summary": "Forma com a borda preta muito larga, que pode cobrir boa parte do corpo. Ocorre na natureza em Papua-Nova Guiné e é criada em cativeiro.",
+          "description": "No percula onyx, a borda preta é tão larga que avança sobre boa parte do laranja, às vezes deixando laranja só no rosto, na barriga e nas nadadeiras. A forma existe em percula selvagens de Papua-Nova Guiné e das Ilhas Salomão e é muito criada em cativeiro. O onyx misbar tem faixas interrompidas. O onyx também é base para outros padrões: onyx picasso e onyx platinum aparecem junto de picasso e platinum."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-percula--onyx-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-percula/variant-onyx-923d49b6.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Onyx Percula Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percula onyx diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
       "id": "amphiprion-percula--picasso",
       "kind": "morph",
       "origin_type": "captive_bred",
       "colors": [
-        "orange",
         "white",
+        "orange",
         "black"
       ],
       "content": {
         "en": {
           "common_names": [
-            "Picasso Percula Clownfish"
+            "Picasso Percula Clownfish",
+            "Picasso Semi Percula",
+            "Picasso Special Percula",
+            "Onyx Picasso Percula",
+            "Picasso Helmet Percula"
           ],
-          "summary": "Bred form whose white bands spread into large irregular patches edged in black, so every fish has its own pattern."
+          "summary": "Bred form whose white bands spread into large irregular patches edged in black, so every fish has its own pattern.",
+          "description": "In a Picasso the white bars spread into a large white field broken by rounded orange islands, each rimmed in black, while the face stays orange. Semi picassos show the pattern only partly or on one side; special and premium are breeder grades with more white. Helmet fish have the head bar spread over the top of the head, and Onyx Picassos add the heavy black of the onyx form. Picassos with almost no orange left are Platinums."
         },
         "pt-BR": {
           "common_names": [
-            "Percula picasso"
+            "Percula picasso",
+            "Percula picasso semi",
+            "Percula onyx picasso"
           ],
-          "summary": "Forma de criação em que as faixas brancas se espalham em grandes manchas irregulares com borda preta, e cada peixe tem um desenho próprio."
+          "summary": "Forma de criação em que as faixas brancas se espalham em grandes manchas irregulares com borda preta, e cada peixe tem um desenho próprio.",
+          "description": "No picasso, as faixas brancas se espalham num grande campo branco interrompido por ilhas laranja arredondadas, cada uma contornada de preto, enquanto o rosto continua laranja. O picasso semi mostra o padrão só em parte ou de um lado; special e premium são classes de criador com mais branco. O helmet tem a faixa da cabeça espalhada sobre o alto da cabeça, e o onyx picasso soma o preto forte da forma onyx. Picassos quase sem laranja são platinum."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-percula--picasso-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-percula/variant-picasso-16c57085.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Picasso Percula Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percula picasso diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
       "id": "amphiprion-percula--platinum",
@@ -171,39 +224,73 @@
       "content": {
         "en": {
           "common_names": [
-            "Platinum Percula Clownfish"
+            "Platinum Percula Clownfish",
+            "Silver-Eye Platinum Percula",
+            "Onyx Platinum Percula",
+            "Platinum Blizzard Percula"
           ],
-          "summary": "Bred form that is almost entirely white, with orange on the face and black edges on the fins."
+          "summary": "Bred form that is almost entirely white, with orange on the face and black edges on the fins.",
+          "description": "Platinums were selected from Picasso percula until the white covered almost the whole body. Orange stays on the face and on the fin bases, and the fins keep black edges. Silver-eye fish have a pale iris, Onyx Platinums heavier black on the fins, and Blizzard fish a few dark specks in the white."
         },
         "pt-BR": {
           "common_names": [
-            "Percula platinum"
+            "Percula platinum",
+            "Percula platinum silver-eye",
+            "Percula onyx platinum"
           ],
-          "summary": "Forma de criação quase toda branca, com laranja no rosto e borda preta nas nadadeiras."
+          "summary": "Forma de criação quase toda branca, com laranja no rosto e borda preta nas nadadeiras.",
+          "description": "O platinum foi selecionado a partir do percula picasso até o branco cobrir quase todo o corpo. O laranja fica no rosto e na base das nadadeiras, que mantêm a borda preta. O silver-eye tem a íris clara, o onyx platinum tem mais preto nas nadadeiras e o blizzard tem alguns pontinhos escuros no branco."
         }
-      }
+      },
+      "media": [
+        {
+          "id": "amphiprion-percula--platinum-hero-01",
+          "role": "hero",
+          "file": "media/amphiprion-percula/variant-platinum-288503a2.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "Platinum Percula Clownfish in front of a magnificent anemone in a reef aquarium.",
+            "pt-BR": "Percula platinum diante de uma anêmona magnífica em um aquário marinho."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "gemini-nano-banana-2.1",
+            "prompt_id": "catalog-hero-v2",
+            "generated_at": "2026-12-07",
+            "status": "approved"
+          }
+        }
+      ]
     },
     {
       "id": "amphiprion-percula--longfin",
       "kind": "morph",
       "origin_type": "captive_bred",
+      "colors": [
+        "orange",
+        "white",
+        "black"
+      ],
       "content": {
         "en": {
           "common_names": [
             "Longfin Percula Clownfish"
           ],
-          "summary": "Bred form with long, flowing fins. It swims more slowly and does best with calm tankmates and moderate flow."
+          "summary": "Bred form with long, flowing fins. It swims more slowly and does best with calm tankmates and moderate flow.",
+          "description": "Longfin percula have lengthened dorsal, anal, pelvic and tail fins, with the black fin edges of the percula carried out along the longer fins. The trait combines with other percula forms, such as Picasso. The long fins slow the fish down and tempt nippy tankmates, so keep them with peaceful fish and moderate flow."
         },
         "pt-BR": {
           "common_names": [
             "Percula longfin"
           ],
-          "summary": "Forma de criação com nadadeiras longas e esvoaçantes. Nada mais devagar e se dá melhor com companheiros calmos e fluxo moderado."
+          "summary": "Forma de criação com nadadeiras longas e esvoaçantes. Nada mais devagar e se dá melhor com companheiros calmos e fluxo moderado.",
+          "description": "O percula longfin tem as nadadeiras dorsal, anal, pélvicas e caudal alongadas, com a borda preta típica do percula acompanhando as nadadeiras mais longas. A característica se combina com outras formas de percula, como o picasso. As nadadeiras longas deixam o peixe mais lento e atraem companheiros beliscadores, então mantenha-o com peixes pacíficos e fluxo moderado."
         }
       }
     }
   ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "media": [
     {
       "id": "amphiprion-percula-hero-01",
