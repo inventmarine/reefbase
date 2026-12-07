@@ -406,7 +406,6 @@
           ${ok('At least 1200 px on the short side, JPEG, PNG, HEIC or WebP')}
           ${no('Photos you did not take yourself, including store or website photos')}
           ${no('People, faces, hands, text, logos or watermarks')}
-          ${no('Edited colours or AI-generated or AI-enhanced images')}
         </ul>
         <h3>The terms, in plain words</h3>
         <ul>
