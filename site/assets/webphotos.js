@@ -1,6 +1,6 @@
-/* reefbase "Colour variants" carousel: curated image-search photos of a species (site/data/web-photos/<id>.json).
+/* ReefBase "Colour variants" carousel: curated image-search photos of a species (site/data/web-photos/<id>.json).
    Thumbnails come from the search engine, the enlarged view hotlinks the original image, and every photo
-   links to the page it appears on. Nothing is copied to reefbase. */
+   links to the page it appears on. Nothing is copied to ReefBase. */
 (() => {
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const getJSON = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
