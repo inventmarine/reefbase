@@ -146,5 +146,25 @@
       "colour": "Tentáculos longos e afinados, bege, creme ou oliva, em geral com pontas roxas, rosa ou verdes; disco bege a oliva e coluna clara e dura."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "heteractis-crispa-hero-01",
+      "role": "hero",
+      "file": "media/heteractis-crispa/hero-01-c558e2ae.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A sebae anemone with dense tan tentacles tipped in violet, spreading over live rock and sand in a reef aquarium.",
+        "pt-BR": "Uma anêmona sebae com tentáculos bege densos de pontas violeta, espalhada sobre rocha viva e areia num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

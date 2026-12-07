@@ -125,5 +125,25 @@
       "colour": "Disco plano coberto de tentáculos minúsculos e ramificados, marrons, verdes ou cinza, muitas vezes com borda amarela, rosa, roxa ou azul contrastante."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "cryptodendrum-adhaesivum-hero-01",
+      "role": "hero",
+      "file": "media/cryptodendrum-adhaesivum/hero-01-f392e86e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A pizza anemone with a ruffled green disc edged by a band of short, bead-like pinkish tentacles, on live rock in a reef aquarium.",
+        "pt-BR": "Uma anêmona-pizza com disco verde ondulado, contornado por uma faixa de tentáculos curtos rosados em forma de conta, sobre rocha viva num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

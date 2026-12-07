@@ -217,5 +217,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "epicystis-crucifer-hero-01",
+      "role": "hero",
+      "file": "media/epicystis-crucifer/hero-01-5ca27438.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A rock flower anemone with an orange-red disc ringed by bumpy green-brown tentacle clusters, on sand in a reef aquarium.",
+        "pt-BR": "Uma anêmona rock flower com disco vermelho-alaranjado rodeado de tufos de tentáculos verde-amarronzados, sobre areia num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

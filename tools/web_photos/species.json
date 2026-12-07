@@ -542,6 +542,29 @@
     "augophyllum"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "isaurus-tuberculatus",
+   "base": "Isaurus tuberculatus zoanthid",
+   "colour_term": "isaurus zoanthid",
+   "match": [
+    "isaurus",
+    "snake polyp",
+    "tuberculatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acrozoanthus-sp",
+   "base": "Acrozoanthus",
+   "colour_term": "acrozoanthus",
+   "match": [
+    "acrozoanthus",
+    "stick zoa",
+    "tree zoa",
+    "australiae"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

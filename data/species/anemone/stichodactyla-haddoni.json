@@ -206,5 +206,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "stichodactyla-haddoni-hero-01",
+      "role": "hero",
+      "file": "media/stichodactyla-haddoni/hero-01-f311afc4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A Haddon's carpet anemone spread flat on sand, its olive disc covered in short tentacles around a pale mouth.",
+        "pt-BR": "Uma anêmona-tapete de Haddon aberta rente à areia, com o disco oliva coberto de tentáculos curtos ao redor da boca clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

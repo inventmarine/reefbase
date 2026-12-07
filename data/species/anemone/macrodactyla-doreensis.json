@@ -189,5 +189,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "macrodactyla-doreensis-hero-01",
+      "role": "hero",
+      "file": "media/macrodactyla-doreensis/hero-01-aae026a8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A long tentacle anemone with curling cream tentacles and an orange foot buried in the sand of a reef aquarium.",
+        "pt-BR": "Uma anêmona de tentáculos longos, com tentáculos creme enrolados e o pé laranja enterrado na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }

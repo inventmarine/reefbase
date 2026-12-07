@@ -136,5 +136,25 @@
       "colour": "Tentáculos longos e grossos, creme, bege ou verde-claros, com pontas inchadas rosa, roxas ou verdes; disco bege e coluna laranja, bege ou vermelha."
     }
   },
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "condylactis-gigantea-hero-01",
+      "role": "hero",
+      "file": "media/condylactis-gigantea/hero-01-d5753655.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A Condylactis anemone with long, thick tan tentacles and an orange column, sitting on sand by live rock in a reef aquarium.",
+        "pt-BR": "Uma anêmona Condylactis com tentáculos bege longos e grossos e coluna laranja, sobre a areia junto à rocha viva num aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
 }
