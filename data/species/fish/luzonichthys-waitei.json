@@ -1,0 +1,102 @@
+{
+  "id": "luzonichthys-waitei",
+  "profile": "curated",
+  "scientific_name": "Luzonichthys waitei",
+  "authority": "(Fowler, 1931)",
+  "rank": "species",
+  "worms_aphia_id": 212528,
+  "family": "Serranidae",
+  "other_names": [
+    {
+      "name": "Magenta Slender Anthias",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Magenta Slender Basslet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Waite's Splitfin",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Luzonichthys"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "frozen_brine",
+        "live_brine",
+        "frozen_mixed",
+        "frozen_mysis",
+        "flake"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Waitei Anthias"
+      ],
+      "summary": "Tiny, slender anthias that forms dense plankton-feeding swarms on outer reef slopes. Keep five or more, with calm fish and many small meals.",
+      "description": "Named after Edgar Waite, an English-born Australian zoologist, this is one of the slender anthias of the genus Luzonichthys, also called splitfins. It ranges from Aldabra and Astove in the Seychelles across the Indo-Pacific to Japan, Fiji and the Loyalty Islands. It lives mostly in shallow water, from about 1 to 55 metres, in groups on outer reef slopes, where it forms dense swarms that feed on zooplankton in the current. For reef keepers it offers a small, busy shoal for a peaceful reef, but it reaches the trade only now and then and needs extra care in its first weeks. It is often confused with Whitley's slender anthias (Luzonichthys whitleyi).",
+      "care": "For experienced keepers with a mature, peaceful reef of at least 250 litres. All specimens are wild-caught. Keep five or more together, since single fish and pairs tend to hide and fail. Add the group before larger or more active fish, and do not keep it with large, pushy anthias or aggressive fish. New arrivals are shy and may refuse food at first; losing fish to hunger in the first weeks is the usual problem. Give it strong water movement, open water to swim in, rockwork with caves to retreat to, and a cover on the tank.",
+      "feeding": "A planktivore with a very small mouth that feeds all day in the wild. Offer three to five small meals a day of copepods, newly hatched or enriched brine shrimp, small frozen plankton and finely chopped mysis; some fish learn to take flake and fine pellets later. A refugium with a live copepod population helps keep a group in good condition between meals.",
+      "behaviour": "Peaceful towards every tankmate and harmless to corals and invertebrates. It lives in shoals and is far more confident in a group of five or more. Males and females look alike, so the sexes in a group cannot be told apart when buying."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias waitei"
+      ],
+      "summary": "Anthias pequeno e esguio que forma enxames densos em encostas de recife. Mantenha cinco ou mais, com peixes calmos e muitas refeições pequenas.",
+      "description": "O nome homenageia Edgar Waite, zoólogo australiano nascido na Inglaterra, e este é um dos anthias esguios do gênero Luzonichthys. Ocorre de Aldabra e Astove, nas Seychelles, através do Indo-Pacífico até o Japão, Fiji e as ilhas Loyalty. Vive sobretudo em águas rasas, de cerca de 1 a 55 metros, em grupos nas encostas externas do recife, onde forma enxames densos que se alimentam de zooplâncton na correnteza. Para o aquarista, oferece um cardume pequeno e agitado para um aquário de recife tranquilo, mas só aparece no comércio de vez em quando e precisa de cuidado extra nas primeiras semanas. É confundido com frequência com o Luzonichthys whitleyi.",
+      "care": "Para aquaristas experientes com um aquário de recife maduro e tranquilo de pelo menos 250 litros. Todos os exemplares são selvagens. Mantenha cinco ou mais juntos, porque peixes sozinhos ou em dupla costumam se esconder e não se adaptar. Coloque o grupo antes de peixes maiores ou mais ativos, e não o mantenha com anthias grandes e briguentos nem com peixes agressivos. Recém-chegados são tímidos e podem recusar comida no início; perder peixes por fome nas primeiras semanas é o problema mais comum. Ofereça circulação forte, água livre para nadar, rochas com tocas para se abrigar e tampa no aquário.",
+      "feeding": "Planctívoro de boca muito pequena que se alimenta o dia todo na natureza. Ofereça de três a cinco refeições pequenas por dia de copépodes, náuplios ou artêmia enriquecida, plâncton congelado miúdo e mysis bem picado; alguns peixes passam a aceitar flocos e ração fina depois. Um refúgio com população de copépodes vivos ajuda a manter o grupo em boa forma entre as refeições.",
+      "behaviour": "Pacífico com todos os companheiros e inofensivo para corais e invertebrados. Vive em cardume e fica muito mais confiante num grupo de cinco ou mais. Machos e fêmeas são iguais, então não dá para escolher os sexos de um grupo na compra."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

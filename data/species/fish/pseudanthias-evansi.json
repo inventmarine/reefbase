@@ -1,0 +1,110 @@
+{
+  "id": "pseudanthias-evansi",
+  "profile": "curated",
+  "scientific_name": "Mirolabrichthys evansi",
+  "authority": "(Smith, 1954)",
+  "rank": "species",
+  "family": "Serranidae",
+  "synonyms": [
+    "Pseudanthias evansi"
+  ],
+  "other_names": [
+    {
+      "name": "Yellowback Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowtail Fairy Basslet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Evan's Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pseudanthias evansi",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 312504,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Mirolabrichthys"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Evansi Anthias"
+      ],
+      "summary": "Indian Ocean shoaling anthias that is shy and slow to accept prepared food. Best for experienced keepers with a large, calm reef.",
+      "description": "An Indian Ocean fish through and through: it lives from East Africa to the Andaman Sea and the Cocos-Keeling and Christmas Islands, and nowhere in the Pacific. There it forms large shoals along the upper edges of drop-offs and in outer lagoons, rising toward the surface at times to pick zooplankton. Recent work moved it from Pseudanthias to Mirolabrichthys, so it is still often sold as Pseudanthias evansi. In a reef tank a group gives the same constant movement in mid-water, but it is one of the more sensitive anthias in the trade and rewards patient keepers rather than quick buyers. It is commonly confused with the purple queen anthias (Mirolabrichthys tuka) and with Bartlett's anthias (Nemanthias bartlettorum).",
+      "care": "For experienced keepers with a mature tank of at least 400 litres for a small group; a single fish manages in less, but the species shows its best side in company. All specimens are wild-caught. New arrivals are often shy and refuse frozen food, so the usual failure is a fish that never starts eating. Choose fish that already feed, keep the tankmates calm, and offer live or frozen copepods during quarantine. Males and females are hard to tell apart, so buy a group of small fish and let them sort out their own ranks instead of trying to pick sexes. Two males in one tank fight. Give caves to hide in, open water to swim, and a lid.",
+      "feeding": "Feed four or more small meals a day of copepods, enriched brine shrimp, mysis and fine frozen mixes. Live copepods or brine shrimp are often needed to get new fish going; flake and small pellets can follow once they feed well. A refugium that releases copepods into the display helps a lot with this species. Feed where it can reach the food before faster tankmates.",
+      "behaviour": "Peaceful and easily bullied, so pick quiet tankmates. It lives in harems led by one male, and like all anthias it starts life female, with the dominant fish changing sex when the group has no male. Males fight each other in home tanks, which is why introducing all the fish on one day keeps squabbles down. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias evansi"
+      ],
+      "summary": "Anthias de cardume do oceano Índico, tímido e lento para aceitar ração. Melhor para aquaristas experientes com aquário grande e tranquilo.",
+      "description": "É um peixe só do oceano Índico: vive da África Oriental ao mar de Andamão e às ilhas Cocos-Keeling e Christmas, e não chega ao Pacífico. Lá forma grandes cardumes na parte alta dos paredões e em lagoas externas, subindo às vezes perto da superfície para catar zooplâncton. Um estudo recente o passou de Pseudanthias para Mirolabrichthys, então ainda é vendido muitas vezes como Pseudanthias evansi. No aquário marinho, um grupo traz o mesmo movimento constante no meio da coluna d'água, mas é um dos anthias mais sensíveis do comércio e recompensa o aquarista paciente, não a compra por impulso. É confundido com frequência com o anthias purple queen (Mirolabrichthys tuka) e com o anthias bartlettorum (Nemanthias bartlettorum).",
+      "care": "Para aquaristas experientes com aquário maduro de pelo menos 400 litros para um grupo pequeno; um peixe sozinho se vira em menos, mas a espécie mostra o melhor em grupo. Todos os exemplares são selvagens. Os recém-chegados costumam ser tímidos e recusar congelados, então o problema mais comum é o peixe que nunca começa a comer. Escolha peixes que já estejam comendo, mantenha companheiros calmos e ofereça copépodes vivos ou congelados na quarentena. Machos e fêmeas são difíceis de distinguir, por isso compre um grupo de peixes pequenos e deixe que eles definam a hierarquia, em vez de tentar escolher o sexo. Dois machos no mesmo aquário brigam. Dê tocas para se esconder, água livre para nadar e tampe o aquário.",
+      "feeding": "Dê quatro ou mais refeições pequenas por dia de copépodes, artêmia enriquecida, mysis e misturas congeladas finas. Muitas vezes é preciso copépode ou artêmia vivos para o peixe novo começar a comer; flocos e ração pequena em grânulos vêm depois, quando ele já come bem. Um refúgio que solte copépodes no aquário principal ajuda muito com esta espécie. Alimente num ponto onde ele chegue antes dos companheiros mais rápidos.",
+      "behaviour": "Pacífico e fácil de intimidar, então escolha companheiros tranquilos. Vive em haréns liderados por um macho e, como todo anthias, começa a vida como fêmea; o peixe dominante muda de sexo quando o grupo fica sem macho. Machos brigam entre si em aquários domésticos, por isso coloque o grupo todo ao mesmo tempo para reduzir as brigas. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

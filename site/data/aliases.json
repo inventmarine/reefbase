@@ -310,6 +310,26 @@
       "replaced_by": "zebrasoma-velifer",
       "since": "2026-12-08",
       "reason": "text-only variant removed"
+    },
+    "pseudanthias-tuka": {
+      "replaced_by": "mirolabrichthys-tuka",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias tuka is now Mirolabrichthys tuka."
+    },
+    "pseudanthias-ignitus": {
+      "replaced_by": "nemanthias-ignitus",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias ignitus is now Nemanthias ignitus."
+    },
+    "pseudanthias-aurulentus": {
+      "replaced_by": "pyronotanthias-aurulentus",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias aurulentus is now Pyronotanthias aurulentus."
+    },
+    "pseudanthias-kashiwae": {
+      "replaced_by": "pseudanthias-cooperi",
+      "since": "2026-12-08",
+      "reason": "WoRMS treats Pseudanthias kashiwae as a synonym of Pseudanthias cooperi."
     }
   }
 }

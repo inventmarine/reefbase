@@ -1,0 +1,104 @@
+{
+  "id": "pseudanthias-huchtii",
+  "profile": "curated",
+  "scientific_name": "Pseudanthias huchtii",
+  "authority": "(Bleeker, 1857)",
+  "rank": "species",
+  "family": "Serranidae",
+  "other_names": [
+    {
+      "name": "Threadfin Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red-cheeked Fairy Basslet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red-cheeked Anthias",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 277458,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Huchtii Anthias"
+      ],
+      "summary": "Shallow-reef anthias from the western Pacific, hardier than most deep species. Males are territorial; keep one with several females in a large tank.",
+      "description": "Unlike the many anthias that live on deep walls, this one is a shallow-water fish, found from about 3 to 30 metres around coral outcrops on clear outer reef slopes. Its range runs from the Moluccas and the Philippines to Vanuatu, south to the Great Barrier Reef and east to Palau. Pieter Bleeker described it in 1857 and named it after Willem van der Hucht, a Dutch planter and collector. Males hold territories and guard harems of females, and the fish lives singly or in small groups rather than big shoals. Because it comes from shallow water, it skips the decompression problems of deep-reef anthias and usually settles well, which makes it a good choice for keepers new to the group.",
+      "care": "For keepers with a stable, mature tank of at least 400 litres and the time to feed several times a day. It tolerates normal reef lighting better than deep-water anthias. All specimens are wild-caught. Males are territorial and become pushy as they mature, so keep one male with three or more females, or a single fish, and give the tank enough rockwork to break up sight lines. Two males in the same tank almost always fight. Underfeeding is still the main cause of slow decline. Cover the tank, because anthias jump.",
+      "feeding": "A planktivore that should get three to five small meals a day: thawed mysis, enriched brine shrimp, copepods and chopped seafood, plus small pellets or flakes, which it usually takes readily.",
+      "behaviour": "Peaceful towards most other fish and safe with corals and invertebrates, but males defend a territory and can chase other anthias and small planktivores. The male keeps a harem of females, which are smaller than he is. All fish start as females, and the top female changes into a male if the male is lost. Keep one male per tank unless it is very large. It has not been bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias huchtii"
+      ],
+      "summary": "Anthias de recife raso do Pacífico ocidental, mais resistente que as espécies fundas. Machos são territoriais; mantenha um com várias fêmeas.",
+      "description": "Ao contrário de muitos anthias que vivem em paredões fundos, este é um peixe de água rasa, encontrado de uns 3 a 30 metros em volta de formações de coral em encostas externas de água limpa. Ocorre das Molucas e das Filipinas até Vanuatu, ao sul até a Grande Barreira de Corais e a leste até Palau. Pieter Bleeker o descreveu em 1857 e deu o nome em homenagem a Willem van der Hucht, fazendeiro e colecionador holandês. Os machos defendem territórios e guardam haréns de fêmeas, e a espécie vive sozinha ou em grupos pequenos, não em grandes cardumes. Como vem de água rasa, escapa dos problemas de descompressão dos anthias de recife fundo e costuma se adaptar bem, o que o torna uma boa opção para quem está começando com o grupo.",
+      "care": "Para quem tem um aquário maduro e estável de pelo menos 400 litros e tempo para alimentar várias vezes ao dia. Tolera a iluminação normal de um aquário de recife melhor que os anthias de água funda. Todos os exemplares são selvagens. Os machos são territoriais e ficam mandões quando amadurecem, então mantenha um macho com três ou mais fêmeas, ou um peixe sozinho, e monte rochas suficientes para quebrar a linha de visão. Dois machos no mesmo aquário quase sempre brigam. Pouca comida continua sendo a principal causa de definhamento. Tampe o aquário, porque anthias pulam.",
+      "feeding": "Planctívoro que deve receber de três a cinco refeições pequenas por dia: mysis, artêmia enriquecida, copépodes e frutos do mar picados, além de ração pequena em grânulos ou flocos, que ele costuma aceitar sem problema.",
+      "behaviour": "Pacífico com a maioria dos peixes e seguro com corais e invertebrados, mas os machos defendem território e podem perseguir outros anthias e pequenos planctívoros. O macho mantém um harém de fêmeas, que são menores que ele. Todos começam como fêmeas, e a fêmea dominante vira macho se o macho faltar. Mantenha um macho por aquário, a não ser que ele seja muito grande. Não foi reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

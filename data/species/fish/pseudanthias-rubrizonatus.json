@@ -1,0 +1,99 @@
+{
+  "id": "pseudanthias-rubrizonatus",
+  "profile": "curated",
+  "scientific_name": "Pseudanthias rubrizonatus",
+  "authority": "(Randall, 1983)",
+  "rank": "species",
+  "worms_aphia_id": 277477,
+  "family": "Serranidae",
+  "other_names": [
+    {
+      "name": "Tricolor Anthias",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Redband Anthias",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red-belted Anthias"
+      ],
+      "summary": "Hardy, mid-sized anthias that is pushy with its own kind and other anthias. Keep one male with several females and feed it several times a day.",
+      "description": "Many anthias crowd along continuous reef walls; this one gathers in groups around lone coral heads and patches of rubble. Its range runs from the Andaman Sea east to the Solomons, north to southern Japan and south to north-western Australia and the Great Barrier Reef. It lives from about 10 to more than 100 metres deep, and juveniles even settle in harbours and on silty rocky reefs. John E. Randall described it in 1983. In the aquarium it is known as one of the sturdier anthias, settling in and feeding without much fuss, but also as one of the bolder ones, ready to chase fish of its own kind and other anthias. It is often confused with Cooper's anthias (Pseudanthias cooperi) and, in South Africa, with Connell's anthias (Pseudanthias connelli).",
+      "care": "A good anthias for a keeper with a mature reef of at least 400 litres and time for several feeds a day. All specimens are wild-caught. Keep one male with three to five females; two males fight, and a single fish also does well. Because it chases other anthias, add it after more timid planktivores or choose tankmates from other families. Underfeeding is what most often goes wrong, even with a hardy species like this one. Give it rockwork with caves spread across the tank and open water in front of them, and cover the tank, since anthias jump.",
+      "feeding": "A planktivore that feeds in the current all day. Offer three to five small meals a day of thawed mysis, enriched brine shrimp, copepods and finely chopped seafood. Most fish move on to small pellets and flakes within days, which makes an automatic feeder a useful help between hand feeds.",
+      "behaviour": "Peaceful towards fish of other families and safe with corals and invertebrates. Inside the group the male displays and keeps the females in line, and the top female turns into a male if he is lost. It is more quarrelsome than most anthias towards its own kind and towards other anthias, so plan mixed anthias tanks with care."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias rubrizonatus"
+      ],
+      "summary": "Anthias resistente e de porte médio, briguento com a própria espécie e com outros anthias. Mantenha um macho com várias fêmeas e alimente várias vezes ao dia.",
+      "description": "Muitos anthias se aglomeram ao longo de paredões contínuos de recife; este se reúne em volta de cabeços de coral isolados e manchas de cascalho, do mar de Andamão às ilhas Salomão, ao norte até o sul do Japão e ao sul até o noroeste da Austrália e a Grande Barreira de Corais. Vive de uns 10 a mais de 100 metros de profundidade, e os jovens chegam a se fixar em portos e em costões rochosos com sedimento. John E. Randall o descreveu em 1983. No aquário tem fama de ser um dos anthias mais resistentes, que se adapta e come sem muita dificuldade, mas também um dos mais ousados, pronto para perseguir peixes da mesma espécie e outros anthias. É confundido com frequência com o anthias cooperi (Pseudanthias cooperi) e, na África do Sul, com o Pseudanthias connelli.",
+      "care": "Uma boa escolha para quem tem um aquário marinho maduro de pelo menos 400 litros e tempo para várias refeições por dia. Todos os exemplares são selvagens. Mantenha um macho com três a cinco fêmeas; dois machos brigam, e um peixe sozinho também vive bem. Como persegue outros anthias, coloque-o depois de planctívoros mais tímidos ou escolha companheiros de outras famílias. A falta de comida é o erro mais comum, mesmo numa espécie resistente como esta. Monte rochas com tocas espalhadas pelo aquário e água livre na frente delas, e tampe o aquário, porque anthias pulam.",
+      "feeding": "Planctívoro que se alimenta na correnteza o dia todo. Ofereça de três a cinco refeições pequenas por dia de mysis, artêmia enriquecida, copépodes e frutos do mar bem picados. A maioria passa a aceitar ração pequena em grânulos e flocos em poucos dias, e aí um alimentador automático ajuda entre uma refeição e outra.",
+      "behaviour": "Pacífico com peixes de outras famílias e seguro com corais e invertebrados. No grupo, o macho se exibe e mantém as fêmeas na linha, e a fêmea dominante vira macho se ele morre. É mais briguento que a maioria dos anthias com a própria espécie e com outros anthias, então planeje com cuidado um aquário com várias espécies de anthias."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "pseudanthias-bimaculatus",
+  "profile": "curated",
+  "scientific_name": "Pseudanthias bimaculatus",
+  "authority": "(Smith, 1955)",
+  "rank": "species",
+  "family": "Serranidae",
+  "other_names": [
+    {
+      "name": "Twospot Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Twinspot Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two-spot Basslet",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218274,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bimaculatus Anthias"
+      ],
+      "summary": "Deep-water anthias that settles well once acclimated. Males fight each other and other anthias, so keep one male in 450 litres or more.",
+      "description": "A deep-reef anthias with an unusual love life. It lives on steep coastal drop-offs from East Africa and the Maldives to Indonesia, at 20 to 100 metres and mostly around 40 to 54 metres. Where it shares a reef with the closely related Pseudanthias pleurotaenia the two may spawn at the same time and now and then produce hybrids, and researchers have found that its colour pattern is stronger where similar species live nearby, which may help females pick males of their own kind. Coming from dim water, new fish need a gentle start, but settled groups do well in reef tanks. It is commonly confused with Pseudanthias pleurotaenia and Pseudanthias lunulatus.",
+      "care": "For keepers with a mature, stable reef and the time to feed three or more times a day. Adults reach about 13 centimetres and the males are quarrelsome, so a group of one male and several females needs at least 450 litres with open water and plenty of shelter. All specimens are wild-caught from deep water; give new fish subdued light and shaded caves for the first weeks. The thing that most often goes wrong is a male bullying other anthias, or a second male in the same tank. Keep one male per tank, add the group at once, and use a lid.",
+      "feeding": "Feed three to five small meals a day of thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, and add small pellets once the fish feed well. Spread food across the tank so a dominant male cannot keep the females from eating.",
+      "behaviour": "Peaceful toward unrelated fish and safe with corals and invertebrates, but males are territorial toward each other and can harass other anthias. Groups are harems of one male and several females; all start female and the dominant female changes sex when the male is gone. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias bimaculatus"
+      ],
+      "summary": "Anthias de profundidade que se adapta bem depois da aclimatação. Machos brigam entre si e com outros anthias: um macho só, em 450 litros ou mais.",
+      "description": "Um anthias de recife profundo com uma vida amorosa curiosa. Vive em paredões costeiros íngremes da África Oriental e das Maldivas até a Indonésia, entre 20 e 100 metros e principalmente por volta de 40 a 54 metros. Onde divide o recife com o parente próximo Pseudanthias pleurotaenia, os dois podem desovar ao mesmo tempo e de vez em quando gerar híbridos, e pesquisadores observaram que o padrão de cores dele fica mais forte onde vivem espécies parecidas por perto, o que pode ajudar as fêmeas a escolher machos da própria espécie. Como vem de água com pouca luz, o peixe novo precisa de um começo tranquilo, mas grupos adaptados vão bem no aquário marinho. É confundido com frequência com Pseudanthias pleurotaenia e Pseudanthias lunulatus.",
+      "care": "Para quem tem um aquário marinho maduro e estável e tempo para alimentar três ou mais vezes ao dia. Os adultos chegam a uns 13 centímetros e os machos são briguentos, então um grupo de um macho e várias fêmeas precisa de pelo menos 450 litros com água livre e bastante abrigo. Todos os exemplares são selvagens, coletados em águas profundas; dê luz fraca e tocas sombreadas ao peixe novo nas primeiras semanas. O que mais dá errado é um macho perseguindo outros anthias, ou um segundo macho no mesmo aquário. Mantenha um macho por aquário, coloque o grupo de uma vez e tampe o aquário.",
+      "feeding": "Dê de três a cinco refeições pequenas por dia de mysis, artêmia enriquecida, copépodes e misturas congeladas finas, e acrescente ração pequena em grânulos quando os peixes estiverem comendo bem. Espalhe a comida pelo aquário para que um macho dominante não impeça as fêmeas de comer.",
+      "behaviour": "Pacífico com peixes que não sejam anthias e seguro com corais e invertebrados, mas os machos são territoriais entre si e podem perseguir outros anthias. Os grupos são haréns de um macho e várias fêmeas; todos começam como fêmeas e a fêmea dominante muda de sexo quando o macho some. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

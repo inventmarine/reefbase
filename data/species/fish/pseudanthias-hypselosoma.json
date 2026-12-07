@@ -1,0 +1,89 @@
+{
+  "id": "pseudanthias-hypselosoma",
+  "profile": "curated",
+  "scientific_name": "Pseudanthias hypselosoma",
+  "authority": "Bleeker, 1878",
+  "rank": "species",
+  "worms_aphia_id": 277460,
+  "family": "Serranidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Stocky Anthias"
+      ],
+      "summary": "Large, sturdy anthias from sheltered lagoon reefs. Takes prepared foods well but needs a big tank, a harem setup and several meals a day.",
+      "description": "Many anthias live on current-swept outer slopes; this one lives in groups on well-protected reefs in lagoons and bays, mostly between 6 and 50 metres deep, from the Maldives east to Samoa, north to Taiwan and the Ryukyu Islands and south to the Great Barrier Reef. Its scientific name, from Greek, means 'high body'. Reef keepers rate it among the more forgiving anthias: it usually takes frozen and dry foods quickly and settles well in an established reef, which makes it a sensible first anthias for someone with a large tank. Adults are among the bigger Pseudanthias, so it is not a fish for small systems. It can be confused with the lyretail anthias (Pseudanthias squamipinnis) and the squareback anthias (Pseudanthias pleurotaenia).",
+      "care": "A good first anthias for a keeper with a mature reef of at least 500 litres and time for several feeds a day. All specimens are wild-caught. Keep one male with three or more females; it behaves most naturally in a harem of six fish or more, and two males fight. Add the whole group at once. Underfeeding remains the main risk even though it eats readily: a fish this size needs food through the day. Quarantine new arrivals and buy fish you have seen eating. Give it open water to swim, caves and overhangs to retreat to, peaceful tankmates and a cover on the tank.",
+      "feeding": "A planktivore that accepts a wide range of foods. Offer three to five small meals a day of thawed mysis, enriched brine shrimp and chopped seafood, plus small pellets and flakes, which most fish take readily. That makes an automatic feeder a practical way to spread meals over the day.",
+      "behaviour": "Peaceful with fish of other families and safe with corals and invertebrates, but it should live with calm tankmates, as boisterous fish keep it hiding. Within the harem the male displays to the females and chases them gently, which is normal. All fish start as females, and the top female changes sex if the male is lost. Rival males fight."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias hypselosoma"
+      ],
+      "summary": "Anthias grande e resistente de recifes abrigados de laguna. Aceita bem ração, mas precisa de aquário grande, harém e várias refeições por dia.",
+      "description": "Muitos anthias vivem em encostas externas batidas pela correnteza; este vive em grupos em recifes bem protegidos de lagunas e baías, quase sempre entre 6 e 50 metros de profundidade, das Maldivas a Samoa, ao norte até Taiwan e as ilhas Ryukyu e ao sul até a Grande Barreira de Corais. O nome científico, do grego, significa 'corpo alto'. Os aquaristas o consideram um dos anthias mais tolerantes: costuma aceitar congelados e ração seca depressa e se adapta bem a um aquário estabelecido, o que faz dele uma boa primeira escolha para quem tem um aquário grande. Os adultos estão entre os maiores Pseudanthias, então não é peixe para sistemas pequenos. Pode ser confundido com o anthias squamipinnis (Pseudanthias squamipinnis) e o anthias pleurotaenia (Pseudanthias pleurotaenia).",
+      "care": "Uma boa primeira escolha de anthias para quem tem um aquário marinho maduro de pelo menos 500 litros e tempo para várias refeições por dia. Todos os exemplares são selvagens. Mantenha um macho com três ou mais fêmeas; um grupo de seis ou mais mostra o comportamento mais natural, e dois machos brigam. Coloque o grupo inteiro de uma vez. A falta de comida continua sendo o maior risco, mesmo comendo bem: um peixe desse tamanho precisa de alimento ao longo do dia. Faça quarentena e compre peixes que você viu comendo. Ofereça água livre para nadar, tocas e marquises para se abrigar, companheiros pacíficos e tampa no aquário.",
+      "feeding": "Planctívoro que aceita uma grande variedade de alimentos. Ofereça de três a cinco refeições pequenas por dia de mysis, artêmia enriquecida e frutos do mar picados, além de ração pequena em grânulos e flocos, que a maioria aceita logo. Por isso, um alimentador automático é uma forma prática de distribuir as refeições ao longo do dia.",
+      "behaviour": "Pacífico com peixes de outras famílias e seguro com corais e invertebrados, mas deve viver com companheiros calmos, porque peixes agitados o fazem se esconder. No harém o macho se exibe para as fêmeas e as persegue de leve, o que é normal. Todos começam como fêmeas, e a fêmea dominante muda de sexo se o macho morre. Machos rivais brigam."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

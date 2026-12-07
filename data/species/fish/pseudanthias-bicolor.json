@@ -1,0 +1,104 @@
+{
+  "id": "pseudanthias-bicolor",
+  "profile": "curated",
+  "scientific_name": "Nemanthias bicolor",
+  "authority": "(Randall, 1979)",
+  "rank": "species",
+  "family": "Serranidae",
+  "synonyms": [
+    "Pseudanthias bicolor"
+  ],
+  "other_names": [
+    {
+      "name": "Bicolour Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pseudanthias bicolor",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 1770896,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Nemanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bicolor Anthias"
+      ],
+      "summary": "Mid-sized, fairly hardy anthias from Mauritius to Hawaii. Keep a harem in 400 litres or more and feed it several times a day.",
+      "description": "Its range is unusually wide for an anthias: it is found from Mauritius in the Indian Ocean to the Hawaiian and Line Islands, north to the Ryukyus. Despite that range it is not an abundant fish. It lives in small groups over coral outcrops or near ledges and crevices on lagoon patch reefs and outer slopes, often where currents sweep the reef, at about 5 to 50 metres. Males put on a lively display for the females, raising the front of the dorsal fin as they swim. It now sits in the genus Nemanthias rather than Pseudanthias. In the aquarium it is one of the sturdier anthias, so a small harem is a realistic project in a mid-sized reef. It is commonly confused with Bartlett's anthias (Nemanthias bartlettorum).",
+      "care": "For keepers with a mature, stable reef of at least 400 litres for one male and several females, and the time to feed three or more times a day; adults reach about 13 centimetres and need open water to swim. All specimens are wild-caught. Underfeeding is what usually goes wrong. Keep one male per group unless the tank is very large, add the fish together or the females first, give caves and overhangs, and keep a lid on. Boisterous tankmates make it shy.",
+      "feeding": "Feed three to five small meals a day: thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, then small pellets and flake once the fish accept them. An automatic feeder or a copepod refugium helps keep it well fed between meals.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. It lives in harems with one male; all start as females and the dominant female becomes male when the group needs one. Males fight each other and display constantly to the females. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias bicolor"
+      ],
+      "summary": "Anthias de tamanho médio e bem resistente, das Maurícias ao Havaí. Mantenha um harém em 400 litros ou mais e alimente várias vezes ao dia.",
+      "description": "A área de ocorrência é muito ampla para um anthias: vai das Maurícias, no oceano Índico, às ilhas do Havaí e Line, e ao norte até as Ryukyu. Mesmo com essa área enorme, não é um peixe abundante. Vive em grupos pequenos sobre cabeços de coral ou perto de fendas e saliências em recifes de laguna e taludes externos, muitas vezes onde a correnteza passa, entre uns 5 e 50 metros. Os machos fazem uma exibição animada para as fêmeas, levantando a parte da frente da dorsal enquanto nadam. Hoje está no gênero Nemanthias, e não mais em Pseudanthias. No aquário é um dos anthias mais resistentes, então um pequeno harém é um projeto viável num aquário marinho médio. É confundido com frequência com o anthias bartlettorum (Nemanthias bartlettorum).",
+      "care": "Para quem tem um aquário marinho maduro e estável de pelo menos 400 litros para um macho e várias fêmeas, e tempo para alimentar três ou mais vezes ao dia; os adultos chegam a uns 13 centímetros e precisam de água livre para nadar. Todos os exemplares são selvagens. A falta de comida é o problema mais comum. Mantenha um macho por grupo, a não ser em aquários muito grandes, coloque os peixes juntos ou as fêmeas primeiro, monte tocas e saliências e tampe o aquário. Companheiros agitados o deixam tímido.",
+      "feeding": "Dê de três a cinco refeições pequenas por dia: mysis, artêmia enriquecida, copépodes e misturas congeladas finas, e depois ração pequena em grânulos e flocos quando os peixes aceitarem. Um alimentador automático ou um refúgio com copépodes ajuda a mantê-lo bem alimentado entre as refeições.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. Vive em haréns com um macho; todos começam como fêmeas e a fêmea dominante vira macho quando o grupo precisa de um. Machos brigam entre si e se exibem o tempo todo para as fêmeas. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

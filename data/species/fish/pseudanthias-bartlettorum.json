@@ -1,0 +1,101 @@
+{
+  "id": "pseudanthias-bartlettorum",
+  "profile": "curated",
+  "scientific_name": "Nemanthias bartlettorum",
+  "authority": "(Randall & Lubbock, 1981)",
+  "rank": "species",
+  "family": "Serranidae",
+  "synonyms": [
+    "Pseudanthias bartlettorum"
+  ],
+  "other_names": [
+    {
+      "name": "Bartlett's Fairy Basslet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pseudanthias bartlettorum",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 1908909,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Nemanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bartlett's Anthias"
+      ],
+      "summary": "Small Pacific anthias and one of the easier ones to keep. Suits a mature reef of 300 litres or more with feeding several times a day.",
+      "description": "A fish of remote Pacific islands: its range runs from Palau through Kosrae, Kwajalein and Nauru to the Line Islands of Kiribati, with a recent record from Tonga. There it gathers in large aggregations with only a few males among several dozen females and juveniles, feeding on plankton a few metres above the reef down to about 30 metres. The species name honours more than one person named Bartlett, which is what the plural ending -orum means. It is now placed in Nemanthias rather than Pseudanthias. For reef keepers its appeal is a small adult size and a better record in captivity than many anthias, so a harem fits a mid-sized reef. It is commonly confused with the bicolor anthias (Nemanthias bicolor) and the evansi anthias (Mirolabrichthys evansi).",
+      "care": "A reasonable first anthias for a keeper with a mature, stable reef and the time to feed several times a day. A group of one male and three or more females needs at least 300 litres with open swimming space; a single fish manages in less. All specimens are wild-caught. Too few meals is what most often goes wrong, so plan the feeding routine before buying. Add the females first or the whole group together, keep only one male unless the tank is very large, give caves in the rockwork, and use a lid, since anthias jump.",
+      "feeding": "Offer three to five small meals a day of thawed mysis, enriched brine shrimp, copepods and frozen mixes for planktivores. Most fish learn to take small pellets and flake. An automatic feeder or a refugium full of copepods helps on days with fewer meals.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. Groups are harems with one male; all fish start female, and when the male is lost the dominant female takes his place within weeks. Males fight each other in home-sized tanks. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias bartlettorum"
+      ],
+      "summary": "Anthias pequeno do Pacífico e um dos mais fáceis de manter. Serve para aquário marinho maduro de 300 litros ou mais, com várias refeições por dia.",
+      "description": "Um peixe de ilhas remotas do Pacífico: ocorre de Palau a Kosrae, Kwajalein e Nauru até as ilhas Line, no Kiribati, com um registro recente em Tonga. Lá forma grandes agrupamentos com poucos machos no meio de várias dezenas de fêmeas e jovens, comendo plâncton alguns metros acima do recife, até uns 30 metros de profundidade. O nome da espécie homenageia mais de uma pessoa com o sobrenome Bartlett, que é o que a terminação plural -orum indica. Hoje está no gênero Nemanthias, e não mais em Pseudanthias. Para o aquarista, o atrativo é o tamanho adulto pequeno e um histórico em cativeiro melhor do que o de muitos anthias, então um harém cabe num aquário marinho médio. É confundido com frequência com o anthias bicolor (Nemanthias bicolor) e com o anthias evansi (Mirolabrichthys evansi).",
+      "care": "Uma boa escolha de primeiro anthias para quem tem um aquário marinho maduro e estável e tempo para alimentar várias vezes ao dia. Um grupo de um macho e três ou mais fêmeas precisa de pelo menos 300 litros com espaço livre para nadar; um peixe sozinho se vira em menos. Todos os exemplares são selvagens. O que mais dá errado é comida de menos, então planeje a rotina de alimentação antes de comprar. Coloque as fêmeas primeiro ou o grupo todo junto, mantenha só um macho, a não ser em aquários muito grandes, monte tocas nas rochas e tampe o aquário, porque anthias pulam.",
+      "feeding": "Ofereça de três a cinco refeições pequenas por dia de mysis, artêmia enriquecida, copépodes e misturas congeladas para planctívoros. A maioria aprende a comer ração pequena em grânulos e flocos. Um alimentador automático ou um refúgio cheio de copépodes ajuda nos dias com menos refeições.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. Os grupos são haréns com um macho; todos começam como fêmeas e, quando o macho some, a fêmea dominante assume o lugar dele em poucas semanas. Machos brigam entre si em aquários de tamanho doméstico. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
