@@ -376,7 +376,7 @@
     <div class="wrap">
       <div class="c-ways">
         <a class="c-way" href="#/contribute" data-jump="photos"><b>Share your photos</b><span>Real photos of animals in your own tank. This helps the most: every species page should have a real photo next to the generated one.</span></a>
-        <a class="c-way" href="#/contribute" data-jump="profiles"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile in English and Portuguese, and send it as a pull request.</span></a>
+        <a class="c-way" href="#/contribute" data-jump="profiles"><b>Write species profiles</b><span>Use Claude Code to research a species, write its profile, and send it as a pull request.</span></a>
         <a class="c-way" href="#/contribute" data-jump="fixes"><b>Fix a fact</b><span>Found a wrong care level, size or name? Tell us, or change the JSON record yourself.</span></a>
       </div>
       <div class="prose">
@@ -403,7 +403,7 @@
         <p class="c-soon"><b>Uploading from this site is coming soon.</b> Until then, photos are accepted as pull requests (see below): add the image to <code>contrib/photos/&lt;species-id&gt;/</code> with a short note of your credit name and the licence.</p>
 
         <h2 id="profiles">Write species profiles with Claude Code</h2>
-        <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text, metric units, and English and Brazilian Portuguese.</p>
+        <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text and metric units.</p>
         <ol class="c-steps">
           <li>Fork and clone the reefbase repository, and install Claude Code.</li>
           <li>Pick a species that has no profile yet. Its id is the last part of its page address, for example <code>chaetomorpha-sp</code>.</li>
