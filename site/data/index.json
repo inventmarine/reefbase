@@ -142,20 +142,21 @@
       "label": "Macroalgae",
       "path": "data/macroalgae.json",
       "file": "macroalgae.json",
-      "count": 1,
+      "count": 12,
       "variants": 0,
       "profiles": {
-        "curated": 1
+        "curated": 12
       },
       "subgroups": {
-        "refugium": 1
+        "display": 8,
+        "refugium": 4
       }
     }
   ],
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1227,
+      "count": 1238,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
@@ -171,7 +172,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 32,
+      "count": 43,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
