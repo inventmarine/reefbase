@@ -4322,26 +4322,24 @@
       "id": "zoanthus-sp--marvin-the-martian",
       "kind": "morph",
       "colors": [
-        "purple",
         "orange",
-        "pink",
         "green",
-        "blue"
+        "teal"
       ],
       "content": {
         "en": {
           "common_names": [
             "Marvin the Martian Zoanthids"
           ],
-          "summary": "Purple face with an orange-pink centre and blue mouth, ringed by a bright green skirt of short, beaded tentacles.",
-          "description": "The face is dark purple to violet, with an irregular orange to pink patch around a blue mouth, and the skirt is a bright green to olive ring of short, beaded tentacles. Nirvana pairs violet and green too but has a gold centre; Mind Trick has a similar purple face with pink at the centre, framed by orange-gold tentacles. The name is used loosely, and the green skirt can look yellow under white light."
+          "summary": "Bright orange face with a dark ring around a teal mouth, framed by a skirt of beaded lime-green tentacles.",
+          "description": "A bright orange face, often with a thin dark ring or dark flecks, surrounds a small teal to blue mouth, and the skirt is a thick fringe of short, beaded lime-green tentacles. Some colonies show a purple wash on the face. Gatorade has a green face with an orange mouth, the reverse of this pattern, and KO Nightmares has a browner centre with yellow tentacles. Names drift between sellers and orange shifts a lot under blue light, so judge the polyps."
         },
         "pt-BR": {
           "common_names": [
             "Zoa Marvin the Martian"
           ],
-          "summary": "Face roxa com centro laranja-rosado e boca azul, cercada por uma saia verde-viva de tentáculos curtos em forma de contas.",
-          "description": "A face é roxo-escura a violeta, com uma mancha irregular laranja a rosa em volta da boca azul, e a saia é um anel verde-vivo a oliva de tentáculos curtos em forma de contas. O Nirvana também combina violeta e verde, mas tem centro dourado; o Mind Trick tem face roxa parecida com rosa no centro, emoldurada por tentáculos laranja-dourados. O nome é usado de forma livre, e a saia verde pode parecer amarela sob luz branca."
+          "summary": "Rosto laranja vivo com anel escuro em volta da boca verde-água, rodeado de tentáculos verde-limão em contas.",
+          "description": "Um rosto laranja vivo, muitas vezes com um anel fino escuro ou pintas escuras, envolve uma boca pequena verde-água a azul, e a saia é uma franja densa de tentáculos curtos verde-limão, como contas. Algumas colônias têm um tom roxo no rosto. O Gatorade tem rosto verde e boca laranja, o padrão inverso, e o KO Nightmares tem centro mais marrom e tentáculos amarelos. Os nomes variam entre vendedores e o laranja muda muito sob luz azul, então avalie os pólipos."
         }
       }
     },
@@ -5426,6 +5424,33 @@
           ],
           "summary": "Face pêssego-alaranjada com manchas vinho-escuras em volta de uma boca clara em fenda, em saia roxa de contas com pontas verdes.",
           "description": "Uma face brilhante pêssego a laranja-amarelada traz algumas manchas vinho-escuras em volta de uma boca clara, em fenda, e a saia é um anel de tentáculos curtos roxos, como contas, com pontas verdes. Apesar da palavra em comum, o Sakura Sunrise é um zoa laranja mais simples, de tentáculos rosa; o Utter Chaos também tem manchas escuras sobre laranja, mas saia laranja em faixas. O nome é usado de forma livre, e a face parece mais rosada sob luz azul."
+        }
+      }
+    },
+    {
+      "id": "zoanthus-sp--nuclear-death",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green",
+        "blue",
+        "teal"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Nuclear Death Zoanthids",
+            "Nuclear Death Palythoa"
+          ],
+          "summary": "Yellow-green face with fine radial lines around a blue-violet mouth, edged by a short turquoise, toothed tentacle rim.",
+          "description": "Sold as a Palythoa, it has broad yellow to lime-green faces with fine radial lines and a pale ring around a blue to violet mouth, edged by a rim of short turquoise tentacles that looks toothed. God Beast is close in colour but more golden, with a dotted teal rim; Captain Jerk has an olive face and long, flowing teal tentacles. Palythoa trade names are applied loosely, and yellow faces look greener under blue light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Zoa Nuclear Death"
+          ],
+          "summary": "Face verde-amarelada com linhas radiais finas em volta de uma boca azul-violeta, com borda curta e denteada de tentáculos turquesa.",
+          "description": "Vendido como Palythoa, tem faces largas amarelas a verde-limão com linhas radiais finas e um anel claro em volta de uma boca azul a violeta, contornadas por uma borda de tentáculos turquesa curtos que parece denteada. O God Beast tem cor próxima, porém mais dourada, com borda verde-azulada pontilhada; o Captain Jerk tem face oliva e tentáculos verde-azulados longos e soltos. Os nomes comerciais de Palythoa são usados de forma livre, e faces amarelas parecem mais verdes sob luz azul."
         }
       }
     },
