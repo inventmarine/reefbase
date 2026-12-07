@@ -1,7 +1,7 @@
-# reefbase data model (livestock, v0.1)
+# ReefBase data model (livestock, v0.1)
 
-reefbase is an open catalog of reef aquarium livestock and, later, equipment. All
-text and images in it are written or generated for reefbase. The model keeps
+ReefBase is an open catalog of reef aquarium livestock and, later, equipment. All
+text and images in it are written or generated for ReefBase. The model keeps
 **facts** (taxonomy, care ranges) apart from **content** (descriptions, images),
 so each can be checked and licensed separately.
 
@@ -21,12 +21,12 @@ Taxon (genus/family/order…)  ◄── Species ──► Variant (morph / cult
 | **Variant** | A form people buy and talk about by name: a captive-bred colour morph, a named coral cultivar, a sex or life stage that looks very different. It inherits everything from its species and overrides only what differs. | "Mocha Storm" ocellaris; "Juvenile" *Pomacanthus imperator* |
 | **CareProfile** | Facts about the animal: care level, temperament, reef safety, diet, size, behaviour. Stored on the species and optionally overridden on a variant. Metric units only. | easy, 8 cm max, reef safe |
 | **TankRequirements** | What the aquarium must provide: `min_tank_size` (litres), lid, water ranges, features such as a sand bed. | 75 L, no lid needed |
-| **Content** | Text written for reefbase, one block per locale (`en`, `pt-BR`, …). | summary, description, care, feeding, behaviour |
-| **Media** | Images and videos reefbase owns, with generation provenance. | hero illustration, gallery shots |
+| **Content** | Text written for ReefBase, one block per locale (`en`, `pt-BR`, …). | summary, description, care, feeding, behaviour |
+| **Media** | Images and videos ReefBase owns, with generation provenance. | hero illustration, gallery shots |
 | **Taxon** | A light taxonomy tree, keyed to WoRMS AphiaIDs so names and synonyms can be checked against an open authority. | Pomacentridae → *Amphiprion* |
 
 Retail data such as price and stock is **not** part of the published model. A
-private crosswalk outside this repo links reference records to reefbase IDs. Any
+private crosswalk outside this repo links reference records to ReefBase IDs. Any
 price figure that ships is an aggregate (`market_price`: min, median and max in
 one currency, plus an as-of date) with no per-store detail.
 
@@ -156,7 +156,7 @@ change can be re-run over the whole catalog.
 
 Some species vary so much in colour that one hero photo cannot show them. Their pages get a
 **Colour variants** carousel of real photos found through Google Images. These photos are not
-reefbase content: the site stores only links, shows the search engine's thumbnail, hotlinks the
+ReefBase content: the site stores only links, shows the search engine's thumbnail, hotlinks the
 original in the enlarged view and always links to the page the photo appears on.
 
 One file per species, `site/data/web-photos/<id>.json` (schema `schema/web-photos.schema.json`),

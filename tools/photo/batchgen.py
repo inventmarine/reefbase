@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""reefbase bulk image generator with an automatic realtime/batch switch.
+"""ReefBase bulk image generator with an automatic realtime/batch switch.
 
 Give it a manifest of jobs (one subject each). It counts the total images and picks the route:
   - 10 images or fewer  -> the realtime generateContent API (same as generate.py), returned in seconds.
@@ -23,7 +23,7 @@ Usage:
   python3 tools/photo/batchgen.py --manifest jobs.jsonl --force-batch    # or --force-realtime
   --threshold N  images strictly greater than N go to batch (default 10)
 
-Key: GEMINI_API_KEY. Default model: gemini-nano-banana-2.1 (reefbase default).
+Key: GEMINI_API_KEY. Default model: gemini-nano-banana-2.1 (ReefBase default).
 """
 import argparse, json, os, sys, time, urllib.error, urllib.request
 

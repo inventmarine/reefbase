@@ -3,7 +3,7 @@ description: Create or refresh one species profile (text in en and pt-BR, plus t
 argument-hint: <species-id> [--text-only | --photo-only]
 ---
 
-Create the reefbase profile for species `$ARGUMENTS` (a baseline id; it may be an old genus name).
+Create the ReefBase profile for species `$ARGUMENTS` (a baseline id; it may be an old genus name).
 
 The output is `data/species/<group>/<id>.json` (valid against `schema/species.schema.json`)
 and `site/media/<id>/hero-01-<hash8>.webp` (the content hash in the name changes the URL when a photo is replaced). Work in the order below. Stop and report if a step fails.
