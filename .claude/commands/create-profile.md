@@ -155,6 +155,20 @@ Every species gets a Variants carousel of Google Images photos, like the yellow 
   `review.py` stays available for a manual check when the user asks for one.
 - If a species has fewer than 4 good photos, write no file.
 
+### Zoanthids are managed by strain
+
+*Zoanthus* and *Palythoa* (zoanthids) are profiled through their named strains, not colours:
+
+a. **Strains, not colours.** The genus record (`zoanthus-sp`, `protopalythoa-sp`) holds each named strain
+   (Utter Chaos, Rasta, Red People Eater...) as a `morph` variant with its own page, listed on `#/zoanthid-strains`.
+   Find strains in the scraped catalogs (names used by 2+ stores) and in the owner's shop; get the strain list
+   approved by the user before searching. A new strain is a new variant on the genus record, never a new species.
+b. **Every strain gets a Google Images search.** Each strain is a filter in `species.json` with its own query
+   in `queries` ("<strain> zoanthids", or "<strain> palythoa"), so one search per strain, screened and built into the
+   genus web-photo file under the morph id (variant slug with `_` for `-`). The strain page shows those photos
+   and a "See more on Google" link for the strain; a strain whose search finds no trustworthy photos still shows a
+   "Search Google Images" link, so never drop a strain from the record only because its search came back empty.
+
 ## 7. Videos
 
 Follow `tools/videos/README.md`: search with `tools/videos/search.py` (3 to 5 SerpApi searches, key in `SERP_API_KEY`,
@@ -224,6 +238,6 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Style-source photos of anthias, corals and anemones have blue-water or blue-lit black backgrounds, so they are not usable as style references.
 - The Gemini project has a monthly spend cap. HTTP 429 "rate-limited to prevent exceeding its monthly spending cap" means the cap is reached.
 - Photos supplied as references are never edited, cropped, flipped or de-watermarked into catalog images. They are only used as `--subject-ref`, and the published image is a new generation that passes the near-copy check.
-- Named zoanthid strains (*Zoanthus*, *Palythoa*) are variants of the genus record with no `media`; the variant page shows the strain's web photos. Variant slugs equal the web-photo morph ids with `_` replaced by `-`. People Eater strains are *Palythoa*.
+- Named zoanthid strains (*Zoanthus*, *Palythoa*) are variants of the genus record (see step 6, "Zoanthids are managed by strain"). They get no AI image; `media` only holds the owner's own photo of that strain (credit, CC BY 4.0). The variant page shows the strain's web photos under it. A known strain originator goes in the variant's `originator {name, url}`. Variant slugs equal the web-photo morph ids with `_` replaced by `-`. People Eater strains are *Palythoa*.
 - `protopalythoa-sp` was published before WoRMS's *Palythoa* name was applied, so it keeps its id and holds *Palythoa* sp.
 - The merged dump can be out of step with the published data, so `build_temp_data.py` may drop published ids and fail `update_api.py`. Then splice the curated record into its `site/data/<group>.json` (replacing the record with the same id, sorted by display name) and run `update_api.py`.

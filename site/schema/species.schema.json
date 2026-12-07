@@ -667,6 +667,16 @@
         },
         "tank_requirements": {
           "$ref": "#/$defs/tank_requirements"
+        },
+        "originator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name"],
+          "description": "Who first developed or named this strain, credited on the variant page",
+          "properties": {
+            "name": { "type": "string" },
+            "url": { "type": "string", "format": "uri" }
+          }
         }
       }
     },
