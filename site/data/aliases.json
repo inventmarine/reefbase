@@ -1,0 +1,30 @@
+{
+  "api_version": 1,
+  "aliases": {
+    "amphiprion-ocellaris--platinum": {
+      "replaced_by": "amphiprion-ocellaris--wyoming-white",
+      "since": "2026-12-07",
+      "reason": "Platinum is another name for the Wyoming White morph; the variant was merged into it."
+    },
+    "amphiprion-ocellaris-x-ocellaris": {
+      "replaced_by": "amphiprion-ocellaris",
+      "since": "2026-12-07",
+      "reason": "Not a hybrid: a cross of two ocellaris morphs is an ocellaris. The bogus record was removed."
+    },
+    "euphyllia-ancora": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-07",
+      "reason": "Former name: WoRMS moved Euphyllia ancora to Fimbriaphyllia."
+    },
+    "premnas-biaculeatus": {
+      "replaced_by": "amphiprion-biaculeatus",
+      "since": "2026-12-07",
+      "reason": "Former name: WoRMS moved Premnas biaculeatus to Amphiprion."
+    },
+    "wellsophyllia-radiata": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-07",
+      "reason": "Former name: Wellsophyllia radiata is a synonym of Trachyphyllia geoffroyi."
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inventmarine.github.io/reefbase/schema/index.schema.json",
+  "title": "ReefBase API manifest",
+  "description": "data/index.json: the entry point of the ReefBase API. Every path in it, and every media file path in the records, is relative to base_url. Written by scripts/update_api.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "api_version",
+    "updated_at",
+    "base_url",
+    "docs",
+    "license",
+    "schemas",
+    "categories",
+    "files"
+  ],
+  "properties": {
+    "name": {
+      "const": "ReefBase"
+    },
+    "description": {
+      "type": "string"
+    },
+    "api_version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Bumped only on breaking changes. Additive changes (new fields, new files, new enum values) keep the version."
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date",
+      "description": "Latest updated_at of any record or alias"
+    },
+    "base_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "/$"
+    },
+    "docs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "data",
+        "code",
+        "attribution",
+        "third_party"
+      ],
+      "properties": {
+        "data": {
+          "type": "object",
+          "required": [
+            "id",
+            "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "covers": {
+              "type": "string"
+            }
+          }
+        },
+        "code": {
+          "type": "object",
+          "required": [
+            "id",
+            "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "third_party": {
+          "type": "string"
+        }
+      }
+    },
+    "schemas": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9._/-]*$",
+        "description": "Relative to base_url"
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "path",
+          "count",
+          "variants",
+          "profiles",
+          "subgroups"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._/-]*$",
+            "description": "Relative to base_url"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Number of species records"
+          },
+          "variants": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Number of variant records nested in them"
+          },
+          "profiles": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "description": "Records per profile level (curated, basic)"
+          },
+          "subgroups": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "description"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._/-]*$",
+            "description": "Relative to base_url"
+          },
+          "description": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._/-]*$",
+            "description": "Relative to base_url"
+          },
+          "third_party": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

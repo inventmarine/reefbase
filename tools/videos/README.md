@@ -1,7 +1,7 @@
 # Videos: the species page's Videos panel
 
 A short list of YouTube videos about one species, from reputable channels, in English and Brazilian Portuguese.
-Data format: `docs/data-model.md` ("Videos") and `schema/videos.schema.json`.
+Data format: `docs/data-model.md` ("Videos") and `site/schema/videos.schema.json`.
 
 ## Steps
 
@@ -38,3 +38,5 @@ Data format: `docs/data-model.md` ("Videos") and `schema/videos.schema.json`.
   and the channel; watch long videos before they go in.
 - Add a channel to `channels.json` only after several of its species videos have passed these rules.
 - Keep the curation notes (kept and rejected videos, with reasons) in `$REEFBASE_PRIVATE_DIR/videos/<id>/curation.md`.
+
+After adding or removing a file, run `python3 scripts/update_api.py` so the API manifest counts stay right (CI checks them).
