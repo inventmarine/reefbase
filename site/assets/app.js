@@ -397,6 +397,7 @@
             <p class="note">${mediaNote(heroOf(s))}</p>
           </div>
           <div class="sp-web" id="webPhotos"></div>
+          <div class="sp-vid" id="videos"></div>
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
@@ -414,6 +415,7 @@
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
     window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    window.Videos?.mount(s.id, $('#videos'));
   }
 
   // One variant: its photo, names, how it differs from the wild form, and a link back to the species for care.
@@ -492,7 +494,7 @@
       <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
       <h2>Open data</h2><p>The catalog is plain JSON. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the ReefBase species schema in the repository (<code>schema/species.schema.json</code>).</p>
       <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. The cards currently show placeholder illustrations and short summaries generated from the facts.</p>
-      <h2>Photos from the web</h2><p>Some species pages have a <b>Colour variants</b> carousel with real photos found through Google Images, to show how much the colours of one species vary. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
+      <h2>Photos from the web</h2><p>Some species pages have a <b>Variants</b> carousel with real photos found through Google Images, to show how much one species varies in colour and named strains. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
       <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on ReefBase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from ReefBase at any time.</p>
       <h2>Status</h2><p>This is a preview build that uses temporary test data. Facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>
     </div></div>`;

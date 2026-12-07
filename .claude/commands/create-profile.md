@@ -1,6 +1,6 @@
 ---
-description: Create or refresh one species profile (text in en and pt-BR, plus the hero photo)
-argument-hint: <species-id> [--text-only | --photo-only]
+description: Create or refresh one species profile (text in en and pt-BR, the hero photo, the Variants carousel and the Videos panel)
+argument-hint: <species-id> [--text-only | --photo-only | --web-photos-only | --videos-only]
 ---
 
 Create the ReefBase profile for species `$ARGUMENTS` (a baseline id; it may be an old genus name).
@@ -136,17 +136,40 @@ The photo component is `tools/photo/generate.py`. It takes the subject facts, a 
    `python3 tools/photo/publish.py <cand.webp> data/species/<group>/<id>.json --alt-en "..." --alt-pt "..."`.
    Alt text describes what the photo shows, in one sentence.
 
-## 6. Site
+## 6. Variants carousel (web photos)
+
+Every species gets a Variants carousel of Google Images photos, like the yellow tang. Follow
+`tools/web_photos/README.md`: add the species to `tools/web_photos/species.json`, run `search.py` and
+`sheets.py`, screen with a subagent and `screen-brief.md`, then build `site/data/web-photos/<id>.json`.
+
+- Variants: always `standard` (the usual look), then established strain names (used by several stores or
+  hobby-wide, mapped from store marketing names), colours where no strain name covers the look, and life stages
+  or sex forms for fish where they look different. Drop variants with fewer than 2 good photos.
+- Show the AI's picks to the user on the review page (`review.py`) before building, unless the user said to skip it.
+- If a species has fewer than 4 good photos, write no file.
+
+## 7. Videos
+
+Follow `tools/videos/README.md`: search with `tools/videos/search.py` (3 to 5 SerpApi searches, key in `SERP_API_KEY`,
+loaded inline like the Gemini key), then choose the videos and write `site/data/videos/<id>.json`.
+
+- Only videos specifically about this animal, from reputable channels, with at least one in Brazilian Portuguese
+  when one passes the rules.
+- No video is a normal outcome (most designer clownfish, rare or little-kept species). Then write no file and say so
+  in the report. Never pad the list with videos about the group or the hobby in general.
+- Keep the curation notes in `$REEFBASE_PRIVATE_DIR/videos/<id>/curation.md`.
+
+## 8. Site
 
 - `python3 scripts/build_temp_data.py $REEFBASE_PRIVATE_DIR/dumps/_merged/species.json`. Curated records replace the generated ones.
-- Open `#/s/<id>` on the local site and check the photo, the texts and the tables.
-- Run the source-name check before staging: `git diff --cached` must not contain any pattern from
+- Open `#/s/<id>` on the local site and check the photo, the texts, the tables, the Variants carousel (open one photo) and the Videos panel (press one card).
+- Run the source-name check before staging: `git diff --cached` (except the attribution files in `site/data/web-photos/` and `site/data/videos/`) must not contain any pattern from
   `$REEFBASE_PRIVATE_DIR/.blocked-names`. The pre-commit hook enforces this.
 
-## 7. Report
+## 9. Report
 
 List the decided facts that differ from the baseline, with the reason, the originality and schema results,
-the chosen photo and the number of rounds, and open questions for the user. Do not commit.
+the chosen photo and the number of rounds, the web photos per variant, the videos kept (or why there are none), and open questions for the user. Do not commit.
 
 ## Rules
 

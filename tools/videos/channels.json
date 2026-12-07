@@ -1,0 +1,10 @@
+{
+ "about": "Reviewed YouTube channels whose species videos are usually worth showing. 'handle' is the @handle in the channel URL. 'query', when set, is added to the species name for one extra search per species in that language. Add a channel only after its videos have been checked; never add stores.",
+ "channels": [
+  {"handle": "@reefshow", "name": "Aquário Marinho Reef Show", "lang": "pt-BR", "query": "Reef Show", "kind": "hobby media"},
+  {"handle": "@MileHighReefers", "name": "MileHighReefers", "lang": "en", "kind": "reef club"},
+  {"handle": "@BrockLeonard", "name": "Brock Leonard", "lang": "en", "kind": "species documentaries"},
+  {"handle": "@fincasters", "name": "Fincasters", "lang": "en", "kind": "hobby media"},
+  {"handle": "@ReefBuildersVideo", "name": "Reef Builders", "lang": "en", "kind": "hobby media"}
+ ]
+}

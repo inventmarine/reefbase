@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the "Colour variants" web-photo file for one species.
+"""Build the "Variants" web-photo file for one species.
 
 Input   a curated JSON list (from tools/web_photos/extract.js, with "morph" filled in on every photo to keep):
           [{"morph": "green", "tbn": "ANd9Gc...", "thumb_width": 300, "thumb_height": 300,
@@ -13,7 +13,7 @@ Photos keep their order within a morph; the "All" view interleaves the morphs so
       [--filters green:Green,red:Red,...] [--exclude-names FILE] [--retrieved YYYY-MM-DD]
 
 --exclude-names takes a file of regular expressions (one per line). Photos whose site, page or image
-matches any of them are dropped, so the output passes the repository's commit guard.
+matches any of them are dropped. Use it only for sites that should not be shown; every photo kept keeps its attribution.
 """
 import argparse, datetime, json, os, re, sys
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
