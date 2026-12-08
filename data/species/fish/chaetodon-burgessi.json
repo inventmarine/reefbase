@@ -1,0 +1,97 @@
+{
+  "id": "chaetodon-burgessi",
+  "profile": "curated",
+  "scientific_name": "Chaetodon burgessi",
+  "authority": "Allen & Starck, 1973",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Burgess Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273329,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Burgess' Butterflyfish"
+      ],
+      "summary": "Deep-water butterflyfish of western Pacific drop-offs that adapts well to aquarium food but still picks at some corals and featherdusters.",
+      "description": "Burgess' butterflyfish comes from deep water: it lives on steep drop-offs rich in gorgonians and black corals, usually below 40 m, and has been collected as deep as about 115 m. In parts of the East Indies it is found shallower. It is known from the Philippines and northeastern Borneo to Flores and Pohnpei, with a later record from Tonga. Unlike many butterflyfishes it does well in aquariums, and the specimens in the trade are exported from the Philippines. It belongs to a small group of deep-reef butterflyfishes together with the Tinker's butterflyfish (Chaetodon tinkeri) and the mitratus butterflyfish (Chaetodon mitratus).",
+      "care": "Suits an experienced keeper with a mature tank of at least 400 litres, live rock to graze and shaded caves to retreat to, as it comes from dim, deep reefs. Every specimen sold is wild-collected, and fish from deep water need careful handling and a calm, slow introduction. The usual problem is a nervous new fish that hides and feeds poorly at first; a quiet tank without boisterous tankmates helps. Quarantine it, as butterflyfishes often carry white spot, velvet and Brooklynella. Keep one, or a pair added together.",
+      "feeding": "Feed small meals three or four times a day: frozen mysis and brine shrimp, marine mixes, chopped clam, and pellets or flake once it has settled. Most specimens accept frozen food after a short adjustment.",
+      "behaviour": "Peaceful and somewhat shy; it lives alone or in pairs. In a reef it may pick at large-polyp stony corals, soft corals, anemones and featherdusters, so watch it with valuable invertebrates. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-burgess"
+      ],
+      "summary": "Peixe-borboleta de águas profundas do Pacífico Ocidental que se adapta bem à comida de aquário, mas belisca alguns corais e espirógrafos.",
+      "description": "O peixe-borboleta-de-burgess vem de águas profundas: vive em paredões ricos em gorgônias e corais-negros, em geral abaixo de 40 m, e já foi coletado a uns 115 m. Em partes da Indonésia e arredores aparece mais raso. É conhecido das Filipinas e do nordeste de Bornéu até Flores e Pohnpei, com um registro mais recente em Tonga. Ao contrário de muitos peixes-borboleta, vai bem em aquário, e os exemplares do comércio são exportados das Filipinas. Pertence a um pequeno grupo de peixes-borboleta de recife profundo junto com Chaetodon tinkeri e Chaetodon mitratus.",
+      "care": "Indicado para aquaristas experientes, com um aquário maduro de pelo menos 400 litros, rocha viva para pastar e tocas sombreadas para se abrigar, já que vem de recifes profundos e pouco iluminados. Todos os exemplares à venda são selvagens, e peixes de águas profundas pedem manuseio cuidadoso e uma introdução calma e lenta. O problema comum é um peixe novo nervoso que se esconde e come pouco no começo; um aquário tranquilo, sem colegas agitados, ajuda. Faça quarentena, porque peixes-borboleta costumam trazer ictio, velvet e Brooklynella. Mantenha um, ou um casal introduzido junto.",
+      "feeding": "Dê refeições pequenas três ou quatro vezes por dia: mysis e artêmia congeladas, misturas marinhas, marisco picado e ração em grânulos ou flocos depois que ele se adaptar. A maioria aceita alimento congelado após uma curta adaptação.",
+      "behaviour": "Pacífico e um pouco tímido; vive sozinho ou em casal. Num reef pode beliscar corais duros de pólipo grande, corais moles, anêmonas e espirógrafos, então fique de olho se houver invertebrados valiosos. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

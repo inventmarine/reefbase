@@ -1,0 +1,107 @@
+{
+  "id": "chaetodon-xanthurus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon xanthurus",
+  "authority": "Bleeker, 1857",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Crosshatch Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow-tailed Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Philippine Chevron Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273367,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 350,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "flake",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pearlscale Butterflyfish"
+      ],
+      "summary": "Western Pacific butterflyfish from deeper reef slopes that adapts well to aquarium food. For fish-only tanks; it picks at corals.",
+      "description": "The pearlscale butterflyfish is a fish of the deeper reef: it lives on clear coastal and outer reef slopes and drop-offs, often around staghorn Acropora, and is generally seen below 15 m, down to about 50 m. Its range runs from Indonesia and the Philippines north to the Ryukyu Islands. In the wild it feeds on small bottom-living invertebrates, algae and soft coral polyps, and lives alone, in pairs or in small groups, though it harasses similar-looking fish. It belongs to the 'crowned' butterflyfishes, a group of species that each occupy their own part of the Indo-Pacific, and it is confused with the other members: the atoll butterflyfish (Chaetodon mertensii), the Eritrean butterflyfish (Chaetodon paucifasciatus) and the Seychelles butterflyfish (Chaetodon madagaskariensis).",
+      "care": "Suits an intermediate keeper with a peaceful fish-only tank of at least 350 litres, with lots of live rock for shelter and grazing. Every specimen sold is wild-collected; quarantine it for white spot, velvet and Brooklynella. It is delicate in the first weeks and is easily bullied, so the usual failure is a fish that hides and stops eating among boisterous tankmates. Keep one, or add two at the same time; avoid other crowned butterflyfishes.",
+      "feeding": "Feed three or four small meals a day: frozen mysis, brine shrimp and krill, mixed frozen blends with spirulina or other algae, flakes, small pellets and nori. It usually accepts frozen food after a short settling-in period.",
+      "behaviour": "Peaceful with most fish but territorial towards butterflyfishes that look like it. It is found alone, in pairs or in small groups, and pairs form to spawn. It eats soft coral polyps and picks at other sessile invertebrates, so it is not reef safe. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-perolado"
+      ],
+      "summary": "Peixe-borboleta do Pacífico ocidental, de encostas mais fundas, que se adapta bem à comida de aquário. Para aquário só de peixes; belisca corais.",
+      "description": "O peixe-borboleta-perolado é um peixe do recife mais fundo: vive em encostas e paredões de recifes costeiros e externos de água clara, muitas vezes perto de Acropora de galho, e em geral é visto abaixo de 15 m, até uns 50 m. A área de ocorrência vai da Indonésia e das Filipinas ao norte até as Ilhas Ryukyu. Na natureza come pequenos invertebrados de fundo, algas e pólipos de corais moles, e vive sozinho, em casal ou em pequenos grupos, mas persegue peixes parecidos com ele. Pertence aos peixes-borboleta 'coroados', um grupo de espécies que ocupam cada uma sua própria parte do Indo-Pacífico, e é confundido com os outros membros: Chaetodon mertensii, Chaetodon paucifasciatus e Chaetodon madagaskariensis.",
+      "care": "Indicado para aquaristas de nível intermediário com aquário tranquilo só de peixes de pelo menos 350 litros, com muita rocha viva para abrigo e pastagem. Todos os exemplares à venda são selvagens; faça quarentena para ictio, velvet e Brooklynella. É delicado nas primeiras semanas e fácil de intimidar, então o problema mais comum é o peixe que se esconde e para de comer entre colegas agitados. Mantenha um, ou coloque dois ao mesmo tempo; evite outros peixes-borboleta coroados.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia: mysis, artêmia e krill congelados, misturas congeladas com spirulina ou outras algas, flocos, grânulos pequenos e nori. Costuma aceitar congelados depois de um curto período de adaptação.",
+      "behaviour": "Pacífico com a maioria dos peixes, mas territorial com peixes-borboleta parecidos com ele. Vive sozinho, em casal ou em pequenos grupos, e os casais se formam para a desova. Come pólipos de corais moles e belisca outros invertebrados sésseis, por isso não é seguro para aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

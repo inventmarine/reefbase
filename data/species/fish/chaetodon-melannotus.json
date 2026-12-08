@@ -1,0 +1,113 @@
+{
+  "id": "chaetodon-melannotus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon melannotus",
+  "authority": "Bloch & Schneider, 1801",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Black-backed Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Back Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Melannotus Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218743,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "corallivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blackback Butterflyfish"
+      ],
+      "summary": "A coral-eating butterflyfish from the Red Sea to Samoa that still adapts well to aquarium food. Fish-only tanks only.",
+      "description": "The blackback butterflyfish is a coral feeder that bends the usual rule: in the wild it eats the polyps of both soft corals and stony corals, yet it is counted among the easier members of the genus to keep, because most individuals learn to take prepared food. It lives from the Red Sea and East Africa to Samoa, and from southern Japan to Lord Howe Island, and is most common among thickets of staghorn Acropora on reef flats, in lagoons and on seaward reefs down to about 20 metres. Adults usually swim alone or in pairs; juveniles stay inshore. It is long-lived for a small reef fish: wild individuals have been aged at 20 years. Its closest relative and usual look-alike is the spot-tail butterflyfish (Chaetodon ocellicaudus).",
+      "care": "Suits a keeper with a mature fish-only tank of at least 400 litres and plenty of grazed live rock. Every specimen is wild-collected. It is one of the hardier coral-eating butterflyfishes, but it will strip soft and stony corals, so it is not for a reef. The usual problem is a new fish that is slow to start eating: offer fresh clam or mussel first. Quarantine it for white spot, velvet and Brooklynella. Keep one, or a pair added together.",
+      "feeding": "Feed three or four small meals a day: frozen mysis and mixed meaty foods, chopped clam and mussel, small pellets and some nori or algae-based food. Most individuals settle onto prepared food once they start eating. In the wild its diet is mainly coral polyps.",
+      "behaviour": "Peaceful with other fish and usually ignored by them. It lives alone or in pairs, and a pair stays together and spawns in open water without caring for the eggs. Two unpaired fish may chase each other. It eats soft corals, stony coral polyps, zoanthids and clam mantles."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-dorso-negro"
+      ],
+      "summary": "Peixe-borboleta comedor de coral, do mar Vermelho a Samoa, que mesmo assim se adapta bem à comida de aquário. Só para aquário de peixes.",
+      "description": "O peixe-borboleta-de-dorso-negro é um comedor de coral que foge à regra: na natureza come pólipos de corais moles e de corais duros, mas está entre os mais fáceis do gênero de manter, porque a maioria dos exemplares aprende a aceitar ração. Vive do mar Vermelho e da África Oriental até Samoa, e do sul do Japão até a ilha Lord Howe, e é mais comum entre moitas de Acropora galhada em platôs, lagunas e recifes externos até uns 20 metros. Os adultos nadam sozinhos ou em casal; os jovens ficam perto da costa. Vive muito para um peixe pequeno de recife: já foram registrados exemplares selvagens com 20 anos. O parente mais próximo, e o peixe com que é confundido, é o Chaetodon ocellicaudus.",
+      "care": "Indicado para quem tem um aquário maduro só de peixes, com pelo menos 400 litros e bastante rocha viva para catar comida. Todos os exemplares são selvagens. É um dos peixes-borboleta coralívoros mais resistentes, mas acaba com corais moles e duros, por isso não serve para reef. O problema comum é o peixe recém-chegado que demora a comer: ofereça primeiro marisco ou mexilhão fresco. Faça quarentena contra ictio, velvet e Brooklynella. Mantenha um só, ou um casal introduzido junto.",
+      "feeding": "Ofereça três ou quatro refeições pequenas por dia: mysis e misturas cárneas congeladas, marisco e mexilhão picados, ração pequena em grânulos e um pouco de nori ou alimento à base de algas. A maioria passa a aceitar ração depois que começa a comer. Na natureza a dieta é principalmente de pólipos de coral.",
+      "behaviour": "Pacífico com os outros peixes e em geral ignorado por eles. Vive sozinho ou em casal, e o casal fica junto e desova na coluna d'água, sem cuidar dos ovos. Dois exemplares sem par podem se perseguir. Come corais moles, pólipos de corais duros, zoantídeos e o manto de tridacnas."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

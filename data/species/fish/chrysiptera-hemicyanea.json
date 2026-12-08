@@ -1,0 +1,112 @@
+{
+  "id": "chrysiptera-hemicyanea",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera hemicyanea",
+  "authority": "(Weber, 1913)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 276832,
+  "other_names": [
+    {
+      "name": "Azure Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Half-blue Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Azure Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Kupang Damsel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Donzela Kupang",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Azure Damselfish"
+      ],
+      "summary": "A small damsel of branching-coral thickets in Indonesia and north-west Australia, milder than the blue devil and rated Vulnerable by the IUCN.",
+      "description": "The IUCN Red List rates the azure damselfish as Vulnerable (assessed in 2021), on the decline of the habitat it needs within a small range: the offshore reefs of north-western Australia, at the Rowley Shoals, Scott Reef and Ashmore Reef, and Indonesia. There it lives in lagoons and on inshore reefs from 1 to about 38 metres, in small groups that shelter in Acropora and other branching corals and rise just above them to pick plankton from the water. For reef keepers it is a hardy, small damsel that is usually less pushy than the blue devil, and it has been spawned and reared in captivity, at a marine research centre in India and by breeders in Germany. It is easily confused with the yellowtail damselfish, whose trade name it sometimes shares, and with the blue devil.",
+      "care": "A good fish for a first reef tank, provided the stocking is planned: 100 litres or more with rockwork, caves and branching shapes to shelter in. Nearly all fish sold are wild-collected; captive-bred ones turn up only now and then. It copes with water that is less than perfect, so the usual problem is not health but aggression: settled adults become territorial and harass small, peaceful fish added after them. Keep one, or a group of three or more in a large tank with several hiding places, and add it after the shy fish. Tankmates should be of similar size and able to stand their ground.",
+      "feeding": "A plankton picker that takes prepared food readily. Offer small portions three to five times a day: fine flake and small pellets, thawed mysis, brine shrimp and mixed frozen foods, with some nori or an algae-based food now and then.",
+      "behaviour": "Semi-aggressive. Juveniles often live together peacefully, but adults claim a cave or coral head and chase fish that come near, especially other damsels and fish of a similar shape. It leaves corals and ornamental shrimp alone. Pairs spawn on hard surfaces, and the male guards and fans the sticky eggs until they hatch; it has spawned in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela azure"
+      ],
+      "summary": "Donzela pequena dos corais ramificados da Indonésia e do noroeste da Austrália, mais mansa que a donzela azul e classificada como Vulnerável pela IUCN.",
+      "description": "A Lista Vermelha da IUCN classifica a donzela azure como Vulnerável (avaliação de 2021), pelo declínio do habitat de que ela depende dentro de uma área pequena: os recifes oceânicos do noroeste da Austrália, em Rowley Shoals, Scott Reef e Ashmore Reef, e a Indonésia. Lá vive em lagoas e recifes costeiros, de 1 a uns 38 metros, em pequenos grupos que se abrigam entre Acropora e outros corais ramificados e sobem um pouco acima deles para catar plâncton. Para o aquarista é uma donzela pequena e resistente, em geral menos encrenqueira que a donzela azul, e já foi reproduzida e criada em cativeiro, em um centro de pesquisa marinha na Índia e por criadores na Alemanha. É muito confundida com a donzela yellow tail, com quem às vezes divide o nome comercial, e com a donzela azul.",
+      "care": "Boa opção para um primeiro aquário marinho, desde que a lista de peixes seja planejada: 100 litros ou mais, com rocha, tocas e formas ramificadas para se abrigar. Quase todos os exemplares à venda são selvagens; os criados em cativeiro aparecem só de vez em quando. Ela tolera água longe do ideal, então o problema comum não é saúde e sim agressividade: adultos ambientados ficam territoriais e perseguem os peixes pequenos e pacíficos colocados depois. Mantenha uma, ou um grupo de três ou mais em aquário grande com vários esconderijos, e coloque-a depois dos peixes tímidos. Os companheiros devem ter tamanho parecido e saber se defender.",
+      "feeding": "Catadora de plâncton que aceita ração com facilidade. Ofereça porções pequenas de três a cinco vezes por dia: ração em flocos finos e grânulos pequenos, mysis, artêmia e mix congelados e descongelados, e de vez em quando um pouco de nori ou ração com algas.",
+      "behaviour": "Semi-agressiva. Os jovens costumam viver juntos em paz, mas os adultos tomam uma toca ou uma cabeça de coral e perseguem quem chega perto, principalmente outras donzelas e peixes de formato parecido. Não mexe com corais nem com camarões ornamentais. Os casais desovam em superfícies duras, e o macho guarda e ventila os ovos grudados até a eclosão; já desovou em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

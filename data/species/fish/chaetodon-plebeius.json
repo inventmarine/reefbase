@@ -1,0 +1,106 @@
+{
+  "id": "chaetodon-plebeius",
+  "profile": "curated",
+  "scientific_name": "Chaetodon plebeius",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Blueblotch Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue-dash Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two-spot Coralfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273354,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "cleaner"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluespot Butterflyfish"
+      ],
+      "summary": "West Pacific butterflyfish that feeds almost only on stony coral polyps; most imports never accept prepared food, so it is for coral-supplying experts.",
+      "description": "The bluespot butterflyfish is an obligate corallivore: adults feed mostly on the polyps of Pocillopora and Acropora corals, with a little filamentous algae on the side. Juveniles have a second trade and clean parasites off other reef fishes. It lives from lagoon shallows to outer reef slopes, seldom below 10 to 14 metres, alone or in monogamous pairs. Its range runs from the Andaman Sea and Western Australia to Fiji and Tonga, north to southern Japan and south to New South Wales and Lord Howe Island, though it is largely absent from Indonesia. It belongs to the same subgenus as the mirror butterflyfish (Chaetodon speculum) and seems to be the oldest living lineage of that group.",
+      "care": "Not for the home aquarium. It is rated expert because most specimens never take prepared food and starve; it has a chance only in a mature tank of at least 400 litres where the keeper can supply live Pocillopora or Acropora to graze every day. Every specimen sold is wild-collected. Quarantine against white spot, velvet and Brooklynella with live coral on hand, since a fish that is not eating has little time to spare. Keep one fish or a pair.",
+      "feeding": "Its natural food is stony coral polyps. Provide live Pocillopora and Acropora fragments daily and replace grazed pieces. Offer frozen mysis, mixed frozen foods and finely chopped clam three or four times a day as well; a few fish begin to take them, but most eat only coral.",
+      "behaviour": "Peaceful towards other fish, living alone or in pairs; unpaired adults tend to quarrel, so keep one or a pair. Juveniles may clean their tankmates. It grazes stony corals and is not compatible with a reef aquarium."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-mancha-azul"
+      ],
+      "summary": "Peixe-borboleta do Pacífico ocidental que come quase só pólipos de coral duro; a maioria dos importados nunca aceita ração, então é só para especialistas.",
+      "description": "O peixe-borboleta-de-mancha-azul é um coralívoro obrigatório: os adultos comem sobretudo pólipos de corais Pocillopora e Acropora, com um pouco de alga filamentosa. Os jovens têm um segundo ofício e limpam parasitas de outros peixes do recife. Vive das partes rasas das lagunas até as encostas externas do recife, raramente abaixo de 10 a 14 metros, sozinho ou em casais monogâmicos. Ocorre do mar de Andamão e da Austrália Ocidental até Fiji e Tonga, ao norte até o sul do Japão e ao sul até Nova Gales do Sul e a ilha Lord Howe, mas quase não aparece na Indonésia. Pertence ao mesmo subgênero do peixe-borboleta-espelho (Chaetodon speculum) e parece ser a linhagem viva mais antiga desse grupo.",
+      "care": "Não é peixe para aquário doméstico. É classificado como para especialistas porque a maioria dos exemplares nunca aceita ração e morre de fome; só tem chance num aquário maduro de pelo menos 400 litros em que o aquarista consiga fornecer Pocillopora ou Acropora vivos para ele raspar todo dia. Todos os exemplares à venda são selvagens. Faça quarentena contra ictio, oodinium e Brooklynella com coral vivo à mão, porque um peixe que não come tem pouco tempo de sobra. Mantenha um peixe ou um casal.",
+      "feeding": "Seu alimento natural são pólipos de coral duro. Forneça fragmentos vivos de Pocillopora e Acropora todo dia e troque os que estiverem raspados. Ofereça também mysis congelado, alimentos congelados variados e marisco bem picado três ou quatro vezes por dia; alguns peixes passam a aceitar, mas a maioria come só coral.",
+      "behaviour": "Pacífico com outros peixes, vive sozinho ou em casal; adultos sem par costumam brigar, então mantenha um ou um casal. Os jovens podem limpar os colegas de aquário. Raspa corais duros e não é compatível com aquário de recife."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

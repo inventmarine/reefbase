@@ -1,0 +1,118 @@
+{
+  "id": "amphiprion-melanopus",
+  "profile": "curated",
+  "scientific_name": "Amphiprion melanopus",
+  "authority": "Bleeker, 1852",
+  "rank": "species",
+  "worms_aphia_id": 278398,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Fire Clownfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red and Black Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-backed Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dusky Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Palhaço melanopus",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cinnamon Clownfish"
+      ],
+      "summary": "Hardy tomato-group clownfish of the western Pacific that usually lives in the bubble-tip anemone and is bred in captivity.",
+      "description": "In the wild this clownfish is above all a bubble-tip fish: it lives mostly in the bubble-tip anemone, only occasionally in the leathery sea anemone and rarely in the magnificent anemone. Because the bubble-tip is the host anemone that does best in aquariums, it is a good choice for keepers who want to watch natural hosting. It ranges widely across the western Pacific, from the Great Barrier Reef and eastern Indonesia north to Guam and the Marshall Islands. The fish of Fiji, Tonga and Samoa were long counted as this species until they were described in 2008 as the barberi clownfish. It is easily confused with the barberi, tomato and Australian clownfish.",
+      "care": "An easy clownfish for a tank of at least 100 litres with caves and solid rockwork. Captive-bred fish are sold and take prepared foods readily; wild fish are also traded. Once established it becomes territorial and can turn aggressive, so keep one pair, no other clownfish, and add it after calmer fish. It may dig, move sand or bury nearby corals around its home spot. A bubble-tip anemone suits it well but is optional; set the tank up for the anemone before adding one.",
+      "feeding": "An omnivore that eats zooplankton, small crustaceans and algae in the wild. In the aquarium it takes almost anything: two or three small meals a day of pellets, flakes, thawed mysis and brine shrimp, plus some algae.",
+      "behaviour": "Pairs and small groups are ordered by size, with the largest fish as the female and the next as the breeding male; if the female is lost, the male changes sex to replace her. It grows bolder and more territorial with age and defends its anemone or chosen spot against other fish. It breeds in captivity: the pair lays its eggs on a flat surface near home and guards them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço melanopus"
+      ],
+      "summary": "Palhaço resistente do grupo do tomate, do Pacífico ocidental, que costuma viver na bubble tip e é criado em cativeiro.",
+      "description": "Na natureza este palhaço é antes de tudo um peixe de bubble tip: vive quase sempre nessa anêmona, às vezes na Heteractis crispa e raramente na Heteractis magnifica. Como a bubble tip é a anêmona hospedeira que melhor se adapta ao aquário, ele é uma boa escolha para quem quer ver o palhaço hospedado de forma natural. Tem ampla distribuição no Pacífico ocidental, da Grande Barreira de Corais e do leste da Indonésia até Guam e as Ilhas Marshall. Os peixes de Fiji, Tonga e Samoa foram considerados desta espécie até serem descritos em 2008 como o palhaço barberi. É facilmente confundido com o palhaço barberi, o tomate e o palhaço australiano.",
+      "care": "Um palhaço fácil para aquários a partir de 100 litros, com tocas e rochas firmes. Há peixes de cativeiro à venda, que aceitam ração com facilidade; peixes selvagens também são comercializados. Depois de instalado fica territorial e pode ser agressivo, então mantenha um casal, sem outros palhaços, e coloque-o depois dos peixes mais calmos. Pode cavar, mover areia ou cobrir corais próximos ao seu canto. A bubble tip combina muito bem com ele, mas é opcional; monte o aquário para a anêmona antes de colocá-la.",
+      "feeding": "Onívoro que na natureza come zooplâncton, pequenos crustáceos e algas. No aquário aceita quase tudo: duas ou três pequenas refeições por dia com grânulos, flocos, mysis e artêmia congeladas e um pouco de algas.",
+      "behaviour": "Casais e pequenos grupos seguem o tamanho: o maior é a fêmea e o seguinte o macho reprodutor; se a fêmea some, o macho muda de sexo e a substitui. Fica mais ousado e territorial com a idade e defende a anêmona ou o seu canto de outros peixes. Reproduz-se em cativeiro: o casal põe os ovos numa superfície plana perto de casa e os protege até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
