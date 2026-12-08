@@ -1,0 +1,87 @@
+{
+  "id": "dascyllus-auripinnis",
+  "profile": "curated",
+  "scientific_name": "Dascyllus auripinnis",
+  "authority": "Randall & Randall, 2001",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Yellow Domino Damselfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dascyllus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Domino Damselfish"
+      ],
+      "summary": "A scarce central Pacific relative of the domino damselfish, known only from a few atoll groups and only occasionally seen in the trade.",
+      "description": "This damselfish was described only in 2001, by John and Helen Randall, from atolls of the central Pacific, and it is known from just three island groups: the Phoenix, Line and Cook islands, down to about 30 metres. It belongs to the domino damselfish complex, and genetic work places it close to the West-Central Pacific population of the domino itself, which has raised doubts about whether it is a separate species. Their ranges overlap in the northern Cook Islands, and fish in Fiji that are intermediate between the two are the result of repeated hybridisation. For keepers it is a scarce damselfish that reaches the trade only now and then, with the same hardiness and the same temper as the domino. It is often confused with the domino damselfish.",
+      "care": "Needs the same setup as the domino damselfish: at least 200 litres for one adult, rockwork to claim and robust tankmates of similar size or larger. Every fish sold is wild-collected from remote Pacific atolls. The usual mistake is treating a small juvenile as a peaceful community fish; it becomes territorial and aggressive as it grows. Keep one per tank and add it after the other fish.",
+      "feeding": "Little has been published on its wild diet. In aquariums it feeds like its relatives and takes prepared foods readily: offer small portions three or more times a day of marine pellets, flake, thawed mysis, brine shrimp and mixed frozen foods.",
+      "behaviour": "Territorial, and more aggressive with age, towards other damselfish and smaller fish in particular. Like other damselfish it pairs to spawn on a hard surface, and the male guards and fans the eggs. It does not harm corals or invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela golden domino"
+      ],
+      "summary": "Parente rara da donzela dominó, do Pacífico central, conhecida só de alguns grupos de atóis e vista no comércio apenas de vez em quando.",
+      "description": "Esta donzela só foi descrita em 2001, por John e Helen Randall, a partir de atóis do Pacífico central, e é conhecida de apenas três grupos de ilhas: Phoenix, Line e Cook, até uns 30 metros. Pertence ao complexo da donzela dominó, e estudos genéticos a colocam perto da população do Pacífico centro-ocidental da própria dominó, o que gerou dúvidas sobre se é mesmo uma espécie separada. As áreas das duas se sobrepõem no norte das ilhas Cook, e os peixes de Fiji intermediários entre elas são resultado de hibridização repetida. Para o aquarista é uma donzela rara, que chega ao comércio só de vez em quando, com a mesma resistência e o mesmo temperamento da dominó. É muito confundida com a donzela dominó.",
+      "care": "Precisa da mesma montagem da donzela dominó: pelo menos 200 litros para um adulto, rocha para tomar como território e companheiros robustos do mesmo tamanho ou maiores. Todos os exemplares à venda são selvagens, coletados em atóis remotos do Pacífico. O erro comum é tratar um filhote pequeno como peixe comunitário pacífico; ele fica territorial e agressivo ao crescer. Mantenha uma por aquário e coloque-a depois dos outros peixes.",
+      "feeding": "Há pouca informação publicada sobre a dieta na natureza. No aquário come como as parentes e aceita ração sem dificuldade: ofereça porções pequenas três ou mais vezes ao dia de ração marinha em grânulos, flocos, mysis, artêmia e mix congelados e descongelados.",
+      "behaviour": "Territorial e mais agressiva com a idade, principalmente com outras donzelas e peixes menores. Como as outras donzelas, forma casal para desovar numa superfície dura, e o macho guarda e ventila os ovos. Não faz mal a corais nem a invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

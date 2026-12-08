@@ -1,0 +1,102 @@
+{
+  "id": "apolemichthys-trimaculatus",
+  "profile": "curated",
+  "scientific_name": "Apolemichthys trimaculatus",
+  "authority": "(Cuvier, 1831)",
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "worms_aphia_id": 211787,
+  "other_names": [
+    {
+      "name": "Threespot Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Flagfin Angel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Apolemichthys"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Flagfin Angelfish"
+      ],
+      "summary": "The most widespread Apolemichthys, from East Africa to Samoa. A sponge eater that is slow to adapt and picks at corals; best in a large fish-only tank.",
+      "description": "Of all the Apolemichthys angelfish this is the one with the widest range, from East Africa east to Samoa, north to southern Japan and south to Australia, and it is regularly exported for the aquarium trade. It lives in lagoons and on seaward reefs near coral, from about 3 to 60 metres deep. Juveniles are secretive and are usually found below 25 metres, while adults gather in small, loose groups at moderate depths; young fish differ in pattern from adults. Its diet in the wild is mainly sponges and tunicates, and that specialisation is the root of its reputation as a hard fish to wean onto aquarium food. In 2015 a hatchery in Bali reported raising it in captivity, which made it only the second Apolemichthys bred in captivity. The Armitage angelfish, once described as a species of its own, is generally regarded as a hybrid between this species and the Indian yellowtail (cream) angelfish, and it is most often confused with that hybrid.",
+      "care": "For experienced keepers only, in a fish-only system with live rock of at least 680 litres, with plenty of hiding places and grazing surfaces. Nearly all fish sold are wild-collected; hatchery-raised fish have been produced but are not a regular trade item. The most common failure is a fish that never starts eating, so buy one that has been eating prepared food for some time, quarantine it, and keep the tank calm while it settles. It is not reef safe: it picks at large-polyp stony corals, soft corals, zoanthids, clam mantles and sponges. Keep one per tank and make it the only angelfish of its size. Lift it with a container, because the cheek spine catches in nets.",
+      "feeding": "An omnivore that specialises on sponges and tunicates in nature. Offer two or three meals a day of sponge-containing angelfish pellets or frozen formulas, mysis, mixed marine frozen foods, and nori or other marine algae. Variety matters most in the first weeks, when many specimens are picky.",
+      "behaviour": "Shy when first introduced and quick to hide, it becomes more visible once it trusts its surroundings. It generally tolerates robust fish of other families but is territorial toward other angelfish, and two flagfins will fight. Commercial captive rearing has been reported from Bali."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo flagfin"
+      ],
+      "summary": "O Apolemichthys mais difundido, da África Oriental a Samoa. Come esponjas, demora a se adaptar e belisca corais; melhor em aquário grande só de peixes.",
+      "description": "Entre todos os peixes-anjo Apolemichthys, é o de distribuição mais ampla: da África Oriental até Samoa, ao norte até o sul do Japão e ao sul até a Austrália, e é exportado com frequência para o aquarismo. Vive em lagunas e recifes externos perto de corais, de uns 3 a 60 metros de profundidade. Os jovens são discretos e costumam ficar abaixo de 25 metros, enquanto os adultos formam pequenos grupos soltos em profundidades médias; filhotes e adultos têm padrões diferentes. Na natureza come principalmente esponjas e tunicados, e essa especialização explica sua fama de peixe difícil de acostumar à comida de aquário. Em 2015 um criadouro em Bali anunciou a criação da espécie em cativeiro, o segundo Apolemichthys criado em cativeiro. O anjo armitage, que já foi descrito como espécie própria, é em geral considerado um híbrido entre este anjo e o anjo cream (Apolemichthys xanthurus), e é com esse híbrido que ele é mais confundido.",
+      "care": "Só para aquaristas experientes, em um aquário só de peixes com rocha viva de pelo menos 680 litros, com bastante esconderijo e superfícies para pastar. Quase todos os peixes vendidos são coletados na natureza; já houve exemplares criados em cativeiro, mas eles não são item comum no comércio. O problema mais comum é o peixe nunca começar a comer, então compre um que já aceite ração há algum tempo, faça quarentena e mantenha o aquário calmo durante a adaptação. Não é reef safe: belisca corais LPS, corais moles, zoantídeos, o manto de tridacnas e esponjas. Mantenha um por aquário, como único peixe-anjo desse porte. Transfira-o com um pote, porque o espinho da bochecha prende na rede.",
+      "feeding": "Onívoro que na natureza se especializa em esponjas e tunicados. Ofereça duas ou três refeições por dia de ração em grânulos ou congelado para peixe-anjo com esponja, mysis, congelados marinhos variados e nori ou outras algas marinhas. A variedade importa mais nas primeiras semanas, quando muitos exemplares são exigentes.",
+      "behaviour": "Tímido quando chega e rápido para se esconder, fica mais à vista quando passa a confiar no ambiente. Costuma tolerar peixes robustos de outras famílias, mas é territorial com outros peixes-anjo, e dois flagfin brigam. Há relato de criação comercial em cativeiro em Bali."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

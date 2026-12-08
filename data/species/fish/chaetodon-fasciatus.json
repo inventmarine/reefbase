@@ -1,0 +1,109 @@
+{
+  "id": "chaetodon-fasciatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon fasciatus",
+  "authority": "Forsskål, 1775",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Diagonal Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Diagonal-lined Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Raccoon Fasciatus Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218737,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_sps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "corallivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Sea Raccoon Butterflyfish"
+      ],
+      "summary": "Red Sea relative of the raccoon butterflyfish; it eats coral polyps in the wild but usually adapts to frozen food in a fish-only tank.",
+      "description": "This is the Red Sea's own raccoon butterflyfish: it replaces the widespread raccoon butterflyfish (Chaetodon lunula) in the Red Sea and the Gulf of Aden, and is known from nowhere else. Pairs are monogamous and are usually seen on reef flats and in areas of rich coral growth, where coral polyps make up most of the diet. Even so, it is not a strict coral specialist: it also takes small invertebrates and, once settled, usually learns to eat frozen foods, so it can be kept in a fish-only tank. Its appetite for coral is the reason it does not belong in a reef. It is often confused with the raccoon butterflyfish.",
+      "care": "For a keeper with a mature fish-only tank of at least 500 litres, plenty of live rock and open swimming space. Every specimen sold is wild-collected. Quarantine it against white spot, velvet and Brooklynella. The one thing that most often goes wrong is a new fish that will not feed: offer a varied range of frozen foods several times a day, and use live brine shrimp or a small anemone to start a reluctant one. Keep one, or a pair bought together.",
+      "feeding": "Feed small amounts three or four times a day: frozen mysis, brine shrimp, chopped seafood and mixed frozen foods with algae, later flakes and pellets. Some specimens start slowly because in the wild they eat mostly coral polyps; give them time and live food before giving up.",
+      "behaviour": "Peaceful towards unrelated fish and can share a large tank with other butterflyfishes, but adults of its own species fight unless they are a pair. It eats stony and soft coral polyps, zoanthids, anemones and clam mantles, so it is not reef safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-guaxinim-do-mar-Vermelho"
+      ],
+      "summary": "Parente do mar Vermelho do peixe-borboleta-guaxinim; come pólipos de coral na natureza, mas em geral aceita congelados em aquário só de peixes.",
+      "description": "Este é o peixe-borboleta-guaxinim do próprio mar Vermelho: ele substitui o peixe-borboleta-guaxinim comum (Chaetodon lunula) no mar Vermelho e no golfo de Áden, e não ocorre em nenhum outro lugar. Os casais são monogâmicos e costumam ser vistos em platôs recifais e áreas com muito coral, onde os pólipos formam a maior parte da dieta. Mesmo assim, não é um especialista estrito em coral: também come pequenos invertebrados e, depois de adaptado, em geral aprende a aceitar congelados, então pode ser mantido em aquário só de peixes. O gosto por coral é o motivo de não servir para aquário de corais. É bastante confundido com o peixe-borboleta-guaxinim comum.",
+      "care": "Para quem tem um aquário maduro só de peixes, com pelo menos 500 litros, bastante rocha viva e espaço livre para nadar. Todos os exemplares à venda são selvagens. Faça quarentena contra ictio, oodinium e Brooklynella. O problema mais comum é o peixe novo que não come: ofereça congelados variados várias vezes por dia e use artêmia viva ou uma anêmona pequena para estimular um exemplar relutante. Mantenha um, ou um casal comprado junto.",
+      "feeding": "Dê porções pequenas três ou quatro vezes por dia: mysis, artêmia, frutos do mar picados e misturas congeladas com algas, depois ração em flocos e grânulos. Alguns exemplares demoram a começar, porque na natureza comem sobretudo pólipos de coral; dê tempo e alimento vivo antes de desistir.",
+      "behaviour": "Pacífico com peixes de outras espécies e pode dividir um aquário grande com outros peixes-borboleta, mas adultos da mesma espécie brigam se não forem um casal. Come pólipos de corais duros e moles, zoantídeos, anêmonas e o manto de tridacnas, então não é seguro para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "centropyge-woodheadi",
+  "profile": "curated",
+  "scientific_name": "Centropyge woodheadi",
+  "authority": "Kuiter, 1998",
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Blackfin Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow and Black Heraldi Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 312653,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Woodhead's Angelfish"
+      ],
+      "summary": "A southern Pacific dwarf angelfish, recognised again as a species of its own in 2017. Wild-collected, with the care of a heraldi angelfish.",
+      "description": "Woodhead's angelfish has been a species, a colour form and a species again. Rudie Kuiter described it in 1998, later authors folded it into the heraldi angelfish, and in 2017 a genetic study showed that the yellow angelfish of the southern Pacific form a lineage of their own and brought the name back into use. It now covers the populations from the Great Barrier Reef east to the Gambier Islands in French Polynesia. Little has been published on its own biology, so most of what keepers know comes from experience with it in aquariums and from its close relative. No captive breeding has been reported, and all fish sold are wild-collected. It is most often confused with the heraldi angelfish and the lemonpeel angelfish.",
+      "care": "Keep it like a heraldi angelfish: a mature tank of at least 250 litres with plenty of live rock to graze and caves. Every fish sold is wild-collected, so pick one that is already eating and quarantine it. In a reef tank it may nip LPS corals, zoanthids and clam mantles. Keep one dwarf angel per tank.",
+      "feeding": "Feed two or three times a day with nori or other marine algae, an angelfish pellet or flake, and thawed mysis or mixed marine frozen food. Live rock with algae growth gives it grazing between meals.",
+      "behaviour": "Active and quick to dart into the rockwork. Like its close relatives it is territorial toward other dwarf angels and fish of similar colour or shape. Like other Centropyge it starts life as a female and can later change sex to male."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo woodheadi"
+      ],
+      "summary": "Peixe-anjo-anão do Pacífico Sul, reconhecido de novo como espécie própria em 2017. Coletado na natureza, com os cuidados de um anjo heraldi.",
+      "description": "O anjo woodheadi já foi espécie, variação de cor e espécie de novo. Rudie Kuiter o descreveu em 1998, autores posteriores o incluíram no anjo heraldi, e em 2017 um estudo genético mostrou que os anjos amarelos do Pacífico Sul formam uma linhagem própria e trouxe o nome de volta. Hoje ele abrange as populações da Grande Barreira de Corais, a leste, até as Ilhas Gambier, na Polinésia Francesa. Pouco foi publicado sobre a biologia da espécie em si, então quase tudo o que os aquaristas sabem vem da experiência em aquário e do parente próximo. Não há registro de reprodução em cativeiro, e todos os peixes vendidos são coletados na natureza. É confundido principalmente com o anjo heraldi e o anjo lemonpeel.",
+      "care": "Mantenha como um anjo heraldi: aquário maduro de pelo menos 250 litros, com bastante rocha viva para pastar e tocas. Todos os peixes vendidos são selvagens, então escolha um que já esteja comendo e faça quarentena. No reef pode beliscar corais LPS, zoantídeos e o manto de tridacnas. Mantenha um anjo anão por aquário.",
+      "feeding": "Alimente duas ou três vezes ao dia com nori ou outras algas marinhas, ração em grânulos ou flocos para peixe-anjo, e mysis ou congelados marinhos variados. Rocha viva com algas dá a ele o que pastar entre as refeições.",
+      "behaviour": "Ativo e rápido para se enfiar nas rochas. Como os parentes próximos, é territorial com outros anjos anões e peixes de cor ou formato parecidos. Como outros Centropyge, nasce fêmea e pode mais tarde mudar de sexo para macho."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

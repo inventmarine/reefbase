@@ -5556,12 +5556,1710 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "chromis-acares",
+   "base": "Chromis acares fish",
+   "colour_term": "chromis acares",
+   "match": [
+    "acares",
+    "midget chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-agilis",
+   "base": "Chromis agilis fish",
+   "colour_term": "chromis agilis",
+   "match": [
+    "agilis",
+    "agile chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-nitida",
+   "base": "Chromis nitida fish",
+   "colour_term": "chromis nitida",
+   "match": [
+    "nitida",
+    "barrier reef chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-margaritifer",
+   "base": "Chromis margaritifer fish",
+   "colour_term": "chromis margaritifer",
+   "match": [
+    "margaritifer",
+    "bicolor chromis",
+    "black & white chromis",
+    "black and white chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-retrofasciata",
+   "base": "Chromis retrofasciata fish",
+   "colour_term": "chromis retrofasciata",
+   "match": [
+    "retrofasciat",
+    "black bar chromis",
+    "blackbar chromis",
+    "black-bar chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-cyanea",
+   "base": "Chromis cyanea blue chromis",
+   "colour_term": "chromis cyanea blue chromis",
+   "match": [
+    "cyanea",
+    "cyaneus",
+    "blue chromis",
+    "blue reef chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-iomelas",
+   "base": "Chromis iomelas fish",
+   "colour_term": "chromis iomelas",
+   "match": [
+    "iomelas",
+    "half and half chromis",
+    "half & half chromis",
+    "half-and-half"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-opercularis",
+   "base": "Chromis opercularis fish",
+   "colour_term": "chromis opercularis",
+   "match": [
+    "opercularis",
+    "double bar chromis",
+    "doublebar chromis",
+    "double-bar chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-limbaughi",
+   "base": "Chromis limbaughi fish",
+   "colour_term": "chromis limbaughi",
+   "match": [
+    "limbaughi",
+    "limbaugh"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-xanthura",
+   "base": "Chromis xanthura fish",
+   "colour_term": "chromis xanthura",
+   "match": [
+    "xanthura",
+    "paletail",
+    "pale tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-insolata",
+   "base": "Chromis insolata fish",
+   "colour_term": "chromis insolata",
+   "match": [
+    "insolata",
+    "sunshinefish",
+    "sunshine chromis"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "chromis-ternatensis",
+   "base": "Chromis ternatensis fish",
+   "colour_term": "chromis ternatensis",
+   "match": [
+    "ternatensis",
+    "ternate chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-dimidiata",
+   "base": "Chromis dimidiata fish",
+   "colour_term": "chromis dimidiata",
+   "match": [
+    "dimidiat",
+    "chocolate dip",
+    "chocolate-dip",
+    "two tone chromis",
+    "two toned chromis",
+    "two-tone chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-vanderbilti",
+   "base": "Chromis vanderbilti fish",
+   "colour_term": "chromis vanderbilti",
+   "match": [
+    "vanderbilti",
+    "vanderbilt"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-weberi",
+   "base": "Chromis weberi fish",
+   "colour_term": "chromis weberi",
+   "match": [
+    "weberi",
+    "weber"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-atripectoralis",
+   "base": "Chromis atripectoralis fish",
+   "colour_term": "chromis atripectoralis",
+   "match": [
+    "atripectoralis",
+    "black axil",
+    "blackaxil",
+    "black-axil"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-meyeri",
+   "base": "Chaetodon meyeri butterflyfish",
+   "colour_term": "chaetodon meyeri",
+   "match": [
+    "meyeri",
+    "meyers butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-miliaris",
+   "base": "Chaetodon miliaris butterflyfish",
+   "colour_term": "chaetodon miliaris",
+   "match": [
+    "miliaris",
+    "lemon butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-mitratus",
+   "base": "Chaetodon mitratus butterflyfish",
+   "colour_term": "chaetodon mitratus",
+   "match": [
+    "mitratus",
+    "mitratus butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-ocellatus",
+   "base": "Chaetodon ocellatus butterflyfish",
+   "colour_term": "chaetodon ocellatus",
+   "match": [
+    "ocellatus",
+    "spotfin butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-octofasciatus",
+   "base": "Chaetodon octofasciatus butterflyfish",
+   "colour_term": "chaetodon octofasciatus",
+   "match": [
+    "octofasciatus",
+    "eightband butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-paucifasciatus",
+   "base": "Chaetodon paucifasciatus butterflyfish",
+   "colour_term": "chaetodon paucifasciatus",
+   "match": [
+    "paucifasciatus",
+    "red sea eritrean butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-pelewensis",
+   "base": "Chaetodon pelewensis butterflyfish",
+   "colour_term": "chaetodon pelewensis",
+   "match": [
+    "pelewensis",
+    "sunset butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-plebeius",
+   "base": "Chaetodon plebeius butterflyfish",
+   "colour_term": "chaetodon plebeius",
+   "match": [
+    "plebeius",
+    "bluespot butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-punctatofasciatus",
+   "base": "Chaetodon punctatofasciatus butterflyfish",
+   "colour_term": "chaetodon punctatofasciatus",
+   "match": [
+    "punctatofasciatus",
+    "dot dash butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-rafflesi",
+   "base": "Chaetodon rafflesii butterflyfish",
+   "colour_term": "chaetodon rafflesii",
+   "match": [
+    "rafflesii",
+    "latticed butterflyfish",
+    "rafflesi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-rainfordi",
+   "base": "Chaetodon rainfordi butterflyfish",
+   "colour_term": "chaetodon rainfordi",
+   "match": [
+    "rainfordi",
+    "rainfordi butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-robustus",
+   "base": "Chaetodon robustus butterflyfish",
+   "colour_term": "chaetodon robustus",
+   "match": [
+    "robustus",
+    "three banded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-semilarvatus",
+   "base": "Chaetodon semilarvatus butterflyfish",
+   "colour_term": "chaetodon semilarvatus",
+   "match": [
+    "semilarvatus",
+    "semilarvatus butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-speculum",
+   "base": "Chaetodon speculum butterflyfish",
+   "colour_term": "chaetodon speculum",
+   "match": [
+    "speculum",
+    "mirror butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-striatus",
+   "base": "Chaetodon striatus butterflyfish",
+   "colour_term": "chaetodon striatus",
+   "match": [
+    "striatus",
+    "banded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-tinkeri",
+   "base": "Chaetodon tinkeri butterflyfish",
+   "colour_term": "chaetodon tinkeri",
+   "match": [
+    "tinkeri",
+    "tinkeri butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-trichrous",
+   "base": "Chaetodon trichrous butterflyfish",
+   "colour_term": "chaetodon trichrous",
+   "match": [
+    "trichrous",
+    "tahitian butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-trifascialis",
+   "base": "Chaetodon trifascialis butterflyfish",
+   "colour_term": "chaetodon trifascialis",
+   "match": [
+    "trifascialis",
+    "chevron butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-trifasciatus",
+   "base": "Chaetodon trifasciatus butterflyfish",
+   "colour_term": "chaetodon trifasciatus",
+   "match": [
+    "trifasciatus",
+    "melon butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-ulietensis",
+   "base": "Chaetodon ulietensis butterflyfish",
+   "colour_term": "chaetodon ulietensis",
+   "match": [
+    "ulietensis",
+    "double saddle butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-unimaculatus",
+   "base": "Chaetodon unimaculatus butterflyfish",
+   "colour_term": "chaetodon unimaculatus",
+   "match": [
+    "unimaculatus",
+    "tear drop butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-vagabundus",
+   "base": "Chaetodon vagabundus butterflyfish",
+   "colour_term": "chaetodon vagabundus",
+   "match": [
+    "vagabundus",
+    "vagabond butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-xanthocephalus",
+   "base": "Chaetodon xanthocephalus butterflyfish",
+   "colour_term": "chaetodon xanthocephalus",
+   "match": [
+    "xanthocephalus",
+    "yellowhead butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-xanthurus",
+   "base": "Chaetodon xanthurus butterflyfish",
+   "colour_term": "chaetodon xanthurus",
+   "match": [
+    "xanthurus",
+    "pearlscale butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-aureofasciatus",
+   "base": "Chaetodon aureofasciatus butterflyfish",
+   "colour_term": "chaetodon aureofasciatus",
+   "match": [
+    "aureofasciatus",
+    "gold stripe butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-auriga",
+   "base": "Chaetodon auriga butterflyfish",
+   "colour_term": "chaetodon auriga",
+   "match": [
+    "auriga",
+    "auriga butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-baronessa",
+   "base": "Chaetodon baronessa butterflyfish",
+   "colour_term": "chaetodon baronessa",
+   "match": [
+    "baronessa",
+    "baronessa butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-bennetti",
+   "base": "Chaetodon bennetti butterflyfish",
+   "colour_term": "chaetodon bennetti",
+   "match": [
+    "bennetti",
+    "bluelashed butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-burgessi",
+   "base": "Chaetodon burgessi butterflyfish",
+   "colour_term": "chaetodon burgessi",
+   "match": [
+    "burgessi",
+    "burgess butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-capistratus",
+   "base": "Chaetodon capistratus butterflyfish",
+   "colour_term": "chaetodon capistratus",
+   "match": [
+    "capistratus",
+    "four eyed butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-citrinellus",
+   "base": "Chaetodon citrinellus butterflyfish",
+   "colour_term": "chaetodon citrinellus",
+   "match": [
+    "citrinellus",
+    "speckled butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-collare",
+   "base": "Chaetodon collare butterflyfish",
+   "colour_term": "chaetodon collare",
+   "match": [
+    "collare",
+    "redtail butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-declivis",
+   "base": "Chaetodon declivis butterflyfish",
+   "colour_term": "chaetodon declivis",
+   "match": [
+    "declivis",
+    "declivis butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-decussatus",
+   "base": "Chaetodon decussatus butterflyfish",
+   "colour_term": "chaetodon decussatus",
+   "match": [
+    "decussatus",
+    "indian vagabond butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-ephippium",
+   "base": "Chaetodon ephippium butterflyfish",
+   "colour_term": "chaetodon ephippium",
+   "match": [
+    "ephippium",
+    "saddleback butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-falcula",
+   "base": "Chaetodon falcula butterflyfish",
+   "colour_term": "chaetodon falcula",
+   "match": [
+    "falcula",
+    "falcula butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-fasciatus",
+   "base": "Chaetodon fasciatus butterflyfish",
+   "colour_term": "chaetodon fasciatus",
+   "match": [
+    "fasciatus",
+    "raccoon fasciatus butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-flavirostris",
+   "base": "Chaetodon flavirostris butterflyfish",
+   "colour_term": "chaetodon flavirostris",
+   "match": [
+    "flavirostris",
+    "dusky butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-guttatissmus",
+   "base": "Chaetodon guttatissimus butterflyfish",
+   "colour_term": "chaetodon guttatissimus",
+   "match": [
+    "guttatissimus",
+    "peppered butterflyfish",
+    "guttatissmus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-humeralis",
+   "base": "Chaetodon humeralis butterflyfish",
+   "colour_term": "chaetodon humeralis",
+   "match": [
+    "humeralis",
+    "threebanded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-kleinii",
+   "base": "Chaetodon kleinii butterflyfish",
+   "colour_term": "chaetodon kleinii",
+   "match": [
+    "kleinii",
+    "klein's butterflyfish",
+    "kleini"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-larvatus",
+   "base": "Chaetodon larvatus butterflyfish",
+   "colour_term": "chaetodon larvatus",
+   "match": [
+    "larvatus",
+    "hooded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-lineolatus",
+   "base": "Chaetodon lineolatus butterflyfish",
+   "colour_term": "chaetodon lineolatus",
+   "match": [
+    "lineolatus",
+    "lined butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-lunula",
+   "base": "Chaetodon lunula butterflyfish",
+   "colour_term": "chaetodon lunula",
+   "match": [
+    "lunula",
+    "raccoon butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-melannotus",
+   "base": "Chaetodon melannotus butterflyfish",
+   "colour_term": "chaetodon melannotus",
+   "match": [
+    "melannotus",
+    "black back butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-melapterus",
+   "base": "Chaetodon melapterus butterflyfish",
+   "colour_term": "chaetodon melapterus",
+   "match": [
+    "melapterus",
+    "arabian butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-mertensii",
+   "base": "Chaetodon mertensii butterflyfish",
+   "colour_term": "chaetodon mertensii",
+   "match": [
+    "mertensii",
+    "mertensii butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-mesoleucos",
+   "base": "Chaetodon mesoleucos butterflyfish",
+   "colour_term": "chaetodon mesoleucos",
+   "match": [
+    "mesoleucos",
+    "whiteface butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacanthus-annularis",
+   "base": "Pomacanthus annularis blue ring angelfish",
+   "colour_term": "blue ring angelfish",
+   "match": [
+    "annularis",
+    "blue ring",
+    "bluering"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-arcuatus",
+   "base": "Pomacanthus arcuatus gray angelfish",
+   "colour_term": "gray angelfish",
+   "match": [
+    "arcuatus",
+    "gray angel",
+    "grey angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-asfur",
+   "base": "Pomacanthus asfur asfur angelfish",
+   "colour_term": "asfur angelfish",
+   "match": [
+    "asfur",
+    "arabian angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-chrysurus",
+   "base": "Pomacanthus chrysurus goldtail angelfish",
+   "colour_term": "goldtail angelfish",
+   "match": [
+    "chrysurus",
+    "goldtail",
+    "gold tail",
+    "ear-spot",
+    "earspot"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-maculosus",
+   "base": "Pomacanthus maculosus yellowbar angelfish",
+   "colour_term": "yellowbar angelfish",
+   "match": [
+    "maculosus",
+    "yellowbar",
+    "yellow bar",
+    "half moon",
+    "halfmoon"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-paru",
+   "base": "Pomacanthus paru french angelfish",
+   "colour_term": "french angelfish",
+   "match": [
+    "paru",
+    "french angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-sexstriatus",
+   "base": "Pomacanthus sexstriatus six bar angelfish",
+   "colour_term": "six bar angelfish",
+   "match": [
+    "sexstriatus",
+    "six bar",
+    "sixbar",
+    "six-bar",
+    "six banded",
+    "sixbanded",
+    "six-banded"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-xanthometopon",
+   "base": "Pomacanthus xanthometopon blueface angelfish",
+   "colour_term": "blueface angelfish",
+   "match": [
+    "xanthometopon",
+    "blueface",
+    "blue face",
+    "yellowface",
+    "yellow face",
+    "blue-face"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-zonipectus",
+   "base": "Pomacanthus zonipectus cortez angelfish",
+   "colour_term": "cortez angelfish",
+   "match": [
+    "zonipectus",
+    "cortez angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "genicanthus-bellus",
+   "base": "Genicanthus bellus bellus angelfish",
+   "colour_term": "bellus angelfish",
+   "match": [
+    "bellus",
+    "ornate angel"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-lamarck",
+   "base": "Genicanthus lamarck lamarck angelfish",
+   "colour_term": "lamarck angelfish",
+   "match": [
+    "lamarck"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-melanospilos",
+   "base": "Genicanthus melanospilos spotbreast angelfish",
+   "colour_term": "spotbreast angelfish",
+   "match": [
+    "melanospilos",
+    "spotbreast",
+    "spot breast",
+    "swallowtail angel",
+    "blackspot angel"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-semifasciatus",
+   "base": "Genicanthus semifasciatus japanese swallowtail angelfish",
+   "colour_term": "japanese swallowtail angelfish",
+   "match": [
+    "semifasciatus",
+    "japanese swallow",
+    "masked swallow",
+    "masked angel"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-watanabei",
+   "base": "Genicanthus watanabei watanabe angelfish",
+   "colour_term": "watanabe angelfish",
+   "match": [
+    "watanabe"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "holacanthus-africanus",
+   "base": "Holacanthus africanus west african angelfish",
+   "colour_term": "west african angelfish",
+   "match": [
+    "africanus",
+    "west african angel",
+    "guinean angel",
+    "honey glaze"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-bermudensis",
+   "base": "Holacanthus bermudensis blue angelfish",
+   "colour_term": "blue angelfish",
+   "match": [
+    "bermudensis",
+    "blue angel",
+    "bermuda blue"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-ciliaris",
+   "base": "Holacanthus ciliaris queen angelfish",
+   "colour_term": "queen angelfish",
+   "match": [
+    "ciliaris",
+    "queen angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-passer",
+   "base": "Holacanthus passer king angelfish",
+   "colour_term": "king angelfish",
+   "match": [
+    "passer",
+    "king angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-tricolor",
+   "base": "Holacanthus tricolor rock beauty angelfish",
+   "colour_term": "rock beauty angelfish",
+   "match": [
+    "tricolor",
+    "rock beauty"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pygoplites-diacanthus",
+   "base": "Pygoplites diacanthus regal angelfish",
+   "colour_term": "regal angelfish",
+   "match": [
+    "diacanthus",
+    "regal angel",
+    "royal angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-griffisi",
+   "base": "Apolemichthys griffisi griffis angelfish",
+   "colour_term": "griffis angelfish",
+   "match": [
+    "griffis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-kingi",
+   "base": "Apolemichthys kingi tiger angelfish",
+   "colour_term": "tiger angelfish",
+   "match": [
+    "kingi",
+    "tiger angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-trimaculatus",
+   "base": "Apolemichthys trimaculatus flagfin angelfish",
+   "colour_term": "flagfin angelfish",
+   "match": [
+    "trimaculatus",
+    "flagfin",
+    "three spot angel",
+    "threespot angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-xanthopunctatus",
+   "base": "Apolemichthys xanthopunctatus goldflake angelfish",
+   "colour_term": "goldflake angelfish",
+   "match": [
+    "xanthopunctatus",
+    "goldflake",
+    "gold flake",
+    "golden-spotted",
+    "goldspotted"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-xanthopunctatus-x-griffisi",
+   "base": "Apolemichthys xanthopunctatus x griffisi hybrid angelfish",
+   "colour_term": "hybrid angelfish",
+   "match": [
+    "griffisi x",
+    "x griffisi",
+    "xanthopunctatus x",
+    "goldflake x",
+    "x goldflake",
+    "griffis x",
+    "hybrid"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-xanthurus",
+   "base": "Apolemichthys xanthurus cream angelfish",
+   "colour_term": "cream angelfish",
+   "match": [
+    "xanthurus",
+    "cream angel",
+    "indian yellowtail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-caeruleopunctatus",
+   "base": "Chaetodontoplus caeruleopunctatus bluespotted angelfish",
+   "colour_term": "bluespotted angelfish",
+   "match": [
+    "caeruleopunctatus",
+    "bluespot",
+    "blue spot",
+    "blue-spot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-cephaloreticulatus",
+   "base": "Chaetodontoplus cephalareticulatus maze angelfish",
+   "colour_term": "maze angelfish",
+   "match": [
+    "cephal",
+    "maze angel",
+    "reticulated angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-duboulayi",
+   "base": "Chaetodontoplus duboulayi scribbled angelfish",
+   "colour_term": "scribbled angelfish",
+   "match": [
+    "duboulayi",
+    "scribbled"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-melanosoma",
+   "base": "Chaetodontoplus melanosoma black velvet angelfish",
+   "colour_term": "black velvet angelfish",
+   "match": [
+    "melanosoma",
+    "black velvet",
+    "grey poma",
+    "gray poma",
+    "poma angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-meredithi",
+   "base": "Chaetodontoplus meredithi queensland yellowtail angelfish",
+   "colour_term": "queensland yellowtail angelfish",
+   "match": [
+    "meredith",
+    "queensland yellowtail",
+    "yellowtail angel",
+    "false personifer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-mesoleucus",
+   "base": "Chaetodontoplus mesoleucus singapore angelfish",
+   "colour_term": "singapore angelfish",
+   "match": [
+    "mesoleucus",
+    "singapore angel",
+    "vermiculated angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-poliourus",
+   "base": "Chaetodontoplus poliourus graytail angelfish",
+   "colour_term": "graytail angelfish",
+   "match": [
+    "poliourus",
+    "graytail",
+    "grey tail",
+    "greytail",
+    "gray tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-septentrionalis",
+   "base": "Chaetodontoplus septentrionalis blueline angelfish",
+   "colour_term": "blueline angelfish",
+   "match": [
+    "septentrionalis",
+    "blueline",
+    "blue line",
+    "blue-lined",
+    "bluestriped"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-acanthops",
+   "base": "Centropyge acanthops flameback angelfish",
+   "colour_term": "flameback angelfish",
+   "match": [
+    "acanthops",
+    "flameback",
+    "flame back",
+    "african pygmy",
+    "african flameback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-argi",
+   "base": "Centropyge argi cherub angelfish",
+   "colour_term": "cherub angelfish",
+   "match": [
+    "argi",
+    "cherub"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-aurantia",
+   "base": "Centropyge aurantia golden angelfish",
+   "colour_term": "golden angelfish",
+   "match": [
+    "aurantia",
+    "golden angel",
+    "golden pygmy"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-bicolor",
+   "base": "Centropyge bicolor bicolor angelfish",
+   "colour_term": "bicolor angelfish",
+   "match": [
+    "bicolor angel",
+    "centropyge bicolor",
+    "bicolour angel",
+    "two-colored angel",
+    "oriole angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-bispinosa",
+   "base": "Centropyge bispinosa coral beauty angelfish",
+   "colour_term": "coral beauty angelfish",
+   "match": [
+    "bispinosa",
+    "coral beauty",
+    "twospined",
+    "two-spined",
+    "dusky angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-colini",
+   "base": "Centropyge colini colin angelfish",
+   "colour_term": "colin angelfish",
+   "match": [
+    "colini",
+    "colin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-eibli",
+   "base": "Centropyge eibli eibli angelfish",
+   "colour_term": "eibli angelfish",
+   "match": [
+    "eibli",
+    "blacktail angel",
+    "red stripe"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-eibli-x-flavissima",
+   "base": "Tigerpyge angelfish",
+   "colour_term": "angelfish",
+   "match": [
+    "tigerpyge",
+    "tiger pyge",
+    "tiger pygmy"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-ferrugata",
+   "base": "Centropyge ferrugata rusty angelfish",
+   "colour_term": "rusty angelfish",
+   "match": [
+    "ferrugata",
+    "rusty angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavicauda",
+   "base": "Centropyge fisheri whitetail pygmy angelfish",
+   "colour_term": "whitetail pygmy angelfish",
+   "match": [
+    "fisheri",
+    "flavicauda",
+    "whitetail",
+    "white tail",
+    "fisher's angel",
+    "fishers angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavipectoralis",
+   "base": "Centropyge flavipectoralis yellowfin angelfish",
+   "colour_term": "yellowfin angelfish",
+   "match": [
+    "flavipectoralis",
+    "yellowfin angel",
+    "yellow fin angel",
+    "moonbeam"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavissima",
+   "base": "Centropyge flavissima lemonpeel angelfish",
+   "colour_term": "lemonpeel angelfish",
+   "match": [
+    "flavissima",
+    "lemonpeel",
+    "lemon peel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavissima-x-vroliki",
+   "base": "Centropyge flavissima x vrolikii hybrid angelfish",
+   "colour_term": "hybrid angelfish",
+   "match": [
+    "flavissima x",
+    "x vrolik",
+    "vrolikii x",
+    "vroliki x",
+    "hybrid lemonpeel",
+    "lemonpeel hybrid",
+    "hybrid angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-heraldi",
+   "base": "Centropyge heraldi herald angelfish",
+   "colour_term": "herald angelfish",
+   "match": [
+    "heraldi",
+    "herald"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-interruptus",
+   "base": "Centropyge interrupta japanese pygmy angelfish",
+   "colour_term": "japanese pygmy angelfish",
+   "match": [
+    "interrupt",
+    "japanese pygmy",
+    "japanese angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-joculator",
+   "base": "Centropyge joculator joculator angelfish",
+   "colour_term": "joculator angelfish",
+   "match": [
+    "joculator",
+    "yellowhead angel",
+    "cocos"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-multicolor",
+   "base": "Centropyge multicolor multicolor angelfish",
+   "colour_term": "multicolor angelfish",
+   "match": [
+    "multicolor",
+    "multicolour",
+    "many-colored"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-multifasciata",
+   "base": "Centropyge multifasciata multibarred angelfish",
+   "colour_term": "multibarred angelfish",
+   "match": [
+    "multifasciat",
+    "multibar",
+    "multi-bar",
+    "multi bar",
+    "barred angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-multispinis",
+   "base": "Centropyge multispinis dusky angelfish",
+   "colour_term": "dusky angelfish",
+   "match": [
+    "multispinis",
+    "dusky angel",
+    "many-spined",
+    "manyspined",
+    "bluefin angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-nox",
+   "base": "Centropyge nox midnight angelfish",
+   "colour_term": "midnight angelfish",
+   "match": [
+    "nox",
+    "midnight angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-potteri",
+   "base": "Centropyge potteri potter's angelfish",
+   "colour_term": "potter's angelfish",
+   "match": [
+    "potteri",
+    "potter"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-shepardi",
+   "base": "Centropyge shepardi shepard's angelfish",
+   "colour_term": "shepard's angelfish",
+   "match": [
+    "shepardi",
+    "shepard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-tibicen",
+   "base": "Centropyge tibicen keyhole angelfish",
+   "colour_term": "keyhole angelfish",
+   "match": [
+    "tibicen",
+    "keyhole"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-venustus",
+   "base": "Centropyge venusta purplemask angelfish",
+   "colour_term": "purplemask angelfish",
+   "match": [
+    "venust",
+    "purple mask",
+    "purplemask",
+    "purple-mask"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-vrolikii",
+   "base": "Centropyge vrolikii pearlscale angelfish",
+   "colour_term": "pearlscale angelfish",
+   "match": [
+    "vrolik",
+    "pearlscale",
+    "pearl scale",
+    "pearl-scale",
+    "half black",
+    "halfblack",
+    "half-black"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-woodheadi",
+   "base": "Centropyge woodheadi woodhead's angelfish",
+   "colour_term": "woodhead's angelfish",
+   "match": [
+    "woodheadi",
+    "woodhead"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-cymatilis",
+   "base": "Chrysiptera cymatilis damselfish",
+   "colour_term": "chrysiptera cymatilis",
+   "match": [
+    "cymatilis",
+    "blue devil",
+    "sapphire"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-galba",
+   "base": "Chrysiptera galba canary damselfish",
+   "colour_term": "chrysiptera galba",
+   "match": [
+    "galba",
+    "canary"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-hemicyanea",
+   "base": "Chrysiptera hemicyanea azure damselfish",
+   "colour_term": "chrysiptera hemicyanea",
+   "match": [
+    "hemicyanea",
+    "azure",
+    "half blue",
+    "half-blue",
+    "yellow belly",
+    "yellowbelly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-parasema",
+   "base": "Chrysiptera parasema yellowtail damselfish",
+   "colour_term": "chrysiptera parasema",
+   "match": [
+    "parasema",
+    "yellowtail",
+    "yellow tail",
+    "yellow-tail",
+    "goldtail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-rollandi",
+   "base": "Chrysiptera rollandi damselfish",
+   "colour_term": "chrysiptera rollandi",
+   "match": [
+    "rollandi",
+    "rolland"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-springeri",
+   "base": "Chrysiptera springeri damselfish",
+   "colour_term": "chrysiptera springeri",
+   "match": [
+    "springeri",
+    "springer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-starcki",
+   "base": "Chrysiptera starcki damselfish",
+   "colour_term": "chrysiptera starcki",
+   "match": [
+    "starcki",
+    "starck"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-talboti",
+   "base": "Chrysiptera talboti damselfish",
+   "colour_term": "chrysiptera talboti",
+   "match": [
+    "talboti",
+    "talbot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-taupou",
+   "base": "Chrysiptera taupou South Seas devil damselfish",
+   "colour_term": "chrysiptera taupou",
+   "match": [
+    "taupou",
+    "south seas",
+    "fiji blue devil",
+    "fiji devil",
+    "fiji damsel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-traceyi",
+   "base": "Chrysiptera traceyi damselfish",
+   "colour_term": "chrysiptera traceyi",
+   "match": [
+    "traceyi",
+    "tracey"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-tricincta",
+   "base": "Amblypomacentrus tricinctus tuxedo damselfish",
+   "colour_term": "amblypomacentrus tricinctus",
+   "match": [
+    "tricinct",
+    "tuxedo",
+    "three band",
+    "threeband",
+    "three-band"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-aruanus",
+   "base": "Dascyllus aruanus humbug damselfish",
+   "colour_term": "dascyllus aruanus",
+   "match": [
+    "aruanus",
+    "humbug",
+    "three stripe",
+    "three-stripe",
+    "threestripe",
+    "whitetail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-auripinnis",
+   "base": "Dascyllus auripinnis damselfish",
+   "colour_term": "dascyllus auripinnis",
+   "match": [
+    "auripinnis",
+    "golden domino",
+    "yellow domino",
+    "goldfin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-carneus",
+   "base": "Dascyllus carneus cloudy damselfish",
+   "colour_term": "dascyllus carneus",
+   "match": [
+    "carneus",
+    "cloudy"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-marginatus",
+   "base": "Dascyllus marginatus damselfish",
+   "colour_term": "dascyllus marginatus",
+   "match": [
+    "marginatus",
+    "marginate",
+    "red sea dascyllus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-melanurus",
+   "base": "Dascyllus melanurus damselfish",
+   "colour_term": "dascyllus melanurus",
+   "match": [
+    "melanurus",
+    "four stripe",
+    "four-stripe",
+    "fourstripe",
+    "blacktail",
+    "black tail",
+    "black-tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-reticulatus",
+   "base": "Dascyllus reticulatus damselfish",
+   "colour_term": "dascyllus reticulatus",
+   "match": [
+    "reticulatus",
+    "reticulated",
+    "two stripe",
+    "two-stripe",
+    "twostripe",
+    "headband"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-trimaculatus",
+   "base": "Dascyllus trimaculatus domino damselfish",
+   "colour_term": "dascyllus trimaculatus",
+   "match": [
+    "trimaculatus",
+    "domino",
+    "threespot",
+    "three spot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-akindynos",
+   "base": "Amphiprion akindynos barrier reef clownfish",
+   "colour_term": "amphiprion akindynos",
+   "match": [
+    "akindynos",
+    "barrier reef"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-barberi",
+   "base": "Amphiprion barberi clownfish",
+   "colour_term": "amphiprion barberi",
+   "match": [
+    "barberi",
+    "fiji clown",
+    "barber"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-ephippium",
+   "base": "Amphiprion ephippium saddle clownfish",
+   "colour_term": "amphiprion ephippium",
+   "match": [
+    "ephippium",
+    "red saddle",
+    "saddle anemonefish",
+    "saddleback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-frenatus",
+   "base": "Amphiprion frenatus tomato clownfish",
+   "colour_term": "amphiprion frenatus",
+   "match": [
+    "frenatus",
+    "tomato"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-melanopus",
+   "base": "Amphiprion melanopus cinnamon clownfish",
+   "colour_term": "amphiprion melanopus",
+   "match": [
+    "melanopus",
+    "cinnamon",
+    "red and black",
+    "fire clown",
+    "fiji fire"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-nigripes",
+   "base": "Amphiprion nigripes Maldives clownfish",
+   "colour_term": "amphiprion nigripes",
+   "match": [
+    "nigripes",
+    "maldive",
+    "blackfoot",
+    "black-footed",
+    "blackfinned"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-perideraion",
+   "base": "Amphiprion perideraion pink skunk clownfish",
+   "colour_term": "amphiprion perideraion",
+   "match": [
+    "perideraion",
+    "pink skunk"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-polymnus",
+   "base": "Amphiprion polymnus saddleback clownfish",
+   "colour_term": "amphiprion polymnus",
+   "match": [
+    "polymnus",
+    "saddleback",
+    "saddle back"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-sandaracinos",
+   "base": "Amphiprion sandaracinos orange skunk clownfish",
+   "colour_term": "amphiprion sandaracinos",
+   "match": [
+    "sandaracinos",
+    "orange skunk",
+    "yellow skunk"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-sebae",
+   "base": "Amphiprion sebae clownfish",
+   "colour_term": "amphiprion sebae",
+   "match": [
+    "sebae"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "valencienna-bella",
    "base": "Valenciennea bella goby",
    "colour_term": "bella goby",
    "match": [
     "bella",
     "bella goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-helsdingenii",
+   "base": "Valenciennea helsdingenii goby",
+   "colour_term": "helsdingenii goby",
+   "match": [
+    "helsdingenii",
+    "railway glider",
+    "twostripe goby",
+    "two-stripe goby",
+    "black-lined sleeper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-longipinnis",
+   "base": "Valenciennea longipinnis goby",
+   "colour_term": "longipinnis goby",
+   "match": [
+    "longipinnis",
+    "pink spot",
+    "longfinned goby",
+    "long-finned goby",
+    "ocellated sleeper"
    ],
    "filters": "standard:Standard"
   },
@@ -5579,28 +7277,14 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "valenciennea-strigata",
-   "base": "Valenciennea strigata goby",
-   "colour_term": "strigata goby",
+   "id": "valenciennea-randalli",
+   "base": "Valenciennea randalli goby",
+   "colour_term": "randalli goby",
    "match": [
-    "strigata",
-    "gold head sleeper",
-    "golden head sleeper",
-    "goldhead sleeper",
-    "blueband goby"
-   ],
-   "filters": "standard:Standard"
-  },
-  {
-   "id": "valenciennea-longipinnis",
-   "base": "Valenciennea longipinnis goby",
-   "colour_term": "longipinnis goby",
-   "match": [
-    "longipinnis",
-    "pink spot",
-    "longfinned goby",
-    "long-finned goby",
-    "ocellated sleeper"
+    "randalli",
+    "green banded goby",
+    "green-banded sleeper",
+    "sleeper green banded"
    ],
    "filters": "standard:Standard"
   },
@@ -5619,27 +7303,15 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "valenciennea-randalli",
-   "base": "Valenciennea randalli goby",
-   "colour_term": "randalli goby",
+   "id": "valenciennea-strigata",
+   "base": "Valenciennea strigata goby",
+   "colour_term": "strigata goby",
    "match": [
-    "randalli",
-    "green banded goby",
-    "green-banded sleeper",
-    "sleeper green banded"
-   ],
-   "filters": "standard:Standard"
-  },
-  {
-   "id": "valenciennea-helsdingenii",
-   "base": "Valenciennea helsdingenii goby",
-   "colour_term": "helsdingenii goby",
-   "match": [
-    "helsdingenii",
-    "railway glider",
-    "twostripe goby",
-    "two-stripe goby",
-    "black-lined sleeper"
+    "strigata",
+    "gold head sleeper",
+    "golden head sleeper",
+    "goldhead sleeper",
+    "blueband goby"
    ],
    "filters": "standard:Standard"
   },

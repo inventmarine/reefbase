@@ -1,0 +1,115 @@
+{
+  "id": "centropyge-tibicen",
+  "profile": "curated",
+  "scientific_name": "Centropyge tibicen",
+  "authority": "(Cuvier, 1831)",
+  "rank": "species",
+  "worms_aphia_id": 278851,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Black Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Whitespot Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Puller Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 19,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Keyhole Angelfish"
+      ],
+      "summary": "The largest dwarf angelfish, an algae grazer from the western Pacific that needs more room than its relatives and may nip corals.",
+      "description": "The biggest member of its genus, and the one that blurs the line between dwarf and large angelfish. Its scientific name is Latin for trumpeter, possibly from a Dutch name recorded in the East Indies in the early 18th century. It ranges from Christmas Island and Scott Reef in the eastern Indian Ocean across the western Pacific to Fiji and Tonga, north to southern Japan and Taiwan and south to Lord Howe Island. It is uncommon on mixed coral and rubble of lagoons and seaward reefs from about 4 metres down, where harems of three to seven fish graze mostly on algae. Its markings change as it grows. When a harem loses its male, a female takes his place, completing the sex change in about a month. It is a regular in the aquarium trade, and is often confused with the midnight angelfish.",
+      "care": "Suits a keeper with a mature aquarium of at least 400 litres, open swimming space and plenty of rockwork. Every fish sold is wild-collected. Its size and temper are the usual problems: in a cramped tank it harasses other dwarf angels and similar-shaped fish. It tolerates copper poorly, so plan quarantine treatments with care. In a reef, LPS corals, zoanthids and clam mantles may be picked at. Keep one per tank.",
+      "feeding": "Mostly an algae grazer that also takes small invertebrates. Feed two or three times a day with angelfish pellets or flakes rich in spirulina, nori, thawed mysis and mixed frozen foods. A tank with plenty of grazing surface keeps it busy, and it will crop filamentous algae from the rock.",
+      "behaviour": "Confident and more assertive than most dwarf angels, patrolling a larger part of the tank. It defends its territory against other angelfish and sometimes against unrelated fish of similar shape. In nature a male keeps a harem of females; spawning in aquariums has been recorded, but the larvae have not been raised."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo tibicen"
+      ],
+      "summary": "O maior peixe-anjo-anão, pastador de algas do Pacífico ocidental que precisa de mais espaço que os parentes e pode beliscar corais.",
+      "description": "O maior membro do gênero, e o que fica no limite entre os anjos anões e os anjos grandes. O nome científico vem do latim para trombeteiro, possivelmente de um nome holandês registrado nas Índias Orientais no início do século 18. Ocorre da Ilha Christmas e do Recife Scott, no leste do Índico, pelo Pacífico ocidental até Fiji e Tonga, ao norte até o sul do Japão e Taiwan e ao sul até a Ilha Lord Howe. É pouco comum em áreas de corais e cascalho de lagunas e recifes externos, a partir de uns 4 metros, onde haréns de três a sete peixes pastam principalmente algas. O padrão de cores muda com o crescimento. Quando um harém perde o macho, uma fêmea assume o lugar e completa a mudança de sexo em cerca de um mês. É presença frequente no comércio de aquarismo e costuma ser confundido com o anjo nox.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 400 litros, com espaço livre para nadar e bastante rocha. Todos os exemplares vendidos são selvagens. O tamanho e o temperamento são os problemas mais comuns: num aquário apertado ele persegue outros anjos anões e peixes de formato parecido. Tolera mal o cobre, então planeje com cuidado os tratamentos de quarentena. No reef, corais LPS, zoantídeos e o manto de tridacnas podem ser beliscados. Mantenha um por aquário.",
+      "feeding": "Pastador de algas que também come pequenos invertebrados. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixes-anjo, rica em espirulina, nori, mysis e congelados variados. Um aquário com bastante superfície para pastar o mantém ocupado, e ele apara algas filamentosas da rocha.",
+      "behaviour": "Confiante e mais dominante que a maioria dos anjos anões, patrulha uma parte maior do aquário. Defende o território contra outros peixes-anjo e às vezes contra peixes de outras famílias com formato parecido. Na natureza, um macho mantém um harém de fêmeas; já houve desova em aquário, mas as larvas não foram criadas."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

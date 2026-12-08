@@ -1,0 +1,98 @@
+{
+  "id": "chromis-limbaughi",
+  "profile": "curated",
+  "scientific_name": "Chromis limbaughi",
+  "authority": "Greenfield & Woods, 1980",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Limbaugh's Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue and Yellow Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Limbaughi Chromis",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Limbaugh's Chromis",
+        "Limbaugh's Damselfish"
+      ],
+      "summary": "Mild-mannered chromis found only in Mexico's Gulf of California region, where it is under special protection; a schooling fish for a roomy tank.",
+      "description": "This little chromis is found almost nowhere but Mexico's Gulf of California, south to Banderas Bay, and Mexico lists it for special protection because it has been one of the country's most important aquarium fish since the 1970s. It carries the name of Conrad Limbaugh, the diver and underwater photographer who caught the first two specimens in 1953. In the wild small schools swim close to the rocky bottom, picking zooplankton and fish eggs from the water; it is a subtropical fish that has not been found on the tropical coast further south. For reef keepers it is a chromis that stays calm: it is described as unusually mild-mannered for a damselfish.",
+      "care": "An easy fish for a cycled reef or fish-only tank of 200 litres or more, with open water close above the rockwork. Every fish on sale is a wild-collected juvenile; it has never been bred in captivity. Quarantine new fish for white spot and marine velvet. Keep a single fish or five or more added together, ideally an odd number, in a large tank. Even a mild chromis group can thin out over months as the strongest fish push the others away from food and shelter.",
+      "feeding": "Eats zooplankton in the wild. Feed small amounts three to five times a day: marine flake, small pellets and thawed frozen mysis, brine shrimp and mixed meaty foods. Several small meals suit its constant grazing on plankton and keep the group even.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates, and calmer with its own kind than most damselfish. In the wild it does not keep harems: males and females are about equal in number and both mate with several partners. Breeding peaks from May to September, when males clean a nest site on the rock and guard and fan the eggs. It has not been bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis de Limbaugh",
+        "Limbaugh's chromis"
+      ],
+      "summary": "Chromis tranquilo que só existe na região do golfo da Califórnia, no México, onde é espécie sob proteção especial; peixe de cardume para aquário amplo.",
+      "description": "Este pequeno chromis praticamente só existe no golfo da Califórnia, no México, até a baía de Banderas, e o governo mexicano o classifica como espécie sob proteção especial, porque desde os anos 1970 ele está entre os peixes ornamentais mais importantes do país. Leva o nome de Conrad Limbaugh, mergulhador e fotógrafo submarino que capturou os dois primeiros exemplares em 1953. Na natureza, pequenos cardumes nadam rente ao fundo rochoso, pegando zooplâncton e ovos de peixe na água; é um peixe subtropical que não foi encontrado na costa tropical mais ao sul. Para o aquarista, é um chromis que se mantém calmo: é descrito como incomumente manso para uma donzela.",
+      "care": "Peixe fácil para um aquário marinho ciclado, reef ou só de peixes, a partir de 200 litros, com água aberta logo acima das rochas. Todos os exemplares à venda são juvenis coletados na natureza; a espécie nunca foi reproduzida em cativeiro. Faça quarentena contra ictio e oodínio. Mantenha um peixe sozinho ou cinco ou mais colocados juntos, de preferência em número ímpar, num aquário grande. Mesmo um grupo de chromis manso pode diminuir com os meses, quando os mais fortes afastam os outros da comida e dos abrigos.",
+      "feeding": "Na natureza come zooplâncton. Alimente com pouco de três a cinco vezes ao dia: ração em flocos, grânulos pequenos e mysis, artêmia e mix carnívoro congelados e descongelados. Várias refeições pequenas combinam com a sua caça constante de plâncton e mantêm o grupo equilibrado.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados, e mais calmo com a própria espécie do que a maioria das donzelas. Na natureza não forma haréns: machos e fêmeas existem em número parecido e ambos acasalam com vários parceiros. A desova se concentra de maio a setembro, quando os machos limpam um ninho na rocha e guardam e ventilam os ovos. Nunca foi reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
