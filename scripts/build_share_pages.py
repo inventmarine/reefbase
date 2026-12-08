@@ -116,11 +116,12 @@ def main():
         return DEFAULT
 
     n = imgs = 0
-    def write(path, depth, *args, **kw):
+    meta = {}  # record id -> (path, depth, title, desc, image, alt), for the alias pages
+    def write(path, depth, *args, canonical=None, **kw):
         nonlocal n
         d = os.path.join(out, path)
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, 'index.html'), 'w').write(shell(template, '../' * depth, *args, url=f'{base}{path}/', **kw))
+        open(os.path.join(d, 'index.html'), 'w').write(shell(template, '../' * depth, *args, url=f'{base}{canonical or path}/', **kw))
         n += 1
 
     for r in recs:
@@ -133,6 +134,7 @@ def main():
         image, alt = image_for(r['id'], h)
         imgs += bool(h)
         write(f's/{r["id"]}', 2, title, desc, image, alt)
+        meta[r['id']] = (f's/{r["id"]}', title, desc, image, alt)
         for v in r.get('variants') or []:
             slug = v['id'][len(r['id']) + 2:]
             ven = (v.get('content') or {}).get('en') or {}
@@ -141,6 +143,23 @@ def main():
             vimage, valt = image_for(v['id'], vh) if vh else (image, alt)
             imgs += bool(vh)
             write(f's/{r["id"]}/v/{slug}', 4, f'{vname} ({sci}) · ReefBase', ven.get('summary') or desc, vimage, valt)
+            meta[v['id']] = (f's/{r["id"]}/v/{slug}', f'{vname} ({sci}) · ReefBase', ven.get('summary') or desc, vimage, valt)
+
+    # Retired ids (data/aliases.json): the page at the old path previews as the record that replaced it, with that
+    # record's canonical URL; the app then moves the visitor to the live path. Withdrawn ids fall to 404.html.
+    aliases = json.load(open(os.path.join(site, 'data/aliases.json'))).get('aliases', {})
+    n_alias = 0
+    for old, al in aliases.items():
+        target = al.get('replaced_by')
+        if not target or target not in meta:
+            continue
+        sp, _, vslug = old.partition('--')
+        path = f's/{sp}/v/{vslug}' if vslug else f's/{sp}'
+        if old in meta:
+            continue  # never overwrite a live record's page
+        tpath, *rest = meta[target]
+        write(path, path.count('/') + 1, *rest, canonical=tpath)
+        n_alias += 1
 
     # Other pages: their own title, the site description and the default card.
     index = json.load(open(os.path.join(site, 'data/index.json')))
@@ -155,7 +174,7 @@ def main():
     # Any other path: absolute base, the app shows "Not found" (or follows an alias).
     open(os.path.join(out, '404.html'), 'w').write(
         shell(template, urlparse(base).path, 'Not found · ReefBase', SITE_DESC, *DEFAULT, url=base, kind='website'))
-    print(f'pages: {n} paths + 404.html, {imgs} preview images{" (skipped, --fast)" if a.fast else ""}')
+    print(f'pages: {n} paths ({n_alias} for retired ids) + 404.html, {imgs} preview images{" (skipped, --fast)" if a.fast else ""}')
 
 
 if __name__ == '__main__':
