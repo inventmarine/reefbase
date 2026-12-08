@@ -2174,6 +2174,101 @@
     "two-spot"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-cooperi",
+   "base": "Pseudanthias cooperi red bar anthias",
+   "colour_term": "red bar anthias",
+   "match": [
+    "cooperi",
+    "red bar",
+    "redbar",
+    "kashiwae",
+    "red-bar"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-hypselosoma",
+   "base": "Pseudanthias hypselosoma stocky anthias",
+   "colour_term": "stocky anthias",
+   "match": [
+    "hypselosoma",
+    "stocky",
+    "tailspot",
+    "pink"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-parvirostris",
+   "base": "Pseudanthias parvirostris sunset anthias",
+   "colour_term": "sunset anthias",
+   "match": [
+    "parvirostris",
+    "sunset",
+    "diadem",
+    "thinspine"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-pictilis",
+   "base": "Pseudanthias pictilis painted anthias",
+   "colour_term": "painted anthias",
+   "match": [
+    "pictilis",
+    "pictilus",
+    "painted",
+    "princess"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-pulcherrimus",
+   "base": "Pseudanthias pulcherrimus resplendent anthias",
+   "colour_term": "resplendent anthias",
+   "match": [
+    "pulcherrimus",
+    "resplendent",
+    "tierra"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-randalli",
+   "base": "Pseudanthias randalli randall anthias",
+   "colour_term": "randall anthias",
+   "match": [
+    "randall"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-rubrizonatus",
+   "base": "Pseudanthias rubrizonatus red belted anthias",
+   "colour_term": "red belted anthias",
+   "match": [
+    "rubrizonatus",
+    "red belt",
+    "red-belt",
+    "redbelt",
+    "tricolor",
+    "redband"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-ventralis",
+   "base": "Pseudanthias ventralis longfin anthias",
+   "colour_term": "longfin anthias",
+   "match": [
+    "ventralis",
+    "longfin",
+    "long fin",
+    "hawaiian"
+   ],
+   "filters": "female:Female,male:Male"
   }
  ]
 }
