@@ -1,0 +1,94 @@
+{
+  "id": "prognathodes-marcellae",
+  "profile": "curated",
+  "scientific_name": "Prognathodes marcellae",
+  "authority": "(Poll, 1950)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "French Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 126838,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Prognathodes"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Marcella Butterflyfish"
+      ],
+      "summary": "Rare West African butterflyfish from deep shelf waters; small and seldom offered, it eats meaty foods but nips coral polyps and small invertebrates.",
+      "description": "The Belgian ichthyologist Max Poll described this butterflyfish in 1950 and named it after his wife, Marcelle. It is a West African species, known from Senegal and Cape Verde to the Gulf of Guinea and reported from Angola, at depths of 12 to 140 m, and most of the specimens studied were collected over soft bottoms rather than on coral reefs. Beyond that, and the fact that it pairs off to spawn like other butterflyfishes, little has been published on its life in the wild. In the aquarium it is a rarity that turns up only now and then, a fish for keepers who want something unusual rather than a reef-tank staple. It is easily confused with the other Prognathodes butterflyfishes, such as the longsnout butterflyfish (Prognathodes aculeatus).",
+      "care": "For an experienced keeper with a mature fish-only tank with live rock, or a reef without small invertebrates: at least 300 litres, with caves and overhangs. Every specimen sold is wild-collected, and little is known about its long-term care, so watch a new fish closely until it feeds reliably. Quarantine it first, because butterflyfishes often carry white spot, velvet or Brooklynella. The usual failure is a fish that does not eat enough in its first weeks. Keep one, or a pair, and no other Prognathodes or similar-looking butterflyfishes.",
+      "feeding": "Offer meaty foods three or four times a day: frozen mysis, enriched brine shrimp and finely chopped seafood mixes, then small pellets once it is feeding. It is reported to take algae-based foods as well.",
+      "behaviour": "Peaceful with unrelated fish, but it should not share a tank with other Prognathodes or similar butterflyfishes. Coral polyps, featherdusters and small crustaceans can be nibbled or eaten, so it is not reef-safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-marcella"
+      ],
+      "summary": "Peixe-borboleta raro da África Ocidental, de águas profundas; pequeno e pouco oferecido, come alimentos cárneos, mas belisca pólipos e pequenos invertebrados.",
+      "description": "O ictiólogo belga Max Poll descreveu este peixe-borboleta em 1950 e lhe deu o nome da esposa, Marcelle. É uma espécie da África Ocidental, conhecida do Senegal e de Cabo Verde até o golfo da Guiné e registrada em Angola, entre 12 e 140 m de profundidade, e a maioria dos exemplares estudados foi coletada sobre fundos moles, não em recifes de coral. Além disso, e do fato de formar casais para a desova como os outros peixes-borboleta, pouco se publicou sobre a sua vida na natureza. No aquário é uma raridade que aparece só de vez em quando, um peixe para quem procura algo incomum e não um habitante comum de aquário de recife. É facilmente confundido com os outros peixes-borboleta do gênero Prognathodes, como o Prognathodes aculeatus.",
+      "care": "Para um aquarista experiente, com aquário maduro só de peixes e rocha viva, ou de recife sem invertebrados pequenos: pelo menos 300 litros, com tocas e reentrâncias. Todos os exemplares à venda são selvagens, e pouco se sabe sobre a sua manutenção a longo prazo, então acompanhe de perto o peixe novo até ele comer com segurança. Faça quarentena antes, porque peixes-borboleta trazem com frequência ictio, velvet ou Brooklynella. O problema mais comum é o peixe que não come o suficiente nas primeiras semanas. Mantenha um, ou um casal, e nenhum outro Prognathodes ou peixe-borboleta parecido.",
+      "feeding": "Ofereça alimentos cárneos três ou quatro vezes por dia: mysis congelado, artêmia enriquecida e misturas de frutos do mar bem picadas e, quando já estiver comendo, ração em grânulos pequenos. Há relatos de que também aceita alimentos à base de algas.",
+      "behaviour": "Pacífico com peixes de outros grupos, mas não deve dividir o aquário com outros Prognathodes ou peixes-borboleta parecidos. Pólipos de coral, espirógrafos e pequenos crustáceos podem ser beliscados ou comidos, por isso não é seguro para recife."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

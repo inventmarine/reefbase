@@ -1,0 +1,107 @@
+{
+  "id": "hemitaurichthys-polylepis",
+  "profile": "curated",
+  "scientific_name": "Hemitaurichthys polylepis",
+  "authority": "(Bleeker, 1857)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Yellow Pyramid Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pyramid Butterfly",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Brushytoothed Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Shy Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 277575,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hemitaurichthys"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pyramid Butterflyfish"
+      ],
+      "summary": "Schooling plankton eater of Pacific outer reefs and one of the few butterflyfishes trusted in reef tanks; it needs swimming room and frequent meals.",
+      "description": "Most butterflyfishes feed by picking at the reef; the pyramid butterflyfish feeds on plankton in open water. It gathers in large schools that hover several metres above the edges of steep, current-swept outer reef slopes, and pairs off only to spawn. That diet is what interests reef keepers: with no need to graze on coral, it is one of the few members of its family that can live in a reef tank. It is found from Christmas Island in the eastern Indian Ocean through Indonesia to Hawaii and the Pitcairn Islands, and from southern Japan to New Caledonia, at 3 to 60 m. Through the rest of the Indian Ocean its place is taken by a close relative, the zoster butterflyfish (Hemitaurichthys zoster), with which it is often confused.",
+      "care": "Suits a reef keeper with a large, mature tank: at least 500 litres for a single fish and more for a group, with open swimming space above the rockwork and good water movement. Every specimen sold is wild-collected. Quarantine it before adding it, because butterflyfishes often bring in white spot, velvet or Brooklynella. The usual mistake is feeding it like a grazer once a day: as a plankton eater it needs several small meals. It can be kept alone or in a small group added at the same time.",
+      "feeding": "Feed small, plankton-sized meaty foods three to five times a day: frozen mysis, enriched brine shrimp and finely chopped frozen seafood mixes, plus small pellets and flakes. It usually accepts frozen food readily.",
+      "behaviour": "Peaceful and constantly on the move in midwater. In the wild it lives in large schools, and in a big aquarium a small group added together usually gets along; it does not bother other fish. Because it takes its food from the water rather than the rock, it normally leaves corals, clams and other invertebrates alone, which is why it is rated reef-safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-pirâmide"
+      ],
+      "summary": "Peixe-borboleta de cardume que come plâncton nos recifes do Pacífico, um dos poucos confiáveis em aquário de recife; precisa de espaço e várias refeições.",
+      "description": "A maioria dos peixes-borboleta se alimenta beliscando o recife; o peixe-borboleta-pirâmide come plâncton na água aberta. Forma grandes cardumes que ficam alguns metros acima da borda de paredões externos íngremes, batidos por correnteza, e só se separa em casais para a desova. É essa dieta que interessa ao aquarista: como não precisa comer coral, é um dos poucos da família que podem viver num aquário de recife. Ocorre da Ilha Christmas, no leste do Índico, pela Indonésia até o Havaí e as ilhas Pitcairn, e do sul do Japão à Nova Caledônia, entre 3 e 60 m. No restante do oceano Índico quem ocupa o seu lugar é um parente próximo, o Hemitaurichthys zoster, com quem é muito confundido.",
+      "care": "Indicado para quem tem um aquário de recife grande e maduro: pelo menos 500 litros para um peixe e mais para um grupo, com espaço livre para nadar acima das rochas e boa circulação. Todos os exemplares à venda são selvagens. Faça quarentena antes de introduzi-lo, porque peixes-borboleta trazem com frequência ictio, velvet ou Brooklynella. O erro comum é alimentá-lo uma vez por dia, como um peixe que pasta na rocha: por comer plâncton, ele precisa de várias refeições pequenas. Pode ficar sozinho ou num grupo pequeno colocado de uma vez.",
+      "feeding": "Ofereça alimentos cárneos miúdos, do tamanho de plâncton, de três a cinco vezes por dia: mysis congelado, artêmia enriquecida e misturas congeladas de frutos do mar bem picadas, além de ração em grânulos pequenos e em flocos. Em geral aceita congelados sem dificuldade.",
+      "behaviour": "Pacífico e sempre em movimento no meio da coluna d’água. Na natureza vive em grandes cardumes, e num aquário grande um grupo pequeno colocado junto costuma se entender; não incomoda outros peixes. Como tira a comida da água e não da rocha, normalmente deixa corais, tridacnas e outros invertebrados em paz, e por isso é considerado seguro para recife."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

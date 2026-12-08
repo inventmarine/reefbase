@@ -4913,6 +4913,138 @@
    "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
   },
   {
+   "id": "forcipiger-flavissimus",
+   "base": "Forcipiger flavissimus butterflyfish",
+   "colour_term": "forcipiger flavissimus",
+   "match": [
+    "flavissimus",
+    "long nose butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "forcipiger-longirostris",
+   "base": "Forcipiger longirostris butterflyfish",
+   "colour_term": "forcipiger longirostris",
+   "match": [
+    "longirostris",
+    "extra longnose butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hemitaurichthys-polylepis",
+   "base": "Hemitaurichthys polylepis butterflyfish",
+   "colour_term": "hemitaurichthys polylepis",
+   "match": [
+    "polylepis",
+    "pyramid butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hemitaurichthys-zoster",
+   "base": "Hemitaurichthys zoster butterflyfish",
+   "colour_term": "hemitaurichthys zoster",
+   "match": [
+    "zoster",
+    "zoster butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "prognathodes-aculeatus",
+   "base": "Prognathodes aculeatus butterflyfish",
+   "colour_term": "prognathodes aculeatus",
+   "match": [
+    "aculeatus",
+    "longnose atlantic butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "prognathodes-marcellae",
+   "base": "Prognathodes marcellae butterflyfish",
+   "colour_term": "prognathodes marcellae",
+   "match": [
+    "marcellae",
+    "marcella butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-acuminatus",
+   "base": "Heniochus acuminatus bannerfish",
+   "colour_term": "heniochus acuminatus",
+   "match": [
+    "acuminatus",
+    "bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-chrysostomus",
+   "base": "Heniochus chrysostomus bannerfish",
+   "colour_term": "heniochus chrysostomus",
+   "match": [
+    "chrysostomus",
+    "three band pennant bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-diphreutes",
+   "base": "Heniochus diphreutes bannerfish",
+   "colour_term": "heniochus diphreutes",
+   "match": [
+    "diphreutes",
+    "schooling bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-intermedius",
+   "base": "Heniochus intermedius bannerfish",
+   "colour_term": "heniochus intermedius",
+   "match": [
+    "intermedius",
+    "red sea bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-monocerus",
+   "base": "Heniochus monoceros bannerfish",
+   "colour_term": "heniochus monoceros",
+   "match": [
+    "monoceros",
+    "masked bannerfish",
+    "monocerus"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "heniochus-pleurotaenia",
+   "base": "Heniochus pleurotaenia bannerfish",
+   "colour_term": "heniochus pleurotaenia",
+   "match": [
+    "pleurotaenia",
+    "phantom bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-singularius",
+   "base": "Heniochus singularius bannerfish",
+   "colour_term": "heniochus singularius",
+   "match": [
+    "singularius",
+    "singular bannerfish",
+    "singularis"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
    "id": "chelmon-marginalis",
    "base": "Chelmon marginalis butterflyfish",
    "colour_term": "chelmon marginalis",

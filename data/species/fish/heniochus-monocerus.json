@@ -1,0 +1,116 @@
+{
+  "id": "heniochus-monocerus",
+  "profile": "curated",
+  "scientific_name": "Heniochus monoceros",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "synonyms": [
+    "Heniochus monocerus"
+  ],
+  "other_names": [
+    {
+      "name": "Masked Coachman",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Unicorn Pennant Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Heniochus monocerus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 218764,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Heniochus"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_clams",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 24,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Masked Bannerfish"
+      ],
+      "summary": "Large bannerfish of coral-rich Indo-Pacific reefs that hunts bottom-living invertebrates; adults often hover in pairs under table corals.",
+      "description": "Adult masked bannerfish often live in pairs and are sometimes seen hovering side by side under table corals. They hunt bottom-living animals, especially the small invertebrates of algae-covered reef, rather than plankton, and stay on lagoon and seaward reefs with rich coral growth down to about 30 m. Juveniles live alone. The range runs from East Africa to the Tuamotu Islands, north to southern Japan and south to New South Wales and Tonga. Its bottom-feeding habits make it a fish for fish-only tanks.",
+      "care": "For a keeper with a large fish-only or robust community tank: 750 litres or more for an adult or a pair, with caves and overhangs to shelter under and mature rock to forage. Every specimen sold is wild-collected. New fish can be shy for the first weeks; the usual failure is a fish that hides and underfeeds because of boisterous tankmates. Quarantine it for white spot, velvet and Brooklynella. Keep one, or a pair added together.",
+      "feeding": "Offer meaty foods three or four times a day: frozen mysis, brine shrimp and chopped seafood, plus pellets, flakes and some nori. Pressing food into rock crevices helps a shy newcomer start eating.",
+      "behaviour": "Peaceful with other fish, and adults pair up. Two unpaired adults may fight. It is not reef-safe: it picks at large-polyp stony corals, soft corals, tube worms, small crustaceans and clam mantles. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-bandeira-mascarado"
+      ],
+      "summary": "Peixe-bandeira grande de recifes ricos em coral do Indo-Pacífico que caça invertebrados do fundo; casais pairam sob corais-mesa.",
+      "description": "Os adultos do Heniochus monoceros costumam viver em casal e às vezes são vistos parados lado a lado sob corais em forma de mesa. Caçam animais do fundo, principalmente pequenos invertebrados das áreas cobertas de algas, e não plâncton, e ficam em lagunas e recifes externos com muito coral, até uns 30 m. Os jovens vivem sozinhos. Ocorre da África Oriental até as ilhas Tuamotu, ao norte até o sul do Japão e ao sul até Nova Gales do Sul e Tonga. O hábito de comer no fundo faz dele um peixe para aquário só de peixes.",
+      "care": "Para quem tem um aquário grande só de peixes ou de comunidade robusta: 750 litros ou mais para um adulto ou um casal, com tocas e marquises para se abrigar e rocha madura para forragear. Todos os exemplares à venda são selvagens. Os peixes novos podem ficar tímidos nas primeiras semanas; o erro comum é o peixe se esconder e comer pouco por causa de companheiros agitados. Faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal colocado junto.",
+      "feeding": "Ofereça alimento cárneo três ou quatro vezes por dia: mysis, artêmia e frutos do mar picados congelados, além de ração em grânulos, flocos e um pouco de nori. Prensar a comida nas frestas da rocha ajuda um recém-chegado tímido a começar a comer.",
+      "behaviour": "Pacífico com outros peixes, e os adultos formam casal. Dois adultos sem par podem brigar. Não é reef safe: belisca corais duros de pólipo grande, corais moles, vermes tubícolas, pequenos crustáceos e o manto de tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
