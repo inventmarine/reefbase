@@ -1,0 +1,99 @@
+{
+  "id": "chrysiptera-rollandi",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera rollandi",
+  "authority": "(Whitley, 1961)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 276840,
+  "other_names": [
+    {
+      "name": "Rolland's Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Cap Damselfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rolland's Damselfish"
+      ],
+      "summary": "A small, fairly mild damsel of lagoons and reef slopes from the Andaman Sea to New Caledonia, which genetic work suggests may be three species.",
+      "description": "Rolland's damselfish may turn out to be more than one fish: DNA studies suggest that the populations of the Andaman Sea, of the Indo-Australian archipelago, and of New Caledonia and the southern Coral Sea are distinct species. Taken together, it ranges from the Andaman Sea east to the Loyalty Islands, north to the Philippines and south to the Great Barrier Reef and New Caledonia, with a record from Tonga. It lives alone or in small groups among corals and coral rubble in lagoons, harbours and on outer reef slopes, from 2 to about 35 metres, and feeds mainly on zooplankton. For reef keepers its appeal is its temper: it is milder than many damselfish of its size, so it fits community reefs where a blue devil would cause trouble.",
+      "care": "A good damsel for a first reef tank: 100 litres or more with rock, coral rubble and small caves. All fish sold are wild-collected. Although mild for a damsel, it still claims a territory as it matures, so add it after the most timid fish and keep one, or a small group in a large tank with plenty of shelter. Peaceful to semi-aggressive tankmates suit it.",
+      "feeding": "Mainly a plankton feeder in the wild, it accepts flake, small pellets, thawed mysis and brine shrimp and mixed frozen foods in the aquarium. Give small portions three to five times a day, with some nori or an algae-based food now and then.",
+      "behaviour": "Semi-aggressive at most: it defends a small patch of rock, and adults of its own kind chase each other, but it rarely bullies fish of other species of its size. It is safe with corals and invertebrates. Pairs spawn on hard surfaces and the male guards and fans the eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela rollandi"
+      ],
+      "summary": "Donzela pequena e relativamente mansa de lagoas e encostas de recife, do mar de Andamão à Nova Caledônia, que a genética indica serem três espécies.",
+      "description": "A donzela rollandi pode acabar sendo mais de um peixe: estudos de DNA indicam que as populações do mar de Andamão, do arquipélago indo-australiano e da Nova Caledônia e sul do mar de Coral são espécies distintas. No conjunto, vai do mar de Andamão até as ilhas Loyalty, ao norte até as Filipinas e ao sul até a Grande Barreira de Corais e a Nova Caledônia, com um registro em Tonga. Vive sozinha ou em pequenos grupos entre corais e cascalho de coral, em lagoas, portos e encostas externas de recife, de 2 a uns 35 metros, e come principalmente zooplâncton. Para o aquarista, o atrativo é o temperamento: é mais mansa que muitas donzelas do mesmo tamanho, então cabe em aquários comunitários onde uma donzela azul causaria problemas.",
+      "care": "Boa donzela para um primeiro aquário marinho: 100 litros ou mais, com rocha, cascalho de coral e tocas pequenas. Todos os exemplares à venda são selvagens. Mesmo mansa para uma donzela, ela toma um território conforme amadurece, então coloque-a depois dos peixes mais tímidos e mantenha uma, ou um grupo pequeno em aquário grande com bastante abrigo. Companheiros pacíficos a semi-agressivos combinam com ela.",
+      "feeding": "Na natureza come sobretudo plâncton; no aquário aceita ração em flocos, grânulos pequenos, mysis e artêmia congelados e descongelados e mix congelado. Ofereça porções pequenas de três a cinco vezes por dia, com um pouco de nori ou ração com algas de vez em quando.",
+      "behaviour": "No máximo semi-agressiva: defende um pequeno trecho de rocha, e adultos da mesma espécie se perseguem, mas raramente implica com peixes de outras espécies do seu tamanho. É segura com corais e invertebrados. Os casais desovam em superfícies duras e o macho guarda e ventila os ovos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
