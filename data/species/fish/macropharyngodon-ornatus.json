@@ -1,0 +1,130 @@
+{
+  "id": "macropharyngodon-ornatus",
+  "profile": "curated",
+  "scientific_name": "Macropharyngodon ornatus",
+  "authority": "Randall, 1978",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "False Leopard Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Western Leopard Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ornate Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bodião-leopardo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 278216,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Macropharyngodon"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ornate Leopard Wrasse"
+      ],
+      "summary": "Peaceful leopard wrasse that forages over sand and sleeps buried in it. Needs a mature 300-litre reef with plenty of pods, deep fine sand and a lid.",
+      "description": "John E. Randall described this species in 1978 in his revision of the leopard wrasses, which added five new species to the genus. Unlike most of its relatives, its males and females look much alike, so a pair is hard to tell apart in the shop. In the wild it lives in lagoons and on sheltered outer reefs over mixed sand, rubble and coral down to at least 30 metres, alone or in small groups, from Sri Lanka and Western Australia through Indonesia to New Guinea. Like other leopard wrasses it spends the day working over rock and sand for small prey and disappears into the sand at night. Reef keepers value it as a peaceful, coral-safe fish that stays in view once settled. It is often confused with the leopard wrasse (Macropharyngodon meleagris) and the black leopard wrasse (Macropharyngodon negrosensis).",
+      "care": "Suits an experienced keeper with a peaceful reef of at least 300 litres that has matured for many months and holds a strong population of copepods and amphipods. Every specimen sold is wild-collected. Most losses happen in the first weeks: shipping stress and a refusal to eat. Buy a fish that is already eating, and give it a bed of fine, soft sand at least 5 cm deep to bury in. Keep one male per tank. It jumps, so a tight lid or mesh cover is needed.",
+      "feeding": "Forages continuously, so offer three to five small meals a day. New arrivals often take only live food at first: live copepods and live or enriched brine shrimp. Then wean it onto thawed mysis, fine frozen mixes and small pellets. Until it accepts prepared food it relies on the tank's pods, so it should not go into a new or sparsely populated tank.",
+      "behaviour": "Peaceful with other fish and safe with corals, though it eats copepods, amphipods, tiny snails and similar small invertebrates. All fish begin as females and a dominant one can change into a male; males fight each other. It sleeps buried in the sand and may stay hidden for several days after it is introduced. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-leopardo ornamentado"
+      ],
+      "summary": "Bodião-leopardo pacífico que forrageia na areia e dorme enterrado nela. Precisa de 300 litros maduros com muito copépode, areia fina funda e tampa.",
+      "description": "John E. Randall descreveu a espécie em 1978, na revisão dos bodiões-leopardo em que acrescentou cinco espécies novas ao gênero. Ao contrário da maioria dos parentes, macho e fêmea são muito parecidos, então é difícil distinguir os sexos na loja. Na natureza vive em lagunas e recifes externos abrigados, sobre areia, cascalho e coral até pelo menos 30 metros, sozinho ou em pequenos grupos, do Sri Lanka e do oeste da Austrália, passando pela Indonésia, até a Nova Guiné. Como os outros bodiões-leopardo, passa o dia vasculhando rocha e areia atrás de presas pequenas e some na areia à noite. Aquaristas o valorizam como um peixe pacífico, seguro com corais, que fica à vista depois de adaptado. Costuma ser confundido com o Macropharyngodon meleagris e o Macropharyngodon negrosensis.",
+      "care": "Indicado para aquaristas experientes, com um aquário de recife pacífico de pelo menos 300 litros, maturado há muitos meses e com boa população de copépodes e anfípodes. Todos os exemplares à venda são selvagens. A maioria das perdas acontece nas primeiras semanas: estresse do transporte e recusa em comer. Compre um peixe que já esteja comendo e ofereça uma camada de areia fina e macia com pelo menos 5 cm para ele se enterrar. Mantenha um macho por aquário. Ele pula, então é preciso tampa ou tela bem fechada.",
+      "feeding": "Forrageia sem parar, então ofereça de três a cinco refeições pequenas por dia. Recém-chegados muitas vezes só aceitam alimento vivo no início: copépodes vivos e artêmia viva ou enriquecida. Depois, acostume-o a mysis descongelado, misturas congeladas finas e ração pequena em grânulos. Enquanto não aceita alimento preparado, depende dos copépodes do aquário, por isso não deve ir para um aquário novo ou com pouca microfauna.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais, embora coma copépodes, anfípodes, caramujos minúsculos e outros invertebrados pequenos. Todos começam como fêmeas, e uma dominante pode virar macho; machos brigam entre si. Dorme enterrado na areia e pode ficar escondido por vários dias depois de colocado no aquário. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "macropharyngodon-ornatus-hero-01",
+      "role": "hero",
+      "file": "media/macropharyngodon-ornatus/hero-01-487ac03d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Ornate leopard wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-leopardo ornamentado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "macropharyngodon-sp",
+  "profile": "curated",
+  "scientific_name": "Macropharyngodon sp.",
+  "authority": "Bleeker, 1862",
+  "rank": "genus",
+  "family": "Labridae",
+  "worms_aphia_id": 205521,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Macropharyngodon"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leopard Wrasses"
+      ],
+      "summary": "The leopard wrasses: 12 species of small, coral-safe wrasses that hunt pods over sand and sleep buried in it. All need a mature reef and a lid.",
+      "description": "Macropharyngodon is a small genus: WoRMS accepts 12 species. Its name means \"large throat teeth\", after the strong pharyngeal teeth these wrasses use to crush snails and other hard-shelled prey. John E. Randall revised the genus in 1978 and described five new species, and the most recent, Macropharyngodon pakoko from the Marquesas Islands, followed in 2014. Between them the species cover the Red Sea and East Africa, the Indian Ocean, Australia and the western Pacific, and reach Hawaii and French Polynesia; several live only in one region. All of them forage by day over mixed sand, rubble and coral and spend the night buried in sand. In the hobby they are admired for their patterns and their peaceful, coral-safe habits, but they are also known for losses soon after import. Females, juveniles and males of the same species often differ so much that names in the trade get mixed up.",
+      "care": "Leopard wrasses are for experienced keepers. They need a peaceful reef of 300 litres or more that has run for many months, a large population of copepods and amphipods, and a bed of fine, soft sand at least 5 cm deep to sleep in. Every specimen sold is wild-collected. Shipping stress hits them hard, and many die in the first weeks because they never start eating, so buy fish that already feed in the shop. Keep one male per tank. They jump, so the tank needs a tight lid or mesh cover.",
+      "feeding": "They graze small prey all day and do best on three to five small meals daily. Newly imported fish often eat only live copepods and live or enriched brine shrimp at first; most can then be moved on to thawed mysis, fine frozen mixes and small pellets. Until they accept prepared food they depend on the tank's own pods.",
+      "behaviour": "Peaceful towards other fish and safe with corals, but they eat copepods, amphipods, tiny snails and other small invertebrates. All leopard wrasses start life as females, and a dominant female can change into a male; males of the same species fight. They often stay buried for days after being added. Captive breeding is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodiões-leopardo"
+      ],
+      "summary": "Os bodiões-leopardo: 12 espécies de bodiões pequenos, seguros com corais, que caçam copépodes e dormem na areia. Todos pedem recife maduro e tampa.",
+      "description": "Macropharyngodon é um gênero pequeno: o WoRMS aceita 12 espécies. O nome quer dizer \"dentes grandes na garganta\", por causa dos dentes faríngeos fortes que esses bodiões usam para quebrar caramujos e outras presas de casca dura. John E. Randall revisou o gênero em 1978 e descreveu cinco espécies novas, e a mais recente, Macropharyngodon pakoko, das ilhas Marquesas, veio em 2014. Juntas, as espécies ocupam o mar Vermelho e a África Oriental, o oceano Índico, a Austrália e o Pacífico ocidental, e chegam ao Havaí e à Polinésia Francesa; várias vivem numa única região. Todas forrageiam de dia sobre areia, cascalho e coral e se enterram na areia à noite. No aquarismo são admiradas pelo desenho e pelo jeito pacífico e seguro com corais, mas também têm fama de morrer logo depois da importação. Fêmeas, jovens e machos da mesma espécie costumam ser tão diferentes que os nomes no comércio se confundem.",
+      "care": "Bodiões-leopardo são para aquaristas experientes. Precisam de um aquário de recife pacífico com 300 litros ou mais, montado há muitos meses, com uma grande população de copépodes e anfípodes e uma camada de areia fina e macia com pelo menos 5 cm para dormir. Todos os exemplares à venda são selvagens. Sofrem muito com o transporte, e muitos morrem nas primeiras semanas porque nunca começam a comer, então compre peixes que já estejam comendo na loja. Mantenha um macho por aquário. Eles pulam, por isso o aquário precisa de tampa ou tela bem fechada.",
+      "feeding": "Beliscam presas pequenas o dia todo e vão melhor com três a cinco refeições pequenas por dia. Recém-importados muitas vezes só aceitam copépodes vivos e artêmia viva ou enriquecida no início; a maioria depois passa a aceitar mysis descongelado, misturas congeladas finas e ração pequena em grânulos. Até aceitarem alimento preparado, dependem dos copépodes do próprio aquário.",
+      "behaviour": "Pacíficos com outros peixes e seguros com corais, mas comem copépodes, anfípodes, caramujos minúsculos e outros invertebrados pequenos. Todos os bodiões-leopardo nascem fêmeas, e uma fêmea dominante pode virar macho; machos da mesma espécie brigam. Muitas vezes ficam enterrados por dias depois de colocados no aquário. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

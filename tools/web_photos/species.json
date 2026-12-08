@@ -3454,6 +3454,746 @@
    }
   },
   {
+   "id": "bodianus-anthioides",
+   "base": "Bodianus anthioides hogfish",
+   "colour_term": "bodianus anthioides",
+   "match": [
+    "anthioides",
+    "lyretail hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-axillaris",
+   "base": "Bodianus axillaris hogfish",
+   "colour_term": "bodianus axillaris",
+   "match": [
+    "axillaris",
+    "axilspot hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-bilunulatus",
+   "base": "Bodianus bilunulatus hogfish",
+   "colour_term": "bodianus bilunulatus",
+   "match": [
+    "bilunulatus",
+    "saddleback hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-bimaculatus",
+   "base": "Bodianus bimaculatus hogfish",
+   "colour_term": "bodianus bimaculatus",
+   "match": [
+    "bimaculatus",
+    "yellow candy hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-diana",
+   "base": "Bodianus diana hogfish",
+   "colour_term": "bodianus diana",
+   "match": [
+    "diana",
+    "red diana hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-mesothorax",
+   "base": "Bodianus mesothorax hogfish",
+   "colour_term": "bodianus mesothorax",
+   "match": [
+    "mesothorax",
+    "coral hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-perditio",
+   "base": "Bodianus perditio hogfish",
+   "colour_term": "bodianus perditio",
+   "match": [
+    "perditio",
+    "golden spot hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-pulchellus",
+   "base": "Bodianus pulchellus hogfish",
+   "colour_term": "bodianus pulchellus",
+   "match": [
+    "pulchellus",
+    "cuban hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-rufus",
+   "base": "Bodianus rufus hogfish",
+   "colour_term": "bodianus rufus",
+   "match": [
+    "rufus",
+    "spanish hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-sepiacaudus",
+   "base": "Bodianus sepiacaudus hogfish",
+   "colour_term": "bodianus sepiacaudus",
+   "match": [
+    "sepiacaudus",
+    "candy striped hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-speciosus",
+   "base": "Bodianus speciosus hogfish",
+   "colour_term": "bodianus speciosus",
+   "match": [
+    "speciosus",
+    "blackbar hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "cirrhilabrus-adornatus",
+   "base": "Cirrhilabrus adornatus fairy wrasse",
+   "colour_term": "cirrhilabrus adornatus",
+   "match": [
+    "adornatus"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-aurantidorsalis",
+   "base": "Cirrhilabrus aurantidorsalis fairy wrasse",
+   "colour_term": "cirrhilabrus aurantidorsalis",
+   "match": [
+    "aurantidorsalis"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-balteatus",
+   "base": "Cirrhilabrus balteatus fairy wrasse",
+   "colour_term": "cirrhilabrus balteatus",
+   "match": [
+    "balteatus",
+    "girdled"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-bathyphilus",
+   "base": "Cirrhilabrus bathyphilus fairy wrasse",
+   "colour_term": "cirrhilabrus bathyphilus",
+   "match": [
+    "bathyphilus"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-beauperryi",
+   "base": "Cirrhilabrus beauperryi fairy wrasse",
+   "colour_term": "cirrhilabrus beauperryi",
+   "match": [
+    "beauperryi"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-condei",
+   "base": "Cirrhilabrus condei fairy wrasse",
+   "colour_term": "cirrhilabrus condei",
+   "match": [
+    "condei",
+    "conde"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-cyanogularis",
+   "base": "Cirrhilabrus cyanogularis fairy wrasse",
+   "colour_term": "cirrhilabrus cyanogularis",
+   "match": [
+    "cyanogularis"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-exquisitus",
+   "base": "Cirrhilabrus exquisitus fairy wrasse",
+   "colour_term": "cirrhilabrus exquisitus",
+   "match": [
+    "exquisitus"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-filamentosus",
+   "base": "Cirrhilabrus filamentosus fairy wrasse",
+   "colour_term": "cirrhilabrus filamentosus",
+   "match": [
+    "filamentosus"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-flavidorsalis",
+   "base": "Cirrhilabrus flavidorsalis fairy wrasse",
+   "colour_term": "cirrhilabrus flavidorsalis",
+   "match": [
+    "flavidorsalis"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-isosceles",
+   "base": "Cirrhilabrus isosceles fairy wrasse",
+   "colour_term": "cirrhilabrus isosceles",
+   "match": [
+    "isosceles",
+    "pintail",
+    "pin tail",
+    "pin-tail"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-johnsonii",
+   "base": "Cirrhilabrus johnsoni fairy wrasse",
+   "colour_term": "cirrhilabrus johnsoni",
+   "match": [
+    "johnsoni"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-jordani",
+   "base": "Cirrhilabrus jordani fairy wrasse",
+   "colour_term": "cirrhilabrus jordani",
+   "match": [
+    "jordani",
+    "flame fairy",
+    "flame wrasse"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-katherinae",
+   "base": "Cirrhilabrus katherinae fairy wrasse",
+   "colour_term": "cirrhilabrus katherinae",
+   "match": [
+    "katherinae",
+    "katherine"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-laboutei",
+   "base": "Cirrhilabrus laboutei fairy wrasse",
+   "colour_term": "cirrhilabrus laboutei",
+   "match": [
+    "laboutei",
+    "labout"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-lineatus",
+   "base": "Cirrhilabrus lineatus fairy wrasse",
+   "colour_term": "cirrhilabrus lineatus",
+   "match": [
+    "lineatus",
+    "lined fairy",
+    "purple lined"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-lubbocki",
+   "base": "Cirrhilabrus lubbocki fairy wrasse",
+   "colour_term": "cirrhilabrus lubbocki",
+   "match": [
+    "lubbocki",
+    "lubbock"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-lunatus",
+   "base": "Cirrhilabrus lunatus fairy wrasse",
+   "colour_term": "cirrhilabrus lunatus",
+   "match": [
+    "lunatus",
+    "lunate"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-luteovittatus",
+   "base": "Cirrhilabrus luteovittatus fairy wrasse",
+   "colour_term": "cirrhilabrus luteovittatus",
+   "match": [
+    "luteovittatus",
+    "yellow band",
+    "yellowband",
+    "yellow-band"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-nahackyi",
+   "base": "Cirrhilabrus nahackyi fairy wrasse",
+   "colour_term": "cirrhilabrus nahackyi",
+   "match": [
+    "nahackyi",
+    "nahacky"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-naokoae",
+   "base": "Cirrhilabrus naokoae fairy wrasse",
+   "colour_term": "cirrhilabrus naokoae",
+   "match": [
+    "naokoae",
+    "naoko"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-punctatus",
+   "base": "Cirrhilabrus punctatus fairy wrasse",
+   "colour_term": "cirrhilabrus punctatus",
+   "match": [
+    "punctatus",
+    "fine spotted",
+    "fine-spotted",
+    "finespot"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-randalli",
+   "base": "Cirrhilabrus randalli fairy wrasse",
+   "colour_term": "cirrhilabrus randalli",
+   "match": [
+    "randalli",
+    "randall"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-rhomboidalis",
+   "base": "Cirrhilabrus rhomboidalis fairy wrasse",
+   "colour_term": "cirrhilabrus rhomboidalis",
+   "match": [
+    "rhomboidalis",
+    "rhomboid"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-roseafascia",
+   "base": "Cirrhilabrus roseafascia fairy wrasse",
+   "colour_term": "cirrhilabrus roseafascia",
+   "match": [
+    "roseafascia",
+    "rose band",
+    "roseband",
+    "rose-band",
+    "rosy-band"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-rubeus",
+   "base": "Cirrhilabrus rubeus fairy wrasse",
+   "colour_term": "cirrhilabrus rubeus",
+   "match": [
+    "rubeus",
+    "ruby longfin"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-rubrimarginatus",
+   "base": "Cirrhilabrus rubrimarginatus fairy wrasse",
+   "colour_term": "cirrhilabrus rubrimarginatus",
+   "match": [
+    "rubrimarginatus",
+    "pink margin",
+    "pinkmargin",
+    "pink-margin"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-rubripinnis",
+   "base": "Cirrhilabrus rubripinnis fairy wrasse",
+   "colour_term": "cirrhilabrus rubripinnis",
+   "match": [
+    "rubripinnis",
+    "redfin fairy",
+    "red fin fairy",
+    "red-fin fairy"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-rubrisquamis",
+   "base": "Cirrhilabrus rubrisquamis fairy wrasse",
+   "colour_term": "cirrhilabrus rubrisquamis",
+   "match": [
+    "rubrisquamis",
+    "monsoon"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-ryukyuensis",
+   "base": "Cirrhilabrus ryukyuensis fairy wrasse",
+   "colour_term": "cirrhilabrus ryukyuensis",
+   "match": [
+    "ryukyuensis",
+    "ryukyu"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-scottorum",
+   "base": "Cirrhilabrus scottorum fairy wrasse",
+   "colour_term": "cirrhilabrus scottorum",
+   "match": [
+    "scottorum",
+    "scott"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-shutmani",
+   "base": "Cirrhilabrus shutmani fairy wrasse",
+   "colour_term": "cirrhilabrus shutmani",
+   "match": [
+    "shutmani",
+    "shutman",
+    "magma"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-solorensis",
+   "base": "Cirrhilabrus solorensis fairy wrasse",
+   "colour_term": "cirrhilabrus solorensis",
+   "match": [
+    "solorensis",
+    "red head solon",
+    "redhead fairy",
+    "red head fairy"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-temminckii",
+   "base": "Cirrhilabrus temminckii fairy wrasse",
+   "colour_term": "cirrhilabrus temminckii",
+   "match": [
+    "temminckii",
+    "temminck"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-tonozukai",
+   "base": "Cirrhilabrus tonozukai fairy wrasse",
+   "colour_term": "cirrhilabrus tonozukai",
+   "match": [
+    "tonozukai",
+    "tono"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-bipartitus",
+   "base": "Macropharyngodon bipartitus leopard wrasse",
+   "colour_term": "macropharyngodon bipartitus",
+   "match": [
+    "bipartitus",
+    "blue star",
+    "divided",
+    "vermiculate"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-choati",
+   "base": "Macropharyngodon choati leopard wrasse",
+   "colour_term": "macropharyngodon choati",
+   "match": [
+    "choati",
+    "choat"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-geoffroyi",
+   "base": "Macropharyngodon geoffroy leopard wrasse",
+   "colour_term": "macropharyngodon geoffroy",
+   "match": [
+    "geoffroy",
+    "potter"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-kuiteri",
+   "base": "Macropharyngodon kuiteri leopard wrasse",
+   "colour_term": "macropharyngodon kuiteri",
+   "match": [
+    "kuiteri",
+    "kuiter"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-meleagris",
+   "base": "Macropharyngodon meleagris leopard wrasse",
+   "colour_term": "macropharyngodon meleagris",
+   "match": [
+    "meleagris",
+    "eclipse",
+    "blackspotted",
+    "black-spotted"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-moyeri",
+   "base": "Macropharyngodon moyeri leopard wrasse",
+   "colour_term": "macropharyngodon moyeri",
+   "match": [
+    "moyeri",
+    "moyer"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-negrosensis",
+   "base": "Macropharyngodon negrosensis leopard wrasse",
+   "colour_term": "macropharyngodon negrosensis",
+   "match": [
+    "negrosensis",
+    "black leopard",
+    "yellowspotted",
+    "yellow-spotted"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-ornatus",
+   "base": "Macropharyngodon ornatus leopard wrasse",
+   "colour_term": "macropharyngodon ornatus",
+   "match": [
+    "ornatus",
+    "ornate"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-angulatus",
+   "base": "Paracheilinus angulatus flasher wrasse",
+   "colour_term": "paracheilinus angulatus",
+   "match": [
+    "angulatus",
+    "royal flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-attenuatus",
+   "base": "Paracheilinus attenuatus flasher wrasse",
+   "colour_term": "paracheilinus attenuatus",
+   "match": [
+    "attenuatus",
+    "diamond-tail flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-bellae",
+   "base": "Paracheilinus bellae flasher wrasse",
+   "colour_term": "paracheilinus bellae",
+   "match": [
+    "bellae",
+    "bell flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-carpenteri",
+   "base": "Paracheilinus carpenteri flasher wrasse",
+   "colour_term": "paracheilinus carpenteri",
+   "match": [
+    "carpenteri",
+    "carpenter flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-cyaneus",
+   "base": "Paracheilinus cyaneus flasher wrasse",
+   "colour_term": "paracheilinus cyaneus",
+   "match": [
+    "cyaneus",
+    "blue flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-filamentosus",
+   "base": "Paracheilinus filamentosus flasher wrasse",
+   "colour_term": "paracheilinus filamentosus",
+   "match": [
+    "filamentosus",
+    "whip fin flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-flavianalis",
+   "base": "Paracheilinus flavianalis flasher wrasse",
+   "colour_term": "paracheilinus flavianalis",
+   "match": [
+    "flavianalis",
+    "yellowfin flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-lineopunctatus",
+   "base": "Paracheilinus lineopunctatus flasher wrasse",
+   "colour_term": "paracheilinus lineopunctatus",
+   "match": [
+    "lineopunctatus",
+    "linespot flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-mccoskeri",
+   "base": "Paracheilinus mccoskeri flasher wrasse",
+   "colour_term": "paracheilinus mccoskeri",
+   "match": [
+    "mccoskeri",
+    "mccosker flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-octotaenia",
+   "base": "Paracheilinus octotaenia flasher wrasse",
+   "colour_term": "paracheilinus octotaenia",
+   "match": [
+    "octotaenia",
+    "eightline flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-rubricaudalis",
+   "base": "Paracheilinus rubricaudalis flasher wrasse",
+   "colour_term": "paracheilinus rubricaudalis",
+   "match": [
+    "rubricaudalis",
+    "red tail flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "pseudocheilinops-ataenia",
+   "base": "Pseudocheilinops ataenia wrasse",
+   "colour_term": "pseudocheilinops ataenia",
+   "match": [
+    "ataenia",
+    "pink streaked",
+    "pink-streaked",
+    "ataenia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-evanidus",
+   "base": "Pseudocheilinus evanidus wrasse",
+   "colour_term": "pseudocheilinus evanidus",
+   "match": [
+    "evanidus",
+    "pin stripe",
+    "pinstripe",
+    "striated",
+    "disappearing"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-hexataenia",
+   "base": "Pseudocheilinus hexataenia wrasse",
+   "colour_term": "pseudocheilinus hexataenia",
+   "match": [
+    "hexataenia",
+    "six line",
+    "sixline",
+    "6 line",
+    "six-line"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-ocellatus",
+   "base": "Pseudocheilinus ocellatus wrasse",
+   "colour_term": "pseudocheilinus ocellatus",
+   "match": [
+    "ocellatus",
+    "mystery wrasse",
+    "ocellatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-octotaenia",
+   "base": "Pseudocheilinus octotaenia wrasse",
+   "colour_term": "pseudocheilinus octotaenia",
+   "match": [
+    "octotaenia",
+    "eight line",
+    "eightline",
+    "8 line",
+    "eight-line"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-tetrataenia",
+   "base": "Pseudocheilinus tetrataenia wrasse",
+   "colour_term": "pseudocheilinus tetrataenia",
+   "match": [
+    "tetrataenia",
+    "four line",
+    "fourline",
+    "4 line",
+    "four-line"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "halichoeres-biocellatus",
    "base": "Halichoeres biocellatus wrasse",
    "colour_term": "halichoeres biocellatus",

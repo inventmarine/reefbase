@@ -1,0 +1,134 @@
+{
+  "id": "macropharyngodon-geoffroyi",
+  "profile": "curated",
+  "scientific_name": "Macropharyngodon geoffroy",
+  "authority": "(Quoy & Gaimard, 1824)",
+  "rank": "species",
+  "synonyms": [
+    "Macropharyngodon geoffroyi"
+  ],
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Potter's Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Geoffroy's Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Shortnose Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Macropharyngodon geoffroyi",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Bodião-leopardo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 219029,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Macropharyngodon"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Potter's Leopard Wrasse"
+      ],
+      "summary": "Hawaiian leopard wrasse that sleeps buried in sand and picks tiny snails and pods off the rock. Needs 300 litres of mature reef and a lid.",
+      "description": "This is the type species of the leopard wrasses: the genus Macropharyngodon was built around it, and its name honours the French naturalist Étienne Geoffroy Saint-Hilaire. It is endemic to the Hawaiian Islands, where it lives over mixed sand, rubble and coral on seaward reefs between about 6 and 32 metres. Studies of its diet found mostly small snails and foraminiferans, which it crushes with the strong teeth in its throat that give the genus its name. At night and when threatened it dives into the sand. For reef keepers it is a peaceful, coral-safe wrasse that spends the day busily searching the rockwork, but it needs a mature tank, a soft sand bed and careful feeding. It is often confused with the other leopard wrasses, especially the leopard wrasse (Macropharyngodon meleagris).",
+      "care": "Only for an experienced keeper with a peaceful, well-established reef tank of at least 300 litres with plenty of live rock. Every specimen sold is wild-collected, and many are lost in the first weeks after shipping because they never start eating. It needs a bed of fine, soft sand at least 5 cm deep to bury itself in at night. The tank should hold a large, self-sustaining population of copepods and amphipods. Choose a fish that already eats in the shop, keep one male per tank, and cover the tank with a tight lid or mesh, as it jumps when startled.",
+      "feeding": "Searches the rock for small prey all day and should get three to five small meals a day. Offer thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, and try small pellets once it feeds well. Some specimens take weeks to accept prepared foods and depend on the tank's pods and tiny snails until then.",
+      "behaviour": "Peaceful with other fish and safe with corals, but it eats copepods, amphipods and very small snails. Males fight each other, so keep one per tank, alone or with a female. All fish start as females and the largest can turn into a male. It buries itself in the sand at night and when frightened, and a new arrival may hide there for several days. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-leopardo de Potter"
+      ],
+      "summary": "Bodião-leopardo havaiano que dorme enterrado e cata caramujos e copépodes na rocha. Precisa de 300 litros de aquário maduro e tampa.",
+      "description": "É a espécie-tipo dos bodiões-leopardo: o gênero Macropharyngodon foi criado a partir dela, e o nome homenageia o naturalista francês Étienne Geoffroy Saint-Hilaire. É endêmica do Havaí, onde vive sobre areia, cascalho e coral em recifes externos, entre uns 6 e 32 metros. Estudos da sua dieta encontraram principalmente pequenos caramujos e foraminíferos, que ele tritura com os dentes fortes da garganta que dão nome ao gênero. À noite, ou quando se sente ameaçado, mergulha na areia. Para quem tem aquário marinho, é um bodião pacífico e seguro com corais, que passa o dia vasculhando a rocha, mas precisa de aquário maduro, areia macia e cuidado na alimentação. Costuma ser confundido com outros bodiões-leopardo, principalmente o Macropharyngodon meleagris.",
+      "care": "Só para aquaristas experientes, com um aquário de recife pacífico e bem estabelecido de pelo menos 300 litros e bastante rocha viva. Todos os exemplares à venda são selvagens, e muitos se perdem nas primeiras semanas depois do transporte porque nunca começam a comer. Precisa de uma camada de areia fina e macia com pelo menos 5 cm para se enterrar à noite. O aquário deve ter uma população grande e estável de copépodes e anfípodes. Escolha um peixe que já esteja comendo na loja, mantenha um macho por aquário e use tampa ou tela bem fechada, porque ele pula quando se assusta.",
+      "feeding": "Procura pequenas presas na rocha o dia inteiro e deve receber de três a cinco refeições pequenas por dia. Ofereça mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, e tente ração pequena em grânulos quando ele já estiver comendo bem. Alguns exemplares levam semanas para aceitar comida preparada e, até lá, dependem dos copépodes e caramujos pequenos do aquário.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais, mas come copépodes, anfípodes e caramujos muito pequenos. Machos brigam entre si, então mantenha um por aquário, sozinho ou com uma fêmea. Todos nascem fêmeas, e a maior pode virar macho. Enterra-se na areia à noite e quando se assusta, e um recém-chegado pode ficar escondido lá por vários dias. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "macropharyngodon-geoffroyi-hero-01",
+      "role": "hero",
+      "file": "media/macropharyngodon-geoffroyi/hero-01-441511fd.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Potter's leopard wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-leopardo de Potter nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "bodianus-sp",
+  "profile": "curated",
+  "scientific_name": "Bodianus sp.",
+  "authority": "Bloch, 1790",
+  "rank": "genus",
+  "family": "Labridae",
+  "worms_aphia_id": 126017,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Bodianus"
+  },
+  "group": "fish",
+  "subgroup": "hogfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "south_china_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hogfishes"
+      ],
+      "summary": "The hogfishes: 52 robust wrasses of warm seas worldwide. Most grow large, hunt shrimp, crabs and snails, and need a big tank and a tight lid.",
+      "description": "Bodianus has 52 accepted species in WoRMS, and the genus grew considerably in 2006, when Martin Gomon's revision described eight new ones. Hogfishes live in tropical and warm-temperate seas around the world: the western Atlantic from Bermuda to southern Brazil, the eastern Atlantic off West Africa and its islands, the Red Sea and the Indian Ocean, the Pacific east to Hawaii, and the eastern Pacific. They are predators of coral and rocky reefs that work the bottom for crabs, shrimp, snails, sea urchins, brittle stars and worms. Adult sizes range from about 10 cm in small deep-reef species to 80 cm in the golden spot hogfish. Juveniles of some species, such as the Spanish and Cuban hogfish, act as cleaners and pick parasites off other fish, and in many species young and adults differ so much in colour that they look unrelated. Several larger species are fished for food. The western Atlantic fish known simply as the hogfish, Lachnolaimus maximus, belongs to a different genus despite the name.",
+      "care": "Most hogfishes need a large tank: around 200 litres for the small deep-reef species, 470 to 750 litres for the common Atlantic species, and well over 1,000 litres for the large Indo-Pacific and African ones. All need caves in stable rockwork to sleep in at night, open swimming space and a tight lid, because they jump. Nearly every specimen sold is wild-collected; the Cuban hogfish has been reared only in research. The usual mistake is buying a small juvenile for a tank it will outgrow. Keep one per tank unless the system is very large, with robust tankmates.",
+      "feeding": "Carnivores that take almost any meaty food: frozen mysis and krill, chopped shrimp, squid and mussel, and sinking pellets. Feed juveniles two or three times a day and big adults one or two larger meals. They eat eagerly and can crowd slower fish away from the food.",
+      "behaviour": "Semi-aggressive, and more so as they grow. They leave corals alone but hunt shrimp, crabs, snails, urchins and worms, and the large species eat any fish they can swallow. Males fight each other. Hogfishes start life as females, the larger ones can change into males, and a male usually keeps a group of females. Captive breeding has only been achieved in research."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodiões-porco"
+      ],
+      "summary": "Os bodiões-porco: 52 espécies robustas de mares quentes do mundo todo. A maioria fica grande, caça camarões, caranguejos e caramujos e pede tampa.",
+      "description": "Bodianus tem 52 espécies aceitas no WoRMS, e o gênero cresceu bastante em 2006, quando a revisão de Martin Gomon descreveu oito espécies novas. Esses bodiões vivem em mares tropicais e temperados quentes do mundo todo: o Atlântico ocidental das Bermudas ao sul do Brasil, o Atlântico oriental na África Ocidental e suas ilhas, o mar Vermelho e o oceano Índico, o Pacífico até o Havaí e o Pacífico oriental. São predadores de recifes de coral e de rocha que vasculham o fundo atrás de caranguejos, camarões, caramujos, ouriços, ofiúros e vermes. O tamanho adulto vai de uns 10 cm nas espécies pequenas de recife profundo a 80 cm no bodião de mancha dourada. Os jovens de algumas espécies, como o bodião-papagaio e o bodião-cubano, trabalham como limpadores e tiram parasitas de outros peixes, e em muitas espécies jovens e adultos têm cores tão diferentes que parecem não ter parentesco. Várias espécies maiores são pescadas para consumo. O peixe do Atlântico ocidental chamado em inglês apenas de hogfish, Lachnolaimus maximus, pertence a outro gênero apesar do nome.",
+      "care": "A maioria desses bodiões precisa de aquário grande: cerca de 200 litros para as espécies pequenas de recife profundo, de 470 a 750 litros para as espécies comuns do Atlântico e bem mais de 1.000 litros para as grandes do Indo-Pacífico e da África. Todos precisam de tocas em rocha firme para dormir à noite, espaço livre para nadar e tampa bem fechada, porque pulam. Quase todos os exemplares à venda são selvagens; o bodião-cubano só foi criado em pesquisa. O erro comum é comprar um jovem pequeno para um aquário que ele vai superar. Mantenha um por aquário, a não ser em sistemas muito grandes, com colegas robustos.",
+      "feeding": "Carnívoros que aceitam quase qualquer alimento cárneo: mysis e krill congelados, camarão, lula e mexilhão picados e ração afundante em grânulos. Alimente os jovens duas ou três vezes por dia e os adultos grandes com uma ou duas refeições maiores. Comem com vontade e podem afastar peixes mais lentos da comida.",
+      "behaviour": "Semiagressivos, e mais à medida que crescem. Não mexem em corais, mas caçam camarões, caranguejos, caramujos, ouriços e vermes, e as espécies grandes comem qualquer peixe que caiba na boca. Os machos brigam entre si. Esses bodiões nascem fêmeas, as maiores podem virar macho, e um macho costuma manter um grupo de fêmeas. A reprodução em cativeiro só foi conseguida em pesquisa."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}
