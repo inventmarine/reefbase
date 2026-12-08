@@ -8300,6 +8300,64 @@
     "ring-eyed"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-mowbrayi",
+   "base": "Liopropoma mowbrayi basslet",
+   "colour_term": "mowbrayi basslet",
+   "match": [
+    "mowbrayi",
+    "cave basslet",
+    "mowbray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-carmabi",
+   "base": "Liopropoma carmabi basslet",
+   "colour_term": "carmabi basslet",
+   "match": [
+    "carmabi",
+    "candy basslet",
+    "candy bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-swalesi",
+   "base": "Liopropoma swalesi basslet",
+   "colour_term": "swalesi basslet",
+   "match": [
+    "swalesi",
+    "swales",
+    "swissguard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-rubre",
+   "base": "Liopropoma rubre basslet",
+   "colour_term": "rubre basslet",
+   "match": [
+    "rubre",
+    "swissguard",
+    "peppermint bass",
+    "peppermint basslet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-mitratum",
+   "base": "Liopropoma mitratum basslet",
+   "colour_term": "mitratum basslet",
+   "match": [
+    "mitratum",
+    "headband perchlet",
+    "pinstriped basslet",
+    "yellowtail reef basslet",
+    "mitratum"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
