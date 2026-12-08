@@ -104,7 +104,7 @@
   new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { if (n.matches('a[href^="#/"]')) n.setAttribute('href', toPath(n.getAttribute('href'))); fixLinks(n); } })))
     .observe(document.documentElement, { childList: true, subtree: true });
   fixLinks(document);
-  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains|acropora-strains)(\/|$)/;
+  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains|acropora-strains|montipora-strains)(\/|$)/;
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
@@ -305,11 +305,12 @@
     return { groups, count, cover };
   };
   // Strain collections: corals traded under named strains, each strain a morph variant shown with its web photos.
-  // Zoanthids group by genus (Zoanthus, Palythoa), Acropora by species (millepora, tenuis...), most strains first.
+  // Zoanthids group by genus (Zoanthus, Palythoa), Acropora and Montipora by species (millepora, digitata...), most strains first.
   const ZOA_SUB = 'zoanthid_palythoa';
   const STRAIN_COLS = [
     { route: 'zoanthid-strains', title: 'Zoanthid strains', sub: ZOA_SUB, test: (s) => s.subgroup === ZOA_SUB, of: 'zoanthids and palys', by: 'genus', link: 'Genus and care →' },
     { route: 'acropora-strains', title: 'Acropora strains', sub: 'acropora', test: (s) => (s.scientific_name || '').startsWith('Acropora '), of: 'Acropora', by: 'species', link: 'Species and care →' },
+    { route: 'montipora-strains', title: 'Montipora strains', sub: 'montipora', test: (s) => (s.scientific_name || '').startsWith('Montipora '), of: 'Montipora', by: 'species', link: 'Species and care →' },
   ];
   const colOf = (s) => STRAIN_COLS.find((c) => c.test(s) && (s.variants || []).some(isMorph));
   const strainsOf = (all, col = STRAIN_COLS[0]) => {
@@ -332,7 +333,7 @@
   const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
   const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
   // The species whose photo stands for its genus: the type species or the one the hobby knows best.
-  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis' };
+  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea' };
   const genusOfAll = (all, g) => {
     const members = all.filter((x) => genusOf(x) === g);
     const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);
@@ -477,8 +478,9 @@
     const vhits = isSearch ? variantHits(all, q) : [];
     const designer = designerOf(all);
     const strains = strainsOf(all);
-    const acroCol = STRAIN_COLS[1], acro = strainsOf(all, acroCol);
-    const acroPromo = !isSearch && cat === 'coral' && acro.count && (!sel.sub.size || sel.sub.has('sps') || sel.sub.has('acropora')) ? strainsPromo(acro, acroCol) : '';
+    // SPS strain collections (Acropora, Montipora) show on the coral list, under SPS and under their genus.
+    const acroPromo = !isSearch && cat === 'coral' ? STRAIN_COLS.slice(1).map((c) => ({ c, st: strainsOf(all, c) }))
+      .filter(({ c, st }) => st.count && (!sel.sub.size || sel.sub.has('sps') || sel.sub.has(c.sub))).map(({ c, st }) => strainsPromo(st, c)).join('') : '';
     const promo = !isSearch && cat === 'fish' && designer.count && (!sel.sub.size || sel.sub.has('clownfish'))
       ? `<a class="promo" href="#/designer-clownfish">${designer.cover ? `<img src="${esc(designer.cover.file)}" alt="" loading="lazy">` : ''}<span><b>Designer clownfish</b><small>${designer.count} captive-bred morphs of ${designer.groups.length} clownfish, with a photo of each</small></span><i aria-hidden="true">→</i></a>`
       : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) + acroPromo : acroPromo;
@@ -614,7 +616,7 @@
     const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
     const vs = s.variants || [];
     const toCollection = s.subgroup === 'clownfish' && vs.some(isMorph) ? '<a class="panel-link" href="#/designer-clownfish">All designer clownfish →</a>'
-      : colOf(s) ? `<a class="panel-link" href="#/${colOf(s).route}">All ${colOf(s).title.toLowerCase().replace('acropora', 'Acropora')} →</a>` : '';
+      : colOf(s) ? `<a class="panel-link" href="#/${colOf(s).route}">All ${colOf(s).title.toLowerCase().replace(/acropora|montipora/, (g) => g[0].toUpperCase() + g.slice(1))} →</a>` : '';
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
     const topPromo = colOf(s) ? strainsPromo(strainsOf(all, colOf(s)), colOf(s))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
@@ -768,7 +770,7 @@
       </div>`;
     fillVcardThumbs(app);
     // Web photos of the strain show under its own photo; a strain without one shows them in place of the empty slot.
-    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?|acropora|acros?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
+    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?|acropora|acros?|montipora|montis?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
   }
 
   // Every designer clownfish morph, grouped by parent species, plus the hybrid crosses.
@@ -812,10 +814,11 @@
     fillVcardThumbs(app);
   }
 
-  // Every named strain of one collection: zoanthids grouped by genus, Acropora by species.
+  // Every named strain of one collection: zoanthids grouped by genus, Acropora and Montipora by species.
   const STRAIN_INTRO = {
     'zoanthid-strains': (n) => `${n} named strains of zoanthids and palys, grouped by genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for exactly like its genus; open one to see real photos of it.`,
     'acropora-strains': (n) => `${n} named strains of Acropora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
+    'montipora-strains': (n) => `${n} named strains of Montipora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
   };
   async function strainsPage(col = STRAIN_COLS[0]) {
     const all = await loadAll();

@@ -2,7 +2,7 @@
  "species_id": "montipora-capricornis",
  "source": "google_images",
  "query": "Montipora capricornis coral",
- "retrieved": "2026-12-07",
+ "retrieved": "2026-12-08",
  "filters": [
   {
    "id": "standard",
@@ -23,6 +23,18 @@
   {
    "id": "orange",
    "label": "Orange"
+  },
+  {
+   "id": "pink_rim",
+   "label": "Pink Rim"
+  },
+  {
+   "id": "sweet_tooth",
+   "label": "Sweet Tooth"
+  },
+  {
+   "id": "apple_jacks",
+   "label": "Apple Jacks"
   }
  ],
  "photos": [
@@ -87,6 +99,42 @@
    "title": "Starburst Cap Montipora Coral | World Wide Corals"
   },
   {
+   "morph": "pink_rim",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaYgm4FKho0Xtm_ymlXNZgwoVOLmVoQVoCDiAYV6b6BQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://static.wixstatic.com/media/12190d_342199f2ba9b4aa5bf4017af4d6a9366~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+   "width": 500,
+   "height": 333,
+   "page": "https://www.tigerlilyshouseoffish.com/product-page/pink-rim-montipora-cap",
+   "site": "Tiger Lily's House of Fish",
+   "title": "PINK RIM montipora cap | website"
+  },
+  {
+   "morph": "sweet_tooth",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGee8hKOyUkJHwZTPcAzdLN2FQyeMf6Ebi7Px1DGUDqA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://763aab.myshopify.com/cdn/shop/files/top-shelf-aquatics-jf-sweet-tooth-montipora-cap-coral-1146278383.jpg",
+   "width": 4096,
+   "height": 2731,
+   "page": "https://topshelfaquatics.com/products/jf-sweet-tooth-montipora-cap-coral",
+   "site": "Top Shelf Aquatics",
+   "title": "JF Sweet Tooth Montipora Cap Coral – Cut to Order"
+  },
+  {
+   "morph": "apple_jacks",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PA6-o8y5AuOkSAXU9z7UtdJ7NMzDuZ1gavJ0K1BgYA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-tsa-apple-jacks-montipora-cap-coral-1146217218.webp?v=1741956136",
+   "width": 1003,
+   "height": 1003,
+   "page": "https://topshelfaquatics.com/products/tsa-apple-jacks-montipora-cap-coral-almost-wysiwyg",
+   "site": "Top Shelf Aquatics",
+   "title": "TSA Apple Jacks Montipora Cap Coral – Top Shelf Aquatics"
+  },
+  {
    "morph": "standard",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDXcpCmljZHENh-dg3nkj_4KxKbnAGSarP8vy0IFaPKg",
    "thumb_width": null,
@@ -145,6 +193,42 @@
    "page": "https://www.queencityreefs.com/products/red-monti-cap",
    "site": "Queen City Reefs",
    "title": "Red Montipora Capricornis Frag (Cut To Order)"
+  },
+  {
+   "morph": "pink_rim",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwd750YxBGD5mTOMd7zrorWA51EHa_QJb3Y1XP0jinxw",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://763aab.myshopify.com/cdn/shop/files/top-shelf-aquatics-jf-frankie-s-hot-pink-rim-montipora-cap-coral-1146278360.jpg",
+   "width": 4096,
+   "height": 4096,
+   "page": "https://topshelfaquatics.com/products/jf-frankies-hot-pink-rim-montipora-cap-coral",
+   "site": "Top Shelf Aquatics",
+   "title": "JF Frankie's Hot Pink Rim Montipora Cap Coral – Cut to Order"
+  },
+  {
+   "morph": "sweet_tooth",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrOu-mF7quqBwNa61Yb6hFpAFShtA7H9-pEipoOpLnbw",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-jf-sweet-tooth-montipora-cap-coral-1146214629.webp?v=1741879095&width=3840",
+   "width": 1323,
+   "height": 1323,
+   "page": "https://topshelfaquatics.com/products/jf-sweet-tooth-montipora-cap-coral-almost-wysiwyg",
+   "site": "Top Shelf Aquatics",
+   "title": "JF Sweet Tooth Montipora Cap Coral – Top Shelf Aquatics"
+  },
+  {
+   "morph": "apple_jacks",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4oZB5JiGNp-vOLtYUTQcGicQvSx8cD9pWGF-iaKLbAQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-tsa-apple-jacks-montipora-cap-coral-1146279841.jpg?v=1743375130&width=1920",
+   "width": 1920,
+   "height": 1920,
+   "page": "https://topshelfaquatics.com/products/tsa-apple-jacks-montipora-cap-coral",
+   "site": "Top Shelf Aquatics",
+   "title": "TSA Apple Jacks Montipora Cap Coral – Cut to Order"
   },
   {
    "morph": "standard",
@@ -207,6 +291,42 @@
    "title": "Reef Chasers | Buy Corals Online | RC Red Hat Capricornis"
   },
   {
+   "morph": "pink_rim",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSADXcQZLBD11XPW7LHUeSOSy_BTSrO1MFOBGTRpe5WSw",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-jf-frankies-hot-pink-rim-montipora-cap-coral-1146214672.webp?v=1741879936&width=3840",
+   "width": 1052,
+   "height": 1052,
+   "page": "https://topshelfaquatics.com/products/jf-frankies-hot-pink-rim-montipora-cap-coral-4",
+   "site": "Top Shelf Aquatics",
+   "title": "JF Frankie's Hot Pink Rim Montipora Cap Coral – Doorbuster"
+  },
+  {
+   "morph": "sweet_tooth",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6hCZh4zNC25K4cEX37kd8S3nvA2LM04UTOyRAMb3SIA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-jf-sweet-tooth-montipora-cap-coral-1146214628.webp?v=1741879091&width=1024",
+   "width": 884,
+   "height": 884,
+   "page": "https://topshelfaquatics.com/products/jf-sweet-tooth-montipora-cap-coral-almost-wysiwyg",
+   "site": "Top Shelf Aquatics",
+   "title": "JF Sweet Tooth Montipora Cap Coral – Top Shelf Aquatics"
+  },
+  {
+   "morph": "apple_jacks",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvccWCIe5T0ywwRlCUlD6lAusfd9s2scGR7H4ghdVyLA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://sharkbitecorals.com/cdn/shop/files/rn-image_picker_lib_temp_04fe87d7-5ab9-48cb-ae13-06a28d6223c0.jpg?v=1781508439",
+   "width": 2735,
+   "height": 2735,
+   "page": "https://sharkbitecorals.com/products/apple-jacks-montipora-cap",
+   "site": "Shark Bite Corals",
+   "title": "Apple Jacks Montipora cap – Shark Bite Corals"
+  },
+  {
    "morph": "standard",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfeV0Bgqz6dIgyHy-ZJ0oDQUPTpViojNDkHoZQKD1Ztw",
    "thumb_width": null,
@@ -267,6 +387,30 @@
    "title": "Orange Plating Montipora Capricornis Frag – mailordercorals.com"
   },
   {
+   "morph": "pink_rim",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkpG8kTGOcpugq7IdP9zRaNsnRifLi_tZHfyJUUAlQoQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-jf-frankies-hot-pink-rim-montipora-cap-coral-1146214670.webp?v=1741879931",
+   "width": 1308,
+   "height": 1308,
+   "page": "https://topshelfaquatics.com/products/jf-frankies-hot-pink-rim-montipora-cap-coral-4",
+   "site": "Top Shelf Aquatics",
+   "title": "JF Frankie's Hot Pink Rim Montipora Cap Coral – Doorbuster"
+  },
+  {
+   "morph": "apple_jacks",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyK4mWXKy-aE1XEXc7oCfgWF3Z7ZtIw_lNd5tzNIMQA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://topshelfaquatics.com/cdn/shop/files/top-shelf-aquatics-tsa-sugar-high-montipora-coral-1146214069.webp?v=1741876445&width=500",
+   "width": 500,
+   "height": 500,
+   "page": "https://topshelfaquatics.com/collections/montipora?page=4",
+   "site": "Top Shelf Aquatics",
+   "title": "Montipora Corals for Sale | Cap, Digitata & Setosa – Page 4 – Top Shelf  Aquatics"
+  },
+  {
    "morph": "standard",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCV_fR5dQWlUah-wl-C6AGJoLqKAO1Rd7_Wuf27RdBVA",
    "thumb_width": null,
@@ -277,6 +421,18 @@
    "page": "https://yourreef.com/product/yr-orange-montipora-capricornis-3-4-to-1-frag/",
    "site": "Your Reef",
    "title": "YR Orange Montipora Capricornis - 3/4\" to 1\" Frag | Your Reef"
+  },
+  {
+   "morph": "red",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVN-PtTOJpvqGACEsd7zVKA81Aow6F9oHWgPSj7cYPLQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://shop.thebiotagroup.com/cdn/shop/files/Red_Monti_Cap_1_600x.jpg?v=1755546301",
+   "width": 600,
+   "height": 600,
+   "page": "https://shop.thebiotagroup.com/products/biota-red-pink-montipora-cap-frag",
+   "site": "The Biota Group",
+   "title": "Biota red/pink Montipora Cap Frag - The Biota Group"
   },
   {
    "morph": "green",
@@ -303,6 +459,30 @@
    "title": "Vivid's Ultimate Purple Montipora Capricornus Coral - Vivid Aquariums"
   },
   {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRowBx77aL1S-ondue_44shuEABonmfL0oH9G9nS34IPg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10163713797440066&get_thumbnail=1",
+   "width": 640,
+   "height": 640,
+   "page": "https://www.facebook.com/groups/swaquariumlovers/posts/32044701305175065/",
+   "site": "Facebook",
+   "title": "We’re going to be sharing a story on how to grow Monti Caps with the most  intense purple rim like this one - next week. #montipora  #montiporacapricornis #monticap #lengsy #livecoral #coral #spscoral ..."
+  },
+  {
+   "morph": "red",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS88Jy3omMwqRUMSHyu5ldN_bGz0d6thnjGtp58gS_osQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://prestigeworldwidecorals.com/cdn/shop/files/RedMontiCap2_1200x1200.jpg?v=1715968903",
+   "width": 1200,
+   "height": 1200,
+   "page": "https://prestigeworldwidecorals.com/products/red-montipora-capricornis-1",
+   "site": "Prestige Worldwide Corals",
+   "title": "Red Montipora Capricornis – Prestige Worldwide Corals"
+  },
+  {
    "morph": "green",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR37UQeFV_SwwsI-zGyeJmeE-5f8KfNvFrj819fd1NkSw",
    "thumb_width": null,
@@ -325,6 +505,30 @@
    "page": "https://www.reefstockonline.co.uk/shop/sps-corals/montipora/purple-montipora-capricornis/",
    "site": "Reefstock Online",
    "title": "Purple Montipora Capricornis – Reefstock Online"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfEdxoE6tVQaZvsEJ8DEZWpvXL_AXl3_Foo8gvDrWCvg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.aquariumdomain.com/images/speciesProfiles/MontiporaCapricornis2.jpg",
+   "width": 900,
+   "height": 599,
+   "page": "https://www.aquariumdomain.com/SpeciesProfiles/Corals/MontiporaCapricornis.shtml",
+   "site": "AquariumDomain.com",
+   "title": "Montipora Capricornis (Montipora capricornis) Species Profile ::  AquariumDomain.com"
+  },
+  {
+   "morph": "red",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNkQr3TvTzG42e_thEUWRU2vFao3RAsiVLJaEqvMytZA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://tsmaquatics.com/cdn/shop/files/IMG-4757.jpg?v=1771681300",
+   "width": 512,
+   "height": 512,
+   "page": "https://tsmaquatics.com/products/b24-red-cap-montipora-2020-09-12",
+   "site": "TSM Aquatics",
+   "title": "Red Montipora Capricornis"
   },
   {
    "morph": "green",
@@ -351,6 +555,18 @@
    "title": "Montipora Purple | Montipora plate form | Corals"
   },
   {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgTQWk7BqfALS1MdOXDpozuuXU6v20p6d0Ft56Nj4xEQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://64.media.tumblr.com/544c14a32fbe00665b69bc257d242602/88f80f679f705f7c-4c/s250x250_c1/9994326fb1d7bd4d37a717eefc66058eb0bf6e62.jpg",
+   "width": 250,
+   "height": 250,
+   "page": "https://www.tumblr.com/aquaticcastle-blog-blog/14143334761/coral-profile-montipora-capricornis",
+   "site": "Tumblr",
+   "title": "Coral Profile: Montipora Capricornis – @aquaticcastle-blog-blog on Tumblr"
+  },
+  {
    "morph": "purple",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQltpiLWPyLnfncjNI2tD_g33WdyFvDXQJqSwnOovFkfg",
    "thumb_width": null,
@@ -361,6 +577,18 @@
    "page": "https://favershammarines.co.uk/products/montipora-capricornis-purple",
    "site": "Faversham Marines",
    "title": "Montipora Capricornis purple"
+  },
+  {
+   "morph": "purple",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSrl6CiuUwJAPiXFw5eOhQrTL_c57ic1U2QkDq8sgmZQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://shop.thebiotagroup.com/cdn/shop/files/Red_Monti_Cap_2_600x.jpg?v=1755546301",
+   "width": 600,
+   "height": 600,
+   "page": "https://shop.thebiotagroup.com/products/biota-red-pink-montipora-cap-frag",
+   "site": "The Biota Group",
+   "title": "Biota red/pink Montipora Cap Frag - The Biota Group"
   }
  ]
 }

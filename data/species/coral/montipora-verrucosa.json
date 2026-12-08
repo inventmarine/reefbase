@@ -1,0 +1,123 @@
+{
+  "id": "montipora-verrucosa",
+  "profile": "curated",
+  "scientific_name": "Montipora verrucosa",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207146,
+  "other_names": [
+    {
+      "name": "Dimpled Encrusting Montipora",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Montipora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "brown",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "encrusting",
+      "plating",
+      "massive"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Montipora verrucosa"
+      ],
+      "summary": "Encrusting Montipora covered in rounded bumps, sometimes forming plates or columns. A moderate SPS for a mature, stable reef tank.",
+      "description": "Its name comes from the verrucae, the rounded bumps that cover its surface with the tiny corallites set between them. Colonies change shape with their surroundings: they can encrust the rock, grow into lumps or columns, or form plates, and a single colony can show more than one of these forms. It is one of the Montipora whose colour is often mottled rather than even. It lives on shallow reefs and in lagoons from the Red Sea and East Africa across the Indian Ocean to the Marshall Islands, Tuvalu and American Samoa. Like the rest of the genus, the second largest stony coral genus after Acropora, it spawns eggs and sperm in buoyant bundles, and the eggs already carry their symbiotic algae. It is commonly confused with Montipora spongodes and Montipora danae.",
+      "care": "Suits a keeper with a mature, stable reef tank of 100 litres or more who already keeps easier corals. Aquacultured frags settle in much better than wild colonies. Give it moderate to strong light, about 150 to 350 PAR, and moderate to strong indirect flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with 10 to 15 cm to its neighbours, and move new frags into stronger light over a few weeks. The encrusting edge grows over rock and the bases of nearby corals, so give it its own patch of rock. The most common problem is a sudden jump in light or a swing in alkalinity, which can bleach it. Check new frags for Montipora-eating nudibranchs and their eggs.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Fine coral foods, rotifers, copepods or phytoplankton in small amounts can help growth, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and loses ground to corals that sting. In the aquarium it is propagated by cutting the encrusted rock or plug into frags.",
+      "colour": "Blue or brown tissue, often mottled, with beige or white tips on the bumps and green or blue polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Montipora verrucosa"
+      ],
+      "summary": "Montipora incrustante coberta de calombos arredondados, às vezes em placas ou colunas. Um SPS moderado para um aquário maduro e estável.",
+      "description": "O nome vem das verrugas (verrucae), os calombos arredondados que cobrem a superfície, com os coralitos minúsculos entre eles. As colônias mudam de forma conforme o ambiente: podem incrustar a rocha, formar massas ou colunas, ou crescer em placas, e uma mesma colônia pode ter mais de uma dessas formas. É uma das Montipora cuja cor costuma ser manchada, e não uniforme. Vive em recifes rasos e lagunas, do Mar Vermelho e da África Oriental, pelo Oceano Índico, até as Ilhas Marshall, Tuvalu e a Samoa Americana. Como o resto do gênero, o segundo maior entre os corais duros depois de Acropora, libera óvulos e espermatozoides em pacotes flutuantes, e os óvulos já carregam as algas simbiontes. É confundida com Montipora spongodes e Montipora danae.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 100 litros, e já mantém corais mais fáceis. Frags de aquicultura se adaptam muito melhor que colônias selvagens. Ofereça luz de moderada a forte, por volta de 150 a 350 de PAR, fluxo de moderado a forte e indireto, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com 10 a 15 cm até os vizinhos, e leve frags novos para luz mais forte ao longo de algumas semanas. A borda incrustante avança sobre a rocha e a base dos corais vizinhos, então reserve um pedaço de rocha só para ela. O problema mais comum é um aumento brusco de luz ou uma oscilação de alcalinidade, que pode branqueá-la. Confira os frags novos atrás de nudibrânquios comedores de Montipora e de suas posturas.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton em pequenas doses podem ajudar no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e perde espaço para corais que queimam. No aquário é propagada cortando a rocha ou o plug incrustado em frags.",
+      "colour": "Tecido azul ou marrom, muitas vezes manchado, com a ponta dos calombos bege ou branca e pólipos verdes ou azuis."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
