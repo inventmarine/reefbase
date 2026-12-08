@@ -1,0 +1,115 @@
+{
+  "id": "apolemichthys-xanthurus",
+  "profile": "curated",
+  "scientific_name": "Apolemichthys xanthurus",
+  "authority": "(Bennett, 1833)",
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "worms_aphia_id": 211789,
+  "other_names": [
+    {
+      "name": "Indian Yellowtail Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowtail Cream Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Xanthurus Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellowtail Black Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Apolemichthys"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cream Angelfish"
+      ],
+      "summary": "A small Apolemichthys from the Indian Ocean, Mauritius to Sri Lanka. Adapts well but may nip corals and clams.",
+      "description": "This is the Indian Ocean member of its genus and one of the smallest, recorded at about 15 cm, which makes it one of the more manageable Apolemichthys for a home aquarium. It ranges from Mauritius to India and Sri Lanka and lives in coral-rich areas between about 5 and 25 metres, alone or in pairs. Its Latin name means yellow tail. It is generally regarded as one parent of the Armitage angelfish, a fish once described as a species of its own and now usually considered a hybrid of this species and the flagfin angelfish. Its closest look-alike is the yellow-ear angelfish (Apolemichthys xanthotis) of the Red Sea and Arabian Sea, and it is also confused with the Armitage hybrid.",
+      "care": "Suits a keeper with some angelfish experience and a mature tank of at least 400 litres, with caves and rock to graze. Every specimen sold is wild-collected. It usually adapts to aquarium life and prepared food more readily than the flagfin, but buy one that is eating and quarantine it. In a reef tank it may nip stony and soft corals, zoanthids and clam mantles, so it is a with-caution choice. Keep one per tank and avoid other Apolemichthys; handle it with a container because of its cheek spine.",
+      "feeding": "An omnivore. Give two or three meals a day of angelfish pellets or frozen formulas with sponge, mysis and other marine frozen foods, and add nori or other marine algae.",
+      "behaviour": "Somewhat shy at first, then active around the rockwork. It tolerates unrelated tankmates of similar size but is territorial toward other angelfish, especially its own kind. It starts life as a female and can later change to male; the sexes look alike."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo cream"
+      ],
+      "summary": "Um Apolemichthys pequeno do oceano Índico, de Maurício ao Sri Lanka. Adapta-se bem, mas pode beliscar corais e tridacnas.",
+      "description": "É o representante do gênero no oceano Índico e um dos menores, com registro de cerca de 15 cm, o que o torna um dos Apolemichthys mais viáveis para aquário doméstico. Vai de Maurício até a Índia e o Sri Lanka e vive em áreas ricas em corais entre uns 5 e 25 metros, sozinho ou em casais. O nome latino quer dizer cauda amarela. É em geral considerado um dos pais do anjo armitage, peixe que já foi descrito como espécie própria e hoje costuma ser tido como híbrido desta espécie com o anjo flagfin. O peixe mais parecido é o anjo yellow-ear (Apolemichthys xanthotis), do mar Vermelho e do mar da Arábia, e ele também é confundido com o híbrido armitage.",
+      "care": "Indicado para quem já tem alguma experiência com peixes-anjo e um aquário maduro de pelo menos 400 litros, com tocas e rochas para pastar. Todo exemplar vendido é coletado na natureza. Costuma se adaptar ao aquário e à ração com mais facilidade que o flagfin, mas compre um que já esteja comendo e faça quarentena. Em aquário reef pode beliscar corais duros e moles, zoantídeos e o manto de tridacnas, então é uma escolha com cautela. Mantenha um por aquário e evite outros Apolemichthys; por causa do espinho da bochecha, transfira-o com um pote.",
+      "feeding": "Onívoro. Ofereça duas ou três refeições por dia de ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, e complemente com nori ou outras algas marinhas.",
+      "behaviour": "Um pouco tímido no início, depois ativo pelas rochas. Tolera companheiros de outras famílias e de tamanho parecido, mas é territorial com outros peixes-anjo, principalmente da mesma espécie. Nasce fêmea e pode virar macho mais tarde; machos e fêmeas são iguais na aparência."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

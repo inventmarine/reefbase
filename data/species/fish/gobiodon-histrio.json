@@ -1,0 +1,102 @@
+{
+  "id": "gobiodon-histrio",
+  "profile": "curated",
+  "scientific_name": "Gobiodon histrio",
+  "authority": "(Valenciennes, 1837)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "worms_aphia_id": 276928,
+  "other_names": [
+    {
+      "name": "Green Coral Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Broad-barred Goby",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gobiodon"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 3.5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Clown Goby"
+      ],
+      "summary": "Tiny, peaceful coral goby that guards its Acropora home, even against seaweed. Hardy, but it may nip SPS corals.",
+      "description": "A small fish that weeds its own garden. In a 2012 study published in Science, Danielle Dixson and Mark Hay showed that when a toxic green seaweed touches an Acropora colony, the coral releases a chemical signal and the green clown gobies living in it respond within minutes by biting the seaweed away, protecting their home. The species also changes sex in both directions: work by Philip Munday and colleagues found that two fish of the same sex that meet in a coral can form a breeding pair because one of them switches. Its skin carries a toxic mucus that deters predators, and like other members of its genus it can breathe air for a while, which lets it stay in corals exposed at low tide. It lives among Acropora branches on reef crests and in lagoons down to about 15 metres, from the Red Sea to Samoa and from southern Japan to the Great Barrier Reef. For reef keepers it is a hardy, peaceful nano fish with a curious face. It is often confused with Gobiodon atrangulatus and Gobiodon erythrospilus.",
+      "care": "Suits beginners and any peaceful reef of 75 litres or more, ideally with a branching stony coral it can adopt; it settles on rock or other corals if none is available. Every specimen sold is wild-collected. Keep one, or a pair bought together; unpaired adults fight over a coral. The usual complaint is coral damage: it may nip SPS polyps and irritate the coral where it perches or lays eggs. Cover the tank, because clown gobies can jump.",
+      "feeding": "A carnivore that takes small crustaceans and plankton drifting past its coral. Feed small meaty foods two or three times a day: frozen mysis, brine shrimp, copepods and small pellets. Make sure fast fish do not take all the food.",
+      "behaviour": "Peaceful with other fish, territorial towards other coral gobies. It usually lives in a pair that shares one coral; the pair spawns on a branch and guards the eggs. Captive breeding is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-palhaço-verde"
+      ],
+      "summary": "Góbio-de-coral minúsculo e pacífico que defende a sua Acropora até contra algas. Resistente, mas pode beliscar corais SPS.",
+      "description": "Um peixinho que capina o próprio jardim. Num estudo publicado na Science em 2012, Danielle Dixson e Mark Hay mostraram que, quando uma alga verde tóxica encosta numa colônia de Acropora, o coral libera um sinal químico e os góbios-palhaço-verdes que vivem nele respondem em poucos minutos, arrancando a alga a mordidas e protegendo a sua casa. A espécie também muda de sexo nos dois sentidos: trabalhos de Philip Munday e colegas mostraram que dois peixes do mesmo sexo que se encontram num coral podem formar um casal porque um deles troca de sexo. A pele tem um muco tóxico que afasta predadores e, como outros membros do gênero, consegue respirar ar por algum tempo, o que permite ficar em corais expostos na maré baixa. Vive entre os ramos de Acropora em cristas de recife e lagunas até cerca de 15 metros, do mar Vermelho a Samoa e do sul do Japão à Grande Barreira de Corais. Para o aquarista, é um peixe de nano reef resistente e pacífico, de cara curiosa. É frequentemente confundido com Gobiodon atrangulatus e Gobiodon erythrospilus.",
+      "care": "Indicado para iniciantes e para qualquer aquário reef tranquilo a partir de 75 litros, de preferência com um coral duro ramificado que ele possa adotar; na falta dele, fica em rochas ou outros corais. Todo exemplar à venda é capturado na natureza. Mantenha um, ou um casal comprado junto; adultos sem par brigam por um coral. A queixa mais comum é o dano aos corais: pode beliscar pólipos de SPS e irritar o coral onde pousa ou desova. Tampe o aquário, porque góbios-palhaço podem pular.",
+      "feeding": "Carnívoro que pega pequenos crustáceos e plâncton que passam pelo seu coral. Ofereça alimentos cárneos miúdos duas ou três vezes por dia: mysis e artêmia congeladas, copépodes e ração pequena. Garanta que peixes rápidos não comam tudo.",
+      "behaviour": "Pacífico com outros peixes e territorial com outros góbios-de-coral. Costuma viver em casal que divide um coral; o casal desova num ramo e vigia os ovos. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

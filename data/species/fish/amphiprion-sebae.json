@@ -1,0 +1,104 @@
+{
+  "id": "amphiprion-sebae",
+  "profile": "curated",
+  "scientific_name": "Amphiprion sebae",
+  "authority": "Bleeker, 1853",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "True Sebae Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sebae Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Seba's Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sebae Clownfish"
+      ],
+      "summary": "Northern Indian Ocean clownfish that lives in saddle carpet anemones, not in the sebae anemone it shares a name with.",
+      "description": "Its name points to the wrong anemone. The sebae anemone (Heteractis crispa) shares it, but in the wild this clownfish is recorded only from the saddle carpet anemone (Stichodactyla haddoni). It lives in coastal waters and lagoons of the northern Indian Ocean, from the Arabian Peninsula to India, Sri Lanka, the Maldives, the Andaman Islands, Sumatra and Java, at 2 to 25 m. With the saddleback clownfish it forms the saddleback group of anemonefish. The trade adds its own confusion: the name sebae is also used for the clarkii clownfish, and mix-ups between the two are reported, which is why shops label this species the true sebae. Captive-bred fish are available.",
+      "care": "Captive-bred fish are hardy and suit a tank of 120 litres or more; wild-collected fish are sold too. Keep one pair per tank. Its natural host, the saddle carpet anemone, grows large, needs strong light and a big, mature reef, and catches small fish, so most keepers are better off keeping the pair without it. Check the scientific name when buying, because clarkii clownfish are sometimes sold under the sebae name. Avoid timid tankmates, as adults defend their spot firmly.",
+      "feeding": "Eats almost anything. Offer small portions two or three times a day: marine pellets or flakes, thawed frozen foods such as mysis and brine shrimp, chopped seafood and some algae-based food.",
+      "behaviour": "Lives in pairs with the usual clownfish order: the largest fish is the female, the next the breeding male. It defends its home spot against other clownfish. A study on rearing it in captivity found the male begins courting and cleaning the nest site about a week before spawning; the female lays about 300 to 600 eggs, which the male guards until they hatch six to eight days later."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço sebae"
+      ],
+      "summary": "Palhaço do norte do oceano Índico que vive em anêmonas carpete, e não na anêmona sebae da qual divide o nome.",
+      "description": "O nome dele aponta para a anêmona errada. A anêmona sebae (Heteractis crispa) tem o mesmo nome, mas na natureza esse palhaço só foi registrado na anêmona carpete Stichodactyla haddoni. Vive em águas costeiras e lagunas do norte do oceano Índico, da península Arábica à Índia, Sri Lanka, Maldivas, ilhas Andamão, Sumatra e Java, de 2 a 25 m. Junto com o palhaço saddleback forma o grupo saddleback dos peixes-palhaço. O comércio acrescenta a sua própria confusão: o nome sebae também é usado para o palhaço clarkii e há relatos de troca entre os dois, por isso as lojas chamam esta espécie de sebae verdadeiro. Há exemplares de cativeiro à venda.",
+      "care": "Peixes de cativeiro são resistentes e vão bem em aquários a partir de 120 litros; também se vendem exemplares da natureza. Mantenha um casal por aquário. A hospedeira natural, a anêmona carpete, fica grande, exige luz forte e um aquário grande e maduro, e captura peixes pequenos, então a maioria dos aquaristas faz melhor mantendo o casal sem ela. Confira o nome científico na compra, porque palhaços clarkii às vezes são vendidos com o nome sebae. Evite companheiros tímidos, já que os adultos defendem o seu canto com firmeza.",
+      "feeding": "Come quase tudo. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos, congelados descongelados como mysis e artêmia, frutos do mar picados e um pouco de alimento à base de algas.",
+      "behaviour": "Vive em casais com a ordem típica dos palhaços: o maior é a fêmea e o seguinte o macho reprodutor. Defende o seu canto contra outros palhaços. Um estudo de criação em cativeiro mostrou que o macho começa a cortejar e limpar o local do ninho cerca de uma semana antes da desova; a fêmea põe de 300 a 600 ovos, que o macho vigia até a eclosão, seis a oito dias depois."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

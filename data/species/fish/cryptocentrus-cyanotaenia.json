@@ -1,0 +1,84 @@
+{
+  "id": "cryptocentrus-cyanotaenia",
+  "profile": "curated",
+  "scientific_name": "Cryptocentrus cyanotaenia",
+  "authority": "(Bleeker, 1853)",
+  "worms_aphia_id": 278327,
+  "rank": "species",
+  "family": "Gobiidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cryptocentrus"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lagoon Shrimp Goby"
+      ],
+      "summary": "Hardy watchman goby from silty, sheltered lagoons that lives in a sand burrow, ideally with a pistol shrimp partner.",
+      "description": "A fish of murky water. Field guides record it on fine sand in protected bays and lagoons and on silty coastal reefs, often where visibility is poor, which is not where most reef fish are found. There a pair of gobies shares a burrow with an Alpheus snapping shrimp: the shrimp keeps the tunnel open and the fish stands guard at the door. That partnership is the main reason to keep one, and this goby is a sturdy, undemanding way to see it at home. Its natural range runs from Java and the rest of Indonesia to Papua New Guinea and Palau, at about 2 to 12 metres. It is often confused with other watchman gobies, such as the yellow watchman and the bluespotted watchman.",
+      "care": "A good fish for a first reef or fish-only tank of 100 litres or more with fine sand at least 5 cm deep and some rubble for a burrow. Every fish sold is wild-collected. Keep one per tank or a known pair. A pistol shrimp is a welcome addition but not required. Put rock on the bottom glass before the sand goes in, so tunnelling cannot bring it down. The usual loss is a jump through an open top, so cover the tank and any overflow openings.",
+      "feeding": "Carnivorous. Feed two or three small portions a day of frozen mysis, brine shrimp and meaty mixes, and add sinking pellets once it is settled. Let the food settle near the burrow, where it prefers to feed. Quick, greedy tankmates can take everything first.",
+      "behaviour": "Calm with other fish and with invertebrates, but it guards its burrow against its own kind and against similar bottom-dwelling gobies. In the wild it lives in pairs that share a burrow with a shrimp. Captive breeding of this species has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-camarão-de-laguna"
+      ],
+      "summary": "Góbio-vigia resistente de lagunas abrigadas e lodosas, que vive numa toca na areia, de preferência com um camarão-pistola.",
+      "description": "Um peixe de água turva. Os guias de campo o registram em areia fina de baías e lagunas protegidas e em recifes costeiros lodosos, muitas vezes com pouca visibilidade, longe de onde vive a maioria dos peixes de recife. Lá, um casal de góbios divide a toca com um camarão-pistola do gênero Alpheus: o camarão mantém o túnel aberto e o peixe fica de guarda na porta. Essa parceria é o principal motivo para mantê-lo, e este góbio é uma forma resistente e pouco exigente de vê-la em casa. A distribuição natural vai de Java e do resto da Indonésia até Papua-Nova Guiné e Palau, entre 2 e 12 metros. É confundido com outros góbios-vigia, como o góbio-vigia-amarelo e o góbio-vigia-de-pintas-azuis.",
+      "care": "Boa opção para um primeiro aquário marinho, reef ou só de peixes, a partir de 100 litros, com areia fina de pelo menos 5 cm e um pouco de cascalho para a toca. Todo exemplar vendido é coletado na natureza. Mantenha um por aquário ou um casal já formado. O camarão-pistola é bem-vindo, mas não obrigatório. Apoie as rochas no vidro do fundo antes de colocar a areia, para a escavação não derrubá-las. A perda mais comum é o salto por um aquário aberto, então tampe o aquário e as aberturas do overflow.",
+      "feeding": "Carnívoro. Ofereça duas ou três porções pequenas por dia de mysis, artêmia e mix carnívoro congelado, e inclua ração afundante quando ele estiver adaptado. Deixe a comida assentar perto da toca, onde ele prefere comer. Companheiros rápidos e gulosos podem pegar tudo antes.",
+      "behaviour": "Tranquilo com outros peixes e com invertebrados, mas defende a toca contra outros da mesma espécie e contra góbios de fundo parecidos. Na natureza vive em casais que dividem a toca com um camarão. Não há registro de reprodução em cativeiro desta espécie."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

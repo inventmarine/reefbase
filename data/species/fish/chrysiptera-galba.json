@@ -1,0 +1,98 @@
+{
+  "id": "chrysiptera-galba",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera galba",
+  "authority": "(Allen & Randall, 1974)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 276831,
+  "other_names": [
+    {
+      "name": "Canary Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Canary Deep Water Damsel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Deepwater Damsel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Canary Damselfish"
+      ],
+      "summary": "A damsel of the remote south-east Pacific, from the Cook and Austral Islands to Pitcairn, that reaches the aquarium trade only now and then.",
+      "description": "Chrysiptera galba is found only in south-eastern Oceania: the Cook and Austral Islands, Rapa, the Gambier Islands and Pitcairn, and it reaches the aquarium trade only now and then. It lives in passes and on outer reef slopes from near the surface to about 30 metres, where it feeds on algae and plankton. In the aquarium it is a hardy, active fish that spends much of its time in open water and is usually milder than the blue devil. The name canary damsel is also used for Abudefduf luridus, a different damselfish from the Atlantic around the Canary Islands.",
+      "care": "Suits most keepers who can give it a tank of 150 litres or more with rockwork, caves and open swimming room. All fish sold are wild-collected. Like other damsels it becomes more territorial with age, so add it after shy fish and keep it with peaceful to semi-aggressive tankmates; in a long tank with plenty of hiding places it can share space with calmer species. Keep one unless the tank is large.",
+      "feeding": "An omnivore that picks plankton and grazes algae in the wild. Feed small portions two to four times a day: flake and small pellets, thawed mysis, brine shrimp and mixed frozen foods, with nori or an algae-based food.",
+      "behaviour": "Milder than many damsels, but still territorial around its shelter and intolerant of its own kind in small tanks. It leaves corals and invertebrates alone. Pairs spawn on hard surfaces and the male guards and fans the eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela galba"
+      ],
+      "summary": "Donzela do remoto Pacífico sudeste, das ilhas Cook e Austrais até Pitcairn, que aparece no comércio de aquários só de vez em quando.",
+      "description": "Chrysiptera galba só ocorre no sudeste da Oceania: ilhas Cook e Austrais, Rapa, ilhas Gambier e Pitcairn, e aparece no comércio de aquários só de vez em quando. Vive em passagens entre recifes e nas encostas externas, da superfície até uns 30 metros, onde come algas e plâncton. No aquário é um peixe resistente e ativo, que passa boa parte do tempo em água aberta e costuma ser mais manso que a donzela azul. O nome inglês canary damsel também é usado para Abudefduf luridus, outra donzela, do Atlântico das ilhas Canárias.",
+      "care": "Serve para a maioria dos aquaristas que possam oferecer um aquário de 150 litros ou mais, com rocha, tocas e espaço aberto para nadar. Todos os exemplares à venda são selvagens. Como outras donzelas, fica mais territorial com a idade, então coloque-a depois dos peixes tímidos e com companheiros pacíficos a semi-agressivos; num aquário comprido e com muitos esconderijos pode dividir espaço com espécies mais calmas. Mantenha uma, a não ser em aquário grande.",
+      "feeding": "Onívora que cata plâncton e raspa algas na natureza. Ofereça porções pequenas de duas a quatro vezes por dia: ração em flocos e grânulos pequenos, mysis, artêmia e mix congelados e descongelados, com nori ou ração com algas.",
+      "behaviour": "Mais mansa que muitas donzelas, mas ainda territorial em volta do abrigo e intolerante com a própria espécie em aquários pequenos. Não mexe com corais nem invertebrados. Os casais desovam em superfícies duras e o macho guarda e ventila os ovos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

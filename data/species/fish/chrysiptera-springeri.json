@@ -1,0 +1,100 @@
+{
+  "id": "chrysiptera-springeri",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera springeri",
+  "authority": "(Allen & Lubbock, 1976)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 276843,
+  "other_names": [
+    {
+      "name": "Springer's Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Sapphire Damselfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Springeri Damsel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 80,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 5.5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Springer's Damselfish"
+      ],
+      "summary": "A small damsel of Acropora patches in Indonesia and the Philippines, sold as blue sapphire damsel and kept by some reefers to graze flatworms.",
+      "description": "Some reef keepers buy Springer's damselfish to do a job: it picks flatworms off rock and macroalgae, and keepers of algae tanks use it to bring their numbers down. In the wild it lives in the Moluccas and Flores in Indonesia and in the Philippines, in coral-rich lagoons and on inshore reefs, and on coastal slopes where low patches of Acropora grow on sand down to about 30 metres. It gathers in groups on those coral patches, often together with yellow-tailed relatives. In shops it is called the blue sapphire damsel, a name also given to other blue Chrysiptera, and it is easily confused with the blue devil, the Melanesian blue devil and the azure damselfish.",
+      "care": "Hardy and suited to a first reef tank of 80 litres or more with plenty of rockwork and holes. Nearly all fish sold are wild-collected. The usual problem is fighting within the species: several in one small tank chase each other and tear fins, so keep one, or a group only in a large tank with many hiding places. Add it after timid fish and keep it with tankmates of similar size.",
+      "feeding": "Eats prepared foods readily: fine flake, small pellets, thawed mysis, brine shrimp and mixed frozen foods, with some nori or an algae-based food. Give small portions three to five times a day. It also picks small animals, flatworms among them, from rock and algae between meals.",
+      "behaviour": "Semi-aggressive and territorial around its chosen cave, more so with age, and rivals of its own kind fight hard. It does not harm corals, though it may pick at very small crustaceans. Pairs spawn on hard ground, and the male guards and fans the eggs until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela springeri"
+      ],
+      "summary": "Donzela pequena das manchas de Acropora da Indonésia e das Filipinas, vendida como blue sapphire e usada por alguns aquaristas contra planárias.",
+      "description": "Alguns aquaristas compram a donzela springeri para trabalhar: ela cata planárias da rocha e das macroalgas, e quem mantém aquários de algas a usa para reduzir a população delas. Na natureza vive nas Molucas e em Flores, na Indonésia, e nas Filipinas, em lagoas ricas em coral, em recifes costeiros e em encostas onde manchas baixas de Acropora crescem sobre a areia, até uns 30 metros. Forma grupos nessas manchas de coral, muitas vezes junto de parentes de cauda amarela. No comércio é chamada de blue sapphire, nome usado também para outras Chrysiptera azuis, e é fácil de confundir com a donzela azul, a donzela cymatilis e a donzela azure.",
+      "care": "Resistente e adequada a um primeiro aquário marinho de 80 litros ou mais, com bastante rocha e buracos. Quase todos os exemplares à venda são selvagens. O problema comum é a briga dentro da espécie: várias num aquário pequeno se perseguem e rasgam as nadadeiras, então mantenha uma, ou um grupo só em aquário grande com muitos esconderijos. Coloque-a depois dos peixes tímidos e com companheiros de tamanho parecido.",
+      "feeding": "Aceita ração com facilidade: flocos finos, grânulos pequenos, mysis, artêmia e mix congelados e descongelados, com um pouco de nori ou ração com algas. Ofereça porções pequenas de três a cinco vezes por dia. Entre as refeições também cata bichinhos da rocha e das algas, planárias inclusive.",
+      "behaviour": "Semi-agressiva e territorial em volta da toca escolhida, mais ainda com a idade, e rivais da mesma espécie brigam feio. Não faz mal a corais, mas pode beliscar crustáceos muito pequenos. Os casais desovam em fundo duro, e o macho guarda e ventila os ovos até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

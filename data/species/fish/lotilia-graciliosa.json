@@ -1,0 +1,97 @@
+{
+  "id": "lotilia-graciliosa",
+  "profile": "curated",
+  "scientific_name": "Lotilia graciliosa",
+  "authority": "Klausewitz, 1960",
+  "worms_aphia_id": 281406,
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Whitecap Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dancing Shrimp Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lotilia"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "White Cap Goby"
+      ],
+      "summary": "Tiny, rarely seen shrimp goby that hovers over its burrow, fluttering its pectoral fins in turn as if dancing.",
+      "description": "Its Japanese name means 'dancing goby', and the reason is easy to see: it hangs 10 to 15 centimetres above the entrance of its burrow, beating its pectoral fins one after the other so that it seems to sway in place. It lives only on open sand, and like other shrimp gobies it shares a burrow with an Alpheus snapping shrimp; in the Red Sea the partner is probably Alpheus djiboutensis, according to the 2012 review of the genus by Shibukawa, Suzuki and Senou. That review also narrowed the species: Lotilia graciliosa proper is known from the Red Sea, while western Pacific fish were described as a new species, Lotilia klausewitzi, so some fish sold under this name may belong to it. Keepers prize it as a rarity in the trade and for the hovering display, which few other fish offer. It is mostly compared with other small hovering shrimp gobies, such as the Stonogobiops species.",
+      "care": "For experienced keepers with a mature, quiet reef of 75 litres or more and an open patch of fine sand at least 5 cm deep. Every fish sold is wild-collected. Keep one; it shows best with a pistol shrimp, added at about the same time. Being so small and timid, it starves or hides for good among pushy or larger bottom fish, so give it only calm tankmates. Like all shrimp gobies it can jump when startled, so cover the tank.",
+      "feeding": "Takes small food drifting above its burrow. Offer small portions three to five times a day of frozen mysis, brine shrimp and fine meaty mixes, and try small pellets or flakes once it eats. Feed into the current so food passes the burrow. Check that it actually gets food when sharing the tank with faster fish.",
+      "behaviour": "Very shy and peaceful. It spends the day hovering over its burrow and dives inside at the slightest disturbance. Captive breeding of this species has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "White cap goby"
+      ],
+      "summary": "Góbio-camarão minúsculo e raro que paira sobre a toca batendo as nadadeiras peitorais alternadamente, como se dançasse.",
+      "description": "O nome japonês significa 'góbio dançarino', e o motivo é fácil de ver: ele fica parado de 10 a 15 centímetros acima da entrada da toca, batendo as nadadeiras peitorais uma de cada vez, e parece balançar no lugar. Vive só em fundos de areia aberta e, como outros góbios-camarão, divide a toca com um camarão-pistola do gênero Alpheus; no Mar Vermelho o parceiro provavelmente é o Alpheus djiboutensis, segundo a revisão do gênero publicada em 2012 por Shibukawa, Suzuki e Senou. Essa revisão também restringiu a espécie: o Lotilia graciliosa propriamente dito é conhecido do Mar Vermelho, enquanto os peixes do Pacífico ocidental foram descritos como espécie nova, Lotilia klausewitzi, então alguns peixes vendidos com este nome podem ser dessa outra espécie. Os aquaristas o valorizam pela raridade no comércio e pelo modo de pairar, que poucos peixes oferecem. Costuma ser comparado com outros góbios-camarão pequenos que pairam, como os do gênero Stonogobiops.",
+      "care": "Para aquaristas experientes, com um aquário reef maduro e tranquilo a partir de 75 litros e um trecho aberto de areia fina com pelo menos 5 cm. Todo exemplar vendido é coletado na natureza. Mantenha um só; ele se mostra melhor com um camarão-pistola, colocado mais ou menos ao mesmo tempo. Por ser tão pequeno e tímido, passa fome ou some de vez entre peixes de fundo maiores ou atrevidos, então só o coloque com companheiros calmos. Como todo góbio-camarão, pode saltar quando se assusta, então tampe o aquário.",
+      "feeding": "Pega alimento pequeno que passa acima da toca. Ofereça porções pequenas três a cinco vezes por dia de mysis, artêmia e mix carnívoro fino congelado, e experimente ração pequena ou flocos quando ele já estiver comendo. Solte a comida na corrente para que passe pela toca. Confira se ele realmente come quando divide o aquário com peixes mais rápidos.",
+      "behaviour": "Muito tímido e pacífico. Passa o dia pairando sobre a toca e entra nela ao menor movimento. Não há registro de reprodução em cativeiro desta espécie."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

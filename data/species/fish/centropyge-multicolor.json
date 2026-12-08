@@ -1,0 +1,111 @@
+{
+  "id": "centropyge-multicolor",
+  "profile": "curated",
+  "scientific_name": "Centropyge multicolor",
+  "authority": "Randall & Wass, 1974",
+  "rank": "species",
+  "worms_aphia_id": 278842,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Pearlback Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pastel Pygmy Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Multicolor Angelfish"
+      ],
+      "summary": "A shy, deep-water dwarf angelfish from Pacific outer reef slopes. Rarely exported, and best kept in a dim, rocky tank.",
+      "description": "A fish of the deep reef: it lives on steep outer slopes of Pacific islands, usually from 20 metres down and recorded below 100 metres, so few divers ever see one and only a trickle reaches the trade. Its range runs from Palau and the Marshall Islands to Fiji, Tonga, the Cook Islands and the Society Islands, with strays reaching Hawaii. There it hides in rubble patches between rich coral growth, grazing algae in harems of three to seven fish. Like other dwarf angels it is born female, and a female turns into a male when the group has none. Scientists only named it in 1974, from a specimen taken at Enewetak Atoll. It has been raised from egg in captivity and appears on captive-bred species lists, but captive-bred fish are seldom offered and nearly every one sold is wild-caught.",
+      "care": "For experienced keepers with a mature, stable aquarium of at least 270 litres. Coming from deep water, it settles best in a tank with subdued light, shaded ledges and plenty of caves; under bright reef lighting many stay hidden. Almost every fish on sale is wild-collected after a long journey, so quarantine is wise, but copper treatments are often poorly tolerated. Coral nipping varies: LPS, zoanthids and clam mantles are at risk. Keep one per tank and avoid boisterous or similar-shaped tankmates.",
+      "feeding": "Mostly an algae grazer that also takes small invertebrates from the rock. Feed two or three times a day with a varied mix: angelfish pellets or flakes with spirulina, thawed mysis and other frozen foods, and nori. Most specimens accept aquarium food once they feel safe; a mature tank with plenty of grazing surface helps a new fish through its first weeks.",
+      "behaviour": "Shy and secretive, rarely far from a crevice. It holds a small territory and becomes defensive towards other dwarf angels once settled. In the wild it lives in harems of a male and several females, and a group can only be attempted with fish of clearly different sizes in a large tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo multicolor"
+      ],
+      "summary": "Peixe-anjo-anão tímido, de águas profundas das encostas do Pacífico. Raro no comércio, prefere aquário de luz suave e muita rocha.",
+      "description": "Um peixe do recife profundo: vive nas encostas externas íngremes de ilhas do Pacífico, normalmente abaixo dos 20 metros e com registros a mais de 100 metros, então poucos mergulhadores chegam a vê-lo e só alguns exemplares chegam ao comércio. Sua área vai de Palau e das Ilhas Marshall até Fiji, Tonga, as Ilhas Cook e as Ilhas da Sociedade, com exemplares perdidos chegando ao Havaí. Lá, ele se esconde em manchas de cascalho entre corais densos e pasta algas em haréns de três a sete peixes. Como os outros anjos anões, nasce fêmea, e uma fêmea vira macho quando o grupo não tem um. A espécie só foi descrita em 1974, a partir de um exemplar coletado no Atol de Enewetak. Já foi criada a partir de ovos em cativeiro e aparece em listas de espécies criadas em cativeiro, mas esses peixes quase nunca são oferecidos e praticamente todos os vendidos são selvagens.",
+      "care": "Para aquaristas experientes, com aquário maduro e estável de pelo menos 270 litros. Por vir de águas profundas, adapta-se melhor com luz suave, saliências sombreadas e muitas tocas; sob iluminação forte de reef, muitos ficam escondidos. Quase todos os exemplares à venda são selvagens e chegam depois de uma longa viagem, então a quarentena é recomendada, mas tratamentos com cobre costumam ser mal tolerados. O hábito de beliscar corais varia: LPS, zoantídeos e o manto de tridacnas correm risco. Mantenha um por aquário e evite companheiros agitados ou de formato parecido.",
+      "feeding": "Pasta algas principalmente e também come pequenos invertebrados da rocha. Alimente duas ou três vezes ao dia com uma mistura variada: ração em grânulos ou flocos para peixes-anjo, com espirulina, mysis e outros congelados, e nori. A maioria aceita a comida do aquário quando se sente segura; um aquário maduro, com bastante superfície para pastar, ajuda o peixe novo nas primeiras semanas.",
+      "behaviour": "Tímido e discreto, raramente se afasta de uma fenda. Defende um território pequeno e fica arisco com outros anjos anões depois de adaptado. Na natureza vive em haréns de um macho e várias fêmeas, e um grupo só pode ser tentado com peixes de tamanhos bem diferentes num aquário grande."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

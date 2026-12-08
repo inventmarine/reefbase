@@ -1,0 +1,99 @@
+{
+  "id": "gobiodon-okinawae",
+  "profile": "curated",
+  "scientific_name": "Gobiodon okinawae",
+  "authority": "Sawada, Arai & Abe, 1972",
+  "rank": "species",
+  "family": "Gobiidae",
+  "worms_aphia_id": 276931,
+  "other_names": [
+    {
+      "name": "Yellow Coral Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Okinawa Goby",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gobiodon"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 3.5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Clown Goby"
+      ],
+      "summary": "Tiny, peaceful coral goby that hovers in plain view over branching corals. Hardy and nano-sized, but it may nip SPS.",
+      "description": "Most coral gobies hide deep in their coral; this one comes out. In lagoons of the western Pacific it lives in groups of 5 to 15 among staghorn Acropora, and instead of wedging itself between the branches it hovers among and above them or rests on the tips. In an aquarium it keeps that habit, perching on rock and coral in the open or hanging in the water in front of the glass, which makes it one of the most visible fish for a small reef. It is found from southern Japan to the Rowley Shoals and the southern Great Barrier Reef, and east to Palau and the Marshall Islands, down to about 15 metres. Like its relatives it has no scales and relies on a toxic skin mucus for protection. It is often confused with the citron clown goby, Gobiodon citrinus.",
+      "care": "A good beginner fish for any peaceful reef of 75 litres or more. Most specimens are wild-collected, but captive-bred fish are also sold. A pair, or one fish, is the safe choice; groups like those in the wild need a large tank with plenty of branching coral. The usual complaint is coral damage: it may nip SPS polyps and irritate the coral where it perches or spawns. It also needs feeding with care, since such a small fish loses out to fast tankmates. Cover the tank, because clown gobies can jump.",
+      "feeding": "A carnivore that takes plankton and tiny crustaceans from the water. Feed small meaty foods two or three times a day: frozen mysis, brine shrimp, copepods and small pellets.",
+      "behaviour": "Peaceful with other fish. In the wild it lives in groups, but in a tank it can be territorial towards other coral gobies. Pairs spawn on a coral branch or rock and guard the eggs, and they have spawned in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-palhaço-amarelo"
+      ],
+      "summary": "Góbio-de-coral minúsculo e pacífico que paira bem à vista sobre os corais ramificados. Resistente e de porte nano, mas pode beliscar SPS.",
+      "description": "A maioria dos góbios-de-coral se esconde no fundo do coral; este aparece. Nas lagunas do Pacífico ocidental vive em grupos de 5 a 15 entre Acropora em forma de chifre-de-veado e, em vez de se enfiar entre os ramos, paira entre eles e acima deles ou descansa nas pontas. No aquário mantém esse hábito, pousando em rochas e corais em lugares abertos ou parado na água diante do vidro, o que o torna um dos peixes mais visíveis para um reef pequeno. Ocorre do sul do Japão aos recifes de Rowley Shoals e ao sul da Grande Barreira de Corais, e a leste até Palau e as Ilhas Marshall, até cerca de 15 metros. Como os parentes, não tem escamas e se protege com um muco tóxico na pele. É frequentemente confundido com o góbio-palhaço-citrino, Gobiodon citrinus.",
+      "care": "Uma boa escolha para iniciantes em qualquer aquário reef tranquilo a partir de 75 litros. A maioria dos exemplares é selvagem, mas também há peixes criados em cativeiro à venda. Um casal, ou um só peixe, é a opção segura; grupos como os da natureza pedem um aquário grande com muitos corais ramificados. A queixa mais comum é o dano aos corais: pode beliscar pólipos de SPS e irritar o coral onde pousa ou desova. Também precisa de atenção na alimentação, porque um peixe tão pequeno perde para colegas rápidos. Tampe o aquário, porque góbios-palhaço podem pular.",
+      "feeding": "Carnívoro que pega plâncton e crustáceos minúsculos na água. Ofereça alimentos cárneos miúdos duas ou três vezes por dia: mysis e artêmia congeladas, copépodes e ração pequena.",
+      "behaviour": "Pacífico com outros peixes. Na natureza vive em grupos, mas no aquário pode ser territorial com outros góbios-de-coral. Os casais desovam num ramo de coral ou numa rocha e vigiam os ovos, e já desovaram em aquários domésticos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
