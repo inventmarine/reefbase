@@ -3221,6 +3221,95 @@
    }
   },
   {
+   "id": "scolymia-wellsii",
+   "base": "Scolymia wellsi coral",
+   "colour_term": "scolymia wellsi",
+   "match": [
+    "scolymia",
+    "wellsi",
+    "esmeralda"
+   ],
+   "filters": "standard:Standard,purple:Purple",
+   "queries": {
+    "purple": "Scolymia wellsi roxa coral esmeralda"
+   }
+  },
+  {
+   "id": "homophyllia-bowerbanki",
+   "base": "Homophyllia bowerbanki coral",
+   "colour_term": "bowerbanki",
+   "match": [
+    "bowerbank",
+    "homophyllia",
+    "acanthastrea bowerbanki"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green",
+   "queries": {
+    "red": "red bowerbanki acan coral",
+    "green": "green bowerbanki acan coral"
+   }
+  },
+  {
+   "id": "montipora-aequituberculata",
+   "base": "Montipora aequituberculata coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "aequituberculata"
+   ],
+   "filters": "standard:Standard,tyree_toxic:Tyree Toxic",
+   "queries": {
+    "tyree_toxic": "Tyree Toxic montipora"
+   }
+  },
+  {
+   "id": "montipora-danae",
+   "base": "Montipora danae coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "danae"
+   ],
+   "filters": "standard:Standard,phoenix:Phoenix",
+   "queries": {
+    "phoenix": "Phoenix montipora"
+   }
+  },
+  {
+   "id": "montipora-digitata",
+   "base": "Montipora digitata coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "digitata",
+    "digi"
+   ],
+   "filters": "standard:Standard,forest_fire:Forest Fire,contraband:Contraband,nuclear_green:Nuclear Green,bubblegum:Bubblegum",
+   "queries": {
+    "forest_fire": "Forest Fire montipora",
+    "contraband": "Contraband montipora",
+    "nuclear_green": "Nuclear Green montipora",
+    "bubblegum": "Bubblegum montipora"
+   }
+  },
+  {
+   "id": "montipora-setosa",
+   "base": "Montipora setosa coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "setosa"
+   ],
+   "filters": "standard:Standard,orange_peel:Orange Peel",
+   "queries": {
+    "orange_peel": "Orange Peel montipora"
+   }
+  },
+  {
    "id": "montipora-sp",
    "base": "Montipora coral",
    "colour_term": "montipora",
@@ -3243,66 +3332,6 @@
     "seasons_greetings": "Seasons Greetings montipora",
     "idaho_grape": "Idaho Grape montipora",
     "vino": "Vino montipora"
-   }
-  },
-  {
-   "id": "montipora-digitata",
-   "base": "Montipora digitata coral",
-   "colour_term": "montipora",
-   "match": [
-    "montipora",
-    "monti",
-    "digitata",
-    "digi"
-   ],
-   "filters": "standard:Standard,forest_fire:Forest Fire,contraband:Contraband,nuclear_green:Nuclear Green,bubblegum:Bubblegum",
-   "queries": {
-    "forest_fire": "Forest Fire montipora",
-    "contraband": "Contraband montipora",
-    "nuclear_green": "Nuclear Green montipora",
-    "bubblegum": "Bubblegum montipora"
-   }
-  },
-  {
-   "id": "montipora-danae",
-   "base": "Montipora danae coral",
-   "colour_term": "montipora",
-   "match": [
-    "montipora",
-    "monti",
-    "danae"
-   ],
-   "filters": "standard:Standard,phoenix:Phoenix",
-   "queries": {
-    "phoenix": "Phoenix montipora"
-   }
-  },
-  {
-   "id": "montipora-setosa",
-   "base": "Montipora setosa coral",
-   "colour_term": "montipora",
-   "match": [
-    "montipora",
-    "monti",
-    "setosa"
-   ],
-   "filters": "standard:Standard,orange_peel:Orange Peel",
-   "queries": {
-    "orange_peel": "Orange Peel montipora"
-   }
-  },
-  {
-   "id": "montipora-undata",
-   "base": "Montipora undata coral",
-   "colour_term": "montipora",
-   "match": [
-    "montipora",
-    "monti",
-    "undata"
-   ],
-   "filters": "standard:Standard,cookies_n_cream:Cookies n Cream",
-   "queries": {
-    "cookies_n_cream": "Cookies n Cream montipora"
    }
   },
   {
@@ -3334,17 +3363,17 @@
    }
   },
   {
-   "id": "montipora-aequituberculata",
-   "base": "Montipora aequituberculata coral",
+   "id": "montipora-undata",
+   "base": "Montipora undata coral",
    "colour_term": "montipora",
    "match": [
     "montipora",
     "monti",
-    "aequituberculata"
+    "undata"
    ],
-   "filters": "standard:Standard,tyree_toxic:Tyree Toxic",
+   "filters": "standard:Standard,cookies_n_cream:Cookies n Cream",
    "queries": {
-    "tyree_toxic": "Tyree Toxic montipora"
+    "cookies_n_cream": "Cookies n Cream montipora"
    }
   }
  ]
