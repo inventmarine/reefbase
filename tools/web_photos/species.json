@@ -3452,6 +3452,191 @@
     "yellow": "Dendronephthya carnation tree coral",
     "white": "Dendronephthya carnation tree coral"
    }
+  },
+  {
+   "id": "paracheilinus-angulatus",
+   "base": "Paracheilinus angulatus flasher wrasse",
+   "colour_term": "paracheilinus angulatus",
+   "match": [
+    "angulatus",
+    "royal flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-attenuatus",
+   "base": "Paracheilinus attenuatus flasher wrasse",
+   "colour_term": "paracheilinus attenuatus",
+   "match": [
+    "attenuatus",
+    "diamond-tail flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-bellae",
+   "base": "Paracheilinus bellae flasher wrasse",
+   "colour_term": "paracheilinus bellae",
+   "match": [
+    "bellae",
+    "bell flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-carpenteri",
+   "base": "Paracheilinus carpenteri flasher wrasse",
+   "colour_term": "paracheilinus carpenteri",
+   "match": [
+    "carpenteri",
+    "carpenter flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-cyaneus",
+   "base": "Paracheilinus cyaneus flasher wrasse",
+   "colour_term": "paracheilinus cyaneus",
+   "match": [
+    "cyaneus",
+    "blue flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-filamentosus",
+   "base": "Paracheilinus filamentosus flasher wrasse",
+   "colour_term": "paracheilinus filamentosus",
+   "match": [
+    "filamentosus",
+    "whip fin flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-flavianalis",
+   "base": "Paracheilinus flavianalis flasher wrasse",
+   "colour_term": "paracheilinus flavianalis",
+   "match": [
+    "flavianalis",
+    "yellowfin flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-lineopunctatus",
+   "base": "Paracheilinus lineopunctatus flasher wrasse",
+   "colour_term": "paracheilinus lineopunctatus",
+   "match": [
+    "lineopunctatus",
+    "linespot flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-mccoskeri",
+   "base": "Paracheilinus mccoskeri flasher wrasse",
+   "colour_term": "paracheilinus mccoskeri",
+   "match": [
+    "mccoskeri",
+    "mccosker flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-octotaenia",
+   "base": "Paracheilinus octotaenia flasher wrasse",
+   "colour_term": "paracheilinus octotaenia",
+   "match": [
+    "octotaenia",
+    "eightline flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "paracheilinus-rubricaudalis",
+   "base": "Paracheilinus rubricaudalis flasher wrasse",
+   "colour_term": "paracheilinus rubricaudalis",
+   "match": [
+    "rubricaudalis",
+    "red tail flasher"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "pseudocheilinops-ataenia",
+   "base": "Pseudocheilinops ataenia wrasse",
+   "colour_term": "pseudocheilinops ataenia",
+   "match": [
+    "ataenia",
+    "pink streaked",
+    "pink-streaked",
+    "ataenia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-evanidus",
+   "base": "Pseudocheilinus evanidus wrasse",
+   "colour_term": "pseudocheilinus evanidus",
+   "match": [
+    "evanidus",
+    "pin stripe",
+    "pinstripe",
+    "striated",
+    "disappearing"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-hexataenia",
+   "base": "Pseudocheilinus hexataenia wrasse",
+   "colour_term": "pseudocheilinus hexataenia",
+   "match": [
+    "hexataenia",
+    "six line",
+    "sixline",
+    "6 line",
+    "six-line"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-ocellatus",
+   "base": "Pseudocheilinus ocellatus wrasse",
+   "colour_term": "pseudocheilinus ocellatus",
+   "match": [
+    "ocellatus",
+    "mystery wrasse",
+    "ocellatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-octotaenia",
+   "base": "Pseudocheilinus octotaenia wrasse",
+   "colour_term": "pseudocheilinus octotaenia",
+   "match": [
+    "octotaenia",
+    "eight line",
+    "eightline",
+    "8 line",
+    "eight-line"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudocheilinus-tetrataenia",
+   "base": "Pseudocheilinus tetrataenia wrasse",
+   "colour_term": "pseudocheilinus tetrataenia",
+   "match": [
+    "tetrataenia",
+    "four line",
+    "fourline",
+    "4 line",
+    "four-line"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

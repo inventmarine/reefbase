@@ -1,0 +1,121 @@
+{
+  "id": "paracheilinus-cyaneus",
+  "profile": "curated",
+  "scientific_name": "Paracheilinus cyaneus",
+  "authority": "Kuiter & Allen, 1999",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Blue Flasherwrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Flasher-wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue-filamented Flasher Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278283,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paracheilinus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Flasher Wrasse"
+      ],
+      "summary": "Hardy, reef-safe flasher wrasse from Indonesia. Needs 200 litres, a tight lid and three to five small meals a day.",
+      "description": "At the peak of courtship the male of this Indonesian flasher changes colour within seconds, as a strong turquoise sheen spreads over his head, the front of the body and along the back into the dorsal fin. It was described in 1999 and lives on sheltered reefs with low mixed corals and algae-covered rubble, from 6 to 20 metres, in small groups where females far outnumber males. It is one of the easier flashers to keep: it eats prepared foods, swims in the open all day and leaves corals and invertebrates alone. It is most often confused with Paracheilinus nursalim and the filamented flasher wrasse (Paracheilinus filamentosus).",
+      "care": "A good first flasher for a keeper with a stable reef tank of at least 200 litres, with open swimming space and rockwork that has crevices to sleep in. Every specimen sold is wild-collected. The loss to guard against is jumping: a startled fish goes through any gap, so fit a tight lid or mesh cover. Keep one male per tank, best with two or more females added at the same time or before him; a group shows the most display.",
+      "feeding": "Feeds on plankton and needs three to five small meals a day. It takes thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, and soon accepts small pellets and flake. Keep feeding new fish often until they are well rounded.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. A male guards several females and courts them with raised fins and fast passes, and two males in one tank chase each other. All fish begin as females, and the dominant one can turn into a male. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-flasher azul"
+      ],
+      "summary": "Bodião-flasher resistente e seguro para recife, da Indonésia. Precisa de 200 litros, tampa bem fechada e de três a cinco refeições por dia.",
+      "description": "No auge da corte, o macho desse flasher indonésio muda de cor em segundos: um brilho turquesa forte se espalha pela cabeça, pela frente do corpo e pelo dorso até a nadadeira dorsal. Foi descrito em 1999 e vive em recifes abrigados com corais baixos variados e cascalho coberto de algas, de 6 a 20 metros, em pequenos grupos em que as fêmeas são muito mais numerosas que os machos. É um dos flashers mais fáceis de manter: come alimento preparado, nada em água aberta o dia todo e não mexe em corais nem invertebrados. É confundido sobretudo com o Paracheilinus nursalim e o Paracheilinus filamentosus.",
+      "care": "Um bom primeiro bodião-flasher para quem tem um aquário de recife estável com pelo menos 200 litros, espaço aberto para nadar e rocha com frestas para dormir. Todos os exemplares à venda são selvagens. A perda a evitar é o salto: um peixe assustado passa por qualquer fresta, então use tampa ou tela bem fechada. Mantenha um macho por aquário, de preferência com duas ou mais fêmeas colocadas junto ou antes dele; em grupo ele se exibe mais.",
+      "feeding": "Come plâncton e precisa de três a cinco refeições pequenas por dia. Aceita mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, e logo passa a aceitar ração pequena em grânulos e flocos. Continue alimentando os recém-chegados com frequência até ficarem bem nutridos.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. O macho vigia várias fêmeas e as corteja com as nadadeiras erguidas e passagens rápidas; dois machos no mesmo aquário se perseguem. Todos começam como fêmeas, e a dominante pode virar macho. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "paracheilinus-cyaneus-hero-01",
+      "role": "hero",
+      "file": "media/paracheilinus-cyaneus/hero-01-5ce97217.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blue flasher wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-flasher azul nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

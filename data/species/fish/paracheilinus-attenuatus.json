@@ -1,0 +1,91 @@
+{
+  "id": "paracheilinus-attenuatus",
+  "profile": "curated",
+  "scientific_name": "Paracheilinus attenuatus",
+  "authority": "Randall, 1999",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Diamond Flasher Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278280,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paracheilinus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 7.5,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Diamond-Tail Flasher Wrasse"
+      ],
+      "summary": "Rare, reef-safe flasher wrasse from the western Indian Ocean. Needs 200 litres, a tight lid and three to five small meals a day.",
+      "description": "Science has known this flasher only since 1999, when it was described from a single atoll in the Amirante Islands of the Seychelles and from one fish that came through the aquarium trade in Kenya. It lives over rubble and hard bottom between 21 and 50 metres and reaches the hobby only now and then. For reef keepers it is a rarity: a small, open-water wrasse that leaves corals and invertebrates alone and whose males put on a constant fin display when females are present. It is confused with the royal flasher wrasse (Paracheilinus angulatus).",
+      "care": "Best for a keeper with experience of flasher or fairy wrasses and a mature reef tank of at least 200 litres, with rockwork that gives caves and crevices for the night and open water above it. Every specimen sold is wild-collected, usually from deep water, so buy fish that are already eating. The usual loss is a jump: cover the tank completely with a lid or mesh. One male per tank; he does best with one or more females, and all should go in before larger or pushy fish.",
+      "feeding": "A plankton feeder that needs three to five small meals a day. Start with thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, then add small pellets and flake once it eats well. Feed new arrivals often, as deep-water imports can arrive thin.",
+      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates. Males keep a small harem and court with raised, flashing fins; two males in one tank fight. Every fish starts as a female, and a dominant female can become a male. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-flasher cauda-de-diamante"
+      ],
+      "summary": "Bodião-flasher raro e seguro para recife, do oeste do oceano Índico. Precisa de 200 litros, tampa bem fechada e de três a cinco refeições por dia.",
+      "description": "A ciência só conhece esse flasher desde 1999, quando foi descrito a partir de um único atol das ilhas Amirante, nas Seychelles, e de um peixe que passou pelo comércio de aquário no Quênia. Vive sobre cascalho e fundo duro entre 21 e 50 metros e chega ao hobby só de vez em quando. Para quem tem aquário de recife é uma raridade: um bodião pequeno de água aberta que não mexe em corais nem invertebrados e cujo macho se exibe com as nadadeiras sempre que há fêmeas por perto. É confundido com o Paracheilinus angulatus.",
+      "care": "Melhor para quem já manteve bodiões-flasher ou bodiões-fada e tem um aquário de recife maduro de pelo menos 200 litros, com rocha que ofereça tocas e frestas para a noite e água aberta acima. Todos os exemplares à venda são selvagens, em geral coletados em águas fundas, então compre peixes que já estejam comendo. A perda mais comum é o salto: cubra o aquário por inteiro com tampa ou tela. Um macho por aquário; ele vai melhor com uma ou mais fêmeas, e todos devem entrar antes de peixes maiores ou mandões.",
+      "feeding": "Come plâncton e precisa de três a cinco refeições pequenas por dia. Comece com mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, depois acrescente ração pequena em grânulos e flocos quando estiver comendo bem. Alimente os recém-chegados com frequência, porque peixes de águas fundas podem chegar magros.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. O macho mantém um pequeno harém e corteja com as nadadeiras erguidas e piscando; dois machos no mesmo aquário brigam. Todos nascem fêmeas, e uma fêmea dominante pode virar macho. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
