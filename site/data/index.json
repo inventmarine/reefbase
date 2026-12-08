@@ -37,17 +37,17 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 850,
+      "count": 851,
       "variants": 28,
       "profiles": {
-        "basic": 543,
-        "curated": 307
+        "basic": 540,
+        "curated": 311
       },
       "subgroups": {
         "wrasse": 132,
         "other": 72,
         "butterflyfish": 70,
-        "goby": 63,
+        "goby": 64,
         "damselfish": 55,
         "tang": 48,
         "blenny": 44,
@@ -163,7 +163,7 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1247,
+      "count": 1248,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
