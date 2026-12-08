@@ -1,0 +1,94 @@
+{
+  "id": "pseudochromis-springeri",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis springeri",
+  "authority": "Lubbock, 1975",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 218337,
+  "other_names": [
+    {
+      "name": "Blue-Striped Dottyback",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Springeri Dottyback"
+      ],
+      "summary": "Small Red Sea dottyback, offered captive-bred; hardy and easy to feed in a reef of 75 litres or more, but territorial and a risk to tiny shrimp.",
+      "description": "Pseudochromis springeri lives only in the Red Sea, where it is common among corals on lagoon and seaward reefs from about 2 to 60 metres. It keeps close to coral heads and crevices and darts out after small crustaceans, worms and plankton. Commercial breeding of dottybacks, this species among them, was reported in 1997, and captive-bred fish are on sale alongside wild-collected ones. For reef keepers it combines the hardiness and easy feeding of its genus with a body small enough for modest tanks, and it leaves corals alone.",
+      "care": "Suits a beginner with a mature reef tank of 75 litres or more that has caves, overhangs and narrow passages in the rockwork. Choose captive-bred fish where you can: they settle quickly and already know prepared food. Keep one per tank, or a known pair. The thing that most often goes wrong is keeping it with very small shrimp or with another small, similar fish that it then hounds. A tight-fitting cover is needed, as it jumps when startled.",
+      "feeding": "A carnivore that eats readily. Feed two or three times a day with thawed frozen mysis, brine shrimp, copepods and mixed meaty foods, plus small marine pellets once it takes them.",
+      "behaviour": "Claims a cave or a patch of rockwork and defends it against fish of similar size and shape, while mostly leaving larger or very different fish alone. Two of them fight unless they are a bonded pair. Like its relatives it spawns in a cave and the male guards the eggs; it is raised in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Springeri Dottyback"
+      ],
+      "summary": "Dottyback pequeno do mar Vermelho, vendido criado em cativeiro; resistente e fácil de alimentar num reef de 75 litros ou mais, mas territorial.",
+      "description": "O Pseudochromis springeri só existe no mar Vermelho, onde é comum entre os corais de lagunas e da face externa dos recifes, de uns 2 a 60 metros de profundidade. Fica perto de cabeças de coral e frestas e sai em disparada atrás de pequenos crustáceos, vermes e plâncton. A criação comercial de dottybacks, incluindo esta espécie, foi relatada em 1997, e há exemplares criados em cativeiro à venda ao lado de selvagens. Para o aquarista, junta a resistência e a alimentação fácil do gênero com um corpo pequeno o bastante para aquários modestos, e não mexe nos corais.",
+      "care": "Serve para o iniciante com um aquário reef maduro de 75 litros ou mais, com tocas, saliências e passagens estreitas na rocha. Prefira os criados em cativeiro: se adaptam rápido e já conhecem ração. Mantenha um por aquário, ou um casal formado. O que mais dá errado é mantê-lo com camarões muito pequenos ou com outro peixinho parecido, que ele passa a perseguir. Use uma tampa bem ajustada, porque ele pula quando se assusta.",
+      "feeding": "Carnívoro que come bem. Alimente duas ou três vezes ao dia com mysis, artêmia, copépodes e mix carnívoro congelados e descongelados, mais ração em grânulos pequenos assim que ele aceitar.",
+      "behaviour": "Toma posse de uma toca ou de um trecho de rocha e o defende de peixes de tamanho e formato parecidos, mas em geral deixa em paz os maiores ou muito diferentes. Dois deles brigam, a não ser que formem um casal. Como os parentes, desova numa toca e o macho guarda os ovos; a espécie é criada em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
