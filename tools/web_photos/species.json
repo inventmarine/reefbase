@@ -5554,6 +5554,76 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-griffisi",
+   "base": "Apolemichthys griffisi griffis angelfish",
+   "colour_term": "griffis angelfish",
+   "match": [
+    "griffis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-kingi",
+   "base": "Apolemichthys kingi tiger angelfish",
+   "colour_term": "tiger angelfish",
+   "match": [
+    "kingi",
+    "tiger angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-trimaculatus",
+   "base": "Apolemichthys trimaculatus flagfin angelfish",
+   "colour_term": "flagfin angelfish",
+   "match": [
+    "trimaculatus",
+    "flagfin",
+    "three spot angel",
+    "threespot angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-xanthopunctatus",
+   "base": "Apolemichthys xanthopunctatus goldflake angelfish",
+   "colour_term": "goldflake angelfish",
+   "match": [
+    "xanthopunctatus",
+    "goldflake",
+    "gold flake",
+    "golden-spotted",
+    "goldspotted"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-xanthopunctatus-x-griffisi",
+   "base": "Apolemichthys xanthopunctatus x griffisi hybrid angelfish",
+   "colour_term": "hybrid angelfish",
+   "match": [
+    "griffisi x",
+    "x griffisi",
+    "xanthopunctatus x",
+    "goldflake x",
+    "x goldflake",
+    "griffis x",
+    "hybrid"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apolemichthys-xanthurus",
+   "base": "Apolemichthys xanthurus cream angelfish",
+   "colour_term": "cream angelfish",
+   "match": [
+    "xanthurus",
+    "cream angel",
+    "indian yellowtail"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
