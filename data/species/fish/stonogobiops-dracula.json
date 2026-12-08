@@ -1,0 +1,91 @@
+{
+  "id": "stonogobiops-dracula",
+  "profile": "curated",
+  "scientific_name": "Stonogobiops dracula",
+  "authority": "Polunin & Lubbock, 1977",
+  "worms_aphia_id": 219570,
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Dracula Shrimp Goby",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Stonogobiops"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dracula Goby"
+      ],
+      "summary": "Small, shy shrimp goby from the Maldives and Seychelles that hovers over a burrow it shares with Randall's pistol shrimp.",
+      "description": "A goby with a horror-film name and a very gentle temperament. It comes only from the western Indian Ocean, where it is known from the Maldives and the Seychelles, and in the wild it lives with one particular partner: Randall's pistol shrimp, Alpheus randalli, the burrow mate recorded for it in the wild. Pairs of gobies hover just above the burrow entrance on open sand and rubble beside the reef, ready to drop inside, while the shrimp works below. That lets a small reef tank show the whole shrimp–goby partnership with the right partner species, using a shrimp that is itself sold in the hobby. It is confused with its close relatives in Stonogobiops, the Yasha goby and the hi fin red banded goby.",
+      "care": "Best for keepers with a settled, peaceful reef of 75 litres or more and fine sand at least 5 cm deep near some rubble. Every fish sold is wild-collected. Keep one or a pair; adding the goby and a Randall's pistol shrimp at about the same time gives the best chance that they pair up. It needs calm tankmates: boisterous or larger bottom fish keep it hiding and away from food. The most common loss is a jump, so the tank needs a tight lid.",
+      "feeding": "Picks small animals out of the water just above its burrow. Offer small portions three to five times a day of frozen mysis, brine shrimp and fine meaty mixes, and try small pellets or flakes once it eats. Put food where the current carries it past the burrow. It can lose out to fast feeders.",
+      "behaviour": "Peaceful and timid. It holds a small territory around its burrow and may spar with similar gobies, but leaves other fish and invertebrates alone. In the wild it lives in pairs. Captive breeding of this species has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-drácula"
+      ],
+      "summary": "Góbio-camarão pequeno e tímido das Maldivas e Seychelles que paira sobre a toca que divide com o camarão-pistola Alpheus randalli.",
+      "description": "Um góbio com nome de filme de terror e temperamento muito manso. Vem só do oeste do Oceano Índico, onde é conhecido das Maldivas e das Seychelles, e na natureza vive com um parceiro específico: o camarão-pistola Alpheus randalli, o companheiro de toca registrado para ele na natureza. Os casais de góbios pairam logo acima da entrada da toca, em areia e cascalho junto ao recife, prontos para mergulhar lá dentro, enquanto o camarão trabalha embaixo. Assim, um aquário pequeno consegue mostrar a parceria completa entre góbio e camarão com o parceiro certo, usando um camarão que também é vendido no hobby. É confundido com parentes próximos do gênero Stonogobiops, o góbio-yasha e o góbio-hi-fin.",
+      "care": "Indicado para quem tem um aquário reef estável e tranquilo, a partir de 75 litros, com areia fina de pelo menos 5 cm perto de um pouco de cascalho. Todo exemplar vendido é coletado na natureza. Mantenha um ou um casal; colocar o góbio e o Alpheus randalli mais ou menos ao mesmo tempo aumenta a chance de formarem dupla. Precisa de companheiros calmos: peixes agitados ou peixes de fundo maiores o deixam escondido e longe da comida. A perda mais comum é o salto, então o aquário precisa de tampa bem fechada.",
+      "feeding": "Cata pequenos animais na água logo acima da toca. Ofereça porções pequenas três a cinco vezes por dia de mysis, artêmia e mix carnívoro fino congelado, e experimente ração pequena ou flocos quando ele já estiver comendo. Solte a comida onde a corrente a leve até a toca. Pode perder a comida para peixes mais rápidos.",
+      "behaviour": "Pacífico e tímido. Defende um pequeno território em volta da toca e pode se estranhar com góbios parecidos, mas deixa os outros peixes e os invertebrados em paz. Na natureza vive em casais. Não há registro de reprodução em cativeiro desta espécie."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
