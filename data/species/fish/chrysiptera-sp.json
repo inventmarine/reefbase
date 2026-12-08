@@ -1,0 +1,90 @@
+{
+  "id": "chrysiptera-sp",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera sp.",
+  "authority": "Swainson, 1839",
+  "rank": "genus",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 203924,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chrysiptera Damselfish"
+      ],
+      "summary": "Chrysiptera: 37 small damselfishes of Indo-Pacific reefs. Hardy and reef safe, but territorial, and a few species are fierce.",
+      "description": "Several of the damselfishes offered to new reef keepers belong to Chrysiptera, among them the blue devil, the yellowtail damselfish, the azure damselfish and Springer's damselfish. WoRMS lists 37 accepted species, and new ones are still being described from Indonesia and Papua New Guinea. Together they range from the Red Sea and East Africa across the Indian Ocean and the Pacific to the Society Islands, the Marquesas and Easter Island. Most live on shallow reefs and in lagoons and follow one of two ways of life: some hover in small groups just above branching corals such as Acropora and pick plankton from the water, while others, such as the surge damselfish and the one-spot damselfish, hold territories on surge-swept reef flats and graze algae. Pairs spawn on hard ground and the male guards and fans the eggs. The yellowtail damselfish, the blue devil and the azure damselfish have been bred in captivity, yet nearly every fish in the trade is still caught on the reef.",
+      "care": "Most species suit a first reef tank: they cope with the swings of a young system and take prepared food at once. Plan for the adult fish, not the small one in the shop: 100 litres or more with plenty of rock and caves for most species, more for the larger and fiercer ones such as the blue devil and the South Seas devil. Nearly every fish sold is wild-collected. The usual mistake is adding one early and stocking peaceful fish after it; once settled, many species treat the whole rockwork as theirs. Keep one per tank, or a group of a milder species in a large tank with several separate shelters, and choose tankmates that can hold their own.",
+      "feeding": "Omnivores and plankton pickers that accept almost any small food: flake, small pellets, thawed mysis, brine shrimp and mixed frozen foods, with some nori or an algae-based food. Feed small portions two to four times a day; the plankton-feeding species do best with several small meals rather than one large one.",
+      "behaviour": "Territorial fish whose aggression depends on the species and grows with age. The blue devil and the South Seas devil chase fish much larger than themselves, while Rolland's damselfish and the azure damselfish are milder. Fights between members of the same species are common, especially between males. They leave corals and ornamental invertebrates alone. Males prepare a nest on rock, lead females to it and guard the eggs until they hatch a few days later."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzelas Chrysiptera"
+      ],
+      "summary": "Chrysiptera: 37 donzelas pequenas dos recifes do Indo-Pacífico. Resistentes e reef safe, mas territoriais, e algumas espécies são bravas.",
+      "description": "Várias das donzelas oferecidas a quem está começando no aquário marinho são do gênero Chrysiptera, entre elas a donzela azul, a donzela yellow tail, a donzela azure e a donzela springeri. O WoRMS reconhece 37 espécies, e novas ainda vêm sendo descritas na Indonésia e em Papua-Nova Guiné. Juntas, vão do mar Vermelho e da África Oriental, pelo oceano Índico e pelo Pacífico, até as ilhas da Sociedade, as Marquesas e a Ilha de Páscoa. A maioria vive em recifes rasos e lagoas e segue um de dois modos de vida: algumas pairam em pequenos grupos logo acima de corais ramificados como Acropora e catam plâncton na água, enquanto outras, como a donzela-de-arrebentação (C. brownriggii) e a donzela de uma mancha (C. unimaculata), defendem territórios em platôs batidos pelas ondas e raspam algas. Os casais desovam em fundo duro, e o macho guarda e ventila os ovos. A donzela yellow tail, a donzela azul e a donzela azure já foram reproduzidas em cativeiro, mas quase todos os peixes do comércio ainda são coletados no recife.",
+      "care": "A maioria das espécies serve para um primeiro aquário marinho: aguenta as oscilações de um sistema novo e aceita ração na hora. Planeje para o peixe adulto, não para o pequeno da loja: 100 litros ou mais, com bastante rocha e tocas, para a maioria das espécies, e mais para as maiores e mais bravas, como a donzela azul e a South Seas devil. Quase todos os exemplares à venda são selvagens. O erro comum é colocar uma no começo e depois adicionar peixes pacíficos; depois de ambientadas, muitas espécies tratam a rocha toda como sua. Mantenha uma por aquário, ou um grupo de uma espécie mais mansa em aquário grande com vários esconderijos separados, e escolha companheiros que saibam se defender.",
+      "feeding": "Onívoras e catadoras de plâncton que aceitam quase qualquer alimento pequeno: ração em flocos, grânulos pequenos, mysis, artêmia e mix congelados e descongelados, com um pouco de nori ou ração com algas. Ofereça porções pequenas de duas a quatro vezes por dia; as espécies que comem plâncton vão melhor com várias refeições pequenas do que com uma grande.",
+      "behaviour": "Peixes territoriais cuja agressividade depende da espécie e aumenta com a idade. A donzela azul e a South Seas devil perseguem peixes bem maiores que elas, enquanto a donzela rollandi e a donzela azure são mais mansas. Brigas entre peixes da mesma espécie são comuns, principalmente entre machos. Não mexem com corais nem com invertebrados ornamentais. Os machos preparam um ninho na rocha, conduzem as fêmeas até ele e guardam os ovos até a eclosão, poucos dias depois."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
