@@ -1,0 +1,113 @@
+{
+  "id": "gobiodon-citrinus",
+  "profile": "curated",
+  "scientific_name": "Gobiodon citrinus",
+  "authority": "(Rüppell, 1838)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "worms_aphia_id": 219479,
+  "other_names": [
+    {
+      "name": "Citron Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Poison Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Citrinis Clown Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Clown Goby Citrinis",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gobiodon"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Citron Clown Goby"
+      ],
+      "summary": "Small, peaceful coral goby that perches in Acropora branches and protects itself with toxic skin mucus. May nip SPS corals.",
+      "description": "Its other English name, poison goby, is earned. The fish has no scales and coats its skin with a toxic mucus that makes it unpleasant for predators, a defence that lets a slow, conspicuous fish live out in the open on a coral head. In the wild it shelters among the branches of broadly branched Acropora colonies, alone or in pairs, and feeds on small invertebrates and zooplankton. It is found from the Red Sea and East Africa east to Samoa and from southern Japan to the Great Barrier Reef, usually between 2 and 20 metres. For reef keepers it is a small, characterful fish that sits on corals and rocks in plain view, watching the room, and it grows somewhat larger than most other coral gobies. It is often confused with the yellow clown goby, Gobiodon okinawae.",
+      "care": "A good fish for a peaceful reef of 75 litres or more, and hardy once it eats. Nearly all specimens sold are wild-collected, although the species has been reared in captivity. Keep one, or a pair bought together; unpaired adults fight over the best coral. The main drawback is coral damage: it may nip SPS polyps and irritate the coral where it perches or spawns, so it suits tanks of soft corals, LPS or sturdy SPS better than a collection of prized Acropora. Cover the tank, because clown gobies can jump.",
+      "feeding": "A carnivore. Feed small meaty foods two or three times a day: frozen mysis, brine shrimp, copepods, mixed frozen foods and small pellets. It waits for food to drift past its perch, so place food near it when the tank has fast, greedy fish.",
+      "behaviour": "Peaceful with other fish, territorial towards other coral gobies. A male and female form a lasting pair and share one coral colony; they lay their eggs on a branch and guard them until they hatch. It has been reared in captivity, but home breeding is uncommon."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-palhaço-citrino"
+      ],
+      "summary": "Góbio-de-coral pequeno e pacífico, que pousa nos ramos de Acropora e se protege com um muco tóxico na pele. Pode beliscar corais SPS.",
+      "description": "O outro nome em inglês, poison goby (góbio-venenoso), tem motivo. O peixe não tem escamas e cobre a pele com um muco tóxico que o torna desagradável para predadores, uma defesa que permite a um peixe lento e chamativo viver exposto sobre uma colônia de coral. Na natureza, abriga-se entre os ramos de colônias de Acropora de ramos largos, sozinho ou em casal, e come pequenos invertebrados e zooplâncton. Ocorre do mar Vermelho e da África Oriental até Samoa, e do sul do Japão à Grande Barreira de Corais, geralmente entre 2 e 20 metros. Para o aquarista, é um peixe pequeno e cheio de personalidade, que fica pousado em corais e rochas bem à vista, observando o que acontece fora do aquário, e cresce um pouco mais que a maioria dos outros góbios-de-coral. É frequentemente confundido com o góbio-palhaço-amarelo, Gobiodon okinawae.",
+      "care": "Uma boa escolha para um aquário reef tranquilo a partir de 75 litros, e resistente depois que começa a comer. Quase todos os exemplares à venda são selvagens, embora a espécie já tenha sido criada em cativeiro. Mantenha um, ou um casal comprado junto; adultos sem par brigam pelo melhor coral. O principal inconveniente é o dano aos corais: pode beliscar pólipos de SPS e irritar o coral onde pousa ou desova, então combina mais com aquários de corais moles, LPS ou SPS resistentes do que com uma coleção de Acropora valiosas. Tampe o aquário, porque góbios-palhaço podem pular.",
+      "feeding": "Carnívoro. Ofereça alimentos cárneos miúdos duas ou três vezes por dia: mysis e artêmia congeladas, copépodes, mix carnívoro congelado e ração pequena. Espera a comida passar perto do seu poleiro, então solte o alimento perto dele quando houver peixes rápidos e gulosos no aquário.",
+      "behaviour": "Pacífico com outros peixes e territorial com outros góbios-de-coral. Macho e fêmea formam um casal duradouro e dividem uma colônia de coral; põem os ovos num ramo e cuidam deles até a eclosão. Já foi criado em cativeiro, mas a reprodução em aquário doméstico é incomum."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

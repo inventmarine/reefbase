@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-capistratus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon capistratus",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Four-eyed Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-borboleta",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Borboleta",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 159661,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids",
+      "eats_lps",
+      "eats_sps"
+    ],
+    "diet": [
+      "carnivore",
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Foureye Butterflyfish"
+      ],
+      "summary": "Caribbean butterflyfish named for its false eyespot near the tail. It eats zoanthids, gorgonians and worms and is slow to accept aquarium food.",
+      "description": "The foureye butterflyfish takes its name from the large false eyespot near its tail, a decoy that draws a predator's attack towards the wrong end of the fish. It lives on shallow reefs of the western Atlantic, from Massachusetts and Bermuda through the Bahamas, the Gulf of Mexico and the Caribbean to northern South America, mostly at 2 to 20 m. Pairs are long-lasting and monogamous, and divers find it easy to approach. In the wild it feeds mainly on zoanthids, gorgonian polyps, tube worms and sea squirts, so it is a facultative coral eater rather than a strict one. It is often confused with the spotfin butterflyfish (Chaetodon ocellatus).",
+      "care": "Best for an experienced keeper with a mature fish-only tank of at least 400 litres and plenty of live rock to graze. Every specimen sold is wild-collected. It is delicate in the first weeks: the usual failure is a fish that will not eat prepared food, or one weakened by shipping that falls to white spot, velvet or Brooklynella, so quarantine it and do not rush the feeding. It is not a reef fish: zoanthids, gorgonians, soft and stony corals and featherdusters are all eaten. Keep one, or a male and female pair; two of the same sex fight.",
+      "feeding": "Start with live or enriched brine shrimp, chopped clam and mussel and mashed shrimp, then move to frozen mysis and meaty marine mixes once it eats. Feed at least three, preferably four times a day in small portions. It also picks worms off the rock.",
+      "behaviour": "Peaceful with other fish and best with calm tankmates; aggressive or fast feeders keep it from eating. Pairs stay together, but same-sex adults quarrel. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-quatro-olhos"
+      ],
+      "summary": "Peixe-borboleta do Caribe com um falso olho perto da cauda. Come zoantídeos, gorgônias e vermes, e demora a aceitar comida de aquário.",
+      "description": "O peixe-borboleta-quatro-olhos tem esse nome por causa do grande ocelo perto da cauda, uma isca que desvia o ataque do predador para a ponta errada do peixe. Vive em recifes rasos do Atlântico Ocidental, de Massachusetts e das Bermudas, passando pelas Bahamas, o golfo do México e o Caribe, até o norte da América do Sul, em geral entre 2 e 20 m. Os casais são duradouros e monogâmicos, e o peixe se deixa aproximar com facilidade pelos mergulhadores. Na natureza come principalmente zoantídeos, pólipos de gorgônias, vermes tubícolas e ascídias, então é um coralívoro facultativo, não estrito. É muito confundido com Chaetodon ocellatus.",
+      "care": "Melhor para aquaristas experientes, com um aquário maduro só de peixes de pelo menos 400 litros e bastante rocha viva para pastar. Todos os exemplares à venda são selvagens. É delicado nas primeiras semanas: o fracasso comum é um peixe que não aceita alimento preparado, ou que chega fraco do transporte e cai com ictio, velvet ou Brooklynella; faça quarentena e não apresse a alimentação. Não é peixe de reef: come zoantídeos, gorgônias, corais moles e duros e espirógrafos. Mantenha um, ou um casal de macho e fêmea; dois do mesmo sexo brigam.",
+      "feeding": "Comece com artêmia viva ou enriquecida, marisco e mexilhão picados e camarão amassado, e passe para mysis congelado e misturas marinhas cárneas quando ele estiver comendo. Alimente pelo menos três, de preferência quatro vezes por dia, em porções pequenas. Ele também cata vermes na rocha.",
+      "behaviour": "Pacífico com outros peixes e melhor com colegas calmos; peixes agressivos ou rápidos na comida o impedem de se alimentar. Os casais ficam juntos, mas adultos do mesmo sexo brigam. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

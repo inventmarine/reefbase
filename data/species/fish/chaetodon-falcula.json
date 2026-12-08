@@ -1,0 +1,119 @@
+{
+  "id": "chaetodon-falcula",
+  "profile": "curated",
+  "scientific_name": "Chaetodon falcula",
+  "authority": "Bloch, 1795",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Sickle Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackwedged Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Indian Double-saddle Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saddled Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "True Falcula Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218726,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Falcula Butterflyfish"
+      ],
+      "summary": "Indian Ocean butterflyfish that feeds mainly on small invertebrates and takes frozen food well; a fish-only species, since it eats anemones and corals.",
+      "description": "The falcula butterflyfish is the Indian Ocean half of a sibling pair: its Pacific counterpart is the Pacific double-saddle butterflyfish (Chaetodon ulietensis), and the two are hard to tell apart in shops. It lives from East Africa, south to about 27°S, east to Indonesia, on the reef edge and upper slope where currents bring food, usually in pairs or small groups, while juveniles hide among corals. Unlike the coral specialists in its genus it feeds mainly on small invertebrates, so it adapts well to aquarium foods. Reef keepers should still be wary: it eats anemones, hard corals and mushroom polyps. It is commonly confused with Chaetodon ulietensis.",
+      "care": "Suits a keeper with a mature fish-only tank of at least 500 litres, live rock to graze and open swimming room. Every specimen sold is wild-collected. Quarantine it: white spot, velvet and Brooklynella are the common losses after import. The usual mistake is adding it to a reef, where it eats anemones, stony and soft corals, mushrooms and clam mantles. Keep one, or a pair bought together, alongside peaceful fish; it can share a large tank with other butterflyfishes.",
+      "feeding": "Feed meaty foods three or four times a day: frozen mysis, brine shrimp, chopped shrimp and mixed frozen foods, with flakes, small pellets and some nori. Most take frozen food quickly; a reluctant fish can be started on live brine shrimp.",
+      "behaviour": "Peaceful with other fish, including other butterflyfishes in a large tank, but adults of its own species squabble unless they are a pair. In the wild it is found in pairs or small groups. It eats small crustaceans and worms on the rock and browses corals and anemones, so it is not reef safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-falcula"
+      ],
+      "summary": "Peixe-borboleta do oceano Índico que come sobretudo pequenos invertebrados e aceita bem congelados; é para aquário só de peixes, pois come anêmonas e corais.",
+      "description": "O peixe-borboleta-falcula é a metade do oceano Índico de um par de espécies irmãs: a contraparte do Pacífico é o peixe-borboleta-de-sela-dupla-do-Pacífico (Chaetodon ulietensis), e as duas são difíceis de distinguir nas lojas. Vive da África Oriental, ao sul até cerca de 27°S, até a Indonésia, na borda e na parte alta do talude dos recifes, onde as correntes trazem alimento, em geral em casais ou pequenos grupos, enquanto os jovens se escondem entre os corais. Ao contrário dos especialistas em coral do gênero, come principalmente pequenos invertebrados, por isso se adapta bem à comida de aquário. Mesmo assim, quem tem aquário de corais deve tomar cuidado: ele come anêmonas, corais duros e corallimorfos. É bastante confundido com Chaetodon ulietensis.",
+      "care": "Para quem tem um aquário maduro só de peixes, com pelo menos 500 litros, rocha viva para beliscar e espaço livre para nadar. Todos os exemplares à venda são selvagens. Faça quarentena: ictio, oodinium e Brooklynella são as perdas comuns depois da importação. O erro comum é colocá-lo em aquário de corais, onde come anêmonas, corais duros e moles, corallimorfos e o manto de tridacnas. Mantenha um, ou um casal comprado junto, com peixes pacíficos; pode dividir um aquário grande com outros peixes-borboleta.",
+      "feeding": "Dê alimento cárneo três ou quatro vezes por dia: mysis, artêmia, camarão picado e misturas congeladas, com ração em flocos, grânulos pequenos e um pouco de nori. A maioria aceita congelado logo; um peixe relutante pode começar com artêmia viva.",
+      "behaviour": "Pacífico com outros peixes, inclusive outros peixes-borboleta em aquário grande, mas adultos da mesma espécie brigam se não forem um casal. Na natureza vive em casais ou pequenos grupos. Come pequenos crustáceos e vermes da rocha e belisca corais e anêmonas, então não é seguro para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

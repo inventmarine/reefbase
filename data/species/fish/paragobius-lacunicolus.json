@@ -1,0 +1,106 @@
+{
+  "id": "paragobius-lacunicolus",
+  "profile": "curated",
+  "scientific_name": "Paragobiodon lacunicola",
+  "authority": "(Kendall & Goldsborough, 1911)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "worms_aphia_id": 402893,
+  "synonyms": [
+    "Paragobius lacunicolus"
+  ],
+  "other_names": [
+    {
+      "name": "Blackfin Coral Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Paragobius lacunicolus",
+      "kind": "former"
+    },
+    {
+      "name": "Paragobiodon lacunicolus",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paragobiodon"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Panda Goby"
+      ],
+      "summary": "Tiny coral goby that lives only in Pocillopora colonies. Peaceful, but it needs a branching stony coral to feel at home.",
+      "description": "Few fish are as tied to one coral. In the wild this goby lives only among the branches of Pocillopora damicornis, the cauliflower coral, and spends its life inside a single colony, sometimes as deep as 20 metres. It is found across the Indian and Pacific Oceans, from the Seychelles and Chagos Islands to the Line and Tuamotu Islands, north to the Ryukyu and Bonin Islands and south to Lord Howe Island. Unlike the Gobiodon clown gobies it is covered in scales. For reef keepers it is an unusual nano fish for a tank built around branching stony corals, where a pair will stay in one colony and peer out between the branches. It is often confused with the other Paragobiodon coral gobies, such as Paragobiodon xanthosoma, Paragobiodon echinocephalus and Paragobiodon modestus.",
+      "care": "Best for a mature, peaceful reef of 75 litres or more with a healthy Pocillopora or another fine-branched stony coral for it to live in, plus some shaded places. Every specimen sold is wild-collected. Without a host coral it hides and can be hard to feed, which is the main reason it is rated moderate. Keep one, or a pair bought together. Like other coral gobies it may nip polyps of its host. Cover the tank, because small gobies can jump.",
+      "feeding": "A carnivore that picks plankton and tiny invertebrates near its coral. Feed small meaty foods two or three times a day, such as frozen mysis, brine shrimp and copepods, and later small pellets. It eats from the water close to its coral, so make sure food reaches it.",
+      "behaviour": "Shy and peaceful with other fish. It defends its coral against other coral gobies, and a pair shares one colony. Captive breeding has not been recorded."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-panda"
+      ],
+      "summary": "Góbio-de-coral minúsculo que vive só em colônias de Pocillopora. Pacífico, mas precisa de um coral duro ramificado para se sentir em casa.",
+      "description": "Poucos peixes são tão ligados a um coral. Na natureza, este góbio vive somente entre os ramos de Pocillopora damicornis, o coral-couve-flor, e passa a vida dentro de uma única colônia, às vezes a até 20 metros de profundidade. Ocorre nos oceanos Índico e Pacífico, das Seychelles e do arquipélago de Chagos até as ilhas Line e Tuamotu, ao norte até as ilhas Ryukyu e Bonin e ao sul até a ilha Lord Howe. Ao contrário dos góbios-palhaço do gênero Gobiodon, tem o corpo coberto de escamas. Para o aquarista, é um peixe de nano reef diferente para um aquário montado com corais duros ramificados, onde um casal fica numa colônia e espia entre os ramos. É frequentemente confundido com os outros góbios-de-coral do gênero Paragobiodon, como Paragobiodon xanthosoma, Paragobiodon echinocephalus e Paragobiodon modestus.",
+      "care": "Ideal para um aquário reef maduro e tranquilo a partir de 75 litros, com uma Pocillopora ou outro coral duro de ramos finos saudável para ele morar, e alguns cantos sombreados. Todo exemplar à venda é capturado na natureza. Sem um coral hospedeiro ele se esconde e pode ser difícil de alimentar, e esse é o principal motivo da classificação moderada. Mantenha um, ou um casal comprado junto. Como outros góbios-de-coral, pode beliscar pólipos do coral hospedeiro. Tampe o aquário, porque góbios pequenos podem pular.",
+      "feeding": "Carnívoro que cata plâncton e invertebrados minúsculos perto do seu coral. Ofereça alimentos cárneos miúdos duas ou três vezes por dia, como mysis e artêmia congeladas e copépodes, e depois ração pequena. Come na água perto do coral, então garanta que a comida chegue até lá.",
+      "behaviour": "Tímido e pacífico com outros peixes. Defende o seu coral contra outros góbios-de-coral, e um casal divide uma colônia. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

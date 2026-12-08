@@ -1,0 +1,100 @@
+{
+  "id": "valenciennea-randalli",
+  "profile": "curated",
+  "scientific_name": "Valenciennea randalli",
+  "authority": "Hoese & Larson, 1994",
+  "rank": "species",
+  "worms_aphia_id": 277035,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Green Banded Sleeper Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sleeper Green Banded Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Valenciennea"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Greenband Goby"
+      ],
+      "summary": "Rarely traded sleeper goby of muddy coastal slopes; sifts fine sand and needs a mature tank, a lid and several sinking meals a day.",
+      "description": "A sleeper goby that turns up only now and then in the trade. It was described in 1994 by Douglass Hoese and Helen Larson in their revision of the genus and named after the ichthyologist John E. Randall. Unlike the many Valenciennea that live on clean lagoon sand, it lives in coastal estuaries and on muddy slopes next to algal reefs, down to about 30 metres, sometimes in brackish water, from the Ryukyu Islands and the Philippines through Malaysia and Indonesia to Palau, the Solomon Islands, New Caledonia and the Great Barrier Reef. FishBase records it as solitary, living on mud or fine silty sand near its burrow. Like its relatives it feeds by sifting the bottom. It is easily confused with the golden head sleeper goby.",
+      "care": "For experienced keepers with a mature tank of 200 litres or more and a wide bed of fine sand at least 5 to 8 cm deep. Every fish sold is wild-collected. Too little is known about it in aquariums to promise more than the genus norm, and the genus norm is that sand-sifting gobies starve in new or small tanks; give it a system that has been running for months and feed it several times a day from the start. Keep one per tank unless a pair is offered. Set rocks on the glass before adding sand, and cover the tank, as these gobies jump.",
+      "feeding": "Carnivore that sifts small invertebrates from soft bottoms. Offer sinking frozen mysis, enriched brine shrimp, mixed meaty food and small sinking pellets two or three times a day, so that some reaches the sand. Check that it eats in the first days and that its belly stays full.",
+      "behaviour": "Peaceful with other fish and harmless to invertebrates, though it scatters sand over corals placed low. It keeps a burrow and retreats into it when disturbed. Wild fish are usually seen alone, and two of its kind in one tank are likely to fight. Breeding in aquariums has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-de-faixa-verde"
+      ],
+      "summary": "Góbio-dorminhoco raro no comércio, de encostas lodosas costeiras; peneira areia fina e pede aquário maduro, tampa e várias refeições.",
+      "description": "Um góbio-dorminhoco que só aparece de vez em quando no comércio. Foi descrito em 1994 por Douglass Hoese e Helen Larson na revisão do gênero e recebeu o nome do ictiólogo John E. Randall. Ao contrário de muitos Valenciennea que vivem em areia limpa de lagoa, ele habita estuários costeiros e encostas lodosas ao lado de recifes de algas, até uns 30 metros, às vezes em água salobra, das ilhas Ryukyu e Filipinas, passando pela Malásia e Indonésia, até Palau, ilhas Salomão, Nova Caledônia e a Grande Barreira de Corais. O FishBase o registra como solitário, vivendo em lodo ou areia fina perto da toca. Como os parentes, alimenta-se peneirando o fundo. É facilmente confundido com o góbio-cabeça-dourada.",
+      "care": "Para aquaristas experientes, com aquário maduro a partir de 200 litros e uma área larga de areia fina de pelo menos 5 a 8 cm. Todos os exemplares à venda são selvagens. Sabe-se pouco sobre ele em aquário para prometer mais do que o padrão do gênero, e o padrão é que góbios peneiradores passam fome em aquários novos ou pequenos; ofereça um sistema montado há meses e alimente-o várias vezes ao dia desde o início. Mantenha um por aquário, a não ser que seja oferecido um casal. Apoie as rochas no vidro antes de colocar a areia e tampe o aquário, porque esses góbios saltam.",
+      "feeding": "Carnívoro que peneira pequenos invertebrados de fundos moles. Ofereça mysis, artêmia enriquecida, mix carnívoro congelado e ração pequena afundante duas ou três vezes ao dia, para que parte chegue à areia. Confira se ele come nos primeiros dias e se a barriga continua cheia.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para invertebrados, mas espalha areia sobre corais colocados baixo. Mantém uma toca e se esconde nela quando incomodado. Na natureza costuma ser visto sozinho, e dois da mesma espécie no mesmo aquário provavelmente vão brigar. A reprodução em aquário não está documentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

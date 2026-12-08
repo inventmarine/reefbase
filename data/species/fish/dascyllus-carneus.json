@@ -1,0 +1,92 @@
+{
+  "id": "dascyllus-carneus",
+  "profile": "curated",
+  "scientific_name": "Dascyllus carneus",
+  "authority": "Fischer, 1885",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Cloudy Dascyllus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Indian Dascyllus",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dascyllus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cloudy Damselfish"
+      ],
+      "summary": "The Indian Ocean counterpart of the two stripe damselfish: a hardy plankton picker of branching corals that grows more aggressive with age.",
+      "description": "In the Indian Ocean the place of the two stripe damselfish is taken by this close relative. It lives from East Africa south to Delagoa Bay, through Mauritius, Réunion, the Comoros, Seychelles, Chagos, Maldives and Sri Lanka to the Andaman Sea, with records in the Java Sea. Small schools hover above branching corals on inshore and offshore reefs, between about 5 and 40 metres, picking plankton from the water. The link to its Pacific relative is close: genetic studies found the southern populations of the two stripe damselfish grouping with this species. In the aquarium it behaves much like the two stripe, hardy and easy to feed but aggressive once grown, chasing small peaceful fish while keeping clear of stronger ones. It is often confused with the two stripe damselfish.",
+      "care": "A good beginner fish if the community is chosen with it in mind: a cycled tank of 120 litres or more with branching coral or rockwork to retreat into, and tankmates that can stand up to it. Fish in the trade are wild-collected. The mistake to avoid is a peaceful community of small fish around it; as it matures it singles them out. Keep one in most tanks and add it after the other fish.",
+      "feeding": "A plankton feeder that takes prepared foods without fuss. Several small meals a day suit it best: small pellets, flake, thawed mysis, brine shrimp and mixed frozen foods.",
+      "behaviour": "Territorial and increasingly aggressive with age, mostly towards smaller and more peaceful fish. Pairs form to spawn; the eggs stick to a hard surface, and the male guards and fans them until they hatch. It leaves corals and invertebrates alone."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela cloudy"
+      ],
+      "summary": "A versão do oceano Índico da donzela two stripe: resistente, cata plâncton sobre corais ramificados e fica mais agressiva com a idade.",
+      "description": "No oceano Índico o lugar da donzela two stripe é ocupado por esta parente próxima. Vive da África Oriental, ao sul até a baía de Delagoa, passando por Maurício, Reunião, Comores, Seychelles, Chagos, Maldivas e Sri Lanka, até o mar de Andamão, com registros no mar de Java. Pequenos cardumes pairam sobre corais ramificados em recifes costeiros e afastados da costa, entre uns 5 e 40 metros, catando plâncton na água. A ligação com a parente do Pacífico é estreita: estudos genéticos mostraram as populações do sul da two stripe se agrupando com esta espécie. No aquário se comporta de modo muito parecido com a two stripe, resistente e fácil de alimentar, mas agressiva depois de crescida, perseguindo peixes pequenos e pacíficos e evitando os mais fortes. É muito confundida com a donzela two stripe.",
+      "care": "Um bom peixe para iniciantes se a comunidade for escolhida pensando nela: aquário ciclado a partir de 120 litros, com coral ramificado ou rocha para se abrigar, e companheiros capazes de enfrentá-la. Os exemplares à venda são selvagens. O erro a evitar é montar em volta dela uma comunidade de peixes pequenos e pacíficos; ao amadurecer ela os escolhe como alvo. Mantenha uma na maioria dos aquários e coloque-a depois dos outros peixes.",
+      "feeding": "Come plâncton na natureza e aceita ração sem complicação. Várias refeições pequenas por dia funcionam melhor: grânulos pequenos, flocos, mysis, artêmia e mix congelados e descongelados.",
+      "behaviour": "Territorial e cada vez mais agressiva com a idade, principalmente com peixes menores e mais pacíficos. Forma casais para desovar; os ovos ficam presos numa superfície dura, e o macho os guarda e ventila até a eclosão. Não mexe com corais nem invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

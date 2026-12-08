@@ -1,0 +1,119 @@
+{
+  "id": "centropyge-multispinis",
+  "profile": "curated",
+  "scientific_name": "Centropyge multispinis",
+  "authority": "(Playfair, 1867)",
+  "rank": "species",
+  "worms_aphia_id": 211774,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Dusky Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Many-spined Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brown Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dusky Cherub",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean",
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluefin Angelfish"
+      ],
+      "summary": "The dwarf angelfish most often met on Indian Ocean reefs. A hardy algae grazer that is seldom imported and may nip corals.",
+      "description": "Divers in the Indian Ocean meet this species more often than any other dwarf angel: it is the most abundant member of its genus there, yet aquarium keepers rarely see it on sale. It ranges from the Red Sea and the coast of East Africa east to Thailand and Sumatra, from the shallows down to about 30 metres, in coral-rich and rubble areas of lagoons and outer reef slopes. There it grazes algae and detritus off the rock and stays close to cover. Like all dwarf angels it is a protogynous hermaphrodite: fish start as females, and a female changes sex when no male is present. It was described in 1867 from Zanzibar. In the trade it is most often confused with the midnight angelfish and the yellowfin angelfish.",
+      "care": "Suits a keeper with a mature tank of at least 300 litres and plenty of live rock to graze and caves to hide in. Every fish sold is wild-collected. Once it is eating it is a sturdy fish; the usual problem is its temper in a small tank, where it bullies newcomers and similar-shaped fish. In a reef, watch LPS corals, zoanthids and clam mantles. Keep one per tank and add it after the more peaceful fish.",
+      "feeding": "A grazer that spends the day picking algae and detritus from the rock. Feed two or three times a day: angelfish pellets or flakes with spirulina, nori, thawed mysis and mixed frozen foods. Mature live rock with a film of algae gives it something to work on between meals.",
+      "behaviour": "Active but never far from the rockwork. It defends its patch against other dwarf angels and gets more aggressive the smaller the tank. Two of them should not share an aquarium unless it is very large and they are clearly a male and a smaller female."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo multispinis"
+      ],
+      "summary": "O peixe-anjo-anão mais encontrado nos recifes do Índico. Resistente, pasta algas, quase nunca é importado e pode beliscar corais.",
+      "description": "Quem mergulha no Oceano Índico encontra esta espécie mais do que qualquer outro anjo anão: é o membro mais abundante do gênero na região, mas os aquaristas quase nunca a veem à venda. Ocorre do Mar Vermelho e da costa da África Oriental até a Tailândia e Sumatra, do raso até uns 30 metros, em áreas de corais e cascalho de lagunas e encostas externas. Lá, pasta algas e detritos nas rochas e fica sempre perto de abrigo. Como todos os anjos anões, é hermafrodita protogínico: os peixes começam como fêmeas, e uma fêmea muda de sexo quando não há macho. Foi descrito em 1867 a partir de exemplares de Zanzibar. No comércio, é confundido principalmente com o anjo nox e com o anjo flavipectoralis.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 300 litros, com bastante rocha viva para pastar e tocas para se esconder. Todos os exemplares vendidos são selvagens. Depois que começa a comer é um peixe resistente; o problema mais comum é o temperamento em aquário pequeno, onde ele persegue os recém-chegados e peixes de formato parecido. No reef, fique de olho em corais LPS, zoantídeos e no manto de tridacnas. Mantenha um por aquário e coloque-o depois dos peixes mais pacíficos.",
+      "feeding": "Pastador que passa o dia catando algas e detritos na rocha. Alimente duas ou três vezes ao dia: ração em grânulos ou flocos para peixes-anjo, com espirulina, nori, mysis e congelados variados. Uma rocha viva madura, com uma camada de algas, dá a ele o que fazer entre as refeições.",
+      "behaviour": "Ativo, mas nunca longe das rochas. Defende seu canto contra outros anjos anões e fica mais agressivo quanto menor o aquário. Dois exemplares não devem dividir o aquário, a não ser que ele seja muito grande e os peixes sejam claramente um macho e uma fêmea menor."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

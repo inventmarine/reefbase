@@ -1,0 +1,111 @@
+{
+  "id": "centropyge-nox",
+  "profile": "curated",
+  "scientific_name": "Centropyge nox",
+  "authority": "(Bleeker, 1853)",
+  "worms_aphia_id": 278847,
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Black Nox Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Dusky Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Midnight Angelfish"
+      ],
+      "summary": "A dwarf angelfish from coral-rich western Pacific slopes. Shy at first, later territorial; may nip soft corals, zoanthids and clam mantles.",
+      "description": "Its species name is the Latin word for night. It is common on coral-rich outer reef slopes from the Ryukyu Islands to Indonesia, the Solomon Islands, the Great Barrier Reef and New Caledonia, and in Palau, from about 3 to 70 metres, and only occasionally enters lagoons and passages. It favours places with a rich mix of invertebrate growth and feeds mainly on algae. Divers usually see it alone or in pairs, although harems of three to seven fish are reported. An older reference on angelfishes notes that it does well in an aquarium with plenty of algae growth. It is frequently exported for the aquarium trade.",
+      "care": "Suits a keeper with a mature tank and some experience with dwarf angels. Plan for at least 270 litres with lots of rock, caves and algae to graze. Every specimen sold is wild-collected; pick one that is eating and quarantine it. Newly added fish hide a lot, but once established it can turn on later additions, so add it after peaceful fish and before other angels. In a reef, watch soft coral polyps, large-polyp stony corals, zoanthids and clam mantles. Keep one per tank as the only dwarf angel. Use a container rather than a net because of the cheek spine.",
+      "feeding": "An omnivore that eats mainly algae in the wild. Feed two or three times a day with angelfish pellets or flakes with algae and sponge, nori, thawed mysis and other frozen foods. Mature rock with algae growth helps it settle and gives it grazing between meals.",
+      "behaviour": "Shy for its first weeks, darting between caves, then increasingly bold and territorial. It defends its patch against other dwarf angels and fish of similar shape. In the wild it lives alone, in pairs or in small harems, and like other dwarf angels the dominant female becomes male when no male is present."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo midnight"
+      ],
+      "summary": "Peixe-anjo anão das encostas ricas em corais do Pacífico ocidental. Tímido no início, depois territorial; pode beliscar corais moles, zoantídeos e tridacnas.",
+      "description": "O nome da espécie é a palavra latina para noite. É comum em encostas externas ricas em corais, das ilhas Ryukyu à Indonésia, ilhas Salomão, Grande Barreira de Corais e Nova Caledônia, e em Palau, entre uns 3 e 70 metros, e só de vez em quando entra em lagunas e canais. Prefere lugares com muita variedade de invertebrados fixos e come principalmente algas. Mergulhadores costumam vê-lo sozinho ou em casais, embora haja relatos de haréns de três a sete peixes. Uma referência antiga sobre peixes-anjo observa que ele vai bem em aquário com bastante crescimento de algas. É exportado com frequência para o aquarismo.",
+      "care": "Indicado para quem tem um aquário maduro e alguma experiência com anjos anões. Planeje pelo menos 270 litros, com muita rocha, tocas e algas para pastar. Todo exemplar vendido é coletado na natureza; escolha um que esteja comendo e faça quarentena. Recém-chegado, se esconde muito, mas depois de estabelecido pode atacar peixes colocados depois, então coloque-o depois dos peixes pacíficos e antes de outros anjos. No reef, fique de olho em pólipos de corais moles, corais LPS, zoantídeos e no manto de tridacnas. Mantenha um por aquário, como único anjo anão. Use um pote em vez de rede por causa do espinho da bochecha.",
+      "feeding": "Onívoro que come principalmente algas na natureza. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixe-anjo com algas e esponja, nori, mysis e outros congelados. Rocha madura com algas ajuda na adaptação e dá o que pastar entre as refeições.",
+      "behaviour": "Tímido nas primeiras semanas, correndo de toca em toca, depois cada vez mais ousado e territorial. Defende seu canto contra outros anjos anões e peixes de formato parecido. Na natureza vive sozinho, em casais ou em pequenos haréns, e, como em outros anjos anões, a fêmea dominante vira macho quando não há macho."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

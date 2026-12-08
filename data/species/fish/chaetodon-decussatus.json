@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-decussatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon decussatus",
+  "authority": "Cuvier, 1829",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Indian Vagabond Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-finned Vagabond",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackened Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273333,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Indian Vagabond Butterflyfish"
+      ],
+      "summary": "Hardy Indian Ocean butterflyfish that takes almost any food in the aquarium; it eats corals, so it belongs in a fish-only tank.",
+      "description": "In the wild this butterflyfish lives mostly on algae and coral polyps, yet in the aquarium it switches readily to a wide range of prepared foods, which makes it one of the better butterflyfishes for aquariums. It is the Indian Ocean relative of the vagabond butterflyfish (Chaetodon vagabundus), from the Maldives, India and Sri Lanka to the Andaman Sea and the western edge of Indonesia. Adults live in pairs on rich coral reefs and over rubble and rock, keeping to a home range, while juveniles are solitary. For a fish-only tank it is one of the more forgiving butterflyfishes; for a reef tank it is a coral eater. It is easily confused with the vagabond butterflyfish.",
+      "care": "A good first butterflyfish for a stable fish-only tank of 450 litres or more, with live rock to graze and open water to swim. Every specimen sold is wild-collected. Quarantine it before adding it to the display: white spot, velvet and Brooklynella are the usual problems after import. Keep it out of reef tanks, since it eats stony and soft coral polyps, zoanthids and clam mantles. Keep one, or a pair bought together; two single adults in one tank fight.",
+      "feeding": "An easy feeder: offer frozen mysis, brine shrimp and mixed frozen foods, flakes, pellets and nori three or four times a day. It grazes live rock between meals.",
+      "behaviour": "Peaceful with unrelated fish of similar size, including other butterflyfishes in a large tank. Adults form pairs and defend a home range against their own species. It nibbles at corals, anemones, featherduster worms and clams, so it is not reef safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-vagabundo-indiano"
+      ],
+      "summary": "Peixe-borboleta resistente do oceano Índico que aceita quase qualquer alimento no aquário; come corais, então é peixe para aquário só de peixes.",
+      "description": "Na natureza este peixe-borboleta vive sobretudo de algas e pólipos de coral, mas no aquário passa com facilidade para uma grande variedade de alimentos preparados, o que o torna um dos peixes-borboleta mais indicados para aquário. É o parente do oceano Índico do peixe-borboleta-vagabundo (Chaetodon vagabundus) e ocorre das Maldivas, da Índia e do Sri Lanka até o mar de Andamão e a borda oeste da Indonésia. Os adultos vivem em casais em recifes ricos em corais e sobre cascalho e rocha, dentro de uma área própria, enquanto os jovens vivem sozinhos. Em aquário só de peixes é um dos peixes-borboleta mais tolerantes; em aquário de corais é um comedor de corais. É facilmente confundido com o peixe-borboleta-vagabundo.",
+      "care": "Uma boa primeira escolha de peixe-borboleta para um aquário estável só de peixes, com 450 litros ou mais, rocha viva para beliscar e água livre para nadar. Todos os exemplares à venda são selvagens. Faça quarentena antes de colocá-lo no aquário principal: ictio, oodinium e Brooklynella são os problemas comuns depois da importação. Não coloque em aquário de corais, porque come pólipos de corais duros e moles, zoantídeos e o manto de tridacnas. Mantenha um, ou um casal comprado junto; dois adultos avulsos no mesmo aquário brigam.",
+      "feeding": "Come fácil: ofereça mysis, artêmia e misturas congeladas, ração em flocos e grânulos e nori três ou quatro vezes por dia. Entre as refeições belisca a rocha viva.",
+      "behaviour": "Pacífico com peixes de outras espécies e de tamanho parecido, inclusive outros peixes-borboleta em aquário grande. Os adultos formam casais e defendem sua área contra a própria espécie. Belisca corais, anêmonas, vermes-espanador e tridacnas, então não é seguro para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

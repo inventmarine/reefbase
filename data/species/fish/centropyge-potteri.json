@@ -1,0 +1,113 @@
+{
+  "id": "centropyge-potteri",
+  "profile": "curated",
+  "scientific_name": "Centropyge potteri",
+  "authority": "(Jordan & Metz, 1912)",
+  "worms_aphia_id": 278848,
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Russet Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Potter's Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "hawaii",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Potter's Angelfish"
+      ],
+      "summary": "A Hawaiian dwarf angelfish, now also hatchery-raised. Sensitive after import and prone to nipping LPS corals, zoanthids and clam mantles.",
+      "description": "Found only around the Hawaiian Islands and Johnston Atoll, it carries the name of Frederick A. Potter, the first director of the Waikiki Aquarium in Honolulu. Its supply has followed Hawaiian law: since a 2017 ruling by the Hawaii Supreme Court, commercial aquarium collection there has needed an environmental review, which stopped or limited the catch for years. Captive breeding has filled part of the gap. Fish were first reared from eggs in 2016, and in 2023 the Oceanic Institute of Hawaii Pacific University and a commercial partner began selling hatchery-raised fish. On the reef it lives among rock, coral and rubble on seaward slopes from about 10 metres down to more than 100 metres, feeding on algae and detritus. Field observations in Hawaii found it living in pairs that share a home range, while harems of one male and several females are reported too. Spawning peaks from December to May, at dusk in the week before the full moon. It is most often confused with the flame angelfish.",
+      "care": "Suits an experienced keeper with a large, mature tank. Plan for at least 300 litres with deep caves and plenty of grazing rock. Wild fish are often shy and slow to adapt after shipping; hatchery-raised fish usually eat prepared food from the start and are the better choice when available. Quarantine it, and keep the water stable. In a reef it may pick at large-polyp stony corals, soft corals, zoanthids and clam mantles, so a fish-only tank with live rock or a reef with tough corals suits it better. Keep one per tank as the only dwarf angel. Move it with a container because of the cheek spine.",
+      "feeding": "An omnivore that grazes algae and detritus in the wild. Feed two or three times a day with angelfish pellets or flakes with algae and sponge, nori, thawed mysis and other frozen marine foods. A wild fish may need live rock to graze and several kinds of food before it starts on prepared food.",
+      "behaviour": "Shy at first and fond of caves, it becomes bolder once settled but rarely strays far from cover. It is aggressive toward other dwarf angels and fish of similar shape. Like other dwarf angels it is a protogynous hermaphrodite, so the dominant female turns male when no male is present."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo potteri"
+      ],
+      "summary": "Peixe-anjo anão do Havaí, hoje também criado em cativeiro. Sensível após a importação e propenso a beliscar corais LPS, zoantídeos e tridacnas.",
+      "description": "Encontrado só nas ilhas do Havaí e no atol Johnston, leva o nome de Frederick A. Potter, o primeiro diretor do Aquário de Waikiki, em Honolulu. A oferta acompanha a lei havaiana: desde uma decisão da Suprema Corte do Havaí em 2017, a coleta comercial para aquarismo no arquipélago exige uma avaliação ambiental, o que parou ou limitou a captura por anos. A criação em cativeiro cobriu parte dessa falta. Os primeiros peixes foram criados a partir de ovos em 2016, e em 2023 o Oceanic Institute da Hawaii Pacific University e um parceiro comercial começaram a vender exemplares criados em cativeiro. No recife vive entre rochas, corais e cascalho em encostas externas, de uns 10 metros até mais de 100 metros, comendo algas e detritos. Observações de campo no Havaí o encontraram em casais que dividem uma área de vida, mas também há relatos de haréns de um macho e várias fêmeas. A desova é mais intensa de dezembro a maio, ao entardecer, na semana antes da lua cheia. É confundido principalmente com o anjo flame.",
+      "care": "Indicado para aquaristas experientes com aquário grande e maduro. Planeje pelo menos 300 litros, com tocas profundas e bastante rocha para pastar. Peixes selvagens costumam ser tímidos e demoram a se adaptar depois do transporte; os criados em cativeiro geralmente aceitam ração desde o início e são a melhor escolha quando disponíveis. Faça quarentena e mantenha a água estável. No reef pode beliscar corais LPS, corais moles, zoantídeos e o manto de tridacnas, então um aquário só de peixes com rocha viva ou um reef com corais resistentes combina mais com ele. Mantenha um por aquário, como único anjo anão. Transfira-o com um pote por causa do espinho da bochecha.",
+      "feeding": "Onívoro que pasta algas e detritos na natureza. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixe-anjo com algas e esponja, nori, mysis e outros congelados marinhos. Um peixe selvagem pode precisar de rocha viva para pastar e de vários tipos de alimento antes de aceitar ração.",
+      "behaviour": "Tímido no início e apegado às tocas, fica mais confiante depois de adaptado, mas raramente se afasta do abrigo. É agressivo com outros anjos anões e peixes de formato parecido. Como outros anjos anões, é hermafrodita protogínico: a fêmea dominante vira macho quando não há macho."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
