@@ -3214,6 +3214,20 @@
    "queries": {
     "standard": "big pipe trumpet coral"
    }
+  },
+  {
+   "id": "scolymia-wellsii",
+   "base": "Scolymia wellsi coral",
+   "colour_term": "scolymia wellsi",
+   "match": [
+    "scolymia",
+    "wellsi",
+    "esmeralda"
+   ],
+   "filters": "standard:Standard,purple:Purple",
+   "queries": {
+    "purple": "Scolymia wellsi roxa coral esmeralda"
+   }
   }
  ]
 }
