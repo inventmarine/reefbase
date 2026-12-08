@@ -1,0 +1,107 @@
+{
+  "id": "ptereleotris-heteroptera",
+  "profile": "curated",
+  "scientific_name": "Ptereleotris heteroptera",
+  "authority": "(Bleeker, 1855)",
+  "rank": "species",
+  "worms_aphia_id": 219617,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Blacktail Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spottail Dartfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blacktail Dartfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ptereleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Gudgeon Dartfish"
+      ],
+      "summary": "Peaceful open-water dartfish that hovers in pairs above a shared burrow to pick plankton. Easy to feed, but a strong jumper that needs a closed lid.",
+      "description": "On the reef this dartfish is usually met as one half of a couple. Adults are monogamous: a male and a female share a single burrow, often dug under a slab of coral rock or a piece of rubble at the foot of the reef, and they rise up to about three metres above it to catch zooplankton carried by the current, rarely drifting more than a metre or two apart. Young fish behave very differently and gather in large groups that can number in the hundreds. In a reef aquarium it brings calm, steady movement to the open water without bothering corals, shrimps or other fish, which makes it a good match for a peaceful community. It ranges from the Red Sea and East Africa across the Indo-Pacific to Hawaii, living in lagoons, bays, channels and outer slopes, usually at 5 to 15 metres. In the trade it is easily mixed up with the green gudgeon dartfish, Ptereleotris microlepis, whose own common name is also blue gudgeon, and with the blue hana goby, Ptereleotris hanae.",
+      "care": "A sound choice for a beginner with a peaceful reef of 150 litres or more, ideally with a long front-to-back open area to swim in. Every fish sold is collected from the wild. Give it a sand or rubble area with a few low caves or slabs where it can claim a burrow, and keep the top fully covered: the most common loss is a fish that leaps out when startled, through gaps around pipes and cables too. Keep one fish, a pair bought together, or a small group added on the same day in a larger tank; a newcomer added to a settled fish is often chased. Avoid boisterous tankmates such as large dottybacks or aggressive damsels, which keep it hiding.",
+      "feeding": "A plankton feeder that takes food from the water column. Offer thawed mysis, brine shrimp and mixed meaty frozen foods, and small pellets once it is settled, in small portions three to five times a day. It eats from the current in front of its shelter, so let food drift past it rather than dumping it in one spot. A fish that goes without regular meals loses weight quickly.",
+      "behaviour": "Peaceful with other species and safe with corals and invertebrates. Pairs stay close together and share one bolt-hole, diving into it at the first sign of danger. Unpaired adults of its own kind may chase each other, and newly added fish often hide for several days before they start hovering in the open."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blue gudgeon dartfish"
+      ],
+      "summary": "Peixe-dardo pacífico que paira em casal na coluna d'água acima de uma toca comum, catando plâncton. Come fácil, mas salta e exige tampa fechada.",
+      "description": "No recife, este peixe-dardo quase sempre aparece em casal. Os adultos são monogâmicos: macho e fêmea dividem uma única toca, muitas vezes cavada sob uma placa de rocha coralina ou um pedaço de cascalho na base do recife, e sobem até uns três metros acima dela para pegar o zooplâncton trazido pela correnteza, sem se afastar mais de um ou dois metros um do outro. Os jovens se comportam de outro jeito e formam grandes grupos que podem chegar a centenas de peixes. No aquário marinho, traz movimento calmo e constante para a água aberta sem mexer com corais, camarões ou outros peixes, o que o torna uma boa escolha para um reef tranquilo. Ocorre do Mar Vermelho e da África Oriental, atravessando o Indo-Pacífico, até o Havaí, em lagunas, baías, canais e encostas externas, geralmente entre 5 e 15 metros. No comércio é fácil confundi-lo com o green gudgeon dartfish, Ptereleotris microlepis, cujo nome comum também é blue gudgeon, e com o blue hana goby, Ptereleotris hanae.",
+      "care": "Uma boa opção para iniciantes com um reef tranquilo a partir de 150 litros, de preferência com bastante espaço livre para nadar. Todos os exemplares à venda são selvagens. Deixe uma área de areia ou cascalho com algumas tocas baixas ou placas de rocha onde ele possa montar seu abrigo, e mantenha o aquário totalmente tampado: a perda mais comum é o peixe que salta quando se assusta, inclusive por frestas ao redor de canos e cabos. Mantenha um exemplar, um casal comprado junto ou um pequeno grupo colocado no mesmo dia num aquário maior; um recém-chegado colocado com um peixe já instalado costuma ser perseguido. Evite companheiros agitados, como pseudocromídeos grandes ou donzelas agressivas, que o deixam escondido.",
+      "feeding": "Come plâncton na coluna d'água. Ofereça mysis, artêmia e misturas carnívoras congeladas, já descongeladas, e ração em grânulos pequenos depois que ele estiver adaptado, em porções pequenas de três a cinco vezes ao dia. Ele se alimenta na correnteza em frente ao abrigo, então deixe a comida passar por ele em vez de jogar tudo num ponto só. Sem refeições regulares, perde peso rápido.",
+      "behaviour": "Pacífico com outras espécies e seguro com corais e invertebrados. O casal fica sempre próximo e divide o mesmo esconderijo, onde mergulha ao primeiro sinal de perigo. Adultos da mesma espécie sem par podem se perseguir, e peixes recém-colocados costumam ficar escondidos por vários dias antes de começar a pairar na água aberta."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
