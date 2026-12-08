@@ -106,5 +106,25 @@
       "colour": "Galhos de marrom a creme com pontas mais claras."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "anacropora-puertogalerae-hero-01",
+      "role": "hero",
+      "file": "media/anacropora-puertogalerae/hero-01-fc359550.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Long, thin cream-tan branches of Anacropora puertogalerae covered with short blunt spines on a reef.",
+        "pt-BR": "Ramos longos e finos, creme-castanhos, de Anacropora puertogalerae cobertos de espinhos curtos e rombos num recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
