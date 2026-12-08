@@ -1,0 +1,110 @@
+{
+  "id": "anacropora-puertogalerae",
+  "profile": "curated",
+  "scientific_name": "Anacropora puertogalerae",
+  "authority": "Nemenzo, 1964",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 289242,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Anacropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Anacropora puertogalerae"
+      ],
+      "summary": "A very fragile Anacropora of shallow Indo-Pacific reefs, named after Puerto Galera in the Philippines. Rare in the trade.",
+      "description": "A briar coral named after Puerto Galera in the Philippines, described by the Filipino coral taxonomist Francisco Nemenzo in 1964. Like all Anacropora it has no axial corallite at its branch tips, which sets it apart from Acropora. It lives on shallow reefs at about 5 to 20 m across the Indo-Pacific, from the Maldives, the Andaman Islands and Rodrigues to Japan, eastern Australia, Fiji and Vanuatu. It is very fragile and particularly vulnerable to bleaching, disease and the loss of reef habitat. It is seldom sold under its own name; most Anacropora in the trade are sold by strain name or as Anacropora only. It is commonly confused with Anacropora forbesi and Anacropora spinosa.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more who already keeps small-polyp stony corals. Give it moderate to strong light, about 150 to 300 PAR, and moderate to strong flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle of the rockwork, on a ledge where nothing can fall on it, with about 15 cm to its neighbours. The branches are thin and brittle, so the most common problem is breakage when the colony is moved, bumped by a fish or snail, or knocked over during maintenance. Broken pieces usually keep growing if they are glued down.",
+      "feeding": "It gets most of its energy from its symbiotic algae. Fine coral foods, rotifers, copepods or phytoplankton dosed into the water a few times a week help growth; it tolerates a little more nutrient in the water than most Acropora.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. Its small polyps are often extended during the day. In the aquarium it is propagated by cutting or snapping off branches.",
+      "colour": "Brown to cream branches with paler tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anacropora puertogalerae"
+      ],
+      "summary": "Uma Anacropora muito frágil de recifes rasos do Indo-Pacífico, batizada em homenagem a Puerto Galera, nas Filipinas. Rara no comércio.",
+      "description": "Um coral do gênero Anacropora batizado em homenagem a Puerto Galera, nas Filipinas, e descrito pelo taxonomista filipino Francisco Nemenzo em 1964. Como todas as Anacroporas, não tem coralito axial na ponta dos galhos, o que a separa da Acropora. Vive em recifes rasos, entre uns 5 e 20 m, por todo o Indo-Pacífico, das Maldivas, das Ilhas Andaman e de Rodrigues ao Japão, ao leste da Austrália, a Fiji e a Vanuatu. É muito frágil e especialmente vulnerável ao branqueamento, a doenças e à perda de habitat nos recifes. Raramente é vendida com o próprio nome; a maioria das Anacroporas do comércio é vendida pelo nome da linhagem ou só como Anacropora. É confundida com Anacropora forbesi e Anacropora spinosa.",
+      "care": "Indicada para quem tem um aquário marinho estável, a partir de 100 litros, e já mantém corais SPS. Ofereça luz de moderada a forte, entre 150 e 300 de PAR, e fluxo de moderado a forte, e mantenha cálcio, alcalinidade e magnésio estáveis. Coloque-a na parte média da rocha, numa saliência onde nada possa cair sobre ela, com uns 15 cm de distância dos vizinhos. Os galhos são finos e quebradiços, então o problema mais comum é a quebra ao mover a colônia, numa batida de peixe ou caramujo ou durante a manutenção. Pedaços quebrados costumam continuar crescendo se forem colados de volta.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton dosados na água algumas vezes por semana ajudam no crescimento; tolera um pouco mais de nutrientes na água que a maioria das Acroporas.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. Os pólipos pequenos costumam ficar abertos durante o dia. No aquário é propagada cortando ou quebrando galhos.",
+      "colour": "Galhos de marrom a creme com pontas mais claras."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "acropora-spathulata",
+  "profile": "curated",
+  "scientific_name": "Acropora spathulata",
+  "authority": "(Brook, 1891)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 430654,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora spathulata"
+      ],
+      "summary": "Little-documented Indo-Pacific Acropora seen in the hobby mostly as aquacultured frags. Needs strong light and a stable, mature SPS tank.",
+      "description": "One of the less documented members of a huge genus. Brook described it in 1891, and its name is Latin for spatula-shaped. Like almost all Acropora it is an Indo-Pacific reef builder, but published detail on its range and habitat is thin, and identifying Acropora to species from a frag is hard even for specialists. In the hobby it is known mainly through aquacultured frags sold under its species name or under trade names such as Eternal, and those frags are what most reef keepers will ever see of it.",
+      "care": "For keepers with a mature, very stable SPS tank of 150 litres or more. Give it strong light, about 250 to 450 PAR, in the middle or upper part of the rockwork, and moderate to strong, changing flow. Keep calcium, alkalinity and magnesium steady, and acclimate new frags to full light over a few weeks. Leave about 15 cm to its neighbours. Choose aquacultured frags. The most common problem is instability: swings in alkalinity or temperature can strip tissue from the base within days. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the sugars made by its symbiotic algae. Small amounts of fine coral food, rotifers, copepods or phytoplankton support growth, provided nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles, and large-polyp stony corals and soft corals sting it easily. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Aquacultured frags come in greens, browns and purples; the colour depends heavily on the strain and the lighting."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora spathulata"
+      ],
+      "summary": "Acropora do Indo-Pacífico pouco documentada, vista no hobby sobretudo como frags de aquicultura. Precisa de luz forte e aquário SPS estável e maduro.",
+      "description": "Um dos membros menos documentados de um gênero enorme. Brook a descreveu em 1891, e o nome significa, em latim, em forma de espátula. Como quase todas as Acropora, é uma construtora de recifes do Indo-Pacífico, mas há pouca informação publicada sobre sua distribuição e seu hábitat, e identificar uma Acropora até a espécie a partir de um frag é difícil até para especialistas. No hobby é conhecida principalmente por frags de aquicultura vendidos com o nome da espécie ou com nomes comerciais como Eternal, e são esses frags que a maioria dos aquaristas vai ver dela.",
+      "care": "Para quem tem um aquário SPS maduro e muito estável, a partir de 150 litros. Ofereça luz forte, cerca de 250 a 450 de PAR, na parte média ou alta da rocha, e fluxo de moderado a forte, variável. Mantenha cálcio, alcalinidade e magnésio estáveis e aclimate frags novos à luz total ao longo de algumas semanas. Deixe uns 15 cm até os vizinhos. Prefira frags de aquicultura. O problema mais comum é a instabilidade: oscilações de alcalinidade ou temperatura podem tirar tecido da base em poucos dias. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas simbiontes. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Frags de aquicultura em verdes, marrons e roxos; a cor depende muito da linhagem e da iluminação."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-spathulata--eternal",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "pink",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Eternal Acropora"
+          ],
+          "summary": "Magenta to pink-purple body with yellow-green corallite lips and aqua-blue branch tips; one photo reads deep red.",
+          "description": "Photos show a magenta to pink-purple body with yellow to lime-green corallite lips and aqua or light blue tips. Close-ups show the yellow-green rims most strongly; colony shots look mostly magenta with blue tips, and one shot under whiter light reads deep red with pale tips. The name is a loose trade name and the pink-purple shifts toward red or violet depending on lighting, so judge the coral, not the name."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Eternal"
+          ],
+          "summary": "Corpo magenta a rosa-arroxeado com bordas dos coralitos verde-amareladas e pontas dos galhos azul-água; uma foto aparece vermelho-escura.",
+          "description": "As fotos mostram um corpo magenta a rosa-arroxeado com bordas dos coralitos amarelas a verde-limão e pontas azul-água ou azul-claras. Os closes mostram melhor as bordas verde-amareladas; as fotos de colônia parecem quase todas magenta com pontas azuis, e uma foto sob luz mais branca aparece vermelho-escura com pontas claras. O nome é comercial e usado de forma livre, e o rosa-roxo puxa para vermelho ou violeta conforme a luz, então avalie o coral e não o nome."
+        }
+      }
+    }
+  ]
+}

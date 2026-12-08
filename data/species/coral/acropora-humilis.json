@@ -1,0 +1,126 @@
+{
+  "id": "acropora-humilis",
+  "profile": "curated",
+  "scientific_name": "Acropora humilis",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207094,
+  "other_names": [
+    {
+      "name": "Finger Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "cream",
+    "blue",
+    "brown",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 300,
+      "max": 500
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora humilis",
+        "Finger Coral"
+      ],
+      "summary": "Reef-flat Acropora with thick, tapering finger-like branches, often with pale or blue tips. Needs intense light, strong flow and a stable SPS tank.",
+      "description": "A coral of the shallowest, most exposed parts of the reef. It grows on upper reef flats and slopes down to about 12 metres, where its thick, tapering branches stand up like fingers, which gives it the common name finger coral. James Dwight Dana described it in 1846 as Madrepora humilis, from the Latin for low. Its range is very wide, from the Red Sea and the Gulf of Aden across the Indian Ocean and Southeast Asia to Japan, Palau, the Mariana Islands, Johnston Atoll, the northwestern Hawaiian Islands and Pitcairn. The IUCN rates it Near Threatened, and it is one of the species exported to the aquarium trade. It is commonly confused with Acropora gemmifera and Acropora digitifera.",
+      "care": "For keepers with a mature, very stable SPS tank of 150 litres or more. As a reef-flat species it belongs high in the tank under intense light, about 300 to 500 PAR, with strong, turbulent flow. Keep calcium, alkalinity and magnesium steady and raise new frags to full light over a few weeks. Leave about 15 cm to its neighbours. Choose aquacultured frags when available. The most common problem is instability: swings in alkalinity or temperature can strip tissue from the base within days. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the sugars made by its symbiotic algae. Small amounts of fine coral food, rotifers, copepods or phytoplankton support growth, provided nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles, and large-polyp stony corals and soft corals sting it easily. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Cream, blue, brown or purple fingers with cream or blue tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora humilis",
+        "Coral-dedo"
+      ],
+      "summary": "Acropora de platô recifal com galhos grossos em forma de dedo, muitas vezes de pontas claras ou azuis. Precisa de luz intensa, fluxo forte e aquário estável.",
+      "description": "Um coral das partes mais rasas e expostas do recife. Cresce nos platôs superiores e nas encostas até cerca de 12 metros, onde seus galhos grossos e afilados se erguem como dedos, o que lhe rendeu o nome popular de coral-dedo. James Dwight Dana a descreveu em 1846 como Madrepora humilis, do latim para baixo. Sua distribuição é muito ampla, do mar Vermelho e do golfo de Áden, passando pelo oceano Índico e pelo Sudeste Asiático, até o Japão, Palau, as ilhas Marianas, o atol Johnston, o noroeste do Havaí e Pitcairn. A IUCN a classifica como Quase Ameaçada, e ela está entre as espécies exportadas para o aquarismo. É confundida com Acropora gemmifera e Acropora digitifera.",
+      "care": "Para quem tem um aquário SPS maduro e muito estável, a partir de 150 litros. Como espécie de platô recifal, fica no alto do aquário, sob luz intensa, cerca de 300 a 500 de PAR, com fluxo forte e turbulento. Mantenha cálcio, alcalinidade e magnésio estáveis e leve frags novos à luz total ao longo de algumas semanas. Deixe uns 15 cm até os vizinhos. Prefira frags de aquicultura quando houver. O problema mais comum é a instabilidade: oscilações de alcalinidade ou temperatura podem tirar tecido da base em poucos dias. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas simbiontes. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Dedos creme, azuis, marrons ou roxos com pontas creme ou azuis."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

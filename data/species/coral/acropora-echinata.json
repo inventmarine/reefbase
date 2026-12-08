@@ -98,8 +98,8 @@
   "content": {
     "en": {
       "common_names": [
-        "Bottlebrush Acropora",
-        "Acropora echinata"
+        "Acropora echinata",
+        "Bottlebrush Acropora"
       ],
       "summary": "Bottlebrush Acropora with thin, densely packed branchlets. Delicate SPS coral for experienced keepers with very stable water.",
       "description": "A coral whose name came and went. James Dwight Dana described it in 1846 as Madrepora echinata, later authors folded it into other species twice, and only later was it recognised again as a species of its own. It belongs to the bottlebrush Acropora, whose main branches carry many short, fine side branchlets, a growth form that reef keepers prize for its soft, feathery look and that sets it apart from the thick-branched species. In the wild it lives in clear, sheltered water between about 8 and 25 m, on reef slopes, sandy slopes and lagoon floors, from the Indian Ocean through Southeast Asia, Japan and Australia to Palau and the Marshall Islands. It handles warm water poorly: in the 1998 bleaching event every colony recorded in Palau was affected, and the IUCN Red List classes it as threatened. In the aquarium trade it is sold as frags of named colour strains, among them the Hawkins echinata. It is commonly confused with other bottlebrush species such as Acropora carduus.",
@@ -110,8 +110,8 @@
     },
     "pt-BR": {
       "common_names": [
-        "Acropora bottlebrush",
-        "Acropora echinata"
+        "Acropora echinata",
+        "Acropora bottlebrush"
       ],
       "summary": "Acropora bottlebrush com ramos finos e muito densos. Coral SPS delicado para aquaristas experientes com água bem estável.",
       "description": "Um coral cujo nome foi e voltou. James Dwight Dana o descreveu em 1846 como Madrepora echinata, autores posteriores o juntaram a outras espécies duas vezes, e só depois ele voltou a ser reconhecido como espécie própria. Faz parte das Acropora bottlebrush, cujos ramos principais têm muitos ramos laterais curtos e finos, uma forma de crescimento que os aquaristas valorizam pelo aspecto macio, como uma pena, e que a separa das espécies de ramos grossos. Na natureza vive em águas claras e abrigadas, entre uns 8 e 25 m, em encostas de recife, encostas de areia e fundos de laguna, do Oceano Índico ao Sudeste Asiático, Japão e Austrália, até Palau e as Ilhas Marshall. Tolera mal a água quente: no branqueamento de 1998, todas as colônias registradas em Palau foram afetadas, e a Lista Vermelha da IUCN a classifica como ameaçada. No comércio é vendida como frags de linhagens de cor com nome próprio, entre elas a Hawkins echinata. É confundida com outras espécies bottlebrush, como Acropora carduus.",
@@ -121,5 +121,33 @@
       "colour": "Ramos brancos ou creme com pontas azuis ou roxas; algumas colônias são inteiramente azuis."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-echinata--hawkins",
+      "kind": "morph",
+      "colors": [
+        "teal",
+        "green",
+        "blue",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Hawkins Acropora"
+          ],
+          "summary": "Teal to blue-green branches with long, thin bottlebrush branchlets and purple-blue to lavender tips.",
+          "description": "Photos show a bushy colony of slender branches in teal, aqua or green, with blue, purple or lavender growth tips; some colonies look mostly green, others mostly blue. Thicker frags show the same mint-to-teal body with violet tips. Hawkins is a trade name applied loosely, and the colours change a lot with lighting, so judge the coral and not the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Hawkins"
+          ],
+          "summary": "Ramos verde-azulados a azul-esverdeados com raminhos longos e finos, tipo escova, e pontas azul-arroxeadas a lavanda.",
+          "description": "As fotos mostram uma colônia cheia de ramos finos em verde-azulado, água-marinha ou verde, com pontas azuis, roxas ou lavanda; algumas colônias parecem quase todas verdes, outras quase todas azuis. Frags mais grossos mostram o mesmo corpo verde-menta a verde-azulado com pontas violeta. Hawkins é um nome comercial usado sem rigor, e as cores mudam muito com a iluminação, então avalie o coral e não o rótulo."
+        }
+      }
+    }
+  ]
 }

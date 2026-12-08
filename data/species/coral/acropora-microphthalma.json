@@ -1,0 +1,116 @@
+{
+  "id": "acropora-microphthalma",
+  "profile": "curated",
+  "scientific_name": "Acropora microphthalma",
+  "authority": "(Verrill, 1869)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207046,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "grey",
+    "brown",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 40,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 400
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora microphthalma"
+      ],
+      "summary": "Thicket-forming Acropora with slender, straight branches that tolerates turbid water in the wild. Demanding; needs a stable, mature SPS tank.",
+      "description": "An Acropora that does not insist on crystal-clear water. Where many of its relatives favour clean reef crests, this one also grows in turbid water and sandy lagoons as well as on upper reef slopes, at about 5 to 25 metres. Its colonies are small and tree-like with slender, straight branches, and they often grow together into thickets. The name, from the Greek for small eye, refers to its tiny corallites. It is widespread, from the Red Sea and the Gulf of Aden across the Indian Ocean and Southeast Asia to Japan, the central Pacific and the Line Islands. The IUCN rates it Near Threatened: it is common, and its main threats are the ones facing all reef corals, warming seas and reef damage.",
+      "care": "For keepers with a mature, very stable SPS tank of 200 litres or more, since its branches spread into thickets. Give it strong light, about 200 to 400 PAR, in the middle or upper part of the rockwork, with moderate to strong, changing flow that reaches between the branches. Keep calcium, alkalinity and magnesium steady and acclimate new frags to full light over a few weeks. Leave about 15 cm to its neighbours. Choose aquacultured frags when available. The most common problem is instability: swings in alkalinity or temperature can strip tissue from the base within days. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the sugars made by its symbiotic algae. Small amounts of fine coral food, rotifers, copepods or phytoplankton support growth, provided nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles, and large-polyp stony corals and soft corals sting it easily. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Usually pale grey, sometimes pale brown or cream, on slender straight branches."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora microphthalma"
+      ],
+      "summary": "Acropora que forma moitas de galhos finos e retos e, na natureza, tolera água turva. Exigente; precisa de aquário SPS estável e maduro.",
+      "description": "Uma Acropora que não exige água cristalina. Enquanto muitas parentes preferem cristas de recife limpas, esta cresce também em água turva e em lagunas arenosas, além das encostas superiores, entre cerca de 5 e 25 metros. As colônias são pequenas e arborescentes, com galhos finos e retos, e muitas vezes se juntam em moitas. O nome, do grego para olho pequeno, se refere aos coralitos minúsculos. É amplamente distribuída, do mar Vermelho e do golfo de Áden, passando pelo oceano Índico e pelo Sudeste Asiático, até o Japão, o Pacífico central e as ilhas Line. A IUCN a classifica como Quase Ameaçada: é comum, e as principais ameaças são as mesmas de todos os corais de recife, o aquecimento dos mares e a destruição dos recifes.",
+      "care": "Para quem tem um aquário SPS maduro e muito estável, a partir de 200 litros, já que os galhos formam moitas. Ofereça luz forte, cerca de 200 a 400 de PAR, na parte média ou alta da rocha, com fluxo de moderado a forte, variável, que chegue entre os galhos. Mantenha cálcio, alcalinidade e magnésio estáveis e aclimate frags novos à luz total ao longo de algumas semanas. Deixe uns 15 cm até os vizinhos. Prefira frags de aquicultura quando houver. O problema mais comum é a instabilidade: oscilações de alcalinidade ou temperatura podem tirar tecido da base em poucos dias. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas simbiontes. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Geralmente cinza-claro, às vezes marrom-claro ou creme, em galhos finos e retos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

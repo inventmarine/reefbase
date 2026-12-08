@@ -1,0 +1,276 @@
+{
+  "id": "anacropora-sp",
+  "profile": "curated",
+  "scientific_name": "Anacropora sp.",
+  "authority": "Ridley, 1884",
+  "rank": "genus",
+  "family": "Acroporidae",
+  "worms_aphia_id": 206932,
+  "other_names": [
+    {
+      "name": "Briar Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Anacropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "red",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Anacropora"
+      ],
+      "summary": "Fine-branched relatives of Acropora without a polyp at the branch tips. Faster-growing and more nutrient-tolerant than most SPS, but brittle.",
+      "description": "A close relative of Acropora that is missing the one feature Acropora is named for: the large axial corallite at the tip of every branch. Its small, scattered polyps make it look like a finely branched Montipora instead. The genus was named by Ridley in 1884, and WoRMS accepts eight species. In the wild these are corals of muddy, turbid water and soft bottoms between reefs rather than of the clear reef crest, where they form small, fragile colonies of thin branches, and the common species can spread into lawn-like patches. That background makes them more forgiving of nutrients than most small-polyp stony corals, and reef keepers grow them from aquacultured frags sold under strain names such as TNT, Goldenrod, Green Goblin, Tropicana, The Thing and Electric Lemonade. Records sold only as Anacropora, without a species, are covered here. They are commonly confused with Montipora and with thin-branched Acropora.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more who already keeps small-polyp stony corals. Give it moderate to strong light, about 150 to 300 PAR, and moderate to strong flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle of the rockwork, on a ledge where nothing can fall on it, with about 15 cm to its neighbours. The branches are thin and brittle, so the most common problem is breakage when the colony is moved, bumped by a fish or snail, or knocked over during maintenance. Broken pieces usually keep growing if they are glued down.",
+      "feeding": "It gets most of its energy from its symbiotic algae. Fine coral foods, rotifers, copepods or phytoplankton dosed into the water a few times a week help growth; it tolerates a little more nutrient in the water than most Acropora.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. Its small polyps are often extended during the day. In the aquarium it is propagated by cutting or snapping off branches.",
+      "colour": "Light brown with pale tips in the wild; aquacultured strains are neon green, yellow or red, with polyps of the same or a contrasting colour."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anacropora"
+      ],
+      "summary": "Parentes da Acropora com galhos finos e sem pólipo na ponta dos galhos. Crescem mais rápido e toleram mais nutrientes que a maioria dos SPS, mas quebram fácil.",
+      "description": "Uma parente próxima da Acropora à qual falta justamente o que dá nome à Acropora: o grande coralito axial na ponta de cada galho. Os pólipos pequenos e espalhados a fazem parecer uma Montipora de galhos finos. O gênero foi descrito por Ridley em 1884, e o WoRMS aceita oito espécies. Na natureza são corais de águas turvas e lamacentas e de fundos moles entre os recifes, e não da crista do recife, onde formam colônias pequenas e frágeis de galhos finos; a espécie mais comum pode se espalhar em manchas que lembram um gramado. Essa origem as torna mais tolerantes a nutrientes que a maioria dos corais SPS, e os aquaristas as cultivam a partir de frags de aquicultura vendidos com nomes de linhagem como TNT, Goldenrod, Green Goblin, Tropicana, The Thing e Electric Lemonade. Exemplares vendidos só como Anacropora, sem espécie, ficam neste registro. São confundidas com Montipora e com Acroporas de galhos finos.",
+      "care": "Indicada para quem tem um aquário marinho estável, a partir de 100 litros, e já mantém corais SPS. Ofereça luz de moderada a forte, entre 150 e 300 de PAR, e fluxo de moderado a forte, e mantenha cálcio, alcalinidade e magnésio estáveis. Coloque-a na parte média da rocha, numa saliência onde nada possa cair sobre ela, com uns 15 cm de distância dos vizinhos. Os galhos são finos e quebradiços, então o problema mais comum é a quebra ao mover a colônia, numa batida de peixe ou caramujo ou durante a manutenção. Pedaços quebrados costumam continuar crescendo se forem colados de volta.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton dosados na água algumas vezes por semana ajudam no crescimento; tolera um pouco mais de nutrientes na água que a maioria das Acroporas.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. Os pólipos pequenos costumam ficar abertos durante o dia. No aquário é propagada cortando ou quebrando galhos.",
+      "colour": "Marrom-claro com pontas claras na natureza; linhagens de aquicultura são verde-neon, amarelas ou vermelhas, com pólipos da mesma cor ou contrastantes."
+    }
+  },
+  "variants": [
+    {
+      "id": "anacropora-sp--tnt",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "orange",
+        "pink",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "TNT Anacropora"
+          ],
+          "summary": "Red to orange-red branches with pale pink to white tips and small polyps of the same red, on a thin, spiky branching colony.",
+          "description": "Photos show a solid red to orange-red coral with paler pink or white growth tips and bumpy corallites along the branches. Some colonies read clearly orange with cream tips, others deep red or pinkish red under blue light. It is the only red strain in this group; Tropicana can also look orange but carries green polyps that TNT lacks. Strain names on Anacropora are trade names used loosely and the colour shifts a lot with lighting, so go by the coral in front of you rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora TNT"
+          ],
+          "summary": "Galhos vermelhos a vermelho-alaranjados com pontas rosa-claras a brancas e pólipos pequenos do mesmo vermelho, numa colônia fina e espinhosa.",
+          "description": "As fotos mostram um coral vermelho a vermelho-alaranjado, com pontas de crescimento mais claras, rosadas ou brancas, e coralitos salientes ao longo dos galhos. Algumas colônias aparecem bem laranja com pontas creme, outras vermelho-escuras ou vermelho-rosadas sob luz azul. É a única linhagem vermelha deste grupo; a Tropicana também pode parecer laranja, mas tem pólipos verdes que a TNT não tem. Nomes de linhagem em Anacropora são nomes comerciais usados de forma livre e a cor muda bastante com a iluminação, então avalie o coral e não o nome."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--goldenrod",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Goldenrod Anacropora"
+          ],
+          "summary": "Golden-yellow to yellow-green branches dotted with darker green to purple corallites, often with pale yellow or white tips.",
+          "description": "Goldenrod, a name for a golden-yellow colour, fits the photos: thin yellow branches covered in small dark green, brown or purple-tinged polyp openings that give a speckled look. Some colonies lean lime-green, and close-ups show paler tips and lilac rims around the polyps. The dark speckling separates it from The Thing, whose yellow-green branches are smoother and lighter. Like all Anacropora strain names it is applied loosely by sellers, and photo colours depend heavily on the lights, so trust the coral more than the tag."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Goldenrod"
+          ],
+          "summary": "Galhos amarelo-dourados a amarelo-esverdeados pontilhados de coralitos verde-escuros a roxos, muitas vezes com pontas amarelo-claras ou brancas.",
+          "description": "Goldenrod é o nome de um tom amarelo-dourado, e as fotos combinam: galhos finos amarelos cobertos de pequenas aberturas de pólipos verde-escuras, marrons ou arroxeadas, que dão um aspecto pintado. Algumas colônias puxam para o verde-limão, e fotos de perto mostram pontas mais claras e bordas lilás em volta dos pólipos. O pontilhado escuro a diferencia da The Thing, de galhos amarelo-esverdeados mais lisos e claros. Como todo nome de linhagem de Anacropora, é usado de forma livre pelos vendedores, e a cor nas fotos depende muito da iluminação, então confie mais no coral que na etiqueta."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--green-goblin",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "blue",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Goblin Anacropora"
+          ],
+          "summary": "Neon to lime-green branches with small green polyps and blue to pale tips; some colonies have a pinkish base.",
+          "description": "Photos show a vivid neon-green coral, from emerald to lime or yellow-green, with fine branches and blue-tinged or pale growth tips. Some pieces show a pink to lavender base below the green, and under white light a frag looks pale green over a pink-beige skeleton. It is greener and less speckled than Goldenrod, and less yellow than The Thing. Strain names are loose trade labels and colours swing with the lighting, so judge the colony itself rather than what it is called."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Green Goblin"
+          ],
+          "summary": "Galhos verde-neon a verde-limão com pólipos verdes pequenos e pontas azuladas ou claras; algumas colônias têm a base rosada.",
+          "description": "As fotos mostram um coral verde-neon intenso, do esmeralda ao verde-limão ou amarelo-esverdeado, com galhos finos e pontas de crescimento azuladas ou claras. Algumas peças têm a base rosa a lavanda abaixo do verde, e sob luz branca um frag aparece verde-claro sobre um esqueleto rosa-bege. É mais verde e menos pintada que a Goldenrod, e menos amarela que a The Thing. Nomes de linhagem são rótulos comerciais soltos e as cores variam com a iluminação, então avalie a colônia e não o nome."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--tropicana",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "yellow",
+        "green",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Tropicana Anacropora"
+          ],
+          "summary": "Orange to golden branches with pale cream to white tips and bright green polyps scattered along them.",
+          "description": "The look is consistent across photos: an orange, apricot or golden-yellow base with blunt, pale tips and contrasting green polyps that stand out when extended. Some colonies are more yellow, others closer to salmon or red-orange. The green polyps on an orange body set it apart from TNT, which is red with polyps of the same colour. As with every Anacropora strain, the name is a trade label used loosely and colours depend on the lighting, so look at the coral, not the name."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Tropicana"
+          ],
+          "summary": "Galhos laranja a dourados com pontas creme-claras a brancas e pólipos verde-vivos espalhados por eles.",
+          "description": "O visual é constante nas fotos: base laranja, damasco ou amarelo-dourada, pontas rombudas e claras e pólipos verdes contrastantes, bem visíveis quando abertos. Algumas colônias são mais amarelas, outras quase salmão ou vermelho-alaranjadas. Os pólipos verdes sobre o corpo laranja a separam da TNT, que é vermelha com pólipos da mesma cor. Como em toda linhagem de Anacropora, o nome é um rótulo comercial usado de forma livre e as cores dependem da iluminação, então olhe o coral, não o nome."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--the-thing",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "The Thing Anacropora"
+          ],
+          "summary": "Bright yellow to yellow-green branches with raised corallites tipped pale yellow to white; frags often thick Y-shaped forks.",
+          "description": "Most photos show a bright lemon-yellow to chartreuse coral with bumpy corallites whose rims and the branch tips are paler, almost white. One photo shows a more clearly green colony with thin branches. Its yellow is lighter and smoother than Goldenrod's speckled look, and more yellow than Green Goblin. Only five photos were found, and strain names on Anacropora are loose trade names whose look changes with lighting, so let the coral, not the tag, decide."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora The Thing"
+          ],
+          "summary": "Galhos amarelo-vivos a amarelo-esverdeados com coralitos salientes de ponta amarelo-clara a branca; os frags costumam ser forquilhas grossas em Y.",
+          "description": "A maioria das fotos mostra um coral amarelo-limão a verde-amarelado vivo, com coralitos salientes cujas bordas, assim como as pontas dos galhos, são mais claras, quase brancas. Uma foto mostra uma colônia nitidamente mais verde e de galhos finos. O amarelo é mais claro e liso que o aspecto pintado da Goldenrod, e mais amarelo que o da Green Goblin. Só cinco fotos foram encontradas, e nomes de linhagem em Anacropora são nomes comerciais soltos cujo visual muda com a iluminação, então deixe o coral decidir, não a etiqueta."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--electric-lemonade",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "pink",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Electric Lemonade Anacropora"
+          ],
+          "summary": "Lime-green to lemon-yellow branches with pale green polyps fading to a pink-white base; few reliable photos found.",
+          "description": "Only three photos were found. They show neon lime-green to lemon-yellow branches, in keeping with the lemonade name, with pale polyps and a base that fades to pinkish white. One colony is more yellow on a whitish base, another vivid green with a pink lower half, closer to some Green Goblin photos. With so few pictures and a trade name that sellers apply loosely, and colours that shift with lighting, judge the coral rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Electric Lemonade"
+          ],
+          "summary": "Galhos verde-limão a amarelo-limão com pólipos verde-claros e base que clareia para branco-rosado; poucas fotos confiáveis encontradas.",
+          "description": "Só três fotos foram encontradas. Elas mostram galhos verde-limão neon a amarelo-limão, combinando com o nome de limonada, com pólipos claros e uma base que clareia para branco-rosado. Uma colônia é mais amarela sobre base esbranquiçada, outra verde-viva com a metade de baixo rosa, parecida com algumas fotos da Green Goblin. Com tão poucas imagens, um nome comercial usado de forma livre e cores que mudam com a luz, avalie o coral e não o rótulo."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

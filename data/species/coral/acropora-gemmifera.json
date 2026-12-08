@@ -1,0 +1,119 @@
+{
+  "id": "acropora-gemmifera",
+  "profile": "curated",
+  "scientific_name": "Acropora gemmifera",
+  "authority": "(Brook, 1892)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207097,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "purple",
+    "brown",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 300,
+      "max": 500
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora gemmifera"
+      ],
+      "summary": "Wave-swept reef-flat Acropora with thick, tapering branches and white or blue tips. Needs intense light, strong flow and a stable SPS tank.",
+      "description": "A coral built for rough water. It grows on exposed upper reef flats and slopes from about 1 to 15 metres, where waves break, in digitate colonies of thick, tapering branches. Brook described it in 1892 as Madrepora gemmifera, from the Latin for bud-bearing. It is found from the Red Sea and the Gulf of Aden across the Indian Ocean, Southeast Asia and Australia to Japan, the central Pacific and the northwestern Hawaiian Islands. The IUCN Red List rates it Least Concern, though its numbers are thought to be falling with reefs in general. A distinctive detail is the dark grey corallites with white rims. It is commonly confused with Acropora humilis and Acropora samoensis.",
+      "care": "For keepers with a mature, very stable SPS tank of 150 litres or more. As a species of exposed reef flats it belongs high in the tank under intense light, about 300 to 500 PAR, with strong, turbulent flow. Keep calcium, alkalinity and magnesium steady and raise new frags to full light over a few weeks. Leave about 15 cm to its neighbours. Choose aquacultured frags when available. The most common problem is instability: swings in alkalinity or temperature can strip tissue from the base within days. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the sugars made by its symbiotic algae. Small amounts of fine coral food, rotifers, copepods or phytoplankton support growth, provided nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles, and large-polyp stony corals and soft corals sting it easily. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Blue, brown, cream or purple branches with white or blue tips; corallites dark grey with white rims."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora gemmifera"
+      ],
+      "summary": "Acropora de platô recifal batido por ondas, com galhos grossos e afilados de pontas brancas ou azuis. Precisa de luz intensa, fluxo forte e aquário estável.",
+      "description": "Um coral feito para água agitada. Cresce nos platôs superiores expostos e nas encostas, de cerca de 1 a 15 metros, onde as ondas quebram, em colônias digitadas de galhos grossos e afilados. Brook a descreveu em 1892 como Madrepora gemmifera, do latim para que porta brotos. Ocorre do mar Vermelho e do golfo de Áden, passando pelo oceano Índico, Sudeste Asiático e Austrália, até o Japão, o Pacífico central e o noroeste do Havaí. A Lista Vermelha da IUCN a classifica como Pouco Preocupante, embora se acredite que suas populações estejam caindo junto com os recifes em geral. Um detalhe marcante são os coralitos cinza-escuros de borda branca. É confundida com Acropora humilis e Acropora samoensis.",
+      "care": "Para quem tem um aquário SPS maduro e muito estável, a partir de 150 litros. Como espécie de platôs expostos, fica no alto do aquário, sob luz intensa, cerca de 300 a 500 de PAR, com fluxo forte e turbulento. Mantenha cálcio, alcalinidade e magnésio estáveis e leve frags novos à luz total ao longo de algumas semanas. Deixe uns 15 cm até os vizinhos. Prefira frags de aquicultura quando houver. O problema mais comum é a instabilidade: oscilações de alcalinidade ou temperatura podem tirar tecido da base em poucos dias. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas simbiontes. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Galhos azuis, marrons, creme ou roxos com pontas brancas ou azuis; coralitos cinza-escuros de borda branca."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

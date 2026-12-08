@@ -1,0 +1,110 @@
+{
+  "id": "acropora-austera",
+  "profile": "curated",
+  "scientific_name": "Acropora austera",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207052,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 40,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "summary": "Fast-growing branching Acropora of the Indo-Pacific. Rarely named in the trade; needs strong light, flow and very stable water.",
+      "description": "A widespread Acropora that seldom carries its own name in the trade. James Dwight Dana described it in 1846, and records place it from the Red Sea and the coasts of Mozambique, Madagascar and South Africa across the Indian Ocean to Australia and as far as Kingman Reef in the central Pacific. It is a fast-growing branching species whose young disperse in ocean currents, like those of other broadcast-spawning corals. Like all Acropora it is listed in Appendix II of CITES.",
+      "care": "For experienced reef keepers with a mature, stable tank of 150 litres or more. Aquacultured frags settle in more easily than wild pieces. Give it strong light, about 250 to 450 PAR, and moderate to strong, varied flow. Place it in the middle or upper rockwork with about 15 cm to its neighbours, and keep calcium, alkalinity and magnesium steady. The most common problem is swings in alkalinity, which Acropora answer with tissue loss from the base or the tips.",
+      "feeding": "It relies mainly on its algae. Fine coral foods, rotifers or copepods a few times a week are optional.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is stung easily by aggressive corals. Hobbyists propagate it by cutting branch tips, which grow quickly into new colonies.",
+      "colour": "Brown or cream branches.",
+      "common_names": [
+        "Acropora austera"
+      ]
+    },
+    "pt-BR": {
+      "summary": "Acropora ramificada de crescimento rápido do Indo-Pacífico. Raramente vendida pelo nome; precisa de luz forte, fluxo e água muito estável.",
+      "description": "Uma Acropora de ampla distribuição que raramente é vendida com o próprio nome. James Dwight Dana a descreveu em 1846, e os registros a situam do Mar Vermelho e das costas de Moçambique, Madagascar e África do Sul, pelo Oceano Índico, até a Austrália e o recife Kingman, no Pacífico central. É uma espécie ramificada de crescimento rápido, cujas larvas se dispersam nas correntes, como as de outros corais que liberam gametas na água. Como toda Acropora, consta do Apêndice II da CITES.",
+      "care": "Para aquaristas experientes, com aquário maduro e estável a partir de 150 litros. Frags de aquicultura se adaptam com mais facilidade que peças selvagens. Ofereça luz forte, entre 250 e 450 de PAR, e fluxo de moderado a forte e variado. Coloque-a no meio ou no alto da rocha, com uns 15 cm até os vizinhos, e mantenha cálcio, alcalinidade e magnésio constantes. O problema mais comum são as oscilações de alcalinidade, às quais as Acroporas respondem perdendo tecido na base ou nas pontas.",
+      "feeding": "Depende principalmente das suas algas. Alimentos finos para corais, rotíferos ou copépodes algumas vezes por semana são opcionais.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais agressivos. No aquário é propagada cortando pontas de galhos, que crescem rápido como novas colônias.",
+      "colour": "Galhos marrons ou creme.",
+      "common_names": [
+        "Acropora austera"
+      ]
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

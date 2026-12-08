@@ -18,7 +18,7 @@
   const SUB = {
     dwarf_angelfish: 'Dwarf angelfish', seahorse_pipefish: 'Seahorses & pipefish', shark_ray: 'Sharks & rays', sps: 'SPS', lps: 'LPS',
     soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', ricordea: 'Ricordea',
-    acropora: 'Acropora', montipora: 'Montipora', seriatopora: 'Seriatopora', stylophora: 'Stylophora', non_photosynthetic: 'Non-photosynthetic',
+    acropora: 'Acropora', montipora: 'Montipora', seriatopora: 'Seriatopora', stylophora: 'Stylophora', anacropora: 'Anacropora', non_photosynthetic: 'Non-photosynthetic',
     host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
     shrimp: 'Shrimp', mantis_shrimp: 'Mantis shrimp', lobster: 'Lobsters', crab: 'Crabs', hermit_crab: 'Hermit crabs', snail: 'Snails',
     starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Tridacna clams', scallop: 'Scallops',
@@ -104,7 +104,7 @@
   new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { if (n.matches('a[href^="#/"]')) n.setAttribute('href', toPath(n.getAttribute('href'))); fixLinks(n); } })))
     .observe(document.documentElement, { childList: true, subtree: true });
   fixLinks(document);
-  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains)(\/|$)/;
+  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains|acropora-strains)(\/|$)/;
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
@@ -297,17 +297,26 @@
     const cover = groups.flatMap((g) => g.vs).map(heroOf).find(Boolean);
     return { groups, count, cover };
   };
-  // The zoanthid strain collection: Zoanthus and Palythoa with named trade strains, the genus with the most strains first.
+  // Strain collections: corals traded under named strains, each strain a morph variant shown with its web photos.
+  // Zoanthids group by genus (Zoanthus, Palythoa), Acropora by species (millepora, tenuis...), most strains first.
   const ZOA_SUB = 'zoanthid_palythoa';
-  const strainsOf = (all) => {
-    const groups = all.filter((s) => s.subgroup === ZOA_SUB && (s.variants || []).some(isMorph))
+  const STRAIN_COLS = [
+    { route: 'zoanthid-strains', title: 'Zoanthid strains', sub: ZOA_SUB, test: (s) => s.subgroup === ZOA_SUB, of: 'zoanthids and palys', by: 'genus', link: 'Genus and care →' },
+    { route: 'acropora-strains', title: 'Acropora strains', sub: 'acropora', test: (s) => (s.scientific_name || '').startsWith('Acropora '), of: 'Acropora', by: 'species', link: 'Species and care →' },
+  ];
+  const colOf = (s) => STRAIN_COLS.find((c) => c.test(s) && (s.variants || []).some(isMorph));
+  const strainsOf = (all, col = STRAIN_COLS[0]) => {
+    const groups = all.filter((s) => col.test(s) && (s.variants || []).some(isMorph))
       .map((s) => ({ s, vs: s.variants.filter(isMorph) }))
       .sort((a, b) => b.vs.length - a.vs.length || a.s.name.localeCompare(b.s.name));
     return { groups, count: groups.reduce((n, g) => n + g.vs.length, 0), cover: groups.map((g) => heroOf(g.s)).find(Boolean) };
   };
   // The banner that leads from a species or category to its collection page.
   const collectionPromo = (href, cover, title, text) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
-  const strainsPromo = (st) => collectionPromo('#/zoanthid-strains', st.cover, 'Zoanthid strains', `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`);
+  const strainsPromo = (st, col = STRAIN_COLS[0]) => collectionPromo(`#/${col.route}`, st.cover, col.title, col.by === 'genus'
+    ? `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`
+    : (() => { const n = st.groups.filter((g) => g.s.rank !== 'genus').length, g = st.groups.length > n;
+        return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })());
   // Genus grouping: every record whose scientific name starts with the same genus, across categories. A genus record
   // ("Stenopus sp.") is the profile for animals sold under the genus name only; the genus page lists the species.
   const genusOf = (s) => (s.scientific_name || '').split(/\s+/)[0];
@@ -379,7 +388,7 @@
 
   // Genera that get their own Group chip as well as their subgroup's (a Ricordea shows under Mushrooms and Ricordea,
   // an Acropora under SPS and Acropora). SPS genera with two or more records each get one.
-  const GENUS_SUB = { Ricordea: 'ricordea', Acropora: 'acropora', Montipora: 'montipora', Seriatopora: 'seriatopora', Stylophora: 'stylophora' };
+  const GENUS_SUB = { Ricordea: 'ricordea', Acropora: 'acropora', Montipora: 'montipora', Seriatopora: 'seriatopora', Stylophora: 'stylophora', Anacropora: 'anacropora' };
   const FILTERS = [
     { key: 'photo', title: 'Photo', get: (s) => (heroOf(s) ? 'yes' : null), label: () => 'With photo only' },
     { key: 'sub', title: 'Group', get: (s) => [s.subgroup || 'other', GENUS_SUB[s.scientific_name.split(' ')[0]]].filter(Boolean), label: subLabel, alpha: true },
@@ -459,9 +468,11 @@
     const vhits = isSearch ? variantHits(all, q) : [];
     const designer = designerOf(all);
     const strains = strainsOf(all);
+    const acroCol = STRAIN_COLS[1], acro = strainsOf(all, acroCol);
+    const acroPromo = !isSearch && cat === 'coral' && acro.count && (!sel.sub.size || sel.sub.has('sps') || sel.sub.has('acropora')) ? strainsPromo(acro, acroCol) : '';
     const promo = !isSearch && cat === 'fish' && designer.count && (!sel.sub.size || sel.sub.has('clownfish'))
       ? `<a class="promo" href="#/designer-clownfish">${designer.cover ? `<img src="${esc(designer.cover.file)}" alt="" loading="lazy">` : ''}<span><b>Designer clownfish</b><small>${designer.count} captive-bred morphs of ${designer.groups.length} clownfish, with a photo of each</small></span><i aria-hidden="true">→</i></a>`
-      : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) : '';
+      : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) + acroPromo : acroPromo;
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
       <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
@@ -591,14 +602,15 @@
     const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
     const vs = s.variants || [];
     const toCollection = s.subgroup === 'clownfish' && vs.some(isMorph) ? '<a class="panel-link" href="#/designer-clownfish">All designer clownfish →</a>'
-      : s.subgroup === ZOA_SUB && vs.some(isMorph) ? '<a class="panel-link" href="#/zoanthid-strains">All zoanthid strains →</a>' : '';
+      : colOf(s) ? `<a class="panel-link" href="#/${colOf(s).route}">All ${colOf(s).title.toLowerCase().replace('acropora', 'Acropora')} →</a>` : '';
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
-    const topPromo = s.subgroup === ZOA_SUB && vs.some(isMorph) ? strainsPromo(strainsOf(all))
+    const topPromo = colOf(s) ? strainsPromo(strainsOf(all, colOf(s)), colOf(s))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
-    // A variant without its own photo is never shown as a text-only row (strain grids keep theirs).
+    // A variant without its own photo is never shown as a text-only row; named strains always get the card grid,
+    // whose cards take their thumbnail from the strain's web photos.
     const vrows = vs.filter(heroOf);
-    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length) ? '' : vs.length >= GRID_MIN
-      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${s.subgroup === ZOA_SUB && toCollection ? `<a class="panel-link" href="#/zoanthid-strains">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
+    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length && !colOf(s)) ? '' : vs.length >= GRID_MIN || colOf(s)
+      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${colOf(s) && toCollection ? `<a class="panel-link" href="#/${colOf(s).route}">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vrows.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
     const G = genusOfAll(all, genusOf(s));
     const isRec = isGenusRec(s);
@@ -699,7 +711,7 @@
     const en = v.content?.en || {}, pt = v.content?.['pt-BR'] || {};
     const name = vName(v), m = heroOf(v);
     const designer = s.subgroup === 'clownfish' && isMorph(v);
-    const zoaStrain = s.subgroup === ZOA_SUB && isMorph(v);
+    const strainCol = isMorph(v) && colOf(s);
     const sessile = ['coral', 'anemone'].includes(s.group); // coral morphs are named trade strains, not bred lines
     setTitle(name); setActiveNav(s.group);
     const KIND = { morph: sessile ? 'Named strain' : 'Bred morph', cultivar: 'Cultivar', life_stage: 'Life stage', sex: 'Sex', locality: 'Locality form' };
@@ -718,7 +730,7 @@
     const crumb = (h, t) => `<a href="${h}" style="color:var(--navy)">${esc(t)}</a>`;
     app.innerHTML = `
       <div class="wrap">
-        <div class="crumbs" style="color:var(--muted);padding-top:20px">${crumb('#/', 'Home')} / ${crumb(`#/c/${s.group}`, INDEX.categories.find((x) => x.id === s.group)?.label || s.group)} / ${designer ? crumb('#/designer-clownfish', 'Designer clownfish') : zoaStrain ? crumb('#/zoanthid-strains', 'Zoanthid strains') : crumb(`#/c/${s.group}?sub=${s.subgroup}`, subLabel(s.subgroup))} / ${crumb(`#/s/${s.id}`, s.name)}</div>
+        <div class="crumbs" style="color:var(--muted);padding-top:20px">${crumb('#/', 'Home')} / ${crumb(`#/c/${s.group}`, INDEX.categories.find((x) => x.id === s.group)?.label || s.group)} / ${designer ? crumb('#/designer-clownfish', 'Designer clownfish') : strainCol ? crumb(`#/${strainCol.route}`, strainCol.title) : crumb(`#/c/${s.group}?sub=${s.subgroup}`, subLabel(s.subgroup))} / ${crumb(`#/s/${s.id}`, s.name)}</div>
         <div class="sp">
           <div class="sp-img">
             <div class="hero-img">${m ? `<div class="art photo" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || name)}" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}</div>
@@ -727,7 +739,7 @@
           <div class="sp-web" id="webPhotos"></div>
           ${aka.length ? `<div class="sp-names panel"><h2>Also sold as</h2><div class="names">${aka.map(({ n, lang }) => `<span>${esc(n)}${lang ? `<i>${esc(lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
-            <span class="eyebrow">${designer ? 'Designer clownfish' : zoaStrain ? 'Zoanthid strain' : 'Variant'}</span>
+            <span class="eyebrow">${designer ? 'Designer clownfish' : strainCol ? strainCol.title.replace(/s$/, '') : 'Variant'}</span>
             <div class="title-row"><h1>${esc(name)}</h1>${shareBtn(`s/${s.id}/v/${vSlug(s, v)}/`, name)}</div>
             <div class="sci">${esc(s.scientific_name)} · variant of <a href="#/s/${s.id}">${esc(s.name)}</a></div>
             ${chips ? `<div class="chips">${chips}</div>` : ''}
@@ -744,7 +756,7 @@
       </div>`;
     fillVcardThumbs(app);
     // Web photos of the strain show under its own photo; a strain without one shows them in place of the empty slot.
-    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
+    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?|acropora|acros?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
   }
 
   // Every designer clownfish morph, grouped by parent species, plus the hybrid crosses.
@@ -788,20 +800,24 @@
     fillVcardThumbs(app);
   }
 
-  // Every named zoanthid strain, grouped by genus (Zoanthus, Palythoa).
-  async function strainsPage() {
+  // Every named strain of one collection: zoanthids grouped by genus, Acropora by species.
+  const STRAIN_INTRO = {
+    'zoanthid-strains': (n) => `${n} named strains of zoanthids and palys, grouped by genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for exactly like its genus; open one to see real photos of it.`,
+    'acropora-strains': (n) => `${n} named strains of Acropora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
+  };
+  async function strainsPage(col = STRAIN_COLS[0]) {
     const all = await loadAll();
-    const { groups, count } = strainsOf(all);
-    setTitle('Zoanthid strains'); setActiveNav('coral');
+    const { groups, count } = strainsOf(all, col);
+    setTitle(col.title); setActiveNav('coral');
     const jump = groups.map(({ s, vs }) => `<button class="chip" data-jump="dc-${s.id}">${esc(s.name)}<small>${vs.length}</small></button>`).join('');
     app.innerHTML = `
-      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/coral">Corals</a> / <a href="#/c/coral?sub=${ZOA_SUB}">${esc(subLabel(ZOA_SUB))}</a> / Zoanthid strains</div>
-        <h1>Zoanthid strains</h1>
-        <p>${count} named strains of zoanthids and palys, grouped by genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for exactly like its genus; open one to see real photos of it.</p></div></div>
+      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/coral">Corals</a> / <a href="#/c/coral?sub=${col.sub}">${esc(subLabel(col.sub))}</a> / ${esc(col.title)}</div>
+        <h1>${esc(col.title)}</h1>
+        <p>${STRAIN_INTRO[col.route](count)}</p></div></div>
       <div class="wrap dc">
         ${groups.length > 1 ? `<div class="chips dc-jump">${jump}</div>` : ''}
         ${groups.map(({ s, vs }) => `<section class="dc-sec" id="dc-${s.id}">
-          <div class="dc-head"><h2><a href="#/s/${s.id}">${esc(s.name)}</a></h2><span class="sci">${esc(s.scientific_name)}</span><a class="panel-link" href="#/s/${s.id}">Genus and care →</a></div>
+          <div class="dc-head"><h2><a href="#/s/${s.id}">${esc(s.name)}</a></h2><span class="sci">${esc(s.scientific_name)}</span><a class="panel-link" href="#/s/${s.id}">${s.rank === 'genus' ? 'Genus and care →' : col.link}</a></div>
           <div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></section>`).join('')}
       </div>`;
     fillVcardThumbs(app);
@@ -944,7 +960,7 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
       else if (parts[0] === 's') await species(parts[1]);
       else if (parts[0] === 'g' && parts[1]) await genusPage(parts[1]);
       else if (parts[0] === 'designer-clownfish') await designerPage();
-      else if (parts[0] === 'zoanthid-strains') await strainsPage();
+      else if (STRAIN_COLS.some((c) => c.route === parts[0])) await strainsPage(STRAIN_COLS.find((c) => c.route === parts[0]));
       else if (parts[0] === 'about') about();
       else if (parts[0] === 'contribute') contribute();
       else if (parts[0] === 'developers') await developers();

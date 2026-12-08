@@ -113,5 +113,58 @@
     }
   },
   "media": [],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-valida--tricolor-valida",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "green",
+        "purple",
+        "teal"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Tricolor Valida"
+          ],
+          "summary": "Blue to purple branches dotted with bright green polyps, with pale blue or lavender tips.",
+          "description": "Photos show slender to medium branches in blue, purple or teal with small green polyps spread over them, and light blue to lavender growth tips. The 'tricolor' matches the three colours most photos show: blue or purple base, green polyps and pale tips. Some colonies look mostly teal-grey, one mostly purple. The name is a trade label used loosely and colours shift with the light, so go by the coral itself."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Tricolor Valida"
+          ],
+          "summary": "Ramos azuis a roxos pontilhados de pólipos verde vivo, com pontas azul-claro ou lavanda.",
+          "description": "As fotos mostram ramos finos a médios em azul, roxo ou verde-azulado com pequenos pólipos verdes espalhados, e pontas de crescimento azul-claro a lavanda. O \"tricolor\" combina com as três cores que a maioria das fotos mostra: base azul ou roxa, pólipos verdes e pontas claras. Algumas colônias parecem quase todas verde-azuladas acinzentadas, uma quase toda roxa. O nome é um rótulo comercial usado livremente e as cores mudam com a luz, então avalie o próprio coral."
+        }
+      }
+    },
+    {
+      "id": "acropora-valida--garf-bonsai",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Garf Bonsai Acropora"
+          ],
+          "summary": "Slender blue to purple branches densely covered in small neon green polyps, with blue or violet tips; grows into dense bushy colonies.",
+          "description": "Hobby sources sell it as Acropora valida. Photos agree closely: thin blue to purple branches carpeted with tiny bright green polyps, so whole colonies read as green-speckled blue bushes. Tips stay blue or violet and some colonies look greener overall when the polyps are fully open. Green Dragon and Black Sabbath Dragon also pair green polyps with blue branches, but their polyps are spaced more sparsely in their photos. Treat the strain name as a loose trade label; colour depends heavily on the lighting, so judge the coral itself."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Garf Bonsai"
+          ],
+          "summary": "Ramos finos azuis a roxos densamente cobertos de pequenos pólipos verde-neon, com pontas azuis ou violeta; forma colônias densas e arbustivas.",
+          "description": "No hobby, ela é vendida como Acropora valida. As fotos são bem consistentes: ramos finos azuis a roxos cobertos por pólipos minúsculos verde-vivo, de modo que colônias inteiras parecem arbustos azuis salpicados de verde. As pontas ficam azuis ou violeta, e algumas colônias parecem mais verdes quando os pólipos estão bem abertos. Green Dragon e Black Sabbath Dragon também combinam pólipos verdes com ramos azuis, mas nas fotos deles os pólipos são mais espaçados. Trate o nome da linhagem como um rótulo comercial solto; a cor depende muito da iluminação, então avalie o coral em si."
+        }
+      }
+    }
+  ]
 }
