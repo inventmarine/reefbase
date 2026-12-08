@@ -91,5 +91,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. No grupo existe uma hierarquia, e os dominantes perseguem os menores, mais ainda em aquário apertado. Na desova os peixes formam casais: os ovos ficam grudados no fundo, e o macho os vigia e abana com as nadadeiras até a eclosão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-acares-hero-01",
+      "role": "hero",
+      "file": "media/chromis-acares/hero-01-fa805fe7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Midget chromis swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Chromis acares nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3.1-flash-image",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
