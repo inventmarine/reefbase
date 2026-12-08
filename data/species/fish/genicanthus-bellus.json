@@ -102,6 +102,25 @@
       "behaviour": "Calmo e um pouco tímido, passa o dia nadando na água aberta acima das rochas e raramente incomoda outros peixes. Machos brigam entre si. No harém as fêmeas mantêm uma hierarquia, e se o macho morre a maior fêmea muda de sexo para substituí-lo. A desova já foi observada em aquários domésticos grandes, e criadouros já conseguiram criar as larvas."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "genicanthus-bellus-hero-01",
+      "role": "hero",
+      "file": "media/genicanthus-bellus/hero-01-01e530db.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female bellus angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anjo bellus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

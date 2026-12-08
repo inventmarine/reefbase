@@ -97,5 +97,25 @@
       "behaviour": "Tranquilo com a maioria dos peixes de outro formato, mas defende o poleiro e o buraco contra outros blênios e peixes de fundo parecidos. Na natureza, os casais desovam em superfícies duras, os ovos adesivos ficam presos até eclodir e as larvas vivem no plâncton."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "crossosalarias-macrospilus-hero-01",
+      "role": "hero",
+      "file": "media/crossosalarias-macrospilus/hero-01-be280ec0.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Triplespot blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio-de-três-manchas nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
