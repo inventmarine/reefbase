@@ -105,5 +105,25 @@
       "behaviour": "Pacífico com a maioria dos companheiros e seguro com corais, camarões, caramujos e outros invertebrados. Defende um buraco preferido e costuma ser agressivo com outros da mesma espécie. Os adultos formam casais, e o macho guarda os ovos postos no abrigo dele; a desova e a criação em cativeiro estão bem estabelecidas para esta espécie."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "meiacanthus-oualanensis-hero-01",
+      "role": "hero",
+      "file": "media/meiacanthus-oualanensis/hero-01-6c895edd.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Canary blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio canário nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

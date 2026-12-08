@@ -95,5 +95,25 @@
       "behaviour": "Pacífico com peixes de outro formato e tamanho, mas territorial em volta do poleiro e intolerante com blênios parecidos. Na natureza os casais desovam prendendo os ovos numa superfície dura, e as larvas vivem na água aberta antes de se fixar no recife."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "ecsenius-opsifrontalis-hero-01",
+      "role": "hero",
+      "file": "media/ecsenius-opsifrontalis/hero-01-acecbaac.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Comical blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio opsifrontalis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
