@@ -2138,6 +2138,18 @@
     "square-spot"
    ],
    "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "serranocirrhitus-latus",
+   "base": "Serranocirrhitus latus sunburst anthias",
+   "colour_term": "sunburst anthias",
+   "match": [
+    "latus",
+    "sunburst",
+    "hawkfish anthias",
+    "fathead"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
