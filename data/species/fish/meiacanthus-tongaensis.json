@@ -1,0 +1,86 @@
+{
+  "id": "meiacanthus-tongaensis",
+  "profile": "curated",
+  "scientific_name": "Meiacanthus tongaensis",
+  "authority": "Smith-Vaniz, 1987",
+  "worms_aphia_id": 279320,
+  "rank": "species",
+  "family": "Blenniidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Meiacanthus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Canary Blenny"
+      ],
+      "summary": "Fang blenny known only from Tonga. Peaceful and reef safe, it hovers in open water and uses its venomous fangs only in defence. Seldom imported.",
+      "description": "As far as is known, this fang blenny lives nowhere but Tonga, in water from the surface down to about 16 m, where it replaces the forktail blenny of the wider western Pacific. Like the other Meiacanthus, it has a pair of large lower fangs linked to venom glands, used only when it is attacked or swallowed; the bite makes a predator spit it out. With that protection it spends its day hovering, darting and stopping in open water, which makes it far more visible in a reef tank than the rock-perching blennies. Its small range means it reaches the trade only occasionally. It is easily confused with the canary blenny, Meiacanthus oualanensis, and the bundoon blenny, Meiacanthus bundoon, shares its reefs.",
+      "care": "Hardy once settled, suitable for a reef tank of at least 100 litres with open water and holes in the rock. Fish in the trade are wild-collected; captive rearing has been reported but captive-bred fish are not regularly sold. A new import may refuse pellets for a while; start with frozen mysis and enriched brine shrimp. Keep one per tank, or a pair, and avoid other fang blennies in small tanks. Do not keep it with fish big enough to swallow it, and never handle it with bare hands. A lid is recommended.",
+      "feeding": "A planktivore. Offer frozen mysis, enriched brine shrimp, mixed frozen foods and fine pellets or flakes three to five times a day in small portions in the middle of the water column.",
+      "behaviour": "Peaceful with fish of different shape and harmless to corals and invertebrates. It claims a hole and chases its own kind and similar fang blennies. Adults pair and lay sticky eggs in a hole, guarded by the male; the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio canário-verde"
+      ],
+      "summary": "Blênio-dente-de-sabre conhecido só de Tonga. Pacífico e seguro para recife, paira na água aberta e usa as presas venenosas só para se defender.",
+      "description": "Pelo que se sabe, este blênio-dente-de-sabre não vive em nenhum lugar além de Tonga, da superfície até uns 16 m, onde substitui o blênio forktail do restante do Pacífico ocidental. Como os outros Meiacanthus, tem um par de presas inferiores grandes ligadas a glândulas de veneno, usadas só quando é atacado ou engolido; a mordida faz o predador cuspi-lo. Com essa proteção ele passa o dia pairando, disparando e parando na água aberta, o que o torna bem mais visível no aquário do que os blênios que ficam pousados na rocha. Por ter uma área tão pequena, só aparece no comércio de vez em quando. É fácil confundi-lo com o blênio canário, Meiacanthus oualanensis, e o blênio bundoon, Meiacanthus bundoon, divide os mesmos recifes.",
+      "care": "Resistente depois de adaptado, serve para um aquário de recife de pelo menos 100 litros, com água livre e buracos nas rochas. Os exemplares do comércio são selvagens; há relatos de criação em cativeiro, mas peixes criados não são vendidos com regularidade. Um peixe recém-importado pode recusar ração por um tempo; comece com mysis congelado e artêmia enriquecida. Mantenha um por aquário, ou um casal, e evite outros blênios-dente-de-sabre em aquários pequenos. Não o junte com peixes grandes o bastante para engoli-lo e nunca o pegue com a mão. Tampa recomendada.",
+      "feeding": "Planctívoro. Ofereça mysis congelado, artêmia enriquecida, misturas congeladas e ração fina em grânulos ou flocos de três a cinco vezes ao dia, em pequenas porções no meio da coluna d'água.",
+      "behaviour": "Pacífico com peixes de outro formato e não mexe em corais nem invertebrados. Escolhe um buraco e persegue outros da mesma espécie e blênios-dente-de-sabre parecidos. Os adultos formam casais e põem ovos adesivos num buraco, guardados pelo macho; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

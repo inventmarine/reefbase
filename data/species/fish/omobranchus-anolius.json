@@ -1,0 +1,106 @@
+{
+  "id": "omobranchus-anolius",
+  "profile": "curated",
+  "scientific_name": "Omobranchus anolius",
+  "authority": "(Valenciennes, 1836)",
+  "rank": "species",
+  "worms_aphia_id": 278012,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Oyster Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crested Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Omobranchus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "water": {
+      "temp_c": {
+        "min": 20,
+        "max": 25
+      }
+    },
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "algae",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 7.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Brachiosaurus Blenny"
+      ],
+      "summary": "Australian estuary blenny that lives in pairs inside dead oyster shells. Peaceful and small, it prefers cooler water than most reef fish.",
+      "description": "A blenny that makes its home in oysters. It is a fish of estuaries rather than coral reefs, living in shallow, often muddy water along the coast of eastern Australia from the Gulf of Carpentaria to Spencer Gulf in South Australia. There adults pair up and move into dead oyster shells, which serve as both home and nest; empty mussel shells are used too. The species tolerates the changing salinity of estuaries and the cooler water of the southern part of its range, so it is not a typical tropical reef fish. For keepers it offers blenny personality in a small, peaceful package, best shown in a tank with a few empty shells on the rock or sand.",
+      "care": "For a keeper with a settled tank of at least 75 litres and no large predators. All specimens are wild-collected. It does best at about 20 to 25 °C; long periods in a warm reef tank at the top of the usual range are a poor match for a subtropical estuary fish. Give it empty oyster or other bivalve shells and holes in the rock, where it will settle and breed. The most common problem is a newly imported fish that will not eat in a busy tank; offer small frozen foods near its shelter until it feeds with confidence. One fish or a pair per tank. Use a lid, as blennies can jump.",
+      "feeding": "Takes small meaty foods such as frozen mysis, enriched brine shrimp and mixed frozen preparations, plus nori and algae-based foods, two or three times a day. It also picks at algae on the rock. Underfed individuals are more likely to pick at corals and clam mantles.",
+      "behaviour": "Peaceful toward fish of other shapes and safe with most invertebrates, but it defends its shell against similar blennies, and a larger blenny will push a smaller one out of a good home. Hungry individuals are reported to pick at fleshy large-polyp stony corals and clam mantles. Pairs spawn inside their shell, and the eggs stay there under guard until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio brachiosaurus"
+      ],
+      "summary": "Blênio de estuários australianos que vive em casal dentro de conchas mortas de ostra. Pacífico e pequeno, prefere água mais fria que a maioria.",
+      "description": "Um blênio que mora em ostras. É um peixe de estuários, não de recifes de coral, e vive em águas rasas e muitas vezes lamacentas da costa leste da Austrália, do golfo de Carpentária até o golfo Spencer, no sul do país. Lá os adultos formam casais e se mudam para conchas mortas de ostra, que servem de casa e de ninho; conchas vazias de mexilhão também são usadas. A espécie tolera a salinidade variável dos estuários e a água mais fria do sul da sua área, então não é um típico peixe tropical de recife. Para o aquarista, oferece a personalidade de um blênio num peixe pequeno e pacífico, que aparece melhor num aquário com algumas conchas vazias sobre a rocha ou a areia.",
+      "care": "Para quem tem um aquário maduro de pelo menos 75 litros, sem predadores grandes. Todos os exemplares são selvagens. Vai melhor entre uns 20 e 25 °C; passar muito tempo num reef quente, no limite superior da faixa usual, não combina com um peixe de estuário subtropical. Ofereça conchas vazias de ostra ou de outros bivalves e furos na rocha, onde ele se instala e se reproduz. O problema mais comum é um peixe recém-importado que não come num aquário movimentado; ofereça congelados pequenos perto do abrigo até ele comer com confiança. Um peixe ou um casal por aquário. Use tampa, porque blênios podem saltar.",
+      "feeding": "Aceita alimentos carnosos pequenos, como mysis congelado, artêmia enriquecida e misturas congeladas, além de nori e alimentos à base de algas, duas ou três vezes ao dia. Também belisca algas na rocha. Indivíduos mal alimentados têm mais chance de beliscar corais e o manto de tridacnas.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com a maioria dos invertebrados, mas defende a sua concha contra blênios parecidos, e um blênio maior expulsa um menor de uma boa casa. Há relatos de indivíduos com fome beliscando corais duros carnosos de pólipo grande e o manto de tridacnas. Casais desovam dentro da concha, onde os ovos ficam guardados até eclodir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

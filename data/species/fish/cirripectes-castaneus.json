@@ -1,0 +1,99 @@
+{
+  "id": "cirripectes-castaneus",
+  "profile": "curated",
+  "scientific_name": "Cirripectes castaneus",
+  "authority": "(Valenciennes, 1836)",
+  "rank": "species",
+  "worms_aphia_id": 219266,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Chestnut Eyelash Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirripectes"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chestnut Blenny"
+      ],
+      "summary": "Surf-zone eyelash blenny that grazes algae on outer reef flats. It needs a mature tank with plenty of algae on the rock.",
+      "description": "This is a blenny of the surf. It lives on the wave-swept algal ridge at the outer edge of reef flats, usually in less than 10 m of water on rock and coralline crusts, and like its relatives in Cirripectes it is a facultative air-breather, able to take oxygen from air as well as from water. It belongs to the eyelash blennies, named for the fringe of cirri across the nape. It has a huge range, from the Red Sea to Tonga, north to southern Japan and south to Lord Howe Island, and has been found as deep as about 30 m. In the wild it is often seen in small, loose groups spread over a stretch of reef. It is confused with the ember blenny, Cirripectes stigmaticus, and other Cirripectes species.",
+      "care": "For a keeper with a mature tank of at least 120 litres with plenty of rock grown over with algae, strong water movement and holes to shelter in. Every specimen sold is wild-collected. The usual failure is starvation in a tank without enough film algae, so check its belly and offer seaweed and small meaty foods from the start. Keep one per tank unless you have a large system and add a group at the same time. A lid or mesh cover is recommended because combtooth blennies jump.",
+      "feeding": "Grazes filamentous algae and detritus from the rock. Offer nori on a clip every day plus spirulina-based pellets, frozen mysis and mixed frozen foods two or three times a day in small portions.",
+      "behaviour": "Peaceful toward fish of other shapes and safe with corals and invertebrates, though, like other Cirripectes, it may pick at small animals on the rock. It defends its shelter and chases other blennies, especially of its own genus. Pairs form to spawn and attach their sticky eggs to the rock."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio castanho"
+      ],
+      "summary": "Blênio das ondas que raspa algas nos platôs de recife. Precisa de aquário maduro com bastante alga nas rochas.",
+      "description": "É um blênio da arrebentação. Vive na crista de algas batida pelas ondas na borda externa dos platôs de recife, em geral a menos de 10 m, sobre rochas e crostas de alga coralina, e, como os parentes do gênero Cirripectes, respira ar de forma facultativa, tirando oxigênio do ar além da água. Faz parte dos blênios de cílios, chamados assim pela franja de cirros sobre a nuca. Tem uma distribuição enorme, do mar Vermelho a Tonga, ao norte até o sul do Japão e ao sul até a ilha Lord Howe, e já foi encontrado a cerca de 30 m. Na natureza costuma aparecer em pequenos grupos soltos espalhados por um trecho do recife. É confundido com o blênio ember, Cirripectes stigmaticus, e com outras espécies de Cirripectes.",
+      "care": "Para quem tem um aquário maduro de pelo menos 120 litros, com muita rocha coberta de algas, boa circulação e buracos para se abrigar. Todos os exemplares vendidos são capturados na natureza. O problema mais comum é a fome num aquário sem película de algas suficiente, então acompanhe a barriga e ofereça alga e pequenos alimentos carnosos desde o início. Mantenha um por aquário, a não ser que tenha um sistema grande e coloque o grupo todo ao mesmo tempo. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Raspa algas filamentosas e detrito das rochas. Ofereça nori num clipe todos os dias, além de ração com espirulina, mysis congelado e congelados variados duas ou três vezes ao dia, em porções pequenas.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados, embora, como outros Cirripectes, possa bicar pequenos animais na rocha. Defende o abrigo e persegue outros blênios, principalmente do mesmo gênero. Formam casais para desovar e prendem os ovos adesivos na rocha."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

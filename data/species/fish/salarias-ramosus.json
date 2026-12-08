@@ -1,0 +1,93 @@
+{
+  "id": "salarias-ramosus",
+  "profile": "curated",
+  "scientific_name": "Salarias ramosus",
+  "authority": "Bath, 1992",
+  "rank": "species",
+  "worms_aphia_id": 278376,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Snowflake Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Salarias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Starry Blenny"
+      ],
+      "summary": "Algae-grazing blenny that perches on rock and hops from spot to spot. It does well in a mature tank but needs steady algae growth.",
+      "description": "Like its relative the lawnmower blenny, a fish people buy for its character as much as for its grazing: it props itself on its fins on a high rock, swivels its eyes and hops from perch to perch instead of swimming. In the wild it lives in shallow, sheltered inshore reefs and even estuaries, down to about 15 m, from the Philippines to northwestern Australia. There it is seen alone on rock and coral outcrops or in small groups along the rubble margins of reefs, often over sand and weed around rocky outcrops. Its colour can change quickly with its mood. It is often confused with the lawnmower blenny, Salarias fasciatus, and with Salarias segmentatus.",
+      "care": "Best for a keeper with a mature tank of at least 120 litres that already grows algae on the rock. Every specimen sold is wild-collected. The usual problem is starvation: added to a new or very clean tank, it can waste away before it learns to take prepared food. Offer seaweed from the first day and watch its belly. A rare individual picks at coral or clam tissue once algae runs short. Keep one per tank: two of the same kind fight unless they are an established pair in a large system. Give it rockwork with holes, and a lid or mesh cover, since it can jump when startled.",
+      "feeding": "Grazes film and filamentous algae through the day. Supplement once or twice a day with nori on a clip, spirulina-based pellets or flakes and frozen herbivore preparations. Plant matter should stay the main part of the diet even when it takes other foods.",
+      "behaviour": "Calm toward most fish of different shape, but territorial around its perch and shelter, especially toward other blennies. It usually ignores corals and invertebrates. It forms pairs to spawn and lays sticky eggs on hard surfaces, often in a hole or empty shell."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio starry"
+      ],
+      "summary": "Blênio pastador de algas que fica empoleirado e pula de um ponto a outro. Vai bem em aquário maduro, mas precisa de algas.",
+      "description": "Como o parente blênio lawnmower, é comprado tanto pela personalidade quanto por comer algas: apoia-se nas nadadeiras no alto de uma rocha, gira os olhos e pula de um poleiro a outro em vez de nadar. Na natureza vive em recifes costeiros rasos e protegidos e até em estuários, até uns 15 m, das Filipinas ao noroeste da Austrália. Ali aparece sozinho sobre rochas e cabeças de coral ou em pequenos grupos nas bordas de cascalho dos recifes, muitas vezes em áreas de areia e algas em volta de afloramentos rochosos. A cor pode mudar rápido conforme o humor. É confundido com frequência com o blênio lawnmower, Salarias fasciatus, e com Salarias segmentatus.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 120 litros, com algas já crescendo nas rochas. Todos os exemplares vendidos são capturados na natureza. O problema mais comum é a fome: colocado num aquário novo ou muito limpo, pode definhar antes de aprender a aceitar alimento preparado. Ofereça alga desde o primeiro dia e observe a barriga. Um ou outro indivíduo belisca coral ou o manto de tridacnas quando faltam algas. Mantenha um por aquário: dois da mesma espécie brigam, a não ser que sejam um casal formado num sistema grande. Monte rochas com buracos e use tampa ou tela, porque ele pode saltar quando se assusta.",
+      "feeding": "Raspa a película de algas e algas filamentosas o dia todo. Complemente uma ou duas vezes ao dia com nori num clipe, ração ou flocos com espirulina e congelados para herbívoros. A parte vegetal deve continuar sendo a base da dieta, mesmo quando ele aceita outros alimentos.",
+      "behaviour": "Tranquilo com a maioria dos peixes de outro formato, mas territorial em volta do poleiro e do abrigo, principalmente com outros blênios. Em geral não mexe em corais nem invertebrados. Forma casais para desovar e põe ovos adesivos em superfícies duras, muitas vezes num buraco ou numa concha vazia."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

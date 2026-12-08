@@ -1,0 +1,114 @@
+{
+  "id": "ecsenius-bimaculatus",
+  "profile": "curated",
+  "scientific_name": "Ecsenius bimaculatus",
+  "authority": "Springer, 1971",
+  "rank": "species",
+  "worms_aphia_id": 277653,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Twinspot Coralblenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Twin Spot Combtooth Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bimaculatus Blenny",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Two Spot Bimaculatus Blenny",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Two Spot Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 4.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Two Spot Blenny"
+      ],
+      "summary": "Tiny combtooth blenny from the Philippines and Sabah that lives among sponges and corals. Peaceful, reef safe and easy to feed.",
+      "description": "Known only from the Philippines and nearby Sabah in northern Borneo, this little blenny lives on reef crests and slopes with rich coral growth down to about 15 m. It is usually seen alone, close to sponges and sea squirts, and in the trade it is collected around Cebu. Fully grown at about 4.5 cm, it is a blenny for small reef tanks, where it perches with its head up, watches everything that moves and slips back into its hole when startled. The trade names are a muddle: 'two spot' is also attached to other blennies in some listings. It closely resembles Ecsenius bandanus.",
+      "care": "An easy fish for a mature reef tank of at least 75 litres with rock full of small holes. Every specimen sold is wild-collected. Its size makes it vulnerable, so keep it only with small, peaceful fish; dottybacks, larger blennies and hawkfish will bully or eat it. The usual failure is starvation in a new, clean tank, so give it an established algae film and tiny food every day. One fish or a pair suits most tanks. Combtooth blennies jump, so a lid is recommended.",
+      "feeding": "Grazes algae film and picks small animals from it. Offer very fine pellets or flakes with plant content, thawed frozen brine shrimp or mixed frozen food in tiny portions, and some nori or spirulina-based food, two or three times a day.",
+      "behaviour": "Peaceful and reef safe. It holds a small home range around its hole and is reported to be more tolerant of its own kind than larger Ecsenius; pairs have been filmed in the wild sharing a burrow. Eggs are stuck to a hard surface and the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio bimaculatus"
+      ],
+      "summary": "Blênio minúsculo das Filipinas e de Sabah que vive entre esponjas e corais. Pacífico, seguro para recife e fácil de alimentar.",
+      "description": "Conhecido só das Filipinas e de Sabah, no norte de Bornéu, este blênio pequeno vive em cristas e encostas de recife com muito coral, até cerca de 15 m. Costuma ser visto sozinho, perto de esponjas e ascídias, e no comércio é coletado na região de Cebu. Com uns 4,5 cm quando adulto, é um blênio para aquários de recife pequenos, onde fica pousado com a cabeça erguida, acompanha tudo o que se mexe e se enfia de volta no buraco quando se assusta. Os nomes comerciais são confusos: 'two spot' também aparece em anúncios de outros blênios. É muito parecido com Ecsenius bandanus.",
+      "care": "Peixe fácil para um aquário de recife maduro de pelo menos 75 litros, com rocha cheia de buraquinhos. Todos os exemplares vendidos são selvagens. Pelo tamanho, é vulnerável: mantenha-o só com peixes pequenos e pacíficos, porque pseudocromídeos, blênios maiores e peixes-falcão vão intimidá-lo ou comê-lo. O problema mais comum é a fome num aquário novo e limpo, então ofereça uma película de algas estabelecida e comida miúda todos os dias. Um peixe ou um casal serve para a maioria dos aquários. Blênios saltam, então tampa é recomendada.",
+      "feeding": "Pasta a película de algas e cata os pequenos animais que vivem nela. Ofereça ração bem fina em grânulos ou flocos com conteúdo vegetal, artêmia ou misturas congeladas descongeladas em porções mínimas e um pouco de nori ou alimento à base de spirulina, duas ou três vezes ao dia.",
+      "behaviour": "Pacífico e seguro para recife. Mantém uma área pequena em volta do buraco e é descrito como mais tolerante com a própria espécie que os Ecsenius maiores; na natureza, já foram filmados casais dividindo uma toca. Os ovos ficam presos numa superfície dura e as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

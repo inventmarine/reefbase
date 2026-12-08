@@ -1,0 +1,102 @@
+{
+  "id": "chelmon-muelleri",
+  "profile": "curated",
+  "scientific_name": "Chelmon muelleri",
+  "authority": "Klunzinger, 1879",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Muller's Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mulleri Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278683,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chelmon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 17,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blackfin Coralfish"
+      ],
+      "summary": "Australian Chelmon of muddy coastal reefs and estuaries, rare and costly in the trade, with the long snout and fussy appetite of the copperband.",
+      "description": "The blackfin coralfish lives where few butterflyfishes do: shallow coastal reefs with little live coral, mud or silt bottoms, algae beds and estuaries along northern Australia, from the Kimberley in Western Australia to the southern Great Barrier Reef, at 2 to 20 m. Adults are usually seen in pairs, while juveniles live alone. It picks worms, small clams, sea squirts and crustaceans from the bottom with its long snout. It rarely reaches the aquarium trade, and when it does it is expensive. The species is named after the botanist Ferdinand von Mueller. It is confused with the copperband butterflyfish (Chelmon rostratus) and the margined coralfish (Chelmon marginalis).",
+      "care": "For an experienced keeper with a mature tank of at least 450 litres and plenty of live rock. Every specimen sold is wild-collected. The main risk is a fish that will not switch to prepared food, so ask to see it eat before buying, and quarantine it against white spot, velvet and Brooklynella. Keep one per tank or a known pair, and no other Chelmon.",
+      "feeding": "Small meaty meals three or four times a day: frozen mysis, enriched brine shrimp, marine mixes and chopped clam, then small pellets once it is eating well. Food pressed into rock holes or an opened clam can start a reluctant fish. Hobbyists have filmed it eating Aiptasia, as its relatives do.",
+      "behaviour": "Peaceful with other fish, but it does not accept other Chelmon or similar butterflyfishes. Pairs stay together. It can pick at featherdusters, clam mantles and fleshy coral polyps, so a reef with those needs watching."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-nadadeira-preta"
+      ],
+      "summary": "Chelmon australiano de recifes costeiros lamosos e estuários, raro e caro no comércio, com o focinho longo e o apetite difícil do copperband.",
+      "description": "O Chelmon muelleri vive onde poucos peixes-borboleta vivem: recifes costeiros rasos com pouco coral vivo, fundos de lama ou sedimento, áreas com muita alga e estuários do norte da Austrália, de Kimberley, na Austrália Ocidental, até o sul da Grande Barreira de Corais, entre 2 e 20 m. Os adultos costumam andar em casais, e os jovens vivem sozinhos. Com o focinho longo ele cata vermes, pequenos bivalves, ascídias e crustáceos no fundo. Raramente chega ao comércio de aquarismo, e quando chega é caro. O nome homenageia o botânico Ferdinand von Mueller. É confundido com o copperband (Chelmon rostratus) e com Chelmon marginalis.",
+      "care": "Para aquaristas experientes, com aquário maduro de pelo menos 450 litros e bastante rocha viva. Todos os exemplares à venda são selvagens. O maior risco é o peixe não aceitar alimento preparado, então peça para vê-lo comer antes de comprar e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um por aquário ou um casal já formado, sem outros Chelmon.",
+      "feeding": "Pequenas porções cárneas três ou quatro vezes por dia: mysis congelado, artêmia enriquecida, misturas marinhas e marisco picado, depois ração em grânulos pequenos quando estiver comendo bem. Comida apertada nos buracos da rocha ou um marisco aberto ajudam um peixe relutante. Aquaristas já filmaram a espécie comendo Aiptasia, como fazem os parentes.",
+      "behaviour": "Pacífico com outros peixes, mas não aceita outros Chelmon nem peixes-borboleta parecidos. Os casais ficam juntos. Pode beliscar espirógrafos, o manto de tridacnas e pólipos carnudos de corais, então um reef com esses animais pede atenção."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

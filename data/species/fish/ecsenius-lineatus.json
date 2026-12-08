@@ -1,0 +1,110 @@
+{
+  "id": "ecsenius-lineatus",
+  "profile": "curated",
+  "scientific_name": "Ecsenius lineatus",
+  "authority": "Klausewitz, 1962",
+  "rank": "species",
+  "worms_aphia_id": 219272,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Lined Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Klausewitz Blenny",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Linear Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Linear Blenny"
+      ],
+      "summary": "Slender combtooth blenny found from the Gulf of Aden to Japan. Hardy and easy to feed, though some nip small-polyp stony corals.",
+      "description": "This blenny changes its depth with latitude. In the northern part of its range it is often collected in less than a metre of water, yet further south it is rarely found shallower than 5 m and has been taken as deep as 28 m, as Victor Springer recorded in his 1988 revision of the genus. Its range is wide for an Ecsenius, from Yemen across the Indian Ocean to north-western Australia, the Philippines and Japan. Adults live on clear coastal and outer reef crests with rich coral growth. For reef keepers it is a lively, hardy grazer that perches on the rock with its head up and works over the algae film between short dashes. It is easily mixed up with the lined fangblenny, Meiacanthus lineatus, which shares its species name, and with Ecsenius pictus.",
+      "care": "A hardy fish for a mature reef tank of at least 100 litres with plenty of rock to perch on and graze. Every specimen sold is wild-collected. Keep one per tank and avoid boisterous or aggressive tankmates that keep it in hiding. In a reef the risk is its coral manners: some individuals nip the polyps or the bases of Acropora, Montipora and other small-polyp stony corals, so a tank of young SPS colonies needs watching. Feed it every day even when there is algae on the rock. Combtooth blennies jump, so a lid is recommended.",
+      "feeding": "An algae grazer that also takes small meaty food. Offer a marine pellet or flake with plant content, nori or a spirulina-based food, and thawed frozen mysis or mixed frozen food, two or three times a day.",
+      "behaviour": "Peaceful with most fish, but it defends its perch and hole against other blennies and does not share a tank with its own kind unless the pair is mated. Adults pair off in the wild; eggs are attached to a hard surface and the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio lineatus"
+      ],
+      "summary": "Blênio esguio encontrado do golfo de Áden ao Japão. Resistente e fácil de alimentar, mas alguns beliscam corais SPS.",
+      "description": "Este blênio muda de profundidade conforme a latitude. No norte da distribuição costuma ser coletado a menos de um metro de profundidade, mas mais ao sul raramente aparece acima de 5 m e já foi encontrado a 28 m, como Victor Springer registrou na revisão do gênero de 1988. A distribuição é ampla para um Ecsenius: do Iêmen, atravessando o oceano Índico, até o noroeste da Austrália, as Filipinas e o Japão. Os adultos vivem em cristas de recifes costeiros e externos de água limpa e muito coral. Para o aquarista, é um pastador ativo e resistente que fica pousado na rocha com a cabeça erguida, raspando a película de algas entre arrancadas curtas. É fácil confundi-lo com o blênio-dente-de-sabre Meiacanthus lineatus, que tem o mesmo epíteto, e com Ecsenius pictus.",
+      "care": "Peixe resistente para um aquário de recife maduro de pelo menos 100 litros, com bastante rocha para pousar e pastar. Todos os exemplares vendidos são selvagens. Mantenha um por aquário e evite companheiros agitados ou agressivos que o façam se esconder. No recife, o risco é o comportamento com corais: alguns indivíduos beliscam os pólipos ou a base de Acropora, Montipora e outros SPS, então um aquário de colônias jovens precisa de atenção. Alimente todos os dias, mesmo com algas na rocha. Blênios saltam, então tampa é recomendada.",
+      "feeding": "Pastador de algas que também aceita alimentos carnosos pequenos. Ofereça ração marinha em grânulos ou flocos com conteúdo vegetal, nori ou alimento à base de spirulina e mysis ou misturas congeladas descongeladas, duas ou três vezes ao dia.",
+      "behaviour": "Pacífico com a maioria dos peixes, mas defende o poleiro e o buraco de outros blênios e não divide o aquário com outro da espécie, a não ser um casal formado. Na natureza os adultos formam casais; os ovos ficam presos numa superfície dura e as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

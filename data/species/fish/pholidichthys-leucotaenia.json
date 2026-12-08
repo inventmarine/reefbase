@@ -1,0 +1,108 @@
+{
+  "id": "pholidichthys-leucotaenia",
+  "profile": "curated",
+  "scientific_name": "Pholidichthys leucotaenia",
+  "authority": "Bleeker, 1856",
+  "rank": "species",
+  "worms_aphia_id": 282242,
+  "family": "Pholidichthyidae",
+  "other_names": [
+    {
+      "name": "Convict Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Convict Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Engineer Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pholidichthys"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "schooling",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Engineer Goby"
+      ],
+      "summary": "Eel-shaped digger that is neither goby nor blenny. Hardy and peaceful, it grows to about 30 cm and tunnels under any rock not set on the glass.",
+      "description": "Neither a goby nor a blenny, whatever the trade calls it. It is one of only two species in its own family, Pholidichthyidae, and WoRMS now places that family in the order Cichliformes, next to the cichlids. Young fish resemble the venomous striped eel catfish, Plotosus lineatus, in look and behaviour, and they swim in tight, eel-like schools that move almost as one body. In the Solomon Islands, divers working with Eugenie Clark watched juveniles leave their home burrows by day to feed on plankton up to about 50 m away and return every evening, while the adults stayed underground and kept digging, spitting out sand by the mouthful from tunnels several metres long. That digging is what gives the fish its trade name and what reef keepers notice first: a grown fish moves surprising amounts of sand. It is also very hardy, and a group is entertaining to watch. Wild fish live in shallow lagoons and coastal reefs from the Philippines to the Solomon Islands, under ledges and around coral heads. Juveniles can be mistaken for the striped eel catfish.",
+      "care": "A hardy fish that needs planning more than skill. Give it a tank of at least 400 litres, because the small juveniles in shops grow to about 30 cm. Build every rock on the bottom glass or on a solid base first and add the sand afterwards: the most common failure is a rock pile that collapses once the fish starts tunnelling under it. A deep sand bed and several caves give it room to dig. Juveniles do well in a small group bought and added at the same time; adults become more solitary. It has spawned in aquariums and the young have been reared, but the fish sold are normally wild-collected. It is scaleless and reacts badly to copper and formalin, so quarantine without them where you can. It slips through small gaps, so close the lid and cable openings, and guard pump intakes.",
+      "feeding": "A carnivore that is rarely shy at feeding time. Offer mysis, enriched brine shrimp, chopped marine seafood, mixed frozen foods and sinking pellets two or three times a day, placed near the burrow entrances so the fish gets its share. Adults that stay in their tunnels may need food targeted at the openings.",
+      "behaviour": "Peaceful toward fish and invertebrates too large to swallow, and left alone by most tankmates. A full-grown fish will eat very small fish, shrimp and worms. Juveniles school and swim in the open; adults spend most of the day in their tunnels, rearranging the sand. Pairs dig a burrow, spawn inside it and guard the young for several weeks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-engenheiro"
+      ],
+      "summary": "Escavador em forma de enguia que não é góbio nem blênio. Resistente e pacífico, chega a uns 30 cm e cava túneis sob qualquer rocha solta.",
+      "description": "Não é góbio nem blênio, apesar dos nomes do comércio. É uma de apenas duas espécies da família Pholidichthyidae, e o WoRMS hoje coloca essa família na ordem Cichliformes, junto dos ciclídeos. Os jovens lembram o bagre-listrado venenoso, Plotosus lineatus, na aparência e no comportamento, e nadam em cardumes apertados, com jeito de enguia, que se movem quase como um corpo só. Nas Ilhas Salomão, mergulhadores da equipe de Eugenie Clark viram os jovens saírem das tocas de dia para comer plâncton a até uns 50 m de distância e voltarem toda tarde, enquanto os adultos ficavam embaixo da terra cavando e cuspindo areia, boca a boca, de túneis com vários metros. Essa escavação explica o nome comercial e é o que o aquarista percebe primeiro: um adulto move uma quantidade surpreendente de areia. Também é muito resistente, e um grupo é divertido de observar. Na natureza vive em lagunas rasas e recifes costeiros das Filipinas às Ilhas Salomão, sob saliências e em volta de cabeças de coral. Os jovens podem ser confundidos com o bagre-listrado.",
+      "care": "Peixe resistente que pede mais planejamento do que experiência. Use um aquário de pelo menos 400 litros, porque os jovens vendidos nas lojas chegam a uns 30 cm. Monte as rochas direto no vidro do fundo ou numa base firme e só depois coloque a areia: a falha mais comum é a rocha desabar quando ele começa a cavar por baixo. Uma camada funda de areia e várias tocas dão espaço para escavar. Jovens vão bem em pequeno grupo, comprados e colocados juntos; os adultos ficam mais solitários. Já desovou em aquário e os filhotes foram criados, mas os exemplares vendidos normalmente são selvagens. Não tem escamas e reage mal a cobre e formol, então faça a quarentena sem eles sempre que possível. Passa por frestas pequenas: feche a tampa e as aberturas dos cabos e proteja as entradas das bombas.",
+      "feeding": "Carnívoro que quase nunca recusa comida. Ofereça mysis, artêmia enriquecida, frutos do mar picados, misturas congeladas e ração afundante duas ou três vezes ao dia, perto das entradas das tocas para que ele pegue a parte dele. Adultos que ficam nos túneis podem precisar de comida direcionada às aberturas.",
+      "behaviour": "Pacífico com peixes e invertebrados grandes demais para engolir, e a maioria dos companheiros o deixa em paz. Um adulto come peixes, camarões e vermes muito pequenos. Os jovens andam em cardume na água aberta; os adultos passam a maior parte do dia nos túneis, mexendo na areia. Os casais cavam uma toca, desovam dentro dela e protegem os filhotes por várias semanas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

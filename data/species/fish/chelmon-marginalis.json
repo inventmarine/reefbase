@@ -1,0 +1,96 @@
+{
+  "id": "chelmon-marginalis",
+  "profile": "curated",
+  "scientific_name": "Chelmon marginalis",
+  "authority": "Richardson, 1842",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Western Beaked Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 278682,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chelmon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Margined Coralfish"
+      ],
+      "summary": "Long-snouted Chelmon from northern Australia, rarely exported; a close relative of the copperband with the same feeding challenges.",
+      "description": "The margined coralfish is the Australian counterpart of the copperband butterflyfish, so close that it was once treated as a subspecies of it (Chelmon rostratus marginalis). It lives along northern Australia, from the Houtman Abrolhos in Western Australia to the northern Great Barrier Reef and the Coral Sea reefs, and also in Papua New Guinea, on coastal coral and rocky reefs, outer slopes and drop-offs from 1 to 30 m. Young fish carry markings that fade as they grow, so juveniles and adults can look like different fish. Adults are usually solitary and pair up to spawn, and they hunt crabs, shrimps and polychaete worms in the reef. It is rarely exported, so it is uncommon in the trade. It is confused with the copperband butterflyfish (Chelmon rostratus) and the blackfin coralfish (Chelmon muelleri).",
+      "care": "For an experienced keeper with a mature tank of at least 450 litres and plenty of live rock to graze. Every specimen sold is wild-collected. As with the copperband, the main risk is a fish that refuses prepared food, so choose one already eating frozen food, and quarantine it first: butterflyfishes are prone to white spot, velvet and Brooklynella. Keep one per tank, and not with other Chelmon.",
+      "feeding": "Small meaty meals three or four times a day: frozen mysis, enriched brine shrimp, marine mixes and chopped clam or mussel, moving to small pellets once it feeds well. Live food or food pressed into rock crevices can start a reluctant fish. It also searches the rock for worms and small crustaceans.",
+      "behaviour": "Peaceful towards unrelated fish but intolerant of other Chelmon and similar long-snouted butterflyfishes. It is shy at first and needs calm tankmates that do not crowd it out at feeding. Like its relatives it may pick at featherdusters, clam mantles and fleshy coral polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-marginado"
+      ],
+      "summary": "Chelmon de focinho longo do norte da Austrália, pouco exportado; parente próximo do copperband, com as mesmas dificuldades de alimentação.",
+      "description": "O Chelmon marginalis é a versão australiana do copperband, tão próximo dele que já foi tratado como subespécie (Chelmon rostratus marginalis). Vive no norte da Austrália, de Houtman Abrolhos, na Austrália Ocidental, até o norte da Grande Barreira de Corais e os recifes do mar de Coral, e também na Papua-Nova Guiné, em recifes costeiros de coral e de rocha, encostas externas e paredões de 1 a 30 m. Os jovens têm marcas que somem com o crescimento, então jovem e adulto podem parecer peixes diferentes. Os adultos costumam viver sozinhos e formam casais para desovar; caçam caranguejos, camarões e poliquetas no recife. É pouco exportado, por isso aparece pouco no comércio. É confundido com o copperband (Chelmon rostratus) e com Chelmon muelleri.",
+      "care": "Para aquaristas experientes, com aquário maduro de pelo menos 450 litros e bastante rocha viva para pastar. Todos os exemplares à venda são selvagens. Como no copperband, o maior risco é o peixe recusar alimento preparado, então escolha um que já esteja comendo congelado e faça quarentena: peixes-borboleta são sensíveis a ictio, velvet e Brooklynella. Mantenha um por aquário, e não junto com outros Chelmon.",
+      "feeding": "Pequenas porções cárneas três ou quatro vezes por dia: mysis congelado, artêmia enriquecida, misturas marinhas e marisco ou mexilhão picado, passando para ração em grânulos pequenos quando estiver comendo bem. Alimento vivo ou comida apertada nas frestas da rocha ajudam um peixe relutante. Ele também procura vermes e pequenos crustáceos na rocha.",
+      "behaviour": "Pacífico com peixes de outros grupos, mas não tolera outros Chelmon nem peixes-borboleta de focinho longo parecidos. É tímido no começo e precisa de colegas calmos que não roubem toda a comida. Como os parentes, pode beliscar espirógrafos, o manto de tridacnas e pólipos carnudos de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

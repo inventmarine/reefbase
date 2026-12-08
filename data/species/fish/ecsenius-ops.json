@@ -1,0 +1,103 @@
+{
+  "id": "ecsenius-ops",
+  "profile": "curated",
+  "scientific_name": "Ecsenius ops",
+  "authority": "Springer & Allen, 2001",
+  "rank": "species",
+  "worms_aphia_id": 277672,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Eye-spot Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Eye Combtooth Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Eye Combtooth Blenny"
+      ],
+      "summary": "Small Indonesian combtooth blenny that perches on live coral in sheltered reefs. Rarely offered; peaceful and easy to feed.",
+      "description": "A recent addition to science: Victor Springer and Gerald Allen described it only in 2001, from Indonesian reefs, where it is still the only place it is known from. Adults live on clear coastal to outer reefs down to about 20 m and are usually seen perched on live coral in sheltered spots, watching their surroundings before darting off to graze. It appears in the trade only now and then, which makes it a find for blenny enthusiasts. In the aquarium it behaves like its relatives, sitting on the rock with its head raised and hopping between favourite perches. It can be confused with Ecsenius opsifrontalis, whose name is close to its own, and with other small Ecsenius.",
+      "care": "An easy fish for a mature reef tank of at least 75 litres with rock or sturdy corals to perch on. Every specimen sold is wild-collected. Keep one per tank, as it may squabble with other Ecsenius, and avoid boisterous tankmates. Like other small grazers it can starve in a new, very clean tank, so add it to an established system and feed it daily. When underfed some individuals pick at clam mantles and fleshy large-polyp stony corals; keep it well fed and watch it at first. A lid is recommended, as combtooth blennies jump.",
+      "feeding": "Grazes algae film and takes small meaty foods. Offer fine pellets or flakes with plant content, small portions of thawed frozen brine shrimp or mixed frozen food, and nori or a spirulina-based food, two or three times a day.",
+      "behaviour": "Peaceful with fish of a different shape, but territorial around its perch and pushy with other small blennies. Like the rest of its genus it lays sticky eggs on a hard surface, and the larvae drift in the plankton before settling."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio ops"
+      ],
+      "summary": "Blênio pequeno da Indonésia que se empoleira em corais vivos em recifes abrigados. Raro no comércio; pacífico e fácil de alimentar.",
+      "description": "Uma novidade para a ciência: Victor Springer e Gerald Allen o descreveram só em 2001, a partir de recifes da Indonésia, que continuam sendo o único lugar onde é conhecido. Os adultos vivem em recifes costeiros a externos de água limpa, até cerca de 20 m, e costumam ser vistos pousados em corais vivos em locais abrigados, observando ao redor antes de sair para pastar. Aparece no comércio só de vez em quando, o que faz dele um achado para os fãs de blênios. No aquário se comporta como os parentes, sentado na rocha com a cabeça erguida e pulando entre os poleiros preferidos. Pode ser confundido com Ecsenius opsifrontalis, de nome parecido, e com outros Ecsenius pequenos.",
+      "care": "Peixe fácil para um aquário de recife maduro de pelo menos 75 litros, com rocha ou corais firmes para pousar. Todos os exemplares vendidos são selvagens. Mantenha um por aquário, porque pode brigar com outros Ecsenius, e evite companheiros agitados. Como outros pastadores pequenos, pode passar fome num aquário novo e muito limpo, então coloque-o num sistema estabelecido e alimente todos os dias. Com pouca comida, alguns indivíduos beliscam o manto de tridacnas e corais LPS carnosos; mantenha-o bem alimentado e observe no começo. Tampa é recomendada, porque blênios saltam.",
+      "feeding": "Pasta a película de algas e aceita alimentos carnosos pequenos. Ofereça ração fina em grânulos ou flocos com conteúdo vegetal, porções pequenas de artêmia ou misturas congeladas descongeladas e nori ou alimento à base de spirulina, duas ou três vezes ao dia.",
+      "behaviour": "Pacífico com peixes de outro formato, mas territorial em volta do poleiro e insistente com outros blênios pequenos. Como o resto do gênero, põe ovos adesivos numa superfície dura, e as larvas vivem no plâncton antes de se fixar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

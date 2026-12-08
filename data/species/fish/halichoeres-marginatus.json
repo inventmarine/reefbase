@@ -1,0 +1,134 @@
+{
+  "id": "halichoeres-marginatus",
+  "profile": "curated",
+  "scientific_name": "Halichoeres marginatus",
+  "authority": "Rüppell, 1835",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Pacific Dusky Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Sea Dusky Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Monti Bug-eating Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218991,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 350,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dusky Wrasse"
+      ],
+      "summary": "Large, active sand wrasse that hunts pests but may eat small shrimp, crabs and snails. Needs 350 litres, 5 cm of fine sand and a tight lid.",
+      "description": "Spawning females of this wrasse choose where to release their eggs, and studies of the species found that larger females swim further down-current than small ones, so the eggs drift away from the reef's egg-eating fish. It lives in lagoons and on seaward reefs along the upper edges of coral-rich areas, from the surface to about 30 metres, alone or in small groups, while juveniles live on exposed outer reef flats. It has a wide range: from the Red Sea south to Mozambique and east to the Tuamotu Islands, north to southern Japan and south to the southern Great Barrier Reef. Pacific fish are sometimes listed as Halichoeres annularis, a name WoRMS does not accept. The trade name Disappearing Wrasse is also used for this fish, but it belongs to Pseudocheilinus evanidus.",
+      "care": "For a keeper with a large, established reef of at least 350 litres, with open sand and swimming room and a bed of fine, soft sand at least 5 cm deep, where it sleeps every night and hides when frightened. Every specimen sold is wild-collected. New fish can stay buried for several days before they come out to feed. It jumps when startled, so the tank needs a tight lid or mesh cover. Keep one per tank unless the tank is very large; two males fight.",
+      "feeding": "A bottom hunter of crustaceans, worms, snails and fish eggs. Feed two to three times a day with thawed mysis, enriched brine shrimp and meaty frozen mixes, plus pellets and flake, which it takes readily. It also hunts bristleworms, flatworms and pyramidellid snails.",
+      "behaviour": "Peaceful with fish of other groups and safe with corals, but adults eat small ornamental shrimp, small crabs and snails, and a large male can chase smaller wrasses. All fish start as females and a dominant female can change into a male. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião marginatus"
+      ],
+      "summary": "Bodião grande que dorme na areia e caça pragas, mas pode comer camarões, caranguejos e caramujos pequenos. Precisa de 350 litros e tampa.",
+      "description": "As fêmeas desse bodião escolhem onde soltar os ovos, e estudos com a espécie mostraram que as fêmeas maiores nadam mais longe, a favor da corrente, que as pequenas, para que os ovos se afastem dos peixes do recife que comem ovos. Vive em lagoas e em recifes externos, na borda superior de áreas ricas em coral, da superfície até uns 30 metros, sozinho ou em pequenos grupos, enquanto os jovens ficam em platôs de recife expostos às ondas. Tem distribuição ampla: do mar Vermelho ao sul até Moçambique e a leste até as ilhas Tuamotu, ao norte até o sul do Japão e ao sul até o sul da Grande Barreira de Corais. Peixes do Pacífico às vezes aparecem como Halichoeres annularis, nome que o WoRMS não aceita. O nome comercial Disappearing Wrasse também é usado para ele, mas pertence ao Pseudocheilinus evanidus.",
+      "care": "Para quem tem um aquário de recife grande e maduro, com pelo menos 350 litros, área aberta de areia, espaço para nadar e uma camada de areia fina e macia com no mínimo 5 cm, onde ele dorme toda noite e se esconde quando se assusta. Todos os exemplares à venda são selvagens. Os recém-chegados podem ficar enterrados por vários dias antes de sair para comer. Pula quando se assusta, por isso o aquário precisa de tampa ou tela bem fechada. Mantenha um por aquário, a não ser em aquários muito grandes; dois machos brigam.",
+      "feeding": "Caça no fundo crustáceos, vermes, caramujos e ovos de peixe. Alimente duas a três vezes por dia com mysis descongelado, artêmia enriquecida e misturas congeladas de carne, além de ração em grânulos e flocos, que aceita bem. Também caça poliquetas, planárias e caramujos piramidelídeos.",
+      "behaviour": "Pacífico com peixes de outros grupos e seguro com corais, mas os adultos comem camarões ornamentais pequenos, caranguejinhos e caramujos, e um macho grande pode perseguir bodiões menores. Todos nascem fêmeas e uma fêmea dominante pode virar macho. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-marginatus-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-marginatus/hero-01-6bd7056a.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female dusky wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião marginatus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "synonyms": [
+    "Halichoeres annularis"
+  ],
+  "updated_at": "2026-12-08"
+}

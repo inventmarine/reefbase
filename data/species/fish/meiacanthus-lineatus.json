@@ -1,0 +1,92 @@
+{
+  "id": "meiacanthus-lineatus",
+  "profile": "curated",
+  "scientific_name": "Meiacanthus lineatus",
+  "authority": "(De Vis, 1884)",
+  "worms_aphia_id": 279313,
+  "rank": "species",
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Lined Fangblenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Meiacanthus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 9.5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Lined Fang Blenny"
+      ],
+      "summary": "Fang blenny found only on the Great Barrier Reef, copied by two other fish. Peaceful and reef safe; its venomous bite is for defence only.",
+      "description": "A fang blenny known only from the Great Barrier Reef, and a model for mimics: the sabretooth blenny Petroscirtes fallax and the young of the two-lined monocle bream, Scolopsis bilineatus, wear similar colours and so gain some of its protection. That protection is real. Its large lower canines are linked to venom glands, and predators that try to eat it let it go. For reef keepers it is a small, active fish that swims in the open instead of hiding in the rock, but because it lives only on the Great Barrier Reef it is rarely offered. It is easily confused with other striped Meiacanthus, such as the striped blenny, Meiacanthus grammistes.",
+      "care": "Hardy and peaceful, suited to a reef tank of at least 100 litres with open water and holes in the rock. Every specimen sold is wild-collected; captive breeding of this species has not been documented. Keep one per tank, or a pair. The usual risk is a fish that does not get enough to eat among faster tankmates, so feed small portions often. Avoid predators large enough to swallow it, and never handle it with bare hands. A lid is recommended.",
+      "feeding": "A planktivore. Give frozen mysis, enriched brine shrimp, mixed frozen foods and small pellets or flakes three to five times a day in small amounts. Freshly imported fish may need frozen food for a while before they take pellets.",
+      "behaviour": "Peaceful with fish of other shapes and safe with corals and invertebrates. It is aggressive to its own kind and to other fang blennies. Adults pair, and the eggs are laid in a hole and guarded by the male; the larvae are planktonic."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-dente-de-sabre listrado"
+      ],
+      "summary": "Blênio-dente-de-sabre que só vive na Grande Barreira de Corais e é imitado por dois outros peixes. Pacífico e seguro para recife.",
+      "description": "Um blênio-dente-de-sabre conhecido só da Grande Barreira de Corais, e um modelo para imitadores: o blênio Petroscirtes fallax e os filhotes do peixe Scolopsis bilineatus têm cores parecidas e assim ganham parte da sua proteção. Essa proteção é real. Os caninos inferiores grandes estão ligados a glândulas de veneno, e os predadores que tentam comê-lo o soltam. Para o aquarista é um peixe pequeno e ativo que nada à vista em vez de se esconder na rocha, mas como só vive na Grande Barreira de Corais raramente é oferecido. É fácil confundi-lo com outros Meiacanthus listrados, como o blênio grammistes, Meiacanthus grammistes.",
+      "care": "Resistente e pacífico, adequado a um aquário de recife de pelo menos 100 litros, com água livre e buracos nas rochas. Todos os exemplares vendidos são selvagens; a criação desta espécie em cativeiro não foi documentada. Mantenha um por aquário, ou um casal. O risco mais comum é o peixe não conseguir comer o bastante entre companheiros mais rápidos, então alimente em porções pequenas e frequentes. Evite predadores capazes de engoli-lo e nunca o pegue com a mão. Tampa recomendada.",
+      "feeding": "Planctívoro. Dê mysis congelado, artêmia enriquecida, misturas congeladas e ração pequena em grânulos ou flocos de três a cinco vezes ao dia, em pequenas quantidades. Peixes recém-importados podem precisar de congelado por um tempo antes de aceitar ração.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados. É agressivo com outros da mesma espécie e com outros blênios-dente-de-sabre. Os adultos formam casais, e os ovos são postos num buraco e guardados pelo macho; as larvas são planctônicas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

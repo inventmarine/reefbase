@@ -1,0 +1,108 @@
+{
+  "id": "ecsenius-stigmatura",
+  "profile": "curated",
+  "scientific_name": "Ecsenius stigmatura",
+  "authority": "Fowler, 1952",
+  "rank": "species",
+  "worms_aphia_id": 277686,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Tail Spot Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tailspot Coralblenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tailspot Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tailspot Blenny"
+      ],
+      "summary": "Tiny combtooth blenny from the Philippines and Indonesia that perches and grazes algae film. Hardy and easy to feed, it suits a small reef tank.",
+      "description": "About 6 cm long when fully grown, this is a blenny for keepers who want the character of a combtooth blenny in a modest reef tank. It spends the day perched on rock or glass with its head raised, flicking its tail and darting off to graze, and it takes over a small hole, an empty barnacle shell or a worm tube as its home. In the wild it lives alone or in small groups in coastal lagoons and sheltered coral reefs at 2 to 30 m around the Philippines and Indonesia. Several very similar small Ecsenius live in the same region and are easily mixed up with it.",
+      "care": "A hardy fish for beginners with a mature reef tank of at least 75 litres, rock with small holes and some algae growth. Every specimen sold is wild-collected. Keep one per tank: two usually fight, unless they are a pair in a larger system with room to split up the rock. It does poorly in new, spotless tanks where it has nothing to graze, so add it to an established system and feed it daily. Most leave corals alone, but an occasional individual nips at corals or clam mantles; watch it in its first weeks. Combtooth blennies jump, so a lid is recommended.",
+      "feeding": "A grazer with a small mouth. Give fine pellets or flakes with plant content, small portions of thawed frozen brine shrimp or mixed frozen food, and nori or a spirulina-based food, two or three times a day. Make sure pellets are small enough for it to swallow.",
+      "behaviour": "Peaceful with other species but territorial with other blennies and fish of a similar shape, especially in a small tank. Males grow larger than females. Pairs share a hole, and the eggs are laid inside it; the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio tailspot"
+      ],
+      "summary": "Blênio minúsculo das Filipinas e Indonésia que se empoleira e pasta a película de algas. Resistente e fácil de alimentar, serve para aquários pequenos.",
+      "description": "Com cerca de 6 cm quando adulto, é um blênio para quem quer a personalidade de um blênio de dentes de pente num aquário de recife modesto. Passa o dia pousado na rocha ou no vidro com a cabeça erguida, mexendo a cauda e saindo rápido para pastar, e adota como casa um buraquinho, uma craca vazia ou um tubo de verme. Na natureza vive sozinho ou em pequenos grupos em lagunas costeiras e recifes de coral abrigados, de 2 a 30 m, nas Filipinas e na Indonésia. Vários Ecsenius pequenos e muito parecidos vivem na mesma região e são fáceis de confundir com ele.",
+      "care": "Peixe resistente para iniciantes com aquário de recife maduro de pelo menos 75 litros, rocha com buraquinhos e algum crescimento de algas. Todos os exemplares vendidos são selvagens. Mantenha um por aquário: dois costumam brigar, a não ser que formem um casal num sistema maior, com espaço para dividir a rocha. Vai mal em aquários novos e limpos demais, onde não tem o que pastar, então coloque-o num sistema estabelecido e alimente todos os dias. A maioria não mexe em corais, mas um ou outro indivíduo belisca corais ou o manto de tridacnas; observe nas primeiras semanas. Blênios saltam, então tampa é recomendada.",
+      "feeding": "Pastador de boca pequena. Dê ração fina em grânulos ou flocos com conteúdo vegetal, porções pequenas de artêmia ou misturas congeladas descongeladas e nori ou alimento à base de spirulina, duas ou três vezes ao dia. Confira se os grânulos cabem na boca dele.",
+      "behaviour": "Pacífico com outras espécies, mas territorial com outros blênios e peixes de formato parecido, principalmente em aquário pequeno. Os machos crescem mais que as fêmeas. Os casais dividem um buraco, e os ovos são postos lá dentro; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

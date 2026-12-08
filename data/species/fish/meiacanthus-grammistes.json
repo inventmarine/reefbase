@@ -1,0 +1,112 @@
+{
+  "id": "meiacanthus-grammistes",
+  "profile": "curated",
+  "scientific_name": "Meiacanthus grammistes",
+  "authority": "(Valenciennes, 1836)",
+  "worms_aphia_id": 279310,
+  "rank": "species",
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Striped Fang Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Striped Poison-fang Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Grammistes Blenny",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blênio grammiste",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Meiacanthus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Striped Blenny"
+      ],
+      "summary": "Western Pacific fang blenny with a venom studied for its opioid-like effects. Hardy, peaceful and reef safe; sold wild and captive-bred.",
+      "description": "Fang blenny venom does not hurt the way most fish venoms do. A 2017 study of Meiacanthus venoms found opioid-like peptides and other compounds that make a predator's blood pressure drop rather than cause pain, enough to make it spit the blenny out. This species carries both the grooved fangs and the venom glands, and the short-head sabretooth blenny, Petroscirtes breviceps, mimics it to share that protection. It lives from Indochina to Papua New Guinea, north to the Ryukyu Islands and south to the Great Barrier Reef, alone or a few together on sheltered lagoon and outer reefs at 1 to 20 m; in southern Japan Meiacanthus kamoharai replaces it. Its pattern varies from place to place. Reef keepers know it as a small, outgoing fish that is now also bred in captivity. Do not confuse it with the Atlantic striped blenny, Chasmodes bosquianus, which shares the common name.",
+      "care": "An easy fish for beginners with a stable reef tank of at least 100 litres, open swimming room and holes in the rock. It is sold both wild-collected and captive-bred; captive-bred fish are already eating prepared food. Keep one per tank unless you have a pair, and do not combine it with other fang blennies or its mimics in small tanks. The usual mistake is a predatory tankmate: lionfish, groupers and large hawkfish may attack it and get bitten. Net it gently or move it with a cup; do not handle it. A lid is recommended.",
+      "feeding": "A carnivore that hunts small animals in the water column. Feed frozen mysis, enriched brine shrimp, mixed frozen foods and marine pellets or flakes three to five times a day in small portions.",
+      "behaviour": "Peaceful with fish of different shape and safe with corals and invertebrates, but it chases fish that look like it. Pairs spawn in a hole and the male guards the eggs. It has been bred and raised by commercial breeders and hobbyists; the first spawns of a new pair can take months."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio grammistes"
+      ],
+      "summary": "Blênio-dente-de-sabre do Pacífico ocidental cujo veneno foi estudado por efeitos parecidos com opioides. Resistente, pacífico e seguro para recife.",
+      "description": "O veneno dos blênios-dente-de-sabre não dói como o da maioria dos peixes venenosos. Um estudo de 2017 sobre o veneno dos Meiacanthus encontrou peptídeos parecidos com opioides e outras substâncias que derrubam a pressão do predador em vez de causar dor, o bastante para ele cuspir o blênio. Esta espécie tem as presas sulcadas e as glândulas de veneno, e o blênio Petroscirtes breviceps a imita para dividir essa proteção. Vive da Indochina até Papua-Nova Guiné, ao norte até as ilhas Ryukyu e ao sul até a Grande Barreira de Corais, sozinho ou em poucos indivíduos em recifes de laguna abrigados e recifes externos, de 1 a 20 m; no sul do Japão é substituído pelo Meiacanthus kamoharai. O padrão varia de região para região. Os aquaristas o conhecem como um peixe pequeno e extrovertido, hoje também criado em cativeiro. Não confunda com o striped blenny do Atlântico, Chasmodes bosquianus, que tem o mesmo nome em inglês.",
+      "care": "Peixe fácil para iniciantes, num aquário de recife estável de pelo menos 100 litros, com espaço para nadar e buracos nas rochas. É vendido selvagem e criado em cativeiro; os criados já chegam comendo ração. Mantenha um por aquário, a não ser que tenha um casal, e não o junte com outros blênios-dente-de-sabre nem com seus imitadores em aquários pequenos. O erro mais comum é um companheiro predador: peixes-leão, garoupas e peixes-falcão grandes podem atacá-lo e levar uma mordida. Use a rede com cuidado ou um copo; não o pegue com a mão. Tampa recomendada.",
+      "feeding": "Carnívoro que caça pequenos animais na coluna d'água. Dê mysis congelado, artêmia enriquecida, misturas congeladas e ração marinha em grânulos ou flocos de três a cinco vezes ao dia, em pequenas porções.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados, mas persegue peixes parecidos com ele. Os casais desovam num buraco e o macho guarda os ovos. Já foi reproduzido e criado por criadores comerciais e por aquaristas; as primeiras desovas de um casal novo podem demorar meses."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

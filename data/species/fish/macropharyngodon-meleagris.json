@@ -1,0 +1,138 @@
+{
+  "id": "macropharyngodon-meleagris",
+  "profile": "curated",
+  "scientific_name": "Macropharyngodon meleagris",
+  "authority": "(Valenciennes, 1839)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Blackspotted Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Guinea Fowl Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Eastern Leopard Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Reticulated Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Spot Leopard Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 219028,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Macropharyngodon"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 350,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leopard Wrasse"
+      ],
+      "summary": "Peaceful, coral-safe wrasse that sleeps buried in sand and hunts pods all day. Needs a mature 350-litre reef, deep fine sand and a lid.",
+      "description": "The genus name means \"large throat teeth\": like its relatives, this wrasse has heavy pharyngeal teeth that crush shells, and in the wild it eats mostly small snails, other hard-shelled prey and foraminiferans. It lives on reef flats, in lagoons and on outer reefs where sand, rubble and coral mix, usually in the top 30 metres, and ranges from the Cocos (Keeling) Islands in the eastern Indian Ocean through the western Pacific and Australia's Great Barrier Reef to the islands of Oceania. Reef keepers want it for its pattern and its constant, unhurried foraging over rock and sand, and because it leaves corals alone. It is often confused with the black leopard wrasse (Macropharyngodon negrosensis) and the ornate leopard wrasse (Macropharyngodon ornatus).",
+      "care": "Only for an experienced keeper with a peaceful reef of at least 350 litres that has been running for many months and holds a large population of copepods and amphipods. Every specimen sold is wild-collected. Many die in the first weeks after import, from shipping stress or because they never start eating, so buy one that has been feeding in the shop for some time. It needs a bed of fine, soft sand at least 5 cm deep, where it sleeps every night and hides when stressed. Keep one male per tank. It jumps, so the tank needs a tight lid or mesh cover.",
+      "feeding": "Grazes small meals all day, so feed three to five times daily. Start with live copepods and live or enriched brine shrimp, then thawed mysis and fine frozen mixes; many learn to take small pellets once settled. Until it eats prepared food it depends on the tank's own pods, which is why a young or bare tank starves it.",
+      "behaviour": "Peaceful with other fish and safe with corals, but it hunts copepods, amphipods, tiny snails and other small invertebrates. All fish start as females, and a dominant female can turn into a male; two males in one tank fight. After being added it often stays buried for several days before it comes out to forage. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-leopardo"
+      ],
+      "summary": "Bodião pacífico e seguro com corais que dorme enterrado na areia e caça copépodes o dia todo. Precisa de 350 litros maduros, areia fina e tampa.",
+      "description": "O nome do gênero quer dizer \"dentes grandes na garganta\": como os parentes, esse bodião tem dentes faríngeos fortes que quebram conchas, e na natureza come sobretudo caramujos pequenos, outras presas de casca dura e foraminíferos. Vive em platôs recifais, lagunas e recifes externos onde areia, cascalho e coral se misturam, quase sempre nos primeiros 30 metros, e ocorre das ilhas Cocos (Keeling), no leste do oceano Índico, pelo Pacífico ocidental e a Grande Barreira de Corais até as ilhas da Oceania. No aquário marinho é procurado pelo desenho e pela forma calma e constante com que vasculha rocha e areia, sem mexer nos corais. Costuma ser confundido com o Macropharyngodon negrosensis e o Macropharyngodon ornatus.",
+      "care": "Só para aquaristas experientes, com um aquário de recife pacífico de pelo menos 350 litros, montado há muitos meses e com uma grande população de copépodes e anfípodes. Todos os exemplares à venda são selvagens. Muitos morrem nas primeiras semanas depois da importação, pelo estresse do transporte ou porque nunca começam a comer, então compre um que já esteja comendo na loja há algum tempo. Precisa de uma camada de areia fina e macia com pelo menos 5 cm, onde dorme toda noite e se esconde quando estressado. Mantenha um macho por aquário. Ele pula, por isso o aquário precisa de tampa ou tela bem fechada.",
+      "feeding": "Belisca o dia todo, então alimente de três a cinco vezes por dia. Comece com copépodes vivos e artêmia viva ou enriquecida, depois mysis descongelado e misturas congeladas finas; muitos aprendem a aceitar ração pequena em grânulos depois de adaptados. Enquanto não come alimento preparado, depende dos copépodes do próprio aquário, e por isso passa fome em aquário novo ou com pouca vida.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais, mas caça copépodes, anfípodes, caramujos minúsculos e outros invertebrados pequenos. Todos nascem fêmeas, e uma fêmea dominante pode virar macho; dois machos no mesmo aquário brigam. Depois de colocado no aquário, costuma ficar enterrado por vários dias antes de sair para forragear. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "macropharyngodon-meleagris-hero-01",
+      "role": "hero",
+      "file": "media/macropharyngodon-meleagris/hero-01-808766c0.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female leopard wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-leopardo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

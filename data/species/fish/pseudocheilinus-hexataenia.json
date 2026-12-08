@@ -1,0 +1,139 @@
+{
+  "id": "pseudocheilinus-hexataenia",
+  "profile": "curated",
+  "scientific_name": "Pseudocheilinus hexataenia",
+  "authority": "(Bleeker, 1857)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Sixline Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Six-lined Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sixstripe Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bodião-de-seis-listras",
+      "lang": "pt",
+      "kind": "common"
+    },
+    {
+      "name": "Wrasse six line",
+      "lang": "pt",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 208915,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudocheilinus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Six Line Wrasse"
+      ],
+      "summary": "Small, hardy rockwork wrasse that hunts flatworms and other reef pests. Bold for its size: add it after peaceful fish and keep the tank covered.",
+      "description": "Reef keepers buy this little wrasse as much for its work as for its looks: it spends the day weaving through live rock and picking off flatworms, bristleworms, tiny crustaceans and the pyramidellid snails that feed on clams. On the reef it lives among the branches of live coral on reef crests and seaward slopes, from a metre or two down to about 35 metres, usually in small loose groups that never stray far from cover. It has also been seen removing parasites from other fishes. At night it wedges itself into a hole and spins a mucus cocoon around its body, which is thought to hide its scent from night-hunting predators. Its range is huge: from the Red Sea and South Africa across the Indian Ocean to southern Japan, Lord Howe Island and the Tuamotus. It is often mixed up with the four-line wrasse (Pseudocheilinus tetrataenia), the eight-line wrasse (Pseudocheilinus octotaenia) and the pink-streaked wrasse (Pseudocheilinops ataenia).",
+      "care": "Suits beginners and experienced keepers alike, in a stable reef tank of at least 120 litres with plenty of live rock full of caves and crevices. Every fish sold is wild-collected; the species has not been bred in captivity. What most often goes wrong is aggression: once settled, it chases small, peaceful fish that arrive after it, such as fairy and flasher wrasses, small gobies and other small wrasses. Add it late in the stocking order and keep one per tank. It jumps when startled, so the tank needs a tight lid or mesh cover with no gaps.",
+      "feeding": "A small predator that accepts almost any meaty food: thawed mysis, enriched brine shrimp, copepods, fine frozen mixes, small pellets and flake. Two or three small meals a day keep it in good condition, and it hunts between meals in mature rock. A shy newcomer may need live or frozen mysis for a few days before it takes dry food.",
+      "behaviour": "Active all day but never far from a bolt-hole, darting into the rock when disturbed. Territorial towards fish of its own size and shape, newcomers above all; two six-lines in one tank usually fight. It leaves corals and clams alone. Like other wrasses it starts life as a female and can change into a male. In the wild, pairs spawn at dusk with a fast dash towards the surface. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião six line"
+      ],
+      "summary": "Bodião pequeno e resistente que vive nas rochas e caça planárias e outras pragas. Ousado para o tamanho: coloque depois dos peixes pacíficos e use tampa.",
+      "description": "Quem monta um aquário de recife compra esse bodião tanto pelo trabalho quanto pela beleza: ele passa o dia entrando e saindo da rocha viva atrás de planárias, poliquetas, pequenos crustáceos e dos caracóis piramidelídeos que parasitam tridacnas. No mar, vive entre os galhos de corais vivos na crista e na encosta externa do recife, de um ou dois metros até uns 35 metros, geralmente em grupos soltos que nunca se afastam do abrigo. Também já foi visto tirando parasitas de outros peixes. À noite ele se enfia num buraco e se envolve num casulo de muco, que parece esconder seu cheiro dos predadores noturnos. A distribuição é enorme: do mar Vermelho e da África do Sul, passando pelo oceano Índico, até o sul do Japão, a ilha Lord Howe e as Tuamotu. É confundido com frequência com o Pseudocheilinus tetrataenia, o Pseudocheilinus octotaenia e o Pseudocheilinops ataenia.",
+      "care": "Serve tanto para iniciantes quanto para aquaristas experientes, num aquário de recife estável com pelo menos 120 litros e bastante rocha viva cheia de tocas e frestas. Todos os exemplares à venda são selvagens; a espécie não é reproduzida em cativeiro. O que mais dá errado é a agressividade: depois de instalado, ele persegue peixes pequenos e pacíficos que chegam depois, como bodiões-fada, flasher, gobies pequenos e outros bodiões pequenos. Coloque-o entre os últimos e mantenha só um por aquário. Ele pula quando se assusta, então o aquário precisa de tampa ou tela bem fechada, sem frestas.",
+      "feeding": "Pequeno predador que aceita quase qualquer alimento cárneo: mysis descongelado, artêmia enriquecida, copépodes, misturas congeladas finas, ração pequena em grânulos e flocos. Duas ou três refeições pequenas por dia o mantêm em boa forma, e entre elas ele caça na rocha madura. Um recém-chegado tímido pode precisar de mysis vivo ou congelado por alguns dias antes de aceitar ração.",
+      "behaviour": "Ativo o dia todo, mas sempre perto de um esconderijo, e some na rocha quando é incomodado. Territorial com peixes do mesmo tamanho e formato, principalmente os recém-chegados; dois six line no mesmo aquário costumam brigar. Não mexe em corais nem em tridacnas. Como outros bodiões, nasce fêmea e pode virar macho. Na natureza, o casal desova ao entardecer com uma arrancada rápida em direção à superfície. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "pseudocheilinus-hexataenia-hero-01",
+      "role": "hero",
+      "file": "media/pseudocheilinus-hexataenia/hero-01-c1382eae.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Six Line Wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião six line nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

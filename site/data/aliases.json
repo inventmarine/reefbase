@@ -516,6 +516,76 @@
       "since": "2026-12-08",
       "reason": "Strain renamed to Contraband Digitata."
     },
+    "halichoeres-annularis": {
+      "replaced_by": "halichoeres-marginatus",
+      "since": "2026-12-08",
+      "reason": "Halichoeres annularis is not an accepted name in WoRMS; the fish sold under it (Dusky wrasse) is H. marginatus. Merged into it."
+    },
+    "thalassoma-klunzingeri": {
+      "replaced_by": "thalassoma-rueppellii",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Thalassoma rueppellii (WoRMS)."
+    },
+    "anampses-twisti": {
+      "replaced_by": "anampses-twistii",
+      "since": "2026-12-08",
+      "reason": "Misspelled duplicate of Anampses twistii; merged into it."
+    },
+    "cheilinus-bimaculatus": {
+      "replaced_by": "oxycheilinus-bimaculatus",
+      "since": "2026-12-08",
+      "reason": "Former combination of Oxycheilinus bimaculatus (WoRMS synonym); merged into it."
+    },
+    "amblyeleotris-decora": {
+      "replaced_by": "nemateleotris-decora",
+      "since": "2026-12-09",
+      "reason": "No such Amblyeleotris species; the Decora Goby of the trade is Nemateleotris decora. Merged into it."
+    },
+    "amblygobius-palaena": {
+      "replaced_by": "amblygobius-phalaena",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Amblygobius phalaena; merged into it."
+    },
+    "amblygobius-rainfordi": {
+      "replaced_by": "koumansetta-rainfordi",
+      "since": "2026-12-09",
+      "reason": "Old genus name of Koumansetta rainfordi (WoRMS); merged into it."
+    },
+    "cryptocentrus-helfrichi": {
+      "replaced_by": "nemateleotris-helfrichi",
+      "since": "2026-12-09",
+      "reason": "No such Cryptocentrus species; the Helfrichi Goby of the trade is Nemateleotris helfrichi. Merged into it."
+    },
+    "elactinus-oceanops": {
+      "replaced_by": "elacatinus-oceanops",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Elacatinus oceanops; merged into it."
+    },
+    "gobiidae-sp": {
+      "replaced_by": "stonogobiops-yasha",
+      "since": "2026-12-09",
+      "reason": "The Yasha White Ray Shrimp Goby is Stonogobiops yasha; merged into it."
+    },
+    "heniochus-singularis": {
+      "replaced_by": "heniochus-singularius",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Heniochus singularius; merged into it."
+    },
+    "ecsenius-flavipes": {
+      "replaced_by": "enchelyurus-flavipes",
+      "since": "2026-12-09",
+      "reason": "\"Ecsenius flavipes\" is not a valid name; the record was a duplicate of Enchelyurus flavipes (Flametail Blenny) and was merged into it."
+    },
+    "meiacanthus-smithii": {
+      "replaced_by": "meiacanthus-smithi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Meiacanthus smithi; merged into it."
+    },
+    "pholidichthyidae-sp": {
+      "replaced_by": "pholidichthys-leucotaenia",
+      "since": "2026-12-09",
+      "reason": "Family-level duplicate of the Engineer Goby, Pholidichthys leucotaenia; merged into it."
+    },
     "chromis-cyaneus": {
       "replaced_by": "chromis-cyanea",
       "since": "2026-12-09",
