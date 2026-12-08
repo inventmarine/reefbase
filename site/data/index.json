@@ -40,20 +40,20 @@
       "count": 835,
       "variants": 28,
       "profiles": {
-        "basic": 287,
-        "curated": 548
+        "basic": 276,
+        "curated": 559
       },
       "subgroups": {
         "wrasse": 132,
-        "other": 70,
         "butterflyfish": 69,
+        "other": 69,
         "goby": 65,
         "damselfish": 56,
         "tang": 48,
         "blenny": 44,
         "angelfish": 37,
         "anthias": 30,
-        "puffer": 28,
+        "puffer": 29,
         "dwarf_angelfish": 27,
         "eel": 21,
         "dottyback": 20,
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 199,
+      "count": 202,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

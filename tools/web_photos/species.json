@@ -8166,6 +8166,122 @@
     "purple pseudochromis"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-meleagris",
+   "base": "Arothron meleagris guineafowl puffer",
+   "colour_term": "arothron meleagris",
+   "match": [
+    "meleagris",
+    "guineafowl",
+    "golden puffer",
+    "golden pufferfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-nigropunctatus",
+   "base": "Arothron nigropunctatus dogface puffer",
+   "colour_term": "arothron nigropunctatus",
+   "match": [
+    "nigropunctatus",
+    "dogface",
+    "dog face",
+    "blackspotted puffer",
+    "black spotted puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-immaculatus",
+   "base": "Arothron immaculatus puffer",
+   "colour_term": "arothron immaculatus",
+   "match": [
+    "immaculatus",
+    "immaculate puffer",
+    "blackedged puffer",
+    "black-edged"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-manilensis",
+   "base": "Arothron manilensis puffer",
+   "colour_term": "arothron manilensis",
+   "match": [
+    "manilensis",
+    "narrow lined",
+    "narrow-lined",
+    "striped puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-diadematus",
+   "base": "Arothron diadematus masked puffer",
+   "colour_term": "arothron diadematus",
+   "match": [
+    "diadematus",
+    "masked puffer",
+    "panda puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-reticularis",
+   "base": "Arothron reticularis puffer",
+   "colour_term": "arothron reticularis",
+   "match": [
+    "reticularis",
+    "reticulated puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-mappa",
+   "base": "Arothron mappa map puffer",
+   "colour_term": "arothron mappa",
+   "match": [
+    "mappa",
+    "map puffer",
+    "scribbled"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-stellatus",
+   "base": "Arothron stellatus starry puffer",
+   "colour_term": "arothron stellatus",
+   "match": [
+    "stellatus",
+    "starry puffer",
+    "stellate puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-hispidus",
+   "base": "Arothron hispidus stars and stripes puffer",
+   "colour_term": "arothron hispidus",
+   "match": [
+    "hispidus",
+    "stars and stripes",
+    "white-spotted puffer",
+    "whitespotted puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chelonodon-patoca",
+   "base": "Chelonodon patoca milkspotted puffer",
+   "colour_term": "chelonodon patoca",
+   "match": [
+    "patoca",
+    "milkspotted",
+    "milk spotted",
+    "milk-spotted"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

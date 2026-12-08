@@ -1,0 +1,104 @@
+{
+  "id": "arothron-diadematus",
+  "profile": "curated",
+  "scientific_name": "Arothron diadematus",
+  "authority": "(Rüppell, 1829)",
+  "rank": "species",
+  "worms_aphia_id": 219924,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Panda Puffer",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red Sea Masked Puffer",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Masked Puffer"
+      ],
+      "summary": "A Red Sea puffer that grows to about 30 cm, eats any invertebrate it can crack and belongs in a large fish-only tank.",
+      "description": "This puffer lives only in the Red Sea, and its taxonomy is still debated: some authors treat it as a local form of the blackspotted puffer, which ranges across the rest of the Indo-Pacific. A classicist has even proposed that the physalos, a Red Sea fish described by the Roman-era writer Aelian, was this species. For aquarists it offers the usual appeal of the dogface puffers: a fish that watches the room, learns who brings the food and takes it from tongs, in a size that a large home aquarium can still hold. On the reef it keeps to coral-rich fringing reefs from the surface to about 20 metres, usually alone, though groups gather in the breeding season. Like its relatives it carries tetrodotoxin in its organs and is poisonous to eat. It is most often confused with the blackspotted puffer.",
+      "care": "For keepers with room for a large fish-only or fish-with-live-rock system: 680 litres or more for an adult, with open swimming space, sturdy rockwork and a strong skimmer for its messy meals. All fish sold are wild-collected from the Red Sea. The thing that most often goes wrong is the beak: on soft food alone its fused teeth grow too long and the fish can no longer eat, so hard-shelled food has to be part of the menu, and an overgrown beak has to be trimmed under sedation. Never lift it out in a net or into the air; move it in a container of water, because a puffer that inflates with air can struggle to expel it. Keep one per tank, with robust fish of similar size.",
+      "feeding": "A carnivore that eats readily. Offer clams and mussels in the shell, shell-on shrimp, krill, squid and frozen meaty mixes, plus pellets if it takes them. Young fish eat once or twice a day; adults stay healthier on one meal a day or less, as overfed puffers grow fat. Leftovers spoil the water quickly, so remove what it drops.",
+      "behaviour": "A solitary fish that ignores most tankmates of its size but bites at slow or small fish and at long fins, and two of its kind or other large puffers usually do not get along. It eats shrimp, crabs, snails, clams, urchins and starfish and bites at corals, so it does not belong in a reef tank. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu mascarado"
+      ],
+      "summary": "Baiacu do mar Vermelho que chega a uns 30 cm, come qualquer invertebrado que consiga quebrar e pede um aquário grande só de peixes.",
+      "description": "Este baiacu vive apenas no mar Vermelho, e sua classificação ainda é discutida: alguns autores o consideram uma forma local do baiacu de pintas pretas, que ocupa o resto do Indo-Pacífico. Um estudioso de textos clássicos chegou a propor que o physalos, um peixe do mar Vermelho descrito pelo escritor romano Eliano, seria esta espécie. Para o aquarista ele tem o charme típico dos baiacus Arothron: observa a sala, reconhece quem traz a comida e pega o alimento na pinça, num tamanho que um aquário doméstico grande ainda comporta. No recife fica em franjas de coral ricas em vida, da superfície até uns 20 metros, em geral sozinho, embora forme grupos na época de reprodução. Como os parentes, tem tetrodotoxina nos órgãos e é venenoso se ingerido. É confundido principalmente com o baiacu de pintas pretas.",
+      "care": "Para quem tem espaço para um sistema grande só de peixes ou de peixes com rocha viva: 680 litros ou mais para um adulto, com área livre para nadar, rocha bem firme e um skimmer forte para dar conta da sujeira das refeições. Todos os exemplares à venda são selvagens, coletados no mar Vermelho. O problema mais comum é o bico: só com comida mole os dentes fundidos crescem demais e o peixe não consegue mais comer, então alimentos com casca precisam fazer parte do cardápio, e um bico crescido demais precisa ser aparado com o peixe sedado. Nunca o tire da água com puçá; transfira-o num pote com água, porque um baiacu que infla com ar pode ter dificuldade para expulsá-lo. Mantenha um por aquário, com peixes robustos de tamanho parecido.",
+      "feeding": "Carnívoro que come bem. Ofereça mariscos e mexilhões com casca, camarão com casca, krill, lula e mix carnívoro congelado, além de ração em grânulos se ele aceitar. Jovens comem uma ou duas vezes ao dia; adultos ficam mais saudáveis com uma refeição por dia ou menos, porque baiacus superalimentados engordam. As sobras sujam a água rápido, então retire o que ele deixar cair.",
+      "behaviour": "Peixe solitário que ignora a maioria dos companheiros do seu tamanho, mas morde peixes lentos ou pequenos e nadadeiras longas; dois da mesma espécie ou outros baiacus grandes em geral não se entendem. Come camarões, caranguejos, caramujos, mariscos, ouriços e estrelas-do-mar e morde corais, então não serve para aquário reef. Não há reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
