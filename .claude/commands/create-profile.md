@@ -174,7 +174,9 @@ Two styles:
    The similarity scores and the `near_copy` flag are shown on the sheet for information only; they are not a
    reason to reject, and `publish.py` does not check them.
    Framing alone is not a reason to run another round.
-5. Send the contact sheet to the user (or the integrator) and wait for the go before publishing.
+5. Do not ask the user to review the candidates and do not wait for a go: publish every candidate that passes your
+   own review (point 7). The user decided on 2026-12-08 that heroes of every group are published first and reviewed
+   afterwards. The user reports a hero they don't like and asks for a regeneration. Put the sheet's path in the step 9 report.
 6. Rerun only what fails, with a better reference or a `--note` naming the defect, and `--n 2` to have a choice.
    At most 3 rounds; round 3 may use `--model gemini-3-pro-image`. If none passes, the page keeps no hero (the site
    then shows the first web photo in the photo slot), and the report says why.
@@ -257,7 +259,7 @@ loaded inline from the Keychain, see step 0), then choose the videos and write `
 ## 9. Report
 
 List the decided facts that differ from the baseline, with the reason, the originality and schema results,
-the chosen photo and the number of rounds, the web photos per variant, the videos kept (or why there are none), and open questions for the user. Do not commit.
+the published photo, the number of rounds and the before/after sheet's path (for the user to check afterwards), the web photos per variant, the videos kept (or why there are none), and open questions for the user. Do not commit.
 
 ## Rules
 
