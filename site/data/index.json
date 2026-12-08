@@ -101,16 +101,16 @@
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
-      "count": 197,
+      "count": 196,
       "variants": 0,
       "profiles": {
-        "basic": 110,
+        "basic": 109,
         "curated": 87
       },
       "subgroups": {
         "snail": 35,
         "shrimp": 31,
-        "starfish": 23,
+        "starfish": 22,
         "crab": 13,
         "clam": 12,
         "urchin": 12,
@@ -162,13 +162,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1229,
+      "count": 1228,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 74,
+      "count": 75,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
