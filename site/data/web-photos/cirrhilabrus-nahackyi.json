@@ -5,17 +5,13 @@
  "retrieved": "2026-12-09",
  "filters": [
   {
-   "id": "male",
-   "label": "Male"
-  },
-  {
-   "id": "female",
-   "label": "Female"
+   "id": "standard",
+   "label": "Standard"
   }
  ],
  "photos": [
   {
-   "morph": "male",
+   "morph": "standard",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_1SsuqVdjjNblS7DUPOJp5iYPc9UL_3N0789XtPQKLw",
    "thumb_width": null,
    "thumb_height": null,
@@ -27,7 +23,7 @@
    "title": "Nahacky's Dwarf Parrot (Cirrhilabrus nahackyi) for Sale UK"
   },
   {
-   "morph": "female",
+   "morph": "standard",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQjLRTywUVcJbTZOZR0Aru8pEnFnjyRSxvuarOlZJQMQ",
    "thumb_width": null,
    "thumb_height": null,
@@ -37,102 +33,6 @@
    "page": "https://www.seadwelling.com/products/fwrna300aa",
    "site": "Sea Dwelling Creatures",
    "title": "Nahackyi Fairy Wrasse: Female – Sea Dwelling Creatures"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-anR6EnXsdZBuVN_gzA9c5TYDSyrbCXoNhyn8bm6fGg",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://www.seadwelling.com/cdn/shop/products/FWRNA305AA_de0e1c89-30e0-404a-b2fe-3caf426a27bb.jpg?v=1655165194",
-   "width": 238,
-   "height": 150,
-   "page": "https://www.seadwelling.com/products/fwrna305aa",
-   "site": "Sea Dwelling Creatures",
-   "title": "Nahackyi Fairy Wrasse: Male – Sea Dwelling Creatures"
-  },
-  {
-   "morph": "female",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMhTqRg3uEWe29dDUFUaDQmpZJVgLpNjtBQ6gwZGh3g",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://cdn11.bigcommerce.com/s-lsus8itpbr/images/stencil/709x461/products/41898/30944/3360722__85569.1778784496.jpg?c=1",
-   "width": 709,
-   "height": 461,
-   "page": "https://www.qualitymarine.com/cirrhilabrus/nahacky-s-fairy-36072/",
-   "site": "Quality Marine",
-   "title": "Nahacky's Fairy Wrasse - Quality Marine"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc-qGTz3PsPQAAcYS7Yj7MANupqhH1uVpnfaMTOdXrlg",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://figures.semanticscholar.org/dc54b2df7499488d85b42fb5a2b399ed68479d7e/4-Figure2-1.png",
-   "width": 1334,
-   "height": 696,
-   "page": "https://www.semanticscholar.org/paper/Cirrhilabrus-nahackyi%2C-a-new-wrasse-(Perciformes%3B-Walsh-Tanaka/acf81ca11fbb3d38f0803500c17eb5bcfaa0bd84",
-   "site": "Semantic Scholar",
-   "title": "PDF] Cirrhilabrus nahackyi, a new wrasse (Perciformes; Labridae) from the  South Pacific | Semantic Scholar"
-  },
-  {
-   "morph": "female",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjqcJxNbXLIZfUa9Ti_4hFXIRKI2p8gGC6T5PZdP_fAg",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://cdn11.bigcommerce.com/s-lsus8itpbr/images/stencil/380x380/products/38089/26657/1337857__60830.1791358094.jpg?c=1",
-   "width": 380,
-   "height": 247,
-   "page": "https://www.qualitymarine.com/quality-marine/fish/wrasses/cirrhilabrus/nahackys-fairy-33717/",
-   "site": "Quality Marine",
-   "title": "Nahacky's Fairy Wrasse - Quality Marine"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmZ7jkvGcTZH7cI2v9jYygPcY7C31glZAa4DVHaZAxA",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://www.meerwasser-lexikon.de/imgThumb/20012_Mq7wgydnvg.jpg",
-   "width": 250,
-   "height": 188,
-   "page": "https://fr.reeflex.net/tiere/4868_Cirrhilabrus_nahackyi.htm",
-   "site": "Reeflex",
-   "title": "Cirrhilabrus nahackyi"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZccELiQDp49SuqSx18XYgElmh0fv_PTNiN0ihOyGEKA",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://cdn.saltwaterfish.com/swf_product_images/signature_specimens/51393_1d0f9267.jpg",
-   "width": 1024,
-   "height": 1024,
-   "page": "https://www.saltwaterfish.com/product-nahackys-fairy-87530",
-   "site": "Saltwaterfish.com",
-   "title": "Nahacky's Fairy"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3aidkM-f3yOEWn2MemmOCZutmDEEanf3haYIGJ7SclA",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "https://cdn11.bigcommerce.com/s-lsus8itpbr/images/stencil/709x461/products/39001/27569/3337172__55778.1790633330.jpg?c=1",
-   "width": 709,
-   "height": 461,
-   "page": "https://www.qualitymarine.com/quality-marine/fish/wrasses/cirrhilabrus/nahackys-fairy-33717/",
-   "site": "Quality Marine",
-   "title": "Nahacky's Fairy Wrasse - Quality Marine"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCWWsFhi0Z4fmXPKeV-zMc8b3lEp1WoN7nihgbzdkcCg",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "http://worldwidecorals.com/cdn/shop/files/3337172.jpg?v=1786033234",
-   "width": 2000,
-   "height": 1333,
-   "page": "https://worldwidecorals.com/products/cirrhilabrus-nahackyi-1",
-   "site": "World Wide Corals",
-   "title": "Nahacky's Fairy Wrasse - Male - Fiji"
   }
  ]
 }
