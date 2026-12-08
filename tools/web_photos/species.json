@@ -5554,6 +5554,116 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-barberi",
+   "base": "Amphiprion barberi clownfish",
+   "colour_term": "amphiprion barberi",
+   "match": [
+    "barberi",
+    "fiji clown",
+    "barber"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-akindynos",
+   "base": "Amphiprion akindynos barrier reef clownfish",
+   "colour_term": "amphiprion akindynos",
+   "match": [
+    "akindynos",
+    "barrier reef"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-nigripes",
+   "base": "Amphiprion nigripes Maldives clownfish",
+   "colour_term": "amphiprion nigripes",
+   "match": [
+    "nigripes",
+    "maldive",
+    "blackfoot",
+    "black-footed",
+    "blackfinned"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-sandaracinos",
+   "base": "Amphiprion sandaracinos orange skunk clownfish",
+   "colour_term": "amphiprion sandaracinos",
+   "match": [
+    "sandaracinos",
+    "orange skunk",
+    "yellow skunk"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-melanopus",
+   "base": "Amphiprion melanopus cinnamon clownfish",
+   "colour_term": "amphiprion melanopus",
+   "match": [
+    "melanopus",
+    "cinnamon",
+    "red and black",
+    "fire clown",
+    "fiji fire"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-ephippium",
+   "base": "Amphiprion ephippium saddle clownfish",
+   "colour_term": "amphiprion ephippium",
+   "match": [
+    "ephippium",
+    "red saddle",
+    "saddle anemonefish",
+    "saddleback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-polymnus",
+   "base": "Amphiprion polymnus saddleback clownfish",
+   "colour_term": "amphiprion polymnus",
+   "match": [
+    "polymnus",
+    "saddleback",
+    "saddle back"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-perideraion",
+   "base": "Amphiprion perideraion pink skunk clownfish",
+   "colour_term": "amphiprion perideraion",
+   "match": [
+    "perideraion",
+    "pink skunk"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-frenatus",
+   "base": "Amphiprion frenatus tomato clownfish",
+   "colour_term": "amphiprion frenatus",
+   "match": [
+    "frenatus",
+    "tomato"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amphiprion-sebae",
+   "base": "Amphiprion sebae clownfish",
+   "colour_term": "amphiprion sebae",
+   "match": [
+    "sebae"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

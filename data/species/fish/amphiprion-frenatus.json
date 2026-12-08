@@ -1,0 +1,116 @@
+{
+  "id": "amphiprion-frenatus",
+  "profile": "curated",
+  "scientific_name": "Amphiprion frenatus",
+  "authority": "Brevoort, 1856",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Tomato Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bridled Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackback Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Tomato Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço tomate",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tomato Clownfish"
+      ],
+      "summary": "Tough, bold clownfish of the western Pacific that lives in bubble-tip anemones in the wild and adapts easily to reef tanks.",
+      "description": "In the wild it is a specialist: of the ten anemones that host clownfish, it is recorded only from the bubble-tip anemone (Entacmaea quadricolor), a host that adapts well to aquariums, so the natural pairing is within reach of many reef keepers. It also has a place in fish-health research: studies found that tomato clownfish which survive mild infections of marine velvet (Amyloodinium ocellatum) build up a strong, long-lasting immunity to the parasite. It lives on lagoon reefs and in bays at 1 to 12 m, from the Gulf of Thailand to Palau and from southern Japan to Java. For keepers it is a hardy, forgiving clownfish that is bred in captivity and will adopt corals when no anemone is present. It is easily confused with the cinnamon, Australian and red saddleback clownfish.",
+      "care": "An easy, hardy clownfish for a tank of 120 litres or more. Captive-bred fish are sold alongside wild-collected ones; choose captive-bred where possible. Keep one pair per tank and no other clownfish. The female grows large and gets bossier with age, so avoid shy or slow-feeding tankmates and small, timid fish. A bubble-tip anemone is optional; add one only to a mature, well-lit tank. Quarantine new fish as usual, whatever its reputation for toughness.",
+      "feeding": "A greedy omnivore. Offer small portions two or three times a day: marine pellets or flakes, thawed frozen foods such as mysis and brine shrimp, and some algae-based food.",
+      "behaviour": "Lives in monogamous pairs. The female is clearly larger than the male; all fish start as males and the dominant one changes into a female. It defends its anemone or chosen spot hard, chases other clownfish and becomes more territorial with age. Pairs breed in captivity and lay eggs on rock near the host, which the male guards and fans until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço tomate"
+      ],
+      "summary": "Palhaço resistente e ousado do Pacífico ocidental que na natureza vive em anêmonas bubble tip e se adapta fácil ao aquário marinho.",
+      "description": "Na natureza é um especialista: das dez anêmonas que hospedam palhaços, só foi registrado na bubble tip (Entacmaea quadricolor), uma hospedeira que se adapta bem ao aquário, então o par natural está ao alcance de muitos aquaristas. Também aparece na pesquisa de saúde de peixes: estudos mostraram que palhaços tomate que sobrevivem a infecções leves de oodinium (Amyloodinium ocellatum) desenvolvem uma imunidade forte e duradoura ao parasita. Vive em recifes de laguna e baías de 1 a 12 m, do golfo da Tailândia a Palau e do sul do Japão a Java. Para o aquarista é um palhaço resistente e tolerante, reproduzido em cativeiro, que adota corais quando não há anêmona. É facilmente confundido com o palhaço canela (melanopus), o australiano (rubrocinctus) e o ephippium.",
+      "care": "Um palhaço fácil e resistente para aquários a partir de 120 litros. Há peixes de cativeiro e da natureza à venda; prefira os de cativeiro sempre que possível. Mantenha um casal por aquário e nenhum outro palhaço. A fêmea fica grande e mais mandona com a idade, então evite companheiros tímidos, lentos para comer ou pequenos. A anêmona bubble tip é opcional; coloque-a só num aquário maduro e bem iluminado. Faça a quarentena normal, por mais resistente que ele seja.",
+      "feeding": "Onívoro guloso. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos, congelados descongelados como mysis e artêmia, e um pouco de alimento à base de algas.",
+      "behaviour": "Vive em casais monogâmicos. A fêmea é bem maior que o macho; todos nascem machos e o dominante vira fêmea. Defende com força a anêmona ou o canto escolhido, persegue outros palhaços e fica mais territorial com a idade. Casais se reproduzem em cativeiro e põem os ovos na rocha perto da hospedeira; o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
