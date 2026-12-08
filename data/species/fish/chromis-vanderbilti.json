@@ -1,0 +1,95 @@
+{
+  "id": "chromis-vanderbilti",
+  "profile": "curated",
+  "scientific_name": "Pycnochromis vanderbilti",
+  "authority": "Fowler, 1941",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "synonyms": [
+    "Chromis vanderbilti"
+  ],
+  "other_names": [
+    {
+      "name": "Vanderbilt Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Chromis vanderbilti",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pycnochromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "flake",
+        "pellet",
+        "copepods",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Vanderbilt's Chromis"
+      ],
+      "summary": "Pacific chromis of exposed outer reef slopes that feeds on plankton in groups; a peaceful, coral-safe schooling fish for a reef tank.",
+      "description": "This is the fish the genus Pycnochromis was built on. Henry Fowler described it in 1941 as the type species of his new genus, from a specimen taken off Oahu on a 1940 expedition organised by the explorer and yachtsman George Washington Vanderbilt III, whose name it carries. For decades it was filed under Chromis, and it moved back to Pycnochromis when the genus was revived; the trade still sells it as Chromis vanderbilti. It ranges widely across the Pacific, from Taiwan and the Izu Islands to Hawaii and the Pitcairn Islands, and south to Lord Howe and Rapa, and it lives in shallow water, from the surface to about 20 m. Small to large groups gather on exposed outer reef slopes and rocky inshore reefs, feeding on zooplankton, mostly copepods. For reef keepers it is a peaceful planktivore that ignores corals and invertebrates and adds a moving group to the open water.",
+      "care": "Suits beginners with a stable reef or fish-only tank of 120 litres or more, with open swimming space and rockwork to shelter in. Every fish on sale is wild-collected; quarantine new arrivals, since wild damselfish often carry white spot and marine velvet. Keep one fish on its own, or five or more in an odd number, all added on the same day, in a tank large enough for the group. The most common failure is a group that dwindles: as the fish mature, the strongest chase the rest, and over months only one or two may remain. Rockwork that breaks lines of sight and a generous tank help.",
+      "feeding": "A planktivore whose wild diet is mostly copepods. Feed small meals three to five times a day: fine marine flake, small pellets and thawed frozen copepods, mysis, brine shrimp and mixed meaty foods. Frequent light feeds suit it better than one large one.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. A group has a pecking order, and the dominant fish chase the others, especially in a small tank. Fish pair off to spawn; the eggs stick to the bottom and the male guards and fans them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis vanderbilti"
+      ],
+      "summary": "Chromis do Pacífico, de taludes externos expostos, que se alimenta de plâncton em grupo; peixe de cardume pacífico e seguro com corais.",
+      "description": "Este é o peixe sobre o qual o gênero Pycnochromis foi criado. Henry Fowler o descreveu em 1941 como espécie-tipo do novo gênero, a partir de um exemplar coletado em Oahu numa expedição de 1940 organizada pelo explorador e iatista George Washington Vanderbilt III, que dá nome à espécie. Durante décadas ficou em Chromis e voltou para Pycnochromis quando o gênero foi restabelecido; o comércio ainda o vende como Chromis vanderbilti. Tem distribuição ampla no Pacífico, de Taiwan e das Ilhas Izu até o Havaí e as Ilhas Pitcairn, e ao sul até Lord Howe e Rapa, e vive em água rasa, da superfície até uns 20 m. Grupos pequenos ou grandes se juntam em taludes externos expostos e em recifes rochosos costeiros, comendo zooplâncton, principalmente copépodes. Para o aquarista é um planctívoro pacífico, que ignora corais e invertebrados e traz um grupo em movimento para a coluna d'água.",
+      "care": "Indicado para iniciantes com um aquário marinho estável, reef ou só de peixes, a partir de 120 litros, com espaço livre para nadar e rochas para se abrigar. Todos os exemplares à venda são selvagens; faça quarentena, porque donzelas selvagens costumam trazer ictio e oodínio. Mantenha um peixe sozinho ou cinco ou mais, em número ímpar, todos colocados no mesmo dia, num aquário que comporte o grupo. A falha mais comum é o grupo que diminui: com a idade, os mais fortes perseguem os outros, e em alguns meses podem sobrar só um ou dois. Rochas que quebrem a linha de visão e um aquário folgado ajudam.",
+      "feeding": "Planctívoro que na natureza come sobretudo copépodes. Ofereça porções pequenas de três a cinco vezes ao dia: ração em flocos finos, grânulos pequenos e copépodes, mysis, artêmia e mix carnívoro congelados e descongelados. Refeições leves e frequentes funcionam melhor do que uma grande.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O grupo tem hierarquia, e os dominantes perseguem os outros, principalmente em aquário pequeno. Na desova formam casais; os ovos ficam grudados no fundo, e o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

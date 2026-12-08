@@ -1,0 +1,88 @@
+{
+  "id": "chromis-opercularis",
+  "profile": "curated",
+  "scientific_name": "Chromis opercularis",
+  "authority": "(Günther, 1867)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 212798,
+  "other_names": [
+    {
+      "name": "Double-bar Chromis",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Doublebar Chromis"
+      ],
+      "summary": "Large Indian Ocean chromis, close twin of the paletail chromis; peaceful with other fish, but needs a big tank to keep a group.",
+      "description": "Its map was redrawn in 2017. Reviewing the Chromis xanthura species group, Motomura, Nishiyama and Chiba showed that this fish belongs to the Indian Ocean alone, from South Africa and Kenya to the Maldives, the Andaman Sea and the Indian Ocean coast of Australia, and that earlier records from Taiwan, eastern Australia and Vanuatu were most probably the paletail chromis, its Pacific counterpart. The two remain easy to mix up. In the wild it lives on outer reef slopes and in deep lagoons, between about 4 and 40 m, forming small to moderate groups over reef crests where a moderate current brings in plankton. For an aquarium that means an active, open-water fish that leaves corals and invertebrates alone.",
+      "care": "For a keeper with a large tank. It grows to about 15 cm, so a group needs 300 litres or more, with a long run of open water and moderate to strong flow. Every fish sold is wild-collected; quarantine new fish for white spot and marine velvet. Keep five or more, ideally an odd number, introduced together, or a single fish. The main problem is aggression inside the group: adults can turn on their own kind and on fish of similar size and shape, and a small group often ends with one or two survivors.",
+      "feeding": "Planktivore that takes prepared foods well. Offer small meals three to five times a day: pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods. Regular small feeds keep these active fish in condition and take the edge off competition at feeding time.",
+      "behaviour": "Peaceful towards corals, invertebrates and unrelated fish, but adults can be quarrelsome with their own kind and with similar chromis. A large, odd-numbered group in a roomy tank spreads the chasing. It spawns in pairs; the eggs stick to the bottom, and the male guards and fans them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis doublebar"
+      ],
+      "summary": "Chromis grande do oceano Índico, gêmeo do chromis paletail; pacífico com outros peixes, mas pede aquário grande para manter um grupo.",
+      "description": "O mapa dele foi redesenhado em 2017. Ao revisar o grupo de espécies de Chromis xanthura, Motomura, Nishiyama e Chiba mostraram que este peixe vive só no oceano Índico, da África do Sul e do Quênia às Maldivas, ao mar de Andamão e à costa índica da Austrália, e que os registros antigos de Taiwan, do leste da Austrália e de Vanuatu eram muito provavelmente do chromis paletail, a espécie correspondente no Pacífico. Os dois continuam fáceis de confundir. Na natureza vive em encostas externas do recife e em lagoas profundas, entre uns 4 e 40 m, formando grupos pequenos ou médios sobre cristas de recife onde uma correnteza moderada traz o plâncton. No aquário, isso significa um peixe ativo, de água aberta, que não mexe em corais nem em invertebrados.",
+      "care": "Para quem tem aquário grande. Chega a uns 15 cm, então um grupo precisa de 300 litros ou mais, com uma boa extensão de água livre e correnteza de moderada a forte. Todos os exemplares à venda são selvagens; faça quarentena para ictio e oodínio. Mantenha cinco ou mais, de preferência em número ímpar, colocados juntos, ou um peixe só. O principal problema é a agressão dentro do grupo: os adultos podem se voltar contra a própria espécie e contra peixes de tamanho e formato parecidos, e um grupo pequeno muitas vezes termina com um ou dois sobreviventes.",
+      "feeding": "Planctívoro que aceita bem ração. Ofereça porções pequenas de três a cinco vezes ao dia: grânulos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. Refeições pequenas e regulares mantêm esses peixes ativos em boa forma e diminuem a disputa na hora de comer.",
+      "behaviour": "Pacífico com corais, invertebrados e peixes de outros grupos, mas os adultos podem brigar com a própria espécie e com chromis parecidos. Um grupo grande, em número ímpar, num aquário espaçoso, distribui as perseguições. Desova em casais; os ovos ficam grudados no fundo, e o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

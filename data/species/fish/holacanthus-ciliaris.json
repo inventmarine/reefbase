@@ -1,0 +1,110 @@
+{
+  "id": "holacanthus-ciliaris",
+  "profile": "curated",
+  "scientific_name": "Holacanthus ciliaris",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 276012,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Golden Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ángel reina",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Holacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Queen Angelfish"
+      ],
+      "summary": "Large Atlantic angelfish native to Brazil, a sponge specialist in the wild. Needs a very large fish-only tank; it picks at most corals.",
+      "description": "On the St Peter and St Paul Archipelago, a cluster of Brazilian rocks in the middle of the Atlantic, its isolated population includes rare colour forms found nowhere else, and these are collected illegally for collectors abroad at very high prices. Elsewhere it ranges from Florida and the Gulf of Mexico through the Caribbean to Brazil, on coral reefs where it moves between sea fans, sea whips and corals, alone or in pairs. In a study of 26 wild fish, the stomachs held almost nothing but sponge, with a little algae, tunicates, hydroids and bryozoans. The young pick parasites off larger fish. It is one of the angelfish the Brazilian aquarium trade collects most. Where its range meets that of the blue angelfish, the two interbreed, and it is most often confused with that species.",
+      "care": "Suits a keeper with a very large, mature fish-only system and some experience with angelfish. Plan for at least 1000 litres, with caves, lots of live rock to graze and a long open swimming lane for a fish that can reach about 45 cm in the wild. Every fish sold is wild-collected; quarantine it, acclimate it slowly and keep the water steady. What most often goes wrong is a juvenile bought for a tank it will outgrow. It is not reef safe: it picks at large-polyp stony corals, soft corals, zoanthids, sponges and clam mantles. Keep one per tank as the only large angelfish, and not with a blue angelfish. Its cheek spine catches in nets, so move it with a container.",
+      "feeding": "An omnivore whose natural food is almost entirely sponge. Feed two or three times a day with angelfish pellets or frozen foods that contain sponge, thawed mysis and other marine frozen foods, and nori or other marine algae, offered daily. A new fish may only take one or two foods at first, so start with what it was eating before and widen the range from there.",
+      "behaviour": "An active swimmer that patrols the whole tank and turns territorial as it grows, above all toward other angelfish. Add it last, after the other fish have settled, and choose large, semi-aggressive tankmates. In the wild it is found alone or in pairs. Spawning has been recorded in captivity, but raising the young has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo-rainha"
+      ],
+      "summary": "Peixe-anjo grande do Atlântico, nativo do Brasil, especialista em esponjas na natureza. Precisa de aquário enorme só de peixes; belisca a maioria dos corais.",
+      "description": "No arquipélago de São Pedro e São Paulo, rochedos brasileiros no meio do Atlântico, a população isolada tem formas de cor raras que não existem em nenhum outro lugar, e esses peixes são coletados ilegalmente para colecionadores no exterior a preços muito altos. No resto da área, ocorre da Flórida e do golfo do México, pelo Caribe, até o Brasil, em recifes de coral onde circula entre gorgônias e corais, sozinho ou em pares. Num estudo com 26 peixes selvagens, os estômagos tinham quase só esponja, com um pouco de algas, tunicados, hidroides e briozoários. Os jovens tiram parasitas de peixes maiores. É um dos anjos mais coletados pelo comércio brasileiro de aquarismo. Onde sua área se encontra com a do anjo azul, as duas espécies cruzam, e é com ele que o anjo-rainha é mais confundido.",
+      "care": "Indicado para quem tem um sistema só de peixes muito grande e maduro e alguma experiência com peixes-anjo. Planeje pelo menos 1000 litros, com tocas, muita rocha viva para pastar e um corredor longo e livre para um peixe que pode chegar a uns 45 cm na natureza. Todos os exemplares vendidos são selvagens; faça quarentena, aclimate devagar e mantenha a água estável. O que mais dá errado é comprar um filhote para um aquário que ele vai ultrapassar. Não é reef safe: belisca corais LPS, corais moles, zoantídeos, esponjas e o manto de tridacnas. Mantenha um por aquário, como único anjo grande, e não junto com o anjo azul. O espinho da bochecha prende na rede, então transfira-o com um pote.",
+      "feeding": "Onívoro cujo alimento natural é quase só esponja. Alimente duas ou três vezes ao dia com ração em grânulos ou congelados para peixe-anjo com esponja, mysis e outros congelados marinhos, e nori ou outras algas marinhas todos os dias. Um peixe novo pode aceitar só um ou dois alimentos no início, então comece com o que ele já comia e vá variando a partir daí.",
+      "behaviour": "Nadador ativo que percorre o aquário inteiro e fica territorial conforme cresce, sobretudo com outros peixes-anjo. Coloque-o por último, depois que os outros peixes estiverem adaptados, e escolha companheiros grandes e semiagressivos. Na natureza vive sozinho ou em pares. Já se registrou desova em cativeiro, mas não há relato de larvas criadas."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

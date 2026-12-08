@@ -1,0 +1,93 @@
+{
+  "id": "chaetodon-trichrous",
+  "profile": "curated",
+  "scientific_name": "Chaetodon trichrous",
+  "authority": "Günther, 1874",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Tahiti Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273364,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 350,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tahitian Butterflyfish"
+      ],
+      "summary": "Butterflyfish found only in French Polynesia, where it feeds on the hard reef surface and on plankton. A pair-forming lagoon fish.",
+      "description": "The Tahitian butterflyfish lives nowhere but French Polynesia: the Society Islands, including Tahiti, the Tuamotu Archipelago and the Marquesas. It keeps to shallow lagoon, coastal and rocky reefs between about 3 and 25 m, alone, in pairs or in small groups. Unlike the coral-polyp specialists of its family, it feeds both on the hard reef surface and on plankton in the water above it. It is placed in the subgenus Lepidochaetodon with the teardrop butterflyfish (Chaetodon unimaculatus) and the sunburst butterflyfish (Chaetodon kleinii).",
+      "care": "Suits a keeper with some experience and a peaceful fish-only tank of at least 350 litres, with plenty of mature live rock to graze between meals. Every specimen sold is wild-collected, so quarantine it and watch for white spot, velvet and Brooklynella. The usual failure is a newly imported fish that does not start eating: offer small portions often until it takes frozen food. Keep one, or a pair added together; two unrelated adults in a small tank tend to quarrel.",
+      "feeding": "Offer small meaty and plankton-sized foods three or four times a day: frozen mysis and brine shrimp, finely chopped seafood, mixed frozen blends with algae, and flakes once it is feeding well. A sheet of nori adds the plant part of its diet. Live rock to pick at helps a new fish start eating.",
+      "behaviour": "Peaceful with other fish and easily bullied by boisterous tankmates. In the wild it lives alone, in pairs or in small loose groups, and pairs form for breeding. Like most butterflyfishes it may pick at coral polyps, zoanthids, featherduster worms and clam mantles, so it is not trusted in a reef tank. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-do-taiti"
+      ],
+      "summary": "Peixe-borboleta que só existe na Polinésia Francesa, onde se alimenta na rocha do recife e de plâncton. Vive em casal nas lagunas.",
+      "description": "O peixe-borboleta-do-taiti não vive em nenhum outro lugar além da Polinésia Francesa: as Ilhas da Sociedade, entre elas o Taiti, o arquipélago de Tuamotu e as Marquesas. Fica em recifes rasos de laguna, costeiros e rochosos, entre uns 3 e 25 m, sozinho, em casal ou em pequenos grupos. Diferente dos especialistas em pólipos de coral da família, ele se alimenta tanto na superfície dura do recife quanto do plâncton na água logo acima. Fica no subgênero Lepidochaetodon, junto com o peixe-borboleta-lágrima (Chaetodon unimaculatus) e Chaetodon kleinii.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário tranquilo só de peixes, de pelo menos 350 litros, com bastante rocha viva madura para beliscar entre as refeições. Todos os exemplares à venda são selvagens, então faça quarentena e fique de olho em ictio, velvet e Brooklynella. O problema mais comum é o peixe recém-importado que não começa a comer: ofereça porções pequenas várias vezes até ele aceitar congelados. Mantenha um só, ou um casal colocado junto; dois adultos sem vínculo num aquário pequeno costumam brigar.",
+      "feeding": "Ofereça alimento cárneo miúdo e do tamanho de plâncton três ou quatro vezes por dia: mysis e artêmia congeladas, frutos do mar bem picados, misturas congeladas com algas e, quando já estiver comendo bem, ração em flocos. Uma folha de nori completa a parte vegetal da dieta. Rocha viva para catar ajuda o peixe novo a começar a comer.",
+      "behaviour": "Pacífico com outros peixes e fácil de ser intimidado por colegas agitados. Na natureza vive sozinho, em casal ou em pequenos grupos soltos, e os casais se formam para a reprodução. Como a maioria dos peixes-borboleta, pode beliscar pólipos de coral, zoantídeos, vermes-espanadores e o manto de tridacnas, por isso não é confiável em aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

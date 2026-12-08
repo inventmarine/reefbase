@@ -1,0 +1,101 @@
+{
+  "id": "gunnelichthys-curiosus",
+  "profile": "curated",
+  "scientific_name": "Gunnellichthys curiosus",
+  "authority": "Dawson, 1968",
+  "rank": "species",
+  "worms_aphia_id": 219608,
+  "synonyms": [
+    "Gunnelichthys curiosus"
+  ],
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Neon Worm Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Gunnelichthys curiosus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gunnellichthys"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Curious Wormfish"
+      ],
+      "summary": "Slender, worm-like goby that hovers over sand and dives into it when frightened. Peaceful, but shy, a jumper, and easily outcompeted at feeding time.",
+      "description": "A fish that behaves like a worm. Over sand, rubble and mud slopes it hovers just above the bottom and, when alarmed or at night, slips head-first into the sediment or into a burrow. It lives alone or in pairs and feeds mainly on small crustaceans, both from the bottom and from the water just above it. It used to be placed in the wormfish family, Microdesmidae, but WoRMS now lists Gunnellichthys among the gobies. For reef keepers it is an unusual, peaceful bottom fish for a calm tank with open sand. It ranges from the Seychelles and Mauritius across the Indo-Pacific to Hawaii and the Society Islands, mostly between about 10 and 60 metres.",
+      "care": "For a keeper with a calm, mature reef of 110 litres or more and an open sand bed at least 5 cm deep of fine grain, into which it can dive. Every fish sold is wild-collected. Keep it with small, peaceful fish only, since it is easy prey and gives way to pushy feeders; that and jumping are the usual ways it is lost, so cover the tank fully. Keep one, or a few added together.",
+      "feeding": "Eats small crustaceans. Offer thawed mysis, brine shrimp and finely chopped mixed seafood two or three times a day, placed in the current near the sand where it hovers. Watch that it gets its share; a fish that keeps losing out to faster tankmates wastes away.",
+      "behaviour": "Peaceful and harmless to corals and invertebrates. Shy and slow to come out at first. It disappears into the sand at night and when startled, so it can stay out of sight for days after being added."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Curious wormfish"
+      ],
+      "summary": "Góbio esguio, parecido com uma minhoca, que paira sobre a areia e se enterra quando se assusta. Pacífico, mas tímido, salta e perde a comida para outros.",
+      "description": "Um peixe que se comporta como uma minhoca. Em encostas de areia, cascalho e lodo, ele paira logo acima do fundo e, quando se assusta ou à noite, entra de cabeça no sedimento ou numa toca. Vive sozinho ou em casal e come principalmente pequenos crustáceos, tanto no fundo quanto na água logo acima dele. Antes ficava na família dos peixes-minhoca, Microdesmidae, mas o WoRMS hoje coloca Gunnellichthys entre os góbios. Para o aquarista, é um peixe de fundo diferente e pacífico para um aquário calmo com areia aberta. Ocorre das Seychelles e de Maurício, atravessando o Indo-Pacífico, até o Havaí e as Ilhas da Sociedade, principalmente entre uns 10 e 60 metros.",
+      "care": "Para quem tem um reef calmo e maduro a partir de 110 litros, com uma área aberta de areia fina de pelo menos 5 cm de profundidade onde ele possa se enterrar. Todos os exemplares à venda são selvagens. Mantenha só com peixes pequenos e pacíficos, pois é presa fácil e cede a comida para os mais insistentes; isso e o salto são as causas de perda mais comuns, então tampe o aquário por completo. Mantenha um exemplar ou alguns colocados juntos.",
+      "feeding": "Come pequenos crustáceos. Ofereça mysis, artêmia e mix de frutos do mar bem picado, descongelados, duas ou três vezes ao dia, soltos na correnteza perto da areia onde ele paira. Confira se ele está comendo; um peixe que sempre perde para companheiros mais rápidos definha.",
+      "behaviour": "Pacífico e inofensivo para corais e invertebrados. Tímido e demora a aparecer no começo. Some dentro da areia à noite e quando se assusta, então pode passar dias sem ser visto depois de colocado no aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

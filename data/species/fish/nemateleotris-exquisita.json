@@ -1,0 +1,93 @@
+{
+  "id": "nemateleotris-exquisita",
+  "profile": "curated",
+  "scientific_name": "Nemateleotris exquisita",
+  "authority": "Randall & Connell, 2013",
+  "rank": "species",
+  "worms_aphia_id": 835074,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Exquisite Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Nemateleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Exquisite Firefish"
+      ],
+      "summary": "Indian Ocean firefish that hovers over its burrow and feeds on plankton. Peaceful and easy to feed, but it jumps, so the tank needs a tight lid.",
+      "description": "Few aquarium fish sit on such a contested name. Randall and Connell described it in 2013 from specimens caught off Mauritius, South Africa and in the Red Sea, splitting the Indian Ocean fish from the purple firefish, Nemateleotris decora, of the Pacific. Ten years later Tea and Larson re-measured the type specimens, found the body and snout measurements of the two overlapping and the colour varying widely in both, and treated it as a synonym of the purple firefish. WoRMS still lists it as a valid species, while FishBase follows the synonymy, so the same fish carries either name depending on the source. For the reef keeper it behaves like the purple firefish: a pair-forming plankton picker that hovers above a hole in the rubble and dives into it when threatened. It is mainly confused with the purple firefish.",
+      "care": "A good fit for a calm reef aquarium of 75 litres or more, as long as the lid has no gaps; it jumps when frightened. Every fish sold is wild-collected. Give it rockwork with small holes and crevices close to the sand. Keep one fish or a pair that arrived together, since unrelated adults of its kind fight. Avoid boisterous tankmates such as dottybacks and large damsels, which keep it in hiding, and give it moderate, steady flow to hover in.",
+      "feeding": "Eats small meaty foods from the water column: thawed mysis, brine shrimp and mixed frozen seafood, along with small pellets or flakes. Feed small portions three to five times a day near its shelter so it is not outcompeted by faster fish. Underfed fish lose colour.",
+      "behaviour": "Peaceful with other species and harmless to corals and invertebrates. It stays near its hole and retreats at once when disturbed. Pairs share a shelter, while single fish of the same species are chased away. It hides at night."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Exquisite Firefish"
+      ],
+      "summary": "Firefish do Oceano Índico que paira sobre a toca e come plâncton. Pacífico e fácil de alimentar, mas salta, então o aquário precisa de tampa justa.",
+      "description": "Poucos peixes de aquário têm um nome tão disputado. Randall e Connell o descreveram em 2013 a partir de exemplares coletados nas Ilhas Maurício, na África do Sul e no Mar Vermelho, separando os peixes do Oceano Índico do purple firefish, Nemateleotris decora, do Pacífico. Dez anos depois, Tea e Larson mediram de novo os exemplares-tipo, viram que as medidas do corpo e do focinho das duas formas se sobrepõem e que a cor varia muito nas duas, e o trataram como sinônimo do purple firefish. O WoRMS ainda o lista como espécie válida, enquanto o FishBase segue a sinonímia, então o mesmo peixe aparece com um ou outro nome conforme a fonte. Para o aquarista, ele se comporta como o purple firefish: forma casais, cata plâncton pairando sobre um buraco no cascalho e mergulha nele quando ameaçado. É confundido sobretudo com o purple firefish.",
+      "care": "Combina com um aquário de recife tranquilo a partir de 75 litros, desde que a tampa não tenha frestas, pois salta quando se assusta. Todos os exemplares à venda são coletados na natureza. Monte a rocha com pequenos buracos e fendas perto da areia. Mantenha um só peixe ou um casal que veio junto, porque adultos da mesma espécie sem vínculo brigam. Evite companheiros agitados, como pseudocromídeos e donzelas grandes, que o mantêm escondido, e ofereça fluxo moderado e constante.",
+      "feeding": "Come alimentos carnosos pequenos na coluna d'água: mysis e artêmia descongelados e misturas congeladas de frutos do mar, além de ração em grânulos pequenos ou flocos. Dê porções pequenas de três a cinco vezes ao dia perto do abrigo, para que os peixes mais rápidos não levem tudo. Peixes mal alimentados perdem a cor.",
+      "behaviour": "Pacífico com outras espécies e inofensivo para corais e invertebrados. Fica perto da toca e se recolhe na hora quando incomodado. Casais dividem o abrigo, enquanto peixes avulsos da mesma espécie são expulsos. Passa a noite escondido."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

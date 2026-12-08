@@ -1,0 +1,101 @@
+{
+  "id": "chaetodon-meyeri",
+  "profile": "curated",
+  "scientific_name": "Chaetodon meyeri",
+  "authority": "Bloch & Schneider, 1801",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Scrawled Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Maypole Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218752,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Meyer's Butterflyfish"
+      ],
+      "summary": "Indo-Pacific butterflyfish that lives only on coral; most imported fish never take other food and starve, so it is not a home-aquarium fish.",
+      "description": "Meyer's butterflyfish is an obligate corallivore: in the wild it feeds on nothing but coral, and it is thought to take mainly the mucus that coats the polyps rather than the living tissue. Adults keep to coral-rich parts of clear lagoons and seaward reefs between 2 and 25 metres, where monogamous pairs share a home range; juveniles live alone among branching corals. It ranges from East Africa across the Indian and Pacific Oceans to the Line Islands, north to the Ryukyu Islands and south to the Great Barrier Reef, with strays reaching the Galápagos. It is exported for the aquarium trade, but its diet makes it one of the butterflyfishes that rarely survive there. Its closest relatives are the ornate butterflyfish (Chaetodon ornatissimus) and the mailed butterflyfish (Chaetodon reticulatus).",
+      "care": "Not for the home aquarium. It is rated expert because most specimens never accept prepared food and waste away; only a keeper who can supply live stony coral for it to graze every day, in a mature tank of at least 400 litres with plenty of live rock, has a realistic chance. Every specimen sold is wild-collected. Quarantine is still needed against white spot, velvet and Brooklynella, but a fish that will not eat cannot wait out weeks on prepared food, so coral has to be on hand from the first day. Keep one fish or an established pair.",
+      "feeding": "Its natural food is coral polyps and their mucus. Offer fragments of live small-polyp stony coral daily and replace them as they are grazed down. Alongside the coral, try frozen mysis, mixed frozen foods and finely chopped clam three or four times a day in case it learns to take them; refusal of everything except coral is the usual outcome.",
+      "behaviour": "Peaceful towards other fish. In the wild adults live in stable monogamous pairs; two unpaired adults in one tank tend to chase each other, so keep one or a pair. It grazes stony corals and cannot be kept in a reef aquarium without destroying it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-meyer"
+      ],
+      "summary": "Peixe-borboleta do Indo-Pacífico que vive só de coral; a maioria dos importados nunca aceita outro alimento e morre de fome. Não é peixe para aquário doméstico.",
+      "description": "O peixe-borboleta-de-meyer é um coralívoro obrigatório: na natureza come apenas coral, e acredita-se que aproveite sobretudo o muco que cobre os pólipos, e não o tecido vivo. Os adultos ficam nas áreas ricas em coral de lagunas de água clara e recifes externos, entre 2 e 25 metros, onde casais monogâmicos dividem uma área de vida; os jovens vivem sozinhos entre corais ramificados. Ocorre do leste da África, pelos oceanos Índico e Pacífico, até as ilhas Line, ao norte até as ilhas Ryukyu e ao sul até a Grande Barreira de Corais, com indivíduos desgarrados chegando a Galápagos. É exportado para o aquarismo, mas a dieta faz dele um dos peixes-borboleta que raramente sobrevivem em aquário. Seus parentes mais próximos são o peixe-borboleta-ornamentado (Chaetodon ornatissimus) e o Chaetodon reticulatus.",
+      "care": "Não é peixe para aquário doméstico. É classificado como para especialistas porque a maioria dos exemplares nunca aceita ração e definha; só quem consegue fornecer coral duro vivo todos os dias, num aquário maduro de pelo menos 400 litros com bastante rocha viva, tem chance real. Todos os exemplares à venda são selvagens. A quarentena continua necessária contra ictio, oodinium e Brooklynella, mas um peixe que não come não aguenta semanas à espera de aceitar ração, então o coral precisa estar disponível desde o primeiro dia. Mantenha um peixe ou um casal já formado.",
+      "feeding": "Seu alimento natural são os pólipos de coral e o muco deles. Ofereça todo dia fragmentos de coral duro de pólipo pequeno vivo e troque-os quando estiverem raspados. Junto com o coral, tente mysis congelado, alimentos congelados variados e marisco bem picado três ou quatro vezes por dia, caso ele aprenda a aceitá-los; o mais comum é recusar tudo que não seja coral.",
+      "behaviour": "Pacífico com outros peixes. Na natureza os adultos vivem em casais monogâmicos estáveis; dois adultos que não formam casal costumam se perseguir no mesmo aquário, então mantenha um ou um casal. Ele raspa corais duros e não pode ficar num aquário de recife sem destruí-lo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "centropyge-argi",
+  "profile": "curated",
+  "scientific_name": "Centropyge argi",
+  "authority": "Woods & Kanazawa, 1951",
+  "rank": "species",
+  "worms_aphia_id": 278827,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cherubfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Atlantic Pygmy Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cherub Angelfish"
+      ],
+      "summary": "A tiny Caribbean dwarf angelfish with a big attitude. Hardy and now also captive-bred, but it can pick at LPS corals and clams.",
+      "description": "Few angelfish stay this small, which is what puts it within reach of keepers who have no room for a larger angel. Its scientific name comes from Argus Bank off Bermuda, where the first specimens were collected; the species was described by Woods and Kanazawa in 1951. It lives in the western Atlantic, from Bermuda and Florida through the Gulf of Mexico and the Caribbean to French Guiana, usually on coral rubble between about 5 and 30 metres, although it has been recorded much deeper. In the wild it grazes algae and small bottom-living invertebrates and bolts into holes when alarmed. It has been spawned and reared in captivity, and captive-bred fish now reach the trade next to wild-collected ones. It is most often confused with the flameback angelfish (Centropyge aurantonotus) and the African flameback angelfish (Centropyge acanthops).",
+      "care": "A good choice for a keeper with a stable, mature tank who wants an angelfish in a modest system. Plan for at least 200 litres with plenty of rock to graze on and holes to retreat into. Captive-bred fish are used to aquarium food and usually settle faster than wild ones. What most often goes wrong is a coral or clam being picked at: some fish leave everything alone, others start on large-polyp stony corals or clam mantles. Keep a single fish, or a pair added together in a larger tank, and avoid other dwarf angels in the same aquarium.",
+      "feeding": "An omnivore that grazes through the day. Offer food two or three times a day: an angelfish pellet or flake with algae and sponge, thawed mysis and other frozen foods, and nori. Mature live rock lets it pick at algae between meals.",
+      "behaviour": "Bold for its size and quick to chase other small angelfish and similar-shaped fish away from its patch. In the wild it lives in small groups with one male and a few females; every fish starts as a female and the dominant one becomes the male. Pairs court at dusk in home aquariums and release floating eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo cherub"
+      ],
+      "summary": "Um anjo anão minúsculo do Caribe, com muita personalidade. Resistente e já criado em cativeiro, mas pode beliscar corais LPS e tridacnas.",
+      "description": "Poucos peixes-anjo ficam tão pequenos, e é isso que o torna possível para quem não tem espaço para um anjo maior. O nome científico vem do Argus Bank, perto das Bermudas, onde foram coletados os primeiros exemplares; a espécie foi descrita por Woods e Kanazawa em 1951. Vive no Atlântico ocidental, das Bermudas e da Flórida, passando pelo Golfo do México e pelo Caribe, até a Guiana Francesa, geralmente sobre cascalho de coral entre uns 5 e 30 metros, embora já tenha sido registrado bem mais fundo. Na natureza pasta algas e pequenos invertebrados do fundo e se enfia num buraco ao menor susto. Já foi reproduzido e criado em cativeiro, e peixes nascidos em cativeiro chegam ao comércio ao lado dos selvagens. É confundido principalmente com o anjo flameback (Centropyge aurantonotus) e com o anjo flameback africano (Centropyge acanthops).",
+      "care": "Boa opção para quem tem um aquário estável e maduro e quer um peixe-anjo num sistema de tamanho moderado. Planeje pelo menos 200 litros, com bastante rocha para pastar e tocas para se abrigar. Peixes de cativeiro já conhecem a ração e costumam se adaptar mais rápido que os selvagens. O problema mais comum é ele beliscar algum coral ou tridacna: alguns não mexem em nada, outros começam pelos LPS ou pelo manto das tridacnas. Mantenha um só, ou um casal colocado junto num aquário maior, e evite outros anjos anões no mesmo aquário.",
+      "feeding": "Onívoro que pasta o dia todo. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixes-anjo, com algas e esponja, mysis e outros congelados, e nori. Uma rocha viva madura dá a ele algas para beliscar entre as refeições.",
+      "behaviour": "Ousado para o tamanho e rápido em expulsar outros anjos pequenos e peixes de formato parecido do seu canto. Na natureza vive em pequenos grupos com um macho e algumas fêmeas; todos nascem fêmeas e o dominante vira macho. Casais fazem a corte ao entardecer em aquários domésticos e soltam ovos que flutuam."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

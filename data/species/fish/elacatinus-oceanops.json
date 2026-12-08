@@ -1,0 +1,112 @@
+{
+  "id": "elacatinus-oceanops",
+  "profile": "curated",
+  "scientific_name": "Elacatinus oceanops",
+  "authority": "Jordan, 1904",
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Neon Blue Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Line Cleaner Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Neon Goby Azul",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Gobiosoma oceanops",
+      "kind": "former"
+    },
+    {
+      "name": "Elactinus oceanops",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 280616,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Elacatinus"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "cleaner",
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Neon Goby"
+      ],
+      "summary": "Tiny, captive-bred cleaner goby from the western Atlantic that picks parasites off other fish. Hardy, peaceful and safe with corals.",
+      "description": "A fish that makes its living as a cleaner. In the wild, neon gobies hold small cleaning stations on top of coral heads, and larger reef fish, groupers and other predators included, stop there and let them pick parasites from their skin, fins, mouth and gill chambers. Predators are served first and for longer, and the goby swims into their open mouths unharmed. Neon gobies are among the most popular marine aquarium fish, and the species is widely bred in captivity, so the fish in shops are usually tank-raised and used to prepared food. It lives in the western Atlantic, from Florida and the Gulf of Mexico to Belize, on reefs from about 1 to 45 metres. Adults usually live in pairs. In the trade it is often mixed up with other neon gobies, such as the sharknose goby, Elacatinus evelynae, and the yellowline goby, Elacatinus figaro.",
+      "care": "A good first fish for a reef or nano tank of 75 litres or more, with rockwork that offers a few ledges and small holes. Choose a captive-bred fish: it settles in quickly and already eats frozen and dry food. Keep one, or a pair bought together; two unrelated adults fight. Larger fish that can swallow a 5 cm goby are the main risk, and so are open overflows and pump intakes, which tiny fish get pulled into. A lid or mesh cover is a sensible precaution. Like other small gobies, it is short-lived compared with most reef fish. Its cleaning is a bonus, not a treatment: it will not cure an outbreak of white spot.",
+      "feeding": "A carnivore that eats small meaty food. Give two or three small meals a day of frozen mysis, brine shrimp, copepods or a mixed frozen food, plus small pellets, which captive-bred fish usually take at once. It eats in the water just in front of its perch, so let some food drift past it. Picking parasites off tankmates adds little to its diet in an aquarium, so it still needs regular feeding.",
+      "behaviour": "Peaceful with other fish and harmless to corals and invertebrates. It perches on rock or glass and may offer to clean tankmates, which often pose for it. It tolerates its partner but chases other neon gobies. Pairs spawn readily in aquariums: the female lays eggs in a crevice, a shell or a short tube, and the male guards and fans them until they hatch. Raising the larvae takes live rotifers and patience, but it is done commercially and by experienced hobbyists."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Neon goby"
+      ],
+      "summary": "Góbio limpador minúsculo do Atlântico ocidental, criado em cativeiro, que tira parasitas de outros peixes. Resistente, pacífico e reef safe.",
+      "description": "Um peixe que vive de fazer faxina. Na natureza, os neon gobies mantêm pequenas estações de limpeza no alto das cabeças de coral, e peixes maiores, inclusive garoupas e outros predadores, param ali para que eles tirem parasitas da pele, das nadadeiras, da boca e das brânquias. Os predadores são atendidos primeiro e por mais tempo, e o góbio entra na boca aberta deles sem se machucar. Está entre os peixes marinhos mais populares do aquarismo, e a espécie é amplamente reproduzida em cativeiro, por isso os exemplares das lojas costumam ser criados em aquário e já acostumados com ração. Vive no Atlântico ocidental, da Flórida e do golfo do México até Belize, em recifes de cerca de 1 a 45 metros. Os adultos costumam viver em casais. No comércio, é muitas vezes confundido com outros neon gobies, como o sharknose goby, Elacatinus evelynae, e o neon goby amarelo, Elacatinus figaro.",
+      "care": "Um bom primeiro peixe para um reef ou nano a partir de 75 litros, com rochas que tenham algumas saliências e pequenos buracos. Prefira um exemplar criado em cativeiro: ele se adapta rápido e já come congelados e ração. Mantenha um só, ou um casal comprado junto; dois adultos sem vínculo brigam. O maior risco são peixes grandes o bastante para engolir um góbio de 5 cm, além de overflows e entradas de bomba sem proteção, que puxam peixes pequenos. Tampa ou tela é uma precaução sensata. Como outros góbios pequenos, vive pouco em comparação com a maioria dos peixes de recife. A limpeza é um bônus, não um tratamento: ele não resolve um surto de ictio.",
+      "feeding": "Carnívoro que come alimentos cárneos pequenos. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia, copépodes ou mix congelado, além de ração em grânulos pequenos, que os criados em cativeiro costumam aceitar logo. Ele come na água bem em frente ao seu poleiro, então deixe parte da comida passar por ali. No aquário, os parasitas dos companheiros rendem pouco alimento, por isso ele precisa ser alimentado com regularidade.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Fica pousado na rocha ou no vidro e pode oferecer limpeza aos companheiros, que muitas vezes param para ele. Aceita o parceiro, mas persegue outros neon gobies. Casais desovam com facilidade no aquário: a fêmea põe os ovos numa fenda, numa concha ou num tubo curto, e o macho cuida deles e os abana até a eclosão. Criar as larvas exige rotíferos vivos e paciência, mas é feito comercialmente e por aquaristas experientes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

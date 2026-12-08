@@ -1,0 +1,98 @@
+{
+  "id": "chaetodon-xanthocephalus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon xanthocephalus",
+  "authority": "Bennett, 1833",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Gold Head Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218721,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "live_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowhead Butterflyfish"
+      ],
+      "summary": "Large western Indian Ocean butterflyfish, an omnivore that hybridises with the saddleback butterflyfish. Needs a big fish-only tank.",
+      "description": "The yellowhead butterflyfish is known to hybridise in the wild with the saddleback butterflyfish (Chaetodon ephippium), a close relative within the large subgenus Rabdophorus. It lives in the western and central Indian Ocean, from Somalia south to Durban and Madagascar and east to Sri Lanka and the Maldives, with records reaching western Thailand and north-western Sumatra, between about 1 and 30 m. Adults are usually alone but may gather in loose groups of five or six, typically around isolated coral heads, and they are territorial and aggressive towards other butterflyfishes. As an omnivore it is far easier to feed than the coral specialists of its family, and it can live in a big fish-only tank.",
+      "care": "Suits an intermediate keeper with a fish-only tank of at least 600 litres and a long footprint, with plenty of mature live rock to graze. Every specimen sold is wild-collected, so quarantine it for white spot, velvet and Brooklynella. Settled fish eat frozen and prepared food; the common problems are a newcomer that is slow to start eating and fights with other butterflyfishes. Keep one per tank unless the system is very large.",
+      "feeding": "Feed three or four times a day with small portions: frozen mysis and brine shrimp, chopped seafood, mixed frozen blends with algae and sponge, flakes, pellets and nori. A newly arrived fish may need an opened mussel or clam, or live brine shrimp, before it accepts frozen food.",
+      "behaviour": "Calm with fish of other families but territorial towards other butterflyfishes, which it chases, so add it last and avoid similar species. In the wild it pairs to spawn, and its eggs float in open water. It picks at stony and soft corals, zoanthids, featherdusters and clam mantles, so it is not reef safe. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-cabeça-amarela"
+      ],
+      "summary": "Peixe-borboleta grande do oeste do oceano Índico, onívoro, que hibridiza com Chaetodon ephippium. Precisa de um aquário grande só de peixes.",
+      "description": "O peixe-borboleta-cabeça-amarela é conhecido por hibridizar na natureza com Chaetodon ephippium, um parente próximo dentro do grande subgênero Rabdophorus. Vive no oeste e no centro do oceano Índico, da Somália ao sul até Durban e Madagascar e a leste até o Sri Lanka e as Maldivas, com registros que chegam ao oeste da Tailândia e ao noroeste de Sumatra, entre uns 1 e 30 m. Os adultos costumam andar sozinhos, mas podem formar grupos soltos de cinco ou seis, em geral perto de cabeças de coral isoladas, e são territoriais e agressivos com outros peixes-borboleta. Por ser onívoro, é bem mais fácil de alimentar que os especialistas em coral da família, e pode viver num aquário grande só de peixes.",
+      "care": "Indicado para aquaristas de nível intermediário com aquário só de peixes de pelo menos 600 litros e bom comprimento, com bastante rocha viva madura para pastar. Todos os exemplares à venda são selvagens, então faça quarentena para ictio, velvet e Brooklynella. Depois de adaptado come congelados e rações; os problemas comuns são o recém-chegado que demora a começar a comer e as brigas com outros peixes-borboleta. Mantenha um por aquário, a não ser em sistemas muito grandes.",
+      "feeding": "Alimente três ou quatro vezes por dia em porções pequenas: mysis e artêmia congeladas, frutos do mar picados, misturas congeladas com algas e esponja, flocos, grânulos e nori. Um peixe recém-chegado pode precisar de mexilhão ou marisco aberto, ou de artêmia viva, antes de aceitar congelados.",
+      "behaviour": "Calmo com peixes de outras famílias, mas territorial com outros peixes-borboleta, que persegue; por isso coloque-o por último e evite espécies parecidas. Na natureza forma casais para desovar, e os ovos flutuam na coluna d'água. Belisca corais duros e moles, zoantídeos, vermes-espanadores e o manto de tridacnas, por isso não é seguro para aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

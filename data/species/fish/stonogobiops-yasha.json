@@ -1,0 +1,118 @@
+{
+  "id": "stonogobiops-yasha",
+  "profile": "curated",
+  "scientific_name": "Stonogobiops yasha",
+  "authority": "Yoshino & Shimada, 2001",
+  "worms_aphia_id": 279110,
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "White Ray Shrimp Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yasha White Ray Shrimp Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Orange-striped Shrimp Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yasha Haze Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Clown Shrimp Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Goby Yasha",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Stonogobiops"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pair_forming",
+      "territorial"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yasha Goby"
+      ],
+      "summary": "Tiny, long-finned shrimp goby from Japan and the western Pacific that hovers above a burrow shared with Randall's pistol shrimp.",
+      "description": "A goby that science met only in 2001, when Yoshino and Shimada described it from Japanese waters, and that the reef hobby took to quickly. In nature it lives on outer reef slopes, usually in pairs hovering a few centimetres above the entrance of a burrow dug by the red-and-white Randall's pistol shrimp, Alpheus randalli. Because that same shrimp is easy to buy, the pair is one of the most popular ways to show the shrimp–goby partnership in a small reef tank. It also made aquaculture news: in 2016 a team at Roger Williams University raised it through metamorphosis, and captive-bred fish later reached the trade. Records come from southern Japan and the Ryukyu Islands, Palau, Indonesia and New Caledonia. It is confused with the other Stonogobiops gobies, such as the hi fin red banded goby and the Dracula goby.",
+      "care": "Suits a calm, established reef of 75 litres or more with a patch of fine sand at least 5 cm deep and a little rubble. Captive-bred fish are sometimes sold next to wild-collected ones; they are worth seeking out. Keep one or a pair, and add a Randall's pistol shrimp at the same time if you want them to partner. Adding a second goby to one that has settled often fails: keepers report long chases before a pair forms, or none at all. Its long dorsal fin can be nipped, so choose peaceful tankmates. Above all, it jumps; a tight lid is essential.",
+      "feeding": "Catches tiny food drifting past its burrow. Feed small amounts three to five times a day: frozen mysis, brine shrimp and fine meaty mixes, plus small pellets or flakes once it is eating. Put food into the current so it passes the burrow, and watch that the goby actually gets some.",
+      "behaviour": "Peaceful toward other species, but it defends its burrow against other Yasha gobies unless they form a pair. A pair hovers together over the entrance and shares the burrow with the shrimp. It has been bred and raised in captivity, and captive-bred fish have been sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-yasha"
+      ],
+      "summary": "Góbio-camarão minúsculo, de nadadeira longa, do Japão e do Pacífico ocidental, que paira sobre a toca que divide com o Alpheus randalli.",
+      "description": "Um góbio que a ciência só conheceu em 2001, quando Yoshino e Shimada o descreveram a partir de águas japonesas, e que o aquarismo marinho adotou depressa. Na natureza vive em encostas externas de recife, normalmente em casais que pairam alguns centímetros acima da entrada de uma toca escavada pelo camarão-pistola vermelho e branco Alpheus randalli. Como esse mesmo camarão é fácil de encontrar à venda, a dupla é uma das formas mais procuradas de mostrar a parceria entre góbio e camarão num aquário pequeno. Também foi notícia na aquicultura: em 2016 uma equipe da Roger Williams University o criou até a metamorfose, e depois peixes criados em cativeiro chegaram ao mercado. Há registros no sul do Japão e nas ilhas Ryukyu, em Palau, na Indonésia e na Nova Caledônia. É confundido com os outros góbios do gênero Stonogobiops, como o góbio-hi-fin e o góbio-drácula.",
+      "care": "Indicado para um aquário reef calmo e maduro, a partir de 75 litros, com um trecho de areia fina de pelo menos 5 cm e um pouco de cascalho. Às vezes há peixes criados em cativeiro à venda junto com os selvagens; vale a pena procurá-los. Mantenha um ou um casal, e coloque o Alpheus randalli junto se quiser que formem dupla. Colocar um segundo góbio junto de um que já está estabelecido costuma dar errado: aquaristas relatam longas perseguições antes de formar o casal, ou casal nenhum. A nadadeira dorsal comprida pode ser beliscada, então escolha companheiros pacíficos. Acima de tudo, ele salta; tampa bem fechada é indispensável.",
+      "feeding": "Captura alimento minúsculo que passa pela toca. Ofereça pouca quantidade três a cinco vezes por dia: mysis, artêmia e mix carnívoro fino congelado, e ração pequena ou flocos quando ele já estiver comendo. Solte a comida na corrente para que passe pela toca, e confira se o góbio realmente come.",
+      "behaviour": "Pacífico com outras espécies, mas defende a toca contra outros góbios-yasha, a não ser que formem casal. O casal paira junto sobre a entrada e divide a toca com o camarão. Já foi reproduzido e criado em cativeiro, e peixes criados assim já foram vendidos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

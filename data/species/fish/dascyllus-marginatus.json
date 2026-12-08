@@ -1,0 +1,98 @@
+{
+  "id": "dascyllus-marginatus",
+  "profile": "curated",
+  "scientific_name": "Dascyllus marginatus",
+  "authority": "(Rüppell, 1829)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Marginate Dascyllus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Sea Dascyllus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Marginate Damselfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dascyllus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Marginated Damselfish"
+      ],
+      "summary": "A small Red Sea damsel that spends its life in one branching coral colony, hiding among the branches at night and whenever danger appears.",
+      "description": "This damselfish is tied to a single coral colony. In the Red Sea and the Gulf of Oman it lives in branching corals, mainly Stylophora pistillata and Acropora, sometimes Porites, hides among the branches when threatened and sleeps there at night. Groups of two to about 25 fish share a colony, and while they pick plankton from the passing current each member keeps its own stable patch of water above it. Pairs are monogamous. It stays shallow, between about 1 and 15 metres. It reaches the aquarium trade only occasionally, and it is one of the smaller members of its genus; like the others it is hardy and turns territorial as it matures.",
+      "care": "Suits a beginner's reef or fish tank of at least 100 litres with branching coral or rockwork to shelter in. Fish in the trade are wild-collected. The main problem is aggression: a group of juveniles settles in well, but the fish fight as they mature, and the losers are harried. Keep one, or an established pair, in most tanks, and add it after the more peaceful fish.",
+      "feeding": "A zooplankton feeder in the wild that switches readily to prepared foods. Offer small portions three or more times a day: small pellets, flake, thawed mysis, brine shrimp and mixed frozen foods.",
+      "behaviour": "Territorial around its coral or rock, and more aggressive with age; fish that come close to its home are chased off. In wild groups each fish keeps to its own spot and pairs stay together. The eggs are laid on a hard surface, and the male guards and fans them. It does not harm corals or invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela marginatus"
+      ],
+      "summary": "Donzela pequena do mar Vermelho que passa a vida numa única colônia de coral ramificado, escondida entre os ramos à noite e diante de perigo.",
+      "description": "Esta donzela é ligada a uma única colônia de coral. No mar Vermelho e no golfo de Omã vive em corais ramificados, principalmente Stylophora pistillata e Acropora, às vezes Porites, se esconde entre os ramos quando ameaçada e dorme ali à noite. Grupos de dois a uns 25 peixes dividem uma colônia, e enquanto catam plâncton da correnteza cada um mantém o seu próprio espaço fixo na água acima dela. Os casais são monogâmicos. Fica em águas rasas, entre mais ou menos 1 e 15 metros. Chega ao comércio só de vez em quando e é uma das menores do gênero; como as outras, é resistente e fica territorial ao amadurecer.",
+      "care": "Serve para um aquário reef ou só de peixes de iniciante, a partir de 100 litros, com coral ramificado ou rocha para se abrigar. Os exemplares à venda são selvagens. O principal problema é a agressividade: um grupo de filhotes se adapta bem, mas os peixes brigam ao amadurecer, e os perdedores são perseguidos. Mantenha uma, ou um casal já formado, na maioria dos aquários, e coloque-a depois dos peixes mais pacíficos.",
+      "feeding": "Na natureza come zooplâncton, mas passa com facilidade para a ração. Ofereça porções pequenas três ou mais vezes ao dia: grânulos pequenos, flocos, mysis, artêmia e mix congelados e descongelados.",
+      "behaviour": "Territorial em volta do seu coral ou rocha, e mais agressiva com a idade; peixes que chegam perto da sua casa são expulsos. Nos grupos selvagens cada peixe fica no seu canto e os casais permanecem juntos. Os ovos são postos numa superfície dura, e o macho os guarda e ventila. Não faz mal a corais nem a invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

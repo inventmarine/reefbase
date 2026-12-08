@@ -1,0 +1,109 @@
+{
+  "id": "stonogobiops-nematodes",
+  "profile": "curated",
+  "scientific_name": "Stonogobiops nematodes",
+  "authority": "Hoese & Randall, 1982",
+  "worms_aphia_id": 219571,
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Hi Fin Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blackray Shrimp Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Filament-finned Prawn Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-ray Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Stonogobiops"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hi Fin Red Banded Goby"
+      ],
+      "summary": "Small, peaceful shrimp goby that hovers above a burrow shared with Randall's pistol shrimp, often as a pair.",
+      "description": "Described in 1982 in Hoese and Randall's revision of its genus, this little goby is a deep-water member of the shrimp-goby world: reef fish guides record it mostly below 10 metres, on dark sand and rubble of coastal slopes. There pairs hover above a burrow they share with Randall's pistol shrimp, Alpheus randalli, the shrimp doing the digging. For reef keepers it is a small, harmless fish that will often recreate that partnership with a shrimp bought for it, and that spends its time in view rather than under the rocks. Its range is patchy but wide, from the Seychelles and Myanmar to Thailand, Brunei, the Philippines, Indonesia, Palau and the Ryukyu Islands. It is confused with the other Stonogobiops gobies, such as the Yasha goby and the Dracula goby.",
+      "care": "A fit for a peaceful reef of 75 litres or more with fine sand at least 5 cm deep and a little rubble. Every fish sold is wild-collected. Keep one or a pair; a Randall's pistol shrimp added at about the same time often becomes its partner. It is easily bullied, so avoid boisterous fish and larger bottom dwellers. New fish may take several days to eat. The most common loss is a jump, so keep a tight lid on the tank.",
+      "feeding": "Feeds on small animals in the water near its burrow. Give small meals three to five times a day of frozen mysis, brine shrimp and fine meaty mixes, and add small pellets or flakes when it accepts them. Release food into the flow so it reaches the burrow.",
+      "behaviour": "Peaceful with other fish. It may quarrel with its own species when they are not a pair, especially in small tanks, but pairs live together over one burrow. Spawning has been reported in aquariums, but captive rearing of the young has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-hi-fin"
+      ],
+      "summary": "Góbio-camarão pequeno e pacífico que paira sobre a toca que divide com o camarão-pistola Alpheus randalli, muitas vezes em casal.",
+      "description": "Descrito em 1982 na revisão do gênero feita por Hoese e Randall, este pequeno góbio é um morador de águas mais fundas entre os góbios-camarão: os guias de peixes de recife o registram principalmente abaixo dos 10 metros, em areia escura e cascalho de encostas costeiras. Lá os casais pairam sobre uma toca que dividem com o camarão-pistola Alpheus randalli, que faz a escavação. Para o aquarista, é um peixe pequeno e inofensivo que muitas vezes refaz essa parceria com um camarão comprado para ele, e que passa o dia à vista, não escondido nas pedras. A distribuição é esparsa, mas ampla: das Seychelles e Mianmar à Tailândia, Brunei, Filipinas, Indonésia, Palau e ilhas Ryukyu. É confundido com os outros góbios do gênero Stonogobiops, como o góbio-yasha e o góbio-drácula.",
+      "care": "Combina com um aquário reef pacífico a partir de 75 litros, com areia fina de pelo menos 5 cm e um pouco de cascalho. Todo exemplar vendido é coletado na natureza. Mantenha um ou um casal; um Alpheus randalli colocado mais ou menos ao mesmo tempo muitas vezes vira seu parceiro. É fácil de intimidar, então evite peixes agitados e peixes de fundo maiores. Peixes novos podem levar vários dias para comer. A perda mais comum é o salto, então mantenha o aquário bem tampado.",
+      "feeding": "Come pequenos animais na água perto da toca. Ofereça refeições pequenas três a cinco vezes por dia de mysis, artêmia e mix carnívoro fino congelado, e inclua ração pequena ou flocos quando ele aceitar. Solte a comida na corrente para que chegue à toca.",
+      "behaviour": "Pacífico com outros peixes. Pode brigar com outros da mesma espécie que não formam casal, sobretudo em aquários pequenos, mas o casal vive junto sobre a mesma toca. Há relatos de desova em aquário, mas a criação dos filhotes em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

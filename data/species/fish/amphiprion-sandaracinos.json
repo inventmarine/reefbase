@@ -1,0 +1,106 @@
+{
+  "id": "amphiprion-sandaracinos",
+  "profile": "curated",
+  "scientific_name": "Amphiprion sandaracinos",
+  "authority": "Allen, 1972",
+  "rank": "species",
+  "worms_aphia_id": 278405,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Orange Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange Skunk Clown",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço skunk laranja",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orange Skunk Clownfish"
+      ],
+      "summary": "Small, mild clownfish of the Coral Triangle that lives mainly in Mertens' carpet anemone and can cross with the orange-fin clownfish.",
+      "description": "On the north coast of New Guinea, male orange skunk clownfish sometimes breed with the much larger females of the orange-fin clownfish, and their offspring is the hybrid known as Amphiprion leucokranos, the white-bonnet anemonefish. In the wild it is a specialist: it lives mostly in Mertens' carpet anemone and only rarely in the leathery sea anemone, in lagoons and on outer reef slopes from Christmas Island and north-western Australia to the Philippines, New Guinea, the Solomon Islands and southern Japan. Three of them have even been recorded sharing one carpet anemone with a pair of Clarkii clownfish without fighting. For keepers it is one of the smaller, less pushy clownfish, a good fit for a calm reef tank. It is easily confused with the pink skunk and skunk clownfish.",
+      "care": "An easy, small clownfish for a tank of at least 75 litres with plenty of rock cover. Both wild-caught and captive-bred fish are sold; captive-bred ones settle in faster. It is milder than most clownfish, so choose calm tankmates and keep it away from larger, rougher clownfish such as maroon or tomato clownfish. An anemone is optional: its natural host, Mertens' carpet anemone, grows very large and needs a big, mature reef, while in aquariums it often takes to a bubble-tip anemone instead. Keep one fish or one pair.",
+      "feeding": "An omnivore that eats zooplankton, small crustaceans and algae in the wild. Feed small portions two or three times a day: marine pellets or flakes, thawed mysis and brine shrimp, and some algae-based food. In a pair, check that the smaller fish gets its share.",
+      "behaviour": "Lives in small groups with a strict size order: the largest fish is the female, the next the breeding male, and the others are non-breeding males that wait their turn. If the female dies, the male changes sex and replaces her. It defends its anemone or chosen spot but is less aggressive than most clownfish. Pairs breed in aquariums, laying eggs on a cleaned patch of rock that the male guards."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço skunk laranja"
+      ],
+      "summary": "Palhaço pequeno e calmo do Triângulo de Coral, que vive sobretudo na Stichodactyla mertensii e pode cruzar com o palhaço chrysopterus.",
+      "description": "Na costa norte da Nova Guiné, machos do palhaço skunk laranja às vezes se reproduzem com as fêmeas, bem maiores, do palhaço chrysopterus, e os filhotes formam o híbrido conhecido como Amphiprion leucokranos. Na natureza é especialista: vive principalmente na anêmona-tapete Stichodactyla mertensii e só raramente na Heteractis crispa, em lagunas e encostas de recife externo da Ilha Christmas e do noroeste da Austrália até as Filipinas, a Nova Guiné, as Ilhas Salomão e o sul do Japão. Já foram registrados três deles dividindo uma anêmona-tapete com um casal de palhaços clarkii sem brigas. Para o aquarista, é um dos palhaços menores e menos briguentos, ideal para um aquário de recife tranquilo. É facilmente confundido com o palhaço skunk rosa e o palhaço skunk.",
+      "care": "Um palhaço fácil e pequeno para aquários a partir de 75 litros, com bastante abrigo nas rochas. São vendidos peixes selvagens e de cativeiro; os de cativeiro se adaptam mais rápido. É mais calmo que a maioria dos palhaços, então escolha companheiros tranquilos e mantenha-o longe de palhaços maiores e mais brutos, como o maroon e o tomate. A anêmona é opcional: a hospedeira natural, a Stichodactyla mertensii, fica enorme e exige um aquário grande e maduro, e no aquário ele costuma adotar uma bubble tip no lugar dela. Mantenha um peixe ou um casal.",
+      "feeding": "Onívoro que na natureza come zooplâncton, pequenos crustáceos e algas. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos, mysis e artêmia congeladas e um pouco de alimento à base de algas. Num casal, confira se o peixe menor também está comendo.",
+      "behaviour": "Vive em pequenos grupos com hierarquia rígida por tamanho: o maior é a fêmea, o seguinte o macho reprodutor e os outros são machos que esperam a vez. Se a fêmea morre, o macho muda de sexo e a substitui. Defende a anêmona ou o seu canto, mas é menos agressivo que a maioria dos palhaços. Casais se reproduzem em aquário e põem os ovos numa área de rocha limpa, guardada pelo macho."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

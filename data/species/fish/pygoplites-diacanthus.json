@@ -1,0 +1,116 @@
+{
+  "id": "pygoplites-diacanthus",
+  "profile": "curated",
+  "scientific_name": "Pygoplites diacanthus",
+  "authority": "(Boddaert, 1772)",
+  "rank": "species",
+  "worms_aphia_id": 211773,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Royal Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Royal Empress Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Poisson-ange duc",
+      "lang": "fr",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pygoplites"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Regal Angelfish"
+      ],
+      "summary": "A shy, sponge-eating angelfish with a poor survival record in aquariums. Captive-bred fish are easier; reef use only with care.",
+      "description": "The only species in its genus, and an angelfish with a poor survival record in aquariums: fish references note that it rarely survives in captivity. In 2019 an Indonesian hatchery raised the first captive-bred regal angelfish, and a second generation followed in 2022; these fish grow up on prepared foods. In the wild it lives from the Red Sea and East Africa to the Tuamotu Islands, north to southern Japan and south to the Great Barrier Reef and New Caledonia, in coral-rich lagoons and seaward reefs down to about 48 metres, usually close to caves. It feeds on sponges and tunicates and is seen alone, in pairs or in small groups. Fish from the Indian Ocean and the Pacific differ slightly in colour, and keepers report that fish from the Red Sea and the Maldives adapt to aquarium life better than many from the western Pacific, a difference usually put down to how they are collected and handled. A maximum age of 15 years has been reported.",
+      "care": "Suits an experienced keeper with a mature, calm aquarium of at least 500 litres, with plenty of live rock, caves and shaded areas. Captive-bred juveniles are sold and already eat prepared food, so they adapt more easily; wild fish are still the majority. What most often goes wrong is a wild fish that never starts eating: buy a fish of medium size that you have seen eating, avoid tiny or thin ones, quarantine it gently and keep the lights low at first. In a reef tank it can pick at large-polyp stony corals, zoanthids, soft corals, sponges and clam mantles, while small-polyp stony corals are usually left alone. Keep one per tank and add it first, before boisterous or fast-feeding fish.",
+      "feeding": "In the wild it eats sponges and tunicates, which is why it is such a hard fish to feed. Offer angelfish foods that contain sponge, mysis, enriched brine shrimp, other marine frozen foods and nori, three or four times a day while it settles. Opened fresh clams or mussels can tempt a fish that refuses everything else. Captive-bred fish take pellets and frozen food readily.",
+      "behaviour": "Shy and cave-bound at first, it becomes more visible as it settles. It does not bother other fish and is more likely to be bullied by tangs, dwarf angels and other large angels than to bully them, so it needs calm tankmates. Two regals in one tank usually fight unless they come as an established pair. Captive breeding is done by commercial hatcheries."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo regal"
+      ],
+      "summary": "Peixe-anjo tímido, comedor de esponjas, com histórico ruim de sobrevivência em aquário. Os criados em cativeiro são mais fáceis; no reef, com cautela.",
+      "description": "Único representante do seu gênero e um anjo com histórico ruim de sobrevivência em aquário: as obras de referência sobre peixes registram que ele raramente sobrevive em cativeiro. Em 2019 um criadouro da Indonésia produziu os primeiros anjos regal nascidos em cativeiro, e uma segunda geração veio em 2022; esses peixes crescem comendo ração. Na natureza vive do mar Vermelho e da África Oriental até as ilhas Tuamotu, ao norte até o sul do Japão e ao sul até a Grande Barreira de Corais e a Nova Caledônia, em lagunas ricas em coral e recifes externos até uns 48 metros, geralmente perto de tocas. Come esponjas e tunicados e é visto sozinho, em pares ou em pequenos grupos. Peixes do Índico e do Pacífico diferem um pouco na cor, e os aquaristas relatam que os do mar Vermelho e das Maldivas se adaptam melhor ao aquário do que muitos do Pacífico ocidental, diferença atribuída à forma de coleta e manuseio. Há registro de exemplares com até 15 anos.",
+      "care": "Indicado para aquaristas experientes, com um aquário maduro e tranquilo de pelo menos 500 litros, com bastante rocha viva, tocas e áreas sombreadas. Jovens criados em cativeiro são vendidos e já comem ração, por isso se adaptam com mais facilidade; ainda assim, a maioria dos exemplares é selvagem. O que mais dá errado é um peixe selvagem que nunca começa a comer: compre um de tamanho médio que você viu comendo, evite os muito pequenos ou magros, faça uma quarentena tranquila e mantenha a luz baixa no início. No reef pode beliscar corais LPS, zoantídeos, corais moles, esponjas e o manto de tridacnas, enquanto os SPS costumam ser poupados. Mantenha um por aquário e coloque-o primeiro, antes de peixes agitados ou que comem rápido.",
+      "feeding": "Na natureza come esponjas e tunicados, e por isso é tão difícil de alimentar. Ofereça alimentos para peixe-anjo com esponja, mysis, artêmia enriquecida, outros congelados marinhos e nori, três ou quatro vezes ao dia durante a adaptação. Mariscos ou mexilhões frescos abertos podem atrair um peixe que recusa todo o resto. Os criados em cativeiro aceitam ração e congelados com facilidade.",
+      "behaviour": "Tímido e apegado às tocas no início, fica mais à vista conforme se adapta. Não incomoda outros peixes e tem mais chance de ser perseguido por cirurgiões, anjos anões e outros anjos grandes do que de persegui-los, então precisa de companheiros calmos. Dois regals no mesmo aquário costumam brigar, a não ser que venham como casal já formado. A reprodução em cativeiro é feita por criadouros comerciais."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
