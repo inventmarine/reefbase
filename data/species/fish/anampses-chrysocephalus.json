@@ -1,0 +1,128 @@
+{
+  "id": "anampses-chrysocephalus",
+  "profile": "curated",
+  "scientific_name": "Anampses chrysocephalus",
+  "authority": "Randall, 1958",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Psychedelic Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Tail Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hawaiian Redtail Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 279168,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Anampses"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 17,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Redtail Tamarin Wrasse"
+      ],
+      "summary": "Hawaiian tamarin wrasse that sleeps in sand and picks tiny prey off rock all day. Expert-only: needs a mature 450-litre reef, deep fine sand and a lid.",
+      "description": "This wrasse was described twice in the same year: the red-tailed females were given a species name of their own, Anampses rubrocaudatus, a name WoRMS now treats as a synonym. In the trade the males go by psychedelic wrasse. It is found only around the Hawaiian Islands and Midway, on seaward reefs usually between 15 and 50 metres, with records down to about 140 metres. There a single male usually lives with a group of females. Like other tamarin wrasses it spends the day working over rock, rubble and sand for small crustaceans and worms, and buries itself in the sand at night. For reef keepers it is a rare Hawaiian fish and a very difficult one to keep alive. It is often confused with the yellowtail tamarin wrasse (Anampses meleagrides) and the white-spotted wrasse (Anampses melanurus).",
+      "care": "Only for an expert with a peaceful reef of at least 450 litres that has been running for many months and is full of amphipods and copepods. Every specimen sold is wild-collected. The most common loss is a fish that arrives thin and never starts eating, so buy one that already feeds in the shop and avoid other pod hunters such as mandarins and leopard wrasses. It needs a broad area of fine, soft sand at least 5 cm deep to bury itself in at night, and a tight lid or mesh cover, as it jumps. Keep one male per tank; females should go in before him or at the same time.",
+      "feeding": "A constant grazer that needs three to five small meals a day. Begin with live copepods, amphipods and enriched live brine shrimp, then move to thawed mysis and fine frozen mixes; some fish later take small pellets. Until it eats prepared food it lives on what it finds in the rockwork, so a young tank starves it.",
+      "behaviour": "Peaceful towards other fish and harmless to corals, but it eats copepods, amphipods, small worms and tiny snails, and a settled fish thins out the tank's pods. All fish start as females and the dominant female of a group can turn into a male; two males fight. A newly added fish may stay buried for several days before it starts to forage. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião de cauda vermelha"
+      ],
+      "summary": "Bodião-tamarin do Havaí que dorme na areia e cata presas minúsculas na rocha o dia todo. Só para experientes: recife maduro de 450 litros, areia fina e tampa.",
+      "description": "Esse bodião foi descrito duas vezes no mesmo ano: as fêmeas de cauda vermelha receberam um nome de espécie próprio, Anampses rubrocaudatus, que hoje o WoRMS considera sinônimo. No comércio, os machos são chamados de psychedelic wrasse. Só existe nas ilhas do Havaí e em Midway, em recifes externos, quase sempre entre 15 e 50 metros, com registros até cerca de 140 metros. Ali um único macho costuma viver com um grupo de fêmeas. Como os outros tamarins, passa o dia vasculhando rocha, cascalho e areia atrás de pequenos crustáceos e vermes, e à noite se enterra na areia. Para o aquarista, é um peixe raro do Havaí e muito difícil de manter vivo. Costuma ser confundido com o Anampses meleagrides e o Anampses melanurus.",
+      "care": "Só para aquaristas experientes, com um aquário de recife tranquilo de pelo menos 450 litros, montado há muitos meses e cheio de anfípodes e copépodes. Todos os exemplares à venda são selvagens. A perda mais comum é o peixe que chega magro e nunca começa a comer, por isso compre um que já esteja se alimentando na loja e evite outros caçadores de microfauna, como mandarins e bodiões-leopardo. Precisa de uma área ampla de areia fina e macia com pelo menos 5 cm de profundidade para se enterrar à noite e de tampa ou tela bem fechada, porque pula. Mantenha um macho por aquário; as fêmeas devem entrar antes dele ou junto.",
+      "feeding": "Come o tempo todo e precisa de três a cinco refeições pequenas por dia. Comece com copépodes e anfípodes vivos e artêmia viva enriquecida, depois passe para mysis descongelado e misturas congeladas finas; alguns acabam aceitando ração pequena em grânulos. Enquanto não come alimento preparado, vive do que encontra na rocha, e um aquário novo o deixa passar fome.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais, mas come copépodes, anfípodes, vermes pequenos e caramujos minúsculos, e um peixe adaptado reduz a microfauna do aquário. Todos nascem fêmeas, e a fêmea dominante de um grupo pode virar macho; dois machos brigam. Recém-introduzido, pode ficar enterrado vários dias antes de sair para caçar. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "anampses-chrysocephalus-hero-01",
+      "role": "hero",
+      "file": "media/anampses-chrysocephalus/hero-01-6a9c191d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female redtail tamarin wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião de cauda vermelha nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}

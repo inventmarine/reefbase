@@ -1,0 +1,131 @@
+{
+  "id": "anampses-meleagrides",
+  "profile": "curated",
+  "scientific_name": "Anampses meleagrides",
+  "authority": "Valenciennes, 1840",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Spotted Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowtail Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Speckled Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218923,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Anampses"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 22,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowtail Tamarin Wrasse"
+      ],
+      "summary": "Spotted tamarin wrasse that sleeps in sand and lives on tiny crustaceans. Among the hardest wrasses to keep; needs a mature 450-litre reef rich in pods.",
+      "description": "Almost every yellowtail tamarin wrasse in the trade is a female or a juvenile: the adult male looks completely different and much plainer, so collectors seldom bring it in. The species is widespread, from the Red Sea and East Africa to Samoa and the Tuamotu Islands, north to southern Japan and south to northern Australia. It lives on seaward reefs from about 3 to 60 metres, over mixed coral, rubble, limestone and sand, and also among soft corals and sponges. Through the day it picks amphipods and other tiny animals from rock and sand, and at night it buries itself. Its looks tempt many keepers, but few specimens ever learn to eat aquarium food. It is often confused with the white-spotted wrasse (Anampses melanurus), and its name with that of the leopard wrasse (Macropharyngodon meleagris).",
+      "care": "Only for an expert with a large reef of at least 450 litres that has run for a long time and holds a dense population of amphipods and copepods. Every specimen sold is wild-collected. Most die because they never accept prepared food and the tank cannot supply enough live prey, so never add one to a new or small tank, and keep it away from other pod eaters such as mandarins, other wrasses and pipefish. It sleeps buried in fine, soft sand at least 5 cm deep; even in quarantine give it a dish of sand, as a fish on a bare bottom can injure its mouth trying to dig. It jumps, so cover the tank.",
+      "feeding": "Needs food in small amounts many times a day; three to five meals is the minimum. Offer live copepods and amphipods, newly hatched or enriched brine shrimp and very finely chopped seafood or mysis, as its mouth is small. Many specimens never take anything but live prey from the rockwork, so a large pod supply matters more than any prepared food.",
+      "behaviour": "Peaceful and best kept with calm tankmates, which let it feed undisturbed. It ignores corals but eats amphipods, copepods and other small invertebrates. All fish start as females and the dominant female can turn into a male, which loses the spotted pattern; adult males fight each other. A new fish may stay buried for days. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião de cauda amarela"
+      ],
+      "summary": "Bodião-tamarin pintado que dorme na areia e vive de crustáceos minúsculos. Dos bodiões mais difíceis; precisa de recife maduro de 450 litros e microfauna farta.",
+      "description": "Quase todo bodião de cauda amarela à venda é fêmea ou jovem: o macho adulto é totalmente diferente e bem mais apagado, por isso raramente é coletado. A espécie tem ampla distribuição, do mar Vermelho e da África Oriental até Samoa e o arquipélago de Tuamotu, ao norte até o sul do Japão e ao sul até o norte da Austrália. Vive em recifes externos de cerca de 3 a 60 metros, sobre áreas mistas de coral, cascalho, calcário e areia, e também entre corais moles e esponjas. Durante o dia cata anfípodes e outros bichinhos na rocha e na areia, e à noite se enterra. A beleza atrai muitos aquaristas, mas poucos exemplares aprendem a comer no aquário. Costuma ser confundido com o Anampses melanurus, e seu nome com o do bodião-leopardo (Macropharyngodon meleagris).",
+      "care": "Só para aquaristas experientes, com um aquário de recife grande, de pelo menos 450 litros, montado há bastante tempo e com muitos anfípodes e copépodes. Todos os exemplares à venda são selvagens. A maioria morre porque nunca aceita alimento preparado e o aquário não oferece presas vivas suficientes; por isso nunca o coloque em aquário novo ou pequeno, e evite outros comedores de microfauna, como mandarins, outros bodiões e peixes-cachimbo. Dorme enterrado em areia fina e macia com pelo menos 5 cm; até na quarentena ofereça um recipiente com areia, porque no fundo de vidro ele pode machucar a boca tentando cavar. Pula, então mantenha o aquário tampado.",
+      "feeding": "Precisa de comida em pequenas quantidades muitas vezes por dia; três a cinco refeições é o mínimo. Ofereça copépodes e anfípodes vivos, náuplios ou artêmia enriquecida e mysis ou frutos do mar picados bem fino, porque a boca é pequena. Muitos exemplares só comem o que caçam na rocha, então uma boa população de microfauna vale mais que qualquer alimento preparado.",
+      "behaviour": "Pacífico e melhor com companheiros calmos, que o deixam comer em paz. Não mexe em corais, mas come anfípodes, copépodes e outros pequenos invertebrados. Todos nascem fêmeas, e a fêmea dominante pode virar macho, perdendo o padrão pintado; machos adultos brigam entre si. Recém-introduzido, pode passar dias enterrado. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "anampses-meleagrides-hero-01",
+      "role": "hero",
+      "file": "media/anampses-meleagrides/hero-01-eb6925f7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female yellowtail tamarin wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião de cauda amarela nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "choerodon-anchorago",
+  "profile": "curated",
+  "scientific_name": "Choerodon anchorago",
+  "authority": "(Bloch, 1791)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Orange-dotted Tuskfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Anchor Tusk Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 277262,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Choerodon"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 950,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Anchor Tuskfish"
+      ],
+      "summary": "Large tuskfish known for cracking clams on rocks. Needs 950 litres, secure rockwork and a lid, and eats crabs, snails, urchins and small fish.",
+      "description": "It is one of the few fishes filmed using a tool: a researcher in Palau recorded one digging a clam out of the sand, carrying it to a rock and striking it against the rock until the shell broke. Tuskfishes are wrasses with prominent canine teeth for hard-shelled food, and this one feeds mainly on crustaceans, molluscs and sea urchins. It lives on reef flats and lagoon reefs with seagrass or a mix of sand, rubble and coral, from 1 to 25 metres, from Sri Lanka east to French Polynesia, north to the Ryukyu Islands and south to New Caledonia. Juveniles gather in small groups in estuarine seagrass beds close to shore, while adults hold territories on inner and outer reefs. It is also a food fish, sold live in Hong Kong markets. In aquariums it is a hardy fish for large fish-only systems. It can be confused with other tuskfishes, such as Choerodon jordani and Choerodon schoenleinii.",
+      "care": "For an experienced keeper with a fish-only aquarium of at least 950 litres, with a sand bed, caves and rockwork set solidly on the bottom glass, because it digs and moves rubble. Every specimen sold is wild-collected. The usual mistake is adding a small juvenile to a reef tank: it grows to about 35 cm in aquariums (50 cm in the wild) and eats shrimp, crabs, snails, clams, urchins and small fish. Keep one per tank with other large, robust fish, and use a tight lid, because it can jump.",
+      "feeding": "A carnivore that takes prepared foods readily once settled. Offer chopped shrimp, clam, mussel and squid, krill and a good marine pellet once or twice a day.",
+      "behaviour": "Territorial. Juveniles are shy and stay near cover; adults are bold and can harass smaller fish and other tuskfishes or wrasses. Keep only one. In the wild pairs form to spawn; it is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-de-presas-âncora"
+      ],
+      "summary": "Bodião-de-presas grande, famoso por quebrar mariscos em pedras. Precisa de 950 litros, rochas firmes e tampa; come caranguejos, caramujos e ouriços.",
+      "description": "É um dos poucos peixes filmados usando uma ferramenta: um pesquisador em Palau registrou um exemplar desenterrando um marisco da areia, levando-o até uma rocha e batendo-o contra ela até a concha quebrar. Os bodiões-de-presas são bodiões com caninos salientes para comida de casca dura, e esta espécie come principalmente crustáceos, moluscos e ouriços. Vive em platôs recifais e recifes de lagoa com capim marinho ou com mistura de areia, cascalho e coral, de 1 a 25 metros, do Sri Lanka à Polinésia Francesa, ao norte até as ilhas Ryukyu e ao sul até a Nova Caledônia. Os filhotes andam em pequenos grupos em bancos de capim marinho de estuários, perto da costa, enquanto os adultos defendem territórios em recifes internos e externos. Também é peixe de consumo, vendido vivo nos mercados de Hong Kong. No aquário é um peixe resistente para sistemas grandes só de peixes. Pode ser confundido com outros bodiões-de-presas, como Choerodon jordani e Choerodon schoenleinii.",
+      "care": "Para aquaristas com experiência e um aquário só de peixes de pelo menos 950 litros, com leito de areia, tocas e rochas bem apoiadas no vidro do fundo, porque ele escava e desloca cascalho. Todos os exemplares à venda são selvagens. O erro mais comum é colocar um filhote pequeno num aquário de recife: ele chega a uns 35 cm no aquário (50 cm na natureza) e come camarões, caranguejos, caramujos, mariscos, ouriços e peixes pequenos. Mantenha um por aquário, com outros peixes grandes e robustos, e use tampa bem fechada, porque ele pode pular.",
+      "feeding": "Carnívoro que aceita bem alimentos preparados depois de adaptado. Ofereça camarão, marisco, mexilhão e lula picados, krill e uma boa ração marinha em grânulos uma ou duas vezes por dia.",
+      "behaviour": "Territorial. Os filhotes são tímidos e ficam perto dos esconderijos; os adultos são ousados e podem perseguir peixes menores e outros bodiões-de-presas ou bodiões. Mantenha só um. Na natureza formam casais para a desova; não é reproduzido em cativeiro."
+    }
+  },
+  "media": [
+    {
+      "id": "choerodon-anchorago-hero-01",
+      "role": "hero",
+      "file": "media/choerodon-anchorago/hero-01-4aeb51f9.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Anchor Tuskfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-de-presas-âncora nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
