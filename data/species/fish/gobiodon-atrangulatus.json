@@ -1,0 +1,92 @@
+{
+  "id": "gobiodon-atrangulatus",
+  "profile": "curated",
+  "scientific_name": "Gobiodon atrangulatus",
+  "authority": "Garman, 1903",
+  "rank": "species",
+  "family": "Gobiidae",
+  "worms_aphia_id": 276923,
+  "other_names": [
+    {
+      "name": "Green Clown Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gobiodon"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 3.5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Earspot Coral Goby"
+      ],
+      "summary": "Small, little-known coral goby of western Pacific Acropora. Lives in faithful pairs; peaceful, but may nip SPS corals.",
+      "description": "One of the coral gobies studied for their faithful pair bonds. It is recorded as monogamous, with partners that stay together in the same coral, and its whole life is spent among the branches of Acropora colonies. Beyond that it is little known: it has been recorded from southern Japan to Fiji, it reaches only about 3.5 cm, and it has no widely used English name. For reef keepers it behaves like the familiar clown gobies, a tiny perching fish with a large head and a curious manner that settles into a branching coral. It reaches the trade only now and then, usually labelled as a green clown goby, and is easily confused with Gobiodon histrio and Gobiodon erythrospilus.",
+      "care": "Suits a peaceful reef of 75 litres or more with branching stony corals to perch in. Every specimen sold is wild-collected. Keep one, or a pair bought together; two unpaired adults fight over the same coral. Trade labels for green and banded coral gobies are unreliable, so check the fish rather than the name. Like its relatives it may nip polyps and irritate the coral where it perches or spawns, so keep an eye on prized SPS. Cover the tank, because clown gobies can jump.",
+      "feeding": "A carnivore that snaps small crustaceans and plankton from the water near its coral. Feed small meaty foods two or three times a day: frozen mysis, brine shrimp, copepods and small pellets. It is slow to compete, so keep fast eaters from taking its share.",
+      "behaviour": "Peaceful with other fish and territorial towards other coral gobies. Pairs are monogamous and share one coral colony, where they spawn on a branch and guard the eggs. Captive breeding has not been recorded."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Earspot Coral Goby"
+      ],
+      "summary": "Góbio-de-coral pequeno e pouco conhecido das Acropora do Pacífico ocidental. Vive em casais fiéis; pacífico, mas pode beliscar SPS.",
+      "description": "Um dos góbios-de-coral estudados pela fidelidade dos casais. Ela é registrada como monogâmica, com parceiros que ficam juntos no mesmo coral, e passa a vida inteira entre os ramos de colônias de Acropora. Fora isso, é pouco conhecida: há registros do sul do Japão até Fiji, mede só cerca de 3,5 cm e não tem um nome popular consagrado. Para o aquarista, comporta-se como os góbios-palhaço mais conhecidos: um peixe minúsculo, de cabeça grande e jeito curioso, que fica pousado num coral ramificado e o adota como casa. Aparece no comércio só de vez em quando, em geral vendido como green clown goby, e é fácil confundi-lo com Gobiodon histrio e Gobiodon erythrospilus.",
+      "care": "Indicado para um aquário reef tranquilo a partir de 75 litros, com corais duros ramificados onde possa pousar. Todo exemplar à venda é capturado na natureza. Mantenha um, ou um casal comprado junto; dois adultos sem par brigam pelo mesmo coral. Os nomes comerciais dos góbios-de-coral verdes e listrados não são confiáveis, então confira o peixe, não o nome. Como os parentes, pode beliscar pólipos e irritar o coral onde pousa ou desova, então fique de olho nos SPS mais valiosos. Tampe o aquário, porque góbios-palhaço podem pular.",
+      "feeding": "Carnívoro que abocanha pequenos crustáceos e plâncton na água perto do seu coral. Ofereça alimentos cárneos miúdos duas ou três vezes por dia: mysis e artêmia congeladas, copépodes e ração pequena. Demora para disputar comida, então não deixe peixes rápidos ficarem com a parte dele.",
+      "behaviour": "Pacífico com outros peixes e territorial com outros góbios-de-coral. Os casais são monogâmicos e dividem uma colônia de coral, onde desovam num ramo e vigiam os ovos. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

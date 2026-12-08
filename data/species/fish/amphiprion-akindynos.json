@@ -1,0 +1,101 @@
+{
+  "id": "amphiprion-akindynos",
+  "profile": "curated",
+  "scientific_name": "Amphiprion akindynos",
+  "authority": "Allen, 1972",
+  "rank": "species",
+  "worms_aphia_id": 278392,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Barrier Reef Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Palhaço akindynos",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "great_barrier_reef",
+    "coral_sea",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Barrier Reef Clownfish"
+      ],
+      "summary": "Queensland's official aquatic emblem, a Great Barrier Reef clownfish that accepts six different host anemones.",
+      "description": "Since 2005 this clownfish has been the official aquatic emblem of the Australian state of Queensland. Its scientific name is Greek for 'without danger', a reference to the safety it finds among the stinging tentacles of its host. It lives on lagoon and outer reefs of the Great Barrier Reef, the Coral Sea, northern New South Wales, New Caledonia and the Loyalty Islands, and robot surveys have found it on deep reefs at 50 to 65 metres. It is a generalist that lives with six of the ten clownfish-hosting anemones, among them the bubble-tip, magnificent and Mertens' carpet anemones. On the Great Barrier Reef its collection is managed by opening or closing reefs to collectors. It is easily confused with the Clarkii and orange-fin clownfish.",
+      "care": "A hardy clownfish for a tank of 100 litres or more; it grows bigger than the ocellaris and needs room. The species has been reared in captivity, but the fish on sale are usually wild-collected. Keep one pair per tank and no other clownfish. An anemone is optional; of its natural hosts the bubble-tip anemone is the easiest to keep, and the tank should be set up for it first. Wild fish need quarantine and may only take frozen food at first. Give it caves in the rockwork and tankmates that can stand up for themselves.",
+      "feeding": "Wild fish eat algae and zooplankton, and the dominant pair travels farthest from the anemone to feed. In the aquarium give two or three small meals a day of thawed mysis and brine shrimp, marine pellets or flakes, and some algae-based food. Wild-caught fish often need frozen food before they accept dry food.",
+      "behaviour": "Lives in groups ordered by size: the largest fish is the female, the second the breeding male, and the others are small non-breeding males. A few days before spawning the male grows more aggressive toward the female and clears a nest site on rock beside the anemone, sometimes with her help, then guards the eggs. It does not tolerate other clownfish in the same tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço akindynos"
+      ],
+      "summary": "Emblema aquático oficial de Queensland, um palhaço da Grande Barreira de Corais que aceita seis anêmonas hospedeiras diferentes.",
+      "description": "Desde 2005 este palhaço é o emblema aquático oficial do estado australiano de Queensland. O nome científico vem do grego e significa 'sem perigo', uma referência à proteção que ele encontra entre os tentáculos urticantes da hospedeira. Vive em lagunas e recifes externos da Grande Barreira de Corais, do Mar de Coral, do norte de Nova Gales do Sul, da Nova Caledônia e das Ilhas da Lealdade, e levantamentos com robôs submarinos já o encontraram em recifes profundos, de 50 a 65 metros. É generalista e vive com seis das dez anêmonas que hospedam palhaços, entre elas a bubble tip, a Heteractis magnifica e a Stichodactyla mertensii. Na Grande Barreira, a coleta é controlada abrindo ou fechando recifes aos coletores. É facilmente confundido com o palhaço clarkii e o palhaço chrysopterus.",
+      "care": "Um palhaço resistente para aquários a partir de 100 litros; cresce mais que o ocellaris e precisa de espaço. A espécie já foi criada em cativeiro, mas os peixes à venda costumam ser coletados na natureza. Mantenha um casal por aquário, sem outros palhaços. A anêmona é opcional; entre as hospedeiras naturais, a bubble tip é a mais fácil de manter, e o aquário deve ser montado para ela primeiro. Peixes selvagens precisam de quarentena e podem aceitar só congelados no início. Ofereça tocas nas rochas e companheiros que saibam se defender.",
+      "feeding": "Na natureza come algas e zooplâncton, e o casal dominante vai mais longe da anêmona para se alimentar. No aquário, ofereça duas ou três pequenas refeições por dia com mysis e artêmia congeladas, ração marinha em grânulos ou flocos e um pouco de alimento à base de algas. Peixes selvagens muitas vezes só aceitam ração seca depois de comer bem congelados.",
+      "behaviour": "Vive em grupos ordenados por tamanho: o maior é a fêmea, o segundo o macho reprodutor e os outros são machos menores que não reproduzem. Alguns dias antes da desova o macho fica mais agressivo com a fêmea e limpa um ninho na rocha ao lado da anêmona, às vezes com a ajuda dela, e depois guarda os ovos. Não tolera outros palhaços no mesmo aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

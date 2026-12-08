@@ -1,0 +1,111 @@
+{
+  "id": "amphiprion-polymnus",
+  "profile": "curated",
+  "scientific_name": "Amphiprion polymnus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Saddleback Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowfin Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saddle Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço sela",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Saddleback Clownfish"
+      ],
+      "summary": "Clownfish of sandy lagoons and harbours that hosts in carpet anemones; captive-bred fish are the better start for a mature reef.",
+      "description": "Its shade follows its home: in the field guide to anemonefishes by Fautin and Allen, saddlebacks living in sebae anemones tend to be darker than those in saddle carpet anemones, and aquarium fish have turned lighter or darker within hours of taking a new host. It also skips the coral reef. From southern Japan and the South China Sea to Indonesia, New Guinea, the Solomon Islands and northern Australia, it lives over silty sand in lagoons and harbours, down to about 30 m, in the saddle carpet anemone (Stichodactyla haddoni) and, less often, the sebae anemone (Heteractis crispa). Unlike most clownfish, the breeding male grows almost as large as the female. Captive-bred fish are offered, which makes it a realistic choice for a reef tank. It is easily confused with the sebae clownfish.",
+      "care": "Suits a keeper with some experience and a mature tank of 100 litres or more. It is less forgiving than the ocellaris or the clarkii, and new arrivals can be nervous, so a quiet introduction, sheltered rockwork and calm tankmates help it settle. Choose captive-bred fish; wild-collected ones are sold too. Keep one pair per tank. Its natural hosts are large sand-dwelling anemones that need a big, mature reef with strong light, so either set the tank up for one first or keep the pair without an anemone.",
+      "feeding": "An omnivore that accepts prepared food once settled. Feed small portions two or three times a day: marine pellets or flakes, thawed mysis and brine shrimp, chopped seafood and some algae-based food.",
+      "behaviour": "Lives in pairs or small groups with a strict size order: the largest fish is the female, the second the breeding male, and the rest are smaller non-breeding males. If the female dies, the breeding male changes sex and takes her place. It becomes more aggressive towards its own kind as it ages. It has been bred in captivity, though it is harder to spawn and rear than the ocellaris or the clarkii."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço saddleback"
+      ],
+      "summary": "Palhaço de lagunas e portos de fundo arenoso que se hospeda em anêmonas carpete; peixes de cativeiro são o melhor começo num aquário maduro.",
+      "description": "O tom dele acompanha a casa: no guia de campo dos peixes-palhaço de Fautin e Allen, os que vivem em anêmonas sebae costumam ser mais escuros que os de anêmona carpete, e peixes de aquário já clarearam ou escureceram poucas horas depois de adotar uma nova hospedeira. Ele também dispensa o recife de coral. Do sul do Japão e do mar da China Meridional até a Indonésia, Nova Guiné, ilhas Salomão e o norte da Austrália, vive sobre areia lodosa em lagunas e portos, até uns 30 m, na anêmona carpete Stichodactyla haddoni e, com menos frequência, na anêmona sebae (Heteractis crispa). Diferente da maioria dos palhaços, o macho reprodutor fica quase do tamanho da fêmea. Há exemplares de cativeiro à venda, o que o torna uma opção viável para o aquário marinho. É facilmente confundido com o palhaço sebae.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário maduro a partir de 100 litros. Perdoa menos erros que o ocellaris ou o clarkii, e os recém-chegados podem ficar assustados, então uma introdução tranquila, rochas com abrigo e companheiros calmos ajudam na adaptação. Prefira peixes de cativeiro; também se vendem exemplares da natureza. Mantenha um casal por aquário. As hospedeiras naturais são anêmonas grandes de areia, que exigem aquário grande, maduro e com luz forte; monte o aquário pensando nela primeiro ou mantenha o casal sem anêmona.",
+      "feeding": "Onívoro que aceita alimento preparado depois de adaptado. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos, mysis e artêmia congeladas, frutos do mar picados e um pouco de alimento à base de algas.",
+      "behaviour": "Vive em casais ou pequenos grupos com uma ordem rígida de tamanho: o maior é a fêmea, o segundo o macho reprodutor e os demais são machos menores que não se reproduzem. Se a fêmea morre, o macho reprodutor muda de sexo e assume o lugar dela. Fica mais agressivo com os da própria espécie conforme envelhece. Já foi reproduzido em cativeiro, mas é mais difícil de desovar e criar que o ocellaris ou o clarkii."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

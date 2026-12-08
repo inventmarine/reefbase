@@ -1,0 +1,87 @@
+{
+  "id": "chromis-ternatensis",
+  "profile": "curated",
+  "scientific_name": "Chromis ternatensis",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 212810,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ternate Chromis"
+      ],
+      "summary": "Small, peaceful schooling chromis of branching Acropora thickets from the Red Sea to Samoa; a hardy planktivore for a reef tank group.",
+      "description": "Its name points to Ternate, the island in the Moluccas where Bleeker described it in 1856, but its range is far wider: from the Red Sea and East Africa east to Samoa and Tonga, north to the Ryukyu Islands and south to New Caledonia. Throughout, it is a fish of branching corals. Schools hover above Acropora thickets along the upper edges of clear lagoons and outer reef slopes, though it has been recorded as deep as 80 m. For reef keepers it offers the qualities that make chromis worth keeping: a small, active shoal in the open water above the rock, no interest in corals or invertebrates, and easy feeding.",
+      "care": "Suits a beginner with a cycled reef or fish-only tank of 150 litres or more and open water above the rockwork; branching coral or rock to shelter in helps it settle. Every fish sold is wild-collected; quarantine new fish, which can carry white spot or marine velvet. Keep five or more, ideally an odd number, introduced on the same day, or a single fish. As in other chromis, the main risk is a group that dwindles as the dominant fish bully the rest, until one or two remain.",
+      "feeding": "Planktivore that accepts prepared foods. Feed small amounts three to five times a day: small pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods. Small, frequent meals reach the whole school and limit chasing at the food.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. A school keeps a loose hierarchy, and the larger fish chase smaller ones, especially in a crowded tank or a small group. Pairs form to spawn; the eggs stick to the bottom, and the male guards and fans them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis ternate"
+      ],
+      "summary": "Chromis pequeno e pacífico de cardume, das moitas de Acropora do mar Vermelho a Samoa; planctívoro resistente para um grupo no reef.",
+      "description": "O nome lembra Ternate, a ilha das Molucas onde Bleeker o descreveu em 1856, mas a distribuição é bem maior: do mar Vermelho e da África Oriental até Samoa e Tonga, ao norte até as ilhas Ryukyu e ao sul até a Nova Caledônia. Em todo lugar, é um peixe de corais ramificados. Os cardumes pairam sobre moitas de Acropora nas bordas superiores de lagoas de água clara e de encostas externas do recife, embora já tenha sido registrado a 80 m de profundidade. Para o aquarista oferece o que faz os chromis valerem a pena: um cardume pequeno e ativo na água aberta acima das rochas, nenhum interesse por corais ou invertebrados e alimentação fácil.",
+      "care": "Indicado para iniciantes com um aquário marinho ciclado, reef ou só de peixes, a partir de 150 litros, com água livre acima das rochas; corais ramificados ou rochas para se abrigar ajudam na adaptação. Todos os exemplares à venda são selvagens; faça quarentena dos peixes novos, que podem trazer ictio ou oodínio. Mantenha cinco ou mais, de preferência em número ímpar, colocados no mesmo dia, ou um peixe só. Como em outros chromis, o maior risco é o grupo minguar porque os dominantes perseguem os demais, até sobrarem um ou dois.",
+      "feeding": "Planctívoro que aceita ração. Alimente com pouca quantidade de três a cinco vezes ao dia: grânulos pequenos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. Refeições pequenas e frequentes chegam ao cardume todo e reduzem as perseguições na hora da comida.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O cardume mantém uma hierarquia frouxa, e os maiores perseguem os menores, principalmente em aquário lotado ou grupo pequeno. Formam casais para desovar; os ovos ficam grudados no fundo, e o macho os vigia e abana."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

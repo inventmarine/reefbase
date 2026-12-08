@@ -1,0 +1,109 @@
+{
+  "id": "amphiprion-perideraion",
+  "profile": "curated",
+  "scientific_name": "Amphiprion perideraion",
+  "authority": "Bleeker, 1855",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Pink Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "False Skunk-striped Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pink Skunk Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pink Skunk Clownfish"
+      ],
+      "summary": "Gentle clownfish of the western Pacific that lives mainly in magnificent anemones and suits a calm tank without boisterous fish.",
+      "description": "It does not always keep to itself: in Bali it has been found sharing a single anemone with its Indian Ocean relative, the skunk clownfish. It is also less tied to shallow water than its habits suggest, as surveys of deep reefs with underwater robots in the central Great Barrier Reef recorded it at 50 to 65 m. Its range runs from the eastern Indian Ocean and north-western Australia through the Indo-Malay islands to the Ryukyu Islands, New Caledonia, Samoa and Tonga, on lagoon and outer reefs. Most fish live in the magnificent anemone (Heteractis magnifica); it also uses the sebae (Heteractis crispa), corkscrew (Macrodactyla doreensis) and giant carpet (Stichodactyla gigantea) anemones. It is less assertive than large clownfish such as the maroon and the tomato. It is easily confused with the orange skunk and skunk clownfish and with the white-bonnet clownfish.",
+      "care": "A good fish for a calm, established tank of 75 litres or more, though it is less robust than the ocellaris. Most fish sold are wild-collected; it has been bred in captivity, so take captive-bred fish when you find them. Keep a single pair. Its usual host, the magnificent anemone, needs strong light, strong flow and a large, mature reef, and the pair lives well without one. The usual mistake is keeping it with larger clownfish or pushy fish that keep it from food and shelter.",
+      "feeding": "Takes most foods once settled. Offer small portions two or three times a day: marine pellets or flakes, thawed mysis and brine shrimp, and some algae-based food. Make sure faster tankmates do not take everything first.",
+      "behaviour": "Lives in monogamous pairs or small groups ranked by size: the largest fish is the female, the next the breeding male. If she dies, the breeding male changes sex and takes her place. It is less pushy than the larger clownfish but still drives other clownfish away from its home spot. A settled pair spawns several times a year and lays its eggs on rock next to the host, where the male tends them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço pink skunk"
+      ],
+      "summary": "Palhaço tranquilo do Pacífico ocidental que vive sobretudo em anêmonas magníficas e combina com um aquário calmo, sem peixes agitados.",
+      "description": "Ele nem sempre vive isolado: em Bali já foi encontrado dividindo a mesma anêmona com seu parente do oceano Índico, o palhaço skunk. Também desce mais fundo do que se imagina, já que levantamentos com robôs em recifes profundos da região central da Grande Barreira registraram a espécie entre 50 e 65 m. A distribuição vai do leste do oceano Índico e do noroeste da Austrália, pelas ilhas indo-malaias, até as ilhas Ryukyu, Nova Caledônia, Samoa e Tonga, em lagunas e recifes externos. A maioria vive na anêmona magnífica (Heteractis magnifica); também usa a anêmona sebae (Heteractis crispa), a anêmona saca-rolhas (Macrodactyla doreensis) e a anêmona carpete gigante (Stichodactyla gigantea). É menos briguento que palhaços grandes como o maroon e o tomate. É facilmente confundido com o palhaço skunk laranja, o palhaço skunk e o palhaço white bonnet (leucokranos).",
+      "care": "Um bom peixe para um aquário calmo e já estabelecido a partir de 75 litros, embora seja menos resistente que o ocellaris. A maioria dos exemplares vendidos vem da natureza; a espécie já foi reproduzida em cativeiro, então prefira peixes de cativeiro quando encontrar. Mantenha um único casal. A hospedeira habitual, a anêmona magnífica, pede luz forte, correnteza forte e um aquário grande e maduro, e o casal vive bem sem ela. O erro mais comum é colocá-lo com palhaços maiores ou peixes insistentes que o afastam da comida e do abrigo.",
+      "feeding": "Aceita a maioria dos alimentos depois de adaptado. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos, mysis e artêmia congeladas e um pouco de alimento à base de algas. Confira se os companheiros mais rápidos não pegam tudo antes.",
+      "behaviour": "Vive em casais monogâmicos ou pequenos grupos ordenados por tamanho: o maior é a fêmea e o seguinte o macho reprodutor. Se ela morre, o macho reprodutor muda de sexo e ocupa o lugar dela. É mais manso que os palhaços maiores, mas ainda expulsa outros palhaços do seu canto. Um casal estabelecido desova várias vezes por ano e põe os ovos na rocha ao lado da hospedeira, onde o macho cuida deles."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

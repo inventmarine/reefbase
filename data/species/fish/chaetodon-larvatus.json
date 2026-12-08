@@ -1,0 +1,114 @@
+{
+  "id": "chaetodon-larvatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon larvatus",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Orangeface Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Masked Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Chevron Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Larvatus Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218716,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_clams"
+    ],
+    "diet": [
+      "corallivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hooded Butterflyfish"
+      ],
+      "summary": "Red Sea butterflyfish that lives on Acropora polyps. An obligate corallivore that most aquariums cannot feed; for specialists only.",
+      "description": "The hooded butterflyfish is a coral specialist: in the Red Sea and the Gulf of Aden it feeds almost only on the polyps of Acropora, and pairs are usually found hovering over the table-shaped colonies that make up their territory. That makes it one of the hardest butterflyfishes to keep, because its natural food is a living reef. It is a close relative of the triangle butterflyfish (Chaetodon triangulum) and the Baroness butterflyfish (Chaetodon baronessa), which share the same coral-feeding habits and form the subgenus Gonochaetodon with it. Pairs defend their feeding colonies against other coral feeders, and the species has turned up twice in recent years in the eastern Mediterranean, off Israel and Syria, far from any Acropora reef. It reaches the aquarium trade only now and then; a few specialists have got individuals onto clam, mussel and pellets, but most specimens die after slowly starving.",
+      "care": "Not for the home aquarium unless the keeper can supply live Acropora to graze and has the time to wean the fish onto other food. A mature tank of at least 400 litres with plenty of grazed rock is the starting point. Every specimen is wild-collected. The usual outcome is a fish that picks at frozen food without really eating and fades over weeks, so only buy one seen eating in the shop, quarantine it gently for white spot, velvet and Brooklynella, and keep it with calm tankmates. Keep a single fish or a known pair.",
+      "feeding": "In the wild it eats Acropora polyps. In captivity offer live Acropora or rubble with polyps, plus fresh opened clams and mussels, frozen mysis and mixed foods, and small pellets, four or five small meals a day. Some individuals never accept anything but coral; the ones that survive are those weaned slowly on clam or mussel before other foods.",
+      "behaviour": "Peaceful towards unrelated fish, but territorial towards other coral-eating butterflyfishes and towards its own kind; a male and female pair can be kept, two of the same sex fight. Pairs stay together and spawn in open water without caring for the eggs. It will eat stony coral polyps, especially Acropora, and may also nip clams and other sessile invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-encapuzado"
+      ],
+      "summary": "Peixe-borboleta do mar Vermelho que vive de pólipos de Acropora. Coralívoro obrigatório que a maioria dos aquários não consegue alimentar.",
+      "description": "O peixe-borboleta-encapuzado é um especialista em coral: no mar Vermelho e no golfo de Áden ele come quase só pólipos de Acropora, e os casais costumam ser vistos pairando sobre as colônias em forma de mesa que formam seu território. Isso o torna um dos peixes-borboleta mais difíceis de manter, porque seu alimento natural é um recife vivo. É parente próximo do Chaetodon triangulum e do Chaetodon baronessa, que têm os mesmos hábitos coralívoros e formam com ele o subgênero Gonochaetodon. Os casais defendem suas colônias de alimentação contra outros comedores de coral, e a espécie já apareceu duas vezes nos últimos anos no leste do Mediterrâneo, perto de Israel e da Síria, longe de qualquer recife de Acropora. Aparece no comércio só de vez em quando; alguns especialistas conseguiram fazê-lo comer marisco, mexilhão e ração, mas a maioria dos exemplares morre de fome aos poucos.",
+      "care": "Não é para o aquário doméstico, a não ser que o aquarista possa oferecer Acropora viva para ele pastar e tenha tempo para acostumá-lo a outros alimentos. Um aquário maduro de pelo menos 400 litros, com muita rocha para catar comida, é o ponto de partida. Todos os exemplares são selvagens. O desfecho comum é um peixe que belisca o congelado sem comer de verdade e definha em semanas, então só compre um que você viu comendo na loja, faça uma quarentena cuidadosa contra ictio, velvet e Brooklynella e mantenha-o com colegas calmos. Mantenha um só ou um casal já formado.",
+      "feeding": "Na natureza come pólipos de Acropora. Em cativeiro, ofereça Acropora viva ou cascalho com pólipos, além de marisco e mexilhão frescos abertos, mysis e misturas congeladas e ração pequena, em quatro ou cinco refeições pequenas por dia. Alguns exemplares nunca aceitam nada além de coral; os que sobrevivem são os acostumados devagar com marisco ou mexilhão antes de outros alimentos.",
+      "behaviour": "Pacífico com peixes de outros grupos, mas territorial com outros peixes-borboleta comedores de coral e com a própria espécie; um casal macho e fêmea pode ser mantido, dois do mesmo sexo brigam. Os casais ficam juntos e desovam na coluna d'água, sem cuidar dos ovos. Come pólipos de corais duros, principalmente Acropora, e pode beliscar tridacnas e outros invertebrados fixos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

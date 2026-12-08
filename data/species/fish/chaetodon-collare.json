@@ -1,0 +1,115 @@
+{
+  "id": "chaetodon-collare",
+  "profile": "curated",
+  "scientific_name": "Chaetodon collare",
+  "authority": "Bloch, 1787",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Redtail Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Collared Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Collare Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Brown Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273330,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "corallivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "live_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pakistan Butterflyfish"
+      ],
+      "summary": "Coral-eating butterflyfish from the Persian Gulf to Japan. Often exported but hard to acclimate, and it is not safe with corals.",
+      "description": "The Pakistan butterflyfish feeds on coral polyps on reef edges and upper slopes from the Persian Gulf and the Maldives east to Japan, the Philippines and Indonesia, mostly at 1 to 20 m. Adults live in pairs or in loose groups, and juveniles are found in estuaries. It is often exported for the aquarium trade, but it is known as difficult to acclimate: specimens arrive used to a diet of living coral and many are slow to accept anything else. It is closely related to and often confused with the reticulated butterflyfish (Chaetodon reticulatus) of the Pacific.",
+      "care": "Only for an experienced keeper with a mature fish-only tank of at least 500 litres, plenty of live rock to graze and live coral fragments on hand for the first weeks. Every specimen sold is wild-collected. The usual failure is a fish that never moves on to prepared food and slowly starves, so buy one that is already eating frozen food and quarantine it against white spot, velvet and Brooklynella. It eats stony corals and zoanthids, so it does not belong in a reef. Keep one, or a pair introduced together.",
+      "feeding": "Offer small meals three or four times a day: live or enriched brine shrimp, chopped clam and mussel and frozen mysis to start, then marine mixes and pellets once it feeds. Coral fragments to graze help a new fish through the change of diet.",
+      "behaviour": "Peaceful with other fish and shy at first. Pairs stay together, but unpaired adults of its own kind chase each other. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-do-paquistão"
+      ],
+      "summary": "Peixe-borboleta coralívoro do golfo Pérsico ao Japão. Exportado com frequência, mas difícil de adaptar e perigoso para corais.",
+      "description": "O peixe-borboleta-do-paquistão come pólipos de coral nas bordas e nas encostas superiores dos recifes, do golfo Pérsico e das Maldivas até o Japão, as Filipinas e a Indonésia, em geral entre 1 e 20 m. Os adultos vivem em casais ou em grupos soltos, e os jovens ficam em estuários. É exportado com frequência para o aquarismo, mas tem fama de ser difícil de adaptar: os exemplares chegam acostumados a comer coral vivo e muitos demoram a aceitar outra coisa. É parente próximo de Chaetodon reticulatus, do Pacífico, e muito confundido com ele.",
+      "care": "Só para aquaristas experientes, com um aquário maduro só de peixes de pelo menos 500 litros, bastante rocha viva para pastar e fragmentos de coral vivo à mão nas primeiras semanas. Todos os exemplares à venda são selvagens. O fracasso comum é um peixe que nunca passa para o alimento preparado e morre de fome aos poucos; compre um que já esteja comendo congelado e faça quarentena contra ictio, velvet e Brooklynella. Come corais duros e zoantídeos, então não é peixe de reef. Mantenha um, ou um casal introduzido junto.",
+      "feeding": "Ofereça refeições pequenas três ou quatro vezes por dia: artêmia viva ou enriquecida, marisco e mexilhão picados e mysis congelado no começo, depois misturas marinhas e ração em grânulos quando ele estiver comendo. Fragmentos de coral para pastar ajudam o peixe novo a atravessar a mudança de dieta.",
+      "behaviour": "Pacífico com outros peixes e tímido no começo. Os casais ficam juntos, mas adultos da mesma espécie sem par se perseguem. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

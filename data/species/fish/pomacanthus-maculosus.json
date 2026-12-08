@@ -1,0 +1,109 @@
+{
+  "id": "pomacanthus-maculosus",
+  "profile": "curated",
+  "scientific_name": "Pomacanthus maculosus",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "worms_aphia_id": 220005,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Yellowbar Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Half Moon Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowband Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Map Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Maculosus Angelfish"
+      ],
+      "summary": "A big, long-lived angelfish from the Red Sea and Arabian seas. Hardy once settled, but it needs a huge fish-only tank and eats corals.",
+      "description": "A fish to plan a decade or more around: wild individuals have been aged at up to 36 years, and females only mature at about five and a half years old. Its range covers the Red Sea, the Persian Gulf, the Gulf of Oman and the coast of East Africa south to Mozambique, between about 4 and 60 metres, where it prefers sheltered, silty reef areas over rich coral growth. Divers describe it as curious rather than shy. It feeds mostly on sponges and tunicates and takes other invertebrates when it finds them. Like other large angels it changes completely from the juvenile to the adult pattern, and older females can change sex when males are scarce. It has turned up in the eastern Mediterranean since 2008, and fish released from aquariums have been recorded off Florida and Brazil. In parts of the Persian Gulf it is even sold in fish markets. It is most often confused with the asfur angelfish.",
+      "care": "Only for a keeper with a very large fish-only system: allow at least 1000 litres for one adult, with a long, wide footprint, caves and plenty of grazing rock. Every specimen sold is wild-collected. It is a robust fish once eating, and the usual mistake is a juvenile bought for a tank it will outgrow. It is not reef safe: it eats sponges and picks at large-polyp stony corals, soft corals, zoanthids and clam mantles. Keep one per tank, as the only large angelfish, with tankmates big and robust enough to stand up to it. Quarantine before adding it, and move it in a container because its cheek spine catches in nets.",
+      "feeding": "An omnivore that eats mainly sponges and tunicates in nature. Feed two or three times a day with an angelfish pellet or frozen formula that contains sponge, mysis and other marine frozen foods, plus nori or other marine algae. It is a greedy eater, so stock the filtration for a heavy bioload.",
+      "behaviour": "Confident and inquisitive, it soon claims the tank as its own. Adults can be quite aggressive, especially toward other angelfish and toward newcomers added after it, so add it last and keep timid or slow fish elsewhere. It does not tolerate another maculosus or asfur angelfish in the same tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo maculosus"
+      ],
+      "summary": "Peixe-anjo grande e longevo do Mar Vermelho e dos mares da Arábia. Resistente depois de adaptado, mas exige aquário enorme só de peixes e come corais.",
+      "description": "Um peixe para planejar por uma década ou mais: já foram encontrados indivíduos selvagens com até 36 anos, e as fêmeas só amadurecem com uns cinco anos e meio. Ocorre no Mar Vermelho, no Golfo Pérsico, no Golfo de Omã e na costa leste da África até Moçambique, entre uns 4 e 60 metros, e prefere áreas de recife abrigadas e lodosas a trechos com muito coral. Mergulhadores o descrevem como curioso, e não tímido. Come principalmente esponjas e tunicados e aproveita outros invertebrados que encontra. Como outros anjos grandes, muda totalmente do padrão jovem para o adulto, e fêmeas mais velhas podem mudar de sexo quando faltam machos. Aparece no leste do Mediterrâneo desde 2008, e peixes soltos de aquários já foram registrados na Flórida e no Brasil. Em partes do Golfo Pérsico é vendido até em mercados de peixe. É confundido principalmente com o anjo asfur.",
+      "care": "Só para quem tem um sistema muito grande, só de peixes: reserve pelo menos 1000 litros para um adulto, com área de fundo longa e larga, tocas e bastante rocha para pastar. Todo exemplar vendido é coletado na natureza. É um peixe resistente depois que começa a comer, e o erro habitual é comprar um jovem para um aquário que ele vai superar. Não é reef safe: come esponjas e belisca corais LPS, corais moles, zoantídeos e o manto de tridacnas. Mantenha um por aquário, como único peixe-anjo grande, com companheiros grandes e robustos o bastante para enfrentá-lo. Faça quarentena antes de colocá-lo e transfira-o com um pote, porque o espinho da bochecha prende na rede.",
+      "feeding": "Onívoro que na natureza come principalmente esponjas e tunicados. Alimente duas ou três vezes ao dia com ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, além de nori ou outras algas marinhas. Come com vontade, então dimensione a filtragem para uma carga orgânica alta.",
+      "behaviour": "Confiante e curioso, logo toma o aquário para si. Os adultos podem ser bem agressivos, principalmente com outros peixes-anjo e com peixes colocados depois dele, então coloque-o por último e deixe peixes tímidos ou lentos em outro aquário. Não tolera outro anjo maculosus ou asfur no mesmo aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "centropyge-interruptus",
+  "profile": "curated",
+  "scientific_name": "Centropyge interrupta",
+  "authority": "(Tanaka, 1918)",
+  "synonyms": [
+    "Centropyge interruptus"
+  ],
+  "rank": "species",
+  "worms_aphia_id": 712745,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Japanese Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Japanese Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Centropyge interruptus",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Interruptus Angelfish"
+      ],
+      "summary": "A large, rare dwarf angelfish from southern Japan and Midway. Hardy once settled; captive-bred fish now come from Japan.",
+      "description": "It has one of the oddest ranges of any angelfish: southern Japan, including the Izu and Ogasawara Islands, and then, thousands of kilometres away, Midway, Kure and Pearl and Hermes atolls at the north-western end of the Hawaiian chain. It lives on rocky and coral reefs with rich growth of algae, between about 12 and 60 metres, usually in pairs, feeding on algae, small bottom-living invertebrates and sponges. Its sex change has been studied in detail: females become males at about 12.7 cm, and the change takes three to six weeks. At up to 15 cm it is one of the largest Centropyge. Wild fish are scarce in the trade, but captive-bred juveniles produced in Japan reached the American trade in 2022, already eating pellets and frozen foods.",
+      "care": "For a keeper with a mature tank of at least 400 litres, plenty of rock to graze and room to move; it outgrows the small reef tanks that suit most dwarf angels. It comes from the northern, cooler edge of the tropics, so avoid running the tank hot. Captive-bred fish are used to prepared foods. What most often goes wrong is buying it for a tank that is too small, where its size and temperament make it a bully. Keep one per tank and no other dwarf angels.",
+      "feeding": "An omnivore. Feed two or three times a day with a quality angelfish pellet containing sponge and algae, mysis, brine shrimp and other frozen foods, and nori. Larger fish need generous feedings to keep their condition.",
+      "behaviour": "Bold once settled and more assertive than most dwarf angels, because of its size. It does not accept others of its kind or similar angelfish in the same tank. In the wild it lives in monogamous pairs; every fish starts as a female, and only females that grow large enough turn into males."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo interruptus"
+      ],
+      "summary": "Um anjo anão grande e raro, do sul do Japão e de Midway. Resistente depois de adaptado; já há exemplares criados no Japão.",
+      "description": "Tem uma das distribuições mais curiosas entre os peixes-anjo: o sul do Japão, incluindo as Ilhas Izu e Ogasawara, e, a milhares de quilômetros dali, os atóis de Midway, Kure e Pearl and Hermes, no extremo noroeste do arquipélago do Havaí. Vive em recifes rochosos e de coral com muitas algas, entre uns 12 e 60 metros, geralmente em casais, comendo algas, pequenos invertebrados do fundo e esponjas. Sua mudança de sexo foi bem estudada: as fêmeas viram machos por volta de 12,7 cm, e a transformação leva de três a seis semanas. Com até 15 cm, é um dos maiores Centropyge. Selvagens são raros no comércio, mas juvenis criados no Japão chegaram ao comércio americano em 2022, já comendo ração e congelados.",
+      "care": "Para quem tem um aquário maduro de pelo menos 400 litros, com bastante rocha para pastar e espaço para nadar; ele fica grande demais para os aquários reef pequenos que servem para a maioria dos anjos anões. Vem da borda norte, mais fria, dos trópicos, então evite manter o aquário muito quente. Os de cativeiro já estão acostumados à ração. O que mais dá errado é comprá-lo para um aquário pequeno demais, onde o tamanho e o temperamento o transformam num valentão. Mantenha um por aquário e nenhum outro anjo anão.",
+      "feeding": "Onívoro. Alimente duas ou três vezes ao dia com uma boa ração para peixes-anjo com esponja e algas, mysis, artêmia e outros congelados, e nori. Peixes maiores precisam de refeições generosas para manter o peso.",
+      "behaviour": "Ousado depois de adaptado e mais dominante que a maioria dos anjos anões, por causa do tamanho. Não aceita outro da mesma espécie nem anjos parecidos no aquário. Na natureza vive em casais monogâmicos; todos nascem fêmeas, e só as que crescem o bastante viram machos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

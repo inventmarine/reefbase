@@ -1,0 +1,101 @@
+{
+  "id": "dascyllus-melanurus",
+  "profile": "curated",
+  "scientific_name": "Dascyllus melanurus",
+  "authority": "Bleeker, 1854",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Blacktail Dascyllus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blacktail Humbug",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blacktail Damselfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dascyllus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Four Stripe Damselfish"
+      ],
+      "summary": "A tough western Pacific damsel of sheltered lagoons and harbours that eats almost anything and turns territorial and aggressive as an adult.",
+      "description": "Sheltered water is home for this damselfish: lagoons, harbours and inlets, and more open bottoms with scattered outcrops of Acropora, where juveniles gather in schools of up to about 25 fish around a single small coral head. It ranges through the western Pacific from Sumatra to Vanuatu, north to the Ryukyu Islands and south to New Caledonia, with records from Tonga; most fish live in shallow water, but it has been found down to nearly 70 metres. Its wild menu is broad for a small fish: larval shrimps and crabs, copepods, amphipods, ostracods, pelagic tunicates, fish eggs and algae. That makes it an undemanding feeder in the aquarium, and it copes well with the ups and downs of a young tank; what keepers have to plan for is its behaviour once grown. It is often confused with the three stripe damselfish.",
+      "care": "An easy fish for a beginner who builds the community around it. A single adult needs at least 120 litres with rockwork or coral to hide in. Fish in the trade are wild-collected. The common mistake is buying a group of juveniles because they look harmless together: as they grow they fight until only one or two remain, and those then turn on the other fish. Keep one per tank unless the tank is large, add it after the more peaceful fish, and choose robust tankmates at least its size.",
+      "feeding": "Eats any marine food it is offered. Give small portions three or more times a day: small pellets, flake, thawed mysis, brine shrimp and mixed frozen foods, with nori or another algae-based food now and then.",
+      "behaviour": "Juveniles stay in loose groups close to their coral. Adults become territorial and very aggressive towards fish that enter their space, above all other damselfish and fish of a similar shape. Pairs form for spawning: the eggs stick to a hard surface, and the male guards and fans them until they hatch. It leaves corals and invertebrates alone."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela four stripe"
+      ],
+      "summary": "Donzela resistente do Pacífico ocidental, de lagoas e portos abrigados, que come quase tudo e fica territorial e agressiva quando adulta.",
+      "description": "Águas abrigadas são a casa desta donzela: lagoas, portos e enseadas, e fundos mais abertos com afloramentos esparsos de Acropora, onde os filhotes se juntam em cardumes de até uns 25 peixes em volta de uma única cabeça de coral pequena. Ocorre no Pacífico ocidental, de Sumatra a Vanuatu, ao norte até as ilhas Ryukyu e ao sul até a Nova Caledônia, com registros em Tonga; a maioria vive em águas rasas, mas já foi encontrada a quase 70 metros. O cardápio na natureza é variado para um peixe pequeno: larvas de camarão e caranguejo, copépodes, anfípodes, ostrácodes, tunicados pelágicos, ovos de peixe e algas. Por isso é fácil de alimentar no aquário e aguenta bem as oscilações de um sistema novo; o que o aquarista precisa planejar é o comportamento depois de adulta. É muito confundida com a donzela three stripe.",
+      "care": "Peixe fácil para o iniciante que monta a comunidade em torno dela. Um adulto precisa de pelo menos 120 litros, com rocha ou coral para se esconder. Os exemplares à venda são selvagens. O erro comum é comprar um grupo de filhotes porque parecem inofensivos juntos: ao crescer eles brigam até sobrarem um ou dois, que depois se voltam contra os outros peixes. Mantenha uma por aquário, a não ser que o aquário seja grande, coloque-a depois dos peixes mais pacíficos e escolha companheiros robustos, pelo menos do tamanho dela.",
+      "feeding": "Come qualquer alimento marinho oferecido. Dê porções pequenas três ou mais vezes ao dia: ração em grânulos pequenos, flocos, mysis, artêmia e mix congelados e descongelados, com nori ou outra ração à base de algas de vez em quando.",
+      "behaviour": "Os filhotes ficam em grupos soltos perto do seu coral. Os adultos ficam territoriais e muito agressivos com peixes que entram no seu espaço, principalmente outras donzelas e peixes de formato parecido. Formam casais para a desova: os ovos ficam presos numa superfície dura, e o macho os guarda e ventila até a eclosão. Não mexe com corais nem invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

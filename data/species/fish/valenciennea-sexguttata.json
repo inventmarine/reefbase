@@ -1,0 +1,111 @@
+{
+  "id": "valenciennea-sexguttata",
+  "profile": "curated",
+  "scientific_name": "Valenciennea sexguttata",
+  "authority": "(Valenciennes, 1837)",
+  "rank": "species",
+  "worms_aphia_id": 219598,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Sixspot Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sleeper Blue Dot Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ladder Glider",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sixspot Sleeper Goby",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Valenciennea"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Dot Sleeper Goby"
+      ],
+      "summary": "Mid-sized sand-sifting sleeper goby from silty lagoons; needs a mature sand bed, a lid and several sinking meals a day.",
+      "description": "A sleeper goby of quiet, silty water. Where most of its relatives work clean reef sand, this one lives on silty and sandy floors of lagoons and bays, from the Red Sea and the Persian Gulf to Samoa, at 3 to 25 metres. Pairs dig a burrow under a rock, and in atoll lagoons the species can be seen in loose aggregations spread over large areas. It feeds the way all Valenciennea do, taking in mouthfuls of sediment, keeping the small animals and passing the rest out through the gills. For reef keepers it is a mid-sized member of the genus that fits tanks too small for the largest sleeper gobies, though it still needs plenty of sand.",
+      "care": "For keepers with a mature tank of 150 litres or more and a broad, fine sand bed at least 5 cm deep. Every fish sold is wild-collected. Like the rest of the genus it most often dies of slow starvation in young or sparsely sanded tanks, so add it only to a system that has run for months and has a living sand bed, and make sure it accepts prepared food. Keep one, or a pair bought together. Place rockwork on the glass first, since it digs beneath rocks, and keep the tank covered against jumping.",
+      "feeding": "Carnivore that sifts small invertebrates from the sediment. Feed sinking frozen mysis, enriched brine shrimp, mixed meaty food and small sinking pellets two or three times a day, and make sure some reaches the sand near it. A fish with a sunken belly needs more food.",
+      "behaviour": "Peaceful with tankmates and harmless to invertebrates, but it spreads sand over corals sitting on the bottom. Pairs share one burrow under a rock and retreat there at night. Unpaired adults of its own kind fight, and it may squabble with other sand-sifting gobies. Breeding in aquariums has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-de-pintas-azuis"
+      ],
+      "summary": "Góbio-dorminhoco de tamanho médio que peneira a areia, vindo de lagoas lodosas; pede areia madura, tampa e várias refeições que afundam.",
+      "description": "Um góbio-dorminhoco de águas calmas e lodosas. Enquanto a maioria dos parentes trabalha a areia limpa do recife, este vive em fundos de lodo e areia de lagoas e baías, do mar Vermelho e do golfo Pérsico até Samoa, entre 3 e 25 metros. Os casais cavam uma toca sob uma pedra, e nas lagoas de atóis a espécie aparece em grupos espalhados por grandes áreas. Come como todos os Valenciennea: enche a boca de sedimento, fica com os pequenos animais e solta o resto pelas brânquias. Para o aquarista, é um membro de tamanho médio do gênero, que cabe em aquários pequenos demais para os maiores góbios-dorminhocos, embora ainda precise de bastante areia.",
+      "care": "Para quem tem um aquário maduro a partir de 150 litros, com uma área larga de areia fina de pelo menos 5 cm. Todos os exemplares à venda são selvagens. Como o resto do gênero, morre com mais frequência de fome lenta em aquários novos ou com pouca areia, então coloque-o só num sistema montado há meses e com areia cheia de vida, e confira se ele aceita alimento preparado. Mantenha um só ou um casal comprado junto. Apoie as rochas no vidro primeiro, porque ele cava por baixo delas, e mantenha o aquário tampado para evitar saltos.",
+      "feeding": "Carnívoro que peneira pequenos invertebrados do sedimento. Ofereça mysis, artêmia enriquecida, mix carnívoro congelado e ração pequena afundante duas ou três vezes ao dia, e confira se parte chega à areia perto dele. Barriga funda indica que ele precisa de mais comida.",
+      "behaviour": "Pacífico com os companheiros e inofensivo para invertebrados, mas espalha areia sobre corais apoiados no fundo. O casal divide uma toca sob uma pedra e se recolhe ali à noite. Adultos sem par da mesma espécie brigam, e ele pode se estranhar com outros góbios peneiradores. A reprodução em aquário não está documentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
