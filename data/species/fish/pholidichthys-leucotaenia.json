@@ -104,5 +104,25 @@
       "behaviour": "Pacífico com peixes e invertebrados grandes demais para engolir, e a maioria dos companheiros o deixa em paz. Um adulto come peixes, camarões e vermes muito pequenos. Os jovens andam em cardume na água aberta; os adultos passam a maior parte do dia nos túneis, mexendo na areia. Os casais cavam uma toca, desovam dentro dela e protegem os filhotes por várias semanas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pholidichthys-leucotaenia-hero-01",
+      "role": "hero",
+      "file": "media/pholidichthys-leucotaenia/hero-01-73164f54.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Engineer goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Góbio-engenheiro nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
