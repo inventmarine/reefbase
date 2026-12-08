@@ -37,14 +37,14 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 857,
+      "count": 859,
       "variants": 28,
       "profiles": {
         "basic": 614,
-        "curated": 243
+        "curated": 245
       },
       "subgroups": {
-        "wrasse": 130,
+        "wrasse": 132,
         "other": 75,
         "butterflyfish": 71,
         "goby": 70,
@@ -163,7 +163,7 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1254,
+      "count": 1256,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
@@ -179,7 +179,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 392,
+      "count": 394,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."

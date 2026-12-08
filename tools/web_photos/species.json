@@ -4911,6 +4911,32 @@
     "possum"
    ],
    "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "cirrhilabrus-aquamarinus",
+   "base": "Cirrhilabrus aquamarinus fairy wrasse",
+   "colour_term": "cirrhilabrus aquamarinus",
+   "match": [
+    "aquamarinus",
+    "aquamarine",
+    "red head solon",
+    "solorensis",
+    "redhead fairy",
+    "red head fairy"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "cirrhilabrus-finifenmaa",
+   "base": "Cirrhilabrus finifenmaa fairy wrasse",
+   "colour_term": "cirrhilabrus finifenmaa",
+   "match": [
+    "finifenmaa",
+    "rose-veiled",
+    "rose veiled",
+    "rubrisquamis"
+   ],
+   "filters": "male:Male,female:Female"
   }
  ]
 }
