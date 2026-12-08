@@ -117,6 +117,37 @@
       "colour": "Marrom-claro ou creme com pontas claras na natureza; frags de aquicultura vendidos com esse nome são verde-vivo, amarelos ou vermelhos."
     }
   },
+  "variants": [
+    {
+      "id": "anacropora-forbesi--green-goblin",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "blue",
+        "pink",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Goblin Anacropora",
+            "Electric Lemonade Anacropora"
+          ],
+          "summary": "Neon to lime-green or lemon-yellow branches with small green polyps and blue to pale tips; some colonies have a pinkish base.",
+          "description": "Green Goblin is a trade name for an aquacultured strain of Anacropora forbesi, also sold as Electric Lemonade; some sellers list it only as Anacropora sp. It ranges from emerald to lime or lemon-yellow with fine branches and blue-tinged or pale growth tips, and some pieces carry a pink to lavender base below the green. Many sellers list it, sometimes with a BR prefix, and one describes it as easy-care and beginner-friendly; its care is that of A. forbesi. It is greener and less speckled than Goldenrod and less yellow than The Thing. The green swings with the lighting, so judge the coral itself rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Green Goblin",
+            "Anacropora Electric Lemonade"
+          ],
+          "summary": "Galhos verde-neon a verde-limão ou amarelo-limão com pólipos verdes pequenos e pontas azuladas ou claras; algumas colônias têm a base rosada.",
+          "description": "Green Goblin é um nome comercial para uma linhagem de aquicultura de Anacropora forbesi, também vendida como Electric Lemonade; alguns vendedores a anunciam só como Anacropora sp. Vai do esmeralda ao verde-limão ou amarelo-limão, com galhos finos e pontas de crescimento azuladas ou claras, e algumas peças têm a base rosa a lavanda abaixo do verde. Muitos vendedores a oferecem, às vezes com o prefixo BR, e um deles a descreve como fácil de cuidar e boa para iniciantes; os cuidados são os da A. forbesi. É mais verde e menos pintada que a Goldenrod e menos amarela que a The Thing. O verde varia com a iluminação, então avalie o coral em si, e não o rótulo."
+        }
+      }
+    }
+  ],
   "updated_at": "2026-12-09",
   "media": [
     {
