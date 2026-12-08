@@ -112,5 +112,25 @@
       "behaviour": "Pacífico e ativo, ignora a maioria dos colegas de aquário, mas defende seu espaço de outros peixes-borboleta de focinho longo e de peixes de formato parecido. Na natureza os adultos vivem em casais monogâmicos e territoriais. Em geral não mexe nos corais, mas com fome pode beliscar pólipos, e vermes tubícolas, espirógrafos, camarões pequenos e os pés ambulacrários de ouriços e estrelas-do-mar correm risco."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "forcipiger-flavissimus-hero-01",
+      "role": "hero",
+      "file": "media/forcipiger-flavissimus/hero-01-d7045aba.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow longnose butterflyfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Borboleta-de-nariz-comprido nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-3.1-flash-image",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

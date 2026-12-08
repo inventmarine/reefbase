@@ -99,5 +99,25 @@
       "behaviour": "Pacífico com outras espécies e forma casal com a própria. Dois peixes que não são casal podem se perseguir. Em reef, use com cautela: bem alimentado costuma ignorar os corais, mas pode beliscar corais duros de pólipo grande, corais moles, espirógrafos e o manto de tridacnas. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "heniochus-intermedius-hero-01",
+      "role": "hero",
+      "file": "media/heniochus-intermedius/hero-01-6c250e06.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Red sea bannerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-bandeira-do-mar-vermelho nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
