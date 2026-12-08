@@ -108,17 +108,17 @@
     {
       "id": "cirrhilabrus-cyanopleura-hero-01",
       "role": "hero",
-      "file": "media/cirrhilabrus-cyanopleura/hero-01-05d1366c.webp",
-      "width": 1200,
+      "file": "media/cirrhilabrus-cyanopleura/hero-01-714441bc.webp",
+      "width": 1600,
       "height": 1200,
       "alt": {
-        "en": "Bluehead fairy wrasse swimming in front of live rock covered in coralline algae above coarse sand in a reef aquarium.",
-        "pt-BR": "Bodião-fada de cabeça azul nadando diante de rochas vivas cobertas de alga coralina, sobre areia grossa, em um aquário marinho."
+        "en": "Male (above) and female bluehead fairy wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-fada de cabeça azul nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
         "model": "gemini-3.1-flash-image",
-        "prompt_id": "catalog-hero-v2",
+        "prompt_id": "pair-hero-v2",
         "generated_at": "2026-12-08",
         "status": "approved"
       }

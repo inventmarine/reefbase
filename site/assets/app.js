@@ -229,6 +229,13 @@
     if (cap) { cap.textContent = b.dataset.label; cap.hidden = !b.dataset.label; }
     if (b.classList.contains('var-t')) sp?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
+  // A genus record with no hero of its own shows its genus cover on cards: the GENUS_COVER species, else the first
+  // species of the genus (A-Z) with a hero, as on the genus page.
+  const setGenusCovers = (list) => list.filter((s) => isGenusRec(s) && !heroOf(s)).forEach((s) => {
+    const g = genusOf(s);
+    s._cover = [list.find((x) => x.id === GENUS_COVER[g]), ...list.filter((x) => genusOf(x) === g && !isGenusRec(x)).sort(SORTS.name)]
+      .find((x) => x && heroOf(x));
+  });
   const pic = (s, cls = '') => {
     const m = heroOf(s);
     return m ? `<div class="art photo ${cls}" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group, cls);
@@ -245,6 +252,7 @@
     if (!cache[id]) {
       const c = (await loadIndex()).categories.find((x) => x.id === id);
       cache[id] = c ? (await getJSON(c.path)).map(prep) : [];
+      setGenusCovers(cache[id]);
     }
     return cache[id];
   };
@@ -323,8 +331,8 @@
     if (c.care_level) facts.push(`<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>`);
     if (c.max_size_cm) facts.push(`<span class="fact">${c.max_size_cm} cm</span>`);
     if (t.min_tank_size) facts.push(`<span class="fact">≥ ${litres(t.min_tank_size)} L</span>`);
-    return `<a class="card" href="#/s/${s.id}"${heroOf(s) ? '' : ` data-sp="${esc(s.id)}"`}>
-      <div style="position:relative">${pic(s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
+    return `<a class="card" href="#/s/${s.id}"${heroOf(s) || s._cover ? '' : ` data-sp="${esc(s.id)}"`}>
+      <div style="position:relative">${pic(!heroOf(s) && s._cover ? s._cover : s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
       ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
   }
@@ -366,7 +374,7 @@
   const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
   const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
   // The species whose photo stands for its genus: the type species or the one the hobby knows best.
-  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea' };
+  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea', Anacropora: 'anacropora-sp' };
   const genusOfAll = (all, g) => {
     const members = all.filter((x) => genusOf(x) === g);
     const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);
@@ -578,6 +586,7 @@
   const I = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   const ICON = {
     family: I('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/>'),
+    genus: I('<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>'),
     care: I('<path d="M3 12h4l2-5 4 10 2-5h6"/>'),
     reef: I('<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>'),
     temper: I('<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/>'),
@@ -613,8 +622,10 @@
     const ZONE = { top: 'Top', middle: 'Middle', bottom: 'Bottom' };
     const ag = c.aggression || {}, feed = c.feeding || {};
     const ranges = (s.native_range || []).map((r) => RANGE[r] || cap(r));
+    const gen = genusOf(s), genN = all.filter((x) => genusOf(x) === gen).length;
     const items = {
       family: ['Family', s.family && s.family !== 'Unknown' && s.family],
+      genus: ['Genus', s.group === 'coral' && gen && !isGenusRec(s) && (genN > 1 ? `<a href="${gHref(gen)}"><i>${esc(gen)}</i> →</a>` : `<i>${esc(gen)}</i>`), true],
       care: ['Care level', c.care_level && dot(hi(c.care_level)) + esc(lvl(c.care_level, LABEL.care_level)), true],
       reef: ['Reef safe', c.reef_safe && dot(c.reef_safe) + esc(LABEL.reef_safe[c.reef_safe]), true],
       temper: ['Temperament', LABEL.temperament[c.temperament]],
@@ -637,7 +648,7 @@
       supp: ['Supplements', (c.supplements || []).map(cap).join(', ')],
     };
     const ORDER = isCoral
-      ? ['family', 'care', 'light', 'flow', 'place', 'par', 'temper', 'form', 'size', 'origin', 'growth', 'tank', 'stings', 'supp', 'colour', 'diet']
+      ? ['family', 'genus', 'care', 'light', 'flow', 'place', 'par', 'temper', 'form', 'size', 'origin', 'growth', 'tank', 'stings', 'supp', 'colour', 'diet']
       : ['family', 'care', 'reef', 'temper', 'size', 'tank', 'zone', 'diet', 'origin', 'avail', 'lid', 'foods'];
     const rows = ORDER.filter((k) => items[k][1]).map((k) => {
       const [label, v, html] = items[k];
