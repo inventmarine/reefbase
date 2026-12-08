@@ -2607,6 +2607,72 @@
     "lord"
    ],
    "filters": "standard:Standard,rainbow:Rainbow,red:Red,green:Green,purple:Purple,orange:Orange"
+  },
+  {
+   "id": "pomacanthus-imperator",
+   "base": "Pomacanthus imperator emperor angelfish",
+   "colour_term": "emperor angelfish",
+   "match": [
+    "imperator",
+    "emperor angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-navarchus",
+   "base": "Pomacanthus navarchus majestic angelfish",
+   "colour_term": "majestic angelfish",
+   "match": [
+    "navarchus",
+    "majestic angel",
+    "blue girdled",
+    "blue-girdled"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-semicirculatus",
+   "base": "Pomacanthus semicirculatus koran angelfish",
+   "colour_term": "koran angelfish",
+   "match": [
+    "semicirculatus",
+    "koran",
+    "semicircle angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "choerodon-fasciatus",
+   "base": "Choerodon fasciatus harlequin tusk",
+   "colour_term": "harlequin tuskfish",
+   "match": [
+    "fasciatus",
+    "harlequin tusk"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "cirrhilabrus-cyanopleura",
+   "base": "Cirrhilabrus cyanopleura bluehead fairy wrasse",
+   "colour_term": "cyanopleura fairy wrasse",
+   "match": [
+    "cyanopleura",
+    "bluehead fairy",
+    "blue head fairy",
+    "blueside",
+    "yellowflanked",
+    "yellow flanked"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "ecsenius-midas",
+   "base": "Ecsenius midas midas blenny",
+   "colour_term": "midas blenny",
+   "match": [
+    "midas"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
