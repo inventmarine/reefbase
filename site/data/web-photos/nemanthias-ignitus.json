@@ -5,15 +5,27 @@
  "retrieved": "2026-12-08",
  "filters": [
   {
-   "id": "female",
-   "label": "Female"
-  },
-  {
    "id": "male",
    "label": "Male"
+  },
+  {
+   "id": "female",
+   "label": "Female"
   }
  ],
  "photos": [
+  {
+   "morph": "male",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwKC5zzKtHks_3Kx8tzUE1KYkrVS7-wuqTVs7SI87ucw",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://stlmarinesolutions.com/cdn/shop/products/ignitusanthiamale.jpg?v=1672878240",
+   "width": 1280,
+   "height": 855,
+   "page": "https://stlmarinesolutions.com/products/ignitus-anthia-male",
+   "site": "Marine Solutions",
+   "title": "Ignitus Anthia Male (Pseudanthias ignitus) – MarineSolutions"
+  },
   {
    "morph": "female",
    "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnWdzNXa3VZ2dHqeAK9namUQ84NqqVFlhwuvM1KzEy_A",
@@ -97,18 +109,6 @@
    "page": "https://www.whitecorals.com/en/fish/anthias-perciformes/pseudanthias-ignitus-flame-anthias",
    "site": "Whitecorals.com",
    "title": "Pseudanthias ignitus - Flame anthias | Whitecorals"
-  },
-  {
-   "morph": "male",
-   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwKC5zzKtHks_3Kx8tzUE1KYkrVS7-wuqTVs7SI87ucw",
-   "thumb_width": null,
-   "thumb_height": null,
-   "image": "http://stlmarinesolutions.com/cdn/shop/products/ignitusanthiamale.jpg?v=1672878240",
-   "width": 1280,
-   "height": 855,
-   "page": "https://stlmarinesolutions.com/products/ignitus-anthia-male",
-   "site": "Marine Solutions",
-   "title": "Ignitus Anthia Male (Pseudanthias ignitus) – MarineSolutions"
   },
   {
    "morph": "female",
