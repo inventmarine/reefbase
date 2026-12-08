@@ -4937,6 +4937,17 @@
     "rubrisquamis"
    ],
    "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "labroides-dimidiatus",
+   "base": "Labroides dimidiatus",
+   "colour_term": "labroides dimidiatus",
+   "match": [
+    "dimidiatus",
+    "cleaner wrasse",
+    "bluestreak"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
   }
  ]
 }
