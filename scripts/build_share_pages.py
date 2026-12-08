@@ -16,7 +16,7 @@ Local previews run it with --fast (no images).
 
 Usage: python3 scripts/build_share_pages.py [--site site] [--out site] [--fast]
 """
-import argparse, html, json, os, re, sys
+import argparse, html, json, os, re, sys, tempfile, urllib.request
 from urllib.parse import quote, urlparse
 
 from PIL import Image, ImageFilter
@@ -26,6 +26,18 @@ OG_W, OG_H = 1200, 630
 # Heroes used for the default card (records without their own hero), in order of preference.
 DEFAULT_CARD = ['amphiprion-ocellaris', 'paracanthurus-hepatus', 'lysmata-amboinensis', 'fimbriaphyllia-ancora',
                 'zoanthus-sp', 'entacmaea-quadricolor']
+UA = 'ReefBase-build/1.0 (https://github.com/inventmarine/reefbase)'  # Wikimedia asks clients to name themselves
+
+
+def commons_thumb(url):
+    """A 960 px thumbnail URL for a Wikimedia Commons file, or None for any other host."""
+    m = re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/(thumb/)?([0-9a-f])/([0-9a-f]{2})/([^/?]+)', url or '')
+    if not m:
+        return None
+    name = m.group(4)
+    return f'https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(2)}/{m.group(3)}/{name}/960px-{name}'
+
+
 SITE_DESC = 'An open, community-built catalog of reef aquarium fish, corals and invertebrates with care facts in metric units.'
 
 
@@ -64,7 +76,9 @@ def default_card(heroes, dst):
 
 
 def shell(template, base_href, title, desc, image, alt, url, kind='article'):
-    """index.html with its own base, title, description and Open Graph tags."""
+    """index.html with its own base, title, description and Open Graph tags.
+
+    """
     e = lambda x: html.escape(x or '', quote=True)
     head = f'''<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -108,14 +122,43 @@ def main():
         default_card(heroes, os.path.join(out, 'og/default.jpg'))
     DEFAULT = (f'{base}og/default.jpg', 'Reef aquarium fish, corals and invertebrates')
 
+    def web_photo(rid):
+        """With no hero, the page shows the first web photo as the main photo. When that photo is on Wikimedia
+        Commons (free licences only), its preview image is made from a 960 px copy. Other web photos are shop or
+        site photos that the catalog only links to; they are never copied, so those records keep the default card."""
+        p = os.path.join(site, 'data/web-photos', f'{rid}.json')
+        if not os.path.exists(p):
+            return None
+        photos = json.load(open(p)).get('photos', [])
+        # The first Commons photo of the standard form, else the first Commons photo.
+        ph = next((x for x in photos if x.get('morph') in (None, 'standard') and commons_thumb(x.get('image'))), None) \
+            or next((x for x in photos if commons_thumb(x.get('image'))), None)
+        src = commons_thumb(ph and ph['image'])
+        if not src:
+            return None
+        dst = os.path.join(out, 'og', f'{rid}.jpg')
+        if not a.fast:
+            try:
+                req = urllib.request.Request(src, headers={'User-Agent': UA})
+                with urllib.request.urlopen(req, timeout=30) as resp, tempfile.NamedTemporaryFile(suffix='.img') as tmp:
+                    tmp.write(resp.read()); tmp.flush()
+                    og_image(tmp.name, dst)
+            except Exception as err:
+                print(f'  web photo for {rid} not fetched ({err}); default card', file=sys.stderr)
+                return None
+        return f'{base}og/{rid}.jpg', f'{ph.get("title") or rid} (Wikimedia Commons)'
+
     def image_for(rid, h):
+        nonlocal n_web
         if h and os.path.exists(os.path.join(site, h['file'])):
             if not a.fast:
                 og_image(os.path.join(site, h['file']), os.path.join(out, 'og', f'{rid}.jpg'))
             return f'{base}og/{rid}.jpg', (h.get('alt') or {}).get('en', '')
-        return DEFAULT
+        wp = web_photo(rid)
+        n_web += bool(wp)
+        return wp or DEFAULT
 
-    n = imgs = 0
+    n = imgs = n_web = 0
     meta = {}  # record id -> (path, depth, title, desc, image, alt), for the alias pages
     def write(path, depth, *args, canonical=None, **kw):
         nonlocal n
@@ -174,7 +217,7 @@ def main():
     # Any other path: absolute base, the app shows "Not found" (or follows an alias).
     open(os.path.join(out, '404.html'), 'w').write(
         shell(template, urlparse(base).path, 'Not found · ReefBase', SITE_DESC, *DEFAULT, url=base, kind='website'))
-    print(f'pages: {n} paths ({n_alias} for retired ids) + 404.html, {imgs} preview images{" (skipped, --fast)" if a.fast else ""}')
+    print(f'pages: {n} paths ({n_alias} for retired ids) + 404.html, {imgs} preview images from heroes, {n_web} from Wikimedia Commons photos{" (skipped, --fast)" if a.fast else ""}')
 
 
 if __name__ == '__main__':
