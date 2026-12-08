@@ -2114,6 +2114,18 @@
     "giant cup"
    ],
    "filters": "standard:Standard,green:Green"
+  },
+  {
+   "id": "stenopus-hispidus",
+   "base": "Stenopus hispidus banded coral shrimp",
+   "colour_term": "shrimp",
+   "match": [
+    "stenopus",
+    "hispidus",
+    "banded coral",
+    "boxer"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
