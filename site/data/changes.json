@@ -768,7 +768,7 @@
     {"id": "mespilia-globulus", "category": "invertebrate", "profile": "basic", "updated_at": "2026-12-07", "hash": "fa21d72a88646775"},
     {"id": "meuschenia-australis", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "bebd1938046a7c9d"},
     {"id": "microcanthus-strigatus", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "d1dad1aefea85679"},
-    {"id": "micromussa-lordhowensis", "category": "coral", "profile": "basic", "updated_at": "2026-12-07", "hash": "198f25b6852c975e"},
+    {"id": "micromussa-lordhowensis", "category": "coral", "profile": "curated", "updated_at": "2026-12-08", "hash": "7023f6e451224009"},
     {"id": "microspathodon-chrysurus", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "6e59a9ec5992cef2"},
     {"id": "mirolabrichthys-tuka", "category": "fish", "profile": "curated", "updated_at": "2026-12-08", "hash": "5229beb8af0468e7"},
     {"id": "mithraculus-forceps", "category": "invertebrate", "profile": "curated", "updated_at": "2026-12-08", "hash": "5a63f5ad434d70b7"},
@@ -1229,6 +1229,7 @@
     {"id": "zoramia-viridiventer", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "ad9eb76cd9b8a2b0"}
   ],
   "removed": [
+    {"id": "acanthastrea-lordhowensis", "replaced_by": "micromussa-lordhowensis", "since": "2026-12-08"},
     {"id": "acanthurus-coeruleus--juvenile", "replaced_by": "acanthurus-coeruleus", "since": "2026-12-08"},
     {"id": "acanthurus-olivaceus--juvenile", "replaced_by": "acanthurus-olivaceus", "since": "2026-12-08"},
     {"id": "acanthurus-pyroferus--half-black-juvenile", "replaced_by": "acanthurus-pyroferus", "since": "2026-12-08"},
