@@ -1,0 +1,93 @@
+{
+  "id": "chaetodon-trifasciatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon trifasciatus",
+  "authority": "Park, 1797",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Indian Redfin Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218741,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Melon Butterflyfish"
+      ],
+      "summary": "Indian Ocean butterflyfish that feeds only on coral polyps, mostly Pocillopora, and lives in faithful pairs. Starves in most aquariums.",
+      "description": "The melon butterflyfish eats nothing but living coral: in the wild its diet is coral polyps, taken mostly from Pocillopora. Adults live in monogamous pairs that hold a feeding territory in coral-rich lagoons and semi-protected seaward reefs, and they chase off other butterflyfishes that come to feed, while the small juveniles stay hidden in the coral. As accepted by WoRMS, it is an Indian Ocean fish, found from East Africa and the western and central Indian Ocean islands to the Andaman Sea, Christmas Island, the Cocos (Keeling) Islands and western Indonesia, at about 2 to 20 m. It is the type species of the subgenus Corallochaetodon, a small group of coral-eating butterflyfishes. It is often confused with the chevron butterflyfish (Chaetodon trifascialis) and with Chaetodon lunulatus.",
+      "care": "Not a fish for the home aquarium unless the keeper can supply live coral for it to eat, Pocillopora above all; even then it is for experts only. Nearly every specimen refuses frozen and dry food and slowly starves, whatever the water quality. Every fish sold is wild-collected. If one is kept, it needs a mature system of at least 400 litres with live coral to graze, quarantine for white spot, velvet and Brooklynella, and no other coral-eating butterflyfishes. Keep a single fish or an established pair.",
+      "feeding": "Its natural food is coral polyps and nothing else. In the aquarium it needs live colonies of Pocillopora or other stony corals to graze, while small frozen foods such as mysis, brine shrimp and fine mixed blends are offered three or four times a day in the hope that it takes them. Few specimens ever switch.",
+      "behaviour": "Calm with fish of other families but territorial towards other butterflyfishes, which it drives away from its coral. Pairs stay together and move as a unit. It eats stony corals and has no place in a reef tank. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-melão"
+      ],
+      "summary": "Peixe-borboleta do oceano Índico que só come pólipos de coral, sobretudo de Pocillopora, e vive em casais fiéis. Morre de fome na maioria dos aquários.",
+      "description": "O peixe-borboleta-melão não come nada além de coral vivo: na natureza sua dieta é de pólipos de coral, tirados principalmente de Pocillopora. Os adultos vivem em casais monogâmicos que mantêm um território de alimentação em lagunas ricas em coral e recifes externos protegidos, e expulsam outros peixes-borboleta que chegam para comer, enquanto os jovens pequenos ficam escondidos no coral. No sentido aceito pelo WoRMS, é um peixe do oceano Índico, encontrado da África Oriental e das ilhas do oeste e do centro do Índico até o mar de Andamão, a Ilha Christmas, as Ilhas Cocos (Keeling) e o oeste da Indonésia, entre uns 2 e 20 m. É a espécie-tipo do subgênero Corallochaetodon, um pequeno grupo de peixes-borboleta comedores de coral. Costuma ser confundido com o peixe-borboleta-do-coral (Chaetodon trifascialis) e com Chaetodon lunulatus.",
+      "care": "Não é peixe para aquário doméstico, a não ser que o aquarista consiga fornecer coral vivo para ele comer, principalmente Pocillopora; mesmo assim, é só para especialistas. Quase todos os exemplares recusam congelados e rações e morrem de fome aos poucos, qualquer que seja a qualidade da água. Todos os peixes à venda são selvagens. Se for mantido, precisa de um sistema maduro de pelo menos 400 litros com coral vivo para pastar, quarentena para ictio, velvet e Brooklynella e nenhum outro peixe-borboleta comedor de coral. Mantenha um só ou um casal já formado.",
+      "feeding": "Seu alimento natural é pólipo de coral e mais nada. No aquário precisa de colônias vivas de Pocillopora ou de outros corais duros para pastar, enquanto congelados miúdos como mysis, artêmia e misturas finas são oferecidos três ou quatro vezes por dia, na esperança de que ele aceite. Poucos exemplares chegam a mudar.",
+      "behaviour": "Calmo com peixes de outras famílias, mas territorial com outros peixes-borboleta, que expulsa do seu coral. Os casais ficam juntos e se movem como uma unidade. Come corais duros e não tem lugar em aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

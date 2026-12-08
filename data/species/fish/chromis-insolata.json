@@ -1,0 +1,102 @@
+{
+  "id": "chromis-insolata",
+  "profile": "curated",
+  "scientific_name": "Chromis insolata",
+  "authority": "(Cuvier, 1830)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Sunshinefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Purple and Yellow Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Olive Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Chromis insolatus",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sunshine Chromis",
+        "Sunshinefish"
+      ],
+      "summary": "Deep-reef Caribbean chromis sold as a bright juvenile; a peaceful group fish that changes colour completely as it grows.",
+      "description": "Few aquarium fish change as much as this one: the bright juvenile that gives it the name sunshinefish grows into a far darker adult. It is a fish of the deeper Caribbean reef, living on outer and seaward slopes between about 20 and 100 m from Florida, Bermuda and the Bahamas through the Caribbean Sea, where it feeds on plankton. Fish in the trade are mostly small juveniles. For reef keepers it offers the same open-water movement as other chromis and is harmless to corals and invertebrates. It shares its range with the blue chromis.",
+      "care": "Suits a hobbyist with a cycled reef or fish-only tank of 300 litres or more: it reaches about 16 cm, larger than most chromis. Every fish on sale is wild-collected, and it lives deeper than most aquarium fish, so buy fish that are already eating and quarantine them for white spot and marine velvet. Give it open water plus rockwork with caves. Keep one, or a group of five or more added together, ideally an odd number, in a big tank; smaller groups tend to dwindle to one or two as dominant fish bully the rest.",
+      "feeding": "A plankton feeder. Give small meals three to five times a day of marine flake, small pellets and thawed frozen mysis, brine shrimp and mixed meaty foods. Several small feedings keep it in condition better than one large one. Healthy fish accept prepared food readily.",
+      "behaviour": "Peaceful with other fish and with corals and invertebrates. Within a group there is a pecking order that becomes sharper as the fish mature. In the wild pairs form to spawn, and the male guards and fans the eggs on the substrate. Captive rearing has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis sunshine",
+        "Sunshinefish"
+      ],
+      "summary": "Chromis de recife profundo do Caribe, vendido como juvenil colorido; peixe pacífico de grupo que muda totalmente de cor ao crescer.",
+      "description": "Poucos peixes de aquário mudam tanto quanto este: o juvenil vistoso que lhe dá o nome de sunshinefish vira um adulto bem mais escuro. É um peixe do recife profundo do Caribe, que vive nas encostas externas entre cerca de 20 e 100 m, da Flórida, Bermudas e Bahamas até o mar do Caribe, comendo plâncton. No comércio aparecem sobretudo juvenis pequenos. No aquário reef traz o mesmo movimento na água aberta que os outros chromis e não mexe com corais nem invertebrados. Divide sua área de ocorrência com o Chromis azul.",
+      "care": "Indicado para quem tem um aquário marinho ciclado, reef ou só de peixes, a partir de 300 litros: chega a uns 16 cm, mais que a maioria dos chromis. Todos os exemplares à venda são coletados na natureza e ele vive mais fundo que a maioria dos peixes de aquário; compre peixes que já estejam comendo e faça quarentena contra ictio e oodínio. Ofereça água aberta e rochas com tocas. Mantenha um só, ou um grupo de cinco ou mais colocados juntos, de preferência em número ímpar, num aquário grande; grupos menores tendem a se reduzir a um ou dois, porque os dominantes perseguem os demais.",
+      "feeding": "Comedor de plâncton. Dê refeições pequenas de três a cinco vezes ao dia, com ração em flocos, grânulos pequenos e mysis, artêmia e mix carnívoro congelados e descongelados. Várias porções pequenas o mantêm em forma melhor do que uma grande. Peixes saudáveis aceitam ração com facilidade.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. Dentro do grupo existe uma hierarquia que fica mais marcada com a idade. Na natureza forma casais para desovar, e o macho guarda e ventila os ovos presos ao substrato. A criação em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
