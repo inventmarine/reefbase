@@ -1,0 +1,113 @@
+{
+  "id": "nemanthias-carberryi",
+  "profile": "curated",
+  "scientific_name": "Nemanthias carberryi",
+  "authority": "Smith, 1954",
+  "rank": "species",
+  "family": "Anthiadidae",
+  "other_names": [
+    {
+      "name": "Threadfin Anthias",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 209205,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Nemanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Carberryi Anthias"
+      ],
+      "summary": "Western Indian Ocean anthias for mature reefs of 400 litres or more. Active in mid-water and needs three to five small meals a day.",
+      "description": "This is the fish the genus Nemanthias was built around: it was described as Nemanthias carberryi in 1954 and for a long time was the only species in the genus. Recent work has moved several anthias from Pseudanthias into Nemanthias alongside it, including the bicolor, dispar, Bartlett's and flame anthias. In the wild it is widespread in the western Indian Ocean, from East Africa east to the Maldives and south to South Africa, living in groups along outer reef slopes, mostly at 10 to 30 metres. A busy group in open water tends to draw shier fish out of the rockwork, which is part of its appeal in a reef tank.",
+      "care": "For keepers with a mature, stable reef and the time to feed three or more times a day. Adults reach about 13 centimetres, so a harem of one male with four to six females or juveniles needs at least 400 litres and a long open swimming lane. All specimens are wild-caught. Too few meals is the usual reason it fails. Keep only one male unless the tank is very large, add the group together or the females first, give caves and overhangs, and keep the tank covered, as anthias jump.",
+      "feeding": "Offer three to five small meals a day of thawed mysis, enriched brine shrimp, copepods and fine frozen mixes. Once settled it usually takes small pellets and flake. A copepod refugium or an automatic feeder helps keep it in good condition.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. Groups are harems with one male; every fish starts female, and the dominant female becomes male when the male is lost. Males are aggressive to each other in home tanks. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias carberryi"
+      ],
+      "summary": "Anthias do oeste do oceano Índico para aquários marinhos maduros de 400 litros ou mais. Ativo no meio da água e precisa de três a cinco refeições por dia.",
+      "description": "É o peixe em torno do qual o gênero Nemanthias foi criado: foi descrito como Nemanthias carberryi em 1954 e por muito tempo foi a única espécie do gênero. Estudos recentes passaram vários anthias de Pseudanthias para Nemanthias ao lado dele, entre eles o bicolor, o dispar, o bartlettorum e o ignitus. Na natureza é comum no oeste do oceano Índico, da África Oriental às Maldivas e ao sul até a África do Sul, vivendo em grupos ao longo de taludes externos, principalmente entre 10 e 30 metros. Um grupo agitado na água aberta costuma atrair peixes mais tímidos para fora das rochas, o que faz parte do seu encanto no aquário marinho.",
+      "care": "Para quem tem um aquário marinho maduro e estável e tempo para alimentar três ou mais vezes ao dia. Os adultos chegam a uns 13 centímetros, então um harém de um macho com quatro a seis fêmeas ou jovens precisa de pelo menos 400 litros e de uma faixa longa de água livre. Todos os exemplares são selvagens. Comida de menos é o motivo mais comum de fracasso. Mantenha só um macho, a não ser em aquários muito grandes, coloque o grupo junto ou as fêmeas primeiro, monte tocas e saliências e tampe o aquário, porque anthias pulam.",
+      "feeding": "Ofereça de três a cinco refeições pequenas por dia de mysis, artêmia enriquecida, copépodes e misturas congeladas finas. Depois de adaptado, costuma aceitar ração pequena em grânulos e flocos. Um refúgio com copépodes ou um alimentador automático ajuda a mantê-lo em boa forma.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. Os grupos são haréns com um macho; todo peixe começa como fêmea, e a fêmea dominante vira macho quando o macho some. Machos são agressivos entre si em aquários domésticos. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "nemanthias-carberryi-hero-01",
+      "role": "hero",
+      "file": "media/nemanthias-carberryi/hero-01-c7b4ba37.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female carberryi anthias swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anthias carberryi nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}
