@@ -5554,6 +5554,101 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-caeruleopunctatus",
+   "base": "Chaetodontoplus caeruleopunctatus bluespotted angelfish",
+   "colour_term": "bluespotted angelfish",
+   "match": [
+    "caeruleopunctatus",
+    "bluespot",
+    "blue spot",
+    "blue-spot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-cephaloreticulatus",
+   "base": "Chaetodontoplus cephalareticulatus maze angelfish",
+   "colour_term": "maze angelfish",
+   "match": [
+    "cephal",
+    "maze angel",
+    "reticulated angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-duboulayi",
+   "base": "Chaetodontoplus duboulayi scribbled angelfish",
+   "colour_term": "scribbled angelfish",
+   "match": [
+    "duboulayi",
+    "scribbled"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-melanosoma",
+   "base": "Chaetodontoplus melanosoma black velvet angelfish",
+   "colour_term": "black velvet angelfish",
+   "match": [
+    "melanosoma",
+    "black velvet",
+    "grey poma",
+    "gray poma",
+    "poma angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-meredithi",
+   "base": "Chaetodontoplus meredithi queensland yellowtail angelfish",
+   "colour_term": "queensland yellowtail angelfish",
+   "match": [
+    "meredith",
+    "queensland yellowtail",
+    "yellowtail angel",
+    "false personifer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-mesoleucus",
+   "base": "Chaetodontoplus mesoleucus singapore angelfish",
+   "colour_term": "singapore angelfish",
+   "match": [
+    "mesoleucus",
+    "singapore angel",
+    "vermiculated angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-poliourus",
+   "base": "Chaetodontoplus poliourus graytail angelfish",
+   "colour_term": "graytail angelfish",
+   "match": [
+    "poliourus",
+    "graytail",
+    "grey tail",
+    "greytail",
+    "gray tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodontoplus-septentrionalis",
+   "base": "Chaetodontoplus septentrionalis blueline angelfish",
+   "colour_term": "blueline angelfish",
+   "match": [
+    "septentrionalis",
+    "blueline",
+    "blue line",
+    "blue-lined",
+    "bluestriped"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

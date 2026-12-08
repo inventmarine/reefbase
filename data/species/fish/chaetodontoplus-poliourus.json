@@ -1,0 +1,100 @@
+{
+  "id": "chaetodontoplus-poliourus",
+  "profile": "curated",
+  "scientific_name": "Chaetodontoplus poliourus",
+  "authority": "Randall & Rocha, 2009",
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Greytail Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 712746,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodontoplus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Graytail Angelfish"
+      ],
+      "summary": "A close twin of the Singapore angelfish, recognised as its own species only in 2009. Shy and slow to feed; may pick at LPS corals and clams.",
+      "description": "For a long time this fish was simply counted as a Singapore angelfish. Only in 2009 did the ichthyologists John Randall and Luiz Rocha describe it as a species of its own, from a fish collected at New Britain in Papua New Guinea, and its scientific name means grey tail. The two species differ mainly in fin colours and live side by side in parts of eastern Indonesia, including the Lesser Sunda Islands, the Moluccas, Halmahera and the Bird's Head Peninsula of New Guinea. Beyond Indonesia it is known from Papua New Guinea, the Solomon Islands and Palau. It lives on coral reefs between about 2 and 25 metres, mostly in calm lagoons with silty bottoms. Its diet in the wild has not been studied in detail; its close relative feeds on sponges, tunicates and filamentous algae. It is collected for aquariums only now and then, and every fish sold is wild-collected. It is most often confused with the Singapore angelfish.",
+      "care": "Suits an experienced keeper with a mature, quiet aquarium. Plan for at least 450 litres, with caves, plenty of live rock to graze and peaceful tankmates. Every fish sold is wild-collected, and like the Singapore angelfish it may refuse prepared food for a long time, so buy one that is already eating and quarantine it. In a reef tank, large-polyp stony corals, zoanthids and clam mantles are at risk. Keep one per tank and never with a Singapore angelfish or other Chaetodontoplus.",
+      "feeding": "An omnivore. Feed two or three times a day in small portions with angelfish frozen food or pellets that contain sponge, mysis and other marine frozen foods, and nori or other algae. Live rock with film algae gives a new fish something to graze while it learns to take prepared food.",
+      "behaviour": "Shy at first and quick to hide; it needs calm tankmates to come out and feed. Once settled it ignores most unrelated fish but is territorial toward other angelfish of its shape, above all its twin, the Singapore angelfish. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo graytail"
+      ],
+      "summary": "Quase gêmeo do anjo singapura, reconhecido como espécie própria só em 2009. Tímido e lento para comer; pode beliscar corais LPS e tridacnas.",
+      "description": "Por muito tempo este peixe foi contado simplesmente como um anjo singapura. Só em 2009 os ictiólogos John Randall e Luiz Rocha o descreveram como espécie própria, a partir de um peixe coletado na Nova Bretanha, em Papua-Nova Guiné, e seu nome científico quer dizer cauda cinza. As duas espécies diferem principalmente nas cores das nadadeiras e vivem lado a lado em partes do leste da Indonésia, como as Pequenas Ilhas da Sonda, as Molucas, Halmahera e a península da Cabeça de Pássaro, na Nova Guiné. Fora da Indonésia é conhecido em Papua-Nova Guiné, nas Ilhas Salomão e em Palau. Vive em recifes de coral entre uns 2 e 25 metros, principalmente em lagunas calmas com fundo de sedimento. Sua dieta na natureza não foi estudada em detalhe; o parente próximo come esponjas, tunicados e algas filamentosas. É coletado para aquarismo só de vez em quando, e todo exemplar vendido é selvagem. É confundido principalmente com o anjo singapura.",
+      "care": "Indicado para aquaristas experientes com um aquário maduro e tranquilo. Planeje pelo menos 450 litros, com tocas, bastante rocha viva para pastar e companheiros pacíficos. Todo exemplar vendido é selvagem e, como o anjo singapura, pode recusar ração por muito tempo, então compre um que já esteja comendo e faça quarentena. No reef, corais LPS, zoantídeos e o manto de tridacnas correm risco. Mantenha um por aquário e nunca junto com um anjo singapura ou outros Chaetodontoplus.",
+      "feeding": "Onívoro. Alimente duas ou três vezes ao dia em porções pequenas com congelado ou ração para peixe-anjo com esponja, mysis e outros congelados marinhos, e nori ou outras algas. Rocha viva com algas dá a um peixe novo o que pastar enquanto aprende a aceitar ração.",
+      "behaviour": "Tímido no início e rápido para se esconder; precisa de companheiros calmos para sair e comer. Depois de adaptado ignora a maioria dos peixes de outras famílias, mas é territorial com outros peixes-anjo de formato parecido, acima de tudo com seu gêmeo, o anjo singapura. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
