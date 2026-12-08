@@ -1,0 +1,114 @@
+{
+  "id": "halichoeres-iridis",
+  "profile": "curated",
+  "scientific_name": "Halichoeres iridis",
+  "authority": "Randall & Smith, 1982",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Rainbow Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Multicolour Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218997,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 280,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Radiant Wrasse"
+      ],
+      "summary": "Small, peaceful sand wrasse from the western Indian Ocean. Needs 280 litres, a fine sand bed, a tight lid and a calm start.",
+      "description": "A western Indian Ocean wrasse that lives on steep seaward reefs, in the sand and rubble at their base, from the East African coast south to Natal and out to Madagascar, the Seychelles and the Chagos Archipelago. It was described only in 1982 and stays small, reaching about 11 cm, small enough for a medium reef tank, and it leaves corals and most invertebrates alone. Like its relatives it spends the night under the sand and hunts small invertebrates on the bottom during the day.",
+      "care": "Suits a keeper with a stable, established reef of at least 280 litres that has an open bed of fine sand at least 5 cm deep. The first days are the delicate part: new fish often stay buried for several days and should be left alone, with peaceful tankmates and lights kept low at first, then checked to make sure they are eating. Every specimen sold is wild-collected. It jumps, so the tank needs a tight lid. Keep one male per tank; a male with a female works in a larger system.",
+      "feeding": "Feed two or three small meals a day of thawed mysis, enriched brine shrimp, fine frozen mixes, small pellets and flake. Most fish start eating once they come out of the sand; watch that each new fish is actually swallowing food.",
+      "behaviour": "Peaceful with other fish and safe with corals and most invertebrates, though very small crustaceans and worms are prey. Males defend their space against other males and similar wrasses. All fish start as females and the dominant ones later change into males. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-radiante"
+      ],
+      "summary": "Bodião pequeno e pacífico do oeste do Índico, que dorme na areia. Precisa de 280 litros, areia fina, tampa e uma adaptação tranquila.",
+      "description": "Bodião do oeste do Oceano Índico que vive em recifes externos íngremes, na areia e no cascalho junto à base deles, da costa leste da África até Natal e nas ilhas de Madagascar, Seychelles e no arquipélago de Chagos. Foi descrito apenas em 1982 e é pequeno, chega a cerca de 11 cm, pequeno o bastante para um aquário de recife médio, e não mexe em corais nem na maioria dos invertebrados. Como os parentes, passa a noite debaixo da areia e caça invertebrados pequenos no fundo durante o dia.",
+      "care": "Indicado para quem tem um aquário de recife estável e maduro com pelo menos 280 litros e uma área aberta de areia fina com no mínimo 5 cm. Os primeiros dias são a parte delicada: peixes novos costumam ficar enterrados por vários dias e devem ser deixados em paz, com vizinhos pacíficos e luz baixa no começo, e depois observados para ver se estão comendo. Todos os exemplares à venda são selvagens. Pula, então o aquário precisa de tampa bem fechada. Mantenha um macho por aquário; um macho com uma fêmea funciona em sistemas maiores.",
+      "feeding": "Dê duas ou três refeições pequenas por dia de mysis descongelado, artêmia enriquecida, misturas congeladas finas, ração pequena em grânulos e flocos. A maioria começa a comer quando sai da areia; confira se cada peixe novo está de fato engolindo a comida.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e a maioria dos invertebrados, mas crustáceos e vermes muito pequenos viram presa. Os machos defendem seu espaço contra outros machos e bodiões parecidos. Todos nascem fêmeas, e as dominantes depois viram machos. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-iridis-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-iridis/hero-01-4a919b23.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Radiant wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-radiante nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

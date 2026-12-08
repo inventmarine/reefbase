@@ -1,0 +1,122 @@
+{
+  "id": "halichoeres-chloropterus",
+  "profile": "curated",
+  "scientific_name": "Halichoeres chloropterus",
+  "authority": "(Bloch, 1791)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Green Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Green Coris Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Jade Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 275758,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 19,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pastel Green Wrasse"
+      ],
+      "summary": "Large, sturdy wrasse that sleeps in the sand and eats snails, crabs and urchins. Needs 400 litres, fine sand, a lid and robust tank mates.",
+      "description": "Its colour follows its surroundings: it is greenest among algae and paler, sometimes banded, over bare rubble. It lives on shallow, sheltered coral reefs and the silty sand and rubble next to them, from the surface to about 10 metres, and is restricted to the Indo-Malayan region, from the Philippines to the Great Barrier Reef. In the wild it eats mostly hard-shelled prey: molluscs, crustaceans and sea urchins. Reef keepers buy small specimens as calm, sand-sleeping pest hunters, but adults grow into strong predators of the clean-up crew and need more room and sturdier company than the smaller Halichoeres. Despite the trade name green coris wrasse, it is not a Coris.",
+      "care": "For a keeper with a reef or fish-only tank of at least 400 litres, with open sand, plenty of rockwork and no small invertebrates that matter. Every specimen sold is wild-collected. The main surprise is its appetite as it grows: snails, hermit crabs, small shrimp and urchins that a juvenile ignores become prey. It sleeps buried in the sand and hides there when frightened, so it needs a bed of fine, soft sand at least 5 cm deep, and a new fish can stay buried for several days. It jumps, so the tank needs a tight lid or mesh cover. Keep one per tank unless the tank is very large.",
+      "feeding": "A meaty eater that hunts on the bottom. Feed two to three times a day with thawed mysis, enriched brine shrimp and frozen mixes with chopped seafood, plus pellets and flake, which it takes readily. Larger specimens need larger pieces.",
+      "behaviour": "Young fish are peaceful, but larger, older specimens can bully smaller and calmer fish, including other wrasses, and two of them in one tank fight. Safe with corals, but not with snails, crabs, shrimp, small urchins or other hard-shelled invertebrates. It also eats bristleworms and pyramidellid snails. All fish start as females, and a dominant female can change into a male. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-verde"
+      ],
+      "summary": "Bodião grande e robusto que dorme na areia e come caramujos, caranguejos e ouriços. Precisa de 400 litros, areia fina, tampa e vizinhos firmes.",
+      "description": "A cor acompanha o ambiente: fica mais verde entre algas e mais pálida, às vezes listrada, sobre cascalho nu. Vive em recifes de coral rasos e abrigados e na areia lodosa e no cascalho ao redor, da superfície até cerca de 10 metros, e ocorre só na região indo-malaia, das Filipinas à Grande Barreira de Corais. Na natureza come sobretudo presas de casca dura: moluscos, crustáceos e ouriços-do-mar. Aquaristas compram exemplares pequenos como caçadores de pragas calmos que dormem na areia, mas os adultos viram predadores fortes da equipe de limpeza e precisam de mais espaço e de vizinhos mais firmes que os Halichoeres menores. Apesar do nome comercial green coris, não é um Coris.",
+      "care": "Para quem tem um aquário de recife ou só de peixes com pelo menos 400 litros, com areia livre, bastante rocha e sem invertebrados pequenos importantes. Todos os exemplares à venda são selvagens. A principal surpresa é o apetite quando cresce: caramujos, ermitões, camarões pequenos e ouriços que o jovem ignora viram presa. Dorme enterrado na areia e se esconde nela quando se assusta, por isso precisa de uma camada de areia fina e macia com pelo menos 5 cm, e um peixe novo pode ficar enterrado vários dias. Pula, então o aquário precisa de tampa ou tela bem fechada. Mantenha um por aquário, a não ser em aquários muito grandes.",
+      "feeding": "Come alimentos cárneos e caça no fundo. Alimente de duas a três vezes por dia com mysis descongelado, artêmia enriquecida e misturas congeladas com frutos do mar picados, além de ração em grânulos e flocos, que aceita bem. Exemplares maiores precisam de pedaços maiores.",
+      "behaviour": "Jovens são pacíficos, mas exemplares maiores e mais velhos podem perseguir peixes menores e mais calmos, inclusive outros bodiões, e dois deles no mesmo aquário brigam. Seguro com corais, mas não com caramujos, caranguejos, camarões, ouriços pequenos e outros invertebrados de casca dura. Também come poliquetas (vermes-de-fogo) e caramujos piramidelídeos. Todos nascem fêmeas, e uma fêmea dominante pode virar macho. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-chloropterus-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-chloropterus/hero-01-f5109a35.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female pastel green wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-verde nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

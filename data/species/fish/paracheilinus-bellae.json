@@ -1,0 +1,111 @@
+{
+  "id": "paracheilinus-bellae",
+  "profile": "curated",
+  "scientific_name": "Paracheilinus bellae",
+  "authority": "Randall, 1988",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Bell's Flasher",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 278281,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paracheilinus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 6.5,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bell's Flasher Wrasse"
+      ],
+      "summary": "Small, rare flasher wrasse from deep lagoons of the Marshall Islands. Needs 200 litres, a tight lid and three to five small meals a day.",
+      "description": "This is a flasher wrasse of one remote place: it is known from Kwajalein Atoll in the Marshall Islands, where it lives among dense algal beds in deep lagoons, between 18 and 31 metres. It was described in 1988, and because it is collected so far from the main export routes it appears in the trade only rarely. It has the same appeal as its relatives: a reef-safe fish that swims in the open and whose males flash their fins at females through the day. In the Philippines its place is taken by the filamented flasher wrasse (Paracheilinus filamentosus), the species it is most often confused with.",
+      "care": "Suits a keeper with a mature reef tank of at least 200 litres, open water and rockwork with caves and crevices for the night. Every specimen sold is wild-collected from deep water and shipped a long way, so choose fish that are settled and eating. As with all flasher wrasses, jumping is the most common loss: cover the tank with a tight lid or mesh. Keep one male, alone or with females added at the same time, and keep tankmates calm and small.",
+      "feeding": "Picks plankton from the water and does best with three to five small meals a day. Offer thawed mysis, enriched brine shrimp, copepods and fine frozen mixes; small pellets and flake can follow once it feeds well. Thin fish recover only with frequent feeding.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. A male keeps a small group of females and courts them with spread fins; males do not tolerate each other. All fish begin as females, and a dominant female can change sex. Bigger or aggressive fish keep it in hiding. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-flasher de Bell"
+      ],
+      "summary": "Bodião-flasher pequeno e raro das lagoas fundas das ilhas Marshall. Precisa de 200 litros, tampa bem fechada e de três a cinco refeições por dia.",
+      "description": "É um bodião-flasher de um lugar remoto: conhecido do atol de Kwajalein, nas ilhas Marshall, vive entre bancos densos de algas em lagoas fundas, de 18 a 31 metros. Foi descrito em 1988 e, como é coletado longe das principais rotas de exportação, só aparece no comércio raramente. Tem o mesmo atrativo dos parentes: é seguro para recife, nada em água aberta e o macho pisca as nadadeiras para as fêmeas ao longo do dia. Nas Filipinas seu lugar é ocupado pelo Paracheilinus filamentosus, a espécie com que é mais confundido.",
+      "care": "Indicado para quem tem um aquário de recife maduro de pelo menos 200 litros, com água aberta e rocha com tocas e frestas para a noite. Todos os exemplares à venda são selvagens, coletados em águas fundas e transportados por longas distâncias, então escolha peixes adaptados e comendo. Como em todo bodião-flasher, o salto é a perda mais comum: cubra o aquário com tampa ou tela bem fechada. Mantenha um macho, sozinho ou com fêmeas colocadas ao mesmo tempo, e prefira companheiros calmos e pequenos.",
+      "feeding": "Cata plâncton na água e vai melhor com três a cinco refeições pequenas por dia. Ofereça mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas; ração pequena em grânulos e flocos pode vir depois, quando estiver comendo bem. Peixes magros só se recuperam com alimentação frequente.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. O macho mantém um pequeno grupo de fêmeas e as corteja com as nadadeiras abertas; machos não se toleram. Todos começam como fêmeas, e uma fêmea dominante pode mudar de sexo. Peixes maiores ou agressivos o deixam escondido. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "paracheilinus-bellae-hero-01",
+      "role": "hero",
+      "file": "media/paracheilinus-bellae/hero-01-6d32f6d6.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female Bell's flasher wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-flasher de Bell nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

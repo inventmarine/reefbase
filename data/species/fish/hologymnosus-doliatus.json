@@ -1,0 +1,135 @@
+{
+  "id": "hologymnosus-doliatus",
+  "profile": "curated",
+  "scientific_name": "Hologymnosus doliatus",
+  "authority": "(Lacepède, 1801)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Pastel Ringwrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pastel Slender Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pastel Ringtail Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ring Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Candy Cane Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 219001,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hologymnosus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pastel Ring Wrasse"
+      ],
+      "summary": "Long, fast predatory wrasse that eats small fish and shrimp. Sold as a small striped juvenile, it outgrows almost every home aquarium.",
+      "description": "About half of what this wrasse eats in the wild is fish; the rest is mostly shrimp and other crustaceans, with some brittle stars and worms. It hunts over seaward reefs where sand, rubble and coral meet, down to at least 30 metres, from East Africa and Natal east to Samoa and the Line Islands. Few wrasses change as much with age. Juveniles gather in small groups close to the bottom, females also keep to small groups, and the large males swim alone high above the reef and patrol a wide territory. It reaches 50 centimetres in the wild, with about 38 centimetres a common adult length. Shops mostly sell striped juveniles a few centimetres long, which gives a wrong idea of the fish they become. It is often confused with the other ring wrasses, Hologymnosus annulatus and Hologymnosus rhodonotus.",
+      "care": "Only for keepers with a very large fish-only or large-fish reef system of at least 1000 litres and a long, open swimming area. Every specimen sold is wild-collected. Give it a deep bed of fine sand: it dives into the sand when frightened and to sleep. The most common mistake is buying a juvenile for a normal reef tank; as it grows it eats the shrimp and the small fish. Keep one per tank, with tankmates too large to swallow. It is a strong jumper, so the tank needs a tight lid.",
+      "feeding": "A meat eater that accepts frozen food readily. Feed two or three times a day with mysis, chopped shrimp and fish flesh, and meaty frozen mixes, plus large pellets. Adults eat more and larger pieces as they grow.",
+      "behaviour": "Calm with fish too large to eat, but a hunter of small fish, shrimp, crabs and other small invertebrates. Adult males are territorial and do not tolerate another male. All start as females, and the largest can change into a male. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-anelado pastel"
+      ],
+      "summary": "Bodião predador, longo e rápido, que come peixes pequenos e camarões. Vendido como filhote listrado, fica grande demais para quase todo aquário doméstico.",
+      "description": "Cerca de metade do que esse bodião come na natureza são peixes; o resto é quase tudo camarão e outros crustáceos, além de algumas ofiúras e vermes. Caça em recifes externos onde se misturam areia, cascalho e coral, até pelo menos 30 metros, da África Oriental e de Natal até Samoa e as ilhas Line. Poucos bodiões mudam tanto com a idade. Os jovens andam em pequenos grupos rente ao fundo, as fêmeas também vivem em grupos pequenos, e os machos grandes nadam sozinhos bem acima do recife, patrulhando um território amplo. Chega a 50 centímetros na natureza, e 38 centímetros é um tamanho comum de adulto. As lojas vendem sobretudo filhotes listrados de poucos centímetros, o que dá uma ideia errada do peixe que eles se tornam. É confundido com os outros bodiões-anelados, Hologymnosus annulatus e Hologymnosus rhodonotus.",
+      "care": "Só para quem tem um sistema muito grande, só de peixes ou de recife com peixes grandes, com pelo menos 1000 litros e uma área longa e livre para nadar. Todos os exemplares à venda são selvagens. Ofereça uma camada funda de areia fina: ele se enterra quando se assusta e para dormir. O erro mais comum é comprar um filhote para um aquário de recife comum; conforme cresce, ele come os camarões e os peixes pequenos. Mantenha um por aquário, com companheiros grandes demais para engolir. Pula com força, então o aquário precisa de tampa bem fechada.",
+      "feeding": "Carnívoro que aceita congelados com facilidade. Alimente duas ou três vezes por dia com mysis, camarão e peixe picados e misturas congeladas de carne, além de ração em grânulos grandes. O adulto come mais e pedaços maiores conforme cresce.",
+      "behaviour": "Tranquilo com peixes grandes demais para comer, mas caça peixes pequenos, camarões, caranguejos e outros invertebrados pequenos. Os machos adultos são territoriais e não toleram outro macho. Todos nascem fêmeas, e os maiores podem virar macho. Não é reproduzido em cativeiro."
+    }
+  },
+  "media": [
+    {
+      "id": "hologymnosus-doliatus-hero-01",
+      "role": "hero",
+      "file": "media/hologymnosus-doliatus/hero-01-4ff48369.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female pastel ring wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-anelado pastel nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
