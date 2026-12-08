@@ -1,0 +1,50 @@
+{
+ "species_id": "chromis-agilis",
+ "source": "google_images",
+ "query": "Chromis agilis fish",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://ts3.mm.bing.net/th?id=OIP.hbVszJKphWpoTEC4ZtoAywHaEg&pid=15.1",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://fishbiosystem.ru/PERCIFORMES/Pomacentridae/Foto/(Chromis agilis) 1f.jpg",
+   "width": null,
+   "height": null,
+   "page": "http://fishbiosystem.ru/PERCIFORMES/Pomacentridae/Chromis_agilis2.html",
+   "site": "fishbiosystem.ru",
+   "title": "Chromis agilis Smith, 1960"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://ts2.mm.bing.net/th?id=OIP.IrrxCBqM7fTn_Gh46_UHcgHaHa&pid=15.1",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.liveaquaria.com/cdn/shop/files/lg78466AgileChromis.jpg?v=1771033096&width=1445",
+   "width": null,
+   "height": null,
+   "page": "https://www.liveaquaria.com/products/agile-chromis",
+   "site": "liveaquaria.com",
+   "title": "Agile Chromis – LiveAquaria"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://ts4.mm.bing.net/th?id=OIP.g_HHzoUoaqw63T2mWGLCugAAAA&pid=15.1",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://reefguide.org/pix/thumb2/agilechromis1.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://reefguide.org/agilechromis.html",
+   "site": "reefguide.org",
+   "title": "Agile Chromis - Pycnochromis agilis - Chromis - Reef Chromis, Bronze ..."
+  }
+ ]
+}
