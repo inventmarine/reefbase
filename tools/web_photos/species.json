@@ -3135,6 +3135,57 @@
     "subglabra"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "anacropora-sp",
+   "base": "Anacropora coral",
+   "colour_term": "anacropora",
+   "match": [
+    "anacropora",
+    "anacro"
+   ],
+   "filters": "standard:Standard,tnt:TNT,goldenrod:Goldenrod,green_goblin:Green Goblin,tropicana:Tropicana,the_thing:The Thing,electric_lemonade:Electric Lemonade",
+   "queries": {
+    "tnt": "TNT anacropora",
+    "goldenrod": "Goldenrod anacropora",
+    "green_goblin": "Green Goblin anacropora",
+    "tropicana": "Tropicana anacropora",
+    "the_thing": "The Thing anacropora",
+    "electric_lemonade": "Electric Lemonade anacropora"
+   }
+  },
+  {
+   "id": "anacropora-forbesi",
+   "base": "Anacropora forbesi coral",
+   "colour_term": "anacropora",
+   "match": [
+    "anacropora",
+    "anacro",
+    "forbesi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "anacropora-puertogalerae",
+   "base": "Anacropora puertogalerae coral",
+   "colour_term": "anacropora",
+   "match": [
+    "anacropora",
+    "anacro",
+    "puertogalerae"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "anacropora-spinosa",
+   "base": "Anacropora spinosa coral",
+   "colour_term": "anacropora",
+   "match": [
+    "anacropora",
+    "anacro",
+    "spinosa"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

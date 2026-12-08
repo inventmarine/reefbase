@@ -1,0 +1,121 @@
+{
+  "id": "anacropora-forbesi",
+  "profile": "curated",
+  "scientific_name": "Anacropora forbesi",
+  "authority": "Ridley, 1884",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 212177,
+  "other_names": [
+    {
+      "name": "Briar Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Anacropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "green",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Anacropora forbesi"
+      ],
+      "summary": "The type species of Anacropora: slender, forking branches with no polyp at the tips. Fast-growing and tolerant of nutrients, but brittle.",
+      "description": "The species on which the genus Anacropora was founded, described by Ridley in 1884. Like the rest of its genus it differs from Acropora and Montipora by having no axial corallite at the tip of its branches. It is a common coral with a very wide range, from the Red Sea and East Africa across the Indian Ocean to Japan, the Philippines, Palau and Micronesia. It grows on shallow reefs, often in turbid water, and on soft bottoms between reefs down to about 25 m. On the reef it is vigorous and fast-growing and can form lawn-like patches that crowd out other corals, but its thin branches are prone to storm damage and bleaching. The IUCN Red List lists it as Least Concern. It is commonly confused with other Anacropora and with fine-branched Montipora.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more who already keeps small-polyp stony corals. Give it moderate to strong light, about 150 to 300 PAR, and moderate to strong flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle of the rockwork, on a ledge where nothing can fall on it, with about 15 cm to its neighbours. The branches are thin and brittle, so the most common problem is breakage when the colony is moved, bumped by a fish or snail, or knocked over during maintenance. Broken pieces usually keep growing if they are glued down.",
+      "feeding": "It gets most of its energy from its symbiotic algae. Fine coral foods, rotifers, copepods or phytoplankton dosed into the water a few times a week help growth; it tolerates a little more nutrient in the water than most Acropora.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. Its small polyps are often extended during the day. In the aquarium it is propagated by cutting or snapping off branches.",
+      "colour": "Light brown or cream with pale branch tips in the wild; aquacultured frags sold under this name are bright green, yellow or red."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anacropora forbesi"
+      ],
+      "summary": "A espécie-tipo de Anacropora: galhos finos que se bifurcam, sem pólipo nas pontas. Cresce rápido e tolera nutrientes, mas quebra fácil.",
+      "description": "A espécie sobre a qual o gênero Anacropora foi criado, descrita por Ridley em 1884. Como o resto do gênero, difere da Acropora e da Montipora por não ter coralito axial na ponta dos galhos. É um coral comum com distribuição muito ampla, do Mar Vermelho e da África Oriental, passando pelo Oceano Índico, até o Japão, as Filipinas, Palau e a Micronésia. Cresce em recifes rasos, muitas vezes em água turva, e em fundos moles entre os recifes até uns 25 m. No recife é vigorosa e de crescimento rápido, e pode formar manchas que lembram um gramado e tomam o lugar de outros corais, mas seus galhos finos sofrem com tempestades e branqueamento. Consta como Pouco Preocupante na Lista Vermelha da IUCN. É confundida com outras Anacroporas e com Montiporas de galhos finos.",
+      "care": "Indicada para quem tem um aquário marinho estável, a partir de 100 litros, e já mantém corais SPS. Ofereça luz de moderada a forte, entre 150 e 300 de PAR, e fluxo de moderado a forte, e mantenha cálcio, alcalinidade e magnésio estáveis. Coloque-a na parte média da rocha, numa saliência onde nada possa cair sobre ela, com uns 15 cm de distância dos vizinhos. Os galhos são finos e quebradiços, então o problema mais comum é a quebra ao mover a colônia, numa batida de peixe ou caramujo ou durante a manutenção. Pedaços quebrados costumam continuar crescendo se forem colados de volta.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton dosados na água algumas vezes por semana ajudam no crescimento; tolera um pouco mais de nutrientes na água que a maioria das Acroporas.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. Os pólipos pequenos costumam ficar abertos durante o dia. No aquário é propagada cortando ou quebrando galhos.",
+      "colour": "Marrom-claro ou creme com pontas claras na natureza; frags de aquicultura vendidos com esse nome são verde-vivo, amarelos ou vermelhos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
