@@ -150,6 +150,8 @@ body { overflow-x: hidden; }
 .sp { display: grid; grid-template-columns: .95fr 1.05fr; grid-template-areas: "img info" "names info" "rest info"; grid-template-rows: auto auto 1fr; column-gap: 34px; row-gap: 0; padding: 30px 0 50px; align-items: start; }
 .sp-img { grid-area: img; } .sp-names { grid-area: names; } .sp-info { grid-area: info; }
 .sp .hero-img { border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
+.sp .sp-img .hero-img[role=button] { cursor: zoom-in; }
+.sp .sp-img .hero-img[role=button]:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 .sp .hero-img .art { aspect-ratio: 4/3; }
 .sp .note { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
 .sp h1 { font: 900 40px/1.05 var(--display); color: var(--navy); margin: 6px 0 2px; letter-spacing: -1px; }

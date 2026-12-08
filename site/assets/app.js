@@ -598,12 +598,30 @@
       if (!p || !box?.isConnected) return;
       const ar = p.width && p.height ? `${p.width}/${p.height}` : '4/3';
       box.querySelector('.hero-img').innerHTML = `<a class="art photo web" style="--ar:${ar}" href="${esc(p.page)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.title || s.name)}" referrerpolicy="no-referrer"></a>`;
+      box.querySelector('.hero-img').dataset.wp = fromRep ? rep.id : s.id;     // whose web photos the enlarged view browses
       const img = box.querySelector('.hero-img img');
       img.addEventListener('error', () => { if (img.src !== p.thumb) img.src = p.thumb; }, { once: true });
       box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
     })();
     fillVcardThumbs(app);
     if (!index) window.Videos?.mount(s.id, $('#videos'));
+    // Tapping the main photo enlarges it; the arrows then go on through the species' web photos.
+    const hero = app.querySelector('.sp-img .hero-img');
+    if (hero && window.WebPhotos?.open) {
+      hero.setAttribute('role', 'button'); hero.tabIndex = 0; hero.setAttribute('aria-label', 'Enlarge photo');
+      const enlarge = (e) => {
+        const img = hero.querySelector('img'); if (!img) return;   // an illustration placeholder has nothing to enlarge
+        e.preventDefault();
+        if (hero.querySelector('.web')) return window.WebPhotos.open(hero.dataset.wp || s.id, [], img.src, hero);   // a web photo stands in
+        const own = (s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery').map((m) => ({
+          thumb: m.file, image: m.file, page: '', title: m.alt?.en || s.name,
+          site: 'ReefBase' + (m.credit ? ` · photo by ${m.credit.name}` : m.generation ? ' · AI-generated image' : '') }));
+        const k = own.findIndex((p) => img.getAttribute('src') === p.thumb);
+        window.WebPhotos.open(index ? (rep?.id || s.id) : s.id, own.length ? own : [{ thumb: img.src, image: img.src, page: '', title: img.alt, site: 'ReefBase' }], Math.max(0, k), hero);
+      };
+      hero.addEventListener('click', enlarge);
+      hero.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') enlarge(e); });
+    }
   }
 
   // One variant: its photo, names, how it differs from the wild form, and a link back to the species for care.

@@ -146,10 +146,10 @@
     const p = list[at];
     box.innerHTML = `<figure>
         <button type="button" class="wp-lb-x" aria-label="Close">×</button>
-        <a class="wp-lb-img" href="${esc(p.page)}" target="_blank" rel="noopener" title="Open the page this photo comes from"><img src="${esc(p.thumb)}" alt="${esc(p.title || p.site)}" referrerpolicy="no-referrer"></a>
+        ${p.page ? `<a class="wp-lb-img" href="${esc(p.page)}" target="_blank" rel="noopener" title="Open the page this photo comes from">` : '<div class="wp-lb-img">'}<img src="${esc(p.thumb)}" alt="${esc(p.title || p.site)}" referrerpolicy="no-referrer">${p.page ? '</a>' : '</div>'}
         <figcaption>
           <span class="wp-lb-t">${p.title ? `<b>${esc(p.title)}</b>` : ''}<small>${esc(p.site)} · ${at + 1} of ${list.length}</small></span>
-          <a href="${esc(p.page)}" target="_blank" rel="noopener">Visit page ↗</a>
+          ${p.page ? `<a href="${esc(p.page)}" target="_blank" rel="noopener">Visit page ↗</a>` : ''}
         </figcaption>
         ${list.length > 1 ? '<button type="button" class="wp-lb-nav l" data-go="-1" aria-label="Previous photo">‹</button><button type="button" class="wp-lb-nav r" data-go="1" aria-label="Next photo">›</button>' : ''}
       </figure>`;
@@ -160,5 +160,15 @@
     hi.src = p.image;
   }
 
-  window.WebPhotos = { mount, thumbs };
+  // The species page's main photo opens here: the species' own photos first (`lead`), then all its web photos,
+  // starting at the photo shown (`start`: a lead index, or the image URL of a web photo used as the main photo).
+  async function open(speciesId, lead, start, from) {
+    const doc = await load(speciesId);
+    const items = [...lead, ...(doc?.photos || [])];
+    if (!items.length) return;
+    const i = typeof start === 'number' ? start : Math.max(0, items.findIndex((p) => p.image === start || p.thumb === start));
+    lightbox(items, i, from);
+  }
+
+  window.WebPhotos = { mount, thumbs, open };
 })();
