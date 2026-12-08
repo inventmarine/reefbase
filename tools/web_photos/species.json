@@ -5554,6 +5554,70 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "holacanthus-africanus",
+   "base": "Holacanthus africanus west african angelfish",
+   "colour_term": "west african angelfish",
+   "match": [
+    "africanus",
+    "west african angel",
+    "guinean angel",
+    "honey glaze"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-bermudensis",
+   "base": "Holacanthus bermudensis blue angelfish",
+   "colour_term": "blue angelfish",
+   "match": [
+    "bermudensis",
+    "blue angel",
+    "bermuda blue"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-ciliaris",
+   "base": "Holacanthus ciliaris queen angelfish",
+   "colour_term": "queen angelfish",
+   "match": [
+    "ciliaris",
+    "queen angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-passer",
+   "base": "Holacanthus passer king angelfish",
+   "colour_term": "king angelfish",
+   "match": [
+    "passer",
+    "king angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "holacanthus-tricolor",
+   "base": "Holacanthus tricolor rock beauty angelfish",
+   "colour_term": "rock beauty angelfish",
+   "match": [
+    "tricolor",
+    "rock beauty"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pygoplites-diacanthus",
+   "base": "Pygoplites diacanthus regal angelfish",
+   "colour_term": "regal angelfish",
+   "match": [
+    "diacanthus",
+    "regal angel",
+    "royal angel"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
