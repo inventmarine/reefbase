@@ -2269,6 +2269,157 @@
     "hawaiian"
    ],
    "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-luzonensis",
+   "base": "Pseudanthias luzonensis luzon anthias",
+   "colour_term": "luzon anthias",
+   "match": [
+    "luzonensis",
+    "luzon",
+    "yellowlined",
+    "blood spot"
+   ],
+   "filters": "standard:Standard,male:Male"
+  },
+  {
+   "id": "pseudanthias-smithvanizi",
+   "base": "Pseudanthias smithvanizi princess anthias",
+   "colour_term": "princess anthias",
+   "match": [
+    "smithvanizi",
+    "princess"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-lori",
+   "base": "Pseudanthias lori lori anthias",
+   "colour_term": "lori anthias",
+   "match": [
+    "lori",
+    "tiger queen"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pyronotanthias-aurulentus",
+   "base": "Pseudanthias aurulentus aurulentus anthias",
+   "colour_term": "aurulentus anthias",
+   "match": [
+    "aurulentus",
+    "golden"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-flavoguttatus",
+   "base": "Pseudanthias flavoguttatus yellow spotted anthias",
+   "colour_term": "yellow spotted anthias",
+   "match": [
+    "flavoguttatus",
+    "yellow spot",
+    "yellow-spot",
+    "yellowspot",
+    "red saddle"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-bicolor",
+   "base": "Pseudanthias bicolor bicolor anthias",
+   "colour_term": "bicolor anthias",
+   "match": [
+    "bicolor",
+    "bicolour",
+    "two-colo",
+    "yellowback"
+   ],
+   "filters": "standard:Standard,male:Male"
+  },
+  {
+   "id": "odontanthias-borbonius",
+   "base": "Odontanthias borbonius borbonius anthias",
+   "colour_term": "borbonius anthias",
+   "match": [
+    "borbonius",
+    "checkered",
+    "blotched",
+    "reunion"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "luzonichthys-waitei",
+   "base": "Luzonichthys waitei magenta slender anthias",
+   "colour_term": "magenta slender anthias",
+   "match": [
+    "waitei",
+    "magenta",
+    "slender",
+    "luzonichthys"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "luzonichthys-whitleyi",
+   "base": "Luzonichthys whitleyi whitleyi anthias",
+   "colour_term": "whitleyi anthias",
+   "match": [
+    "whitley",
+    "slender",
+    "luzonichthys"
+   ],
+   "filters": "standard:Standard",
+   "queries": {
+    "standard": "Whitley's splitfin anthias Luzonichthys whitleyi"
+   }
+  },
+  {
+   "id": "nemanthias-ignitus",
+   "base": "Pseudanthias ignitus flame anthias",
+   "colour_term": "flame anthias",
+   "match": [
+    "ignitus",
+    "flame anthias",
+    "flame"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "nemanthias-carberryi",
+   "base": "Nemanthias carberryi carberryi anthias",
+   "colour_term": "carberryi anthias",
+   "match": [
+    "carberry",
+    "threadfin",
+    "filament"
+   ],
+   "filters": "standard:Standard,female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-dispar",
+   "base": "Pseudanthias dispar dispar anthias",
+   "colour_term": "dispar anthias",
+   "match": [
+    "dispar",
+    "redfin",
+    "red fin",
+    "peach anthias",
+    "madder"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-sp",
+   "base": "Bali lunate anthias Pseudanthias sp",
+   "colour_term": "bali lunate anthias",
+   "match": [
+    "bali lunate",
+    "lunate anthias",
+    "lunate"
+   ],
+   "filters": "standard:Standard,female:Female,male:Male"
   }
  ]
 }
