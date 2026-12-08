@@ -5441,12 +5441,10 @@
   },
   {
    "id": "ophioblennius-atlanticus",
-   "base": "Ophioblennius atlanticus redlip blenny",
+   "base": "Ophioblennius atlanticus Cape Verde Canary Islands blenny",
    "colour_term": "ophioblennius atlanticus",
    "match": [
-    "atlanticus",
-    "redlip",
-    "red lip"
+    "atlanticus"
    ],
    "filters": "standard:Standard"
   },
@@ -5543,6 +5541,17 @@
    "colour_term": "meiacanthus lineatus",
    "match": [
     "meiacanthus lineatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ophioblennius-macclurei",
+   "base": "Ophioblennius macclurei redlip blenny",
+   "colour_term": "ophioblennius macclurei",
+   "match": [
+    "macclurei",
+    "redlip",
+    "red lip"
    ],
    "filters": "standard:Standard"
   }

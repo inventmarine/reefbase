@@ -1,0 +1,97 @@
+{
+  "id": "hypsoblennius-exstochilus",
+  "profile": "curated",
+  "scientific_name": "Hypsoblennius exstochilus",
+  "authority": "Böhlke, 1959",
+  "rank": "species",
+  "worms_aphia_id": 276322,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Longhorn Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hypsoblennius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Horned Blenny"
+      ],
+      "summary": "Small Caribbean combtooth blenny that perches on rock and grazes between hops. It needs a mature tank with film algae, small holes and a lid.",
+      "description": "A blenny with a very small home range on the map: FishBase lists it only from the Bahamas and Cuba, where adults live in shallow rocky areas. It shelters in holes and crevices and moves in short hops instead of swimming. For a nano reef keeper it offers the full combtooth blenny act in a body only a few centimetres long: perching on a rock, propped on its fins, watching the tank with independently moving eyes and darting into cover when something larger passes. Like other combtooth blennies it lays sticky eggs on a hard surface, and pairs stay together while breeding. It is easily confused with the tessellated blenny, Hypsoblennius invemar, and with other small Caribbean blennies.",
+      "care": "Best for a keeper with an established tank of at least 75 litres that has live rock with film algae and plenty of holes. All specimens are wild-collected. The thing that most often goes wrong is a clean, young tank: without grazing between meals it loses condition, so check that it eats both seaweed and frozen food in the first weeks. Keep one per tank, or a pair in a larger tank; two males fight. It is reported to nip small-polyp stony corals and clam mantles at times, so watch it with those. Combtooth blennies jump, so a lid or mesh cover is recommended.",
+      "feeding": "Grazes algae from rock all day and also eats small invertebrates. Offer nori on a clip and a spirulina-based pellet, plus small frozen foods such as mysis and mixed preparations, two or three times a day. A well-fed blenny is less likely to sample corals.",
+      "behaviour": "Calm with fish of other shapes but territorial around its hole and favourite perches, where it chases other blennies and small gobies. It hides at night and when frightened. Pairs spawn in holes or empty shells, where the male guards the eggs; the larvae are planktonic."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-de-chifre"
+      ],
+      "summary": "Pequeno blênio caribenho que fica empoleirado na rocha e pasta algas entre pulinhos. Precisa de aquário maduro com algas, furinhos e tampa.",
+      "description": "Um blênio com uma área de ocorrência minúscula no mapa: a FishBase o registra só nas Bahamas e em Cuba, onde os adultos vivem em fundos rochosos rasos. Fica abrigado em furos e frestas, e se move aos pulinhos em vez de nadar. Para quem tem um nano reef, ele oferece o repertório completo de um blênio de dentes de pente num corpo de poucos centímetros: fica empoleirado na rocha apoiado nas nadadeiras, acompanha o aquário com olhos que se movem de forma independente e se enfia num buraco quando passa algo maior. Como outros blênios de dentes de pente, põe ovos adesivos numa superfície dura, e o casal fica junto durante a reprodução. É fácil confundi-lo com o blênio Hypsoblennius invemar e com outros blênios pequenos do Caribe.",
+      "care": "Indicado para quem tem um aquário estabelecido de pelo menos 75 litros, com rocha viva coberta de película de algas e muitos furos. Todos os exemplares são selvagens. O que mais dá errado é um aquário novo e limpo demais: sem algas para pastar entre as refeições ele perde peso, então confira nas primeiras semanas se aceita alga e congelados. Mantenha um por aquário, ou um casal num aquário maior; dois machos brigam. Há relatos de que ele às vezes belisca corais duros de pólipo pequeno e o manto de tridacnas, então fique de olho. Blênios saltam, então use tampa ou tela.",
+      "feeding": "Pasta algas na rocha o dia todo e também come pequenos invertebrados. Ofereça nori num clipe e ração com espirulina, além de congelados pequenos como mysis e misturas, duas ou três vezes ao dia. Um blênio bem alimentado tem menos motivo para experimentar corais.",
+      "behaviour": "Tranquilo com peixes de outro formato, mas territorial em volta do buraco e dos poleiros preferidos, de onde expulsa outros blênios e góbios pequenos. Esconde-se à noite e quando se assusta. Casais desovam em furos ou conchas vazias, onde o macho guarda os ovos; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

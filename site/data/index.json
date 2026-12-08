@@ -37,25 +37,25 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 852,
+      "count": 850,
       "variants": 28,
       "profiles": {
-        "basic": 587,
-        "curated": 265
+        "basic": 543,
+        "curated": 307
       },
       "subgroups": {
         "wrasse": 132,
-        "other": 75,
+        "other": 72,
         "butterflyfish": 70,
-        "goby": 64,
+        "goby": 63,
         "damselfish": 55,
         "tang": 48,
-        "blenny": 42,
+        "blenny": 44,
         "angelfish": 39,
         "dwarf_angelfish": 33,
         "anthias": 30,
         "puffer": 28,
-        "dottyback": 24,
+        "dottyback": 25,
         "eel": 21,
         "triggerfish": 20,
         "clownfish": 19,
@@ -70,8 +70,8 @@
         "basslet": 9,
         "shark_ray": 9,
         "dragonet": 7,
-        "frogfish": 6,
-        "jawfish": 6
+        "jawfish": 6,
+        "frogfish": 5
       }
     },
     {
@@ -163,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1249,
+      "count": 1247,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 114,
+      "count": 117,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 118,
+      "count": 124,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

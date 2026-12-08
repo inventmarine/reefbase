@@ -1,0 +1,108 @@
+{
+  "id": "scartella-cristata",
+  "profile": "curated",
+  "scientific_name": "Scartella cristata",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 126782,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Molly Miller",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blênio macaco verde",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Maria-da-toca",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Scartella"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "frozen_mysis",
+        "frozen_brine",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "pest_control",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Molly Miller Blenny"
+      ],
+      "summary": "Hardy Atlantic combtooth blenny kept for its appetite for hair algae and small Aiptasia. Easy, peaceful with other fish and also captive-bred.",
+      "description": "Reef keepers buy this blenny for pest control. Besides grazing hair algae it has a reputation, reported in hobby articles and by many keepers, for eating small Aiptasia glass anemones, a pest that few fish touch. Not every individual does it, and large Aiptasia are usually left alone, but it is one of the few small, peaceful fish with that reputation. In the wild it is a tide-pool and shallow-rock fish of the Atlantic: from Bermuda, Florida and the Gulf of Mexico to Brazil, and from Mauritania and the Canary Islands south to southern Africa, with outposts in the southern Mediterranean. It shelters in holes, between algae and even in empty queen conch shells, and juveniles eat small invertebrates before switching to an algae diet. A 2020 genetic study found several distinct lineages within the species, so it may one day be split. In Brazil it shares the name blênio-macaco with the redlip blennies, Ophioblennius, and it is easily confused with them.",
+      "care": "A good fish for beginners and for small reef tanks of about 100 litres or more. Both wild-collected and captive-bred fish are sold; captive-bred ones take prepared food from the start. The most common problem is buying it as a guaranteed Aiptasia cure: some never eat them, and a hungry one in a bare tank needs seaweed and frozen food. Keep one per tank, because two fight, and avoid other blennies of similar shape. Give it rock with holes to claim as a home and a lid or mesh cover, since blennies can jump.",
+      "feeding": "An omnivorous grazer. It scrapes film and hair algae off the rock and also takes meaty foods eagerly: offer nori on a clip, spirulina-based pellets or flakes, and frozen mysis or brine shrimp two or three times a day. Newly collected fish may refuse dry food at first but usually accept seaweed and frozen food.",
+      "behaviour": "Peaceful toward most fish and safe with corals and invertebrates, although like many blennies a large adult can pick at clam mantles. It defends a perch and a hole and does not tolerate other blennies of similar shape. It changes its shade to match the rock it sits on. Pairs spawn in holes, where the male guards the sticky eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio molly miller"
+      ],
+      "summary": "Blênio atlântico resistente, mantido pelo apetite por alga filamentosa e aiptásias pequenas. Fácil, pacífico com outros peixes e criado em cativeiro.",
+      "description": "Os aquaristas compram este blênio para controlar pragas. Além de pastar alga filamentosa, ele tem a fama, relatada em artigos de aquarismo e por muitos aquaristas, de comer aiptásias pequenas, uma praga que poucos peixes encaram. Nem todo indivíduo faz isso, e as aiptásias grandes costumam ficar de fora, mas ele é um dos poucos peixes pequenos e pacíficos com essa fama. Na natureza é um peixe de poças de maré e costões rasos do Atlântico: das Bermudas, da Flórida e do golfo do México até o Brasil, onde vai do Nordeste ao Sul, e da Mauritânia e das Canárias até o sul da África, com pontos isolados no sul do Mediterrâneo. Abriga-se em furos, entre algas e até em conchas vazias de queen conch, e os jovens comem pequenos invertebrados antes de passarem a uma dieta de algas. Um estudo genético de 2020 encontrou várias linhagens distintas dentro da espécie, que pode um dia ser dividida. No Brasil divide o nome blênio-macaco com os blênios do gênero Ophioblennius, e é fácil confundi-lo com eles.",
+      "care": "Bom peixe para iniciantes e para aquários de recife pequenos, a partir de uns 100 litros. São vendidos exemplares selvagens e criados em cativeiro; os de cativeiro aceitam ração desde o início. O problema mais comum é comprá-lo como cura garantida de aiptásia: alguns nunca comem, e um peixe com fome num aquário limpo precisa de alga e congelados. Mantenha um por aquário, porque dois brigam, e evite outros blênios de formato parecido. Monte rochas com furos para ele escolher uma casa e use tampa ou tela, porque blênios podem saltar.",
+      "feeding": "Pastador onívoro. Raspa película e alga filamentosa da rocha e também aceita bem alimentos carnosos: ofereça nori num clipe, ração com espirulina em grânulos ou flocos, e mysis ou artêmia congelada duas ou três vezes ao dia. Peixes recém-coletados podem recusar ração seca no começo, mas costumam aceitar alga e congelados.",
+      "behaviour": "Pacífico com a maioria dos peixes e seguro com corais e invertebrados, embora, como muitos blênios, um adulto grande possa beliscar o manto de tridacnas. Defende um poleiro e um buraco e não tolera outros blênios de formato parecido. Muda de tom para combinar com a rocha onde está. Casais desovam em furos, onde o macho guarda os ovos adesivos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

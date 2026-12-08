@@ -1,0 +1,99 @@
+{
+  "id": "ecsenius-opsifrontalis",
+  "profile": "curated",
+  "scientific_name": "Ecsenius opsifrontalis",
+  "authority": "Chapman & Schultz, 1952",
+  "rank": "species",
+  "worms_aphia_id": 277673,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Comical Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Comical Blenny"
+      ],
+      "summary": "Small Pacific island combtooth blenny that rests between corals and in crevices. Rare in shops and easy to feed; some pick at fleshy corals.",
+      "description": "A blenny of the Pacific islands. Its range runs through Micronesia and the Gilbert Islands to Rotuma, Samoa and Wallis Island, with a record from the Philippines further west. Adults live in coral-rich parts of lagoons and seaward reefs, from just below the surge zone to at least 30 m, where they rest between coral heads, on the walls of crevices or in shallow caves. In the trade it is offered only now and then, so blenny enthusiasts tend to snap it up when it appears. Like its relatives it spends the day perched with its head raised, turning its eyes to follow whatever moves, then darting off to graze and back to its spot. It can be confused with Ecsenius ops, whose name is close to its own, and with other small Ecsenius.",
+      "care": "An easy fish for a mature reef tank of at least 75 litres with rock full of small holes and ledges. Every specimen sold is wild-collected. Keep one per tank, since it may quarrel with other Ecsenius, and choose calm tankmates that will not crowd it off its perch. The usual problem is a slow decline in a young tank with little to graze; it does best with an established algae film plus daily prepared food. A hungry fish may pick at clam mantles and fleshy large-polyp stony corals, so keep it well fed and watch it at first. A lid is recommended, as combtooth blennies jump.",
+      "feeding": "Grazes algae film and takes small meaty foods. Offer a fine pellet or flake with plant content, thawed frozen brine shrimp or mixed frozen food in small portions, and nori now and then, two or three times a day.",
+      "behaviour": "Peaceful with fish of a different shape and size, but territorial around its perch and intolerant of similar blennies. Pairs spawn in the wild, attaching their eggs to a hard surface, and the larvae drift in open water before settling on the reef."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio opsifrontalis"
+      ],
+      "summary": "Blênio pequeno das ilhas do Pacífico que descansa entre corais e em fendas. Raro no comércio, fácil de alimentar; alguns beliscam corais carnosos.",
+      "description": "Um blênio das ilhas do Pacífico. A distribuição passa pela Micronésia e pelas ilhas Gilbert até Rotuma, Samoa e a ilha Wallis, com um registro nas Filipinas, mais a oeste. Os adultos vivem em trechos ricos em corais de lagunas e recifes externos, logo abaixo da zona de arrebentação até pelo menos 30 m, descansando entre cabeças de coral, nas paredes de fendas ou em grutas rasas. No comércio aparece só de vez em quando, então os fãs de blênios costumam aproveitar quando surge. Como os parentes, passa o dia pousado com a cabeça erguida, girando os olhos para acompanhar tudo o que se mexe, e sai rápido para pastar antes de voltar ao lugar. Pode ser confundido com Ecsenius ops, de nome parecido, e com outros Ecsenius pequenos.",
+      "care": "Peixe fácil para um aquário de recife maduro de pelo menos 75 litros, com rocha cheia de buraquinhos e saliências. Todos os exemplares vendidos são selvagens. Mantenha um por aquário, porque pode brigar com outros Ecsenius, e escolha companheiros calmos que não o expulsem do poleiro. O problema mais comum é o declínio lento num aquário novo com pouco para pastar; ele vai melhor com uma película de algas estabelecida e ração todos os dias. Com fome, pode beliscar o manto de tridacnas e corais LPS carnosos, então mantenha-o bem alimentado e observe no começo. Tampa é recomendada, porque blênios saltam.",
+      "feeding": "Pasta a película de algas e aceita alimentos carnosos pequenos. Ofereça ração fina em grânulos ou flocos com conteúdo vegetal, artêmia ou misturas congeladas descongeladas em porções pequenas e nori de vez em quando, duas ou três vezes ao dia.",
+      "behaviour": "Pacífico com peixes de outro formato e tamanho, mas territorial em volta do poleiro e intolerante com blênios parecidos. Na natureza os casais desovam prendendo os ovos numa superfície dura, e as larvas vivem na água aberta antes de se fixar no recife."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

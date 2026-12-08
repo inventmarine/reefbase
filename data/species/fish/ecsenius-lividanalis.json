@@ -1,0 +1,108 @@
+{
+  "id": "ecsenius-lividanalis",
+  "profile": "curated",
+  "scientific_name": "Ecsenius lividanalis",
+  "authority": "Chapman & Schultz, 1952",
+  "rank": "species",
+  "worms_aphia_id": 277662,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Bluehead Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackspot Coralblenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue and Gold Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue and Gold Blenny"
+      ],
+      "summary": "Small coral-dwelling combtooth blenny from the western Pacific. Peaceful and easy to feed, but some pick at small-polyp stony corals.",
+      "description": "A blenny whose identity is not fully settled. Two colour forms are sold under this name, and fish specialists have suggested that the populations of Indonesia and the Philippines may turn out to be a separate, still unnamed species. It lives among live corals in lagoons and sheltered coastal reefs at 1 to 15 m, often in small groups that rest on the branches. In Papua New Guinea, divers have seen it swimming around large coral heads on reef slopes rather than sitting on them, and underwater footage from the Solomon Islands shows it pecking at a leather coral, perhaps for detritus rather than tissue. Its range runs from the Philippines and Indonesia to northern Australia, Papua New Guinea and the Solomon Islands. For reef keepers it is a very small, active percher that spends much of the day in view. It can be confused with Ecsenius bicolor and with other small Ecsenius.",
+      "care": "Suits a beginner with a mature reef tank of at least 75 litres and rock or coral to perch on. Every specimen sold is wild-collected. It is tiny and easily pushed around, so keep it with peaceful fish, and keep one per tank unless the system is large enough for each fish to hold its own perch. The thing to watch in a reef is its coral manners: some individuals nip the polyps or bases of Acropora, Montipora and other small-polyp stony corals, which matters most in a tank of young colonies. Combtooth blennies jump, so a lid is recommended.",
+      "feeding": "Feeds on small meaty foods and algae. Give tiny portions of thawed frozen brine shrimp or mixed frozen food and a fine marine pellet or flake two or three times a day, and leave some algae film on the rock to graze. A well-fed fish is less likely to turn to coral polyps.",
+      "behaviour": "Peaceful towards fish of a different shape. It defends a favourite perch against other small blennies, and in the wild several may share a coral head. Pairs lay sticky eggs on a hard surface, and the larvae spend their first weeks in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio lividanalis"
+      ],
+      "summary": "Blênio pequeno do Pacífico ocidental que vive entre corais. Pacífico e fácil de alimentar, mas alguns beliscam corais SPS.",
+      "description": "Um blênio cuja identidade ainda não está resolvida. Duas formas de cor são vendidas com esse nome, e especialistas em peixes sugerem que as populações da Indonésia e das Filipinas podem ser uma espécie separada, ainda sem nome. Vive entre corais vivos em lagunas e recifes costeiros abrigados, de 1 a 15 m, muitas vezes em pequenos grupos pousados nos galhos. Em Papua-Nova Guiné, mergulhadores o viram nadando ao redor de grandes cabeças de coral em encostas, em vez de pousar nelas, e imagens das ilhas Salomão mostram o peixe bicando um coral couro, talvez atrás de detritos e não do tecido. A distribuição vai das Filipinas e Indonésia ao norte da Austrália, Papua-Nova Guiné e ilhas Salomão. Para o aquarista, é um peixe de poleiro bem pequeno e ativo, que passa boa parte do dia à vista. Pode ser confundido com Ecsenius bicolor e outros Ecsenius pequenos.",
+      "care": "Serve para iniciantes com um aquário de recife maduro de pelo menos 75 litros e rocha ou coral para pousar. Todos os exemplares vendidos são selvagens. É minúsculo e fácil de intimidar, então mantenha-o com peixes pacíficos, e só um por aquário, a não ser que o sistema seja grande o bastante para cada peixe ter o seu poleiro. O ponto de atenção no recife é o comportamento com corais: alguns indivíduos beliscam os pólipos ou a base de Acropora, Montipora e outros corais SPS, o que pesa mais num aquário de colônias jovens. Blênios saltam, então tampa é recomendada.",
+      "feeding": "Come alimentos carnosos pequenos e algas. Dê porções mínimas de artêmia congelada ou misturas congeladas descongeladas e ração marinha fina em grânulos ou flocos, duas ou três vezes ao dia, e deixe alguma película de algas na rocha para ele pastar. Peixe bem alimentado tem menos motivo para atacar pólipos.",
+      "behaviour": "Pacífico com peixes de outro formato. Defende o poleiro preferido de outros blênios pequenos, e na natureza vários podem dividir a mesma cabeça de coral. Os casais põem ovos adesivos numa superfície dura, e as larvas passam as primeiras semanas no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

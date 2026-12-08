@@ -1,0 +1,87 @@
+{
+  "id": "meiacanthus-bundoon",
+  "profile": "curated",
+  "scientific_name": "Meiacanthus bundoon",
+  "authority": "Smith-Vaniz, 1976",
+  "worms_aphia_id": 279305,
+  "rank": "species",
+  "family": "Blenniidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Meiacanthus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bundoon Blenny"
+      ],
+      "summary": "Fang blenny known only from Fiji and Tonga. A peaceful, reef-safe plankton picker with defensive venom, rarely seen in the trade.",
+      "description": "A fang blenny from a small corner of the South Pacific: it is known only from the reefs of Fiji and Tonga, where it lives at about 5 to 21 m. There it shares the water with two other local Meiacanthus, the canary blenny in Fiji and the green canary blenny in Tonga. Adults swim well above the bottom, picking zooplankton from the water, a habit made possible by the venom glands linked to their lower fangs: most predators learn quickly that a fang blenny is not worth swallowing. For a reef keeper it offers the same appeal as other fang blennies, a small fish that is out and about all day, but it reaches the trade only now and then. Pairs are the usual social unit.",
+      "care": "A hardy fish for a stable reef tank of at least 100 litres with open water and holes in the rock. Specimens in the trade are wild-collected; captive rearing has been reported, but captive-bred fish are not a regular item. Keep one, or a pair. A freshly imported fish may first take only live or frozen food; offer frozen mysis and enriched brine shrimp until it accepts pellets. The usual failure is starvation behind faster eaters, so feed small amounts often. Keep it away from fish large enough to swallow it and do not handle it bare-handed. A lid is recommended.",
+      "feeding": "Feeds on zooplankton in the wild. In the tank, give frozen mysis, enriched brine shrimp, mixed frozen foods and small pellets or flakes three to five times a day in small portions, aimed at the middle of the water column.",
+      "behaviour": "Peaceful towards most fish and harmless to corals and invertebrates. It is intolerant of other fang blennies and of slim fish of similar shape unless the tank is large. Adults pair up and spawn in a hole, where the male guards the sticky eggs; the larvae are planktonic."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio bundoon"
+      ],
+      "summary": "Blênio-dente-de-sabre conhecido só de Fiji e Tonga. Pacífico, seguro para recife, come plâncton e tem veneno só para defesa. Raro no comércio.",
+      "description": "Um blênio-dente-de-sabre de um canto pequeno do Pacífico Sul: só é conhecido dos recifes de Fiji e Tonga, onde vive entre uns 5 e 21 m. Lá divide a água com outros dois Meiacanthus locais, o blênio canário em Fiji e o blênio canário-verde em Tonga. Os adultos nadam bem acima do fundo catando zooplâncton, um hábito que só é possível graças às glândulas de veneno ligadas às presas inferiores: a maioria dos predadores aprende rápido que não vale a pena engolir um blênio-dente-de-sabre. Para o aquarista ele tem o mesmo atrativo dos outros blênios-dente-de-sabre, um peixe pequeno que passa o dia todo à vista, mas só aparece no comércio de vez em quando. O casal é a unidade social habitual.",
+      "care": "Peixe resistente para um aquário de recife estável de pelo menos 100 litros, com água livre e buracos nas rochas. Os exemplares do comércio são selvagens; já houve relato de criação em cativeiro, mas peixes criados não são oferta regular. Mantenha um, ou um casal. Um peixe recém-importado pode aceitar no início só alimento vivo ou congelado; ofereça mysis e artêmia enriquecida até que aceite ração. A falha mais comum é ele passar fome atrás de peixes mais rápidos, então alimente pouco e muitas vezes. Mantenha-o longe de peixes capazes de engoli-lo e não o pegue com a mão. Use tampa.",
+      "feeding": "Na natureza come zooplâncton. No aquário, dê mysis congelado, artêmia enriquecida, misturas congeladas e ração pequena em grânulos ou flocos de três a cinco vezes ao dia, em pequenas porções soltas no meio da coluna d'água.",
+      "behaviour": "Pacífico com a maioria dos peixes e não mexe em corais nem invertebrados. Não tolera outros blênios-dente-de-sabre nem peixes finos de formato parecido, a não ser em aquários grandes. Os adultos formam casais e desovam num buraco, onde o macho guarda os ovos adesivos; as larvas são planctônicas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

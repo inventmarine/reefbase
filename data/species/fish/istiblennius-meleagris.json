@@ -1,0 +1,103 @@
+{
+  "id": "istiblennius-meleagris",
+  "profile": "curated",
+  "scientific_name": "Istiblennius meleagris",
+  "authority": "(Valenciennes, 1836)",
+  "rank": "species",
+  "worms_aphia_id": 278381,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Peacock Rockskipper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Spot Blenny",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Istiblennius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "yes",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Spot Blenny"
+      ],
+      "summary": "Air-breathing rockskipper from the shores of northern Australia that grazes algae on wet rock. Needs a tight lid and a tank with algae to graze.",
+      "description": "A fish that can breathe air. This rockskipper lives on rocky and mangrove shores of northern Australia, from Queensland to Western Australia, in very shallow water along the shore, and it may even enter brackish or fresh water. Breathing air suits that life at the water's edge, where it grazes the algae growing on the rocks. That shoreline life is what sets it apart from the reef blennies usually seen in shops, and it is what keepers have to plan for: a fish built to skip across rock will also skip out of an open tank. Males and females can be told apart by the markings on their dorsal fins. It can be confused with other spotted Istiblennius and Blenniella rockskippers.",
+      "care": "For a keeper with a mature tank of at least 150 litres, rock that grows algae, and a cover with no gaps. Every specimen sold is wild-collected. Two problems come up most often: jumping out of uncovered tanks and slow starvation where there is too little algae to graze, so close every opening and offer seaweed from the first day. Some individuals pick at corals or clam mantles when underfed. Keep one per tank unless you have a pair in a large system, and give it holes and ledges near the surface to perch on.",
+      "feeding": "A grazer that scrapes algae and the small life in it from rock all day. Give nori or other marine seaweed on a clip, spirulina pellets and frozen foods with plant content, along with some thawed mysis, two or three times a day. Regular feeding keeps it away from corals.",
+      "behaviour": "Peaceful with fish of other shapes, but it defends its perch and shelter against other rockskippers and blennies. In the wild pairs lay adhesive eggs on hard surfaces, and the larvae drift in the plankton before settling on the shore."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-de-pintas-azuis"
+      ],
+      "summary": "Blênio-saltador do litoral do norte da Austrália que respira ar e pasta algas em rochas molhadas. Precisa de tampa bem fechada e de algas para pastar.",
+      "description": "Um peixe que consegue respirar ar. Este blênio-saltador vive em costões rochosos e manguezais do norte da Austrália, de Queensland à Austrália Ocidental, em água muito rasa junto à costa, e talvez entre até em água salobra ou doce. Respirar ar combina com essa vida na beira d'água, onde ele pasta as algas que crescem nas rochas. Essa vida no costão o diferencia dos blênios de recife que costumam aparecer nas lojas, e é para isso que o aquarista precisa se planejar: um peixe feito para pular entre rochas também pula para fora de um aquário aberto. Machos e fêmeas se distinguem pelas marcas na nadadeira dorsal. Pode ser confundido com outros blênios-saltadores pintados dos gêneros Istiblennius e Blenniella.",
+      "care": "Para quem tem um aquário maduro de pelo menos 150 litros, rochas com algas e uma tampa sem frestas. Todos os exemplares vendidos são coletados na natureza. Dois problemas aparecem com mais frequência: saltos em aquários sem tampa e definhamento lento quando há pouca alga para pastar, então feche todas as aberturas e ofereça alga desde o primeiro dia. Alguns indivíduos beliscam corais ou o manto de tridacnas quando estão com fome. Mantenha um por aquário, a não ser que seja um casal num sistema grande, e ofereça buracos e saliências perto da superfície para ele se empoleirar.",
+      "feeding": "Pastador que raspa algas e a pequena fauna que vive nelas o dia inteiro. Ofereça nori ou outra alga marinha presa num clipe, ração com espirulina e congelados com conteúdo vegetal, além de um pouco de mysis descongelado, duas ou três vezes ao dia. Alimentação regular o mantém longe dos corais.",
+      "behaviour": "Pacífico com peixes de outro formato, mas defende o poleiro e o abrigo contra outros blênios-saltadores e blênios. Na natureza, os casais põem ovos adesivos em superfícies duras, e as larvas vivem no plâncton antes de se fixar no costão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

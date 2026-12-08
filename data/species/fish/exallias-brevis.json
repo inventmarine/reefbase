@@ -1,0 +1,102 @@
+{
+  "id": "exallias-brevis",
+  "profile": "curated",
+  "scientific_name": "Exallias brevis",
+  "authority": "(Kner, 1868)",
+  "rank": "species",
+  "worms_aphia_id": 219286,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Shortbodied Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Honeycomb Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Leopard Blenny",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Exallias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_sps",
+      "nips_corals"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leopard Blenny"
+      ],
+      "summary": "Coral-eating combtooth blenny that bites living tissue from stony corals. It seldom adapts to aquarium food and is not reef safe.",
+      "description": "The only species in its genus, and a blenny that lives on coral rather than algae. It perches among Acropora, Pocillopora, Porites, Montipora and fire coral on the reef edge and bites off living coral tissue, leaving small round pale scars that are easy to mistake for coral disease or bleaching. A blenny usually moves on and lets a bitten patch heal before feeding there again. Males go further when they breed: they graze a patch of coral bare and use it as their nest site. It lives on clear coastal and outer reefs, often in bays and semi-exposed spots, mostly between 3 and 8 m, from the Red Sea and South Africa to Hawaii, the Marquesas and the Society Islands. For aquarists it is mainly a lesson in checking a fish's diet before buying it: the same feeding habit that makes it interesting on the reef makes it very hard to keep.",
+      "care": "Expert only, and best left on the reef. Every specimen sold is wild-collected, and most never accept prepared food, so they slowly starve in ordinary aquariums. A keeper who still tries needs a mature system of at least 300 litres, a steady supply of fast-growing stony corals that can be sacrificed to it, and a close eye on its body condition from the first day. In a reef tank it grazes small-polyp stony corals and can damage other corals too, so it is not reef safe. Keep one per tank. Use a lid or mesh cover, since combtooth blennies jump.",
+      "feeding": "A corallivore that takes bites of coral tissue and polyps throughout the day. A few individuals learn to eat thawed mysis or frozen mixes, but this cannot be relied on; offer small portions several times a day and keep live stony coral available for grazing. A pinched belly means it is not getting enough.",
+      "behaviour": "Leaves other fish alone but defends its patch of coral, and two of the same species fight. On the reef pairs spawn in the male's grazed nest patch, where the adhesive eggs are fixed to the hard surface; the larvae are planktonic."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-leopardo"
+      ],
+      "summary": "Blênio que come corais vivos, arrancando tecido de corais duros. Raramente se adapta à comida de aquário e não é seguro para recife.",
+      "description": "Único representante do seu gênero, é um blênio que vive de coral e não de algas. Fica pousado entre Acropora, Pocillopora, Porites, Montipora e coral-de-fogo na borda do recife e arranca pedaços de tecido vivo, deixando pequenas cicatrizes claras e redondas que lembram doença ou branqueamento. Em geral, ele muda de lugar e deixa a área mordida se recuperar antes de voltar a comer ali. Na reprodução, os machos vão além: raspam até o esqueleto uma área de coral e a usam como ninho. Vive em recifes costeiros e externos de água clara, muitas vezes em baías e locais semiexpostos, principalmente entre 3 e 8 m, do mar Vermelho e da África do Sul até o Havaí, as Marquesas e as ilhas da Sociedade. Para o aquarista, é sobretudo uma lição sobre conferir a dieta antes de comprar um peixe: o mesmo hábito alimentar que o torna interessante no recife o torna muito difícil de manter.",
+      "care": "Só para especialistas, e o melhor lugar para ele é o recife. Todos os exemplares vendidos são coletados na natureza, e a maioria nunca aceita alimento preparado, definhando aos poucos em aquários comuns. Quem ainda assim tentar precisa de um sistema maduro de pelo menos 300 litros, de um estoque constante de corais duros de crescimento rápido que possam ser sacrificados e de atenção à condição do corpo desde o primeiro dia. Num aquário de recife, ele come corais SPS e pode danificar outros corais, então não é seguro para recife. Mantenha um por aquário. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Coralívoro que arranca tecido e pólipos de corais ao longo do dia. Alguns indivíduos aprendem a comer mysis descongelado ou misturas congeladas, mas não dá para contar com isso; ofereça porções pequenas várias vezes ao dia e mantenha corais duros vivos à disposição. Barriga funda é sinal de que não está comendo o suficiente.",
+      "behaviour": "Não mexe com outros peixes, mas defende o seu pedaço de coral, e dois da mesma espécie brigam. No recife, os casais desovam no ninho raspado pelo macho, onde os ovos adesivos ficam presos à superfície dura; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

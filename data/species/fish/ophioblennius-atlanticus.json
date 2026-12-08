@@ -1,0 +1,94 @@
+{
+  "id": "ophioblennius-atlanticus",
+  "profile": "curated",
+  "scientific_name": "Ophioblennius atlanticus",
+  "authority": "(Valenciennes, 1836)",
+  "rank": "species",
+  "worms_aphia_id": 126769,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Devilfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ophioblennius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ],
+    "max_size_cm": 13
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Blenny"
+      ],
+      "summary": "Eastern Atlantic relative of the redlip blenny: a bold, territorial algae grazer with two long canines. Rarely traded; needs a big rocky tank.",
+      "description": "A grazer with a fighter's teeth. Behind its comb of fine scraping teeth this blenny carries two long, sharp canines, and FishBase notes that it can bite hard; it uses them to defend a patch of rock against other algae eaters. Males go further in caring for their eggs: fleshy pads on the spines of the anal fin release a mucus with antimicrobial action, which they wipe over the clutch they guard. Its life history is unusual too: the larvae drift in open water with fang-like teeth for catching plankton and only grow the grazing comb teeth when they settle on the reef. Under current taxonomy this species lives in the eastern Atlantic, from the Azores, Madeira and the Canary Islands to West Africa between Senegal and Angola, and on Atlantic oceanic islands, on shallow rock and reef with strong wave action; it has also turned up in the central Mediterranean. It is rarely traded. The fish sold as redlip blennies come from the Caribbean and are Ophioblennius macclurei, and the Brazilian population is Ophioblennius trinitatis; it is easily confused with both.",
+      "care": "For a keeper with a mature tank of at least 200 litres, plenty of rock covered in film algae, and strong water movement. Any specimen offered is wild-collected. The usual failure is mixing it with the wrong fish: it attacks other blennies and bottom-dwellers of similar shape, and in a small tank it keeps them hiding or worse. Keep only one, add it last, and avoid small gobies and other blennies. A lid is needed: these blennies jump between tide pools in the wild and will jump from an open tank. It is reported to nip stony corals and clam mantles at times, so it is a fish for a robust reef or a fish-only tank with live rock. It grows to about 13 cm in aquariums and up to 19 cm in the wild.",
+      "feeding": "A grazer of filamentous algae and detritus. A tank with natural algae growth is the safest home; add nori or other marine seaweed on a clip every day and spirulina-based pellets and frozen herbivore blends two or three times a day. A sunken belly means it is not finding enough to graze.",
+      "behaviour": "Highly territorial: it perches in the open on its rock and chases any fish that grazes or rests near it, with other blennies treated worst. It leaves open-water fish of different shape mostly alone. Pairs form to breed; the female lays sticky eggs in the male's hole and he guards them until they hatch into planktonic larvae."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-negro"
+      ],
+      "summary": "Parente do blênio-macaco no Atlântico leste: pastador valente e territorial, com dois caninos longos. Raro no comércio; precisa de aquário grande.",
+      "description": "Um pastador com dentes de lutador. Atrás da fileira de dentinhos finos que usa para raspar algas, este blênio carrega dois caninos longos e afiados, e a FishBase registra que ele pode morder com força; ele os usa para defender o seu pedaço de rocha contra outros comedores de algas. Os machos vão além no cuidado com os ovos: almofadas carnosas nos espinhos da nadadeira anal liberam um muco com ação antimicrobiana, que eles passam sobre a postura que guardam. A história de vida também é curiosa: as larvas vivem na água aberta com dentes em forma de presa para capturar plâncton e só ganham os dentes de pente para pastar quando se fixam no recife. Pela taxonomia atual, esta espécie vive no Atlântico leste, dos Açores, da Madeira e das Canárias até a África Ocidental entre o Senegal e Angola, e em ilhas oceânicas do Atlântico, em rochas e recifes rasos com muita arrebentação; também já apareceu no Mediterrâneo central. É raro no comércio. Os peixes vendidos como redlip blenny vêm do Caribe e são Ophioblennius macclurei, e a população brasileira é Ophioblennius trinitatis; é fácil confundi-lo com os dois.",
+      "care": "Para quem tem um aquário maduro de pelo menos 200 litros, com bastante rocha coberta de película de algas e boa movimentação de água. Qualquer exemplar à venda é selvagem. O erro mais comum é juntá-lo com os peixes errados: ele ataca outros blênios e peixes de fundo de formato parecido, e num aquário pequeno os mantém escondidos ou pior. Mantenha só um, coloque-o por último e evite góbios pequenos e outros blênios. A tampa é obrigatória: na natureza esses blênios saltam de uma poça de maré para outra e pulam de aquários abertos. Há relatos de que às vezes belisca corais duros e o manto de tridacnas, então é peixe para um reef robusto ou para um aquário só de peixes com rocha viva. Chega a uns 13 cm em aquário e até 19 cm na natureza.",
+      "feeding": "Pasta algas filamentosas e detritos. Um aquário com algas crescendo naturalmente é o lar mais seguro; ofereça todos os dias nori ou outra alga marinha num clipe e ração com espirulina e congelados para herbívoros duas ou três vezes ao dia. Barriga afundada indica que ele não está achando o que pastar.",
+      "behaviour": "Muito territorial: fica empoleirado à vista na sua rocha e expulsa qualquer peixe que paste ou descanse por perto, e trata outros blênios pior ainda. Em geral deixa em paz peixes de coluna d'água de outro formato. Forma casais para reproduzir; a fêmea põe ovos adesivos no buraco do macho, e ele os guarda até eclodirem larvas que vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

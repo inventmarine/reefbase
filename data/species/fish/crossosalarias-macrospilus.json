@@ -1,0 +1,101 @@
+{
+  "id": "crossosalarias-macrospilus",
+  "profile": "curated",
+  "scientific_name": "Crossosalarias macrospilus",
+  "authority": "Smith-Vaniz & Springer, 1971",
+  "rank": "species",
+  "worms_aphia_id": 280437,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "One Spot Blenny",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Big Spot Blenny",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Crossosalarias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Triplespot Blenny"
+      ],
+      "summary": "Algae-grazing combtooth blenny from the western Pacific that perches on rock and hops between grazing spots. Needs a mature tank with film algae.",
+      "description": "The only member of its genus, this combtooth blenny was described in 1971. It lives on seaward reefs and on shallow, semi-exposed reefs of hard coral and rock where algae grows thickly, from 1 to about 25 m but mostly in the top 10 m. Its range covers the western Pacific from southern Japan and Vietnam through the Philippines, Indonesia and Palau to Australia, New Caledonia, Fiji, Samoa and Tonga. Like other rock-dwelling blennies it rests propped on its fins, moves in short hops and scrapes the algae film from hard surfaces, then retreats into a hole in the rock. For reef keepers it offers the same appeal as other grazing blennies: an active bottom fish with plenty of character that works over the rockwork all day.",
+      "care": "For a keeper with an established reef of at least 100 litres whose rock already carries a film of algae. Every specimen sold is wild-collected. The most common failure is starvation in a new or very clean tank, so add it only to a mature system and offer seaweed from the first day. Give it holes and ledges in the rockwork to claim as a home. Keep one per tank unless you have a true pair and plenty of space; it is quarrelsome with other blennies and fish of similar shape. Corals and invertebrates are left alone. A lid or mesh cover is wise, as combtooth blennies jump.",
+      "feeding": "A grazer that picks algae off rock and glass for much of the day. Supplement the natural growth with nori or other marine seaweed on a clip, spirulina-based pellets and a frozen blend with plant content, two or three times a day. Watch its belly in the first weeks to make sure it is eating enough.",
+      "behaviour": "Calm with most tankmates of different shape, but it defends its perch and hole against other blennies and similar bottom fish. In the wild pairs spawn on hard surfaces, the adhesive eggs stay fixed until they hatch, and the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-de-três-manchas"
+      ],
+      "summary": "Blênio pastador de algas do Pacífico ocidental que fica pousado na rocha e pula de um ponto de pasto a outro. Precisa de aquário maduro com algas.",
+      "description": "Único membro do seu gênero, este blênio foi descrito em 1971. Vive em recifes externos e em recifes rasos e semiexpostos de coral duro e rocha onde as algas crescem bastante, de 1 a cerca de 25 m, mas principalmente nos primeiros 10 m. Sua distribuição cobre o Pacífico ocidental, do sul do Japão e do Vietnã, passando pelas Filipinas, Indonésia e Palau, até a Austrália, a Nova Caledônia, Fiji, Samoa e Tonga. Como outros blênios de rocha, descansa apoiado nas nadadeiras, se desloca aos pulinhos e raspa a película de algas das superfícies duras, depois se recolhe num buraco da rocha. Para o aquarista, tem o mesmo atrativo de outros blênios pastadores: um peixe de fundo ativo e cheio de personalidade que percorre as rochas o dia inteiro.",
+      "care": "Para quem tem um recife estabelecido de pelo menos 100 litros, com rochas já cobertas por uma película de algas. Todos os exemplares vendidos são coletados na natureza. O problema mais comum é a fome num aquário novo ou limpo demais, então coloque-o só num sistema maduro e ofereça alga desde o primeiro dia. Monte a rocha com buracos e saliências para ele escolher uma casa. Mantenha um por aquário, a não ser que seja um casal num aquário espaçoso; ele briga com outros blênios e com peixes de formato parecido. Não mexe em corais nem em invertebrados. Tampa ou tela é recomendável, porque blênios saltam.",
+      "feeding": "Pastador que tira algas da rocha e do vidro boa parte do dia. Complemente o que cresce no aquário com nori ou outra alga marinha presa num clipe, ração com espirulina e um congelado com conteúdo vegetal, duas ou três vezes ao dia. Observe a barriga nas primeiras semanas para ter certeza de que está comendo o bastante.",
+      "behaviour": "Tranquilo com a maioria dos peixes de outro formato, mas defende o poleiro e o buraco contra outros blênios e peixes de fundo parecidos. Na natureza, os casais desovam em superfícies duras, os ovos adesivos ficam presos até eclodir e as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
