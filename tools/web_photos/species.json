@@ -8166,6 +8166,91 @@
     "purple pseudochromis"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudochromis-fridmani",
+   "base": "Pseudochromis fridmani orchid dottyback",
+   "colour_term": "orchid dottyback",
+   "match": [
+    "fridmani",
+    "orchid dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-aldabraensis",
+   "base": "Pseudochromis aldabraensis neon dottyback",
+   "colour_term": "neon dottyback",
+   "match": [
+    "aldabraensis",
+    "neon dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-springeri",
+   "base": "Pseudochromis springeri dottyback",
+   "colour_term": "springeri dottyback",
+   "match": [
+    "springeri",
+    "blue-striped dottyback",
+    "blue striped dottyback",
+    "bluelined dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-flavivertex",
+   "base": "Pseudochromis flavivertex sunrise dottyback",
+   "colour_term": "sunrise dottyback",
+   "match": [
+    "flavivertex",
+    "sunrise dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-fuscus",
+   "base": "Pseudochromis fuscus dusky dottyback",
+   "colour_term": "dusky dottyback",
+   "match": [
+    "fuscus",
+    "dusky dottyback",
+    "yellow dottyback",
+    "brown dottyback"
+   ],
+   "filters": "yellow:Yellow,brown:Brown",
+   "queries": {
+    "yellow": "Pseudochromis fuscus yellow dottyback"
+   }
+  },
+  {
+   "id": "pseudochromis-dilectus",
+   "base": "Pseudochromis dilectus dottyback",
+   "colour_term": "dilectus dottyback",
+   "match": [
+    "dilectus",
+    "dilectis"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-aldabraensis-x-springeri",
+   "base": "black neon dottyback",
+   "colour_term": "black neon dottyback",
+   "match": [
+    "black neon"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-fridmani-x-sankeyi",
+   "base": "electric indigo dottyback",
+   "colour_term": "indigo dottyback",
+   "match": [
+    "indigo"
+   ],
+   "filters": ""
   }
  ]
 }
