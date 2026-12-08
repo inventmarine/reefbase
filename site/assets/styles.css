@@ -536,7 +536,7 @@ body.wp-noscroll { overflow: hidden; }
 /* sectioned category listing (invertebrates): one section per group */
 .lsec { margin: 4px 0 34px; }
 .lsec .panel-head h2 { font: 800 22px var(--display); color: var(--navy); }
-.lsec .panel-head h2 small { font: 600 14px var(--body, inherit); color: var(--muted); margin-left: 4px; }
+.lsec .panel-head h2 small { font: 600 14px var(--body); color: var(--muted); margin-left: 4px; }
 
 /* genus link inside the scientific name */
 .sci .genus-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
@@ -545,3 +545,8 @@ body.wp-noscroll { overflow: hidden; }
 #genus .pill.cat { display: none; }
 #genus .card .nm { font-size: 15px; }
 #genus .card .sci { font-size: 13px; }
+.title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.title-row h1 { min-width: 0; }
+.share { flex: none; display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; padding: 7px 13px; border: 1px solid #cfc6b4; border-radius: 999px; background: rgba(255, 255, 255, .7); color: var(--navy); font: 600 13px var(--body); cursor: pointer; }
+.share svg { color: var(--teal); }
+.share:hover { background: #fff; border-color: var(--teal); }

@@ -34,6 +34,8 @@ jobs:
           elif [ "${{ github.event.before }}" != "" ] && git cat-file -e "${{ github.event.before }}" 2>/dev/null; then BASE="${{ github.event.before }}";
           else BASE="HEAD~1"; fi
           python3 scripts/update_api.py --check --base-ref "$BASE"
+      # Link-preview pages (s/<id>/) and their images (og/<id>.jpg); generated at deploy time, not committed.
+      - run: pip install --quiet pillow && python3 scripts/build_share_pages.py --out "$RUNNER_TEMP/share-check"
 
   deploy:
     needs: check
@@ -51,6 +53,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the link-preview pages
+        run: pip install --quiet pillow && python3 scripts/build_share_pages.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
