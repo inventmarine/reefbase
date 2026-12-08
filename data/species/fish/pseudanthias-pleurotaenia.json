@@ -106,5 +106,25 @@
       "behaviour": "Pacífico com peixes de outras famílias e seguro com corais e invertebrados. Machos estabelecidos se exibem o tempo todo e podem perseguir planctívoros menores para longe da área de alimentação. No harém o macho controla as fêmeas, e uma fêmea pode mudar de sexo se ele morre. Mantenha um macho por aquário, a não ser em sistemas muito grandes."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "pseudanthias-pleurotaenia-hero-01",
+      "role": "hero",
+      "file": "media/pseudanthias-pleurotaenia/hero-01-bbd5a15b.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female squareback anthias swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anthias pleurotaenia nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
