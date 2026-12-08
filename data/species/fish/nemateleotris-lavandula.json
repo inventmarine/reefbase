@@ -1,0 +1,100 @@
+{
+  "id": "nemateleotris-lavandula",
+  "profile": "curated",
+  "scientific_name": "Nemateleotris lavandula",
+  "authority": "Tea & Larson, 2023",
+  "rank": "species",
+  "worms_aphia_id": 1651596,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Helfrichi Firefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Helfrich's Firefish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Nemateleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "coral_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lavender-blushed Dartfish"
+      ],
+      "summary": "Deep-reef firefish of the western and central Pacific, long sold as the Helfrichi firefish. Shy plankton picker that needs calm company and a lid.",
+      "description": "This fish was in aquariums long before it had a name of its own. Until 2023 it was treated as Helfrich's dartfish, Nemateleotris helfrichi; the holotype and several paratypes of the new species were even part of the 1973 type series of that species. Tea and Larson separated the two using DNA and colour in life, and gave the name lavandula, after the lavender plant, to the western and central Pacific population. Two of their paratypes were aquarium fish collected at Kwajalein in the Marshall Islands, and the yellow-headed fish sold as Helfrichi firefish from Micronesia fit the new species, while N. helfrichi in the strict sense is known only from French Polynesia and the Cook Islands. It ranges from southern Japan, Taiwan and the northern Philippines across Micronesia to Fiji, Samoa and Tonga. It lives at 25 to 100 metres, hovering over seaward sand channels and rubble pans beside reefs and diving into a hole when disturbed. It is confused with N. helfrichi and with the purple firefish, Nemateleotris decora.",
+      "care": "Best for a keeper with some reef experience and a settled tank of 75 litres or more, with a lid that has no gaps, since firefish jump. Every fish sold is wild-collected from deep water, and a new fish needs quiet surroundings and small, frequent meals while it settles. The usual failure is a fish that stays hidden and stops eating because of a bold tankmate, so pick small, calm companions and leave out dottybacks, large damsels and pushy wrasses. Give it small holes and crevices in the rock close to the sand. Keep a single fish or a pair bought together; unrelated adults fight. Moderate flow is enough.",
+      "feeding": "A plankton feeder. Offer thawed mysis, brine shrimp and finely chopped frozen seafood, adding small pellets or flakes once it feeds well, in small portions three to five times a day. It takes food that drifts past its shelter, so feed where it can reach first. Poorly fed fish lose colour.",
+      "behaviour": "Peaceful with other species and safe with corals and invertebrates. Very shy at first and quick to dart into its hole. Pairs stay close and share a shelter, while unpaired fish of its own kind chase each other, and it may quarrel with other firefish. It spends the night inside its shelter."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lavender-blushed Dartfish"
+      ],
+      "summary": "Firefish de recife profundo do Pacífico ocidental e central, vendido por anos como Helfrichi. Tímido, come plâncton e pede vizinhos calmos e tampa.",
+      "description": "Este peixe já estava nos aquários muito antes de ganhar nome próprio. Até 2023 era tratado como Nemateleotris helfrichi; o holótipo e vários parátipos da espécie nova faziam parte até da série-tipo de 1973 daquela espécie. Tea e Larson separaram as duas com base em DNA e na cor em vida e deram o nome lavandula, da planta lavanda, à população do Pacífico ocidental e central. Dois dos parátipos eram peixes de aquário coletados em Kwajalein, nas Ilhas Marshall, e os peixes de cabeça amarela vendidos como Helfrichi firefish vindos da Micronésia correspondem à espécie nova, enquanto N. helfrichi no sentido estrito só é conhecido da Polinésia Francesa e das Ilhas Cook. Ocorre do sul do Japão, Taiwan e norte das Filipinas, passando pela Micronésia, até Fiji, Samoa e Tonga. Vive entre 25 e 100 metros, pairando sobre canais de areia voltados para o mar aberto e áreas de cascalho junto aos recifes e mergulhando num buraco quando incomodado. É confundido com N. helfrichi e com o purple firefish, Nemateleotris decora.",
+      "care": "Indicado para quem já tem alguma experiência com reef e um aquário estável a partir de 75 litros, com tampa sem frestas, porque os firefish saltam. Todos os exemplares à venda são coletados em águas profundas, e o peixe novo precisa de sossego e de refeições pequenas e frequentes enquanto se adapta. A falha mais comum é ele ficar escondido e parar de comer por causa de um vizinho atrevido, então escolha companheiros pequenos e calmos e deixe de fora pseudocromídeos, donzelas grandes e bodiões insistentes. Ofereça pequenos buracos e fendas na rocha perto da areia. Mantenha um só ou um casal comprado junto; adultos sem vínculo brigam. Fluxo moderado basta.",
+      "feeding": "Comedor de plâncton. Ofereça mysis e artêmia descongelados e frutos do mar congelados bem picados, acrescentando ração em grânulos pequenos ou flocos quando já estiver comendo bem, em porções pequenas de três a cinco vezes ao dia. Ele pega a comida que passa diante do abrigo, então alimente onde ele chegue primeiro. Peixes mal alimentados perdem a cor.",
+      "behaviour": "Pacífico com outras espécies e seguro com corais e invertebrados. Muito tímido no começo e rápido para se enfiar na toca. Casais ficam juntos e dividem o abrigo, enquanto peixes da mesma espécie sem par se perseguem, e ele pode brigar com outros firefish. Passa a noite dentro do abrigo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "centropyge-eibli-x-flavissima",
+  "profile": "curated",
+  "scientific_name": "Centropyge eibli x flavissima",
+  "rank": "hybrid",
+  "hybrid_of": [
+    "centropyge-eibli",
+    "centropyge-flavissima"
+  ],
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Tigerpyge",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Eibli x Lemonpeel Hybrid Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tigerpyge Angelfish"
+      ],
+      "summary": "A natural hybrid of the eibli and lemonpeel angelfish from Christmas Island and the Cocos (Keeling) Islands. Uncommon, with the care of its parents.",
+      "description": "This fish exists because two species meet at a few remote islands. At Christmas Island and the Cocos (Keeling) Islands in the eastern Indian Ocean, the eibli angelfish shares the reef with the Indian Ocean form of the lemonpeel, and the two interbreed; their offspring are sold as the Tigerpyge. A genetic study published in 2017 found that these island lemonpeels differ from the Pacific lemonpeel and described them as a separate species, Centropyge cocosensis, so strictly speaking that is the lemonpeel parent of the Tigerpyge, although the trade still labels the cross eibli x flavissima. Hybrids vary a great deal from fish to fish. Once a great rarity, it has been found in larger numbers since about 2009 and is mostly exported through Java and Bali. The fish sold are wild-collected. It is most often confused with the eibli angelfish and with other Centropyge hybrids.",
+      "care": "Care is the same as for its parents: a mature tank of at least 300 litres with plenty of rock to graze, caves to retreat into and room to claim a territory. Quarantine it and make sure it is eating before it goes into the display, because a wild-collected hybrid is hard to replace. Like both parents it may nip clam mantles, LPS corals and zoanthids. Keep it as the only dwarf angel in the tank.",
+      "feeding": "Feed it like an eibli or a lemonpeel: nori and other marine algae, an angelfish pellet or flake, and thawed mysis or mixed marine frozen food, two or three times a day. Rock with an algae film gives it something to graze between meals.",
+      "behaviour": "Expect the temperament of a large dwarf angel: watchful at first, then territorial toward other dwarf angels and fish of similar shape. Keep a single fish; mixing it with either parent species or other Centropyge leads to fights."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo tigerpyge"
+      ],
+      "summary": "Híbrido natural do anjo eibli com o anjo lemonpeel, da Ilha Christmas e das Ilhas Cocos (Keeling). Pouco comum, com os cuidados dos pais.",
+      "description": "Este peixe existe porque duas espécies se encontram em algumas ilhas remotas. Na Ilha Christmas e nas Ilhas Cocos (Keeling), no leste do Oceano Índico, o anjo eibli divide o recife com a forma do lemonpeel do Índico, e os dois cruzam; os filhotes são vendidos como Tigerpyge. Um estudo genético publicado em 2017 mostrou que esses lemonpeel das ilhas são diferentes do lemonpeel do Pacífico e os descreveu como uma espécie à parte, Centropyge cocosensis, então, a rigor, é essa a espécie-mãe do lado lemonpeel, embora o comércio continue chamando o cruzamento de eibli x flavissima. Os híbridos variam bastante de um peixe para outro. Antes uma grande raridade, passou a ser encontrado em maior número a partir de 2009, mais ou menos, e é exportado principalmente por Java e Bali. Os peixes vendidos são coletados na natureza. É confundido principalmente com o anjo eibli e com outros híbridos de Centropyge.",
+      "care": "Os cuidados são os mesmos dos pais: aquário maduro de pelo menos 300 litros, com bastante rocha para pastar, tocas para se abrigar e espaço para formar território. Faça quarentena e confirme que ele está comendo antes de ir para o aquário principal, porque um híbrido selvagem é difícil de repor. Como os dois pais, pode beliscar o manto de tridacnas, corais LPS e zoantídeos. Mantenha-o como único anjo anão do aquário.",
+      "feeding": "Alimente como um eibli ou um lemonpeel: nori e outras algas marinhas, ração em grânulos ou flocos para peixe-anjo, e mysis ou congelados marinhos variados, duas ou três vezes ao dia. Rocha com película de algas dá a ele o que pastar entre as refeições.",
+      "behaviour": "Tem o temperamento de um anjo anão grande: atento no início, depois territorial com outros anjos anões e peixes de formato parecido. Mantenha um só; juntá-lo com qualquer uma das espécies-mãe ou com outros Centropyge acaba em briga."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

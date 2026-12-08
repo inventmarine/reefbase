@@ -1,0 +1,92 @@
+{
+  "id": "chromis-weberi",
+  "profile": "curated",
+  "scientific_name": "Chromis weberi",
+  "authority": "Fowler & Bean, 1928",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Webers Chromis",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 13.5,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Weber's Chromis"
+      ],
+      "summary": "Indo-Pacific chromis of passes and steep outer reef slopes; a peaceful open-water fish for a large reef tank.",
+      "description": "Its name honours Max Weber, the German-born Dutch zoologist who directed the Zoological Museum in Amsterdam, and it ranges from the Red Sea and East Africa across the Indian Ocean and the Pacific to the Line Islands, north to southern Japan and south to New Caledonia. Unlike lagoon chromis that shelter in a single coral head, it lives where water moves: in reef passes and on steep outer slopes, from about 3 to 40 m, alone or in groups of a few to many fish. For reef keepers it is a larger relative of the green chromis that fills the open water of a big tank and leaves corals and invertebrates alone.",
+      "care": "A hardy fish for a cycled reef or fish-only tank of 250 litres or more, with strong flow, a long open swimming area and rockwork to hide in at night. Every fish on sale is wild-collected, so quarantine new fish for white spot and marine velvet. Keep a single fish, or five or more added at the same time, preferably an odd number, in a large tank. The usual problem is a shrinking group: as the fish grow, the top one or two keep chasing the rest until the weakest stop feeding.",
+      "feeding": "An open-water plankton eater. Offer small meals three to five times a day: marine flake, small pellets and thawed frozen mysis, brine shrimp and mixed meaty foods. Frequent small feedings keep it well conditioned and reduce chasing at mealtimes.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. Groups have a pecking order that grows stronger as the fish mature. In the wild pairs form to spawn and the male guards and fans the eggs on the bottom. Captive rearing has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis de Weber",
+        "Weber's chromis"
+      ],
+      "summary": "Chromis do Indo-Pacífico que vive em passagens e encostas íngremes de recife; peixe pacífico de água aberta para aquário reef grande.",
+      "description": "O nome homenageia Max Weber, zoólogo holandês nascido na Alemanha que dirigiu o Museu Zoológico de Amsterdã, e a espécie ocorre do mar Vermelho e da África Oriental, pelo oceano Índico e pelo Pacífico, até as ilhas Line, ao norte até o sul do Japão e ao sul até a Nova Caledônia. Ao contrário dos chromis de laguna que se abrigam numa única cabeça de coral, vive onde a água corre: em passagens do recife e em encostas externas íngremes, de cerca de 3 a 40 m, sozinho ou em grupos de poucos a muitos peixes. Para o aquarista, é um parente maior do Chromis verde, que ocupa a água aberta de um aquário grande e não mexe com corais nem invertebrados.",
+      "care": "Peixe resistente para um aquário marinho ciclado, reef ou só de peixes, a partir de 250 litros, com bom fluxo, uma área longa livre para nadar e rochas para se esconder à noite. Todos os exemplares à venda são coletados na natureza, então faça quarentena contra ictio e oodínio. Mantenha um peixe sozinho, ou cinco ou mais colocados ao mesmo tempo, de preferência em número ímpar, num aquário grande. O problema mais comum é o grupo que encolhe: conforme crescem, o primeiro ou os dois primeiros da hierarquia perseguem os outros até os mais fracos pararem de comer.",
+      "feeding": "Comedor de plâncton da água aberta. Ofereça porções pequenas de três a cinco vezes ao dia: ração em flocos, grânulos pequenos e mysis, artêmia e mix carnívoro congelados e descongelados. Refeições pequenas e frequentes o mantêm em boa forma e diminuem as perseguições na hora de comer.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. Os grupos têm uma hierarquia que se acentua com a idade. Na natureza forma casais para desovar, e o macho guarda e ventila os ovos no fundo. A criação em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

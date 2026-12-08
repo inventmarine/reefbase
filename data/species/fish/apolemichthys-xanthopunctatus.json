@@ -1,0 +1,112 @@
+{
+  "id": "apolemichthys-xanthopunctatus",
+  "profile": "curated",
+  "scientific_name": "Apolemichthys xanthopunctatus",
+  "authority": "Burgess, 1973",
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "worms_aphia_id": 277566,
+  "other_names": [
+    {
+      "name": "Goldspotted Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gold-spangled Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gold Flake Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Apolemichthys"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Goldflake Angelfish"
+      ],
+      "summary": "A central Pacific angelfish from a few remote atolls, now also hatchery-raised. Large and territorial, but tried in reef tanks more often than most big angels.",
+      "description": "Its whole natural range is a scatter of remote central Pacific atolls, from the Gilbert Islands to the Line Islands, with records from Kapingamarangi, Nauru, Canton in the Phoenix Islands, Howland, Baker and Fanning. There it lives in channels, on outer reef slopes and along drop-offs, alone, in pairs or in small groups, and feeds on sponges and tunicates. For years it was a rare, costly fish in the hobby; it is now exported occasionally, and since 2016 a hatchery in Bali has produced captive-bred juveniles, which have never had to learn to forage on a reef. It is a willing partner in hybrids: crosses with the flagfin angelfish have appeared in the trade and been produced by hatcheries, and wild hybrids with the Griffis angelfish are collected where the two species meet in the Line Islands. It is confused mainly with those hybrids.",
+      "care": "Suits an aquarist with a large, established tank of at least 680 litres, with caves and overhangs and open space to swim. Most fish sold are wild-collected; captive-bred juveniles are offered from time to time and usually settle more easily and already eat prepared food. Wild fish should be eating before you buy them and need quarantine. Hobbyists often keep it in reef tanks with fewer problems than most large angels, but any individual may start picking at large-polyp stony corals, zoanthids or clam mantles, so it stays a with-caution fish. Keep one per tank, as the only Apolemichthys and preferably the only large angel, and move it with a container.",
+      "feeding": "An omnivore whose wild food is mostly sponges and tunicates. Feed two or three times a day with angelfish pellets or frozen angelfish food with sponge, mysis and other marine frozen foods, plus nori or other marine algae. Captive-bred fish usually take these foods from the start.",
+      "behaviour": "Confident once established. It is usually peaceful with unrelated tankmates of similar size but becomes territorial toward other angelfish, above all its own genus. Like other angelfish it starts as a female and may later change to male. Captive rearing is done by a commercial hatchery."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo goldflake"
+      ],
+      "summary": "Anjo de poucos atóis remotos do Pacífico central, hoje também criado em cativeiro. Grande e territorial, mas testado em reef mais que outros anjos.",
+      "description": "Toda a sua distribuição natural é um punhado de atóis remotos do Pacífico central, das ilhas Gilbert às ilhas Line, com registros em Kapingamarangi, Nauru, Canton (ilhas Fênix), Howland, Baker e Fanning. Ali vive em canais, encostas externas e paredões, sozinho, em casais ou em pequenos grupos, e se alimenta de esponjas e tunicados. Por anos foi um peixe raro e caro no hobby; hoje é exportado de vez em quando, e desde 2016 um criadouro em Bali produz jovens criados em cativeiro, que nunca precisaram aprender a buscar comida em um recife. Cruza com facilidade com parentes: híbridos com o anjo flagfin já apareceram no comércio e foram produzidos em criadouros, e híbridos naturais com o anjo griffis são coletados onde as duas espécies se encontram, nas ilhas Line. É confundido principalmente com esses híbridos.",
+      "care": "Indicado para quem tem um aquário grande e estável de pelo menos 680 litros, com tocas, saliências e espaço livre para nadar. A maioria dos peixes vendidos é coletada na natureza; jovens criados em cativeiro aparecem de tempos em tempos, costumam se adaptar com mais facilidade e já comem ração. Peixes selvagens devem estar comendo antes da compra e precisam de quarentena. Aquaristas costumam mantê-lo em aquário reef com menos problemas do que a maioria dos anjos grandes, mas qualquer exemplar pode começar a beliscar corais LPS, zoantídeos ou o manto de tridacnas, então continua sendo um peixe para reef com cautela. Mantenha um por aquário, como único Apolemichthys e de preferência único anjo grande, e transfira-o com um pote.",
+      "feeding": "Onívoro cuja comida natural são principalmente esponjas e tunicados. Alimente duas ou três vezes ao dia com ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, além de nori ou outras algas marinhas. Peixes criados em cativeiro costumam aceitar esses alimentos desde o início.",
+      "behaviour": "Confiante depois de adaptado. Costuma ser pacífico com companheiros de outras famílias e de tamanho parecido, mas fica territorial com outros peixes-anjo, sobretudo do mesmo gênero. Como outros peixes-anjo, nasce fêmea e pode virar macho mais tarde. A criação em cativeiro é feita por um criadouro comercial."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

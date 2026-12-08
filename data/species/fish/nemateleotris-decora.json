@@ -1,0 +1,114 @@
+{
+  "id": "nemateleotris-decora",
+  "profile": "curated",
+  "scientific_name": "Nemateleotris decora",
+  "authority": "Randall & Allen, 1973",
+  "rank": "species",
+  "worms_aphia_id": 219612,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Elegant Firefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Decorated Firefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Purple Dartfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Decorated Dartfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Decora Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Nemateleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Purple Firefish"
+      ],
+      "summary": "Graceful deep-reef dartfish that hovers by its hole and feeds on drifting plankton. Hardy and peaceful, but a jumper that needs a closed lid.",
+      "description": "This dartfish is monogamous: FishBase lists it so, and divers usually find two fish hovering over the same hole at the foot of a reef, often deeper than 25 metres on outer drop-offs where the current is moderate to strong. There they face into the flow and pick copepods and crustacean larvae out of the water, ready to vanish into the rubble at the first threat. In the aquarium it settles in well and feeds without fuss. Its classification is still in motion. Fish from the Indian Ocean were split off in 2013 as the exquisite firefish, Nemateleotris exquisita, a split that a 2023 review of the genus by Tea and Larson did not accept, and the same review shows wild fish that look like crosses with the firefish, Nemateleotris magnifica, from southern Japan. It is most often confused with those two species.",
+      "care": "Suits a first reef aquarium of 75 litres or more with a lid that closes every gap, because it jumps when startled. Every fish sold is wild-collected. Build the rockwork with small holes and crevices near the sand so it can claim one as its bolt-hole. Keep one fish or a pair bought together; two unrelated adults in the same tank usually fight until one is chased away. It shares a tank well with other calm fish, but dottybacks, large damsels and bold wrasses can keep it hiding for good. Moderate, steady flow lets it hover and feed the way it does in the wild.",
+      "feeding": "A plankton feeder that takes prepared food readily. Offer thawed mysis, brine shrimp and mixed frozen seafood, plus small pellets or flakes, in small portions three to five times a day. It eats food drifting past its shelter, so feed where it can reach the food before faster fish do. A fish that gets too little food fades and grows thin.",
+      "behaviour": "Peaceful towards other species and safe with corals and invertebrates. Shy at first, it spends more time in the open once it trusts its surroundings. A pair stays close and shares one hole; unpaired fish of its own kind, and sometimes other firefish, are chased off. It spends the night inside its shelter."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Purple Firefish"
+      ],
+      "summary": "Peixe-dardo elegante de recife profundo que paira junto à toca e come plâncton. Resistente e pacífico, mas salta e precisa de tampa fechada.",
+      "description": "Este peixe-dardo é monogâmico: o FishBase o classifica assim, e mergulhadores costumam encontrar dois peixes pairando sobre o mesmo buraco no pé do recife, muitas vezes abaixo de 25 metros, nas paredes externas onde a correnteza é de moderada a forte. Ali eles ficam de frente para o fluxo, catando copépodes e larvas de crustáceos na água, prontos para sumir no cascalho à primeira ameaça. No aquário se adapta bem e come sem dificuldade. Sua classificação ainda está em discussão. Os peixes do Oceano Índico foram separados em 2013 como Nemateleotris exquisita, separação que uma revisão do gênero feita por Tea e Larson em 2023 não aceitou, e essa mesma revisão mostra peixes selvagens do sul do Japão que parecem cruzamentos com o firefish, Nemateleotris magnifica. É confundido sobretudo com essas duas espécies.",
+      "care": "Serve para um primeiro aquário de recife a partir de 75 litros com tampa sem nenhuma fresta, porque salta quando se assusta. Todos os exemplares à venda são coletados na natureza. Monte a rocha com pequenos buracos e fendas perto da areia, para ele escolher a sua toca. Mantenha um só peixe ou um casal comprado junto; dois adultos sem vínculo no mesmo aquário costumam brigar até um ser expulso. Convive bem com outros peixes calmos, mas pseudocromídeos, donzelas grandes e bodiões atrevidos podem deixá-lo escondido para sempre. Um fluxo moderado e constante permite que ele paire e se alimente como faz na natureza.",
+      "feeding": "Comedor de plâncton que aceita bem alimento preparado. Ofereça mysis e artêmia descongelados, misturas congeladas de frutos do mar e ração em grânulos pequenos ou flocos, em porções pequenas, de três a cinco vezes ao dia. Ele pega a comida que passa diante do abrigo, então alimente num ponto onde ele chegue antes dos peixes mais rápidos. Um peixe mal alimentado desbota e emagrece.",
+      "behaviour": "Pacífico com outras espécies e seguro com corais e invertebrados. Tímido no começo, passa mais tempo à vista quando se sente seguro. O casal fica sempre próximo e divide a mesma toca; peixes da mesma espécie sem par, e às vezes outros firefish, são expulsos. Passa a noite dentro do abrigo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

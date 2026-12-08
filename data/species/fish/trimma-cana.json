@@ -1,0 +1,94 @@
+{
+  "id": "trimma-cana",
+  "profile": "curated",
+  "scientific_name": "Trimma cana",
+  "authority": "Winterbottom, 2004",
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Candy-cane Pygmy Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Striped Goby",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278491,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Trimma"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "copepods",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Striped Goby"
+      ],
+      "summary": "A tiny, peaceful pygmy goby that perches on stony corals; best in a calm, mature nano reef with small tankmates and small meals several times a day.",
+      "description": "Its scientific name is a small joke. When Richard Winterbottom described it in 2004, he made up the name cana from the first letters of the English words candy and cane, which is why FishBase calls it the candy-cane pygmy goby. In the wild it lives on steep outer reef slopes, usually between about 12 and 35 metres, resting alone or in small groups on the surface of hard corals, from the Philippines and Palau east through the Caroline Islands to the Marshall Islands and Fiji. It belongs to Trimma, a large genus of pygmy gobies, and is sold alongside its relative Trimma rubromaculatum. For reef keepers it is a quiet, visible perching fish for a peaceful nano reef with stony corals.",
+      "care": "For a keeper with an established, peaceful nano or reef tank of 75 litres or more. Every fish sold is collected from the wild. Stony corals and rock with many small ledges give it the perches it uses on the reef. Most losses come from predators, competition for food and unguarded intakes: keep it only with small, calm fish, cover pump and overflow openings, and make sure food reaches it. A pair or a small group added on the same day can live together. A lid is a sensible precaution.",
+      "feeding": "A tiny carnivore that picks copepods and other minute crustaceans from the water and the coral surface. Offer small foods such as baby brine shrimp, cyclops, copepods and finely chopped mysis two or three times a day. Mature rock with a good copepod population feeds it between meals. Large pieces of food are too big for it, so cut or choose foods to size.",
+      "behaviour": "Peaceful toward fish, corals and invertebrates. It perches on coral and rock, often in plain view, and moves only short distances to feed. In the wild it lives alone or in small groups, and several can share an aquarium when introduced together. Breeding in aquariums has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-pigmeu-de-listras-vermelhas"
+      ],
+      "summary": "Góbio-pigmeu pacífico e minúsculo que pousa em corais duros; ideal para um nano reef calmo e maduro, com companheiros pequenos e várias refeições pequenas.",
+      "description": "O nome científico dele é uma pequena brincadeira. Quando Richard Winterbottom o descreveu em 2004, inventou o nome cana juntando as primeiras letras das palavras inglesas candy e cane, a bengalinha listrada de doce, e por isso o FishBase o chama de candy-cane pygmy goby. Na natureza vive em encostas íngremes de recifes externos, em geral entre uns 12 e 35 metros, pousado sozinho ou em pequenos grupos sobre corais duros, das Filipinas e Palau, passando pelas Ilhas Carolinas, até as Ilhas Marshall e Fiji. Pertence a Trimma, um gênero grande de góbios-pigmeus, e é vendido ao lado do parente Trimma rubromaculatum. Para o aquarista, é um peixe tranquilo, que fica pousado à vista, para um nano reef pacífico com corais duros.",
+      "care": "Para quem tem um nano ou reef já estabelecido e tranquilo, a partir de 75 litros. Todo exemplar à venda é coletado na natureza. Corais duros e rochas com muitas saliências pequenas dão a ele os poleiros que usa no recife. A maioria das perdas vem de predadores, da disputa pela comida e de entradas sem proteção: mantenha-o só com peixes pequenos e calmos, cubra as aberturas da bomba e do overflow e confira se a comida chega até ele. Um casal ou um grupinho colocado no mesmo dia pode conviver. Tampa é uma precaução sensata.",
+      "feeding": "Pequeno carnívoro que cata copépodes e outros crustáceos minúsculos na água e na superfície dos corais. Ofereça alimentos miúdos, como náuplios de artêmia, cyclops, copépodes e mysis bem picado, duas ou três vezes ao dia. Rocha madura com boa população de copépodes o alimenta entre as refeições. Pedaços grandes não cabem na boca dele, então corte ou escolha alimentos do tamanho certo.",
+      "behaviour": "Pacífico com peixes, corais e invertebrados. Fica pousado em corais e rochas, muitas vezes à vista, e só se desloca um pouco para comer. Na natureza vive sozinho ou em pequenos grupos, e vários podem dividir o aquário se forem introduzidos juntos. Não há relato de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

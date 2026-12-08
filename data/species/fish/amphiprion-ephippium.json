@@ -1,0 +1,109 @@
+{
+  "id": "amphiprion-ephippium",
+  "profile": "curated",
+  "scientific_name": "Amphiprion ephippium",
+  "authority": "(Bloch, 1790)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Red Saddle Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Saddle Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Saddleback Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Palhaço ephippium",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Saddleback Clownfish"
+      ],
+      "summary": "Hardy clownfish from the Andaman Sea and nearby coasts that lives in bubble-tip and sebae anemones and can live for many years.",
+      "description": "A pair of these clownfish can be a long commitment: FishBase lists a reported age of 16 years. In the wild it is found only in the eastern Indian Ocean, from the Andaman and Nicobar Islands and Thailand to Malaysia, Sumatra and Java. There it lives in silty coastal water and sheltered bays where visibility is often poor, usually as a pair in a bubble-tip anemone (Entacmaea quadricolor) or a sebae anemone (Heteractis crispa). For reef keepers it is a robust fish with a big appetite, and it has been bred in captivity. It is easily confused with the tomato, cinnamon and Australian clownfish.",
+      "care": "An easy clownfish for a tank of 120 litres or more. Keep a single pair, and choose captive-bred fish where they are offered; wild-collected fish are sold too. An anemone is optional and the pair will claim a spot in the rockwork without one. If you want a host, the bubble-tip anemone is its natural partner and copes well with aquarium life; set the tank up for the anemone before adding it. The usual mistake is adding more clownfish later, which leads to steady fighting.",
+      "feeding": "Eats almost anything and feeds eagerly. Offer small portions two or three times a day: marine pellets or flakes, thawed frozen foods such as mysis and brine shrimp, and some algae-based food.",
+      "behaviour": "Usually lives in pairs. Like all clownfish, every fish starts as a male and the largest becomes the female, with the next largest as the breeding male. It defends its anemone or home spot against other clownfish and grows more territorial with age. Pairs lay their eggs on a hard surface close to the host, and the male guards and fans them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço ephippium"
+      ],
+      "summary": "Palhaço resistente do mar de Andamão e costas vizinhas, que vive em anêmonas bubble tip e sebae e pode viver muitos anos.",
+      "description": "Um casal desse palhaço pode ser um compromisso longo: o FishBase registra uma idade de 16 anos. Na natureza ele só ocorre no leste do oceano Índico, das ilhas Andamão e Nicobar e da Tailândia até a Malásia, Sumatra e Java. Lá vive em águas costeiras lodosas e baías abrigadas, muitas vezes de pouca visibilidade, quase sempre em casal numa anêmona bubble tip (Entacmaea quadricolor) ou numa anêmona sebae (Heteractis crispa). Para o aquarista é um peixe robusto e guloso, já reproduzido em cativeiro. É facilmente confundido com o palhaço tomate, o palhaço canela (melanopus) e o palhaço australiano (rubrocinctus).",
+      "care": "Um palhaço fácil para aquários a partir de 120 litros. Mantenha um único casal e prefira peixes de cativeiro quando houver; também se vendem exemplares coletados na natureza. A anêmona é opcional e o casal escolhe um canto na rocha sem ela. Se quiser uma hospedeira, a bubble tip é a parceira natural e se adapta bem ao aquário; monte o aquário pensando na anêmona antes de colocá-la. O erro mais comum é acrescentar outros palhaços depois, o que gera briga constante.",
+      "feeding": "Come quase tudo e com vontade. Ofereça pequenas porções duas ou três vezes ao dia: ração marinha em grânulos ou flocos, congelados descongelados como mysis e artêmia, e um pouco de alimento à base de algas.",
+      "behaviour": "Vive geralmente em casais. Como todo palhaço, todos nascem machos e o maior vira fêmea, com o segundo maior como macho reprodutor. Defende a anêmona ou o seu canto contra outros palhaços e fica mais territorial com a idade. O casal põe os ovos numa superfície dura perto da hospedeira, e o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
