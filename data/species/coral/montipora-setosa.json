@@ -1,0 +1,151 @@
+{
+  "id": "montipora-setosa",
+  "profile": "curated",
+  "scientific_name": "Montipora setosa",
+  "authority": "Nemenzo, 1976",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 287726,
+  "other_names": [
+    {
+      "name": "Setosa Montipora",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Orange Setosa",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Montipora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "orange"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 400
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": {
+      "min": "moderate",
+      "max": "fast"
+    },
+    "growth_form": [
+      "branching",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Montipora setosa"
+      ],
+      "summary": "Branching Montipora with thin fingers and widely spaced polyps, mostly sold in an orange form. A moderate SPS for a mature, stable reef tank.",
+      "description": "The Filipino coral taxonomist Francisco Nemenzo described this species in 1976, and its name is Latin for bristly. WoRMS gives its range only as the Indo-Pacific. In reef tanks it is kept as a branching Montipora: an encrusting base sends up fingers whose polyps sit further apart than in Montipora digitata, and most frags on sale are an orange form, often sold as Orange Setosa. Branching Montipora are hard to identify from photos, so pieces sold under this name may belong to other species. It is commonly confused with Montipora digitata.",
+      "care": "Suits a keeper with a mature, stable reef tank of 100 litres or more. Aquacultured frags are the better choice. Give it moderate to strong light, about 200 to 400 PAR, and moderate to strong, varied flow; colour fades in weak light. Keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 10 cm to neighbours, and raise new frags to full light over a few weeks. Common problems are alkalinity swings, sudden light increases and Montipora-eating nudibranchs, so inspect new frags closely.",
+      "feeding": "Most of its energy comes from its symbiotic algae. Small amounts of fine coral food, rotifers, copepods or phytoplankton help, with nitrate and phosphate kept low but measurable.",
+      "behaviour": "Peaceful, with no sweeper tentacles; it is stung by LPS and soft corals. It is propagated by snapping off branches.",
+      "colour": "The form usually sold has orange tissue with orange polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Montipora setosa"
+      ],
+      "summary": "Montipora ramificada de dedos finos e pólipos espaçados, vendida sobretudo numa forma laranja. Um SPS moderado para aquário marinho maduro e estável.",
+      "description": "O taxonomista filipino Francisco Nemenzo descreveu esta espécie em 1976, e o nome vem do latim para cerdoso. O WoRMS dá sua distribuição apenas como Indo-Pacífico. No aquário, é mantida como uma Montipora ramificada: uma base incrustante solta dedos cujos pólipos ficam mais afastados que na Montipora digitata, e a maioria dos frags à venda é de uma forma laranja, muitas vezes chamada de Orange Setosa. Montipora ramificadas são difíceis de identificar por foto, então peças vendidas com este nome podem ser de outras espécies. É confundida com Montipora digitata.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 100 litros. Frags de aquicultura são a melhor escolha. Ofereça luz de moderada a forte, por volta de 200 a 400 de PAR, e fluxo de moderado a forte, variado; com pouca luz a cor desbota. Mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 10 cm até os vizinhos, e leve frags novos até a luz total ao longo de algumas semanas. Os problemas comuns são oscilação de alcalinidade, aumento brusco de luz e nudibrânquios comedores de Montipora, então examine bem os frags novos.",
+      "feeding": "A maior parte da energia vem das algas simbiontes. Pequenas doses de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam, com nitrato e fosfato baixos, mas mensuráveis.",
+      "behaviour": "Pacífica, sem tentáculos varredores; é queimada por LPS e corais moles. É propagada quebrando ramos.",
+      "colour": "A forma mais vendida tem tecido laranja e pólipos laranja."
+    }
+  },
+  "variants": [
+    {
+      "id": "montipora-setosa--orange-peel",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "yellow",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Orange Peel Montipora"
+          ],
+          "summary": "Yellow-orange tissue dotted with darker orange polyps, on lumpy lobes and short branches, often with a pink-tinged base.",
+          "description": "In its photos the tissue is a golden yellow to orange, with many small polyps of a deeper orange to red-orange spread over it like the texture of citrus skin. Frags form thick lumps and short upright lobes, and the base often fades to pink. All the photos found come from one seller's frag series, so the range of looks is narrow. The strain name is a loosely applied trade name and colours change with lighting, so go by the coral in front of you, not the tag."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Montipora Orange Peel"
+          ],
+          "summary": "Tecido amarelo-alaranjado salpicado de pólipos laranja mais escuros, em lóbulos irregulares e ramos curtos, muitas vezes com a base rosada.",
+          "description": "Nas fotos o tecido vai do amarelo-dourado ao laranja, com muitos pólipos pequenos de laranja mais forte a laranja-avermelhado espalhados, lembrando a textura de casca de fruta cítrica. Os frags formam caroços grossos e lóbulos curtos para cima, e a base costuma passar para rosa. Todas as fotos encontradas vêm de uma única série de frags, então a variedade de aparências é pequena. O nome da linhagem é um nome comercial usado de forma livre e as cores mudam com a iluminação, então avalie o coral que está à sua frente, não a etiqueta."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
