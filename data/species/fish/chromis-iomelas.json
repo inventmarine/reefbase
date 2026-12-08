@@ -1,0 +1,96 @@
+{
+  "id": "chromis-iomelas",
+  "profile": "curated",
+  "scientific_name": "Pycnochromis iomelas",
+  "authority": "(Jordan & Seale, 1906)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 1592380,
+  "synonyms": [
+    "Chromis iomelas"
+  ],
+  "other_names": [
+    {
+      "name": "Half and Half Chromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chromis iomelas",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pycnochromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Half-and-half Chromis"
+      ],
+      "summary": "Small Pacific planktivore of reef passes and outer slopes, offered only now and then; peaceful, coral-safe and easy to feed.",
+      "description": "A fish of reef passes and outer slopes, where it lives alone or in small groups and sometimes mixes with its close relative, the bicolor chromis. Its range is a narrow band of the South Pacific: from the Great Barrier Reef and northern New Guinea east to Samoa and the Society Islands, with no valid records north of New Guinea or from Micronesia. It lives from about 3 to 35 metres. It turns up in the aquarium trade only occasionally, so it is less familiar to reef keepers than the green chromis, but it has the same appeal: a small, hardy plankton picker that leaves corals and other fish alone. Until 2021 it was placed in Chromis. It is easily confused with the chocolate-dip chromis and the bicolor chromis.",
+      "care": "Easy for a keeper with a cycled, stable tank. A single fish needs no special set-up; a group calls for 150 litres or more with swimming room in the open water. All fish on sale are wild-collected; quarantine them, as damselfish commonly arrive with white spot or marine velvet. For a group, choose five or more, preferably an odd number, and introduce them all at once. Groups tend to thin out over time as the larger fish harass the smaller ones until one or two are left, so a long tank with plenty of rockwork matters more than the exact count.",
+      "feeding": "A plankton feeder that learns prepared foods quickly. Give small amounts 3-5 times a day, mixing fine pellets or flake with thawed mysis, brine shrimp and other small frozen foods. Frequent light feeds suit it better than a single daily meal.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. Within a group the fish sort out a hierarchy, and dominant fish may chase subordinates. Males and females pair to spawn; the eggs are laid on a hard surface and the male guards and fans them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis half-and-half"
+      ],
+      "summary": "Pequeno planctívoro do Pacífico, de canais e encostas externas, que aparece à venda de vez em quando; pacífico e seguro com corais.",
+      "description": "Peixe de canais entre recifes e de encostas externas, onde vive sozinho ou em pequenos grupos, às vezes misturado ao parente próximo chromis bicolor. Sua distribuição é uma faixa estreita do Pacífico Sul: da Grande Barreira de Corais e do norte da Nova Guiné até Samoa e as ilhas da Sociedade, sem registros válidos ao norte da Nova Guiné nem na Micronésia. Vive de cerca de 3 a 35 metros. Aparece no comércio só de vez em quando, por isso é menos conhecido dos aquaristas que o chromis verde, mas tem o mesmo atrativo: um pequeno catador de plâncton, resistente, que deixa corais e outros peixes em paz. Até 2021 era classificado em Chromis. É fácil confundi-lo com o chocolate-dip chromis e o chromis bicolor.",
+      "care": "Fácil para quem tem um aquário ciclado e estável. Um exemplar sozinho não pede nada especial; um grupo exige 150 litros ou mais, com espaço para nadar na coluna d'água. Todos os peixes à venda são selvagens; faça quarentena, porque donzelas costumam chegar com ictio ou oodínio. Para um grupo, escolha cinco ou mais, de preferência em número ímpar, e coloque todos de uma vez. Com o tempo o grupo tende a diminuir, porque os maiores perseguem os menores até restarem um ou dois; um aquário comprido e com bastante rocha importa mais do que o número exato.",
+      "feeding": "Come plâncton e aprende rápido a aceitar ração. Ofereça pequenas quantidades de 3 a 5 vezes ao dia, alternando ração fina em grânulos ou flocos com mysis, artêmia e outros congelados miúdos, descongelados. Refeições leves e frequentes funcionam melhor do que uma só por dia.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. No grupo forma-se uma hierarquia, e os dominantes podem perseguir os subordinados. Macho e fêmea formam par para desovar; os ovos ficam numa superfície dura e o macho os vigia e ventila."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

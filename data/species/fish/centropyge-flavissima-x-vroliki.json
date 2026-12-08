@@ -1,0 +1,123 @@
+{
+  "id": "centropyge-flavissima-x-vroliki",
+  "profile": "curated",
+  "scientific_name": "Centropyge flavissima x vrolikii",
+  "rank": "hybrid",
+  "hybrid_of": [
+    "centropyge-flavissima",
+    "centropyge-vrolikii"
+  ],
+  "synonyms": [
+    "Centropyge flavissima x vroliki"
+  ],
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Blacktail Lemonpeel Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Smokey Lemonpeel Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Lemonpeel x Half Black Hybrid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Centropyge flavissima x vroliki",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lemonpeel Hybrid Angelfish"
+      ],
+      "summary": "A natural cross of the lemonpeel and half black angelfish, also sold as the blacktail or smokey lemonpeel. It needs the same care as its parents.",
+      "description": "The lemonpeel and the half black angelfish interbreed where their ranges overlap in the western Pacific, and they have done so long enough to leave a mark: genetic studies have found half black mitochondrial DNA inside Pacific lemonpeel populations. The hybrids turn up regularly among wild-collected dwarf angels and are sold under names such as blacktail lemonpeel, smokey lemonpeel or simply hybrid lemonpeel. Each fish mixes its parents in its own way, so no two look alike, and the trade grades them by appearance. The cross has also been made on purpose: a hatchery in Bali raised lemonpeel x half black hybrids, which were on sale by 2021. It is most often confused with its two parent species and with other Centropyge hybrids.",
+      "care": "Plan for the needs of the lemonpeel, the more demanding parent: a mature tank of at least 270 litres with plenty of live rock to graze and caves to hide in. Most fish are wild-collected; hatchery-raised ones appear occasionally and already know aquarium food. Like both parents it may nip LPS corals, zoanthids and clam mantles. Keep it as the only dwarf angel in the tank.",
+      "feeding": "Feed it as you would its parents: two or three meals a day of nori and other marine algae, an angelfish pellet or flake with spirulina, and thawed mysis or mixed marine frozen food. Grazing on live rock fills the time between meals.",
+      "behaviour": "It spends the day grazing the rockwork and stays close to cover. Like both parents it is territorial toward other dwarf angels and fish of similar shape, so keep a single fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo lemonpeel híbrido"
+      ],
+      "summary": "Cruzamento natural do anjo lemonpeel com o anjo half black, também vendido como blacktail ou smokey lemonpeel. Pede os mesmos cuidados dos pais.",
+      "description": "O anjo lemonpeel e o anjo half black cruzam onde suas áreas se sobrepõem no Pacífico ocidental, e fazem isso há tempo suficiente para deixar marcas: estudos genéticos encontraram DNA mitocondrial do half black dentro de populações de lemonpeel do Pacífico. Os híbridos aparecem com frequência entre os anjos anões coletados na natureza e são vendidos com nomes como blacktail lemonpeel, smokey lemonpeel ou simplesmente lemonpeel híbrido. Cada peixe mistura os pais do seu jeito, então não há dois iguais, e o comércio os classifica pela aparência. O cruzamento também já foi feito de propósito: um criadouro em Bali produziu híbridos de lemonpeel com half black, que já estavam à venda em 2021. É confundido principalmente com as duas espécies-mãe e com outros híbridos de Centropyge.",
+      "care": "Planeje pelas necessidades do lemonpeel, o pai mais exigente: aquário maduro de pelo menos 270 litros, com bastante rocha viva para pastar e tocas para se esconder. A maioria é selvagem; exemplares criados em cativeiro aparecem às vezes e já conhecem a comida de aquário. Como os dois pais, pode beliscar corais LPS, zoantídeos e o manto de tridacnas. Mantenha-o como único anjo anão do aquário.",
+      "feeding": "Alimente como os pais: duas ou três refeições por dia com nori e outras algas marinhas, ração em grânulos ou flocos para peixe-anjo com spirulina, e mysis ou congelados marinhos variados. Pastar na rocha viva preenche o tempo entre as refeições.",
+      "behaviour": "Passa o dia pastando nas rochas e fica sempre perto de um abrigo. Como os dois pais, é territorial com outros anjos anões e peixes de formato parecido, então mantenha um só."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

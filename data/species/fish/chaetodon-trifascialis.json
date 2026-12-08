@@ -1,0 +1,109 @@
+{
+  "id": "chaetodon-trifascialis",
+  "profile": "curated",
+  "scientific_name": "Chaetodon trifascialis",
+  "authority": "Quoy & Gaimard, 1825",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Coral Margin Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "V-lined Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Triangulate Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218719,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chevron Butterflyfish"
+      ],
+      "summary": "Obligate coral eater that lives on table and staghorn Acropora and feeds on their polyps and mucus. Not a fish for the home aquarium.",
+      "description": "The chevron butterflyfish is one of the strictest coral specialists on the reef: it stays close to table and staghorn Acropora and lives on the polyps and mucus of those corals. Each adult defends its own patch of coral against other butterflyfishes, and pairs form mainly in the breeding season, while juveniles hide among the coral branches. Because it depends so closely on Acropora, the IUCN lists it as Near Threatened, and its numbers fall where those corals die back after bleaching. It ranges from the Red Sea and East Africa across the Indian Ocean and the Pacific to Hawaii and the Society Islands, in lagoons and semi-protected seaward reefs down to about 30 m. Its unusual shape and colour change with age have earned it a subgenus of its own, Megaprotodon. Its name is easily mixed up with the melon butterflyfish (Chaetodon trifasciatus).",
+      "care": "Not a fish for the home aquarium unless the keeper can supply a steady stream of live Acropora for it to eat; even then it remains an expert-only fish. Almost all specimens refuse prepared food and starve slowly over weeks to months, however good the water is. Every fish sold is wild-collected. If one is kept, it needs a mature system of at least 450 litres, quarantine for white spot, velvet and Brooklynella, and no other butterflyfishes: it defends its feeding ground against them. Keep a single fish.",
+      "feeding": "In the wild it eats almost nothing but Acropora polyps and coral mucus. In the aquarium it needs live Acropora colonies to graze, offered alongside small frozen foods such as mysis, brine shrimp and fine mixed blends three or four times a day in the hope that it learns to take them. Only a few specimens ever do.",
+      "behaviour": "Territorial and aggressive towards other butterflyfishes, especially other coral feeders, but usually ignores fish of other families. Adults live alone or in pairs. It eats small-polyp stony corals and is not reef safe in any sense: a reef tank is its food supply. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-do-coral"
+      ],
+      "summary": "Comedor obrigatório de coral que vive junto a Acropora de mesa e de galho e se alimenta dos pólipos e do muco delas. Não é peixe para aquário doméstico.",
+      "description": "O peixe-borboleta-do-coral é um dos especialistas em coral mais estritos do recife: fica perto de Acropora de mesa e de galho e vive dos pólipos e do muco desses corais. Cada adulto defende seu próprio trecho de coral contra outros peixes-borboleta, e os casais se formam principalmente na época de reprodução, enquanto os jovens se escondem entre os galhos. Por depender tanto de Acropora, a IUCN o classifica como quase ameaçado, e suas populações caem onde esses corais morrem após o branqueamento. Ocorre do mar Vermelho e da África Oriental, pelo oceano Índico e o Pacífico, até o Havaí e as Ilhas da Sociedade, em lagunas e recifes externos protegidos até uns 30 m. A forma incomum e a mudança de cor com a idade lhe valeram um subgênero só seu, Megaprotodon. O nome científico se confunde fácil com o do peixe-borboleta-melão (Chaetodon trifasciatus).",
+      "care": "Não é peixe para aquário doméstico, a não ser que o aquarista consiga fornecer Acropora viva sem parar para ele comer; mesmo assim, continua sendo só para especialistas. Quase todos os exemplares recusam alimento preparado e morrem de fome aos poucos, em semanas ou meses, por melhor que esteja a água. Todos os peixes à venda são selvagens. Se for mantido, precisa de um sistema maduro de pelo menos 450 litros, quarentena para ictio, velvet e Brooklynella e nenhum outro peixe-borboleta: ele defende sua área de alimentação contra eles. Mantenha um só.",
+      "feeding": "Na natureza come quase só pólipos de Acropora e muco de coral. No aquário precisa de colônias vivas de Acropora para pastar, oferecidas junto com congelados miúdos como mysis, artêmia e misturas finas três ou quatro vezes por dia, na esperança de que aprenda a aceitá-los. Poucos exemplares chegam a aceitar.",
+      "behaviour": "Territorial e agressivo com outros peixes-borboleta, principalmente os que também comem coral, mas costuma ignorar peixes de outras famílias. Os adultos vivem sozinhos ou em casal. Come corais SPS e não é seguro para aquário de corais em nenhum sentido: o aquário de corais é a comida dele. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

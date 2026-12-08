@@ -1,0 +1,83 @@
+{
+  "id": "chromis-xanthura",
+  "profile": "curated",
+  "scientific_name": "Chromis xanthura",
+  "authority": "(Bleeker, 1854)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 212819,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Paletail Chromis"
+      ],
+      "summary": "Robust Western Pacific chromis that schools high above outer reef slopes; peaceful with other fish, but needs a big tank for a group.",
+      "description": "On steep outer reef slopes this chromis gathers in large aggregations that feed on zooplankton several metres above the bottom, while the juveniles stay close to shelter. It is just as much at home on shallow coastal reef flats, from the surface down to about 40 m. Breeding males make their nests in small patches of loose sand under ledges or at the foot of slopes, and guard and aerate the eggs. Its range covers the Western Pacific from southern Japan to Australia and Tonga, but not Hawaii or French Polynesia. In the Indian Ocean it is replaced by the doublebar chromis, and the two are commonly confused. For reef keepers it is a hardy, active open-water fish that ignores corals and invertebrates, at a size that needs planning.",
+      "care": "Best for a keeper with a large reef or fish-only tank: it reaches about 15 cm, and a group needs 300 litres or more with plenty of open swimming space. Every fish sold is wild-collected; quarantine new fish against white spot and marine velvet. Keep five or more, ideally an odd number, all added at once, or a single fish. The thing that most often goes wrong is fighting within the group as the fish grow: they can be territorial towards their own kind and similar-sized fish, and a group of three or four tends to shrink to one or two.",
+      "feeding": "Planktivore that eats prepared foods readily. Feed small portions three to five times a day: pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods. A fish of this size and activity loses condition on a single daily meal.",
+      "behaviour": "Peaceful with corals, invertebrates and most other fish. With its own kind and with similar-sized fish it can become territorial as it matures, so the group needs room and enough rockwork to break sight lines. Spawning pairs lay sticky eggs on the bottom, which the male guards."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis paletail"
+      ],
+      "summary": "Chromis robusto do Pacífico ocidental, que nada bem acima das encostas do recife; pacífico com outros peixes, mas pede aquário grande.",
+      "description": "Nas encostas externas íngremes do recife, este chromis forma grandes agregações que se alimentam de zooplâncton vários metros acima do fundo, enquanto os jovens ficam perto de abrigo. Também vive em platôs rasos de recifes costeiros, da superfície até uns 40 m. Os machos em reprodução fazem o ninho em pequenas manchas de areia solta sob saliências ou ao pé das encostas, e vigiam e oxigenam os ovos. A distribuição cobre o Pacífico ocidental, do sul do Japão à Austrália e a Tonga, mas não o Havaí nem a Polinésia Francesa. No oceano Índico ele dá lugar ao chromis doublebar, e os dois são muito confundidos. Para o aquarista é um peixe resistente e ativo de água aberta, que ignora corais e invertebrados, num tamanho que exige planejamento.",
+      "care": "Mais indicado para quem tem um aquário grande, reef ou só de peixes: chega a uns 15 cm, e um grupo precisa de 300 litros ou mais, com bastante espaço livre para nadar. Todos os exemplares à venda são selvagens; faça quarentena para ictio e oodínio. Mantenha cinco ou mais, de preferência em número ímpar, todos colocados de uma vez, ou um peixe só. O que mais dá errado são as brigas dentro do grupo conforme os peixes crescem: podem ser territoriais com a própria espécie e com peixes de tamanho parecido, e um grupo de três ou quatro tende a encolher para um ou dois.",
+      "feeding": "Planctívoro que come ração com facilidade. Dê porções pequenas de três a cinco vezes ao dia: grânulos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. Um peixe desse tamanho e tão ativo perde condição com uma única refeição por dia.",
+      "behaviour": "Pacífico com corais, invertebrados e a maioria dos outros peixes. Com a própria espécie e com peixes de tamanho parecido pode ficar territorial ao amadurecer, por isso o grupo precisa de espaço e de rochas suficientes para quebrar a linha de visão. Os casais desovam ovos adesivos no fundo, que o macho vigia."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

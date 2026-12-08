@@ -1,0 +1,100 @@
+{
+  "id": "holacanthus-passer",
+  "profile": "curated",
+  "scientific_name": "Holacanthus passer",
+  "authority": "Valenciennes, 1846",
+  "rank": "species",
+  "worms_aphia_id": 276016,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "King Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Holacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Passer Angelfish"
+      ],
+      "summary": "Eastern Pacific angelfish known for its temper. Hardy once settled, but it needs a very large fish-only tank and tough tankmates.",
+      "description": "In the wild it lives in faithful pairs that roam a shared home range rather than guarding a fixed territory, and it is the female that is the more territorial partner. It ranges from the Gulf of California to Peru, including the Galápagos Islands, over coral and rocky reefs in clear water, and it sometimes joins mixed groups with the Cortez angelfish. It grazes sponges above all, along with other attached invertebrates and algae, and it also picks plankton from the water. Juveniles have been seen cleaning other fish, and pairs spawn daily through the lunar cycle in late summer. In aquariums it has a reputation for aggression toward other fish, which shapes how it has to be kept. It is sometimes confused with the Clarion angelfish, Holacanthus clarionensis, whose range overlaps its own.",
+      "care": "Suits an experienced keeper with a very large fish-only system stocked with robust fish. Plan for at least 1000 litres, with caves, live rock to graze and a long open swimming lane. Every fish sold is wild-collected, so quarantine it and buy one that is already eating. The thing that most often goes wrong is aggression: a settled passer can bully new or smaller fish, so add it last. It is not reef safe and picks at large-polyp stony corals, soft corals, zoanthids, sponges and clam mantles. Keep one per tank as the only angelfish; a male and female together need a very large system and are best bought as a pair. Its cheek spine catches in nets, so move it with a container.",
+      "feeding": "An omnivore that eats mostly sponge in the wild. Feed two or three times a day with angelfish pellets or frozen foods that contain sponge, thawed mysis and other marine frozen foods, and nori or other marine algae. It usually learns to take prepared food quickly.",
+      "behaviour": "Bold, active and territorial. It treats other angelfish and fish of similar shape as rivals and can harass peaceful tankmates, so it belongs with large, assertive fish such as tangs, triggerfish or groupers of similar size. In the wild adults are found in pairs, and it is thought to change sex from female to male, though this has not been confirmed. It has not been bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo passer"
+      ],
+      "summary": "Peixe-anjo do Pacífico oriental conhecido pelo temperamento forte. Resistente depois de adaptado, mas pede aquário enorme só de peixes e companheiros duros.",
+      "description": "Na natureza vive em casais fiéis que percorrem uma área de vida em comum, em vez de guardar um território fixo, e é a fêmea quem se mostra mais territorial. Ocorre do golfo da Califórnia ao Peru, incluindo as ilhas Galápagos, sobre recifes de coral e de rocha em água clara, e às vezes forma grupos mistos com o anjo cortez. Come sobretudo esponjas, além de outros invertebrados fixos e algas, e também apanha plâncton na coluna d'água. Já se viu jovens limpando outros peixes, e os casais desovam todos os dias, ao longo do ciclo lunar, no fim do verão. No aquário tem fama de agressivo com outros peixes, e isso define como deve ser mantido. Às vezes é confundido com o anjo clarion, Holacanthus clarionensis, cuja área se sobrepõe à sua.",
+      "care": "Indicado para aquaristas experientes, com um sistema só de peixes muito grande e povoado por peixes robustos. Planeje pelo menos 1000 litros, com tocas, rocha viva para pastar e um corredor longo e livre para nadar. Todos os exemplares vendidos são selvagens, então faça quarentena e compre um que já esteja comendo. O que mais dá errado é a agressividade: um passer já adaptado pode perseguir peixes novos ou menores, então coloque-o por último. Não é reef safe e belisca corais LPS, corais moles, zoantídeos, esponjas e o manto de tridacnas. Mantenha um por aquário, como único peixe-anjo; macho e fêmea juntos pedem um sistema muito grande e devem ser comprados já como casal. O espinho da bochecha prende na rede, então transfira-o com um pote.",
+      "feeding": "Onívoro que na natureza come principalmente esponjas. Alimente duas ou três vezes ao dia com ração em grânulos ou congelados para peixe-anjo com esponja, mysis e outros congelados marinhos, e nori ou outras algas marinhas. Costuma aprender rápido a aceitar ração.",
+      "behaviour": "Ousado, ativo e territorial. Trata outros peixes-anjo e peixes de formato parecido como rivais e pode perseguir companheiros pacíficos, então combina com peixes grandes e firmes, como cirurgiões, peixes-porco ou garoupas de tamanho parecido. Na natureza os adultos vivem em casais, e acredita-se que mudem de sexo de fêmea para macho, embora isso não esteja confirmado. Não foi reproduzido em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
