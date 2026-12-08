@@ -1,0 +1,144 @@
+{
+  "id": "bodianus-axillaris",
+  "profile": "curated",
+  "scientific_name": "Bodianus axillaris",
+  "authority": "(Bennett, 1832)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Axil Spot Hogfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Axil Hogfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral Pigfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Turncoat Hogfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Panda Hogfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Achselfleck-Schweinslippfisch",
+      "lang": "de",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218933,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Bodianus"
+  },
+  "group": "fish",
+  "subgroup": "hogfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "cleaner"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Axilspot Hogfish"
+      ],
+      "summary": "Hardy hogfish that changes completely as it grows up. Needs 400 litres, a tight lid and no small shrimp, crabs or snails.",
+      "description": "It changes dramatically as it grows: the juvenile and the adult look like two different fish, and shops often list them separately. Juveniles live alone in caves and under ledges, where they act as cleaners and pick parasites off visiting fish; adults still do this now and then. Keepers like it for its bold, outgoing nature and because it settles quickly and eats almost anything meaty. In the wild adults patrol clear lagoons and seaward reefs, most often at 1 to 8 metres, with large fish found down to about 100 metres. They feed mainly on hard-shelled animals of the bottom, such as snails, small clams and crustaceans. The range runs from the Red Sea and South Africa east to the Marshall, Marquesas and Tuamotu Islands and north to Japan. Juveniles are often confused with those of the coral hogfish (Bodianus mesothorax).",
+      "care": "A good hogfish for a keeper with a stable tank of at least 400 litres, with open swimming room and rockwork with caves for the night. Every specimen sold is wild-collected. The usual problem is its appetite: as it grows it eats ornamental shrimp, crabs, small snails and bristleworms, and may pick at feather dusters. Corals are generally left alone. It jumps when frightened, so cover the tank with a tight lid or mesh. Keep one per tank; if you want two, add them together into a large system.",
+      "feeding": "Eats readily from the first day in most cases. Offer thawed mysis, chopped shrimp and clam, enriched brine shrimp, frozen mixes and marine pellets two or three times a day.",
+      "behaviour": "Semi-aggressive but rarely a bully: it is calm with most fish of its size and quarrels mainly with other hogfish and wrasses of similar shape, and with its own kind. All start as females, and a large female can turn into a male. Juveniles may clean their tankmates. At night it sleeps in a crevice in the rockwork. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-de-mancha-axilar"
+      ],
+      "summary": "Bodião resistente que muda por completo ao crescer. Pede 400 litros, tampa bem fechada e nada de camarões, caranguejos ou caramujos pequenos.",
+      "description": "Muda de forma radical ao crescer: o filhote e o adulto parecem dois peixes diferentes, e as lojas muitas vezes os anunciam separados. Os filhotes vivem sozinhos em tocas e sob saliências, onde atuam como limpadores e tiram parasitas dos peixes que os visitam; os adultos ainda fazem isso de vez em quando. Os aquaristas gostam dele pelo jeito ousado e curioso e porque se adapta rápido e come quase todo alimento de origem animal. Na natureza os adultos patrulham lagunas de água clara e recifes externos, quase sempre entre 1 e 8 metros, e peixes grandes aparecem até cerca de 100 metros. Comem sobretudo animais de casca dura do fundo, como caramujos, pequenos bivalves e crustáceos. Ocorre do mar Vermelho e da África do Sul até as ilhas Marshall, Marquesas e Tuamotu, e ao norte até o Japão. Os filhotes costumam ser confundidos com os do bodião-coral (Bodianus mesothorax).",
+      "care": "Um bom bodião para quem tem um aquário estável de pelo menos 400 litros, com espaço livre para nadar e rochas com tocas para a noite. Todos os exemplares à venda são selvagens. O problema mais comum é o apetite: ao crescer ele come camarões ornamentais, caranguejos, caramujos pequenos e poliquetas, e pode beliscar espirógrafos. Os corais costumam ficar em paz. Pula quando se assusta, então cubra o aquário com tampa ou tela bem fechada. Mantenha um por aquário; se quiser dois, coloque-os juntos em um sistema grande.",
+      "feeding": "Na maioria dos casos come bem desde o primeiro dia. Ofereça mysis, camarão e marisco picados, artêmia enriquecida, misturas congeladas e ração em grânulos, duas ou três vezes por dia.",
+      "behaviour": "Semiagressivo, mas raramente valentão: é tranquilo com a maioria dos peixes do seu tamanho e briga sobretudo com outros bodiões de formato parecido e com os da própria espécie. Todos nascem fêmeas, e uma fêmea grande pode virar macho. Os filhotes podem limpar os companheiros de aquário. À noite dorme numa fresta da rocha. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "bodianus-axillaris-hero-01",
+      "role": "hero",
+      "file": "media/bodianus-axillaris/hero-01-8d9146d8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Axilspot hogfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-de-mancha-axilar nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
