@@ -3434,6 +3434,24 @@
    "queries": {
     "male": "Chrysiptera cyanea male orange tail"
    }
+  },
+  {
+   "id": "dendronephthya-sp",
+   "base": "Dendronephthya carnation tree coral",
+   "colour_term": "dendronephthya",
+   "match": [
+    "dendroneph",
+    "carnation",
+    "cauliflower",
+    "strawberry",
+    "tree coral",
+    "soft coral"
+   ],
+   "filters": "standard:Standard,red:Red,pink:Pink,purple:Purple,orange:Orange,yellow:Yellow,white:White",
+   "queries": {
+    "yellow": "Dendronephthya carnation tree coral",
+    "white": "Dendronephthya carnation tree coral"
+   }
   }
  ]
 }
