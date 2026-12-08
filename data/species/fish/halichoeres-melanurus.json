@@ -108,7 +108,7 @@
     {
       "id": "halichoeres-melanurus-hero-01",
       "role": "hero",
-      "file": "media/halichoeres-melanurus/hero-01-03b03ff0.webp",
+      "file": "media/halichoeres-melanurus/hero-01-ec456fcf.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
@@ -119,10 +119,10 @@
       "generation": {
         "model": "gemini-nano-banana-2.1",
         "prompt_id": "pair-hero-v2",
-        "generated_at": "2026-12-08",
+        "generated_at": "2026-12-09",
         "status": "approved"
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09"
 }
