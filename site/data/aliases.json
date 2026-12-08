@@ -680,6 +680,16 @@
       "replaced_by": "koumansetta-hectori",
       "since": "2026-12-09",
       "reason": "Former combination of Koumansetta hectori (WoRMS synonym)."
+    },
+    "anacropora-sp--green-goblin": {
+      "replaced_by": "anacropora-forbesi--green-goblin",
+      "since": "2026-12-09",
+      "reason": "Green Goblin is an Anacropora forbesi strain; it moved from the genus record."
+    },
+    "anacropora-sp--electric-lemonade": {
+      "replaced_by": "anacropora-forbesi--green-goblin",
+      "since": "2026-12-09",
+      "reason": "Electric Lemonade is another name for Green Goblin, an Anacropora forbesi strain; the variants were merged."
     }
   }
 }
