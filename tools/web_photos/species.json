@@ -2152,6 +2152,137 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "tridacna-crocea",
+   "base": "Tridacna crocea clam",
+   "colour_term": "clam",
+   "match": [
+    "tridacna",
+    "crocea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-derasa",
+   "base": "Tridacna derasa clam",
+   "colour_term": "clam",
+   "match": [
+    "derasa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-gigas",
+   "base": "Tridacna gigas giant clam",
+   "colour_term": "clam",
+   "match": [
+    "gigas"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-squamosa",
+   "base": "Tridacna squamosa clam",
+   "colour_term": "clam",
+   "match": [
+    "squamosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippopus-hippopus",
+   "base": "Hippopus hippopus clam",
+   "colour_term": "clam",
+   "match": [
+    "hippopus",
+    "horse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-maxima",
+   "base": "Tridacna maxima clam",
+   "colour_term": "clam",
+   "match": [
+    "maxima"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-noae",
+   "base": "Tridacna noae clam",
+   "colour_term": "clam",
+   "match": [
+    "noae"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lima-sp",
+   "base": "Ctenoides ales electric flame scallop",
+   "colour_term": "clam",
+   "match": [
+    "ctenoides",
+    "ales",
+    "electric",
+    "disco"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lima-scabra",
+   "base": "Ctenoides scaber rough fileclam flame scallop",
+   "colour_term": "clam",
+   "match": [
+    "ctenoides",
+    "scaber",
+    "scabra",
+    "flame"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "promantellum-vigens",
+   "base": "Limaria orientalis flame scallop",
+   "colour_term": "clam",
+   "match": [
+    "limaria",
+    "orientalis",
+    "vigens",
+    "flame"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "spondyllus-sp",
+   "base": "Spondylus thorny oyster aquarium",
+   "colour_term": "clam",
+   "match": [
+    "spondylus",
+    "thorny oyster"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-crocea-x-squamosa",
+   "base": "crocea squamosa hybrid clam",
+   "colour_term": "clam",
+   "match": [
+    "hybrid",
+    "crocea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tridacna-maxima-x-squamosa",
+   "base": "maxima squamosa hybrid clam",
+   "colour_term": "clam",
+   "match": [
+    "hybrid",
+    "mimosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "pseudanthias-huchtii",
    "base": "Pseudanthias huchtii threadfin anthias",
    "colour_term": "threadfin anthias",

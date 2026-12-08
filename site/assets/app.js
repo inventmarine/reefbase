@@ -20,13 +20,13 @@
     soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', ricordea: 'Ricordea', non_photosynthetic: 'Non-photosynthetic',
     host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
     shrimp: 'Shrimp', mantis_shrimp: 'Mantis shrimp', lobster: 'Lobsters', crab: 'Crabs', hermit_crab: 'Hermit crabs', snail: 'Snails',
-    starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Clams & scallops',
+    starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Tridacna clams', scallop: 'Scallops',
     cephalopod: 'Octopus & squid', worm: 'Tube worms', jellyfish: 'Jellyfish', sponge: 'Sponges', tunicate: 'Sea squirts',
   };
   // categories whose listing is shown in sections, one per subgroup, in this order (unlisted subgroups follow, 'other' last)
   const SECTIONS = {
     invertebrate: ['shrimp', 'crab', 'hermit_crab', 'lobster', 'mantis_shrimp', 'snail', 'starfish', 'brittle_star', 'urchin', 'cucumber',
-      'clam', 'nudibranch_slug', 'cephalopod', 'worm', 'jellyfish', 'sponge', 'tunicate'],
+      'clam', 'scallop', 'nudibranch_slug', 'cephalopod', 'worm', 'jellyfish', 'sponge', 'tunicate'],
   };
   const RANGE = {
     indo_pacific: 'Indo-Pacific', western_pacific: 'Western Pacific', central_pacific: 'Central Pacific', eastern_pacific: 'Eastern Pacific',

@@ -1,0 +1,127 @@
+{
+  "id": "lima-sp",
+  "profile": "curated",
+  "scientific_name": "Ctenoides ales",
+  "authority": "(Finlay, 1927)",
+  "rank": "species",
+  "family": "Limidae",
+  "other_names": [
+    {
+      "name": "Disco Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Electric Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Disco Scallop",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Electric Flame Scallop",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Lima sp.",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Limida",
+    "genus": "Ctenoides"
+  },
+  "group": "invertebrate",
+  "subgroup": "scallop",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "copepods",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "low",
+    "flow": "moderate",
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Electric Flame Scallop"
+      ],
+      "summary": "Indo-Pacific file clam whose mantle edge flashes like a light show. A filter feeder that usually starves in aquariums: for experts only.",
+      "description": "The only bivalve known to put on a light display. Along the edge of its mantle runs a strip that flickers as if electric current were passing through it, and for years divers assumed it glowed. It does not: a 2014 study found that one side of the lip is packed with tiny spheres of silica that reflect light, mostly the blue light that reaches deep water, while the other side has none, so the clam flashes by rolling and unrolling the lip a couple of times a second. The flashing speeds up when a predator looms, which suggests it serves as a warning, although its exact purpose is still debated. Wild animals live in crevices and under ledges on Indo-Pacific reefs. In the trade this file clam has long been sold as Lima sp., although it belongs to the genus Ctenoides. It is commonly confused with the Caribbean flame scallop, Ctenoides scaber.",
+      "care": "Only for experienced keepers who can culture or buy live plankton and feed it every day; most specimens slowly starve within months even in good reef tanks. Give it a mature system of at least 150 litres, ideally with a refugium that produces plankton, low nitrate and stable calcium and alkalinity. All specimens are wild-collected. Place it low in a shaded crevice with moderate flow, where it can wedge itself in; it does not need strong light because it has no symbiotic algae. Keep it away from copper and from fish and crabs that pick at the mantle. The thing that most often goes wrong is starvation: a scallop that gapes widely, stops flashing or keeps wandering is usually in decline.",
+      "feeding": "A filter feeder of very fine particles. Offer live or bottled phytoplankton and very small zooplankton such as rotifers and copepods daily, dosed slowly upstream of the animal with the pumps turned down. Ordinary reef-tank feeding is not enough to keep it alive.",
+      "behaviour": "Peaceful and harmless to corals and fish. It anchors itself in a crevice with byssal threads but can move by clapping its valves and swimming in short jerks. Several can live together. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ctenoides ales"
+      ],
+      "summary": "Lima do Indo-Pacífico cujo manto pisca como uma luz elétrica. Filtradora que quase sempre morre de fome no aquário: só para especialistas.",
+      "description": "O único bivalve conhecido por fazer um show de luzes. Na borda do manto há uma faixa que parece faiscar, e durante anos os mergulhadores acharam que ela brilhava sozinha. Não brilha: um estudo de 2014 mostrou que um lado dessa borda é cheio de esferas minúsculas de sílica que refletem a luz, principalmente o azul que chega às águas mais fundas, enquanto o outro lado não tem nenhuma, e o animal pisca enrolando e desenrolando a borda duas vezes por segundo. As piscadas ficam mais rápidas quando um predador se aproxima, o que sugere uma função de alerta, mas o motivo exato ainda é discutido. Na natureza vive em fendas e sob saliências dos recifes do Indo-Pacífico. No comércio foi vendida por muito tempo como Lima sp., embora pertença ao gênero Ctenoides. É confundida com a lima do Caribe, Ctenoides scaber.",
+      "care": "Só para aquaristas experientes, capazes de cultivar ou comprar plâncton vivo e alimentá-la todos os dias; a maioria definha de fome em poucos meses, mesmo em bons aquários de recife. Precisa de um sistema maduro de pelo menos 150 litros, de preferência com refúgio que produza plâncton, nitrato baixo e cálcio e alcalinidade estáveis. Todos os exemplares são coletados na natureza. Coloque-a embaixo, numa fenda sombreada com fluxo moderado; não precisa de luz forte, pois não tem algas simbióticas. Mantenha longe de cobre e de peixes ou caranguejos que beliscam o manto. O problema mais comum é a fome: um animal que fica muito aberto, para de piscar ou vive mudando de lugar costuma estar em declínio.",
+      "feeding": "Filtradora de partículas muito finas. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton bem pequeno, como rotíferos e copépodes, todos os dias, dosando devagar acima do animal com as bombas desligadas. A alimentação normal de um aquário de recife não basta.",
+      "behaviour": "Pacífica e inofensiva para corais e peixes. Prende-se numa fenda com fios de bisso, mas pode se mover batendo as valvas e nadando aos saltos. Vários exemplares podem viver juntos. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "lima-sp-hero-01",
+      "role": "hero",
+      "file": "media/lima-sp/hero-01-05830051.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Electric Flame Scallop (Ctenoides ales) in a crevice of live rock in a reef aquarium.",
+        "pt-BR": "Ctenoides ales (Ctenoides ales) em uma fenda da rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}
