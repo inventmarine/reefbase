@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-unimaculatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon unimaculatus",
+  "authority": "Bloch, 1787",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Tear Drop Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Teardrop Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218753,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "live_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Teardrop Butterflyfish"
+      ],
+      "summary": "Pacific butterflyfish that eats soft and stony corals in the wild but adapts to frozen food. Strictly for fish-only tanks.",
+      "description": "The teardrop butterflyfish is a coral eater that is not a coral specialist: in the wild it feeds on soft and stony corals but also takes polychaete worms, small crustaceans and filamentous algae, and it is most numerous where the leather corals Sarcophyton and Sinularia grow. That broader diet is why it usually adapts to aquarium food, and also why it is a threat to almost any coral. Adults move in small groups over shallow reef flats, clear-water lagoons and outer reefs from about 1 to 60 m, and pair off to breed. It ranges from Christmas Island and the Cocos (Keeling) Islands across the Pacific to Hawaii, the Marquesas and Ducie Island, north to southern Japan and south to Lord Howe Island. In the western Indian Ocean it is replaced by the yellow teardrop butterflyfish (Chaetodon interruptus), long treated as a subspecies of it and the fish it is most often confused with.",
+      "care": "Suits an intermediate keeper with a fish-only tank of at least 500 litres, rich in live rock to graze. Every specimen sold is wild-collected, so quarantine it for white spot, velvet and Brooklynella. Most fish accept frozen food once settled; the common mistake is putting it in a reef, where it eats leather corals, stony corals, zoanthids and clam mantles. Keep one, or a pair added together; with other butterflyfishes give it plenty of room.",
+      "feeding": "Feed three or four times a day with a varied mix: frozen mysis and brine shrimp, chopped shrimp and mussel, mixed frozen blends with algae, flakes and small pellets, plus nori. New arrivals may need live brine shrimp or an opened clam or mussel to start eating.",
+      "behaviour": "Peaceful with other fish and usually gets on with butterflyfishes of other species in a large tank. In the wild adults live in small groups and form monogamous pairs to breed. It bites off coral tissue, soft and hard, so it is not reef safe. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-lágrima"
+      ],
+      "summary": "Peixe-borboleta do Pacífico que come corais moles e duros na natureza, mas se adapta a congelados. Só para aquário de peixes.",
+      "description": "O peixe-borboleta-lágrima come coral sem ser um especialista: na natureza se alimenta de corais moles e duros, mas também de poliquetas, pequenos crustáceos e algas filamentosas, e é mais numeroso onde crescem os corais-couro Sarcophyton e Sinularia. Essa dieta mais ampla explica por que ele costuma se adaptar à comida de aquário, e também por que é uma ameaça para quase todo coral. Os adultos andam em pequenos grupos por platôs recifais, lagunas claras e recifes externos, de 1 a 60 m, e formam casais para reproduzir. Ocorre da Ilha Christmas e das Ilhas Cocos (Keeling), pelo Pacífico, até o Havaí, as Marquesas e a Ilha Ducie, ao norte até o sul do Japão e ao sul até a Ilha Lord Howe. No oeste do oceano Índico é substituído por Chaetodon interruptus, que por muito tempo foi tratado como subespécie dele e é o peixe com que mais se confunde.",
+      "care": "Indicado para aquaristas de nível intermediário com aquário só de peixes de pelo menos 500 litros, com bastante rocha viva para pastar. Todos os exemplares à venda são selvagens, então faça quarentena para ictio, velvet e Brooklynella. A maioria aceita congelados depois de adaptada; o erro comum é colocá-lo em aquário de corais, onde come corais-couro, corais duros, zoantídeos e o manto de tridacnas. Mantenha um só, ou um casal colocado junto; com outros peixes-borboleta, dê bastante espaço.",
+      "feeding": "Alimente três ou quatro vezes por dia com uma mistura variada: mysis e artêmia congeladas, camarão e mexilhão picados, misturas congeladas com algas, flocos e grânulos pequenos, além de nori. Peixes recém-chegados podem precisar de artêmia viva ou de um marisco ou mexilhão aberto para começar a comer.",
+      "behaviour": "Pacífico com outros peixes e costuma conviver com peixes-borboleta de outras espécies num aquário grande. Na natureza os adultos vivem em pequenos grupos e formam casais monogâmicos para reproduzir. Arranca tecido de corais, moles e duros, por isso não é seguro para aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "pomacanthus-asfur",
+  "profile": "curated",
+  "scientific_name": "Pomacanthus asfur",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "worms_aphia_id": 219999,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Arabian Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crescent Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Asfur Angelfish"
+      ],
+      "summary": "A large Red Sea and western Indian Ocean angelfish for big fish-only tanks. Shy at first, and a nipper of most corals and clams.",
+      "description": "Asfur is simply what this fish is called in Arabic in Yemen, where the specimens behind its 1775 scientific description were collected, at Al-Luhayya on the Red Sea coast. On the reef it is a solitary, wary fish that keeps close to caves and crevices, and divers find it hard to approach. It lives on sheltered inshore reefs with rich hard and soft coral growth and patches of silty bottom, between about 3 and 30 metres, in the Red Sea, the Gulf of Aden, the Persian Gulf and south along East Africa to Zanzibar. Sponges and tunicates make up most of its diet. Adults are very aggressive toward their own kind unless they live as a pair, and the larger fish of a pair becomes the male. Outside its range it has been recorded off Florida, probably from released aquarium fish, and in the eastern Mediterranean. Like most large angels, it changes completely from the juvenile to the adult pattern. It is most often confused with the maculosus angelfish.",
+      "care": "Suits an experienced keeper with a large, established fish-only aquarium. Give it at least 800 litres, with caves to hide in, rock to graze and open water to swim. Every specimen sold is wild-collected. A newly added fish is often shy and may hide for days, so a calm tank, careful quarantine and peaceful tankmates help it settle and start feeding. It is not reef safe: it picks at large-polyp stony corals, soft corals, zoanthids and clam mantles. Keep only one, and do not combine it with other large angelfish, especially its close relative the maculosus angelfish. Move it in a container rather than a net, as its cheek spine catches.",
+      "feeding": "An omnivore that eats mostly sponges and tunicates in the wild. Feed two or three times a day with an angelfish pellet or frozen formula containing sponge, mysis and other marine frozen foods, and nori or other marine algae. Shy new fish eat more readily when food is offered near their shelter.",
+      "behaviour": "Retiring at first, it gains confidence over weeks and then patrols the whole tank. It usually ignores unrelated fish of similar size, but it is territorial and attacks other asfur angels and similar-looking Pomacanthus. It is a protogynous hermaphrodite: fish start as females and the dominant one of a pair turns male."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo asfur"
+      ],
+      "summary": "Peixe-anjo grande do Mar Vermelho e do oeste do Índico para aquários grandes só de peixes. Tímido no início e belisca corais e tridacnas.",
+      "description": "Asfur é simplesmente o nome deste peixe em árabe no Iêmen, onde foram coletados os exemplares da sua descrição científica de 1775, em Al-Luhayya, no litoral do Mar Vermelho. No recife é um peixe solitário e desconfiado, que fica perto de tocas e frestas, e mergulhadores têm dificuldade de chegar perto dele. Vive em recifes abrigados perto da costa, com muitos corais duros e moles e manchas de fundo lodoso, entre uns 3 e 30 metros, no Mar Vermelho, no Golfo de Áden, no Golfo Pérsico e ao sul pela costa leste da África até Zanzibar. Esponjas e tunicados são a maior parte da dieta. Os adultos são muito agressivos com outros da mesma espécie, a não ser quando vivem em casal, e o maior do casal vira macho. Fora da sua área já foi registrado na Flórida, provavelmente a partir de peixes de aquário soltos, e no leste do Mediterrâneo. Como a maioria dos anjos grandes, muda totalmente do padrão jovem para o adulto. É confundido principalmente com o anjo maculosus.",
+      "care": "Indicado para quem tem experiência e um aquário grande e estabelecido só de peixes. Dê a ele pelo menos 800 litros, com tocas para se esconder, rochas para pastar e água livre para nadar. Todo exemplar vendido é coletado na natureza. Um peixe recém-introduzido costuma ser tímido e pode ficar escondido por dias, então um aquário calmo, quarentena cuidadosa e companheiros pacíficos ajudam a adaptação e a começar a comer. Não é reef safe: belisca corais LPS, corais moles, zoantídeos e o manto de tridacnas. Mantenha um só e não junte com outros peixes-anjo grandes, principalmente o parente próximo anjo maculosus. Transfira-o com um pote, não com rede, porque o espinho da bochecha prende.",
+      "feeding": "Onívoro que na natureza come principalmente esponjas e tunicados. Alimente duas ou três vezes ao dia com ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, e nori ou outras algas marinhas. Peixes novos e tímidos comem melhor quando a comida é oferecida perto do esconderijo.",
+      "behaviour": "Reservado no início, ganha confiança ao longo de semanas e depois patrulha o aquário inteiro. Costuma ignorar peixes de outras famílias e tamanho parecido, mas é territorial e ataca outros anjos asfur e Pomacanthus parecidos. É hermafrodita protogínico: os peixes começam como fêmeas e o dominante do casal vira macho."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

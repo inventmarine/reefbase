@@ -1,0 +1,108 @@
+{
+  "id": "chrysiptera-talboti",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera talboti",
+  "authority": "(Allen, 1975)",
+  "rank": "species",
+  "worms_aphia_id": 276845,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Talbot's Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Talbot's Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Glyphidodontops talboti",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "synonyms": [
+    "Glyphidodontops talboti"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Talbot's Damselfish"
+      ],
+      "summary": "A small damsel with a milder temper than most of its relatives; a hardy option for reef tanks from about 100 litres.",
+      "description": "Damselfish have a reputation for bullying, and this one is the exception keepers look for: it is usually described as one of the gentler members of the family, though it still becomes more territorial with age. It stays small, eats readily and is hardy, so it fits smaller reef tanks better than the larger, rougher damsels. The species is named after Frank H. Talbot, the fisheries scientist and director of the Australian Museum in Sydney who collected the type specimen. In the wild it lives on coral-rich seaward reef slopes and in deep lagoons at about 3 to 35 metres, from the Andaman Sea in the eastern Indian Ocean to Fiji, north to Palau and south to the southern Great Barrier Reef, with a recent record from Tonga. It is usually seen alone over patches of mixed coral and rubble, picking zooplankton from the water just above the bottom.",
+      "care": "A good choice for beginners and for reef tanks of 100 litres or more with rockwork that offers a few hiding places. Every specimen sold is wild-collected. Keep one per tank unless the tank is large enough for separate territories; two adults usually quarrel. Its milder nature is relative: the commonest mistake is assuming it will stay meek and adding very timid or much smaller fish after it has settled. Introduce it early in the stocking or alongside peaceful fish of similar size.",
+      "feeding": "Feeds on zooplankton in the wild and accepts prepared foods in the aquarium. Give small portions three or four times a day: marine flake, small pellets, thawed frozen mysis, brine shrimp and mixed meaty foods, with some food containing spirulina or algae.",
+      "behaviour": "Active and visible, usually staying near its chosen patch of rock. It is less quarrelsome than most damsels but still defends its space against its own kind and similar fish, and it grows bolder as it ages. It ignores corals, clams and larger invertebrates. Like other damsels, pairs spawn on a hard surface and the male guards and fans the eggs until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela Talbot"
+      ],
+      "summary": "Donzela pequena e de temperamento mais calmo que a maioria das parentes; opção resistente para aquários reef a partir de uns 100 litros.",
+      "description": "As donzelas têm fama de valentonas, e esta é a exceção que muitos aquaristas procuram: costuma ser descrita como uma das mais tranquilas da família, embora fique mais territorial com a idade. É pequena, come bem e é resistente, então se encaixa em aquários reef menores melhor do que as donzelas maiores e mais brutas. O nome homenageia Frank H. Talbot, cientista de pesca e diretor do Museu Australiano, em Sydney, que coletou o exemplar-tipo. Na natureza vive em encostas externas ricas em coral e em lagoas profundas, entre uns 3 e 35 metros, do mar de Andamão, no leste do oceano Índico, até Fiji, ao norte até Palau e ao sul até o sul da Grande Barreira de Corais, com um registro recente em Tonga. Costuma ser vista sozinha sobre trechos de coral e cascalho, apanhando zooplâncton logo acima do fundo.",
+      "care": "Boa escolha para iniciantes e para aquários reef a partir de 100 litros, com rochas que ofereçam alguns esconderijos. Todos os exemplares à venda são selvagens. Mantenha uma por aquário, a não ser que haja espaço para territórios separados; dois adultos costumam brigar. A calma dela é relativa: o erro mais comum é achar que vai continuar mansa e colocar peixes muito tímidos ou bem menores depois que ela se instalou. Coloque-a cedo na montagem ou junto com peixes pacíficos do mesmo porte.",
+      "feeding": "Come zooplâncton na natureza e aceita ração no aquário. Dê porções pequenas três ou quatro vezes ao dia: ração em flocos, grânulos pequenos, mysis, artêmia e mix carnívoro congelados e descongelados, com alguma ração com espirulina ou algas.",
+      "behaviour": "Ativa e sempre à vista, fica perto do trecho de rocha que escolheu. Briga menos que a maioria das donzelas, mas defende o espaço contra outras da mesma espécie e peixes parecidos, e fica mais ousada com o tempo. Não mexe com corais, tridacnas nem invertebrados maiores. Como outras donzelas, o casal desova numa superfície dura e o macho guarda e ventila os ovos até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

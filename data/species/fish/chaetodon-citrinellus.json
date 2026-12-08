@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-citrinellus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon citrinellus",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Citron Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Citron Coralfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218744,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Speckled Butterflyfish"
+      ],
+      "summary": "Small Indo-Pacific butterflyfish of shallow, open reef flats that eats a mixed diet and adapts to prepared foods, but still nips corals.",
+      "description": "The speckled butterflyfish is a small butterflyfish of shallow, exposed reef flats, lagoons and seaward reefs, usually in only 1 to 5 m of water, in open areas with scattered coral. Its mixed diet of small worms, other bottom invertebrates, coral polyps and filamentous algae makes it more adaptable in captivity than the strict coral feeders. Adults usually live in pairs, while juveniles gather in small groups and often mix with young of other species, especially Klein's butterflyfish (Chaetodon kleinii). It ranges from East Africa to Hawaii, the Marquesas and the Tuamotus, and from southern Japan to New South Wales and Lord Howe Island. It is sometimes confused with the peppered butterflyfish (Chaetodon guttatissimus).",
+      "care": "Suits a keeper with a mature fish-only tank or a reef without corals at risk: at least 400 litres for an adult pair, with live rock to graze. Every specimen sold is wild-collected. It usually eats well once settled; the common problem is a newly imported fish that is thin or stressed, so choose a feeding specimen and quarantine it against white spot, velvet and Brooklynella. Keep one, or a pair added together.",
+      "feeding": "Feed small meals three or four times a day: frozen mysis and brine shrimp, marine mixes with some algae, chopped clam, flake and pellets, plus nori. It also grazes film algae and small animals on the live rock.",
+      "behaviour": "Peaceful with other fish; adults of its own kind fight unless they are a pair. It picks at stony coral polyps, zoanthids and featherdusters, so it is a risk in a reef. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-salpicado"
+      ],
+      "summary": "Peixe-borboleta pequeno de platôs recifais rasos do Indo-Pacífico que come de tudo e aceita alimento preparado, mas belisca corais.",
+      "description": "O peixe-borboleta-salpicado é um peixe-borboleta pequeno de platôs recifais rasos e expostos, lagunas e recifes de mar aberto, em geral com só 1 a 5 m de profundidade, em áreas abertas com coral espalhado. A dieta variada, de pequenos vermes, outros invertebrados de fundo, pólipos de coral e algas filamentosas, o torna mais adaptável em cativeiro do que os coralívoros estritos. Os adultos costumam viver em casais, enquanto os jovens formam pequenos grupos e muitas vezes se misturam a jovens de outras espécies, sobretudo de Chaetodon kleinii. Vai da África Oriental ao Havaí, às Marquesas e às Tuamotu, e do sul do Japão a Nova Gales do Sul e à ilha Lord Howe. Às vezes é confundido com Chaetodon guttatissimus.",
+      "care": "Indicado para quem tem um aquário maduro só de peixes ou um reef sem corais em risco: pelo menos 400 litros para um casal adulto, com rocha viva para pastar. Todos os exemplares à venda são selvagens. Em geral come bem depois de adaptado; o problema comum é um peixe recém-importado magro ou estressado, então escolha um exemplar que já esteja comendo e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal introduzido junto.",
+      "feeding": "Dê refeições pequenas três ou quatro vezes por dia: mysis e artêmia congeladas, misturas marinhas com um pouco de alga, marisco picado, ração em flocos e em grânulos, além de nori. Também pasta algas e pequenos animais na rocha viva.",
+      "behaviour": "Pacífico com outros peixes; adultos da mesma espécie brigam se não forem um casal. Belisca pólipos de corais duros, zoantídeos e espirógrafos, então é um risco num reef. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

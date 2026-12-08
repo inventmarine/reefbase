@@ -1,0 +1,101 @@
+{
+  "id": "chrysiptera-traceyi",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera traceyi",
+  "authority": "(Woods & Schultz, 1960)",
+  "rank": "species",
+  "worms_aphia_id": 276847,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Tracey's Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pomacentrus traceyi",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "synonyms": [
+    "Pomacentrus traceyi"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 80,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tracey's Damselfish"
+      ],
+      "summary": "A small Micronesian damsel that reached the aquarium trade only recently; hardy, but territorial towards its own kind.",
+      "description": "This little damsel is a Micronesian fish: it is known from the Marshall, Caroline and Mariana islands, may also occur in the Philippines, and has recently been reported from Tonga. Because of that remote range it reached the aquarium trade only recently and is still seldom seen in shops. It lives on lagoon and seaward reefs from just below the reach of the surge down to about 40 metres, alone or in small groups that stay close to the bottom, where it feeds on algae and zooplankton. For reef keepers it is a small, active Chrysiptera with the usual hardiness of the genus, and its modest adult size makes it easier to fit into a community of small fish than the larger damsels.",
+      "care": "Easy to keep for anyone with a stable, cycled tank of 80 litres or more and rockwork with small caves. Every specimen sold is wild-collected. Keep one, or a pair in a larger tank; adults defend a territory against their own kind. The main risk is stocking it with fish so small and timid that they cannot stand up to a settled damsel, or adding such fish after it. Tankmates of similar size and temperament work best.",
+      "feeding": "An omnivore that eats both algae and zooplankton in the wild. Feed small portions three or four times a day: marine flake, small pellets, thawed frozen mysis, brine shrimp and mixed meaty foods, plus some nori or an algae-based food.",
+      "behaviour": "Stays near the rock and its shelter, rarely far from the bottom. It is territorial towards its own kind and similar damsels and becomes more assertive as it matures, but it does not bother corals or ornamental invertebrates. Pairs spawn on a hard surface and the male guards and fans the eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela traceyi"
+      ],
+      "summary": "Donzela pequena da Micronésia que só recentemente chegou ao aquarismo; resistente, mas territorial com as da mesma espécie.",
+      "description": "Esta pequena donzela é um peixe da Micronésia: é conhecida das ilhas Marshall, Carolinas e Marianas, talvez ocorra também nas Filipinas e foi registrada há pouco em Tonga. Por causa dessa distribuição remota, só recentemente chegou ao comércio de aquário e ainda aparece pouco nas lojas. Vive em recifes de laguna e encostas externas, de logo abaixo da zona de arrebentação até uns 40 metros, sozinha ou em pequenos grupos rentes ao fundo, onde come algas e zooplâncton. Para o aquarista é uma Chrysiptera pequena e ativa, com a resistência típica do gênero, e o tamanho adulto modesto a torna mais fácil de encaixar numa comunidade de peixes pequenos do que as donzelas maiores.",
+      "care": "Fácil de manter para quem tem um aquário marinho estável e ciclado a partir de 80 litros, com rochas e pequenas tocas. Todos os exemplares à venda são selvagens. Mantenha uma, ou um casal em aquário maior; os adultos defendem território contra outras da mesma espécie. O risco principal é juntá-la a peixes tão pequenos e tímidos que não conseguem enfrentar uma donzela já instalada, ou colocar esses peixes depois dela. Companheiros de porte e temperamento parecidos funcionam melhor.",
+      "feeding": "Onívora, come algas e zooplâncton na natureza. Ofereça porções pequenas três ou quatro vezes ao dia: ração em flocos, grânulos pequenos, mysis, artêmia e mix carnívoro congelados e descongelados, além de um pouco de nori ou ração à base de algas.",
+      "behaviour": "Fica perto da rocha e do abrigo, quase sempre rente ao fundo. É territorial com outras da mesma espécie e donzelas parecidas, e fica mais firme ao amadurecer, mas não incomoda corais nem invertebrados ornamentais. O casal desova numa superfície dura e o macho guarda e ventila os ovos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

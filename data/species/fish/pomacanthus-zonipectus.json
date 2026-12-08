@@ -1,0 +1,104 @@
+{
+  "id": "pomacanthus-zonipectus",
+  "profile": "curated",
+  "scientific_name": "Pomacanthus zonipectus",
+  "authority": "(Gill, 1862)",
+  "rank": "species",
+  "worms_aphia_id": 276028,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Cortez Angel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ángel de Cortés",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 45,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cortez Angelfish"
+      ],
+      "summary": "The large angelfish of the Gulf of California and the tropical eastern Pacific, for very large fish-only systems. It picks at most corals.",
+      "description": "The common name points to its home: the Sea of Cortez, another name for the Gulf of California. It is one of the few large angelfish of the tropical eastern Pacific, living from Puerto Peñasco in the northern Gulf of California south to Peru, with stray records from southern California, the Galápagos and the Cocos and Malpelo islands. It is found on rocky and coral reefs from about 6 to 50 metres, and juveniles also turn up in tide pools. The species name combines the Latin words for belt and breast, after a band on the chest of the adult. Juveniles are solitary and defend a small territory, while adults appear to be monogamous and roam widely over the reef in pairs or loose groups without defending a fixed area. Breeding takes place from midsummer to early autumn, and protogynous sex change has been proposed but not confirmed. Like other Pomacanthus it changes completely from the juvenile to the adult form. It reaches the aquarium trade only now and then.",
+      "care": "Suits an experienced keeper with a very large fish-only system. Plan for at least 1000 litres, with caves, live rock to graze and a long open swimming area, plus strong filtration for a large, heavy-eating fish. Every fish sold is wild-collected; quarantine it and confirm it is eating before it joins the display. It is not reef safe: its natural food is mostly sponge, and in aquariums it picks at large-polyp stony corals, soft corals, zoanthids and clam mantles. What most often goes wrong is buying a small juvenile without room for the adult. Keep one per tank as the only large angelfish, even while young. Its cheek spine catches in nets, so move it with a container.",
+      "feeding": "An omnivore that eats mainly sponges in the wild, along with tunicates, algae, bryozoans, hydroids and fish eggs. Feed two or three times a day with an angelfish pellet or frozen formula that contains sponge, thawed mysis and other marine frozen foods, and nori or other marine algae.",
+      "behaviour": "Territorial toward other angelfish from a young age, so keep only one. It usually gets along with robust fish of other families that can hold their own. In nature adults live in long-term pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo cortez"
+      ],
+      "summary": "O peixe-anjo grande do golfo da Califórnia e do Pacífico oriental tropical, para aquários muito grandes só de peixes. Belisca a maioria dos corais.",
+      "description": "O nome comum indica sua casa: o mar de Cortez, outro nome do golfo da Califórnia. É um dos poucos peixes-anjo grandes do Pacífico oriental tropical e vive de Puerto Peñasco, no norte do golfo da Califórnia, até o Peru, com registros ocasionais no sul da Califórnia, em Galápagos e nas ilhas Cocos e Malpelo. Aparece em recifes rochosos e de coral de uns 6 a 50 metros, e os filhotes também são vistos em poças de maré. O nome da espécie junta as palavras latinas para cinturão e peito, por causa de uma faixa no peito do adulto. Os filhotes são solitários e defendem um pequeno território, enquanto os adultos parecem ser monogâmicos e percorrem o recife em casais ou grupos soltos, sem defender uma área fixa. A reprodução acontece do meio do verão ao início do outono, e a mudança de sexo de fêmea para macho já foi proposta, mas não confirmada. Como outros Pomacanthus, muda completamente da forma jovem para a adulta. Aparece no comércio só de vez em quando.",
+      "care": "Indicado para aquaristas experientes com um sistema muito grande só de peixes. Planeje pelo menos 1000 litros, com tocas, rocha viva para pastar e uma área comprida e livre para nadar, além de filtragem forte para um peixe grande que come muito. Todos os exemplares vendidos são coletados na natureza; faça quarentena e confirme que ele está comendo antes de colocá-lo no aquário principal. Não é reef safe: seu alimento natural é principalmente esponja, e no aquário belisca corais LPS, corais moles, zoantídeos e o manto de tridacnas. O que mais dá errado é comprar um filhote sem ter espaço para o adulto. Mantenha um por aquário, como único peixe-anjo grande, mesmo quando jovem. O espinho da bochecha prende na rede, então transfira-o com um pote.",
+      "feeding": "Onívoro que na natureza come principalmente esponjas, além de tunicados, algas, briozoários, hidroides e ovos de peixe. Alimente duas ou três vezes ao dia com ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, e nori ou outras algas marinhas.",
+      "behaviour": "Territorial com outros peixes-anjo desde jovem, então mantenha só um. Costuma conviver bem com peixes robustos de outras famílias que saibam se defender. Na natureza os adultos vivem em casais duradouros."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

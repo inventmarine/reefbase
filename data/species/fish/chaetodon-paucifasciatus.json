@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-paucifasciatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon paucifasciatus",
+  "authority": "Ahl, 1923",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Red Sea Chevron Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crown Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Sea Eritrean Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218747,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Eritrean Butterflyfish"
+      ],
+      "summary": "Red Sea butterflyfish that adapts well to aquarium foods, though it still eats coral polyps, gorgonians, worms and small crustaceans, so it is not reef safe.",
+      "description": "The Eritrean butterflyfish belongs to the crowned butterflyfishes, a group of close relatives that largely replace one another from one region of the Indo-Pacific to the next; its own range is the Red Sea and the Gulf of Aden. Adults live in pairs or small groups over coral and rubble from 4 to 65 metres and eat a broad menu of coral polyps, gorgonians, algae, polychaete worms and small crustaceans. That broad diet is why it does well in aquariums and is prized by hobbyists, unlike the strict coral-eaters of its genus. Pairs are monogamous. Its look-alikes are its relatives in the crowned group: the Seychelles butterflyfish (Chaetodon madagaskariensis), the atoll butterflyfish (Chaetodon mertensii) and the pearlscale butterflyfish (Chaetodon xanthurus).",
+      "care": "Suits a keeper with a mature fish-only tank, or a reef without stony corals, gorgonians and featherdusters, of at least 400 litres with plenty of live rock to graze. It adapts to prepared food better than most butterflyfishes; the usual problems are disease brought in with it (quarantine for white spot, velvet and Brooklynella) and fights with similar fish. Every specimen sold is wild-collected. Keep one, or a pair added together, and avoid other butterflyfishes of the same size and shape.",
+      "feeding": "Feed a mix of meaty and plant foods three or four times a day: frozen mysis and enriched brine shrimp, finely chopped seafood, mixed frozen foods, spirulina-based foods and dried seaweed (nori). It grazes live rock between meals.",
+      "behaviour": "Peaceful towards most fish but aggressive to its own species and to butterflyfishes of similar size and shape, so keep one or a single pair. In the wild it lives in pairs or small groups. It is not reef safe: it eats stony and soft coral polyps, gorgonians, tubeworms and small crustaceans."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-da-eritreia"
+      ],
+      "summary": "Peixe-borboleta do mar Vermelho que se adapta bem à ração, mas ainda come pólipos de coral, gorgônias, vermes e pequenos crustáceos; não é seguro para recife.",
+      "description": "O peixe-borboleta-da-eritreia faz parte dos peixes-borboleta coroados, um grupo de parentes próximos que em grande parte se substituem de uma região do Indo-Pacífico para outra; a área dele é o mar Vermelho e o golfo de Áden. Os adultos vivem em casais ou pequenos grupos sobre coral e cascalho, de 4 a 65 metros, e têm um cardápio amplo: pólipos de coral, gorgônias, algas, vermes poliquetas e pequenos crustáceos. É essa dieta variada que faz dele um peixe que vai bem em aquário e é muito procurado pelos aquaristas, ao contrário dos comedores estritos de coral do gênero. Os casais são monogâmicos. Seus sósias são os parentes do grupo coroado: o Chaetodon madagaskariensis, o Chaetodon mertensii e o Chaetodon xanthurus.",
+      "care": "Indicado para quem tem um aquário maduro só de peixes, ou um recife sem corais duros, gorgônias e vermes-espanador, de pelo menos 400 litros com bastante rocha viva para beliscar. Aceita ração melhor que a maioria dos peixes-borboleta; os problemas comuns são doenças trazidas com ele (quarentena contra ictio, oodinium e Brooklynella) e brigas com peixes parecidos. Todos os exemplares à venda são selvagens. Mantenha um, ou um casal introduzido junto, e evite outros peixes-borboleta do mesmo tamanho e formato.",
+      "feeding": "Ofereça uma mistura de alimentos cárneos e vegetais três ou quatro vezes por dia: mysis e artêmia enriquecida congelados, frutos do mar bem picados, alimentos congelados variados, alimentos com spirulina e alga nori. Entre as refeições, belisca a rocha viva.",
+      "behaviour": "Pacífico com a maioria dos peixes, mas agressivo com a própria espécie e com peixes-borboleta de tamanho e formato parecidos, então mantenha um ou um só casal. Na natureza vive em casais ou pequenos grupos. Não é seguro para recife: come pólipos de corais duros e moles, gorgônias, vermes tubícolas e pequenos crustáceos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

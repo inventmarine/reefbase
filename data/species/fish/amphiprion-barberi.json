@@ -1,0 +1,109 @@
+{
+  "id": "amphiprion-barberi",
+  "profile": "curated",
+  "scientific_name": "Amphiprion barberi",
+  "authority": "Allen, Drew & Kaufman, 2008",
+  "rank": "species",
+  "worms_aphia_id": 398553,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Barber's Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fiji Barberi Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Fiji Tomato Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço barberi",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Barberi Clownfish"
+      ],
+      "summary": "Tomato-group clownfish from Fiji, Tonga and Samoa, named as a species only in 2008 and now sold captive-bred.",
+      "description": "For decades this fish had no name of its own. It was filed first under the Australian anemonefish and then as a local form of the cinnamon clownfish, until a 2008 study backed by DNA work described it as a separate species, named after the reef geneticist Paul Barber. In the wild it lives only around Fiji, Tonga and Samoa, where it is common on shallow reefs and uses just two hosts: the bubble-tip anemone and the leathery sea anemone. For reef keepers that makes it a compact tomato-group clownfish that is bred in captivity and will often accept a bubble-tip anemone, though it does fine without one. It is easily confused with the cinnamon and tomato clownfish.",
+      "care": "An easy clownfish for a tank of 100 litres or more with rockwork it can claim as home. Captive-bred fish are on sale and adapt quickly to aquarium life and prepared foods. Keep a single fish or one pair and no other clownfish: once settled it defends its spot against anything shaped like a rival. An anemone is optional; a bubble-tip is its natural partner, but build the tank around the anemone's needs before adding one. The usual mistake is adding a second clownfish species later in a tank that is too small for two territories.",
+      "feeding": "Wild fish pick zooplankton from the water just above their anemone. In the aquarium it is an easy omnivore: give two or three small meals a day of marine pellets or flakes, thawed mysis and brine shrimp, and some algae-based food.",
+      "behaviour": "Groups are ruled by size: the biggest fish is the female, the second the breeding male, and the rest are small non-breeders. When the female is lost, the breeding male changes sex and takes her place. It is territorial and intolerant of other clownfish. Pairs spawn on rock beside their host and the male tends the eggs; in aquariums pairs also spawn with no anemone at all."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço barberi"
+      ],
+      "summary": "Palhaço do grupo do tomate, de Fiji, Tonga e Samoa, reconhecido como espécie só em 2008 e hoje vendido de cativeiro.",
+      "description": "Durante décadas este peixe não teve nome próprio. Primeiro foi tratado como o palhaço australiano e depois como uma forma local do palhaço melanopus, até que um estudo de 2008, apoiado em DNA, o descreveu como espécie separada, batizada em homenagem ao geneticista de recifes Paul Barber. Na natureza vive só em Fiji, Tonga e Samoa, onde é comum em recifes rasos e usa apenas duas hospedeiras: a anêmona bubble tip e a Heteractis crispa. Para o aquarista, é um palhaço compacto do grupo do tomate, criado em cativeiro, que muitas vezes aceita uma bubble tip, mas vive bem sem ela. É facilmente confundido com o palhaço melanopus e o palhaço tomate.",
+      "care": "Um palhaço fácil para aquários a partir de 100 litros, com rochas que ele possa tomar como casa. Há exemplares de cativeiro à venda, que se adaptam rápido ao aquário e à ração. Mantenha um peixe sozinho ou um casal, sem outros palhaços: depois de instalado, defende seu canto de qualquer peixe parecido com um rival. A anêmona é opcional; a bubble tip é a parceira natural, mas monte o aquário pensando nas necessidades dela antes de colocá-la. O erro mais comum é colocar depois uma segunda espécie de palhaço num aquário pequeno demais para dois territórios.",
+      "feeding": "Na natureza, apanha zooplâncton na água logo acima da anêmona. No aquário é um onívoro fácil: ofereça duas ou três pequenas refeições por dia, com ração marinha em grânulos ou flocos, mysis e artêmia congeladas e um pouco de alimento à base de algas.",
+      "behaviour": "Os grupos seguem o tamanho: o maior peixe é a fêmea, o segundo o macho reprodutor e os demais são machos menores que não reproduzem. Se a fêmea morre, o macho reprodutor muda de sexo e ocupa o lugar dela. É territorial e não tolera outros palhaços. Os casais desovam na rocha ao lado da hospedeira e o macho cuida dos ovos; em aquário, os casais desovam mesmo sem anêmona."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
