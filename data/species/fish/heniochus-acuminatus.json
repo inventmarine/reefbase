@@ -1,0 +1,124 @@
+{
+  "id": "heniochus-acuminatus",
+  "profile": "curated",
+  "scientific_name": "Heniochus acuminatus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Pennant Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black and White Heniochus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bannerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Heniochus",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-bandeira",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218765,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Heniochus"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "cleaner"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Longfin Bannerfish"
+      ],
+      "summary": "Hardy bannerfish of Indo-Pacific lagoons and deep slopes. Adults pair up, juveniles clean other fish, and it picks at corals.",
+      "description": "The longfin bannerfish lives in pairs on deep, sheltered lagoons, channels and outer reef slopes, usually at 15 to 75 m and recorded down to 178 m. It eats zooplankton in the water column but also takes coral polyps and small bottom-dwelling invertebrates, and solitary juveniles sometimes pick parasites off other fish. Its range runs from the Persian Gulf and East Africa to Japan, Australia and French Polynesia. For aquarists it is an adaptable butterflyfish: it accepts frozen and dry foods and settles well with calm company. It is constantly mixed up with the schooling bannerfish (Heniochus diphreutes) in the trade, and both are sold as look-alikes of the Moorish idol (Zanclus cornutus).",
+      "care": "Suits a keeper with a large fish-only tank or a robust soft-coral system: 750 litres or more for an adult or a pair, with open water in front of mature rockwork it can graze. Every specimen sold is wild-collected. Quarantine it first, because white spot, velvet and Brooklynella hit butterflyfishes hard. The usual failure is a new fish that is bullied by pushy tankmates and stops eating, so add it before aggressive angelfish or triggers. Keep one, a pair, or a small group added together.",
+      "feeding": "Feed three or four small meals a day: frozen mysis, brine shrimp and mixed seafood, plus quality pellets, flakes and some nori or herbivore food. Most specimens eat within days. A well-fed fish still browses the rock between meals, which is where it finds tube worms, clam mantles and coral polyps.",
+      "behaviour": "Peaceful towards other species. In the wild adults travel in pairs; in the aquarium two or three can live together if they go in at the same time, while a newcomer is often chased. Small juveniles may try to clean their tankmates. It is not reef-safe: it nips large-polyp stony corals, zoanthids, some soft corals, featherdusters and clam mantles. Captive breeding of this species is not documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-bandeira-de-nadadeira-longa"
+      ],
+      "summary": "Peixe-bandeira resistente de lagunas e taludes fundos do Indo-Pacífico. Adultos vivem em casal, jovens limpam peixes, e belisca corais.",
+      "description": "O Heniochus acuminatus vive em casais em lagunas abrigadas e fundas, canais e taludes externos do recife, em geral entre 15 e 75 m e já registrado a 178 m. Come zooplâncton na coluna d'água, mas também pega pólipos de coral e pequenos invertebrados do fundo, e os jovens, que vivem sozinhos, às vezes tiram parasitas de outros peixes. Ocorre do golfo Pérsico e da África Oriental até o Japão, a Austrália e a Polinésia Francesa. No aquário é um peixe-borboleta adaptável: aceita congelados e ração e se adapta bem com companheiros calmos. No comércio é confundido o tempo todo com o Heniochus diphreutes, e os dois são vendidos como sósias do ídolo-mouro (Zanclus cornutus).",
+      "care": "Indicado para quem tem um aquário grande só de peixes ou um sistema robusto de corais moles: 750 litros ou mais para um adulto ou um casal, com água livre diante de rocha viva madura para beliscar. Todos os exemplares à venda são selvagens. Faça quarentena antes, porque ictio, velvet e Brooklynella atingem os peixes-borboleta com força. O erro comum é colocar o peixe novo com companheiros agitados que o perseguem até ele parar de comer, então introduza-o antes de peixes-anjo ou baiacus-porco agressivos. Mantenha um, um casal ou um grupo pequeno colocado de uma só vez.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia: mysis, artêmia e mix de frutos do mar congelados, além de ração em grânulos, flocos e um pouco de nori ou alimento para herbívoros. A maioria come em poucos dias. Mesmo bem alimentado ele continua beliscando a rocha entre as refeições, e é aí que acha vermes tubícolas, manto de tridacnas e pólipos de coral.",
+      "behaviour": "Pacífico com outras espécies. Na natureza os adultos andam em casal; no aquário dois ou três convivem se entrarem juntos, enquanto um recém-chegado costuma ser perseguido. Jovens pequenos podem tentar limpar os colegas de aquário. Não é reef safe: belisca corais duros de pólipo grande, zoantídeos, alguns corais moles, espirógrafos e o manto de tridacnas. A reprodução em cativeiro desta espécie não está documentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

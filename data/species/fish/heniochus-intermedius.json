@@ -1,0 +1,103 @@
+{
+  "id": "heniochus-intermedius",
+  "profile": "curated",
+  "scientific_name": "Heniochus intermedius",
+  "authority": "Steindachner, 1893",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Red Sea Golden Heniochus",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Heniochus",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218767,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Heniochus"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Sea Bannerfish"
+      ],
+      "summary": "Bannerfish endemic to the Red Sea and the Gulf of Aden; adults form monogamous pairs and eat plankton and small reef invertebrates.",
+      "description": "The Red Sea bannerfish is found only in the Red Sea and the Gulf of Aden, where adults live on coral slopes at 3 to 50 m. Pairs are monogamous, and adults are usually seen alone or paired and only sometimes in groups, while juveniles gather in large groups at the base of the reef, at times mixed with schooling bannerfish (Heniochus diphreutes). It eats zooplankton and bottom-living invertebrates. It is easily confused with the longfin bannerfish (Heniochus acuminatus).",
+      "care": "For a keeper with a large, mature tank: 600 litres or more for an adult or a pair, with open water and rockwork to browse. Every specimen sold is wild-collected. Quarantine it for white spot, velvet and Brooklynella; the usual failure is a stressed fish that stops eating in a busy tank. Keep one, or a pair added together.",
+      "feeding": "Feed three or four small meals a day of frozen mysis, brine shrimp and mixed seafood, with pellets, flakes and some nori. It usually accepts prepared food quickly.",
+      "behaviour": "Peaceful with other species and pair-forming with its own. Two fish that are not a pair may chase each other. Treat it with caution in a reef: well-fed fish often ignore corals, but it can nip large-polyp stony corals, soft corals, featherdusters and clam mantles. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-bandeira-do-mar-vermelho"
+      ],
+      "summary": "Peixe-bandeira exclusivo do mar Vermelho e do golfo de Áden; os adultos formam casais fiéis e comem plâncton e pequenos invertebrados.",
+      "description": "O Heniochus intermedius só existe no mar Vermelho e no golfo de Áden, onde os adultos vivem em taludes de coral entre 3 e 50 m. Os casais são monogâmicos, e os adultos costumam aparecer sozinhos ou em casal e só às vezes em grupo, enquanto os jovens se reúnem em grandes grupos na base do recife, às vezes misturados com o Heniochus diphreutes. Come zooplâncton e invertebrados do fundo. É facilmente confundido com o Heniochus acuminatus.",
+      "care": "Para quem tem um aquário grande e maduro: 600 litros ou mais para um adulto ou um casal, com água livre e rocha para beliscar. Todos os exemplares à venda são selvagens. Faça quarentena contra ictio, velvet e Brooklynella; o erro comum é o peixe estressado parar de comer num aquário agitado. Mantenha um, ou um casal colocado junto.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia de mysis, artêmia e mix de frutos do mar congelados, com ração em grânulos, flocos e um pouco de nori. Costuma aceitar alimento preparado rápido.",
+      "behaviour": "Pacífico com outras espécies e forma casal com a própria. Dois peixes que não são casal podem se perseguir. Em reef, use com cautela: bem alimentado costuma ignorar os corais, mas pode beliscar corais duros de pólipo grande, corais moles, espirógrafos e o manto de tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
