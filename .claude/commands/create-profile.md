@@ -235,7 +235,8 @@ Acropora and Montipora strains follow the zoanthid rules above (c0, b, c), with 
   is a shortlist of hobby-wide names drafted from the dumps and trimmed by the user.
 - Search queries are "<strain> <epithet> acropora" ("<strain> acropora" for genus-level strains and names that already
   carry the nickname, such as "Oregon Blue Tort"); "<strain> montipora" for Montipora. Grafted pieces (several
-  strains joined on one frag) are not strains.
+  strains joined on one frag) are not strains, unless the trade sells the graft under one established name
+  (Contraband Digitata); then its text says it is a graft and names the corals joined.
 
 ## 7. Videos
 

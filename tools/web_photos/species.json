@@ -3287,10 +3287,10 @@
     "digitata",
     "digi"
    ],
-   "filters": "standard:Standard,forest_fire:Forest Fire,contraband:Contraband,green_digitata:Green Digitata,bubblegum:Bubblegum",
+   "filters": "standard:Standard,forest_fire:Forest Fire,contraband_digitata:Contraband Digitata,green_digitata:Green Digitata,bubblegum:Bubblegum",
    "queries": {
     "forest_fire": "Forest Fire montipora",
-    "contraband": "Contraband montipora",
+    "contraband_digitata": "Contraband montipora",
     "green_digitata": "Nuclear Green montipora",
     "bubblegum": "Bubblegum montipora"
    }
