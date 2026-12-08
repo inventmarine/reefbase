@@ -1,0 +1,105 @@
+{
+  "id": "pseudochromis-dilectus",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis dilectus",
+  "authority": "Lubbock, 1976",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 278173,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "other_names": [
+    {
+      "name": "Sri Lanka Dottyback",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Redhead Dottyback",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dilectis Dottyback",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dilectus Dottyback",
+        "Sri Lanka Dottyback"
+      ],
+      "summary": "A small dottyback from the reefs of Sri Lanka. Hardy and easy to feed, territorial, and a risk to small shrimp.",
+      "description": "A dottyback with one of the smallest ranges in the genus: FishBase gives only Sri Lanka, from where all wild fish in the trade come. Its name dilectus is Latin for beloved or esteemed, and the species was described by Lubbock in 1976. Researchers have spawned it and raised its larvae in captivity, work published in the journal Aquaculture in 2016 under the name redhead dottyback, which shows it can be bred like several of its relatives. In the aquarium it is a lively, small predator that hides at first and swims in the open once settled, and it may help keep bristleworms in check.",
+      "care": "A hardy fish that suits a beginner's reef or fish-only tank. Give it at least 115 litres with plenty of live rock for cover. Fish on sale are wild-collected from Sri Lanka. Keep one per tank: two will fight unless the tank is very large and both go in at the same time. The usual mistake is housing it with small ornamental shrimp or meek fish of its own size and shape, which it chases or eats. It jumps, so a lid or mesh cover is advisable.",
+      "feeding": "A carnivore that takes prepared food readily. Feed two to three times a day with pellets, flake and thawed frozen mysis and brine shrimp, enriched with vitamins, plus chopped seafood. It also picks small worms and crustaceans from the rock.",
+      "behaviour": "Territorial towards its own kind and other dottybacks; it claims a crevice and defends it. Shy for the first days, then bold. It has been spawned in captivity; as in other dottybacks, the eggs are laid in a cave."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dottyback dilectus",
+        "Dottyback do Sri Lanka"
+      ],
+      "summary": "Dottyback pequeno dos recifes do Sri Lanka. Resistente e fácil de alimentar, territorial e um risco para camarões pequenos.",
+      "description": "Um dottyback com uma das menores distribuições do gênero: o FishBase cita apenas o Sri Lanka, de onde vêm todos os exemplares selvagens do comércio. O nome dilectus quer dizer \"querido\" ou \"estimado\" em latim, e a espécie foi descrita por Lubbock em 1976. Pesquisadores conseguiram a desova e a criação das larvas em cativeiro, num trabalho publicado na revista Aquaculture em 2016 com o nome redhead dottyback, o que mostra que ele pode ser reproduzido como vários parentes. No aquário é um predador pequeno e animado, que se esconde no começo e depois nada à vista, e pode ajudar a controlar os vermes-de-fogo.",
+      "care": "Peixe resistente, bom para o aquário recifal ou só de peixes de um iniciante. Dê pelo menos 115 litros, com bastante rocha viva para abrigo. Os exemplares à venda são selvagens, coletados no Sri Lanka. Mantenha um por aquário: dois brigam, a não ser que o aquário seja muito grande e os dois entrem juntos. O erro típico é colocá-lo com camarões ornamentais pequenos ou peixes tímidos de forma e tamanho parecidos, que ele persegue ou come. Ele pula, então use tampa ou tela.",
+      "feeding": "Carnívoro que aceita ração facilmente. Alimente duas a três vezes ao dia com grânulos, flocos, mysis e artêmia congelados e descongelados, enriquecidos com vitaminas, além de frutos do mar picados. Também cata pequenos vermes e crustáceos na rocha.",
+      "behaviour": "Territorial com a própria espécie e com outros dottybacks; toma posse de uma fresta e a defende. Tímido nos primeiros dias, depois ousado. Já desovou em cativeiro; como nos outros dottybacks, os ovos ficam dentro de uma toca."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
