@@ -105,6 +105,25 @@
       "behaviour": "Os jovens são reservados e ficam perto dos esconderijos; os adultos viram peixes confiantes e ativos que aprendem rápido a hora da comida. Tolera a maioria dos peixes de outras famílias e tamanho parecido, mas intimida companheiros menores e mais lentos, e é agressivo com outros peixes-anjo de formato parecido. Como outros Pomacanthus, provavelmente começa a vida como fêmea, e machos e fêmeas são iguais por fora."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "pomacanthus-annularis-hero-01",
+      "role": "hero",
+      "file": "media/pomacanthus-annularis/hero-01-5ba09c08.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Annularis Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo annularis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
