@@ -1,0 +1,105 @@
+{
+  "id": "lima-scabra",
+  "profile": "curated",
+  "scientific_name": "Ctenoides scaber",
+  "authority": "(Born, 1778)",
+  "rank": "species",
+  "family": "Limidae",
+  "synonyms": [
+    "Lima scabra"
+  ],
+  "other_names": [
+    {
+      "name": "Red Flame Scallop",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red File Shell Clam",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Flame Scollop",
+      "lang": "en",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Lima scabra",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Limida",
+    "genus": "Ctenoides"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "copepods",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "low",
+    "flow": "moderate",
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Flame Scallop"
+      ],
+      "summary": "Caribbean file clam with a red mantle fringed by long tentacles. A plankton feeder that rarely survives long in aquariums: for experts only.",
+      "description": "One of the most striking animals sold for reef tanks, and one of the hardest to keep alive. Despite its trade name it is not a true scallop but a file clam, named for the rough, file-like ribs of its shell; scientists now place it in the genus Ctenoides rather than Lima, under which it was described and is still often sold. It lives on Caribbean and western Atlantic reefs, wedged into crevices under rocks with only its fringe of tentacles showing, and when disturbed it can swim off by clapping its valves. The mantle and tentacles come in several colour forms. It is commonly confused with the electric flame scallop, Ctenoides ales, from the Indo-Pacific.",
+      "care": "Only for experienced keepers who can provide live plankton every day; most specimens decline within months, which is why shops label it expert only. Keep it in a mature system of at least 150 litres, ideally with a refugium, low nitrate and stable calcium and alkalinity. All specimens are wild-collected. Give it a shaded crevice low on the rockwork with moderate flow; it has no symbiotic algae and does not need light. It is sensitive to copper. The thing that most often goes wrong is slow starvation, made worse by fish or crabs that nip the tentacles.",
+      "feeding": "Filters fine particles from the water. Feed live or bottled phytoplankton and very small zooplankton such as rotifers and copepods daily, released slowly upstream of the animal with the pumps turned down. It cannot live on the leftovers of fish feeding.",
+      "behaviour": "Peaceful and harmless to corals and fish. It anchors in a crevice with byssal threads and may build a small nest of rubble, but it can move or swim by clapping its valves. Several can be kept together. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ctenoides scaber"
+      ],
+      "summary": "Lima do Caribe com manto vermelho e longos tentáculos. Filtradora de plâncton que raramente sobrevive muito tempo no aquário: só para especialistas.",
+      "description": "Um dos animais mais vistosos vendidos para aquários de recife, e um dos mais difíceis de manter vivo. Apesar do nome comercial, não é uma vieira, e sim uma lima, chamada assim pelas costelas ásperas da concha; hoje os cientistas a colocam no gênero Ctenoides, e não em Lima, nome com que foi descrita e com que ainda é vendida. Vive nos recifes do Caribe e do Atlântico ocidental, encaixada em fendas sob as rochas, deixando à mostra só a franja de tentáculos, e quando incomodada pode fugir nadando ao bater as valvas. O manto e os tentáculos aparecem em várias cores. É confundida com a lima elétrica do Indo-Pacífico, Ctenoides ales.",
+      "care": "Só para aquaristas experientes que possam oferecer plâncton vivo todos os dias; a maioria definha em poucos meses, por isso as lojas a classificam como só para especialistas. Mantenha num sistema maduro de pelo menos 150 litros, de preferência com refúgio, nitrato baixo e cálcio e alcalinidade estáveis. Todos os exemplares são coletados na natureza. Dê a ela uma fenda sombreada na parte baixa da rocha, com fluxo moderado; não tem algas simbióticas e não precisa de luz. É sensível a cobre. O problema mais comum é a fome lenta, agravada por peixes ou caranguejos que beliscam os tentáculos.",
+      "feeding": "Filtra partículas finas da água. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton bem pequeno, como rotíferos e copépodes, todos os dias, liberado devagar acima do animal com as bombas desligadas. Não sobrevive com as sobras da alimentação dos peixes.",
+      "behaviour": "Pacífica e inofensiva para corais e peixes. Prende-se numa fenda com fios de bisso e pode montar um pequeno ninho de cascalho, mas consegue se mover ou nadar batendo as valvas. Vários exemplares podem ficar juntos. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

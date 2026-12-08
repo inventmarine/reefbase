@@ -1,0 +1,109 @@
+{
+  "id": "hippopus-hippopus",
+  "profile": "curated",
+  "scientific_name": "Hippopus hippopus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Cardiidae",
+  "worms_aphia_id": 216411,
+  "other_names": [
+    {
+      "name": "Horse's Hoof Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bear Paw Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Strawberry Clam",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "genus": "Hippopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "high",
+    "par": {
+      "min": 200,
+      "max": 500
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hippopus Clam"
+      ],
+      "summary": "Heavy, ribbed giant clam with red-blotched shell that lies free on the sand. Its mantle is modest, but the shell is the show.",
+      "description": "The giant clam you admire for its shell rather than its mantle. Its thick, deeply ribbed valves are blotched with red, which earned it the names strawberry clam and horse's hoof clam, while the mantle is a modest yellowish brown that barely reaches past the shell edge. Unlike most of its relatives it does not stay anchored: young clams attach with a byssus, but adults lose it and simply lie on sand and rubble in shallow lagoons, held in place by their weight. It still farms algae in its mantle and needs sunlight like the rest of the group. In the hobby it is the odd one out, chosen by keepers who want something different from the colourful Tridacna clams, and it is hardy once settled on a sand bed. It is commonly confused with the china clam, Hippopus porcellanus.",
+      "care": "Suits a keeper with a mature reef of 300 litres or more and strong lighting. Choose an aquacultured animal where possible. Place it directly on the sand bed with the hinge down and give it strong light, about 200 to 500 PAR; it does not need or want a rock to attach to as an adult. Moderate flow keeps sand and detritus off the mantle. The heavy shell takes up a lot of calcium, alkalinity and magnesium, so keep them steady. Its ribs and the sand around it hide pyramidellid snails, so check the shell at night. Do not let sand-sifting animals bury or tip it.",
+      "feeding": "Its symbiotic algae provide most food. Small specimens benefit from phytoplankton dosed nearby a few times a week with the pumps reduced; larger ones need no extra feeding in a normally fed reef.",
+      "behaviour": "Peaceful and slow. It closes when shadows pass. Few fish bother its small mantle, but angelfish and butterflyfish may still pick at it, and pyramidellid snails feed on it at night. It is a hermaphrodite that releases sperm before eggs; larvae are raised only in hatcheries."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Hippopus hippopus"
+      ],
+      "summary": "Tridacna pesada, de concha nervurada e manchada de vermelho, que fica solta na areia. O manto é discreto, mas a concha é o espetáculo.",
+      "description": "A tridacna admirada pela concha, não pelo manto. As valvas grossas e bem nervuradas são manchadas de vermelho, o que lhe rendeu nomes em inglês que a comparam a um morango e a um casco de cavalo, enquanto o manto é de um marrom-amarelado discreto que mal passa da borda da concha. Ao contrário da maioria das parentes, não fica ancorada: os jovens se prendem com o bisso, mas os adultos o perdem e simplesmente ficam deitados na areia e no cascalho de lagoas rasas, presos pelo próprio peso. Mesmo assim cultiva algas no manto e precisa de sol como o resto do grupo. No aquarismo é a diferente da turma, escolhida por quem quer algo diferente das tridacnas coloridas do gênero Tridacna, e é resistente depois de assentada na areia. É confundida com Hippopus porcellanus.",
+      "care": "Indicada para quem tem um aquário marinho maduro a partir de 300 litros e iluminação forte. Prefira um exemplar de aquicultura quando possível. Coloque-a direto na areia com a dobradiça para baixo e ofereça luz forte, por volta de 200 a 500 de PAR; adulta, ela não precisa nem quer uma rocha para se prender. Fluxo moderado mantém areia e detritos longe do manto. A concha pesada consome muito cálcio, alcalinidade e magnésio, que devem ficar estáveis. As nervuras e a areia em volta escondem caramujos piramidelídeos, então examine a concha à noite. Não deixe animais que reviram a areia enterrá-la ou virá-la.",
+      "feeding": "As algas simbiontes fornecem a maior parte do alimento. Exemplares pequenos se beneficiam de fitoplâncton aplicado perto deles algumas vezes por semana com as bombas reduzidas; os maiores não precisam de alimentação extra num aquário alimentado normalmente.",
+      "behaviour": "Pacífica e lenta. Fecha quando passam sombras. Poucos peixes se interessam pelo manto pequeno, mas peixes-anjo e peixes-borboleta ainda podem beliscá-lo, e caramujos piramidelídeos se alimentam dela à noite. É hermafrodita e libera o esperma antes dos óvulos; as larvas só são criadas em laboratórios."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

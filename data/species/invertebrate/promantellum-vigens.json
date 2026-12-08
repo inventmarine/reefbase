@@ -1,0 +1,94 @@
+{
+  "id": "promantellum-vigens",
+  "profile": "curated",
+  "scientific_name": "Limaria orientalis",
+  "authority": "(A. Adams & Reeve, 1850)",
+  "rank": "species",
+  "family": "Limidae",
+  "synonyms": [
+    "Promantellum vigens"
+  ],
+  "other_names": [
+    {
+      "name": "File Shell",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Promantellum vigens",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Limida",
+    "genus": "Limaria"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "copepods",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "low",
+    "flow": "moderate",
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Flying Scallop"
+      ],
+      "summary": "Small Indo-Pacific file clam with red tentacles that can swim by jetting water. A plankton feeder for expert keepers only.",
+      "description": "A file clam that earns its trade name by swimming: it claps its valves to jet water out near the hinge and shoots forward in short bursts. Most of the time it stays put, tucked into a nest of rubble that it binds together with byssal threads, with its fringe of sticky tentacles showing at the opening. The animals sold as Promantellum vigens belong to Limaria orientalis, a file shell of the tropical Indo-West Pacific described from the Philippines; Promantellum vigens is now treated as a synonym, and older Australian records under that name may include a second Limaria species. It is commonly confused with the Caribbean flame scallop, Ctenoides scaber, and the electric flame scallop, Ctenoides ales.",
+      "care": "Only for experienced keepers who can feed fine plankton every day; like other file clams it usually starves slowly in a normal reef tank. Keep it in a mature system of at least 150 litres, ideally with a refugium, low nitrate and stable calcium and alkalinity. All specimens are wild-collected. Let it settle low in the rockwork among rubble in moderate flow; it does not need light. Copper is fatal. The thing that most often goes wrong is starvation, followed by losses to fish and crabs that pick at the tentacles.",
+      "feeding": "Filters fine particles. Feed live or bottled phytoplankton and small zooplankton such as rotifers and copepods daily, dosed slowly upstream of the animal with the pumps turned down; it may also take very small meaty foods released near the opening.",
+      "behaviour": "Peaceful and harmless to corals and fish. It builds a rubble nest and usually stays in it, but it can swim away when disturbed. Several can be kept together. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Limaria orientalis"
+      ],
+      "summary": "Pequena lima do Indo-Pacífico com tentáculos vermelhos, que nada lançando jatos de água. Filtradora de plâncton só para especialistas.",
+      "description": "Uma lima que faz jus ao nome comercial de vieira voadora: bate as valvas, expulsa um jato de água perto da charneira e avança aos saltos. Na maior parte do tempo fica parada, escondida num ninho de cascalho que prende com fios de bisso, mostrando só a franja de tentáculos pegajosos na abertura. Os animais vendidos como Promantellum vigens pertencem a Limaria orientalis, uma lima das águas tropicais do Indo-Pacífico ocidental descrita a partir das Filipinas; Promantellum vigens hoje é tratado como sinônimo, e registros australianos antigos com esse nome podem incluir uma segunda espécie de Limaria. É confundida com a lima do Caribe, Ctenoides scaber, e com a lima elétrica, Ctenoides ales.",
+      "care": "Só para aquaristas experientes que possam oferecer plâncton fino todos os dias; como outras limas, costuma morrer de fome aos poucos num aquário de recife comum. Mantenha num sistema maduro de pelo menos 150 litros, de preferência com refúgio, nitrato baixo e cálcio e alcalinidade estáveis. Todos os exemplares são coletados na natureza. Deixe que se instale na parte baixa da rocha, entre cascalho, com fluxo moderado; não precisa de luz. Cobre é fatal. O problema mais comum é a fome, seguida de perdas para peixes e caranguejos que beliscam os tentáculos.",
+      "feeding": "Filtra partículas finas. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, dosando devagar acima do animal com as bombas desligadas; também pode aceitar alimentos carnosos muito pequenos liberados perto da abertura.",
+      "behaviour": "Pacífica e inofensiva para corais e peixes. Constrói um ninho de cascalho e costuma ficar nele, mas pode fugir nadando quando incomodada. Vários exemplares podem ficar juntos. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "tridacna-crocea",
+  "profile": "curated",
+  "scientific_name": "Tridacna crocea",
+  "authority": "Lamarck, 1819",
+  "rank": "species",
+  "family": "Cardiidae",
+  "worms_aphia_id": 207673,
+  "other_names": [
+    {
+      "name": "Boring Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crocus Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crocea",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "genus": "Tridacna"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": "high",
+    "par": {
+      "min": 300,
+      "max": 600
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Crocea Clam"
+      ],
+      "summary": "Smallest and most vividly coloured giant clam. It wants the brightest light in the tank and a rock to bore into.",
+      "description": "The giant clam that digs its own home. While most of its relatives rest on the reef, this one grinds its way into coral boulders and reef rock, rocking its shell and dissolving the stone until only the gaping, brightly coloured mantle shows at the surface; on some shallow reef flats they sit so close together that the rock looks paved with them. Like all giant clams it farms microscopic algae in its mantle and lives mostly on the sugars they make. Reef keepers prize it for its small adult size and for mantles in electric blue, gold, green and purple, which made it the classic clam for smaller reef tanks. It also lives in the shallowest, sunniest water of the group, which is why it asks for more light than any other giant clam in the trade. It is commonly confused with the maxima clam, Tridacna maxima.",
+      "care": "For keepers with a mature, stable reef and strong lighting; it is not an animal for a first reef. A tank of 150 litres or more keeps the chemistry steady enough. Buy aquacultured animals of at least 4 to 5 cm. Of all the clams in the trade it needs the most light: high on the rockwork under strong lighting, around 300 to 600 PAR, introduced gradually over a couple of weeks so the mantle is not bleached. Give it a firm rock surface, ideally a shallow hollow, with the byssal opening facing down, and let it attach and bore in by itself; once attached, never pry it off. Flow should be moderate, enough to keep detritus off the mantle. Shell growth draws on calcium, alkalinity and magnesium, so keep them stable. Most losses come from too little light or from pyramidellid snails; inspect the shell and rock around it with a torch after lights out and remove any small white snails.",
+      "feeding": "Its algae supply most of its food. Small specimens do better with live or bottled phytoplankton dosed near them a few times a week while the pumps are slowed. Larger clams under strong light need no extra feeding in a normally fed reef.",
+      "behaviour": "Peaceful and fixed in place once it has bored in. It snaps shut at passing shadows and may squirt water. Angelfish, butterflyfish and some wrasses pick at the mantle, and pyramidellid snails feed on it at night. Keep corals from growing over or shading it. Like other giant clams it is a hermaphrodite that releases sperm before eggs; spawning in aquariums is occasional and the larvae are not raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tridacna crocea"
+      ],
+      "summary": "A menor e mais colorida das tridacnas. Quer a luz mais forte do aquário e uma rocha onde se enterrar.",
+      "description": "A tridacna que cava a própria casa. Enquanto as parentes descansam sobre o recife, esta se enterra em blocos de coral e rocha, balançando a concha e dissolvendo a pedra até só o manto aberto e colorido aparecer na superfície; em alguns platôs rasos elas ficam tão juntas que a rocha parece calçada. Como toda tridacna, cultiva algas microscópicas no manto e vive principalmente dos açúcares que elas produzem. O aquarista a valoriza pelo tamanho adulto pequeno e pelos mantos em azul elétrico, dourado, verde e roxo, que fizeram dela a tridacna clássica dos aquários marinhos menores. Ela também vive na água mais rasa e ensolarada do grupo, por isso pede mais luz que qualquer outra tridacna do comércio. É confundida com a tridacna maxima, Tridacna maxima.",
+      "care": "Para quem já tem um aquário marinho maduro e estável, com iluminação forte; não é animal para o primeiro aquário de recife. Um aquário a partir de 150 litros mantém a química estável o bastante. Compre exemplares de aquicultura com pelo menos 4 a 5 cm. De todas as tridacnas do comércio, é a que mais precisa de luz: no alto da rocha, sob iluminação forte, por volta de 300 a 600 de PAR, aumentada aos poucos ao longo de umas duas semanas para o manto não desbotar. Ofereça uma superfície firme de rocha, de preferência uma pequena depressão, com a abertura do bisso para baixo, e deixe que ela se fixe e se enterre sozinha; depois de presa, nunca a arranque. O fluxo deve ser moderado, o bastante para tirar detritos do manto. O crescimento da concha consome cálcio, alcalinidade e magnésio, que precisam ficar estáveis. A maioria das perdas vem de luz insuficiente ou de caramujos piramidelídeos; examine a concha e a rocha em volta com uma lanterna depois que as luzes apagam e retire os caramujinhos brancos.",
+      "feeding": "As algas do manto fornecem a maior parte do alimento. Exemplares pequenos vão melhor com fitoplâncton vivo ou engarrafado aplicado perto deles algumas vezes por semana, com as bombas reduzidas. Tridacnas maiores sob luz forte não precisam de alimentação extra num aquário alimentado normalmente.",
+      "behaviour": "Pacífica e fixa depois de enterrada. Fecha de repente quando passa uma sombra e pode esguichar água. Peixes-anjo, peixes-borboleta e alguns bodiões beliscam o manto, e caramujos piramidelídeos se alimentam dele à noite. Não deixe os corais crescerem por cima dela nem lhe fazerem sombra. Como as outras tridacnas, é hermafrodita e libera o esperma antes dos óvulos; a desova em aquário é ocasional e as larvas não são criadas em casa."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

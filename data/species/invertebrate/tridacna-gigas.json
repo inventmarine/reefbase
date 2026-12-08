@@ -1,0 +1,108 @@
+{
+  "id": "tridacna-gigas",
+  "profile": "curated",
+  "scientific_name": "Tridacna gigas",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Cardiidae",
+  "worms_aphia_id": 207670,
+  "other_names": [
+    {
+      "name": "Giant Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "True Giant Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gigas",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "genus": "Tridacna"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 2000,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto"
+      ]
+    },
+    "max_size_cm": 100,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "high",
+    "par": {
+      "min": 200,
+      "max": 500
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Gigas Clam"
+      ],
+      "summary": "The largest living bivalve. Small farmed juveniles are sold, but within a few years they need a public-aquarium-sized system.",
+      "description": "The largest shellfish alive. Fully grown, it can pass a metre across and weigh well over 200 kilograms, and the old stories of divers trapped by its closing shell are myths: it closes slowly and cannot shut completely once it is large. Most of its energy comes from the algae it farms in its mantle, which is why it lives in clear, shallow, sunlit water and why it grows so fast. Overharvesting for food and shells wiped it out from parts of its former range, and it was one of the species that led to all giant clams being listed under CITES Appendix II; hatcheries in the Pacific now breed it and help restock reefs. Aquacultured juveniles a few centimetres long do reach the hobby, and few clams are more striking in a tank, but they grow quickly and are a commitment for life. It is commonly confused with the derasa clam, Tridacna derasa.",
+      "care": "Only for keepers who can house a very large clam for decades: a juvenile can be kept in a large reef for a few years, but an adult needs a system of thousands of litres, so plan with that in mind before buying. All legal specimens in the trade are aquacultured. Give it strong light, about 200 to 500 PAR, and place it on the sand bed or a low flat rock; it rests on the bottom and does not bore. Moderate flow keeps its mantle clean. Its fast-growing shell uses a lot of calcium, alkalinity and magnesium, so dose and test often. The most common failure is outgrowing the tank, followed by losses to pyramidellid snails and to light that is too weak; check the shell for small white snails at night.",
+      "feeding": "Larger animals live almost entirely on their symbiotic algae. Juveniles benefit from phytoplankton dosed nearby a few times a week with the pumps turned down.",
+      "behaviour": "Peaceful and sessile. It withdraws its mantle and partly closes when shadows pass. Angelfish, butterflyfish and some wrasses may pick at it, and pyramidellid snails feed on it at night. As it grows it shades everything near it. It is a hermaphrodite that releases sperm and then eggs; breeding happens in hatcheries, not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tridacna gigas"
+      ],
+      "summary": "O maior bivalve vivo. Filhotes de cultivo são vendidos, mas em poucos anos precisam de um sistema do tamanho de um aquário público.",
+      "description": "O maior molusco com concha vivo. Adulto, pode passar de um metro de largura e pesar bem mais de 200 quilos, e as velhas histórias de mergulhadores presos pela concha são mitos: ela fecha devagar e, quando grande, nem consegue fechar por completo. A maior parte da energia vem das algas que cultiva no manto, por isso vive em água clara, rasa e ensolarada e cresce tão rápido. A coleta excessiva para alimento e conchas a eliminou de partes da área original, e ela foi uma das espécies que levaram todas as tridacnas ao Apêndice II da CITES; laboratórios no Pacífico hoje a reproduzem e ajudam a repovoar recifes. Filhotes de aquicultura com poucos centímetros chegam ao aquarismo, e poucas tridacnas impressionam tanto num aquário, mas crescem rápido e são um compromisso para a vida toda. É confundida com a tridacna derasa, Tridacna derasa.",
+      "care": "Só para quem pode abrigar uma tridacna muito grande por décadas: um filhote pode ficar alguns anos num aquário marinho grande, mas um adulto precisa de um sistema de milhares de litros, então planeje isso antes de comprar. Todos os exemplares legais do comércio são de aquicultura. Ofereça luz forte, por volta de 200 a 500 de PAR, e coloque-a na areia ou numa rocha plana baixa; ela fica apoiada no fundo e não se enterra. Fluxo moderado mantém o manto limpo. A concha de crescimento rápido consome muito cálcio, alcalinidade e magnésio, então reponha e teste com frequência. A falha mais comum é ela ficar grande demais para o aquário, seguida de perdas por caramujos piramidelídeos e luz fraca; procure caramujinhos brancos na concha à noite.",
+      "feeding": "Exemplares maiores vivem quase só das algas simbiontes. Filhotes se beneficiam de fitoplâncton aplicado perto deles algumas vezes por semana com as bombas reduzidas.",
+      "behaviour": "Pacífica e fixa. Recolhe o manto e fecha parcialmente quando passam sombras. Peixes-anjo, peixes-borboleta e alguns bodiões podem beliscá-la, e caramujos piramidelídeos se alimentam dela à noite. Ao crescer, faz sombra em tudo o que está perto. É hermafrodita, libera esperma e depois óvulos; a reprodução acontece em laboratórios, não em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

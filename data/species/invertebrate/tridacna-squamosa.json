@@ -1,0 +1,115 @@
+{
+  "id": "tridacna-squamosa",
+  "profile": "curated",
+  "scientific_name": "Tridacna squamosa",
+  "authority": "Lamarck, 1819",
+  "rank": "species",
+  "family": "Cardiidae",
+  "worms_aphia_id": 207674,
+  "other_names": [
+    {
+      "name": "Fluted Giant Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Scaly Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Squamosa",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "genus": "Tridacna"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 400
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Squamosa Clam"
+      ],
+      "summary": "Giant clam with large frilly scales on its shell. Tolerates moderate light, rests on sand or rock, and grows bigger than a maxima.",
+      "description": "The giant clam with the frilled shell. Broad, leaf-like scales stand out along the ribs of its shell, a feature that gave it both its scientific and common names and makes it one of the most decorative clams even when closed. Like its relatives it farms algae in its mantle, but it lives a little deeper and in calmer water than the crocea and maxima clams and copes with less light. Its wide range runs from the Red Sea and East Africa across the Indo-Pacific, usually on sand or loose rubble beside the reef rather than embedded in it. For reef keepers it is a good middle ground: hardier under ordinary reef lighting than the boring clams, available both farmed and wild-collected, and growing to around 30 cm in an aquarium. The mantle is usually mottled in brown, gold, green or blue. It is commonly confused with the derasa clam, Tridacna derasa, and the maxima clam, Tridacna maxima.",
+      "care": "Suits a keeper with a mature reef of 250 litres or more and reasonably strong lighting. Aquacultured specimens of 5 cm or more are the best choice. It manages with moderate to strong light, about 150 to 400 PAR, and does best on the sand bed or a low, flat rock, sitting upright with the hinge down; it does not bore into rock. Moderate, indirect flow keeps the mantle and scales clean. Shell growth uses calcium, alkalinity and magnesium, so keep them stable. The scales offer hiding places for pyramidellid snails and their egg masses: check under them with a torch at night and remove any snails. A clam that stays closed or whose mantle shrinks back is in trouble.",
+      "feeding": "Most food comes from its algae. Small clams benefit from phytoplankton dosed nearby a few times a week with the pumps reduced; larger ones in a fed reef need nothing extra.",
+      "behaviour": "Peaceful and stationary once settled. It closes when shadows pass and may squirt water. Angelfish, butterflyfish and some wrasses may pick at the mantle, and pyramidellid snails feed at night. Keep corals from shading it. It is a hermaphrodite that releases sperm before eggs; larvae are not raised in home tanks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tridacna squamosa"
+      ],
+      "summary": "Tridacna com grandes escamas onduladas na concha. Tolera luz moderada, fica na areia ou na rocha e cresce mais que a maxima.",
+      "description": "A tridacna da concha franzida. Escamas largas, em forma de folha, se destacam ao longo das costelas da concha, característica que deu origem tanto ao nome científico quanto ao popular e que a torna uma das tridacnas mais decorativas mesmo fechada. Como as parentes, cultiva algas no manto, mas vive um pouco mais fundo e em água mais calma que a crocea e a maxima, e se vira com menos luz. A distribuição vai do Mar Vermelho e da África Oriental por todo o Indo-Pacífico, geralmente na areia ou no cascalho ao lado do recife, e não enterrada nele. Para o aquarista é um bom meio-termo: mais resistente sob iluminação comum de recife que as tridacnas que se enterram, disponível de cultivo e da natureza, e chega a uns 30 cm em aquário. O manto costuma ser mesclado de marrom, dourado, verde ou azul. É confundida com a tridacna derasa, Tridacna derasa, e com a tridacna maxima, Tridacna maxima.",
+      "care": "Indicada para quem tem um aquário marinho maduro a partir de 250 litros e iluminação razoavelmente forte. Exemplares de aquicultura com 5 cm ou mais são a melhor escolha. Vive com luz moderada a forte, por volta de 150 a 400 de PAR, e fica melhor na areia ou numa rocha baixa e plana, em pé com a dobradiça para baixo; não se enterra na rocha. Fluxo moderado e indireto mantém o manto e as escamas limpos. O crescimento da concha consome cálcio, alcalinidade e magnésio, que devem ficar estáveis. As escamas servem de esconderijo para caramujos piramidelídeos e suas desovas: examine por baixo delas com uma lanterna à noite e retire os caramujos. Tridacna que fica fechada ou com o manto encolhido está com problema.",
+      "feeding": "A maior parte do alimento vem das algas. Exemplares pequenos se beneficiam de fitoplâncton aplicado perto deles algumas vezes por semana com as bombas reduzidas; os maiores, num aquário alimentado, não precisam de nada extra.",
+      "behaviour": "Pacífica e parada depois de assentada. Fecha quando passam sombras e pode esguichar água. Peixes-anjo, peixes-borboleta e alguns bodiões podem beliscar o manto, e caramujos piramidelídeos atacam à noite. Não deixe os corais lhe fazerem sombra. É hermafrodita e libera o esperma antes dos óvulos; as larvas não são criadas em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
