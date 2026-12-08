@@ -1,0 +1,152 @@
+{
+  "id": "acropora-loripes",
+  "profile": "curated",
+  "scientific_name": "Acropora loripes",
+  "authority": "(Brook, 1892)",
+  "rank": "species",
+  "synonyms": [
+    "Acropora rosaria"
+  ],
+  "family": "Acroporidae",
+  "worms_aphia_id": 207074,
+  "other_names": [
+    {
+      "name": "Acropora rosaria",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "pink",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching",
+      "plating"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora loripes"
+      ],
+      "summary": "Variable Acropora that grows as bushes, plates or bottlebrush heads, sold in green and pink strains. Needs a mature, stable SPS tank.",
+      "description": "Its growth form varies a lot: depending on where it grows, a colony can form a rounded head, a flat plate or stalked bottlebrush clumps. Its type locality is the Great Barrier Reef, and it ranges from the Red Sea and East Africa to Thailand, Indonesia, Papua New Guinea and Australia, on upper reef slopes and reef flats at about 5 to 25 m. On the Great Barrier Reef the colonies spawn together five or six days after the full moon in November and December. The IUCN Red List lists it as Endangered, and the crown-of-thorns starfish favours it as prey. Corals sold as Acropora rosaria, including the Fire Truck strain, belong here: WoRMS treats that name as a synonym of Acropora loripes. In the hobby it is also sold in green and pink aquacultured strains.",
+      "care": "Suits a keeper with a mature, stable reef tank of 150 litres or more and some experience with small-polyp stony corals. Buy aquacultured frags. Give it strong light, about 250 to 450 PAR, and moderate to strong, turbulent flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 15 cm to its neighbours, and leave room for plate-shaped growth that can shade corals below. The most common problem is unstable alkalinity or temperature, which can make it lose tissue from the base. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Small amounts of fine coral foods, rotifers, copepods or phytoplankton help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Yellowish-brown in the wild; aquacultured strains in green or pink, often with contrasting tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora loripes"
+      ],
+      "summary": "Acropora variável que cresce como arbusto, placa ou escova com haste, vendida em linhagens verdes e rosa. Precisa de um aquário SPS maduro e estável.",
+      "description": "Sua forma de crescimento varia muito: conforme o lugar onde cresce, uma colônia pode formar uma cabeça arredondada, uma placa achatada ou tufos em forma de escova sobre hastes. A localidade-tipo é a Grande Barreira de Corais, e ela ocorre do Mar Vermelho e da África Oriental até a Tailândia, a Indonésia, Papua-Nova Guiné e a Austrália, em encostas recifais altas e platôs recifais entre uns 5 e 25 m. Na Grande Barreira, as colônias desovam juntas cinco ou seis dias depois da lua cheia, em novembro e dezembro. A Lista Vermelha da IUCN a classifica como Em Perigo, e a estrela-coroa-de-espinhos a prefere como presa. Corais vendidos como Acropora rosaria, entre eles a linhagem Fire Truck, pertencem a esta espécie: o WoRMS trata esse nome como sinônimo de Acropora loripes. No hobby também é vendida em linhagens de aquicultura verdes e rosa.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 150 litros, e alguma experiência com corais SPS. Compre frags de aquicultura. Ofereça luz forte, por volta de 250 a 450 de PAR, fluxo de moderado a forte e turbulento, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 15 cm até os vizinhos, e deixe espaço para o crescimento em placa, que pode fazer sombra nos corais abaixo. O problema mais comum é a instabilidade de alcalinidade ou temperatura, que pode fazê-la perder tecido a partir da base. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Marrom-amarelado na natureza; linhagens de aquicultura verdes ou rosa, muitas vezes com pontas contrastantes."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-loripes--fire-truck",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "red"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Fire Truck Acropora"
+          ],
+          "summary": "Few reliable photos found. The one photo shows a compact, knobbly pink-red colony with short, rounded branches.",
+          "description": "Few reliable photos of this strain were found. The single photo shows a compact colony with short, rounded, knobbly branches in pink to salmon-red, with faint greenish polyps. With one photo there is no way to say how much colonies under this name vary; strain names are applied loosely and reds look very different under different lighting, so judge the coral rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Fire Truck"
+          ],
+          "summary": "Poucas fotos confiáveis encontradas. A única foto mostra uma colônia compacta e nodosa, rosa-avermelhada, com galhos curtos e arredondados.",
+          "description": "Foram encontradas poucas fotos confiáveis desta linhagem. A única foto mostra uma colônia compacta, com galhos curtos, arredondados e nodosos em rosa a vermelho-salmão, com pólipos levemente esverdeados. Com uma foto só não dá para dizer quanto variam as colônias vendidas com esse nome; nomes de linhagem são usados de forma livre e os vermelhos mudam muito com a iluminação, então avalie o coral e não o rótulo."
+        }
+      }
+    }
+  ]
+}

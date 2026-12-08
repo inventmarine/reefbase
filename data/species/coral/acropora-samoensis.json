@@ -1,0 +1,155 @@
+{
+  "id": "acropora-samoensis",
+  "profile": "curated",
+  "scientific_name": "Acropora samoensis",
+  "authority": "(Brook, 1891)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207055,
+  "other_names": [
+    {
+      "name": "Samoensis Acropora",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Acropora somoensis",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "purple",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora samoensis"
+      ],
+      "summary": "Finger-like Acropora of upper reef slopes with curved, slightly tapering branches. Needs strong light, steady water and a mature SPS tank.",
+      "description": "Its name points to Samoa, but the species reaches far beyond it: it grows from the Red Sea and the Gulf of Aden across the Indian Ocean and Southeast Asia to Japan and the central Pacific. Brook described it in 1891 as Madrepora samoensis. On the reef it lives on upper slopes at about 5 to 15 metres, where it builds digitate colonies that may lie low against the rock or rise into a clump up to a metre across. The IUCN Red List rates it Least Concern, though its numbers are believed to be falling with the general decline of reefs. In the hobby it turns up as aquacultured frags, some under trade names such as Grimace. It is commonly confused with Acropora torresiana.",
+      "care": "For keepers with a mature, very stable SPS tank of 150 litres or more. Place it in the middle or upper part of the rockwork under strong light, about 250 to 450 PAR, with moderate to strong, changing flow. Keep calcium, alkalinity and magnesium steady, and bring a new frag up to full light over a few weeks. Leave about 15 cm to its neighbours. Choose aquacultured frags. The most common problem is an unstable tank: swings in alkalinity or temperature can strip tissue from the base within days. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the sugars made by its symbiotic algae. Small amounts of fine coral food, rotifers, copepods or phytoplankton support growth, provided nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles, and large-polyp stony corals and soft corals sting it easily. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Blue, cream or purple tissue on curved, finger-like branches, with domed tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora samoensis"
+      ],
+      "summary": "Acropora de dedos das encostas superiores do recife, com galhos curvos que afinam um pouco. Precisa de luz forte, água estável e aquário SPS maduro.",
+      "description": "O nome remete a Samoa, mas a espécie vai muito além: ocorre do mar Vermelho e do golfo de Áden, passando pelo oceano Índico e pelo Sudeste Asiático, até o Japão e o Pacífico central. Brook a descreveu em 1891 como Madrepora samoensis. No recife vive nas encostas superiores, entre cerca de 5 e 15 metros, onde forma colônias digitadas que podem ficar rentes à rocha ou subir em tufos de até um metro. A Lista Vermelha da IUCN a classifica como Pouco Preocupante, embora se acredite que suas populações estejam caindo junto com o declínio geral dos recifes. No hobby aparece como frags de aquicultura, alguns com nomes comerciais como Grimace. É confundida com Acropora torresiana.",
+      "care": "Para quem tem um aquário SPS maduro e muito estável, a partir de 150 litros. Coloque-a na parte média ou alta da rocha, com luz forte, cerca de 250 a 450 de PAR, e fluxo de moderado a forte, variável. Mantenha cálcio, alcalinidade e magnésio estáveis e leve o frag novo até a luz total ao longo de algumas semanas. Deixe uns 15 cm até os vizinhos. Prefira frags de aquicultura. O problema mais comum é a instabilidade: oscilações de alcalinidade ou temperatura podem tirar tecido da base em poucos dias. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas simbiontes. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Tecido azul, creme ou roxo em galhos curvos em forma de dedo, com pontas em domo."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-samoensis--grimace",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "orange",
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Grimace Acropora"
+          ],
+          "summary": "Blue to purple branches speckled with orange-tan between the corallites, with bright green to aqua tips.",
+          "description": "Three of its four photos show blue to purple branches with orange to tan flecks between the corallites and bright green to aqua branch tips. One frag looks quite different, pink-red with cream tips over a green base, so colonies sold under the name are not uniform. The name is a trade name applied loosely and colours shift with lighting, so look at the coral itself."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Grimace"
+          ],
+          "summary": "Galhos de azul a roxo salpicados de laranja-castanho entre os coralitos, com pontas verde vivo a água-marinha.",
+          "description": "Três das quatro fotos mostram galhos de azul a roxo com pontinhos laranja a castanhos entre os coralitos e pontas verde vivo a água-marinha. Um frag é bem diferente, rosa-avermelhado com pontas creme sobre base verde, então as colônias vendidas com esse nome não são uniformes. O nome é comercial e usado de forma livre, e as cores mudam com a iluminação, então observe o próprio coral."
+        }
+      }
+    }
+  ]
+}

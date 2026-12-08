@@ -1,0 +1,250 @@
+{
+  "id": "acropora-tortuosa",
+  "profile": "curated",
+  "scientific_name": "Acropora tortuosa",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 288259,
+  "other_names": [
+    {
+      "name": "Tort",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Tortuosa",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "purple",
+    "green",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora tortuosa"
+      ],
+      "summary": "Acropora with thin, twisting branches, known in the hobby as the tort and sold in several named strains. Needs a mature, stable SPS tank.",
+      "description": "Its name is Latin for twisted, and reef keepers shorten it to tort. The species was described by James Dwight Dana in 1846 from material collected on the United States Exploring Expedition, and it lives on reefs of the central Indo-Pacific. In the hobby it is known mainly through aquacultured strains that are passed from tank to tank as frags, such as Oregon Blue and Miyagi.",
+      "care": "Suits a keeper with a mature, stable reef tank of 150 litres or more and some experience with small-polyp stony corals. Buy aquacultured frags; they adapt far better than wild colonies. Give it strong light, about 250 to 450 PAR, and moderate to strong, turbulent flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 15 cm to its neighbours, and raise new frags to full light over a few weeks. The most common problem is unstable alkalinity or temperature, which can make it lose tissue from the base. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Small amounts of fine coral foods, rotifers, copepods or phytoplankton help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Blue, purple, green or cream tissue, often with contrasting branch tips; strains differ a lot."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora tortuosa"
+      ],
+      "summary": "Acropora de galhos finos e retorcidos, chamada de tort no hobby e vendida em várias linhagens com nome. Precisa de um aquário SPS maduro e estável.",
+      "description": "O nome vem do latim para retorcido, e os aquaristas o encurtam para tort. A espécie foi descrita por James Dwight Dana em 1846 a partir de material coletado pela Expedição Exploradora dos Estados Unidos, e vive em recifes do Indo-Pacífico central. No hobby é conhecida principalmente por linhagens de aquicultura passadas de aquário em aquário como frags, como Oregon Blue e Miyagi.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 150 litros, e alguma experiência com corais SPS. Compre frags de aquicultura; eles se adaptam muito melhor que colônias selvagens. Ofereça luz forte, por volta de 250 a 450 de PAR, fluxo de moderado a forte e turbulento, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 15 cm até os vizinhos, e leve frags novos até a luz total ao longo de algumas semanas. O problema mais comum é a instabilidade de alcalinidade ou temperatura, que pode fazê-la perder tecido a partir da base. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Tecido azul, roxo, verde ou creme, muitas vezes com pontas de cor contrastante; as linhagens variam muito."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-tortuosa--oregon-blue-tort",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "teal"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Oregon Blue Tort"
+          ],
+          "summary": "Blue to aqua all over: thick, knobbly branches covered in tubular blue corallites, with rounded blue tips and sometimes a teal-green core.",
+          "description": "Photos show a coral that is blue from base to tip, with stout tortuosa branches studded with tubular corallites. Most shots read electric blue to aqua; a few lean teal-green along the branch core, and one top-down frag shows a paler lavender centre. It is the most uniformly blue of the tort strains here, without the green or gold body of Miyagi or Aussie Gold. The name is a trade name used loosely and blue tones shift a lot under actinic lighting, so judge the coral in front of you rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Oregon Blue Tort"
+          ],
+          "summary": "Azul a água-marinha por inteiro: galhos grossos e nodosos cobertos de coralitos tubulares azuis, pontas arredondadas azuis e às vezes miolo verde-azulado.",
+          "description": "As fotos mostram um coral azul da base à ponta, com os galhos robustos típicos da tortuosa cheios de coralitos tubulares. A maioria aparece azul elétrico a água-marinha; algumas puxam para verde-azulado no miolo do galho, e um frag visto de cima tem o centro mais claro, lavanda. É a mais uniformemente azul entre as torts daqui, sem o corpo verde ou dourado da Miyagi ou da Aussie Gold. O nome é comercial e usado de forma livre, e o azul muda muito sob luz actínica, então avalie o coral e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "acropora-tortuosa--miyagi-tort",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "blue",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Miyagi Tort"
+          ],
+          "summary": "Neon green body and branch bases with blue to purple corallites and branch tips; branches thin and spiky to thick depending on the colony.",
+          "description": "Photos show a neon green core running through the colony, with corallites and tips turning blue, lavender or purple. The balance shifts from photo to photo: some colonies look mostly blue with green showing between corallites, others mostly green with purple tips, and one frag looks yellow with purple tips. Aussie Gold has a similar two-tone look but with a yellower body. As with any Acropora trade name, the label is applied loosely and colours swing with lighting and camera, so trust what the coral shows."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Miyagi Tort"
+          ],
+          "summary": "Corpo e base dos galhos verde-neon, com coralitos e pontas de azul a roxo; galhos de finos e espinhosos a grossos, conforme a colônia.",
+          "description": "As fotos mostram um miolo verde-neon atravessando a colônia, com coralitos e pontas em azul, lavanda ou roxo. O equilíbrio muda de foto para foto: algumas colônias parecem quase todas azuis com verde entre os coralitos, outras quase todas verdes com pontas roxas, e um frag aparece amarelo com pontas roxas. A Aussie Gold tem um visual bicolor parecido, mas com o corpo mais amarelado. Como todo nome comercial de Acropora, o rótulo é usado de forma livre e as cores variam com a luz e a câmera, então confie no que o coral mostra."
+        }
+      }
+    },
+    {
+      "id": "acropora-tortuosa--jake-adams-immortal-tort",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "purple",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Jake Adams Immortal Tort"
+          ],
+          "summary": "Blue to violet-blue branches with tubular corallites over a purple base; one frag shows a pale yellow-green tip, another a bright green base.",
+          "description": "Its four photos show chunky tort branches in blue to violet-blue, with a purple tint toward the base. Details vary: one colony has pale yellow-green growth tips, and one frag has a vivid green base under blue branches. It looks close to Oregon Blue Tort in most shots, with more purple in the body. Strain names like this are trade names used loosely, and blue-purple tones change strongly with lighting, so go by the coral itself, not its name."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Jake Adams Immortal Tort"
+          ],
+          "summary": "Galhos de azul a azul-violeta com coralitos tubulares sobre base roxa; um frag tem ponta verde-amarelada clara, outro base verde intensa.",
+          "description": "As quatro fotos mostram galhos de tort robustos em azul a azul-violeta, com tom roxo perto da base. Os detalhes variam: uma colônia tem pontas de crescimento verde-amareladas claras e um frag tem a base verde viva sob galhos azuis. Na maioria das fotos lembra a Oregon Blue Tort, com mais roxo no corpo. Nomes de linhagem como este são comerciais e usados de forma livre, e os tons azul-roxo mudam muito com a iluminação, então avalie o coral e não o nome."
+        }
+      }
+    },
+    {
+      "id": "acropora-tortuosa--aussie-gold-tort",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "yellow",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Aussie Gold Tort"
+          ],
+          "summary": "Yellow-green to gold branch core with blue to purple corallites and tips; corallites stand out as blue rings over the gold body.",
+          "description": "Photos show a yellow to lime-gold body, strongest along the branch core and base, with blue to purple corallites and blue-lilac tips. In some colony shots the blue corallites dominate and the gold shows only as flecks between them; frags on a black background show the gold most clearly. It is the yellowest of the tort strains here, where Miyagi has a greener body. The name is a loose trade name and the gold can fade or look green under blue light, so judge the coral and not the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Aussie Gold Tort"
+          ],
+          "summary": "Miolo dos galhos verde-amarelado a dourado, com coralitos e pontas de azul a roxo; os coralitos se destacam como anéis azuis sobre o corpo dourado.",
+          "description": "As fotos mostram um corpo amarelo a dourado-limão, mais forte no miolo e na base dos galhos, com coralitos azuis a roxos e pontas azul-lilás. Em algumas fotos de colônia o azul domina e o dourado aparece só em pontinhos entre os coralitos; nos frags em fundo preto o dourado fica mais claro. É a mais amarela entre as torts daqui, enquanto a Miyagi tem o corpo mais verde. O nome é comercial e usado de forma livre, e o dourado pode desbotar ou parecer verde sob luz azul, então avalie o coral e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "acropora-tortuosa--ice-tort",
+      "kind": "morph",
+      "colors": [
+        "teal",
+        "white",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Ice Tort"
+          ],
+          "summary": "Pale, icy white to cream branch bodies with teal-green to blue corallites and tips; some photos show a faint pink tinge at the base.",
+          "description": "Its four photos show pale whitish to cream branches dotted with teal-green and blue corallites, giving a frosted look. Some frags lean bluer at the tips, and one colony shows a faint pink-lilac tint near the base. The pale body sets it apart from the solid blue of Oregon Blue Tort. Strain names are trade names applied loosely and pale corals change a lot with lighting, so look at the coral rather than trusting the name."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Ice Tort"
+          ],
+          "summary": "Galhos claros, branco-gelo a creme, com coralitos e pontas de verde-azulado a azul; algumas fotos mostram leve tom rosado na base.",
+          "description": "As quatro fotos mostram galhos esbranquiçados a creme salpicados de coralitos verde-azulados e azuis, com aspecto de gelo. Alguns frags puxam para o azul nas pontas, e uma colônia tem um leve tom rosa-lilás perto da base. O corpo claro a diferencia do azul sólido da Oregon Blue Tort. Nomes de linhagem são comerciais e usados de forma livre, e corais claros mudam muito com a iluminação, então observe o coral em vez de confiar no nome."
+        }
+      }
+    }
+  ]
+}

@@ -125,5 +125,135 @@
       "colour": "Tecido verde, rosa, laranja ou azul, muitas vezes verde com pontas laranja ou rosa; pólipos em tons contrastantes."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-millepora--royal-flush",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "pink",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Royal Flush Acropora"
+          ],
+          "summary": "Magenta to purple branches covered in short corallites, with pale lavender to white tips and blue-tinged polyps.",
+          "description": "Only two photos were found, both showing the same look: dense magenta-purple branches with pale lavender to white growth tips and a bluish cast on the polyps. Compared with Screamin Demon, which shares the pink-purple body, the tips here stay pale rather than turning bright blue. Strain names are trade names used loosely and colours shift a lot under different lights, so go by the coral in front of you, not the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Royal Flush"
+          ],
+          "summary": "Ramos magenta a roxos cobertos de coralitos curtos, com pontas lavanda-claro a brancas e pólipos azulados.",
+          "description": "Só foram encontradas duas fotos, ambas com o mesmo visual: ramos densos magenta-roxos com pontas de crescimento lavanda-claro a brancas e um tom azulado nos pólipos. Comparada ao Screamin Demon, que tem o mesmo corpo rosa-roxo, aqui as pontas ficam claras em vez de azul vivo. Nomes de linhagem são nomes comerciais usados de forma livre e as cores mudam muito com a iluminação, então avalie o coral e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--pink-stardust",
+      "kind": "morph",
+      "colors": [
+        "teal",
+        "pink",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Pink Stardust Acropora"
+          ],
+          "summary": "Teal to blue-green branches dotted with pink corallites and pink to lavender polyps; one photo shows an all-pale pink colony.",
+          "description": "Two of the three photos show a teal to blue-green base studded with pink corallites and pink-lavender polyp tips, which gives the speckled look the name suggests. The third shows a much paler colony, pink to cream all over with lavender tips. Unlike Royal Flush and Screamin Demon, the body here is green rather than purple. The name is a trade label applied loosely, and colour moves with lighting, so judge the colony rather than what it is called."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Pink Stardust"
+          ],
+          "summary": "Ramos verde-azulados a turquesa salpicados de coralitos rosa e pólipos rosa a lavanda; uma foto mostra uma colônia toda rosa-clara.",
+          "description": "Duas das três fotos mostram uma base turquesa a verde-azulada pontilhada de coralitos rosa e pontas de pólipos rosa-lavanda, o que dá o aspecto salpicado que o nome sugere. A terceira mostra uma colônia bem mais clara, rosa a creme por inteiro, com pontas lavanda. Diferente do Royal Flush e do Screamin Demon, aqui o corpo é verde e não roxo. O nome é um rótulo comercial usado de forma livre e a cor varia com a iluminação, então julgue a colônia, não o nome."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--heaven-and-hell",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "purple",
+        "pink",
+        "green",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Heaven and Hell Acropora"
+          ],
+          "summary": "Deep red to maroon-purple branches with pink, purple or pale blue tips; some colonies are green-orange with purple tips.",
+          "description": "Most photos show thick red to maroon-purple branches with pink or lavender tips, sometimes finished in pale blue. The spread is wide, though: one colony is orange-green with purple tips, one is pink with teal between the branches, and another is purple with green polyps and bright blue tips. Several shots are of the same colony. Next to Screamin Demon it reads darker and redder. Strain names are loose trade names and colours change with the lights, so trust the coral more than the tag."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Heaven and Hell"
+          ],
+          "summary": "Ramos vermelho-escuros a roxo-vinho com pontas rosa, roxas ou azul-claro; algumas colônias são verde-alaranjadas com pontas roxas.",
+          "description": "A maioria das fotos mostra ramos grossos vermelhos a roxo-vinho com pontas rosa ou lavanda, às vezes terminando em azul-claro. A variação é grande: uma colônia é verde-alaranjada com pontas roxas, outra é rosa com turquesa entre os ramos, e outra é roxa com pólipos verdes e pontas azul vivo. Várias fotos são da mesma colônia. Ao lado do Screamin Demon, parece mais escura e avermelhada. Nomes de linhagem são nomes comerciais usados de forma livre e as cores mudam com a luz, então confie mais no coral do que na etiqueta."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--nuclear-green",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Nuclear Green Acropora"
+          ],
+          "summary": "Neon lime-green all over, with long green polyps that give the branches a fuzzy look; frag bases can show blue.",
+          "description": "The three photos show a single-colour coral: vivid lime to yellow-green branches and polyps, with the polyps extended so far that the branches look furry. One frag shows a blue-green base, and the tips stay green rather than taking a contrasting colour. The 'nuclear' in the name refers to that glowing green. It is a trade name used loosely, and green this intense depends heavily on the lighting, so judge the coral itself rather than the name."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Nuclear Green"
+          ],
+          "summary": "Verde-limão neon por inteiro, com pólipos verdes longos que deixam os ramos com aspecto felpudo; a base dos frags pode mostrar azul.",
+          "description": "As três fotos mostram um coral de uma cor só: ramos e pólipos verde-limão a verde-amarelado vivos, com os pólipos tão estendidos que os ramos parecem peludos. Um frag mostra a base verde-azulada, e as pontas continuam verdes em vez de ganhar uma cor de contraste. O \"nuclear\" do nome se refere a esse verde que parece brilhar. É um nome comercial usado de forma livre, e um verde tão intenso depende muito da iluminação, então julgue o coral e não o nome."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--screamin-demon",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "red",
+        "purple",
+        "blue",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Screamin Demon Acropora"
+          ],
+          "summary": "Hot pink to red branches with pale or bright blue to teal tips; one colony shows orange-yellow polyps on a red body.",
+          "description": "The photos show pink-magenta to deep red branches with tips that range from pale lavender to bright blue and teal. One colony is red with orange to yellow polyps and blue tips, warmer than the rest. Compared with Royal Flush it is pinker with bluer tips, and lighter and pinker than Heaven and Hell. As with every strain name, this one is applied loosely and colours shift with the lighting, so look at the coral, not the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Screamin Demon"
+          ],
+          "summary": "Ramos rosa-choque a vermelhos com pontas azul-claro a azul vivo ou turquesa; uma colônia mostra pólipos amarelo-alaranjados sobre o corpo vermelho.",
+          "description": "As fotos mostram ramos rosa-magenta a vermelho-escuros com pontas que vão de lavanda-claro a azul vivo e turquesa. Uma colônia é vermelha com pólipos laranja a amarelos e pontas azuis, mais quente que as outras. Comparada ao Royal Flush, é mais rosa e tem pontas mais azuis; comparada ao Heaven and Hell, é mais clara e rosada. Como todo nome de linhagem, este é usado de forma livre e as cores mudam com a iluminação, então olhe o coral e não o rótulo."
+        }
+      }
+    }
+  ]
 }

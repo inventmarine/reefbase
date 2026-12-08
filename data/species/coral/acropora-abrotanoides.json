@@ -1,0 +1,110 @@
+{
+  "id": "acropora-abrotanoides",
+  "profile": "curated",
+  "scientific_name": "Acropora abrotanoides",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207083,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "grey",
+    "pink",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 40,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 300,
+      "max": 500
+    },
+    "flow": "high",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "summary": "Thick-branched Acropora of wave-battered reef fronts. Needs strong light, strong flow and very stable water.",
+      "description": "A coral built for surf. It lives on shallow reef fronts exposed to strong waves, down to about 15 m, where its branches fuse into low, sprawling colonies that can spread to 3 m and sometimes take a table shape. The lips around its radial corallites are well developed, which helps it resist grazing predators. Lamarck described it in 1816 as Madrepora abrotanoides, and a coral once treated as a separate species, Acropora irregularis, is now counted as the same one. Its range runs from the Red Sea and the Gulf of Aden across the Indian Ocean to Japan, Australia and the central Pacific. The IUCN Red List rates it as Least Concern, though its numbers are thought to be falling with the decline of reefs, and like every Acropora it is listed in Appendix II of CITES. In the trade it turns up far less often than the bushy and tabling species. It is commonly confused with Acropora pinguis and Acropora robusta.",
+      "care": "For experienced reef keepers with a mature tank of 200 litres or more and steady calcium, alkalinity and magnesium. Aquacultured frags adapt better than wild colonies. As a species of the surf zone it wants strong light, around 300 to 500 PAR, and strong, turbulent flow. Place it high on the rockwork with about 15 cm to its neighbours. The thing that most often goes wrong is weak or one-directional flow: detritus settles between the thick branches and the tissue starts to recede there.",
+      "feeding": "It lives mainly on the sugars made by the algae in its tissue. Fine coral foods, rotifers or copepods a few times a week are optional extras.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and loses out to corals that sting. Hobbyists propagate it by cutting branch tips, which regrow into new colonies.",
+      "colour": "Green-grey or pink-brown thick branches, often with paler growing tips.",
+      "common_names": [
+        "Acropora abrotanoides"
+      ]
+    },
+    "pt-BR": {
+      "summary": "Acropora de galhos grossos das frentes de recife batidas por ondas. Precisa de luz forte, fluxo forte e água muito estável.",
+      "description": "Um coral feito para a arrebentação. Vive em frentes de recife rasas expostas a ondas fortes, até cerca de 15 m, onde os galhos se fundem em colônias baixas e espalhadas que podem chegar a 3 m e às vezes formam uma mesa. As bordas em volta dos coralitos radiais são bem desenvolvidas, o que ajuda a resistir a predadores que raspam o coral. Lamarck a descreveu em 1816 como Madrepora abrotanoides, e um coral antes tratado como espécie à parte, Acropora irregularis, hoje é considerado o mesmo. Sua distribuição vai do Mar Vermelho e do Golfo de Áden, pelo Oceano Índico, até o Japão, a Austrália e o Pacífico central. A Lista Vermelha da IUCN a classifica como Pouco Preocupante, embora se acredite que as populações estejam caindo com o declínio dos recifes, e como toda Acropora consta do Apêndice II da CITES. No comércio aparece bem menos que as espécies arbustivas e em mesa. É confundida com Acropora pinguis e Acropora robusta.",
+      "care": "Para aquaristas experientes, com aquário maduro a partir de 200 litros e cálcio, alcalinidade e magnésio constantes. Frags de aquicultura se adaptam melhor que colônias selvagens. Como espécie da zona de arrebentação, pede luz forte, entre 300 e 500 de PAR, e fluxo forte e turbulento. Coloque-a no alto da rocha, com uns 15 cm até os vizinhos. O erro mais comum é fluxo fraco ou de uma direção só: detritos se acumulam entre os galhos grossos e o tecido começa a recuar ali.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas no tecido. Alimentos finos para corais, rotíferos ou copépodes algumas vezes por semana são um complemento opcional.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e perde para corais que queimam. No aquário é propagada cortando pontas de galhos, que voltam a crescer como novas colônias.",
+      "colour": "Galhos grossos verde-acinzentados ou rosa-amarronzados, muitas vezes com pontas de crescimento mais claras.",
+      "common_names": [
+        "Acropora abrotanoides"
+      ]
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}
