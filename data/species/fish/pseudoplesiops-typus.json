@@ -1,0 +1,109 @@
+{
+  "id": "pseudoplesiops-typus",
+  "profile": "curated",
+  "scientific_name": "Pseudoplesiops typus",
+  "authority": "Bleeker, 1858",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 276907,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudoplesiops"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "synonyms": [
+    "Pseudoplesiops sargenti"
+  ],
+  "other_names": [
+    {
+      "name": "Ringeye Dottyback",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Big-eye Dottyback",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hidden Basslet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pseudoplesiops sargenti",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ring-eyed Dottyback"
+      ],
+      "summary": "A tiny, secretive dottyback for small reef tanks, more often hiding in the rock than in view, from Borneo to the Solomon Islands.",
+      "description": "Its other common name, hidden basslet, fits it well: a cryptic fish that lives deep in crevices and near coral heads on reef crests and lagoons, usually at 6 to 20 metres. It is the type species of Pseudoplesiops, described by Pieter Bleeker in 1858, and belongs to the Pseudoplesiopinae, a subfamily of very small, cryptic dottybacks. It ranges from Borneo and the Philippines to the Solomon Islands, south to northwestern Australia and Queensland, with records from the Marshall Islands. For reef keepers its small size makes it a dottyback for a nano reef, though it is seldom offered.",
+      "care": "Best for a keeper who does not mind a fish that is rarely seen. A tank of 75 litres with plenty of rockwork and crevices suits one fish. All fish on sale are wild-collected. Keep one per tank unless the tank is large, and choose calm tank mates that will not take all the food; it may pick on small, passive fish such as nano gobies in a small tank. The main problem is that a hidden fish gets too little to eat and fades: feed where it can reach the food, and use a varied diet.",
+      "feeding": "A carnivore. Feed two to three times a day with small meaty foods: thawed mysis, enriched brine shrimp and mixed frozen food, plus small carnivore pellets. A varied diet helps keep its colour.",
+      "behaviour": "Secretive: it spends most of the day in the rockwork and darts out to grab food once settled. Not very aggressive toward other fish, but intolerant of its own kind. Colour varies between individuals and between the sexes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ring-eyed Dottyback"
+      ],
+      "summary": "Dottyback minúsculo e discreto para aquários pequenos, que passa mais tempo escondido na rocha do que à vista; de Bornéu às Ilhas Salomão.",
+      "description": "Seu outro nome em inglês, hidden basslet, combina bem com ele: um peixe críptico que vive no fundo das frestas e perto de cabeças de coral em cristas de recife e lagunas, em geral entre 6 e 20 metros. É a espécie-tipo de Pseudoplesiops, descrita por Pieter Bleeker em 1858, e pertence a Pseudoplesiopinae, uma subfamília de dottybacks muito pequenos e crípticos. Ocorre de Bornéu e das Filipinas até as Ilhas Salomão, ao sul até o noroeste da Austrália e Queensland, com registros nas Ilhas Marshall. Para o aquarista marinho, o tamanho pequeno faz dele um dottyback para nano reef, embora apareça pouco à venda.",
+      "care": "Indicado para quem não se importa com um peixe que quase não aparece. Um aquário de 75 litros com bastante rocha e frestas atende um exemplar. Todos os peixes à venda são selvagens. Mantenha um por aquário, a não ser num aquário grande, e escolha companheiros calmos que não peguem toda a comida; num aquário pequeno ele pode implicar com peixes pequenos e passivos, como gobies de nano. O principal problema é o peixe escondido comer pouco e perder a cor: ofereça a comida onde ele alcança e varie a dieta.",
+      "feeding": "Carnívoro. Alimente duas a três vezes ao dia com alimentos carnosos pequenos: mysis, artêmia enriquecida e mix congelado descongelados, além de ração pequena para carnívoros. Uma dieta variada ajuda a manter a cor.",
+      "behaviour": "Discreto: passa a maior parte do dia na rocha e sai rápido para pegar comida depois de adaptado. Pouco agressivo com outros peixes, mas não tolera outro da mesma espécie. A cor varia entre indivíduos e entre os sexos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
