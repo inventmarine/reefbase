@@ -1,0 +1,118 @@
+{
+  "id": "chaetodon-ephippium",
+  "profile": "curated",
+  "scientific_name": "Chaetodon ephippium",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Saddled Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saddle Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackblotch Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saddlebags Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 273335,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_sps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 23,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Saddleback Butterflyfish"
+      ],
+      "summary": "One of the largest Chaetodon, up to 30 cm in the wild; it adapts to prepared food but needs a big fish-only tank and eats corals.",
+      "description": "The saddleback is one of the biggest butterflyfishes, reaching 30 cm in the wild, and adults usually travel in pairs that stay together for breeding. It ranges from Sri Lanka and the Cocos-Keeling Islands across the Pacific to Hawaii, the Marquesas and the Tuamotus, north to southern Japan and south to New South Wales, living in clear, coral-rich lagoons and seaward reefs down to about 30 m. Its wild diet is broad: filamentous algae, small invertebrates, coral polyps and fish eggs. That flexibility is what makes it workable in the aquarium, where it learns to take frozen and dry foods, but its size and its taste for corals limit it to large fish-only systems.",
+      "care": "For a keeper with a large, mature fish-only tank: at least 750 litres and a long footprint, because it grows into a large, deep-bodied fish. Every specimen sold is wild-collected. Quarantine it against white spot, velvet and Brooklynella, and expect a few days of hiding before it feeds. It is not reef safe: it eats stony and soft coral polyps, zoanthids and clam mantles. Keep one, or a pair that was collected together; single adults of the same species fight.",
+      "feeding": "Offer frozen mysis, brine shrimp, chopped seafood and mixed frozen foods with algae, plus nori, flakes and pellets, three or four times a day in small portions. Most specimens take frozen food within days; a shy newcomer can be tempted with live brine shrimp or clam on the half shell.",
+      "behaviour": "Peaceful towards unrelated fish, including angelfish and tangs of similar size, though it may chase other butterflyfishes that look like it. Wild adults form lasting pairs; in the aquarium two unrelated adults fight. It browses corals, anemones, featherduster worms and clams, so it is not a reef fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-sela"
+      ],
+      "summary": "Um dos maiores Chaetodon, até 30 cm na natureza; aceita alimento preparado, mas precisa de um aquário grande só de peixes e come corais.",
+      "description": "O peixe-borboleta-sela é um dos maiores peixes-borboleta e chega a 30 cm na natureza; os adultos costumam andar em casais que ficam juntos para reproduzir. Ocorre do Sri Lanka e das ilhas Cocos-Keeling, atravessando o Pacífico, até o Havaí, as Marquesas e as Tuamotu, ao norte até o sul do Japão e ao sul até Nova Gales do Sul, em lagunas e recifes externos de água clara e rica em corais, até uns 30 m de profundidade. A dieta natural é ampla: algas filamentosas, pequenos invertebrados, pólipos de coral e ovos de peixe. Essa flexibilidade é o que o torna viável no aquário, onde aprende a comer congelados e ração seca, mas o tamanho e o gosto por corais o limitam a sistemas grandes só de peixes.",
+      "care": "Para quem tem um aquário grande e maduro só de peixes: pelo menos 750 litros e bastante comprimento, porque vira um peixe grande e de corpo alto. Todos os exemplares à venda são selvagens. Faça quarentena contra ictio, oodinium e Brooklynella e espere alguns dias de esconderijo antes de ele comer. Não é seguro para aquário de corais: come pólipos de corais duros e moles, zoantídeos e o manto de tridacnas. Mantenha um, ou um casal coletado junto; adultos avulsos da mesma espécie brigam.",
+      "feeding": "Ofereça mysis, artêmia, frutos do mar picados e misturas congeladas com algas, além de nori, flocos e ração em grânulos, três ou quatro vezes por dia em porções pequenas. A maioria aceita congelado em poucos dias; um recém-chegado tímido pode ser estimulado com artêmia viva ou um marisco aberto.",
+      "behaviour": "Pacífico com peixes de outras espécies, inclusive peixes-anjo e cirurgiões de tamanho parecido, mas pode perseguir outros peixes-borboleta parecidos com ele. Na natureza os adultos formam casais duradouros; no aquário dois adultos sem vínculo brigam. Belisca corais, anêmonas, vermes-espanador e tridacnas, então não é peixe para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

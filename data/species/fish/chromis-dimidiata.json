@@ -1,0 +1,103 @@
+{
+  "id": "chromis-dimidiata",
+  "profile": "curated",
+  "scientific_name": "Pycnochromis dimidiatus",
+  "authority": "(Klunzinger, 1871)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 1551089,
+  "synonyms": [
+    "Chromis dimidiata"
+  ],
+  "other_names": [
+    {
+      "name": "Chocolatedip Chromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Sea Half-and-half Chromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two-toned Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Chromis dimidiata",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pycnochromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chocolate-dip Chromis"
+      ],
+      "summary": "Red Sea endemic damselfish that gathers in large groups over the reef top; hardy, peaceful and harmless to corals.",
+      "description": "Under its current definition this is a Red Sea fish only. The chocolate-dip chromis was long thought to range across the Indian Ocean, but in 2013 the populations outside the Red Sea were described as a separate species, now Pycnochromis fieldi, so a fish collected in the Indian Ocean under this name is that species. In the Red Sea it is abundant on lagoon and seaward reefs, forming large aggregations over reef tops and the upper edges of slopes from about 1 to 36 metres. For reef keepers it is a small, hardy plankton picker that does not touch corals or invertebrates. It moved from Chromis to Pycnochromis in 2021, and older books list it as Chromis dimidiata. It is easily confused with the half-and-half chromis and the bicolor chromis.",
+      "care": "Easy in any cycled, stable reef or fish-only tank. One fish can be kept alone; a group needs 150 litres or more and room to swim above the rocks. Every fish sold is wild-collected, so quarantine new arrivals against white spot and marine velvet. For a group, buy five or more, ideally an odd number, and add them together. Expect the group to dwindle over the months as the dominant fish drive the weaker ones into hiding until only one or two remain; space and rockwork that blocks sight lines help.",
+      "feeding": "A planktivore that adapts easily to aquarium food. Feed small portions 3-5 times a day: small pellets or flake together with thawed mysis, brine shrimp and mixed frozen foods. Spread the food in the current so all the fish get a share.",
+      "behaviour": "Peaceful with other species, corals and invertebrates. In a group the fish keep a pecking order, and the top fish can become pushy with its own kind. Pairs form to spawn; eggs are attached to a hard surface and the male guards and aerates them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis chocolate-dip"
+      ],
+      "summary": "Donzela exclusiva do Mar Vermelho, que forma grandes grupos sobre o topo do recife; resistente, pacífica e inofensiva para corais.",
+      "description": "Pela definição atual, é um peixe só do Mar Vermelho. Por muito tempo achou-se que o chocolate-dip chromis vivia em todo o oceano Índico, mas em 2013 as populações de fora do Mar Vermelho foram descritas como outra espécie, hoje Pycnochromis fieldi; portanto, um peixe coletado no Índico com este nome pertence a ela. No Mar Vermelho é abundante em lagoas e recifes externos, formando grandes agrupamentos sobre o topo do recife e a borda superior das encostas, de cerca de 1 a 36 metros. Para o aquarista, é um pequeno catador de plâncton, resistente, que não mexe em corais nem invertebrados. Passou de Chromis para Pycnochromis em 2021, e livros mais antigos o chamam de Chromis dimidiata. É fácil confundi-lo com o chromis half-and-half e o chromis bicolor.",
+      "care": "Fácil em qualquer aquário marinho ciclado e estável, reef ou só de peixes. Um exemplar pode viver sozinho; um grupo precisa de 150 litros ou mais e espaço para nadar acima das rochas. Todos os exemplares à venda são selvagens, então faça quarentena contra ictio e oodínio. Para um grupo, compre cinco ou mais, de preferência em número ímpar, e coloque todos juntos. Conte com o grupo encolhendo ao longo dos meses, à medida que o dominante empurra os mais fracos para o esconderijo até sobrarem um ou dois; espaço e rochas que bloqueiem a visão ajudam.",
+      "feeding": "Planctívoro que se adapta fácil à comida de aquário. Dê pequenas porções de 3 a 5 vezes ao dia: ração em grânulos pequenos ou flocos com mysis, artêmia e mix congelados, descongelados. Espalhe a comida na correnteza para que todos os peixes peguem a sua parte.",
+      "behaviour": "Pacífico com outras espécies, corais e invertebrados. Em grupo existe uma hierarquia, e o peixe do topo pode ficar insistente com os da mesma espécie. Formam pares para desovar; os ovos ficam presos numa superfície dura e o macho os vigia e ventila."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

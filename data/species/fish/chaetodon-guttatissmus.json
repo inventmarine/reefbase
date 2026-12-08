@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-guttatissmus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon guttatissimus",
+  "authority": "Bennett, 1833",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "synonyms": [
+    "Chaetodon guttatissmus"
+  ],
+  "other_names": [
+    {
+      "name": "Spotted Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gorgeous Gussy",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chaetodon guttatissmus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 218722,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Peppered Butterflyfish"
+      ],
+      "summary": "Small Indian Ocean butterflyfish that eats worms, coral polyps and algae; it takes frozen food but picks at polyps and fanworms in a reef.",
+      "description": "At Christmas Island in the eastern Indian Ocean, where its range meets that of its Pacific relative, the spot-banded butterflyfish (Chaetodon punctatofasciatus), the two species interbreed; the island is a known hybrid hotspot for reef fish. Across the rest of its range, from the Red Sea south to Durban and east to Christmas Island, it lives on lagoon and seaward reefs from about 3 to 30 m, in pairs or small groups. It feeds on polychaete worms, coral polyps and algae. It is one of the smaller butterflyfishes and takes frozen food more readily than the coral specialists, but it still picks at polyps and fanworms. It is often confused with the spot-banded butterflyfish.",
+      "care": "Suits a keeper with a mature tank of at least 400 litres, plenty of live rock and calm tankmates; a fish-only tank, or a reef with only hardy corals you can risk. Every specimen sold is wild-collected. Quarantine it against white spot, velvet and Brooklynella. The usual problem is a new fish that hides and eats too little, so feed small meals often and keep boisterous fish away. Keep one, or a pair bought together.",
+      "feeding": "Feed three or four times a day: frozen mysis, brine shrimp and mixed frozen foods, finely chopped seafood, and later flakes and small pellets. Worms and small crustaceans in mature live rock help a newcomer start eating.",
+      "behaviour": "Peaceful with other fish; adults of its own species fight unless they are a pair. In the wild it lives in pairs or small groups. In a reef it will sample coral polyps, zoanthids and fanworms, so it needs watching."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-pintado"
+      ],
+      "summary": "Peixe-borboleta pequeno do oceano Índico que come vermes, pólipos de coral e algas; aceita congelados, mas belisca pólipos e vermes-espanador.",
+      "description": "Na ilha Christmas, no leste do oceano Índico, onde sua área encontra a do parente do Pacífico, o peixe-borboleta-de-faixas-pintadas (Chaetodon punctatofasciatus), as duas espécies cruzam entre si; a ilha é um ponto conhecido de hibridização de peixes recifais. No resto da distribuição, do mar Vermelho ao sul até Durban e a leste até a ilha Christmas, vive em lagunas e recifes externos, de uns 3 a 30 m, em casais ou pequenos grupos. Come vermes poliquetas, pólipos de coral e algas. É um dos peixes-borboleta menores e aceita congelados com mais facilidade que os especialistas em coral, mas ainda belisca pólipos e vermes-espanador. É bastante confundido com o peixe-borboleta-de-faixas-pintadas.",
+      "care": "Para quem tem um aquário maduro com pelo menos 400 litros, bastante rocha viva e companheiros calmos; um aquário só de peixes, ou um de corais só com espécies resistentes que se possa arriscar. Todos os exemplares à venda são selvagens. Faça quarentena contra ictio, oodinium e Brooklynella. O problema comum é o peixe novo que se esconde e come pouco, então dê refeições pequenas e frequentes e evite peixes agitados. Mantenha um, ou um casal comprado junto.",
+      "feeding": "Alimente três ou quatro vezes por dia: mysis, artêmia e misturas congeladas, frutos do mar bem picados e, depois, flocos e ração em grânulos pequenos. Os vermes e pequenos crustáceos de uma rocha viva madura ajudam o recém-chegado a começar a comer.",
+      "behaviour": "Pacífico com outros peixes; adultos da mesma espécie brigam se não forem um casal. Na natureza vive em casais ou pequenos grupos. Em aquário de corais vai provar pólipos, zoantídeos e vermes-espanador, então precisa ser observado."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

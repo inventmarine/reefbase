@@ -5556,6 +5556,667 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "chromis-acares",
+   "base": "Chromis acares fish",
+   "colour_term": "chromis acares",
+   "match": [
+    "acares",
+    "midget chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-agilis",
+   "base": "Chromis agilis fish",
+   "colour_term": "chromis agilis",
+   "match": [
+    "agilis",
+    "agile chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-nitida",
+   "base": "Chromis nitida fish",
+   "colour_term": "chromis nitida",
+   "match": [
+    "nitida",
+    "barrier reef chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-margaritifer",
+   "base": "Chromis margaritifer fish",
+   "colour_term": "chromis margaritifer",
+   "match": [
+    "margaritifer",
+    "bicolor chromis",
+    "black & white chromis",
+    "black and white chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-retrofasciata",
+   "base": "Chromis retrofasciata fish",
+   "colour_term": "chromis retrofasciata",
+   "match": [
+    "retrofasciat",
+    "black bar chromis",
+    "blackbar chromis",
+    "black-bar chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-cyanea",
+   "base": "Chromis cyanea blue chromis",
+   "colour_term": "chromis cyanea blue chromis",
+   "match": [
+    "cyanea",
+    "cyaneus",
+    "blue chromis",
+    "blue reef chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-iomelas",
+   "base": "Chromis iomelas fish",
+   "colour_term": "chromis iomelas",
+   "match": [
+    "iomelas",
+    "half and half chromis",
+    "half & half chromis",
+    "half-and-half"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-opercularis",
+   "base": "Chromis opercularis fish",
+   "colour_term": "chromis opercularis",
+   "match": [
+    "opercularis",
+    "double bar chromis",
+    "doublebar chromis",
+    "double-bar chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-limbaughi",
+   "base": "Chromis limbaughi fish",
+   "colour_term": "chromis limbaughi",
+   "match": [
+    "limbaughi",
+    "limbaugh"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-xanthura",
+   "base": "Chromis xanthura fish",
+   "colour_term": "chromis xanthura",
+   "match": [
+    "xanthura",
+    "paletail",
+    "pale tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-insolata",
+   "base": "Chromis insolata fish",
+   "colour_term": "chromis insolata",
+   "match": [
+    "insolata",
+    "sunshinefish",
+    "sunshine chromis"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "chromis-ternatensis",
+   "base": "Chromis ternatensis fish",
+   "colour_term": "chromis ternatensis",
+   "match": [
+    "ternatensis",
+    "ternate chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-dimidiata",
+   "base": "Chromis dimidiata fish",
+   "colour_term": "chromis dimidiata",
+   "match": [
+    "dimidiat",
+    "chocolate dip",
+    "chocolate-dip",
+    "two tone chromis",
+    "two toned chromis",
+    "two-tone chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-vanderbilti",
+   "base": "Chromis vanderbilti fish",
+   "colour_term": "chromis vanderbilti",
+   "match": [
+    "vanderbilti",
+    "vanderbilt"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-weberi",
+   "base": "Chromis weberi fish",
+   "colour_term": "chromis weberi",
+   "match": [
+    "weberi",
+    "weber"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-atripectoralis",
+   "base": "Chromis atripectoralis fish",
+   "colour_term": "chromis atripectoralis",
+   "match": [
+    "atripectoralis",
+    "black axil",
+    "blackaxil",
+    "black-axil"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-meyeri",
+   "base": "Chaetodon meyeri butterflyfish",
+   "colour_term": "chaetodon meyeri",
+   "match": [
+    "meyeri",
+    "meyers butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-miliaris",
+   "base": "Chaetodon miliaris butterflyfish",
+   "colour_term": "chaetodon miliaris",
+   "match": [
+    "miliaris",
+    "lemon butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-mitratus",
+   "base": "Chaetodon mitratus butterflyfish",
+   "colour_term": "chaetodon mitratus",
+   "match": [
+    "mitratus",
+    "mitratus butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-ocellatus",
+   "base": "Chaetodon ocellatus butterflyfish",
+   "colour_term": "chaetodon ocellatus",
+   "match": [
+    "ocellatus",
+    "spotfin butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-octofasciatus",
+   "base": "Chaetodon octofasciatus butterflyfish",
+   "colour_term": "chaetodon octofasciatus",
+   "match": [
+    "octofasciatus",
+    "eightband butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-paucifasciatus",
+   "base": "Chaetodon paucifasciatus butterflyfish",
+   "colour_term": "chaetodon paucifasciatus",
+   "match": [
+    "paucifasciatus",
+    "red sea eritrean butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-pelewensis",
+   "base": "Chaetodon pelewensis butterflyfish",
+   "colour_term": "chaetodon pelewensis",
+   "match": [
+    "pelewensis",
+    "sunset butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-plebeius",
+   "base": "Chaetodon plebeius butterflyfish",
+   "colour_term": "chaetodon plebeius",
+   "match": [
+    "plebeius",
+    "bluespot butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-punctatofasciatus",
+   "base": "Chaetodon punctatofasciatus butterflyfish",
+   "colour_term": "chaetodon punctatofasciatus",
+   "match": [
+    "punctatofasciatus",
+    "dot dash butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-rafflesi",
+   "base": "Chaetodon rafflesii butterflyfish",
+   "colour_term": "chaetodon rafflesii",
+   "match": [
+    "rafflesii",
+    "latticed butterflyfish",
+    "rafflesi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-rainfordi",
+   "base": "Chaetodon rainfordi butterflyfish",
+   "colour_term": "chaetodon rainfordi",
+   "match": [
+    "rainfordi",
+    "rainfordi butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-robustus",
+   "base": "Chaetodon robustus butterflyfish",
+   "colour_term": "chaetodon robustus",
+   "match": [
+    "robustus",
+    "three banded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-semilarvatus",
+   "base": "Chaetodon semilarvatus butterflyfish",
+   "colour_term": "chaetodon semilarvatus",
+   "match": [
+    "semilarvatus",
+    "semilarvatus butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-speculum",
+   "base": "Chaetodon speculum butterflyfish",
+   "colour_term": "chaetodon speculum",
+   "match": [
+    "speculum",
+    "mirror butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-striatus",
+   "base": "Chaetodon striatus butterflyfish",
+   "colour_term": "chaetodon striatus",
+   "match": [
+    "striatus",
+    "banded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-tinkeri",
+   "base": "Chaetodon tinkeri butterflyfish",
+   "colour_term": "chaetodon tinkeri",
+   "match": [
+    "tinkeri",
+    "tinkeri butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-trichrous",
+   "base": "Chaetodon trichrous butterflyfish",
+   "colour_term": "chaetodon trichrous",
+   "match": [
+    "trichrous",
+    "tahitian butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-trifascialis",
+   "base": "Chaetodon trifascialis butterflyfish",
+   "colour_term": "chaetodon trifascialis",
+   "match": [
+    "trifascialis",
+    "chevron butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-trifasciatus",
+   "base": "Chaetodon trifasciatus butterflyfish",
+   "colour_term": "chaetodon trifasciatus",
+   "match": [
+    "trifasciatus",
+    "melon butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-ulietensis",
+   "base": "Chaetodon ulietensis butterflyfish",
+   "colour_term": "chaetodon ulietensis",
+   "match": [
+    "ulietensis",
+    "double saddle butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-unimaculatus",
+   "base": "Chaetodon unimaculatus butterflyfish",
+   "colour_term": "chaetodon unimaculatus",
+   "match": [
+    "unimaculatus",
+    "tear drop butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-vagabundus",
+   "base": "Chaetodon vagabundus butterflyfish",
+   "colour_term": "chaetodon vagabundus",
+   "match": [
+    "vagabundus",
+    "vagabond butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-xanthocephalus",
+   "base": "Chaetodon xanthocephalus butterflyfish",
+   "colour_term": "chaetodon xanthocephalus",
+   "match": [
+    "xanthocephalus",
+    "yellowhead butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-xanthurus",
+   "base": "Chaetodon xanthurus butterflyfish",
+   "colour_term": "chaetodon xanthurus",
+   "match": [
+    "xanthurus",
+    "pearlscale butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-aureofasciatus",
+   "base": "Chaetodon aureofasciatus butterflyfish",
+   "colour_term": "chaetodon aureofasciatus",
+   "match": [
+    "aureofasciatus",
+    "gold stripe butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-auriga",
+   "base": "Chaetodon auriga butterflyfish",
+   "colour_term": "chaetodon auriga",
+   "match": [
+    "auriga",
+    "auriga butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-baronessa",
+   "base": "Chaetodon baronessa butterflyfish",
+   "colour_term": "chaetodon baronessa",
+   "match": [
+    "baronessa",
+    "baronessa butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-bennetti",
+   "base": "Chaetodon bennetti butterflyfish",
+   "colour_term": "chaetodon bennetti",
+   "match": [
+    "bennetti",
+    "bluelashed butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-burgessi",
+   "base": "Chaetodon burgessi butterflyfish",
+   "colour_term": "chaetodon burgessi",
+   "match": [
+    "burgessi",
+    "burgess butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-capistratus",
+   "base": "Chaetodon capistratus butterflyfish",
+   "colour_term": "chaetodon capistratus",
+   "match": [
+    "capistratus",
+    "four eyed butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-citrinellus",
+   "base": "Chaetodon citrinellus butterflyfish",
+   "colour_term": "chaetodon citrinellus",
+   "match": [
+    "citrinellus",
+    "speckled butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-collare",
+   "base": "Chaetodon collare butterflyfish",
+   "colour_term": "chaetodon collare",
+   "match": [
+    "collare",
+    "redtail butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-declivis",
+   "base": "Chaetodon declivis butterflyfish",
+   "colour_term": "chaetodon declivis",
+   "match": [
+    "declivis",
+    "declivis butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-decussatus",
+   "base": "Chaetodon decussatus butterflyfish",
+   "colour_term": "chaetodon decussatus",
+   "match": [
+    "decussatus",
+    "indian vagabond butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-ephippium",
+   "base": "Chaetodon ephippium butterflyfish",
+   "colour_term": "chaetodon ephippium",
+   "match": [
+    "ephippium",
+    "saddleback butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-falcula",
+   "base": "Chaetodon falcula butterflyfish",
+   "colour_term": "chaetodon falcula",
+   "match": [
+    "falcula",
+    "falcula butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-fasciatus",
+   "base": "Chaetodon fasciatus butterflyfish",
+   "colour_term": "chaetodon fasciatus",
+   "match": [
+    "fasciatus",
+    "raccoon fasciatus butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-flavirostris",
+   "base": "Chaetodon flavirostris butterflyfish",
+   "colour_term": "chaetodon flavirostris",
+   "match": [
+    "flavirostris",
+    "dusky butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-guttatissmus",
+   "base": "Chaetodon guttatissimus butterflyfish",
+   "colour_term": "chaetodon guttatissimus",
+   "match": [
+    "guttatissimus",
+    "peppered butterflyfish",
+    "guttatissmus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-humeralis",
+   "base": "Chaetodon humeralis butterflyfish",
+   "colour_term": "chaetodon humeralis",
+   "match": [
+    "humeralis",
+    "threebanded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-kleinii",
+   "base": "Chaetodon kleinii butterflyfish",
+   "colour_term": "chaetodon kleinii",
+   "match": [
+    "kleinii",
+    "klein's butterflyfish",
+    "kleini"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-larvatus",
+   "base": "Chaetodon larvatus butterflyfish",
+   "colour_term": "chaetodon larvatus",
+   "match": [
+    "larvatus",
+    "hooded butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-lineolatus",
+   "base": "Chaetodon lineolatus butterflyfish",
+   "colour_term": "chaetodon lineolatus",
+   "match": [
+    "lineolatus",
+    "lined butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-lunula",
+   "base": "Chaetodon lunula butterflyfish",
+   "colour_term": "chaetodon lunula",
+   "match": [
+    "lunula",
+    "raccoon butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-melannotus",
+   "base": "Chaetodon melannotus butterflyfish",
+   "colour_term": "chaetodon melannotus",
+   "match": [
+    "melannotus",
+    "black back butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-melapterus",
+   "base": "Chaetodon melapterus butterflyfish",
+   "colour_term": "chaetodon melapterus",
+   "match": [
+    "melapterus",
+    "arabian butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-mertensii",
+   "base": "Chaetodon mertensii butterflyfish",
+   "colour_term": "chaetodon mertensii",
+   "match": [
+    "mertensii",
+    "mertensii butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodon-mesoleucos",
+   "base": "Chaetodon mesoleucos butterflyfish",
+   "colour_term": "chaetodon mesoleucos",
+   "match": [
+    "mesoleucos",
+    "whiteface butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "pomacanthus-annularis",
    "base": "Pomacanthus annularis blue ring angelfish",
    "colour_term": "blue ring angelfish",

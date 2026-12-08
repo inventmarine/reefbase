@@ -1,0 +1,106 @@
+{
+  "id": "chaetodon-aureofasciatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon aureofasciatus",
+  "authority": "MacLeay, 1878",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Goldstripe Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gold-banded Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden-striped Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273326,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Butterflyfish"
+      ],
+      "summary": "Small coral-eating butterflyfish from northern Australia and New Guinea. It lives on hard-coral polyps and is not a fish for the home aquarium.",
+      "description": "The golden butterflyfish is an obligate corallivore: in the wild it feeds almost only on the polyps of living hard corals, and that diet is the reason it so rarely survives in captivity. It lives on coastal and inner reefs, usually at 5 to 15 m, from Western Australia across northern Australia to the Great Barrier Reef and New Guinea, while juveniles shelter among branching corals. Adults are seen alone or in long-term pairs. Where its range overlaps that of Rainford's butterflyfish (Chaetodon rainfordi), a very close relative, the two species interbreed and hybrids are found on the reef. For reef keepers it is mostly a fish to admire on a dive: it reaches the trade only occasionally.",
+      "care": "Not for the home aquarium unless the keeper can supply a steady stock of live hard coral for it to eat. It suits only specialists with a large, mature system of at least 400 litres for an adult or a pair, with plenty of live rock and coral to graze. Every specimen sold is wild-collected. The usual outcome is a fish that never accepts prepared food and slowly starves. Quarantine it before adding it to a display, as butterflyfishes often carry white spot, velvet and Brooklynella. Keep one fish or a pair, never two unrelated adults in a small tank.",
+      "feeding": "In the wild it eats hard-coral polyps and little else. Offer small portions three or four times a day: live coral fragments to graze, plus frozen mysis, chopped clam and mussel, and live or enriched brine shrimp to try to wean it. Most specimens refuse anything but coral, so a fish that is not eating prepared food within a few weeks is unlikely to adapt.",
+      "behaviour": "Peaceful towards other fish, but adults hold a feeding territory and chase their own kind; mated pairs stay together. It eats coral polyps, so it cannot be kept with stony corals it can reach. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-dourado"
+      ],
+      "summary": "Peixe-borboleta pequeno do norte da Austrália e da Nova Guiné que come pólipos de corais duros. Não é um peixe para aquário doméstico.",
+      "description": "O peixe-borboleta-dourado é um coralívoro obrigatório: na natureza come quase só os pólipos de corais duros vivos, e essa dieta explica por que ele raramente sobrevive em cativeiro. Vive em recifes costeiros e internos, em geral entre 5 e 15 m, da Austrália Ocidental, passando pelo norte da Austrália, até a Grande Barreira de Corais e a Nova Guiné; os jovens se abrigam entre corais ramificados. Os adultos andam sozinhos ou em casais duradouros. Onde sua área se sobrepõe à de Chaetodon rainfordi, um parente muito próximo, as duas espécies cruzam e há híbridos no recife. Para o aquarista, é mais um peixe para admirar no mergulho: só de vez em quando aparece no comércio.",
+      "care": "Não é para aquário doméstico, a não ser que o aquarista consiga oferecer coral duro vivo sem parar. Serve apenas para especialistas com um sistema grande e maduro, de pelo menos 400 litros para um adulto ou um casal, com bastante rocha viva e coral para pastar. Todos os exemplares à venda são selvagens. O desfecho mais comum é um peixe que nunca aceita alimento preparado e morre de fome aos poucos. Faça quarentena antes de colocá-lo no aquário principal: peixes-borboleta costumam trazer ictio, velvet e Brooklynella. Mantenha um peixe ou um casal, nunca dois adultos sem vínculo num aquário pequeno.",
+      "feeding": "Na natureza come pólipos de coral duro e pouco mais. Ofereça porções pequenas três ou quatro vezes por dia: fragmentos de coral vivo para pastar, além de mysis congelado, marisco e mexilhão picados e artêmia viva ou enriquecida para tentar a transição. A maioria só aceita coral; um peixe que não come alimento preparado em poucas semanas dificilmente vai se adaptar.",
+      "behaviour": "Pacífico com outros peixes, mas os adultos defendem uma área de alimentação e perseguem os da mesma espécie; casais formados ficam juntos. Come pólipos de coral, então não pode conviver com corais duros ao seu alcance. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
