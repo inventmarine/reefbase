@@ -8251,6 +8251,55 @@
     "indigo"
    ],
    "filters": ""
+  },
+  {
+   "id": "cypho-purpurascens",
+   "base": "Cypho purpurascens oblique dottyback",
+   "colour_term": "oblique dottyback",
+   "match": [
+    "purpurascens",
+    "oblique",
+    "mccullochi",
+    "cypho"
+   ],
+   "filters": "male:Male,female:Female",
+   "queries": {
+    "female": "Cypho purpurascens female dottyback"
+   }
+  },
+  {
+   "id": "manonichthys-splendens",
+   "base": "Manonichthys splendens splendid dottyback",
+   "colour_term": "splendid dottyback",
+   "match": [
+    "splendens",
+    "splendid dottyback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ogilbyina-novaehollandiae",
+   "base": "Ogilbyina novaehollandiae multicolor dottyback",
+   "colour_term": "multicolor dottyback",
+   "match": [
+    "novaehollandiae",
+    "multicolor dottyback",
+    "multicolour dottyback",
+    "australian dottyback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudoplesiops-typus",
+   "base": "Pseudoplesiops typus",
+   "colour_term": "pseudoplesiops",
+   "match": [
+    "typus",
+    "pseudoplesiops",
+    "ring eyed",
+    "ring-eyed"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
