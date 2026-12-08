@@ -6322,6 +6322,59 @@
     "cortez angel"
    ],
    "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "genicanthus-bellus",
+   "base": "Genicanthus bellus bellus angelfish",
+   "colour_term": "bellus angelfish",
+   "match": [
+    "bellus",
+    "ornate angel"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-lamarck",
+   "base": "Genicanthus lamarck lamarck angelfish",
+   "colour_term": "lamarck angelfish",
+   "match": [
+    "lamarck"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-melanospilos",
+   "base": "Genicanthus melanospilos spotbreast angelfish",
+   "colour_term": "spotbreast angelfish",
+   "match": [
+    "melanospilos",
+    "spotbreast",
+    "spot breast",
+    "swallowtail angel",
+    "blackspot angel"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-semifasciatus",
+   "base": "Genicanthus semifasciatus japanese swallowtail angelfish",
+   "colour_term": "japanese swallowtail angelfish",
+   "match": [
+    "semifasciatus",
+    "japanese swallow",
+    "masked swallow",
+    "masked angel"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "genicanthus-watanabei",
+   "base": "Genicanthus watanabei watanabe angelfish",
+   "colour_term": "watanabe angelfish",
+   "match": [
+    "watanabe"
+   ],
+   "filters": "male:Male,female:Female"
   }
  ]
 }
