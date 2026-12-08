@@ -22,6 +22,7 @@ Usage:
   python3 tools/photo/batchgen.py --manifest jobs.jsonl --dry-run        # just print the routing decision
   python3 tools/photo/batchgen.py --manifest jobs.jsonl --force-batch    # or --force-realtime
   --threshold N  images strictly greater than N go to batch (default 10)
+  --resume batches/...   poll a batch this manifest already created (after an interrupted run) instead of paying again
 
 Key: GEMINI_API_KEY. Default model: gemini-nano-banana-2.1 (ReefBase default).
 """
@@ -93,25 +94,45 @@ def _get(url, key):
         return json.load(r)
 
 
-def run_batch(key, us):
-    """One Batch API job per (model, size, aspect) group; poll each to completion and save in input order."""
+def _get_retry(url, key, tries=8):
+    """GET that rides out transient errors (5xx, 429, network): a hiccup while polling must not lose a paid batch."""
+    for t in range(tries):
+        try:
+            return _get(url, key)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429 or t == tries - 1: raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if t == tries - 1: raise
+        time.sleep(min(300, 15 * 2 ** t))
+
+
+def run_batch(key, us, resume=None):
+    """One Batch API job per (model, size, aspect) group; poll each to completion and save in input order.
+    resume: the name of a batch already created for this manifest (batches/...), polled instead of creating a new one."""
     groups = {}
     for u in us:
         groups.setdefault((u['model'], u['size'], u['aspect']), []).append(u)
     for (model, size, aspect), gus in groups.items():
+        if resume:
+            if len(groups) > 1: sys.exit('--resume needs a manifest with a single model/size/aspect group')
+            name = resume
+            print(f'   resuming {name} ({len(gus)} image(s)); polling...', file=sys.stderr)
+        else:
+            name = None
         reqs = [{'request': g.request_body(u['parts'], aspect, size), 'metadata': {'key': u['key']}} for u in gus]
         body = {'batch': {'display_name': f'reefbase-{int(time.time())}',
                           'input_config': {'requests': {'requests': reqs}}}}
-        try:
-            op = _post(f'{API}/models/{model}:batchGenerateContent', key, body)
-        except urllib.error.HTTPError as e:
-            sys.exit(f'batch create failed {e.code}: {e.read()[:400].decode(errors="replace")}')
-        name = op['name']
-        print(f'   batch {name} created for {model} ({len(gus)} image(s)); polling...', file=sys.stderr)
+        if not name:
+            try:
+                op = _post(f'{API}/models/{model}:batchGenerateContent', key, body)
+            except urllib.error.HTTPError as e:
+                sys.exit(f'batch create failed {e.code}: {e.read()[:400].decode(errors="replace")}')
+            name = op['name']
+            print(f'   batch {name} created for {model} ({len(gus)} image(s)); polling... (if interrupted: --resume {name})', file=sys.stderr)
         delay = POLL_FIRST
         while True:
             time.sleep(delay); delay = min(POLL_MAX, delay + 4)
-            st = _get(f'{API}/{name}', key)
+            st = _get_retry(f'{API}/{name}', key)
             state = st.get('metadata', {}).get('state', '')
             if state in ('BATCH_STATE_SUCCEEDED', 'BATCH_STATE_FAILED', 'BATCH_STATE_CANCELLED', 'BATCH_STATE_EXPIRED'):
                 break
@@ -140,6 +161,7 @@ def main():
     ap.add_argument('--threshold', type=int, default=10, help='more than this many images uses the Batch API (default 10)')
     ap.add_argument('--force-batch', action='store_true'); ap.add_argument('--force-realtime', action='store_true')
     ap.add_argument('--dry-run', action='store_true', help='print the routing decision and exit')
+    ap.add_argument('--resume', metavar='BATCH', help='poll an existing batch (batches/...) made from this manifest instead of creating one')
     a = ap.parse_args()
     builts = [build(j) for j in load_manifest(a.manifest)]
     us = units(builts)
@@ -153,7 +175,8 @@ def main():
         print(json.dumps({'route': route, 'total_images': total, 'jobs': len(builts),
                           'models': sorted({u['model'] for u in us})})); return
     key = os.environ.get('GEMINI_API_KEY') or sys.exit('GEMINI_API_KEY not set')
-    (run_batch if batch else run_realtime)(key, us)
+    if a.resume: run_batch(key, us, a.resume)
+    else: (run_batch if batch else run_realtime)(key, us)
 
 
 if __name__ == '__main__':

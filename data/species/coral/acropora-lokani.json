@@ -1,0 +1,143 @@
+{
+  "id": "acropora-lokani",
+  "profile": "curated",
+  "scientific_name": "Acropora lokani",
+  "authority": "Wallace, 1994",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 288219,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "blue",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora lokani"
+      ],
+      "summary": "Compact Acropora of upright, sturdy branches from sheltered lagoons, sold in strains such as Banana Lokani. Needs a mature, stable SPS tank.",
+      "description": "Described by the Acropora specialist Carden Wallace in 1994, this species lives in sheltered lagoons, patch reefs and shallow reef flats at about 8 to 25 m. It is uncommon but spread over a large area, from Thailand, Singapore and Indonesia to the Great Barrier Reef, Fiji and Samoa. The IUCN Red List rates it Vulnerable, with a declining population, and like all Acropora it is listed in CITES Appendix II. In the hobby it is known mainly through aquacultured strains such as Banana Lokani. Its colonies stay fairly small, up to about 30 cm across in the wild. It is commonly confused with Acropora caroliniana and Acropora granulosa.",
+      "care": "Suits a keeper with a mature, stable reef tank of 150 litres or more and some experience with small-polyp stony corals. Buy aquacultured frags. Coming from sheltered water at some depth, it does well under about 200 to 350 PAR with moderate to strong, turbulent flow. Keep calcium, alkalinity and magnesium steady, place it in the middle or upper rockwork with about 15 cm to its neighbours, and raise new frags to full light over a few weeks. The most common problem is unstable alkalinity or temperature, which can make it lose tissue from the base. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Small amounts of fine coral foods, rotifers, copepods or phytoplankton help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Brown, cream or blue in the wild; aquacultured strains also in yellow and green."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora lokani"
+      ],
+      "summary": "Acropora compacta de galhos eretos e robustos, de lagoas protegidas, vendida em linhagens como Banana Lokani. Precisa de aquário SPS maduro e estável.",
+      "description": "Descrita pela especialista em Acropora Carden Wallace em 1994, esta espécie vive em lagoas protegidas, recifes isolados e platôs recifais rasos, entre uns 8 e 25 m. É incomum, mas espalhada por uma área grande, da Tailândia, Singapura e Indonésia até a Grande Barreira de Corais, Fiji e Samoa. A Lista Vermelha da IUCN a classifica como Vulnerável, com população em declínio, e, como todas as Acropora, consta no Apêndice II da CITES. No hobby é conhecida principalmente por linhagens de aquicultura como Banana Lokani. As colônias ficam relativamente pequenas, com até uns 30 cm de diâmetro na natureza. É confundida com Acropora caroliniana e Acropora granulosa.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 150 litros, e alguma experiência com corais SPS. Compre frags de aquicultura. Por vir de águas protegidas e um pouco mais fundas, vai bem com uns 200 a 350 de PAR e fluxo de moderado a forte e turbulento. Mantenha cálcio, alcalinidade e magnésio estáveis, posicione no meio ou no alto da rocha com uns 15 cm até os vizinhos e leve frags novos até a luz total ao longo de algumas semanas. O problema mais comum é a instabilidade de alcalinidade ou temperatura, que pode fazê-la perder tecido a partir da base. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Marrom, creme ou azul na natureza; linhagens de aquicultura também em amarelo e verde."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-lokani--banana-lokani",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green",
+        "cream"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Banana Lokani"
+          ],
+          "summary": "Yellow to lime-green all over, with thick, blunt, finger-like branches; looks pale yellow to cream under white light.",
+          "description": "Banana Lokani is a trade name for a yellow to lime-green Acropora lokani sold as aquacultured frags. It grows thick, blunt, finger-like branches in a fairly even yellow to lime-green with no contrasting tips or polyps, reading almost neon green under blue-heavy light and pale yellow to cream under white light. The scraped listings carry no strain-specific description, but the name turns up with several sellers and in hobby forum threads, sometimes tagged OG. It is kept like other A. lokani. The yellow-green balance depends so much on lighting that two pieces under the name can look quite different."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Banana Lokani"
+          ],
+          "summary": "Amarelo a verde-limão por inteiro, com galhos grossos, rombudos, em forma de dedo; parece amarelo-claro a creme sob luz branca.",
+          "description": "Banana Lokani é um nome comercial para uma Acropora lokani amarela a verde-limão vendida como frags de aquacultura. Forma ramos grossos, rombudos, em forma de dedos, num amarelo a verde-limão bem uniforme, sem pontas ou pólipos de cor contrastante; sob luz mais azul parece quase verde-neon, e sob luz branca fica amarelo-claro a creme. Os anúncios coletados não trazem descrição própria da linhagem, mas o nome aparece em vários vendedores e em tópicos de fórum, às vezes com a etiqueta OG. O manejo é o mesmo de outras A. lokani. O equilíbrio entre amarelo e verde depende tanto da luz que duas peças com esse nome podem parecer bem diferentes."
+        }
+      }
+    }
+  ]
+}

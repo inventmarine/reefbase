@@ -5,7 +5,7 @@
   "updated_at": "2026-12-08",
   "base_url": "https://inventmarine.github.io/reefbase/",
   "docs": {
-    "html": "https://inventmarine.github.io/reefbase/#/developers",
+    "html": "https://inventmarine.github.io/reefbase/developers/",
     "markdown": "https://github.com/inventmarine/reefbase/blob/main/docs/api.md",
     "llms_txt": "https://inventmarine.github.io/reefbase/llms.txt",
     "openapi": "https://inventmarine.github.io/reefbase/openapi.json"
@@ -37,11 +37,11 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 864,
-      "variants": 27,
+      "count": 860,
+      "variants": 28,
       "profiles": {
-        "basic": 795,
-        "curated": 69
+        "basic": 756,
+        "curated": 104
       },
       "subgroups": {
         "wrasse": 133,
@@ -52,8 +52,8 @@
         "tang": 48,
         "blenny": 42,
         "angelfish": 39,
-        "anthias": 34,
         "dwarf_angelfish": 33,
+        "anthias": 30,
         "puffer": 28,
         "dottyback": 24,
         "eel": 21,
@@ -79,21 +79,21 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 145,
-      "variants": 202,
+      "count": 176,
+      "variants": 292,
       "profiles": {
-        "basic": 137,
-        "curated": 8
+        "basic": 103,
+        "curated": 73
       },
       "subgroups": {
-        "lps": 55,
-        "sps": 31,
-        "soft": 27,
-        "other": 23,
+        "sps": 61,
+        "lps": 56,
+        "soft": 25,
+        "other": 20,
+        "non_photosynthetic": 5,
+        "mushroom": 4,
         "zoanthid_palythoa": 4,
-        "mushroom": 3,
-        "gorgonian": 1,
-        "non_photosynthetic": 1
+        "gorgonian": 1
       }
     },
     {
@@ -101,25 +101,32 @@
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
-      "count": 200,
+      "count": 197,
       "variants": 0,
       "profiles": {
-        "basic": 196,
-        "curated": 4
+        "basic": 98,
+        "curated": 99
       },
       "subgroups": {
-        "shrimp": 42,
-        "starfish": 34,
-        "snail": 33,
-        "crab": 25,
-        "other": 12,
+        "snail": 35,
+        "shrimp": 31,
+        "starfish": 22,
+        "crab": 13,
         "urchin": 12,
-        "clam": 11,
+        "brittle_star": 11,
         "cucumber": 11,
-        "nudibranch_slug": 10,
+        "hermit_crab": 11,
+        "clam": 9,
+        "nudibranch_slug": 8,
+        "lobster": 6,
+        "worm": 6,
         "cephalopod": 5,
-        "worm": 4,
-        "sps": 1
+        "scallop": 4,
+        "sponge": 4,
+        "jellyfish": 3,
+        "mantis_shrimp": 3,
+        "tunicate": 2,
+        "other": 1
       }
     },
     {
@@ -156,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1233,
+      "count": 1257,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 62,
+      "count": 103,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -172,14 +179,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 92,
+      "count": 265,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 24,
+      "count": 84,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

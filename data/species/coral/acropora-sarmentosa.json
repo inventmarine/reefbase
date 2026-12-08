@@ -1,0 +1,165 @@
+{
+  "id": "acropora-sarmentosa",
+  "profile": "curated",
+  "scientific_name": "Acropora sarmentosa",
+  "authority": "(Brook, 1892)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 288244,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora sarmentosa"
+      ],
+      "summary": "Acropora with sturdy, thick branches, sold in aquacultured strains such as Grinch and Blueberry. Needs a mature, stable SPS tank.",
+      "description": "Described by George Brook in 1892, this Acropora lives on reefs of the central Indo-Pacific and has been recorded east to Kingman Reef in the central Pacific. It is rarely discussed as a species in the hobby: most keepers meet it through aquacultured strains such as Grinch and Blueberry, which are bought for their colour.",
+      "care": "Suits a keeper with a mature, stable reef tank of 150 litres or more and some experience with small-polyp stony corals. Buy aquacultured frags. Give it strong light, about 250 to 450 PAR, and moderate to strong, turbulent flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 15 cm to its neighbours, and raise new frags to full light over a few weeks. The most common problem is unstable alkalinity or temperature, which can make it lose tissue from the base. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Small amounts of fine coral foods, rotifers, copepods or phytoplankton help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Green, brown or blue tissue on thick branches, with contrasting tips in many aquacultured strains."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora sarmentosa"
+      ],
+      "summary": "Acropora de galhos grossos e robustos, vendida em linhagens de aquicultura como Grinch e Blueberry. Precisa de um aquário SPS maduro e estável.",
+      "description": "Descrita por George Brook em 1892, esta Acropora vive em recifes do Indo-Pacífico central e foi registrada a leste até o recife Kingman, no Pacífico central. No hobby quase não se fala dela como espécie: a maioria dos aquaristas a conhece por linhagens de aquicultura como Grinch e Blueberry, compradas pela cor.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 150 litros, e alguma experiência com corais SPS. Compre frags de aquicultura. Ofereça luz forte, por volta de 250 a 450 de PAR, fluxo de moderado a forte e turbulento, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 15 cm até os vizinhos, e leve frags novos até a luz total ao longo de algumas semanas. O problema mais comum é a instabilidade de alcalinidade ou temperatura, que pode fazê-la perder tecido a partir da base. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Tecido verde, marrom ou azul em galhos grossos, com pontas de cor contrastante em muitas linhagens de aquicultura."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-sarmentosa--grinch",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Grinch Acropora"
+          ],
+          "summary": "Neon green to yellow-green body and corallites, with rounded aqua-blue to pale cream branch tips.",
+          "description": "Grinch is a trade name for a neon green Acropora sarmentosa sold as aquacultured frags, including larger XL frags. Body and corallites are neon green, sometimes leaning yellow-green, on short thick branches with rounded aqua-blue tips; some pieces have pale cream or slightly pink tips instead, and a few show darker reddish-brown polyps between the green corallites. The scraped listings carry no strain-specific text, and few sellers offer it. Blueberry shares the green body but has pink-purple corallite tips, and care is the same as for other A. sarmentosa. Tip colour in particular shifts with lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Grinch"
+          ],
+          "summary": "Corpo e coralitos verde-neon a verde-amarelado, com pontas dos galhos arredondadas de azul-água a creme claro.",
+          "description": "Grinch é um nome comercial para uma Acropora sarmentosa verde-neon vendida como frags de aquacultura, inclusive em frags maiores (XL). Corpo e coralitos são verde-neon, às vezes puxando para verde-amarelado, em ramos curtos e grossos com pontas arredondadas azul-água; algumas peças têm pontas creme-claro ou levemente rosadas, e umas poucas mostram pólipos castanho-avermelhados mais escuros entre os coralitos verdes. Os anúncios coletados não trazem texto próprio da linhagem, e poucos vendedores a oferecem. A Blueberry tem o mesmo corpo verde, mas pontas dos coralitos rosa-arroxeadas, e o manejo é o mesmo de outras A. sarmentosa. A cor das pontas, principalmente, muda com a iluminação."
+        }
+      }
+    },
+    {
+      "id": "acropora-sarmentosa--blueberry",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "purple",
+        "pink",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Blueberry Acropora"
+          ],
+          "summary": "Green body with large, flared corallite tips in pink-purple to lavender, rimmed in blue; dark green polyps between them.",
+          "description": "Blueberry is a trade name for a green Acropora sarmentosa with pink-purple corallite tips, sold as aquacultured frags and usually listed as Blueberry Sarmentosa. The green body carries large, flared corallites whose tips are pink-purple to lavender with a blue rim, and darker green polyps extend between them; larger colonies lean purple-pink, small frags more blue and green. 'Blueberry' appears in many unrelated Acropora names, such as Blueberry Fields and Blueberry Mai Tai, so check the species label when buying. Grinch has a similar green body but aqua or cream tips, and care is as for other A. sarmentosa. The purple tones vary with lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Blueberry"
+          ],
+          "summary": "Corpo verde com coralitos grandes e abertos, pontas rosa-arroxeadas a lavanda com borda azul; pólipos verde-escuros entre eles.",
+          "description": "Blueberry é um nome comercial para uma Acropora sarmentosa verde com pontas dos coralitos rosa-arroxeadas, vendida como frags de aquacultura e geralmente anunciada como Blueberry Sarmentosa. O corpo verde tem coralitos grandes e abertos, com pontas rosa-arroxeadas a lavanda e borda azul, e pólipos verde-escuros se estendem entre eles; colônias maiores puxam para roxo-rosado, frags pequenos para azul e verde. 'Blueberry' aparece em muitos nomes de Acropora sem relação entre si, como Blueberry Fields e Blueberry Mai Tai, então confira o rótulo da espécie na hora de comprar. A Grinch tem corpo verde parecido, mas pontas azul-água ou creme, e o manejo é o de outras A. sarmentosa. Os tons de roxo variam com a iluminação."
+        }
+      }
+    }
+  ]
+}

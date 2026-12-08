@@ -5,7 +5,7 @@ API**: the website at <https://inventmarine.github.io/reefbase/> loads exactly t
 an AI agent loads. There is no second copy, no key and no sign-up. GitHub Pages serves every file
 with `Access-Control-Allow-Origin: *`, gzip and an `ETag`.
 
-The same content, shorter, is on the site at [`#/developers`](https://inventmarine.github.io/reefbase/#/developers),
+The same content, shorter, is on the site at [`developers/`](https://inventmarine.github.io/reefbase/developers/),
 and for language models in [`llms.txt`](https://inventmarine.github.io/reefbase/llms.txt).
 
 ## Base URL and paths
@@ -54,7 +54,7 @@ learn its category, then fetch that category file.
   "api_version": 1,
   "updated_at": "2026-12-07",
   "base_url": "https://inventmarine.github.io/reefbase/",
-  "docs": {"html": "…#/developers", "markdown": "…/docs/api.md", "llms_txt": "…/llms.txt", "openapi": "…/openapi.json"},
+  "docs": {"html": "…/developers/", "markdown": "…/docs/api.md", "llms_txt": "…/llms.txt", "openapi": "…/openapi.json"},
   "license": {
     "data": {"id": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "covers": "…"},
     "code": {"id": "MIT", "url": "…/LICENSE"},
@@ -125,7 +125,7 @@ A record is one species, a genus-level *sp.* entry, or a hybrid. The full field 
 
   `replaced_by` is always a live species or variant id (never another alias), or `null` when a
   record was withdrawn with nothing to replace it. An alias is never also a live id. The website
-  follows aliases as well: `#/s/premnas-biaculeatus` opens the live page.
+  follows aliases as well: `s/premnas-biaculeatus/` opens the live page.
 
 ## Syncing a local copy
 

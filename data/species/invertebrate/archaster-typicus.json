@@ -1,0 +1,116 @@
+{
+  "id": "archaster-typicus",
+  "profile": "curated",
+  "scientific_name": "Archaster typicus",
+  "authority": "Müller & Troschel, 1840",
+  "rank": "species",
+  "family": "Archasteridae",
+  "other_names": [
+    {
+      "name": "Sand Sifting Sea Star",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Estrela-de-areia",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 213119,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Archaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "deep_sand_bed",
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "burrower"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sand Sea Star"
+      ],
+      "summary": "Sand-dwelling star that feeds on films and detritus in the sand. Reef safe, but it needs a big, mature sand bed or it slowly starves.",
+      "description": "Few sea stars pair up, but this one does: in the breeding season a male climbs onto a female and lies on her with his arms between hers, sometimes for days, so that eggs and sperm are released side by side. It lives on sheltered sandy flats, seagrass beds and mangrove shores from the Bay of Bengal to Japan, northern Australia and Fiji, where it can occur in great numbers, and it is one of the most heavily collected sea stars for the aquarium and curio trades. Reef keepers buy it to keep the sand surface clean. Unlike the comb stars it rarely hunts snails or clams, feeding instead on the thin layer of microalgae, bacteria and detritus in the sand. It is commonly confused with the sand sifting sea star, Astropecten polyacanthus.",
+      "care": "Suits keepers with a mature tank of 300 litres or more and a wide, deep sand bed that has been running for months. Specimens are wild-collected. One star per tank in most systems; a sand bed rarely produces enough food for more. The usual failure is slow starvation in a new or small tank with clean sand. Acclimate by slow drip over an hour or more, keep salinity steady and never use copper.",
+      "feeding": "Grazes the film of microalgae, bacteria and detritus in the sand by pushing its stomach over the grains. Supplement two or three times a week by pushing a sinking pellet or a little frozen mysis under it. A thinning body and arms show it is not getting enough.",
+      "behaviour": "Peaceful and harmless to corals, fish and shrimp. Spends much of the day partly buried and moves across the sand in the evening. In the wild it breeds in pairs, but it is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-de-areia"
+      ],
+      "summary": "Estrela de areia que come o biofilme e os detritos do substrato. Segura para recife, mas precisa de um leito de areia grande e maduro para não passar fome.",
+      "description": "Poucas estrelas-do-mar formam casais, mas esta forma: na época de reprodução o macho sobe na fêmea e fica sobre ela com os braços entre os dela, às vezes por dias, para que óvulos e espermatozoides sejam liberados lado a lado. Vive em planícies de areia abrigadas, pradarias de capim-marinho e manguezais, da Baía de Bengala ao Japão, ao norte da Austrália e a Fiji, onde pode ser muito abundante, e é uma das estrelas mais coletadas para aquarismo e artesanato. Os aquaristas compram para manter a superfície da areia limpa. Ao contrário das Astropecten, raramente caça caramujos ou bivalves e se alimenta da fina camada de microalgas, bactérias e detritos da areia. É confundida com a estrela peneiradora Astropecten polyacanthus.",
+      "care": "Indicada para quem tem aquário maduro de 300 litros ou mais, com leito de areia largo e profundo funcionando há meses. Os exemplares são de captura. Uma estrela por aquário na maioria dos sistemas; o substrato raramente produz comida para mais. O problema mais comum é a fome lenta em aquário novo ou pequeno, com areia limpa demais. Aclimate por gotejamento lento por uma hora ou mais, mantenha a salinidade estável e nunca use cobre.",
+      "feeding": "Raspa o biofilme de microalgas, bactérias e detritos da areia estendendo o estômago sobre os grãos. Complemente duas ou três vezes por semana colocando uma ração afundante ou um pouco de mysis congelado sob ela. Corpo e braços afinando mostram que está comendo pouco.",
+      "behaviour": "Pacífica e inofensiva para corais, peixes e camarões. Passa boa parte do dia meio enterrada e percorre a areia ao entardecer. Na natureza se reproduz em casais, mas não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "archaster-typicus-hero-01",
+      "role": "hero",
+      "file": "media/archaster-typicus/hero-01-310e8785.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sand Sea Star (Archaster typicus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-de-areia (Archaster typicus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

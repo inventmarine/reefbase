@@ -17,8 +17,17 @@
   };
   const SUB = {
     dwarf_angelfish: 'Dwarf angelfish', seahorse_pipefish: 'Seahorses & pipefish', shark_ray: 'Sharks & rays', sps: 'SPS', lps: 'LPS',
-    soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', non_photosynthetic: 'Non-photosynthetic',
+    soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', ricordea: 'Ricordea',
+    acropora: 'Acropora', montipora: 'Montipora', seriatopora: 'Seriatopora', stylophora: 'Stylophora', anacropora: 'Anacropora', non_photosynthetic: 'Non-photosynthetic',
     host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
+    shrimp: 'Shrimp', mantis_shrimp: 'Mantis shrimp', lobster: 'Lobsters', crab: 'Crabs', hermit_crab: 'Hermit crabs', snail: 'Snails',
+    starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Tridacna clams', scallop: 'Scallops',
+    cephalopod: 'Octopus & squid', worm: 'Tube worms', jellyfish: 'Jellyfish', sponge: 'Sponges', tunicate: 'Sea squirts',
+  };
+  // categories whose listing is shown in sections, one per subgroup, in this order (unlisted subgroups follow, 'other' last)
+  const SECTIONS = {
+    invertebrate: ['shrimp', 'crab', 'hermit_crab', 'lobster', 'mantis_shrimp', 'snail', 'starfish', 'brittle_star', 'urchin', 'cucumber',
+      'clam', 'scallop', 'nudibranch_slug', 'cephalopod', 'worm', 'jellyfish', 'sponge', 'tunicate'],
   };
   const RANGE = {
     indo_pacific: 'Indo-Pacific', western_pacific: 'Western Pacific', central_pacific: 'Central Pacific', eastern_pacific: 'Eastern Pacific',
@@ -67,6 +76,45 @@
   };
   const vSlug = (s, v) => v.id.slice(s.id.length + 2);
   const vName = (v) => v.content?.en?.common_names?.[0] || v.id;
+  // ---------- addresses
+  // Pages live at clean paths (s/<id>/, c/fish/?sub=tang, about/...) under the site root, so a copied address
+  // previews properly in chat apps. Templates still write "#/..." hrefs; toPath() turns them into paths, and the
+  // static copies of index.html built by scripts/build_share_pages.py make a reload on any path work.
+  // Old "#/..." addresses keep working: they are rewritten to their path on load.
+  const ROOT = (() => {
+    const b = document.querySelector('base');
+    if (b) return new URL(b.href);
+    const u = new URL(location.href); u.hash = ''; u.search = ''; u.pathname = u.pathname.replace(/[^/]*$/, '');
+    const el = document.createElement('base'); el.href = u.href; document.head.prepend(el); // keeps data/ and media/ paths right after pushState
+    return u;
+  })();
+  const toPath = (h) => {
+    const [path, qs] = h.replace(/^#?\/?/, '').split('?');
+    return ROOT.href + (path ? path.replace(/\/?$/, '/') : '') + (qs ? '?' + qs : '');
+  };
+  const relPath = () => decodeURI(location.pathname).slice(decodeURI(ROOT.pathname).length).replace(/index\.html$/, '');
+  const pageKey = () => relPath().split('/').filter(Boolean).slice(0, 2).join('/');
+  function navigate(h, replace) {
+    const url = toPath(h), sameList = /^(c|search)\b/.test(pageKey()) && new URL(url).pathname === location.pathname, y = window.scrollY;
+    history[replace ? 'replaceState' : 'pushState'](null, '', url);
+    route().then(() => sameList && window.scrollTo(0, y));
+  }
+  // Rewrites "#/..." hrefs to paths as they appear, and opens site paths without reloading the page.
+  const fixLinks = (root) => root.querySelectorAll?.('a[href^="#/"]').forEach((a) => a.setAttribute('href', toPath(a.getAttribute('href'))));
+  new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { if (n.matches('a[href^="#/"]')) n.setAttribute('href', toPath(n.getAttribute('href'))); fixLinks(n); } })))
+    .observe(document.documentElement, { childList: true, subtree: true });
+  fixLinks(document);
+  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains|acropora-strains|montipora-strains)(\/|$)/;
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
+    const u = new URL(a.href);
+    if (u.origin !== ROOT.origin || !u.pathname.startsWith(ROOT.pathname)) return;
+    const rel = decodeURI(u.pathname).slice(decodeURI(ROOT.pathname).length);
+    if (rel && rel !== 'index.html' && !ROUTES.test(rel)) return; // data/, media/, llms.txt...
+    e.preventDefault();
+    if (u.href !== location.href) navigate(rel + u.search);
+  });
   const vHref = (s, v) => `#/s/${s.id}/v/${vSlug(s, v)}`;
   const isMorph = (v) => v.kind === 'morph';
   // One variant as a photo card linking to its own page.
@@ -112,6 +160,13 @@
   // Cards with no photo of their own show the first web photo: a variant card (named coral strains) that of its
   // variant, a species card (species with no hero, such as the macroalgae) the first standard photo of the species.
   const fillVcardThumbs = async (root) => {
+    root.querySelectorAll('img.promo-web[data-web]').forEach(async (img) => {
+      for (const id of img.dataset.web.split(' ')) {
+        const t = await window.WebPhotos?.thumbs(id);
+        const p = t && (t.standard || Object.values(t)[0]);
+        if (p) { img.src = p.thumb; img.hidden = false; return; }
+      }
+    });
     const cards = [...root.querySelectorAll('a.vcard[data-sp], a.card[data-sp]')].filter((a) => !a.querySelector('.photo'));
     const pick = (t, a) => (a.dataset.slug ? t[a.dataset.slug] : t.standard || Object.values(t)[0]);
     for (const sp of new Set(cards.map((a) => a.dataset.sp))) {
@@ -135,6 +190,24 @@
     const q = new URLSearchParams({ template: 'improve-page.yml', title: `Improve: ${title} (${id})`, page_url: location.href, species_id: id, scientific_name: sci || '' });
     return `<a class="improve" href="https://github.com/inventmarine/reefbase/issues/new?${q}" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span><i>AI can make mistakes</i> · <b>Suggest an improvement to this page</b></span></a>`;
   };
+  // "Share": copies (or hands to the phone's share sheet) the link-preview page s/<id>/ built at deploy time by
+  // scripts/build_share_pages.py. Chat apps never see the #/s/... part of an address, so only that link previews properly.
+  const shareBtn = (path, title) => `<button type="button" class="share" data-share="${esc(path)}" data-title="${esc(title)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>`;
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('button[data-share]');
+    if (!b) return;
+    const url = ROOT.href + b.dataset.share;
+    const label = b.querySelector('span');
+    try {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: b.dataset.title, url });
+      await navigator.clipboard.writeText(url);
+      label.textContent = 'Link copied';
+    } catch (err) {
+      if (err?.name === 'AbortError') return;
+      window.prompt('Copy this link', url);
+    }
+    setTimeout(() => { label.textContent = 'Share'; }, 2000);
+  });
   // In-page jumps (hash links would trigger the router): any element with data-jump="section-id".
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches?.('div[data-jump]')) e.target.click(); });
   document.addEventListener('click', (e) => {
@@ -156,6 +229,13 @@
     if (cap) { cap.textContent = b.dataset.label; cap.hidden = !b.dataset.label; }
     if (b.classList.contains('var-t')) sp?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
+  // A genus record with no hero of its own shows its genus cover on cards: the GENUS_COVER species, else the first
+  // species of the genus (A-Z) with a hero, as on the genus page.
+  const setGenusCovers = (list) => list.filter((s) => isGenusRec(s) && !heroOf(s)).forEach((s) => {
+    const g = genusOf(s);
+    s._cover = [list.find((x) => x.id === GENUS_COVER[g]), ...list.filter((x) => genusOf(x) === g && !isGenusRec(x)).sort(SORTS.name)]
+      .find((x) => x && heroOf(x));
+  });
   const pic = (s, cls = '') => {
     const m = heroOf(s);
     return m ? `<div class="art photo ${cls}" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group, cls);
@@ -172,6 +252,7 @@
     if (!cache[id]) {
       const c = (await loadIndex()).categories.find((x) => x.id === id);
       cache[id] = c ? (await getJSON(c.path)).map(prep) : [];
+      setGenusCovers(cache[id]);
     }
     return cache[id];
   };
@@ -185,7 +266,7 @@
     const hit = ids.find((x) => x && al[x]);
     if (!hit) return false;
     const a = al[hit];
-    if (a.replaced_by) { location.replace(idHref(a.replaced_by)); return true; }
+    if (a.replaced_by) { navigate(idHref(a.replaced_by), true); return true; }
     setTitle('Removed');
     app.innerHTML = `<div class="wrap"><div class="empty" style="margin:40px 0">The record <code>${esc(hit)}</code> was removed on ${esc(a.since)}: ${esc(a.reason)} <a href="#/">Go home</a></div></div>`;
     return true;
@@ -217,8 +298,8 @@
     if (c.care_level) facts.push(`<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>`);
     if (c.max_size_cm) facts.push(`<span class="fact">${c.max_size_cm} cm</span>`);
     if (t.min_tank_size) facts.push(`<span class="fact">≥ ${litres(t.min_tank_size)} L</span>`);
-    return `<a class="card" href="#/s/${s.id}"${heroOf(s) ? '' : ` data-sp="${esc(s.id)}"`}>
-      <div style="position:relative">${pic(s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
+    return `<a class="card" href="#/s/${s.id}"${heroOf(s) || s._cover ? '' : ` data-sp="${esc(s.id)}"`}>
+      <div style="position:relative">${pic(!heroOf(s) && s._cover ? s._cover : s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
       ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
   }
@@ -231,17 +312,47 @@
     const cover = groups.flatMap((g) => g.vs).map(heroOf).find(Boolean);
     return { groups, count, cover };
   };
-  // The zoanthid strain collection: Zoanthus and Palythoa with named trade strains, the genus with the most strains first.
+  // Strain collections: corals traded under named strains, each strain a morph variant shown with its web photos.
+  // Zoanthids group by genus (Zoanthus, Palythoa), Acropora and Montipora by species (millepora, digitata...), most strains first.
   const ZOA_SUB = 'zoanthid_palythoa';
-  const strainsOf = (all) => {
-    const groups = all.filter((s) => s.subgroup === ZOA_SUB && (s.variants || []).some(isMorph))
+  const STRAIN_COLS = [
+    { route: 'zoanthid-strains', title: 'Zoanthid strains', sub: ZOA_SUB, test: (s) => s.subgroup === ZOA_SUB, of: 'zoanthids and palys', by: 'genus', link: 'Genus and care →' },
+    { route: 'acropora-strains', title: 'Acropora strains', sub: 'acropora', test: (s) => (s.scientific_name || '').startsWith('Acropora '), of: 'Acropora', by: 'species', link: 'Species and care →' },
+    { route: 'montipora-strains', title: 'Montipora strains', sub: 'montipora', test: (s) => (s.scientific_name || '').startsWith('Montipora '), of: 'Montipora', by: 'species', link: 'Species and care →' },
+  ];
+  const colOf = (s) => STRAIN_COLS.find((c) => c.test(s) && (s.variants || []).some(isMorph));
+  const strainsOf = (all, col = STRAIN_COLS[0]) => {
+    const groups = all.filter((s) => col.test(s) && (s.variants || []).some(isMorph))
       .map((s) => ({ s, vs: s.variants.filter(isMorph) }))
       .sort((a, b) => b.vs.length - a.vs.length || a.s.name.localeCompare(b.s.name));
-    return { groups, count: groups.reduce((n, g) => n + g.vs.length, 0), cover: groups.map((g) => heroOf(g.s)).find(Boolean) };
+    return { groups, count: groups.reduce((n, g) => n + g.vs.length, 0), cover: groups.map((g) => heroOf(g.s)).find(Boolean),
+      webIds: groups.map((g) => g.s.id) };
   };
   // The banner that leads from a species or category to its collection page.
-  const collectionPromo = (href, cover, title, text) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
-  const strainsPromo = (st) => collectionPromo('#/zoanthid-strains', st.cover, 'Zoanthid strains', `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`);
+  // With no hero to show, webIds names species whose first web photo stands in (filled by fillVcardThumbs).
+  const collectionPromo = (href, cover, title, text, webIds) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : webIds?.length ? `<img class="promo-web" data-web="${esc(webIds.join(' '))}" alt="" loading="lazy" referrerpolicy="no-referrer" hidden>` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
+  const strainsPromo = (st, col = STRAIN_COLS[0]) => collectionPromo(`#/${col.route}`, st.cover, col.title, col.by === 'genus'
+    ? `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`
+    : (() => { const n = st.groups.filter((g) => g.s.rank !== 'genus').length, g = st.groups.length > n;
+        return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })(), st.webIds);
+  // Genus grouping: every record whose scientific name starts with the same genus, across categories. A genus record
+  // ("Stenopus sp.") is the profile for animals sold under the genus name only; the genus page lists the species.
+  const genusOf = (s) => (s.scientific_name || '').split(/\s+/)[0];
+  const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
+  const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
+  // The species whose photo stands for its genus: the type species or the one the hobby knows best.
+  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea', Anacropora: 'anacropora-sp' };
+  const genusOfAll = (all, g) => {
+    const members = all.filter((x) => genusOf(x) === g);
+    const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);
+    const rec = members.find(isGenusRec);
+    const cover = [all.find((x) => x.id === GENUS_COVER[g]), ...species].find((x) => x && heroOf(x));
+    return { g, members, species, rec, cover };
+  };
+  const genusLink = (s, all) => {
+    const g = genusOf(s), sci = esc(s.scientific_name);
+    return g && all.filter((x) => genusOf(x) === g).length > 1 ? sci.replace(esc(g), `<a class="genus-link" href="${gHref(g)}" title="All ${esc(g)}">${esc(g)}</a>`) : sci;
+  };
   const setActiveNav = (id) => document.querySelectorAll('#catnavInner a').forEach((a) => a.classList.toggle('on', a.dataset.id === id));
   const setTitle = (t) => (document.title = t ? `${t} · ReefBase` : 'ReefBase · open reef livestock catalog');
 
@@ -293,9 +404,12 @@
     <section class="section h-data"><div class="wrap"><p>${total.toLocaleString()} species · ${idx.categories.length} categories · open JSON at <a href="data/index.json">data/index.json</a> · updated ${esc(idx.updated_at || '')} · <a href="#/developers">API for developers</a></p></div></section>`;
   }
 
+  // Genera that get their own Group chip as well as their subgroup's (a Ricordea shows under Mushrooms and Ricordea,
+  // an Acropora under SPS and Acropora). SPS genera with two or more records each get one.
+  const GENUS_SUB = { Ricordea: 'ricordea', Acropora: 'acropora', Montipora: 'montipora', Seriatopora: 'seriatopora', Stylophora: 'stylophora', Anacropora: 'anacropora' };
   const FILTERS = [
     { key: 'photo', title: 'Photo', get: (s) => (heroOf(s) ? 'yes' : null), label: () => 'With photo only' },
-    { key: 'sub', title: 'Group', get: (s) => s.subgroup || 'other', label: subLabel, alpha: true },
+    { key: 'sub', title: 'Group', get: (s) => [s.subgroup || 'other', GENUS_SUB[s.scientific_name.split(' ')[0]]].filter(Boolean), label: subLabel, alpha: true },
     { key: 'care', title: 'Care level', get: (s) => hi(s.care?.care_level), label: (v) => LABEL.care_level[v], order: ['easy', 'moderate', 'difficult', 'expert'] },
     { key: 'reef', title: 'Reef safe', get: (s) => s.care?.reef_safe, label: (v) => LABEL.reef_safe[v], order: ['yes', 'with_caution', 'no'] },
     { key: 'temp', title: 'Temperament', get: (s) => s.care?.temperament, label: (v) => LABEL.temperament[v], order: ['peaceful', 'semi_aggressive', 'aggressive'] },
@@ -316,21 +430,26 @@
     const q = (params.get('q') || '').toLowerCase().trim();
     const sel = Object.fromEntries(FILTERS.map((f) => [f.key, new Set((params.get(f.key) || '').split(',').filter(Boolean))]));
     const sort = params.get('sort') || 'name';
+    const by = params.get('by') === 'genus' ? 'genus' : params.get('by') === 'none' ? 'none' : '';
     const words = q.split(/\s+/).filter(Boolean);
     const TANK_ORDER = FILTERS.find((f) => f.key === 'tank').order;
     const passes = (s, skip) => FILTERS.every((f) => {
       if (f.key === skip || !sel[f.key].size) return true;
       const v = f.get(s);
       if (f.cumulative) { const max = Math.max(...[...sel.tank].map((x) => TANK_ORDER.indexOf(x))); return v && TANK_ORDER.indexOf(v) <= max; }
-      return sel[f.key].has(v);
+      return [].concat(v ?? []).some((x) => sel[f.key].has(x));
     }) && words.every((w) => s._hay.includes(w));
     const list = all.filter((s) => passes(s)).sort(SORTS[sort] || SORTS.name);
     const title = isSearch ? (q ? `Results for “${params.get('q')}”` : 'All species') : meta.label;
     setTitle(title); setActiveNav(isSearch ? 'all' : cat);
 
-    const filterHtml = FILTERS.map((f) => {
+    // "Group by": the category's own sections (Type) where it has them, a flat list, or one section per genus.
+    const order = !isSearch && SECTIONS[cat];
+    const BYS = [order ? ['', 'Type'] : ['', 'None'], ...(order ? [['none', 'None']] : []), ['genus', 'Genus']];
+    const byHtml = `<h3>Group by</h3><div class="chips">${BYS.map(([k, l]) => `<button class="chip ${by === k ? 'on' : ''}" data-by="${k}">${l}</button>`).join('')}</div>`;
+    const filterHtml = byHtml + FILTERS.map((f) => {
       const counts = {};
-      all.filter((s) => passes(s, f.key)).forEach((s) => { const v = f.get(s); if (v) counts[v] = (counts[v] || 0) + 1; });
+      all.filter((s) => passes(s, f.key)).forEach((s) => [].concat(f.get(s) ?? []).forEach((v) => { counts[v] = (counts[v] || 0) + 1; }));
       const keys = (f.order || Object.keys(counts).sort(f.alpha ? (a, b) => String(f.label(a)).localeCompare(String(f.label(b))) : (a, b) => counts[b] - counts[a])).filter((k) => counts[k] || sel[f.key].has(k));
       if (!keys.length) return '';
       return `<h3>${f.title}</h3><div class="chips">${keys.map((k) => `<button class="chip ${sel[f.key].has(k) ? 'on' : ''}" data-k="${f.key}" data-v="${esc(k)}">${esc(f.label(k))}<small>${counts[k] || 0}</small></button>`).join('')}</div>`;
@@ -338,12 +457,41 @@
 
     let shown = 0;
     const PAGE = 48;
+    // sectioned listing: one section per subgroup while no group filter is chosen
+    const byGenus = by === 'genus' && list.length > 0;
+    const sectioned = byGenus || (!by && order && !sel.sub.size && list.length > 0);
+    // One section per genus with two or more records, A–Z; genera with a single record share a last section.
+    const genusSectionsHtml = () => {
+      const by = {};
+      list.forEach((s) => { const g = genusOf(s) || '?'; (by[g] = by[g] || []).push(s); });
+      const multi = Object.keys(by).filter((g) => by[g].length > 1).sort((a, b) => a.localeCompare(b));
+      const single = Object.keys(by).filter((g) => by[g].length === 1).flatMap((g) => by[g]);
+      return multi.map((g) => `
+        <section class="lsec"><div class="panel-head"><h2><i>${esc(g)}</i> <small>${by[g].length}</small></h2>
+        <a class="panel-link" href="${gHref(g)}">Genus page →</a></div>
+        <div class="grid">${by[g].map(card).join('')}</div></section>`).join('') + (single.length ? `
+        <section class="lsec"><div class="panel-head"><h2>One per genus <small>${single.length}</small></h2></div>
+        <div class="grid">${single.map(card).join('')}</div></section>` : '');
+    };
+    const sectionsHtml = () => {
+      if (byGenus) return genusSectionsHtml();
+      const by = {};
+      list.forEach((s) => { const k = s.subgroup || 'other'; (by[k] = by[k] || []).push(s); });
+      const rank = (k) => (k === 'other' ? 1e9 : order.includes(k) ? order.indexOf(k) : order.length);
+      return Object.keys(by).sort((a, b) => rank(a) - rank(b) || subLabel(a).localeCompare(subLabel(b))).map((k) => `
+        <section class="lsec"><div class="panel-head"><h2>${esc(subLabel(k))} <small>${by[k].length}</small></h2>
+        <a class="panel-link" href="#/c/${cat}?sub=${esc(k)}">Only ${esc(subLabel(k).toLowerCase())} →</a></div>
+        <div class="grid">${by[k].map(card).join('')}</div></section>`).join('');
+    };
     const vhits = isSearch ? variantHits(all, q) : [];
     const designer = designerOf(all);
     const strains = strainsOf(all);
+    // SPS strain collections (Acropora, Montipora) show on the coral list, under SPS and under their genus.
+    const acroPromo = !isSearch && cat === 'coral' ? STRAIN_COLS.slice(1).map((c) => ({ c, st: strainsOf(all, c) }))
+      .filter(({ c, st }) => st.count && (!sel.sub.size || sel.sub.has('sps') || sel.sub.has(c.sub))).map(({ c, st }) => strainsPromo(st, c)).join('') : '';
     const promo = !isSearch && cat === 'fish' && designer.count && (!sel.sub.size || sel.sub.has('clownfish'))
       ? `<a class="promo" href="#/designer-clownfish">${designer.cover ? `<img src="${esc(designer.cover.file)}" alt="" loading="lazy">` : ''}<span><b>Designer clownfish</b><small>${designer.count} captive-bred morphs of ${designer.groups.length} clownfish, with a photo of each</small></span><i aria-hidden="true">→</i></a>`
-      : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) : '';
+      : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) + acroPromo : acroPromo;
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
       <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
@@ -359,25 +507,29 @@
               <select id="sort"><option value="name">Name A–Z</option><option value="sci">Scientific name</option><option value="size">Adult size ↑</option><option value="tank">Minimum tank ↑</option></select>
             </span>
           </div>
-          <div class="grid" id="grid"></div>
+          ${sectioned ? `<div id="sections">${sectionsHtml()}</div>` : '<div class="grid" id="grid"></div>'}
           ${list.length ? '' : '<div class="empty">Nothing matches these filters.</div>'}
           <div class="more"><button class="btn ghost" id="more" hidden>Show more</button></div>
         </div>
       </div>`;
-    if (vhits.length) fillVcardThumbs(app);
+    fillVcardThumbs(app); // variant hits, and the strain banners' stand-in photo
     $('#sort').value = sort;
-    const grid = $('#grid'), more = $('#more');
-    const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; fillVcardThumbs(grid); };
-    page(); more.onclick = page;
+    if (sectioned) fillVcardThumbs($('#sections'));
+    else {
+      const grid = $('#grid'), more = $('#more');
+      const page = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join('')); shown += PAGE; more.hidden = shown >= list.length; fillVcardThumbs(grid); };
+      page(); more.onclick = page;
+    }
 
     const go = (mut) => {
       const p = new URLSearchParams(params); mut(p);
       [...p.keys()].forEach((k) => !p.get(k) && p.delete(k));
       const base = isSearch ? '#/search' : `#/c/${cat}`;
-      location.hash = base + (p.toString() ? '?' + p : '');
+      navigate(base + (p.toString() ? '?' + p : ''));
     };
     $('#filters').onclick = (e) => {
       const b = e.target.closest('.chip'); if (!b) return;
+      if (b.dataset.by !== undefined) return go((p) => p.set('by', b.dataset.by));
       const set = new Set(sel[b.dataset.k]); set.has(b.dataset.v) ? set.delete(b.dataset.v) : set.add(b.dataset.v);
       go((p) => p.set(b.dataset.k, [...set].join(',')));
     };
@@ -392,6 +544,7 @@
   const I = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   const ICON = {
     family: I('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/>'),
+    genus: I('<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>'),
     care: I('<path d="M3 12h4l2-5 4 10 2-5h6"/>'),
     reef: I('<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>'),
     temper: I('<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/>'),
@@ -427,8 +580,10 @@
     const ZONE = { top: 'Top', middle: 'Middle', bottom: 'Bottom' };
     const ag = c.aggression || {}, feed = c.feeding || {};
     const ranges = (s.native_range || []).map((r) => RANGE[r] || cap(r));
+    const gen = genusOf(s), genN = all.filter((x) => genusOf(x) === gen).length;
     const items = {
       family: ['Family', s.family && s.family !== 'Unknown' && s.family],
+      genus: ['Genus', s.group === 'coral' && gen && !isGenusRec(s) && (genN > 1 ? `<a href="${gHref(gen)}"><i>${esc(gen)}</i> →</a>` : `<i>${esc(gen)}</i>`), true],
       care: ['Care level', c.care_level && dot(hi(c.care_level)) + esc(lvl(c.care_level, LABEL.care_level)), true],
       reef: ['Reef safe', c.reef_safe && dot(c.reef_safe) + esc(LABEL.reef_safe[c.reef_safe]), true],
       temper: ['Temperament', LABEL.temperament[c.temperament]],
@@ -451,7 +606,7 @@
       supp: ['Supplements', (c.supplements || []).map(cap).join(', ')],
     };
     const ORDER = isCoral
-      ? ['family', 'care', 'light', 'flow', 'place', 'par', 'temper', 'form', 'size', 'origin', 'growth', 'tank', 'stings', 'supp', 'colour', 'diet']
+      ? ['family', 'genus', 'care', 'light', 'flow', 'place', 'par', 'temper', 'form', 'size', 'origin', 'growth', 'tank', 'stings', 'supp', 'colour', 'diet']
       : ['family', 'care', 'reef', 'temper', 'size', 'tank', 'zone', 'diet', 'origin', 'avail', 'lid', 'foods'];
     const rows = ORDER.filter((k) => items[k][1]).map((k) => {
       const [label, v, html] = items[k];
@@ -469,34 +624,49 @@
     const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
     const vs = s.variants || [];
     const toCollection = s.subgroup === 'clownfish' && vs.some(isMorph) ? '<a class="panel-link" href="#/designer-clownfish">All designer clownfish →</a>'
-      : s.subgroup === ZOA_SUB && vs.some(isMorph) ? '<a class="panel-link" href="#/zoanthid-strains">All zoanthid strains →</a>' : '';
+      : colOf(s) ? `<a class="panel-link" href="#/${colOf(s).route}">All ${colOf(s).title.toLowerCase().replace(/acropora|montipora/, (g) => g[0].toUpperCase() + g.slice(1))} →</a>` : '';
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
-    const topPromo = s.subgroup === ZOA_SUB && vs.some(isMorph) ? strainsPromo(strainsOf(all))
+    const topPromo = colOf(s) ? strainsPromo(strainsOf(all, colOf(s)), colOf(s))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
-    // A variant without its own photo is never shown as a text-only row (strain grids keep theirs).
+    // A variant without its own photo is never shown as a text-only row; named strains always get the card grid,
+    // whose cards take their thumbnail from the strain's web photos.
     const vrows = vs.filter(heroOf);
-    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length) ? '' : vs.length >= GRID_MIN
-      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${s.subgroup === ZOA_SUB && toCollection ? `<a class="panel-link" href="#/zoanthid-strains">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
+    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length && !colOf(s)) ? '' : vs.length >= GRID_MIN || colOf(s)
+      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${colOf(s) && toCollection ? `<a class="panel-link" href="#/${colOf(s).route}">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vrows.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
-    const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
+    const G = genusOfAll(all, genusOf(s));
+    const isRec = isGenusRec(s);
+    const kin = G.species.filter((x) => x.id !== s.id);
+    // A genus record opens with its species, so a reader who knows the animal's species goes straight to it.
+    const genusPanel = isRec && kin.length ? `<div class="panel" id="genus"><div class="panel-head"><h2>Species of <i>${esc(G.g)}</i> <small>${kin.length}</small></h2><a class="panel-link" href="${gHref(G.g)}">Genus page →</a></div>
+      <p class="note" style="margin:0 0 12px">This page covers animals sold only as <i>${esc(s.scientific_name)}</i>. If you know the species, its own page has the exact care.</p>
+      <div class="grid">${kin.map(card).join('')}</div></div>` : '';
+    // A genus record with species is an index: no carousel or videos of its own (they belong to the species), and
+    // without its own photo it shows the photo of the species that stands for the genus.
+    const index = isRec && kin.length > 0;
+    const rep = index && !heroOf(s) ? (all.find((x) => x.id === GENUS_COVER[G.g]) || G.cover) : null;
+    const stand = rep && heroOf(rep) ? rep : null;
+    const shown = (x) => `Shown: <a href="#/s/${x.id}">${esc(x.name)}</a> (<i>${esc(x.scientific_name)}</i>), the best-known species of the genus.`;
+    const moreGenus = !isRec && (kin.length || G.rec) ? `<section class="section" style="padding-top:0"><div class="panel-head"><h2 style="font:800 24px var(--display);color:var(--navy)">More <i>${esc(G.g)}</i></h2><a class="panel-link" href="${gHref(G.g)}">Genus page →</a></div><div class="grid">${[...kin, ...(G.rec ? [G.rec] : [])].map(card).join('')}</div></section>` : '';
+    const kinIds = new Set([...kin, G.rec].filter(Boolean).map((x) => x.id));
+    const related = all.filter((x) => x.id !== s.id && !kinIds.has(x.id) && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
       <div class="wrap">
         <div class="crumbs" style="color:var(--muted);padding-top:20px"><a href="#/" style="color:var(--navy)">Home</a> / <a href="#/c/${s.group}" style="color:var(--navy)">${esc(INDEX.categories.find((x) => x.id === s.group)?.label || s.group)}</a> / <a href="#/c/${s.group}?sub=${s.subgroup}" style="color:var(--navy)">${esc(subLabel(s.subgroup))}</a></div>
         ${topPromo ? `<div class="sp-promo">${topPromo}</div>` : ''}
         <div class="sp">
           <div class="sp-img">
-            <div class="hero-img">${pic(s)}</div>
-            ${gallery(s)}
-            <p class="note">${mediaNote(heroOf(s))}</p>
+            <div class="hero-img">${stand ? `<a href="#/s/${stand.id}">${pic(stand)}</a>` : pic(s)}</div>
+            ${stand ? '' : gallery(s)}
+            <p class="note">${stand ? shown(stand) : mediaNote(heroOf(s))}</p>
           </div>
           ${variants ? `<div class="sp-var">${variants}</div>` : ''}
-          <div class="sp-web" id="webPhotos"></div>
-          <div class="sp-vid" id="videos"></div>
+          ${index ? `<div class="sp-web">${genusPanel}</div>` : '<div class="sp-web" id="webPhotos"></div><div class="sp-vid" id="videos"></div>'}
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
-            <h1>${esc(s.name)}</h1>
-            <div class="sci">${esc(s.scientific_name)}${s.authority ? ` <span class="auth">${esc(s.authority)}</span>` : ''}${s.rank === 'genus' ? ' (genus level)' : ''}</div>
+            <div class="title-row"><h1>${esc(s.name)}</h1>${shareBtn(`s/${s.id}/`, s.name)}</div>
+            <div class="sci">${genusLink(s, all)}${s.authority ? ` <span class="auth">${esc(s.authority)}</span>` : ''}${s.rank === 'genus' ? ' (genus level)' : ''}</div>
             ${s.synonyms?.length ? `<div class="formerly">formerly <i>${s.synonyms.map(esc).join('</i>, <i>')}</i></div>` : ''}
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
@@ -506,23 +676,45 @@
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${s.id}</code></p>
           </div>
         </div>
+        ${moreGenus}
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
-    window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    if (!index) window.WebPhotos?.mount(s.id, $('#webPhotos'));
     fitVariants(app);
     // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
-    if (!heroOf(s)) window.WebPhotos?.thumbs(s.id).then((t) => {
+    // A genus index tries its representative species' web photo first.
+    if (!heroOf(s) && !stand) (async () => {
+      const r = rep && await window.WebPhotos?.thumbs(rep.id), fromRep = r && Object.keys(r).length ? r : null;
+      const t = fromRep || await window.WebPhotos?.thumbs(s.id);
       const p = t && (t.standard || Object.values(t)[0]);
       const box = app.querySelector('.sp-img');
       if (!p || !box?.isConnected) return;
       const ar = p.width && p.height ? `${p.width}/${p.height}` : '4/3';
       box.querySelector('.hero-img').innerHTML = `<a class="art photo web" style="--ar:${ar}" href="${esc(p.page)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.title || s.name)}" referrerpolicy="no-referrer"></a>`;
+      box.querySelector('.hero-img').dataset.wp = fromRep ? rep.id : s.id;     // whose web photos the enlarged view browses
       const img = box.querySelector('.hero-img img');
       img.addEventListener('error', () => { if (img.src !== p.thumb) img.src = p.thumb; }, { once: true });
-      box.querySelector('.note').innerHTML = `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo; more under Variants.`;
-    });
+      box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
+    })();
     fillVcardThumbs(app);
-    window.Videos?.mount(s.id, $('#videos'));
+    if (!index) window.Videos?.mount(s.id, $('#videos'));
+    // Tapping the main photo enlarges it; the arrows then go on through the species' web photos.
+    const hero = app.querySelector('.sp-img .hero-img');
+    if (hero && window.WebPhotos?.open) {
+      hero.setAttribute('role', 'button'); hero.tabIndex = 0; hero.setAttribute('aria-label', 'Enlarge photo');
+      const enlarge = (e) => {
+        const img = hero.querySelector('img'); if (!img) return;   // an illustration placeholder has nothing to enlarge
+        e.preventDefault();
+        if (hero.querySelector('.web')) return window.WebPhotos.open(hero.dataset.wp || s.id, [], img.src, hero);   // a web photo stands in
+        const own = (s.media || []).filter((m) => m.role === 'hero' || m.role === 'gallery').map((m) => ({
+          thumb: m.file, image: m.file, page: '', title: m.alt?.en || s.name,
+          site: 'ReefBase' + (m.credit ? ` · photo by ${m.credit.name}` : m.generation ? ' · AI-generated image' : '') }));
+        const k = own.findIndex((p) => img.getAttribute('src') === p.thumb);
+        window.WebPhotos.open(index ? (rep?.id || s.id) : s.id, own.length ? own : [{ thumb: img.src, image: img.src, page: '', title: img.alt, site: 'ReefBase' }], Math.max(0, k), hero);
+      };
+      hero.addEventListener('click', enlarge);
+      hero.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') enlarge(e); });
+    }
   }
 
   // One variant: its photo, names, how it differs from the wild form, and a link back to the species for care.
@@ -535,13 +727,13 @@
       // A retired species id with the variant now under the replacing species.
       const a = (await loadAliases())[id];
       const t = a?.replaced_by && all.find((x) => x.id === a.replaced_by);
-      if (t && (t.variants || []).some((x) => x.id === `${t.id}--${slug}`)) return location.replace(`#/s/${t.id}/v/${slug}`);
+      if (t && (t.variants || []).some((x) => x.id === `${t.id}--${slug}`)) return navigate(`#/s/${t.id}/v/${slug}`, true);
       return (await followAlias([id])) || notFound();
     }
     const en = v.content?.en || {}, pt = v.content?.['pt-BR'] || {};
     const name = vName(v), m = heroOf(v);
     const designer = s.subgroup === 'clownfish' && isMorph(v);
-    const zoaStrain = s.subgroup === ZOA_SUB && isMorph(v);
+    const strainCol = isMorph(v) && colOf(s);
     const sessile = ['coral', 'anemone'].includes(s.group); // coral morphs are named trade strains, not bred lines
     setTitle(name); setActiveNav(s.group);
     const KIND = { morph: sessile ? 'Named strain' : 'Bred morph', cultivar: 'Cultivar', life_stage: 'Life stage', sex: 'Sex', locality: 'Locality form' };
@@ -560,7 +752,7 @@
     const crumb = (h, t) => `<a href="${h}" style="color:var(--navy)">${esc(t)}</a>`;
     app.innerHTML = `
       <div class="wrap">
-        <div class="crumbs" style="color:var(--muted);padding-top:20px">${crumb('#/', 'Home')} / ${crumb(`#/c/${s.group}`, INDEX.categories.find((x) => x.id === s.group)?.label || s.group)} / ${designer ? crumb('#/designer-clownfish', 'Designer clownfish') : zoaStrain ? crumb('#/zoanthid-strains', 'Zoanthid strains') : crumb(`#/c/${s.group}?sub=${s.subgroup}`, subLabel(s.subgroup))} / ${crumb(`#/s/${s.id}`, s.name)}</div>
+        <div class="crumbs" style="color:var(--muted);padding-top:20px">${crumb('#/', 'Home')} / ${crumb(`#/c/${s.group}`, INDEX.categories.find((x) => x.id === s.group)?.label || s.group)} / ${designer ? crumb('#/designer-clownfish', 'Designer clownfish') : strainCol ? crumb(`#/${strainCol.route}`, strainCol.title) : crumb(`#/c/${s.group}?sub=${s.subgroup}`, subLabel(s.subgroup))} / ${crumb(`#/s/${s.id}`, s.name)}</div>
         <div class="sp">
           <div class="sp-img">
             <div class="hero-img">${m ? `<div class="art photo" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || name)}" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}</div>
@@ -569,8 +761,8 @@
           <div class="sp-web" id="webPhotos"></div>
           ${aka.length ? `<div class="sp-names panel"><h2>Also sold as</h2><div class="names">${aka.map(({ n, lang }) => `<span>${esc(n)}${lang ? `<i>${esc(lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
-            <span class="eyebrow">${designer ? 'Designer clownfish' : zoaStrain ? 'Zoanthid strain' : 'Variant'}</span>
-            <h1>${esc(name)}</h1>
+            <span class="eyebrow">${designer ? 'Designer clownfish' : strainCol ? strainCol.title.replace(/s$/, '') : 'Variant'}</span>
+            <div class="title-row"><h1>${esc(name)}</h1>${shareBtn(`s/${s.id}/v/${vSlug(s, v)}/`, name)}</div>
             <div class="sci">${esc(s.scientific_name)} · variant of <a href="#/s/${s.id}">${esc(s.name)}</a></div>
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
@@ -586,7 +778,7 @@
       </div>`;
     fillVcardThumbs(app);
     // Web photos of the strain show under its own photo; a strain without one shows them in place of the empty slot.
-    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
+    window.WebPhotos?.mount(s.id, $('#webPhotos'), { slug, label: name.replace(/\s+(zoanthids?|zoas?|palys?|palythoas?|acropora|acros?|montipora|montis?)$/i, '') }).then((n) => { if (n && !m) app.querySelector('.sp-img')?.setAttribute('hidden', ''); });
   }
 
   // Every designer clownfish morph, grouped by parent species, plus the hybrid crosses.
@@ -609,20 +801,46 @@
       </div>`;
   }
 
-  // Every named zoanthid strain, grouped by genus (Zoanthus, Palythoa).
-  async function strainsPage() {
+  // One genus: its species across categories, and the genus record for animals sold under the genus name only.
+  async function genusPage(slug) {
     const all = await loadAll();
-    const { groups, count } = strainsOf(all);
-    setTitle('Zoanthid strains'); setActiveNav('coral');
+    const g = genusOf(all.find((x) => genusOf(x).toLowerCase() === decodeURIComponent(slug)) || {});
+    if (!g) return notFound();
+    const { species, rec, cover, members } = genusOfAll(all, g);
+    const first = members[0];
+    const cat = INDEX.categories.find((x) => x.id === first.group);
+    const fams = [...new Set(members.map((x) => x.family).filter((f) => f && f !== 'Unknown'))];
+    setTitle(g); setActiveNav(first.group);
+    app.innerHTML = `
+      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/${first.group}">${esc(cat?.label || first.group)}</a> / <a href="#/c/${first.group}?by=genus">By genus</a> / <i>${esc(g)}</i></div>
+        <h1><i>${esc(g)}</i></h1>
+        <p>${species.length} species in the genus${fams.length ? ` · ${fams.map(esc).join(', ')}` : ''}</p></div></div>
+      <div class="wrap dc">
+        ${rec ? collectionPromo(`#/s/${rec.id}`, heroOf(rec) || cover && heroOf(cover), `Sold as ${rec.scientific_name}?`, `${rec.name}: care for animals sold under the genus name only`) : ''}
+        <div class="grid" style="margin-top:20px">${species.map(card).join('')}</div>
+      </div>`;
+    fillVcardThumbs(app);
+  }
+
+  // Every named strain of one collection: zoanthids grouped by genus, Acropora and Montipora by species.
+  const STRAIN_INTRO = {
+    'zoanthid-strains': (n) => `${n} named strains of zoanthids and palys, grouped by genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for exactly like its genus; open one to see real photos of it.`,
+    'acropora-strains': (n) => `${n} named strains of Acropora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
+    'montipora-strains': (n) => `${n} named strains of Montipora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
+  };
+  async function strainsPage(col = STRAIN_COLS[0]) {
+    const all = await loadAll();
+    const { groups, count } = strainsOf(all, col);
+    setTitle(col.title); setActiveNav('coral');
     const jump = groups.map(({ s, vs }) => `<button class="chip" data-jump="dc-${s.id}">${esc(s.name)}<small>${vs.length}</small></button>`).join('');
     app.innerHTML = `
-      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/coral">Corals</a> / <a href="#/c/coral?sub=${ZOA_SUB}">${esc(subLabel(ZOA_SUB))}</a> / Zoanthid strains</div>
-        <h1>Zoanthid strains</h1>
-        <p>${count} named strains of zoanthids and palys, grouped by genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for exactly like its genus; open one to see real photos of it.</p></div></div>
+      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/coral">Corals</a> / <a href="#/c/coral?sub=${col.sub}">${esc(subLabel(col.sub))}</a> / ${esc(col.title)}</div>
+        <h1>${esc(col.title)}</h1>
+        <p>${STRAIN_INTRO[col.route](count)}</p></div></div>
       <div class="wrap dc">
         ${groups.length > 1 ? `<div class="chips dc-jump">${jump}</div>` : ''}
         ${groups.map(({ s, vs }) => `<section class="dc-sec" id="dc-${s.id}">
-          <div class="dc-head"><h2><a href="#/s/${s.id}">${esc(s.name)}</a></h2><span class="sci">${esc(s.scientific_name)}</span><a class="panel-link" href="#/s/${s.id}">Genus and care →</a></div>
+          <div class="dc-head"><h2><a href="#/s/${s.id}">${esc(s.name)}</a></h2><span class="sci">${esc(s.scientific_name)}</span><a class="panel-link" href="#/s/${s.id}">${s.rank === 'genus' ? 'Genus and care →' : col.link}</a></div>
           <div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></section>`).join('')}
       </div>`;
     fillVcardThumbs(app);
@@ -670,7 +888,8 @@
           <li>We remove location and camera data (EXIF) from every photo before it is stored.</li>
           <li>If you see your own photo here without permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a> and we take it down.</li>
         </ul>
-        <p class="c-soon"><b>Uploading from this site is coming soon.</b> Until then, photos are accepted as pull requests (see below): add the image to <code>contrib/photos/&lt;species-id&gt;/</code> with a short note of your credit name and the licence.</p>
+        <p class="c-soon"><b>Send your photo through GitHub.</b> The <i>Share a photo</i> form asks for the species, your credit name and the licence; drag your photo into it and submit. You need a free GitHub account. The photo is public on GitHub as soon as you submit, so remove location data first if your camera stores it.</p>
+        <p><a class="c-btn" href="https://github.com/inventmarine/reefbase/issues/new?template=share-photo.yml" target="_blank" rel="noopener">Share a photo on GitHub</a></p>
 
         <h2 id="profiles">Write species profiles with Claude Code</h2>
         <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text and metric units.</p>
@@ -753,8 +972,8 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
 
   // ---------- router
   async function route() {
-    const [path, qs] = (location.hash.slice(1) || '/').split('?');
-    const params = new URLSearchParams(qs || '');
+    const path = relPath();
+    const params = new URLSearchParams(location.search);
     const parts = path.split('/').filter(Boolean);
     try {
       if (!parts.length) await home();
@@ -762,8 +981,9 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
       else if (parts[0] === 'search') await listing(null, params, true);
       else if (parts[0] === 's' && parts[2] === 'v') await variantPage(parts[1], parts[3]);
       else if (parts[0] === 's') await species(parts[1]);
+      else if (parts[0] === 'g' && parts[1]) await genusPage(parts[1]);
       else if (parts[0] === 'designer-clownfish') await designerPage();
-      else if (parts[0] === 'zoanthid-strains') await strainsPage();
+      else if (STRAIN_COLS.some((c) => c.route === parts[0])) await strainsPage(STRAIN_COLS.find((c) => c.route === parts[0]));
       else if (parts[0] === 'about') about();
       else if (parts[0] === 'contribute') contribute();
       else if (parts[0] === 'developers') await developers();
@@ -774,20 +994,16 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
     }
     window.scrollTo(0, 0);
   }
-  let lastPath = '';
-  window.addEventListener('hashchange', () => {
-    const p = location.hash.split('?')[0];
-    const sameList = p === lastPath && p.startsWith('#/c/') || (p === lastPath && p === '#/search');
-    const y = window.scrollY; lastPath = p;
-    route().then(() => sameList && window.scrollTo(0, y));
-  });
+  window.addEventListener('popstate', () => route());
+  // An old "#/..." address (bookmarks, links shared before paths): show it at its path.
+  window.addEventListener('hashchange', () => location.hash.startsWith('#/') && navigate(location.hash, true));
 
   // ---------- chrome
-  $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); location.hash = '#/search' + (q ? '?q=' + encodeURIComponent(q) : ''); };
+  $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); navigate('#/search' + (q ? '?q=' + encodeURIComponent(q) : '')); };
   loadIndex().then((idx) => {
     $('#catnavInner').innerHTML = idx.categories.map((c) => `<a href="#/c/${c.id}" data-id="${c.id}">${esc(c.label)}<span>${c.count}</span></a>`).join('') + '<a href="#/search" data-id="all">All species</a>';
     $('#statusNote').innerHTML = 'Beta version · the catalog is under construction. Check <a href="#/contribute">how to contribute</a>.';
   }).catch(() => {});
-  lastPath = location.hash.split('?')[0];
+  if (location.hash.startsWith('#/')) history.replaceState(null, '', toPath(location.hash));
   route();
 })();

@@ -1,0 +1,103 @@
+{
+  "id": "scolymia-sp",
+  "profile": "curated",
+  "scientific_name": "Scolymia sp.",
+  "authority": "Haime, 1852",
+  "rank": "genus",
+  "family": "Faviidae",
+  "worms_aphia_id": 204384,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Scolymia"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 12,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 30,
+      "max": 120
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "solitary"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Scolymia"
+      ],
+      "summary": "Atlantic genus of large single-polyp stony corals: two Caribbean species and Brazil's coral-esmeralda. Rarely kept; most shop scolys are other genera.",
+      "description": "The name Scolymia is better known in the hobby than the corals that actually carry it. Most corals sold as scolys are Indo-Pacific species that taxonomists have moved to other genera: Homophyllia australis and Lobophyllia vitiensis, long sold as Parascolymia vitiensis. The true Scolymia are Atlantic corals. WoRMS accepts three species: Scolymia lacera and Scolymia cubensis, found from Bermuda and the Gulf of Mexico through the Caribbean, and Scolymia wellsii, the coral-esmeralda of the Brazilian coast. Each animal is a single large, fleshy polyp that lives alone, often in shaded parts of the reef such as overhangs and the lower slopes. Like other reef-building corals they host symbiotic algae and also catch plankton.",
+      "care": "Atlantic Scolymia are seldom offered, and they are corals for experienced keepers with a mature, stable reef tank of 75 litres or more. Place them on the sand or low on the rock, under low to moderate light, around 30 to 120 PAR, with gentle flow, and feed them regularly. Keep about 10 cm from other corals. Check the species page for its water temperature: the Brazilian species needs water below 24 °C. Collecting corals from the wild is banned in Brazil, and all stony corals are listed in CITES Appendix II, so buy only specimens whose legal origin is documented. Every Atlantic Scolymia grows very slowly and none is fragged.",
+      "feeding": "They get part of their energy from their symbiotic algae but need meaty food as well. With the pumps turned down in the evening, place a little mysis, brine shrimp or a meaty coral food on the centre of the polyp once or twice a week.",
+      "behaviour": "Solitary corals that never form colonies. The polyp stays flat and fleshy by day and extends short tentacles to feed at night. A fleshy polyp stings corals that touch it. Reproduction in aquariums is not known.",
+      "colour": "Fleshy single polyps in green, brown or reddish tones, often with paler radial ridges; the Brazilian species is usually vivid emerald green."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Scolymia"
+      ],
+      "summary": "Gênero atlântico de corais de um só pólipo: duas espécies caribenhas e o coral-esmeralda do Brasil. Raro; a maioria das scoly é de outros gêneros.",
+      "description": "O nome Scolymia é mais conhecido no aquarismo do que os corais que realmente o carregam. A maioria das scoly à venda são espécies do Indo-Pacífico que os taxonomistas passaram para outros gêneros: Homophyllia australis e Lobophyllia vitiensis, por muito tempo vendida como Parascolymia vitiensis. As verdadeiras Scolymia são corais do Atlântico. O WoRMS aceita três espécies: Scolymia lacera e Scolymia cubensis, das Bermudas e do Golfo do México até o Caribe, e Scolymia wellsii, o coral-esmeralda do litoral brasileiro. Cada animal é um único pólipo grande e carnudo que vive sozinho, muitas vezes em partes sombreadas do recife, como sob saliências e nas encostas mais baixas. Como outros corais construtores de recife, abrigam algas simbiontes e também capturam plâncton.",
+      "care": "As Scolymia atlânticas raramente aparecem à venda e são corais para aquaristas experientes, com aquário marinho maduro e estável a partir de 75 litros. Coloque-as na areia ou na parte baixa da rocha, com luz baixa a moderada, entre 30 e 120 de PAR, e fluxo suave, e alimente-as com regularidade. Deixe cerca de 10 cm até outros corais. Veja a temperatura na página de cada espécie: a espécie brasileira precisa de água abaixo de 24 °C. A coleta de corais na natureza é proibida no Brasil, e todos os corais duros estão no Apêndice II da CITES, então compre apenas exemplares com origem legal documentada. Todas crescem muito devagar e nenhuma é fragmentada.",
+      "feeding": "Parte da energia vem das algas simbiontes, mas elas também precisam de alimento cárneo. Com as bombas reduzidas ao entardecer, coloque um pouco de mysis, artêmia ou alimento cárneo para corais no centro do pólipo uma ou duas vezes por semana.",
+      "behaviour": "Corais solitários, que nunca formam colônias. De dia o pólipo fica plano e carnudo, e à noite estende tentáculos curtos para se alimentar. Um pólipo carnudo queima os corais que encostam nele. A reprodução em aquário não é conhecida.",
+      "colour": "Pólipos únicos e carnudos verdes, marrons ou avermelhados, com cristas radiais mais claras; a espécie brasileira é verde-esmeralda intensa."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

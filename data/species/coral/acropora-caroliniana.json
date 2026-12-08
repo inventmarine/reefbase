@@ -1,0 +1,115 @@
+{
+  "id": "acropora-caroliniana",
+  "profile": "curated",
+  "scientific_name": "Acropora caroliniana",
+  "authority": "Nemenzo, 1976",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 288190,
+  "other_names": [
+    {
+      "name": "Caroliniana Acro",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "blue",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching",
+      "plating"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora caroliniana"
+      ],
+      "summary": "Uncommon Indo-Pacific Acropora that builds flat, horizontal colonies. Demanding SPS coral for stable, mature reef tanks.",
+      "description": "One of the younger names in the genus: the Filipino coral researcher Francisco Nemenzo described it in 1976 from the Philippines. It is an uncommon coral but has a wide range, from Indonesia, where it occurs in about two thirds of the regions, through Papua New Guinea to Pohnpei and Fiji. It grows on the upper slopes of shallow reefs, between about 5 and 25 m. Reef keepers value it for its spreading, shelf-like growth, which fills the space under strong light in a different way from bushy or staghorn species. Like many reef-building corals it is slow to mature in the wild, taking more than eight years to reach breeding size, and the IUCN Red List classes it as Vulnerable because of bleaching, disease, crown-of-thorns starfish and reef loss. It is commonly confused with Acropora lokani and Acropora loripes.",
+      "care": "A coral for keepers who already run a stable SPS tank of 150 litres or more with steady calcium, alkalinity and magnesium and very low nutrients. Aquacultured frags settle in better than wild colonies and are the better buy. Give it moderate to high light, about 250 to 450 PAR, and moderate to strong, changing flow; place it in the middle or upper rockwork with room to spread sideways, at least 15 cm from other corals, because its flat branches grow outwards and shade whatever sits underneath. The most common failure is unstable alkalinity: swings of a degree or two within a day cause tissue to peel off the base or the tips within days. Introduce it under slightly lower light than its final spot and move it up over a few weeks.",
+      "feeding": "It gets most of its energy from the algae in its tissue, so light comes first. Fine particulate coral foods, rotifers or copepods dosed into the water column a few times a week help growth and colour, but heavy feeding raises nutrients that this coral does not tolerate well.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and loses contact fights with most large-polyp and soft corals, so keep stinging neighbours away from its edges. Colonies grow outwards into horizontal shelves. In the aquarium it is propagated by cutting branches into frags, which grow on as small colonies.",
+      "colour": "Light green, pale blue or tan-brown branches; aquarium strains are often pink and green with paler growing tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora caroliniana"
+      ],
+      "summary": "Acropora pouco comum do Indo-Pacífico que forma colônias planas e horizontais. Coral SPS exigente para aquários maduros e estáveis.",
+      "description": "Um dos nomes mais recentes do gênero: o pesquisador filipino de corais Francisco Nemenzo descreveu a espécie em 1976, a partir de exemplares das Filipinas. É um coral pouco comum, mas com distribuição ampla, da Indonésia, onde aparece em cerca de dois terços das regiões, passando por Papua-Nova Guiné até Pohnpei e Fiji. Vive nas encostas superiores de recifes rasos, entre uns 5 e 25 m. Os aquaristas gostam do crescimento em prateleiras, que ocupa o espaço sob luz forte de um jeito diferente das espécies em arbusto ou em chifre-de-veado. Como muitos corais construtores de recife, amadurece devagar na natureza, levando mais de oito anos para se reproduzir, e a Lista Vermelha da IUCN a classifica como Vulnerável por causa do branqueamento, de doenças, da estrela-coroa-de-espinhos e da perda de recifes. É confundida com Acropora lokani e Acropora loripes.",
+      "care": "Coral para quem já mantém um aquário de SPS estável, a partir de 150 litros, com cálcio, alcalinidade e magnésio constantes e nutrientes bem baixos. Frags de aquicultura se adaptam melhor do que colônias selvagens e são a melhor compra. Ofereça luz de moderada a forte, cerca de 250 a 450 de PAR, e fluxo de moderado a forte e variável; posicione no meio ou no alto da rocha, com espaço para crescer para os lados e pelo menos 15 cm dos outros corais, porque os ramos planos avançam e sombreiam o que estiver embaixo. O erro mais comum é a alcalinidade instável: oscilações de um ou dois dKH no mesmo dia fazem o tecido descolar da base ou das pontas em poucos dias. Aclimate com um pouco menos de luz que a posição final e suba aos poucos ao longo de algumas semanas.",
+      "feeding": "A maior parte da energia vem das algas no tecido, então a luz vem primeiro. Alimentos particulados finos para corais, rotíferos ou copépodes na coluna d'água algumas vezes por semana ajudam no crescimento e na cor, mas excesso de comida eleva os nutrientes, que este coral tolera mal.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e perde a disputa de contato para a maioria dos LPS e corais moles, então mantenha vizinhos que queimam longe das bordas. As colônias crescem para fora em prateleiras horizontais. No aquário é propagada cortando ramos em frags, que crescem como novas colônias.",
+      "colour": "Ramos verde-claros, azul-pálidos ou marrom-claros; linhagens de aquário costumam ser rosa e verdes, com pontas de crescimento mais claras."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

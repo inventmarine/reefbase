@@ -1,0 +1,167 @@
+{
+  "id": "acropora-carduus",
+  "profile": "curated",
+  "scientific_name": "Acropora carduus",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 288189,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "red",
+    "orange",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora carduus"
+      ],
+      "summary": "Fine-branched, bottlebrush-like Acropora from deeper water, sold as red and orange dragon strains. Accepts less light than most acros.",
+      "description": "Carduus is Latin for thistle, the name James Dwight Dana gave it in 1846. It lives in the northern Indian Ocean and the central Indo-Pacific. In the hobby it is a deeper-water Acropora, and its aquacultured strains are traded under dragon names such as Red Dragon and Fire Dragon. Keepers value it because it keeps its colour under lower light than most Acropora. Sellers warn that it reacts badly to strong coral dips.",
+      "care": "Suits a keeper with a mature, stable reef tank of 150 litres or more and some experience with small-polyp stony corals. Buy aquacultured frags. As a deeper-water species it does best under moderate light, about 150 to 300 PAR, in the middle of the rockwork rather than at the top, with moderate to strong, turbulent flow. Keep calcium, alkalinity and magnesium steady and give it about 15 cm to its neighbours. The most common problem is too much light too soon, which bleaches the colour. Sellers advise against strong dips: inspect new frags for flatworms and red bugs and remove pests by hand or with a mild dip.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Small amounts of fine coral foods, rotifers, copepods or phytoplankton help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Aquacultured strains show red, orange or green tissue on thin side branches, often with paler tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora carduus"
+      ],
+      "summary": "Acropora de galhos finos, em forma de escova, de águas mais profundas, vendida em linhagens dragon vermelhas e laranja. Aceita menos luz que a maioria.",
+      "description": "Carduus significa cardo em latim, nome que James Dwight Dana lhe deu em 1846. Vive no norte do Oceano Índico e no Indo-Pacífico central. No hobby é uma Acropora de águas mais profundas, e suas linhagens de aquicultura são vendidas com nomes de dragão, como Red Dragon e Fire Dragon. Os aquaristas a valorizam porque mantém a cor sob menos luz que a maioria das Acropora. Os vendedores avisam que ela reage mal a banhos (dips) fortes.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 150 litros, e alguma experiência com corais SPS. Compre frags de aquicultura. Por ser de águas mais profundas, vai melhor com luz moderada, por volta de 150 a 300 de PAR, no meio da rocha e não no alto, com fluxo de moderado a forte e turbulento. Mantenha cálcio, alcalinidade e magnésio estáveis e deixe uns 15 cm até os vizinhos. O problema mais comum é luz demais cedo demais, que desbota a cor. Os vendedores desaconselham banhos fortes: inspecione os frags novos em busca de planárias e red bugs e retire as pragas à mão ou com um banho suave.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Pequenas quantidades de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. No aquário é propagada cortando galhos em frags.",
+      "colour": "Linhagens de aquicultura com tecido vermelho, laranja ou verde em galhos laterais finos, muitas vezes com pontas mais claras."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-carduus--red-dragon",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "purple",
+        "red",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Red Dragon Acropora"
+          ],
+          "summary": "Thin, open branches in magenta-pink to red, with small pale lavender to white tips and corallites.",
+          "description": "Red Dragon is a trade name for a magenta-pink to red Acropora carduus sold as aquacultured frags; one seller calls it a long-standing staple of the hobby and a deepwater coral with a red colour and an unusual growth pattern. It grows slender, open, tapering branches in saturated magenta-pink to purple, with small pale lavender to white tips and pale corallites, and pieces kept under whiter light lean redder. Many sellers carry it, sometimes as OG Red Dragon, nearly always under A. carduus, though at least one label calls it A. echinata. Compared with Fire Dragon it is a more even pink-magenta without orange polyps, and one seller advises against dipping frags of this species; otherwise it is kept like other A. carduus. Expect the red to drift toward pink or purple as the lighting changes."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Red Dragon"
+          ],
+          "summary": "Ramos finos e abertos em magenta-rosa a vermelho, com pontas e coralitos pequenos lavanda-claro a brancos.",
+          "description": "Red Dragon é um nome comercial para uma Acropora carduus magenta-rosa a vermelha vendida como frags de aquacultura; um vendedor a descreve como um clássico antigo do hobby, um coral de águas mais profundas com cor vermelha e um padrão de crescimento diferente. Forma ramos finos, abertos e afilados em magenta-rosa a roxo saturado, com pontas pequenas lavanda-claro a brancas e coralitos claros, e peças mantidas sob luz mais branca puxam para o vermelho. Muitos vendedores a oferecem, às vezes como OG Red Dragon, quase sempre como A. carduus, embora pelo menos um rótulo a chame de A. echinata. Comparada à Fire Dragon, é um rosa-magenta mais uniforme, sem pólipos laranja, e um vendedor desaconselha dar banho (dip) nos frags dessa espécie; fora isso, o manejo é o mesmo de outras A. carduus. Conte com o vermelho puxando para rosa ou roxo conforme a iluminação."
+        }
+      }
+    },
+    {
+      "id": "acropora-carduus--fire-dragon",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "orange",
+        "purple",
+        "white",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Fire Dragon Acropora"
+          ],
+          "summary": "Pink to peach branches with orange to yellow polyps and pale white to blue-white tips; some are purple with green tips.",
+          "description": "Fire Dragon is a trade name for an orange-and-pink form of Acropora carduus sold as aquacultured frags, which one seller describes as a bright orange variant of the species. Its pink to salmon-peach branches are covered in orange to yellow polyps with pale white or blue-white tips, though some pieces lean purple-magenta with yellow-green tips. Several sellers list it, one as Flaming Fire Dragon, and the orange polyps are what separate it from the flatter magenta of Red Dragon. One seller notes it copes with somewhat lower light than many Acropora and advises against dipping it; otherwise it is kept like the species. How orange it looks depends heavily on the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Fire Dragon"
+          ],
+          "summary": "Ramos rosa a pêssego com pólipos laranja a amarelos e pontas branco-claras a branco-azuladas; alguns são roxos com pontas verdes.",
+          "description": "Fire Dragon é um nome comercial para uma forma laranja e rosa de Acropora carduus vendida como frags de aquacultura, que um vendedor descreve como uma variante laranja intensa da espécie. Os ramos rosa a pêssego-salmão são cobertos de pólipos laranja a amarelos, com pontas branco-claras ou branco-azuladas, embora algumas peças puxem para roxo-magenta com pontas verde-amareladas. Vários vendedores a oferecem, um deles como Flaming Fire Dragon, e são os pólipos laranja que a distinguem do magenta mais chapado da Red Dragon. Um vendedor comenta que ela aguenta luz um pouco mais fraca que muitas Acropora e desaconselha o dip; fora isso, o manejo é o da espécie. O quanto ela parece laranja depende muito da iluminação."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "nardoa-pauciforis",
+  "profile": "curated",
+  "scientific_name": "Nardoa tuberculata",
+  "authority": "Gray, 1840",
+  "rank": "species",
+  "family": "Ophidiasteridae",
+  "synonyms": [
+    "Nardoa pauciforis"
+  ],
+  "other_names": [
+    {
+      "name": "Nardoa pauciforis",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Estrela-do-mar-oliva",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 212318,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Nardoa"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Olive Sea Star"
+      ],
+      "summary": "Sturdy, slow-moving reef sea star that grazes detritus and film. Coral safe and easier to keep than Linckia stars.",
+      "description": "One of the sea stars long sold under the name Nardoa pauciforis, which is now treated as the same species as Nardoa tuberculata, described by Gray in 1840. It lives on reefs of the western Pacific, with records from the Philippines and Palau, and like the other Nardoa stars it eats detritus and the film on rock rather than depending on it alone, which helps it settle in a reef tank better than Linckia stars. Reef keepers like it as a calm bottom grazer. It is confused with the green sea star, Nardoa galatheae, and with Nardoa frianti.",
+      "care": "Suits a keeper with some experience and a mature reef of 200 litres or more with live rock and sand. All are wild-collected. Acclimate by slow drip over several hours, keep salinity stable and never use copper. The usual problem is a slow decline in a young or very clean tank, so feed it directly. Keep one per tank.",
+      "feeding": "Grazes detritus and film and accepts meaty foods. Place a piece of thawed mysis, mixed frozen food or a sinking pellet under it two or three times a week.",
+      "behaviour": "Peaceful and slow, active in the open. It does not harm corals, fish or crustaceans. It can shed arms under stress."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar-oliva"
+      ],
+      "summary": "Estrela-do-mar resistente e lenta que raspa detritos e biofilme. Segura com corais e mais fácil de manter que as Linckia.",
+      "description": "Uma das estrelas vendidas há muito tempo com o nome Nardoa pauciforis, hoje tratada como a mesma espécie que Nardoa tuberculata, descrita por Gray em 1840. Vive nos recifes do Pacífico ocidental, com registros nas Filipinas e em Palau, e, como as outras Nardoa, come detritos e o biofilme das rochas em vez de depender só dele, o que a ajuda a se adaptar ao aquário de recife melhor que as Linckia. Os aquaristas gostam dela como uma raspadora de fundo calma. É confundida com a estrela-do-mar-verde, Nardoa galatheae, e com Nardoa frianti.",
+      "care": "Para quem já tem alguma experiência, com aquário de recife maduro de 200 litros ou mais, com rocha viva e areia. Todas são coletadas na natureza. Aclimate por gotejamento durante várias horas, mantenha a salinidade estável e nunca use cobre. O problema mais comum é definhar num aquário novo ou muito limpo, então alimente-a diretamente. Mantenha uma por aquário.",
+      "feeding": "Raspa detritos e biofilme e aceita alimentos carnosos. Coloque um pedaço de misis descongelado, alimento congelado variado ou ração de fundo embaixo dela duas ou três vezes por semana.",
+      "behaviour": "Pacífica e lenta, ativa à vista. Não faz mal a corais, peixes ou crustáceos. Pode soltar braços sob estresse."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "nardoa-pauciforis-hero-01",
+      "role": "hero",
+      "file": "media/nardoa-pauciforis/hero-01-d4be7612.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Olive Sea Star (Nardoa tuberculata) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-oliva (Nardoa tuberculata) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

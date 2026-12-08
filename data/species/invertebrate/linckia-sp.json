@@ -1,0 +1,95 @@
+{
+  "id": "linckia-sp",
+  "profile": "curated",
+  "scientific_name": "Linckia sp.",
+  "authority": "Nardo, 1834",
+  "rank": "genus",
+  "family": "Ophidiasteridae",
+  "other_names": [
+    {
+      "name": "Red Linckia",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Linckia Starfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela Linckia vermelha",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 178186,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Linckia"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Linckia Sea Star"
+      ],
+      "summary": "Linckia sea stars sold without a species name, most often red ones. Coral safe, but they need a large, mature reef to avoid starving.",
+      "description": "This record covers Linckia sea stars sold only under the genus name, most often as red Linckia. The genus is famous for its powers of regeneration: a single shed arm can grow into a complete star, and some species, such as the multicolour sea star, Linckia multifora, reproduce this way as a matter of course. Linckia stars live on reefs across the tropical Indo-Pacific, grazing the film that covers rock and rubble. Red, orange and mottled animals in the trade are usually Linckia multifora or colour forms of the blue Linckia, Linckia laevigata; without a close look at the animal they cannot be told apart, so shops sell them by colour. If you know the species, its own page has the exact care.",
+      "care": "Suits an experienced keeper with a mature reef of 300 litres or more and plenty of live rock covered in natural film. All are wild-collected. Smaller red and mottled Linckia tend to settle a little better than the blue Linckia, but many still starve slowly or decline after a stressful shipment. Choose an animal without white patches or soft areas, drip-acclimate over several hours and keep salinity stable. Never use copper. One per tank unless the system is large.",
+      "feeding": "Grazes the natural film and detritus on rock and glass. A mature tank provides most of its food; a small piece of nori or a sinking pellet placed under it once or twice a week can help. Thinning arms mean it is not finding enough.",
+      "behaviour": "Peaceful and slow, active in the open during the day. It leaves corals, clams, fish and crustaceans alone. It may shed an arm when stressed, and the arm can regrow into a new star."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela Linckia vermelha"
+      ],
+      "summary": "Estrelas Linckia vendidas sem nome de espécie, quase sempre vermelhas. Seguras para corais, mas precisam de aquário grande e maduro para não passar fome.",
+      "description": "Este registro cobre as estrelas Linckia vendidas só pelo nome do gênero, quase sempre como Linckia vermelha. O gênero é famoso pela regeneração: um único braço solto pode virar uma estrela completa, e algumas espécies, como a estrela-multicolor, Linckia multifora, se reproduzem assim normalmente. As Linckia vivem nos recifes de todo o Indo-Pacífico tropical, raspando o biofilme que cobre rochas e cascalho. Os animais vermelhos, laranja e mesclados do comércio costumam ser Linckia multifora ou formas de cor da Linckia azul, Linckia laevigata; sem examinar o animal de perto não dá para separá-las, por isso as lojas vendem pela cor. Se você sabe a espécie, a página dela tem os cuidados exatos.",
+      "care": "Para aquarista experiente, com aquário de recife maduro de 300 litros ou mais e bastante rocha viva coberta de biofilme. Todas são coletadas na natureza. As Linckia vermelhas e mescladas, menores, costumam se adaptar um pouco melhor que a Linckia azul, mas muitas ainda morrem de fome aos poucos ou definham depois de um transporte estressante. Escolha um animal sem manchas brancas ou partes moles, aclimate por gotejamento durante várias horas e mantenha a salinidade estável. Nunca use cobre. Uma por aquário, a não ser em sistemas grandes.",
+      "feeding": "Raspa o biofilme e os detritos das rochas e do vidro. Um aquário maduro fornece quase todo o alimento; um pedaço de nori ou uma ração de fundo embaixo dela uma ou duas vezes por semana pode ajudar. Braços afinando indicam que não está achando comida suficiente.",
+      "behaviour": "Pacífica e lenta, ativa à vista durante o dia. Não mexe em corais, tridacnas, peixes ou crustáceos. Pode soltar um braço quando estressada, e o braço pode virar uma nova estrela."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

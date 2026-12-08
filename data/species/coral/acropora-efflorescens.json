@@ -1,0 +1,139 @@
+{
+  "id": "acropora-efflorescens",
+  "profile": "curated",
+  "scientific_name": "Acropora cytherea",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "synonyms": [
+    "Acropora efflorescens"
+  ],
+  "family": "Acroporidae",
+  "worms_aphia_id": 207095,
+  "other_names": [
+    {
+      "name": "Acropora efflorescens",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Table Acropora",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral-mesa",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "maricultured",
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true,
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "care_level": "difficult",
+    "max_size_cm": 50,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "plating"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora cytherea",
+        "Table Coral",
+        "Table Acropora"
+      ],
+      "summary": "Table-forming Acropora that grows wide horizontal plates. Needs strong light, good flow and space to spread.",
+      "description": "A coral that builds tables. Its colonies spread as wide horizontal plates on a short base, made of many fine branchlets that fuse toward the centre, and in the wild old plates grow beyond 2 m across. It is among the most plentiful members of the genus, found from the Red Sea and East Africa across the Indo-Pacific to Japan, Micronesia and Hawaii, mostly in clear, calm water of lagoons and back-reef slopes between 3 and 20 m. Small crabs such as Cymo melanodactylus live among its branchlets, feeding on the coral tissue in small numbers. In the trade it was long sold as Acropora efflorescens, a name WoRMS now treats as a synonym of A. cytherea, and maricultured plates from Indonesia are the usual supply. Reef keepers like it for the layered, shelf-like look a table adds to a reef. It is commonly confused with Acropora hyacinthus.",
+      "care": "For keepers with a stable, mature reef tank and steady calcium, alkalinity and magnesium. Allow at least 200 litres: a table spreads sideways and shades everything below it. Most pieces on sale are maricultured or aquacultured, which adapt better than wild ones. Give it moderate to high light, around 250 to 450 PAR, and moderate to strong flow that reaches both the top and the underside of the plate. Place it mid-tank or high, on a firm base, with about 15 cm to its neighbours and room to grow outwards. The most common problem is weak flow under the plate, where detritus settles and the tissue dies back.",
+      "feeding": "It lives mainly on the products of the algae in its tissue. Fine coral foods, rotifers or copepods added to the water a few times a week are a useful extra, especially in tanks with few nutrients.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by corals that have them. As the plate grows it shades corals beneath it, which can starve them of light. Hobbyists propagate it by cutting pieces from the plate edge. In the wild colonies spawn eggs and sperm together once a year.",
+      "colour": "Cream to pale brown plates, sometimes pale blue, often with lighter or blue branchlet tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora cytherea",
+        "Coral-mesa",
+        "Acropora mesa"
+      ],
+      "summary": "Acropora que forma mesas largas de placas horizontais. Precisa de luz forte, bom fluxo e espaço para crescer.",
+      "description": "Um coral que constrói mesas. As colônias se espalham em placas horizontais largas sobre uma base curta, formadas por muitos raminhos finos que se fundem no centro, e na natureza placas antigas passam de 2 m de diâmetro. Está entre as espécies mais abundantes do gênero, do Mar Vermelho e da costa leste da África ao Japão, à Micronésia e ao Havaí, principalmente em águas claras e calmas de lagunas e encostas de retaguarda do recife, entre 3 e 20 m. Pequenos caranguejos como Cymo melanodactylus vivem entre os raminhos e se alimentam do tecido em pequena quantidade. No comércio foi vendido por muito tempo como Acropora efflorescens, nome que o WoRMS hoje trata como sinônimo de A. cytherea, e placas de maricultura da Indonésia são a origem habitual. Aquaristas gostam dele pelo visual em camadas, como prateleiras, que uma mesa dá ao recife. É confundido com Acropora hyacinthus.",
+      "care": "Para quem tem um aquário de recife maduro e estável, com cálcio, alcalinidade e magnésio constantes. Reserve pelo menos 200 litros: a mesa cresce para os lados e faz sombra em tudo que está embaixo. A maioria dos exemplares à venda vem de maricultura ou aquicultura e se adapta melhor do que os selvagens. Ofereça luz de moderada a forte, entre 250 e 450 de PAR, e fluxo de moderado a forte que alcance o topo e a parte de baixo da placa. Coloque-o no meio ou no alto, sobre uma base firme, com uns 15 cm até os vizinhos e espaço para crescer para fora. O problema mais comum é pouco fluxo sob a placa, onde o detrito se acumula e o tecido morre.",
+      "feeding": "Vive principalmente do que as algas dos tecidos produzem. Alimentos finos para corais, rotíferos ou copépodes colocados na água algumas vezes por semana são um bom complemento, sobretudo em aquários com poucos nutrientes.",
+      "behaviour": "Pacífico. Não tem tentáculos varredores e é queimado com facilidade por corais que os têm. Conforme a placa cresce, faz sombra nos corais de baixo e pode deixá-los sem luz. Os aquaristas o propagam cortando pedaços da borda da placa. Na natureza as colônias liberam óvulos e espermatozoides juntos uma vez por ano.",
+      "colour": "Placas de creme a marrom-claro, às vezes azul-claras, muitas vezes com pontas dos raminhos mais claras ou azuis."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

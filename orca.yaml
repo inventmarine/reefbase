@@ -1,0 +1,9 @@
+# Orca worktree hooks (https://github.com/stablyai/orca). `setup` runs when Orca
+# creates a worktree: it serves this worktree's site/ on its own local port and
+# opens it in Orca's embedded browser. `archive` stops that server when the
+# worktree is removed. See scripts/worktree-preview.sh.
+scripts:
+  setup: |
+    scripts/worktree-preview.sh up
+  archive: |
+    scripts/worktree-preview.sh down

@@ -1,0 +1,141 @@
+{
+  "id": "montipora-stellata",
+  "profile": "curated",
+  "scientific_name": "Montipora stellata",
+  "authority": "Bernard, 1897",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207179,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Montipora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 400
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Montipora stellata"
+      ],
+      "summary": "Branching Montipora that grows short upright branches from an encrusting base. A moderate SPS for a mature, stable reef tank.",
+      "description": "Its name means starry in Latin. Montipora is the second largest stony coral genus after Acropora, and this is one of its species that grows upward into branches instead of only plates or crusts. Like the rest of the genus it spawns eggs that already contain their symbiotic algae, so the young corals do not have to take them up from the water. WoRMS records it from Chagos in the Indian Ocean and from the Central Indo-Pacific. In the hobby it is mostly seen as aquacultured frags, sold for example under the strain name Tubbs. It is commonly confused with Montipora digitata.",
+      "care": "Suits a keeper with a mature, stable reef tank of 100 litres or more who already keeps easier corals. Aquacultured frags settle in much better than wild colonies. Give it strong light, about 200 to 400 PAR, and moderate to strong flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with 10 to 15 cm to its neighbours, and move new frags into stronger light over a few weeks. The base encrusts the rock before the branches rise, so leave room around it. The most common problem is a sudden jump in light or a swing in alkalinity, which can bleach it. Check new frags for Montipora-eating nudibranchs and their eggs.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no target feeding. Fine coral foods, rotifers, copepods or phytoplankton in small amounts can help growth, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and loses ground to corals that sting. The tiny polyps usually extend more at night. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Brown, cream or purple tissue on short branches, with small polyps that often contrast with the surface."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Montipora stellata"
+      ],
+      "summary": "Montipora ramificada que forma ramos curtos e eretos sobre uma base incrustante. Um SPS de dificuldade moderada para um aquário maduro.",
+      "description": "O nome significa estrelada em latim. Montipora é o segundo maior gênero de corais duros depois de Acropora, e esta é uma das espécies que crescem para cima em ramos, em vez de só formar placas ou crostas. Como o resto do gênero, libera óvulos que já carregam as algas simbiontes, então os corais jovens não precisam captá-las da água. O WoRMS registra a espécie em Chagos, no Oceano Índico, e no Indo-Pacífico Central. No hobby aparece principalmente como frags de aquicultura, vendidos por exemplo com o nome de linhagem Tubbs. É confundida com Montipora digitata.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 100 litros, e já mantém corais mais fáceis. Frags de aquicultura se adaptam muito melhor que colônias selvagens. Ofereça luz forte, por volta de 200 a 400 de PAR, fluxo de moderado a forte, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com 10 a 15 cm até os vizinhos, e leve frags novos para luz mais forte ao longo de algumas semanas. A base incrusta a rocha antes de os ramos subirem, então deixe espaço ao redor. O problema mais comum é um aumento brusco de luz ou uma oscilação de alcalinidade, que pode branqueá-la. Confira os frags novos atrás de nudibrânquios comedores de Montipora e de suas posturas.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes e não precisa de alimentação direcionada. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton em pequenas doses podem ajudar no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e perde espaço para corais que queimam. Os pólipos minúsculos costumam se estender mais à noite. No aquário é propagada cortando ramos em frags.",
+      "colour": "Tecido marrom, creme ou roxo em ramos curtos, com pólipos pequenos que muitas vezes contrastam com a superfície."
+    }
+  },
+  "variants": [
+    {
+      "id": "montipora-stellata--tubbs-stellata",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "purple",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Tubbs Stellata Montipora"
+          ],
+          "summary": "Green branches packed with star-shaped yellow-green polyps, often with purple to pink tips and edges or a blue cast; mostly branching.",
+          "description": "Tubbs Stellata is a trade name for a green Montipora stellata sold as aquacultured frags, also listed as Tubbs Montipora Stellata. It forms short, thick branches, occasionally a round encrusting plate, covered in open star-shaped polyps of bright yellow-green over green tissue, and many pieces have purple to pink tips and branch edges; under strong blue light the tissue reads blue-green. Polyp extension changes its look a lot, from fuzzy and green to smoother with the purple showing through. Many sellers and hobbyists list it, and it is kept like other M. stellata. Trade names are applied loosely and colours change with the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Montipora Tubbs Stellata"
+          ],
+          "summary": "Ramos verdes cheios de pólipos verde-amarelados em forma de estrela, muitas vezes com pontas e bordas roxas a rosa ou tom azulado; quase sempre ramificado.",
+          "description": "Tubbs Stellata é o nome comercial de uma Montipora stellata verde vendida em frags de aquicultura, também anunciada como Tubbs Montipora Stellata. Forma ramos curtos e grossos, às vezes uma placa incrustante redonda, cobertos de pólipos abertos em forma de estrela, verde-amarelo vivo sobre tecido verde, e muitas peças têm pontas e bordas dos ramos roxas a rosa; sob luz azul forte o tecido parece verde-azulado. A extensão dos pólipos muda muito a aparência, de felpuda e verde a mais lisa com o roxo aparecendo. Muitos lojistas e aquaristas a oferecem, e ela é mantida como as outras M. stellata. Nomes comerciais são usados com liberdade e as cores mudam com a iluminação."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

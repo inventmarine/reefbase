@@ -1,0 +1,131 @@
+{
+  "id": "tridacna-derasa",
+  "profile": "curated",
+  "scientific_name": "Tridacna derasa",
+  "authority": "(Röding, 1798)",
+  "rank": "species",
+  "family": "Cardiidae",
+  "worms_aphia_id": 382205,
+  "other_names": [
+    {
+      "name": "Smooth Giant Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Southern Giant Clam",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Derasa",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "genus": "Tridacna"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 400
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Derasa Clam"
+      ],
+      "summary": "Fast-growing, smooth-shelled giant clam that tolerates less light than its relatives, but outgrows small reef tanks within a few years.",
+      "description": "The giant clam that made clam farming possible. Hardy, quick to grow and content with less light than its cousins, it was one of the first species raised in numbers in Pacific hatcheries, and almost every derasa in the trade today comes from aquaculture rather than the reef. Its shell is smooth and heavy, without the scales of the maxima or squamosa clams, and the mantle is usually patterned in blue, gold or brown stripes. For reef keepers it is often the most forgiving clam to start with, as long as they plan for its size: after the giant clam itself it is the second-largest species, reaching more than half a metre in the wild, and in a well-lit aquarium it can double in size within a year or two. In nature it lives on sand and rubble around offshore reefs of the western and central Pacific. It is commonly confused with the squamosa clam, Tridacna squamosa, and the giant clam, Tridacna gigas.",
+      "care": "A good first clam for a keeper with an established reef, but only for a large tank: plan for 400 litres or more because it keeps growing. Buy an aquacultured animal of at least 5 cm. It manages with moderate to strong light, about 150 to 400 PAR, and is happiest on the sand bed or a flat rock low in the tank, where it is not tipped over by its own weight. It does not bore into rock; set it upright with the hinge down and let it attach with its byssus. Moderate flow keeps the mantle clean. As it grows it takes up a lot of calcium, alkalinity and magnesium, so test and dose to keep them steady. The usual problem is growth itself: a clam that fills its corner shades the corals around it and becomes hard to move. Check for pyramidellid snails at night.",
+      "feeding": "Its symbiotic algae cover most of its needs. Small clams benefit from phytoplankton dosed nearby a few times a week with the pumps turned down; larger ones in a fed reef need nothing extra.",
+      "behaviour": "Peaceful and largely stationary. It closes when shadows pass and can squirt water. Angelfish, butterflyfish and some wrasses may pick at the mantle, and pyramidellid snails feed on it at night. Leave room around it for growth. It is a hermaphrodite that spawns sperm first and eggs later; hatchery spawning is routine, but larvae are not raised in home tanks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tridacna derasa"
+      ],
+      "summary": "Tridacna de concha lisa e crescimento rápido, que tolera menos luz que as parentes, mas fica grande demais para aquários pequenos em poucos anos.",
+      "description": "A tridacna que tornou possível o cultivo de tridacnas. Resistente, de crescimento rápido e satisfeita com menos luz que as primas, foi uma das primeiras espécies produzidas em quantidade em laboratórios do Pacífico, e quase toda derasa do comércio hoje vem da aquicultura e não do recife. A concha é lisa e pesada, sem as escamas da maxima ou da squamosa, e o manto costuma ter listras azuis, douradas ou marrons. Para o aquarista, muitas vezes é a tridacna mais tolerante para começar, desde que se planeje o tamanho: depois da própria Tridacna gigas é a segunda maior espécie, passando de meio metro na natureza, e num aquário bem iluminado pode dobrar de tamanho em um ou dois anos. Na natureza vive na areia e no cascalho ao redor de recifes afastados da costa no Pacífico ocidental e central. É confundida com a tridacna squamosa, Tridacna squamosa, e com a Tridacna gigas.",
+      "care": "Uma boa primeira tridacna para quem já tem um aquário marinho estabelecido, mas só para aquário grande: planeje 400 litros ou mais, porque ela continua crescendo. Compre um exemplar de aquicultura com pelo menos 5 cm. Vive bem com luz moderada a forte, por volta de 150 a 400 de PAR, e fica melhor na areia ou numa rocha plana na parte baixa do aquário, onde o próprio peso não a derruba. Não se enterra na rocha; coloque-a em pé com a dobradiça para baixo e deixe que se fixe com o bisso. Fluxo moderado mantém o manto limpo. Ao crescer, consome muito cálcio, alcalinidade e magnésio, então teste e reponha para mantê-los estáveis. O problema comum é o próprio crescimento: uma tridacna que ocupa todo o canto faz sombra nos corais em volta e fica difícil de mudar de lugar. Procure caramujos piramidelídeos à noite.",
+      "feeding": "As algas simbiontes cobrem a maior parte das necessidades. Exemplares pequenos se beneficiam de fitoplâncton aplicado perto deles algumas vezes por semana com as bombas reduzidas; os maiores, num aquário alimentado, não precisam de nada extra.",
+      "behaviour": "Pacífica e quase sempre parada. Fecha quando passam sombras e pode esguichar água. Peixes-anjo, peixes-borboleta e alguns bodiões podem beliscar o manto, e caramujos piramidelídeos se alimentam dela à noite. Deixe espaço em volta para o crescimento. É hermafrodita, libera primeiro o esperma e depois os óvulos; a desova em laboratório é rotina, mas as larvas não são criadas em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-derasa-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-derasa/hero-01-ed49eed9.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Derasa Clam (Tridacna derasa) on the sand bed of a reef aquarium.",
+        "pt-BR": "Tridacna derasa (Tridacna derasa) sobre a areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "acropora-valida",
+  "profile": "curated",
+  "scientific_name": "Acropora valida",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207072,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "yellow",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true,
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "care_level": "difficult",
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora valida"
+      ],
+      "summary": "Compact branching Acropora with a huge natural range. Often colourful at the tips; needs a stable, brightly lit reef.",
+      "description": "Its natural range is vast. Acropora valida ranges from the Red Sea, the Gulf of Aden and the Persian Gulf across the Indian Ocean and Southeast Asia to Australia, Japan, the far eastern Pacific, the northwestern Hawaiian Islands and Johnston Atoll. It lives in many reef habitats between 1 and 15 m and takes many colony shapes, usually as compact, bushy clumps of short branches. The IUCN Red List rates it as Least Concern, though its numbers are thought to be falling with the decline of reefs. Dana described it in 1846 as Madrepora valida. For reef keepers it is a small, bushy Acropora that stays manageable in a mid-sized tank and often shows coloured branch tips. It is commonly confused with Acropora variabilis.",
+      "care": "For keepers with a stable reef tank and steady calcium, alkalinity and magnesium; a tank of 150 litres or more keeps conditions steady enough. Aquacultured fragments adapt better than wild colonies. Give it moderate to high light, around 250 to 450 PAR, and moderate to strong, changing flow. Place it mid-tank or high on the rockwork with about 15 cm to its neighbours. Tip colour tends to fade under weak light and returns as the coral grows well. The most common problem is unstable alkalinity, which shows first as pale tissue and receding branch bases.",
+      "feeding": "It feeds mainly through the algae in its tissue. Fine coral foods, rotifers or copepods added a few times a week help growth.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and loses out to corals that have them. Hobbyists propagate it by cutting branches. In the wild colonies spawn eggs and sperm together once a year.",
+      "colour": "Brown, cream or yellow branches, often with purple or paler tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora valida"
+      ],
+      "summary": "Acropora galhada e compacta com enorme distribuição natural. Pontas muitas vezes coloridas; precisa de recife estável e bem iluminado.",
+      "description": "Sua distribuição natural é enorme. A Acropora valida vai do Mar Vermelho, do Golfo de Áden e do Golfo Pérsico, pelo Oceano Índico e o Sudeste Asiático, até a Austrália, o Japão, o Pacífico oriental distante, o noroeste do Havaí e o Atol Johnston. Vive em muitos ambientes de recife entre 1 e 15 m e assume várias formas, em geral tufos compactos de galhos curtos. A Lista Vermelha da IUCN a classifica como pouco preocupante, embora se acredite que suas populações estejam caindo com o declínio dos recifes. Dana a descreveu em 1846 como Madrepora valida. No aquário marinho é uma Acropora pequena e arbustiva, que continua administrável em aquários médios e muitas vezes mostra pontas coloridas. É confundida com Acropora variabilis.",
+      "care": "Para quem tem um aquário de recife estável, com cálcio, alcalinidade e magnésio constantes; um aquário de 150 litros ou mais mantém a estabilidade necessária. Frags de aquicultura se adaptam melhor do que colônias selvagens. Ofereça luz de moderada a forte, entre 250 e 450 de PAR, e fluxo de moderado a forte e variável. Coloque-a no meio ou no alto da rocha com uns 15 cm até os vizinhos. A cor das pontas tende a sumir com luz fraca e volta quando o coral cresce bem. O problema mais comum é alcalinidade instável, que aparece primeiro como tecido pálido e base dos galhos perdendo tecido.",
+      "feeding": "Alimenta-se principalmente pelas algas nos tecidos. Alimentos finos para corais, rotíferos ou copépodes algumas vezes por semana ajudam no crescimento.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e perde a disputa para corais que os têm. Os aquaristas a propagam cortando galhos. Na natureza as colônias liberam óvulos e espermatozoides juntos uma vez por ano.",
+      "colour": "Galhos marrons, creme ou amarelos, muitas vezes com pontas roxas ou mais claras."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-valida--tricolor-valida",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "green",
+        "purple",
+        "teal"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Tricolor Valida"
+          ],
+          "summary": "Blue to purple branches dotted with bright green polyps, with pale blue or lavender tips.",
+          "description": "Tricolor Valida is a trade name for a blue, green and purple Acropora valida sold as aquacultured frags and listed by several sellers, sometimes only as Acropora sp. Its slender to medium branches are blue, purple or teal with small green polyps spread over them and light blue to lavender tips; some pieces look mostly teal-grey, others mostly purple. The scraped listings add nothing specific beyond the name. It is kept like other A. valida, and Garf Bonsai pairs a similar blue-purple body with a much denser carpet of green polyps. Its blues and purples shift with the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Tricolor Valida"
+          ],
+          "summary": "Ramos azuis a roxos pontilhados de pólipos verde vivo, com pontas azul-claro ou lavanda.",
+          "description": "Tricolor Valida é um nome comercial para uma Acropora valida azul, verde e roxa vendida como frags de aquacultura e oferecida por vários vendedores, às vezes só como Acropora sp. Os ramos finos a médios são azuis, roxos ou turquesa, com pequenos pólipos verdes espalhados e pontas azul-claro a lavanda; algumas peças parecem quase todas turquesa-acinzentadas, outras quase todas roxas. Os anúncios coletados não trazem nada específico além do nome. O manejo é o de outras A. valida, e a Garf Bonsai combina um corpo azul-arroxeado parecido com um tapete de pólipos verdes bem mais denso. Os azuis e roxos mudam com a iluminação."
+        }
+      }
+    },
+    {
+      "id": "acropora-valida--garf-bonsai",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Garf Bonsai Acropora"
+          ],
+          "summary": "Slender blue to purple branches densely covered in small neon green polyps, with blue or violet tips; grows into dense bushy colonies.",
+          "description": "Garf Bonsai is a trade name for a purple Acropora with green polyps sold as aquacultured frags; listings rarely give a species, and it is filed here under A. valida. Its slender blue to purple branches are carpeted with tiny bright green polyps, so colonies read as green-speckled blue-purple bushes, with blue or violet tips and a greener look when the polyps are fully open. Many sellers carry it, under names such as GARF Bonsai, GARF Purple Bonsai and Garf Bonsai Purple Green Polyp, and hobby posts call it an old classic. It is kept like other A. valida, and Tricolor Valida has a similar body with sparser green polyps. Colour depends heavily on lighting, and hobby threads mention pieces that grow but stay pale."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Garf Bonsai"
+          ],
+          "summary": "Ramos finos azuis a roxos densamente cobertos de pequenos pólipos verde-neon, com pontas azuis ou violeta; forma colônias densas e arbustivas.",
+          "description": "Garf Bonsai é um nome comercial para uma Acropora roxa de pólipos verdes vendida como frags de aquacultura; os anúncios raramente informam a espécie, e aqui ela fica em A. valida. Os ramos finos, azuis a roxos, são cobertos por um tapete de pequenos pólipos verde vivo, de modo que as colônias parecem arbustos azul-arroxeados pontilhados de verde, com pontas azuis ou violeta e um ar mais verde quando os pólipos estão bem abertos. Muitos vendedores a oferecem, com nomes como GARF Bonsai, GARF Purple Bonsai e Garf Bonsai Purple Green Polyp, e posts de hobistas a chamam de um clássico antigo. O manejo é o de outras A. valida, e a Tricolor Valida tem corpo parecido com pólipos verdes mais esparsos. A cor depende muito da iluminação, e tópicos de fórum falam de peças que crescem mas continuam pálidas."
+        }
+      }
+    }
+  ]
+}

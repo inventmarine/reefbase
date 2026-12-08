@@ -1,0 +1,102 @@
+{
+  "id": "liomera-sp",
+  "profile": "curated",
+  "scientific_name": "Liomera sp.",
+  "authority": "Dana, 1851",
+  "rank": "genus",
+  "family": "Xanthidae",
+  "worms_aphia_id": 205014,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Liomera"
+  },
+  "other_names": [
+    {
+      "name": "Red Boxing Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Caranguejo-morango",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "algae_grazer",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Strawberry Crab"
+      ],
+      "summary": "Small reef crab from the Indo-Pacific, sold mostly from Hawaii, that grazes algae from rock with spoon-shaped claws.",
+      "description": "Most animals sold under this name come from Hawaii, where crabs of the genus Liomera live in the gaps of live coral and rubble on shallow reefs. Liomera are xanthid crabs, part of the large family of small, sturdy reef crabs, and they use blunt, spoon-tipped claws to scrape algae and film from rock rather than to fight. For reef keepers it is one of the more colourful small crabs for a cleanup crew, and it stays small enough not to rearrange the rockwork. The exact species is rarely known when it is sold, because several red Liomera look alike. It is sometimes confused with the emerald crab, Mithraculus sculptus, which is sold for the same job, and with small xanthid crabs that hitchhike on live rock.",
+      "care": "A good choice for a beginner with a mature reef tank of 40 litres or more with plenty of rock. All animals on sale are wild-collected. Keep one per small tank; two may fight unless the rockwork is large. Like most crabs it is an opportunist: it grazes algae and leftovers, but it may catch a weak snail or a moulting shrimp, so watch it with small invertebrates. Corals are safe as long as it is fed. It moults and leaves an empty shell. Acclimate slowly by drip and never use copper. The thing that most often goes wrong is hunger once the tank's algae are gone, which pushes it toward other animals; give it food of its own.",
+      "feeding": "It grazes film algae and detritus from rock and eats leftover food. When algae run short, add pieces of nori or algae wafers and small meaty foods such as mysis or sinking pellets two or three times a week.",
+      "behaviour": "Peaceful toward fish and corals and mostly hidden by day. It is territorial toward other crabs of its size. Captive breeding is not reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo-morango"
+      ],
+      "summary": "Caranguejo pequeno de recife do Indo-Pacífico, vendido sobretudo do Havaí, que raspa algas da rocha com pinças em forma de colher.",
+      "description": "A maioria dos animais vendidos com esse nome vem do Havaí, onde caranguejos do gênero Liomera vivem entre corais vivos e cascalho em recifes rasos. Liomera são xantídeos, da grande família de caranguejos de recife pequenos e robustos, e usam pinças rombudas, com ponta em forma de colher, para raspar algas e película das rochas, e não para brigar. Para o aquarista é um dos caranguejos pequenos mais coloridos para a equipe de limpeza, e continua pequeno o bastante para não derrubar a rocha. A espécie exata raramente é conhecida na venda, porque várias Liomera vermelhas são muito parecidas. Às vezes é confundido com o caranguejo-esmeralda, Mithraculus sculptus, vendido para o mesmo trabalho, e com pequenos xantídeos que chegam de carona na rocha viva.",
+      "care": "Boa escolha para iniciantes com um aquário marinho maduro de 40 litros ou mais e bastante rocha. Todos os exemplares à venda são coletados na natureza. Mantenha um por aquário pequeno; dois podem brigar se a rocha não for grande. Como a maioria dos caranguejos, é oportunista: come algas e restos, mas pode pegar um caramujo fraco ou um camarão em muda, então observe-o com invertebrados pequenos. Os corais ficam seguros enquanto ele estiver bem alimentado. Faz muda e deixa uma carcaça vazia. Aclimate devagar por gotejamento e nunca use cobre. O problema mais comum é a fome quando as algas acabam, o que o empurra para outros animais; dê comida só para ele.",
+      "feeding": "Raspa película de algas e detritos das rochas e come restos de ração. Quando faltam algas, ofereça pedaços de nori ou pastilhas de algas e pequenos alimentos carnosos, como misis ou ração afundante, duas ou três vezes por semana.",
+      "behaviour": "Pacífico com peixes e corais e quase sempre escondido de dia. É territorial com outros caranguejos do mesmo tamanho. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

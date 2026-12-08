@@ -1,0 +1,114 @@
+{
+  "id": "spondyllus-sp",
+  "profile": "curated",
+  "scientific_name": "Spondylus sp.",
+  "authority": "Linnaeus, 1758",
+  "rank": "genus",
+  "family": "Spondylidae",
+  "other_names": [
+    {
+      "name": "Spondyllus sp.",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Pectinida",
+    "genus": "Spondylus"
+  },
+  "group": "invertebrate",
+  "subgroup": "scallop",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "indian_ocean",
+    "red_sea",
+    "caribbean",
+    "western_atlantic",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Thorny Oyster"
+      ],
+      "summary": "Spiny-shelled bivalves with colourful mantles, cemented to the rock for life. Filter feeders that usually starve in aquariums: for experts only.",
+      "description": "Thorny oysters are not true oysters but relatives of the scallops, with a hinge of interlocking teeth and a shell covered in long spines that often end up hidden under sponges and other growth. Unlike scallops they cannot swim: a young thorny oyster cements one valve to the reef and stays there for the rest of its life. Their shells have been prized for thousands of years; in the ancient Andes the red shells of a Pacific species were traded over long distances and used as offerings. The genus Spondylus has dozens of species in warm seas worldwide, and shops sell them under the genus name because the species are hard to tell apart in the shell, so this page covers all of them. They are commonly confused with true scallops of the family Pectinidae and with true oysters.",
+      "care": "Only for experienced keepers; most thorny oysters slowly starve in captivity. Provide a mature system of at least 200 litres with a refugium, strong but indirect flow and very stable salinity, which shops note they are sensitive to. All specimens are wild-collected, often still attached to a piece of rock: never try to pry one off. Quarantine it before adding it to a display. Keep it away from copper and from fish that pick at mantles. The thing that most often goes wrong is a slow decline from too little food.",
+      "feeding": "Filters plankton and fine organic particles carried by the current. Feed phytoplankton, rotifers and other fine particulate foods every day, released upstream of the animal.",
+      "behaviour": "Peaceful and harmless to corals and fish. Permanently cemented to the substrate, it opens to feed and snaps shut when disturbed. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Spondylus sp."
+      ],
+      "summary": "Bivalves de concha espinhosa e manto colorido, cimentados à rocha para sempre. Filtradores que quase sempre morrem de fome no aquário: só para especialistas.",
+      "description": "Os Spondylus não são ostras verdadeiras, mas parentes das vieiras, com uma charneira de dentes encaixados e uma concha coberta de espinhos longos que muitas vezes ficam escondidos sob esponjas e outros organismos. Ao contrário das vieiras, não nadam: o jovem cimenta uma das valvas no recife e fica ali pelo resto da vida. Suas conchas são valorizadas há milhares de anos; nos Andes antigos, as conchas vermelhas de uma espécie do Pacífico eram trocadas a longas distâncias e usadas como oferenda. O gênero Spondylus tem dezenas de espécies em mares quentes do mundo todo, e as lojas os vendem pelo nome do gênero porque as espécies são difíceis de distinguir, por isso esta página cobre todas elas. São confundidos com as vieiras verdadeiras da família Pectinidae e com as ostras verdadeiras.",
+      "care": "Só para aquaristas experientes; a maioria definha de fome aos poucos em cativeiro. Ofereça um sistema maduro de pelo menos 200 litros com refúgio, fluxo forte mas indireto e salinidade muito estável, à qual as lojas dizem que são sensíveis. Todos os exemplares são coletados na natureza, muitas vezes ainda presos a um pedaço de rocha: nunca tente soltá-los. Faça quarentena antes de colocar no aquário principal. Mantenha longe de cobre e de peixes que beliscam o manto. O problema mais comum é o declínio lento por falta de alimento.",
+      "feeding": "Filtra plâncton e partículas orgânicas finas trazidas pela correnteza. Ofereça fitoplâncton, rotíferos e outros alimentos particulados finos todos os dias, liberados acima do animal.",
+      "behaviour": "Pacífico e inofensivo para corais e peixes. Cimentado ao substrato para sempre, abre a concha para se alimentar e fecha de repente quando incomodado. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "spondyllus-sp-hero-01",
+      "role": "hero",
+      "file": "media/spondyllus-sp/hero-01-6edf0636.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Thorny Oyster (Spondylus sp.) on live rock in a reef aquarium.",
+        "pt-BR": "Spondylus sp. (Spondylus sp.) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

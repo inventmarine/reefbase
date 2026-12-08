@@ -35,7 +35,7 @@ curl -s https://inventmarine.github.io/reefbase/data/index.json
 - One file per category (`data/fish.json`, …), `data/changes.json` to sync cheaply, `data/aliases.json`
   for retired ids. Schemas at `schema/*.schema.json`, plus `openapi.json` and `llms.txt`.
 - Ids are permanent; `api_version` goes up only on breaking changes.
-- Details: [`docs/api.md`](docs/api.md) and the site's [Developers page](https://inventmarine.github.io/reefbase/#/developers).
+- Details: [`docs/api.md`](docs/api.md) and the site's [Developers page](https://inventmarine.github.io/reefbase/developers/).
 
 After changing anything in `site/data/` or `data/species/`, run `python3 scripts/update_api.py`
 and commit what it writes; CI runs it with `--check`.

@@ -16,6 +16,16 @@
       "since": "2026-12-07",
       "reason": "Not a hybrid: a cross of two ocellaris morphs is an ocellaris. The bogus record was removed."
     },
+    "ancylocaris-brevicarpalis": {
+      "replaced_by": "periclimenes-brevicarpalis",
+      "since": "2026-12-08",
+      "reason": "Ancylocaris brevicarpalis is a synonym or former name of this species."
+    },
+    "ancylomenes-venustus": {
+      "replaced_by": "anclyomenes-venustus",
+      "since": "2026-12-08",
+      "reason": "Ancylomenes venustus is a synonym or former name of this species."
+    },
     "ceriathus-sp": {
       "replaced_by": "cerianthus-sp",
       "since": "2026-12-07",
@@ -56,6 +66,11 @@
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Euphyllia ancora to Fimbriaphyllia."
     },
+    "hymenocera-elegans": {
+      "replaced_by": "hymenocera-picta",
+      "since": "2026-12-08",
+      "reason": "Hymenocera elegans is a junior synonym of H. picta (WoRMS); the record was merged."
+    },
     "macrodactyla-doreensis--green": {
       "replaced_by": "macrodactyla-doreensis",
       "since": "2026-12-07",
@@ -65,6 +80,31 @@
       "replaced_by": "macrodactyla-doreensis",
       "since": "2026-12-07",
       "reason": "text-only colour variant removed"
+    },
+    "mithrax-sculptus": {
+      "replaced_by": "mithraculus-sculptus",
+      "since": "2026-12-08",
+      "reason": "Mithrax sculptus is a synonym or former name of this species."
+    },
+    "neopetrolisthes-ohshimai": {
+      "replaced_by": "neopetrolisthes-maculatus",
+      "since": "2026-12-08",
+      "reason": "Neopetrolisthes ohshimai is a synonym or former name of this species."
+    },
+    "periclimenes-holthuisi": {
+      "replaced_by": "ancylomenes-holthuisi",
+      "since": "2026-12-08",
+      "reason": "Periclimenes holthuisi is a synonym or former name of this species."
+    },
+    "periclimenes-magnificus": {
+      "replaced_by": "ancylomenes-magnificus",
+      "since": "2026-12-08",
+      "reason": "Periclimenes magnificus is a synonym or former name of this species."
+    },
+    "periclimenes-pedersoni": {
+      "replaced_by": "ancylomenes-pedersoni",
+      "since": "2026-12-08",
+      "reason": "Periclimenes pedersoni is a synonym or former name of this species."
     },
     "premnas-biaculeatus": {
       "replaced_by": "amphiprion-biaculeatus",
@@ -310,6 +350,171 @@
       "replaced_by": "zebrasoma-velifer",
       "since": "2026-12-08",
       "reason": "text-only variant removed"
+    },
+    "astropecten-polycanthus": {
+      "replaced_by": "astropecten-polyacanthus",
+      "since": "2026-12-08",
+      "reason": "Misspelled duplicate of Astropecten polyacanthus; merged into it."
+    },
+    "scytaster-galatheae": {
+      "replaced_by": "nardoa-galatheae",
+      "since": "2026-12-08",
+      "reason": "Former name of Nardoa galatheae."
+    },
+    "amplexidiscus-sp": {
+      "replaced_by": "amplexidiscus-fenestrafer",
+      "since": "2026-12-08",
+      "reason": "Amplexidiscus has a single species (WoRMS); the genus record is A. fenestrafer."
+    },
+    "ricordea-sp": {
+      "replaced_by": "ricordea-florida",
+      "since": "2026-12-08",
+      "reason": "Ricordea has only two accepted species (WoRMS). The genus record's listings were Ricordea florida; merged into it."
+    },
+    "linckia-purpurea": {
+      "replaced_by": "linckia-teres",
+      "since": "2026-12-08",
+      "reason": "Linckia purpurea is not an accepted species; the purple Linckia sold under this name is the star in the linckia-teres record."
+    },
+    "pseudanthias-kashiwae": {
+      "replaced_by": "pseudanthias-cooperi",
+      "since": "2026-12-08",
+      "reason": "WoRMS treats Pseudanthias kashiwae as a synonym of Pseudanthias cooperi."
+    },
+    "pseudanthias-ignitus": {
+      "replaced_by": "nemanthias-ignitus",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias ignitus is now Nemanthias ignitus."
+    },
+    "pseudanthias-aurulentus": {
+      "replaced_by": "pyronotanthias-aurulentus",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias aurulentus is now Pyronotanthias aurulentus."
+    },
+    "spondylus-sp": {
+      "replaced_by": "spondyllus-sp",
+      "since": "2026-12-08",
+      "reason": "Correct spelling of the genus Spondylus."
+    },
+    "ctenoides-ales": {
+      "replaced_by": "lima-sp",
+      "since": "2026-12-08",
+      "reason": "Accepted name of the electric flame scallop in the lima-sp record."
+    },
+    "ctenoides-scaber": {
+      "replaced_by": "lima-scabra",
+      "since": "2026-12-08",
+      "reason": "Accepted name of Lima scabra."
+    },
+    "limaria-orientalis": {
+      "replaced_by": "promantellum-vigens",
+      "since": "2026-12-08",
+      "reason": "Accepted name of Promantellum vigens."
+    },
+    "tridacna-ningaloo": {
+      "replaced_by": "tridacna-noae",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Tridacna noae, described from Ningaloo Reef."
+    },
+    "pseudanthias-tuka": {
+      "replaced_by": "mirolabrichthys-tuka",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias tuka is now Mirolabrichthys tuka."
+    },
+    "acropora-plana": {
+      "replaced_by": "acropora-tenuis",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Acropora tenuis in WoRMS; merged into it."
+    },
+    "acanthastrea-lordhowensis": {
+      "replaced_by": "micromussa-lordhowensis",
+      "since": "2026-12-08",
+      "reason": "Former name: Acanthastrea lordhowensis was moved to Micromussa in 2016."
+    },
+    "acropora-rosaria": {
+      "replaced_by": "acropora-loripes",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Acropora loripes in WoRMS."
+    },
+    "acropora-sp--garf-bonsai": {
+      "replaced_by": "acropora-valida--garf-bonsai",
+      "since": "2026-12-08",
+      "reason": "Garf Bonsai is sold as Acropora valida; the strain moved from the genus record."
+    },
+    "acropora-sp--dallas": {
+      "replaced_by": "acropora-yongei--dallas",
+      "since": "2026-12-08",
+      "reason": "Dallas is a green staghorn, probably Acropora yongei; the strain moved from the genus record."
+    },
+    "dasyphyllia-echinulata": {
+      "replaced_by": "caulastrea-echinulata",
+      "since": "2026-12-08",
+      "reason": "Original combination of Caulastraea echinulata (Milne Edwards & Haime, 1849)."
+    },
+    "scolymia-wellsi": {
+      "replaced_by": "scolymia-wellsii",
+      "since": "2026-12-08",
+      "reason": "Spelling variant; WoRMS accepts Scolymia wellsii."
+    },
+    "acanthastrea-bowerbanki": {
+      "replaced_by": "homophyllia-bowerbanki",
+      "since": "2026-12-08",
+      "reason": "Acanthastrea bowerbanki is a former combination; WoRMS accepts Homophyllia bowerbanki."
+    },
+    "dendrophyllia-aurea": {
+      "replaced_by": "tubastraea-aurea",
+      "since": "2026-12-08",
+      "reason": "Dendrophyllia aurea is a former combination of Tubastraea aurea (WoRMS)."
+    },
+    "tubastraea-micrantha": {
+      "replaced_by": "tubastraea-micranthus",
+      "since": "2026-12-08",
+      "reason": "Tubastraea micrantha is an incorrect spelling of Tubastraea micranthus (WoRMS)."
+    },
+    "tubastraea-pedersenii": {
+      "replaced_by": "tubastraea-coccinea",
+      "since": "2026-12-08",
+      "reason": "Tubastraea pedersenii is a junior synonym of Tubastraea coccinea (WoRMS)."
+    },
+    "tubastraea-tenuilamellosa": {
+      "replaced_by": "tubastraea-coccinea",
+      "since": "2026-12-08",
+      "reason": "Tubastraea tenuilamellosa is a junior synonym of Tubastraea coccinea (WoRMS)."
+    },
+    "tubastrea-aurea": {
+      "replaced_by": "tubastraea-aurea",
+      "since": "2026-12-08",
+      "reason": "Misspelt genus: the accepted name is Tubastraea aurea (WoRMS)."
+    },
+    "tubastrea-micrantha": {
+      "replaced_by": "tubastraea-micranthus",
+      "since": "2026-12-08",
+      "reason": "Misspelt name: the accepted name is Tubastraea micranthus (WoRMS)."
+    },
+    "tubastrea-sp": {
+      "replaced_by": "tubastraea-sp",
+      "since": "2026-12-08",
+      "reason": "Misspelt genus: the accepted name is Tubastraea (WoRMS)."
+    },
+    "glyphisodon-cyaneus": {
+      "replaced_by": "chrysiptera-cyanea",
+      "since": "2026-12-08",
+      "reason": "Former combination of Chrysiptera cyanea (WoRMS synonym)."
+    },
+    "abudefduf-cyaneus": {
+      "replaced_by": "chrysiptera-cyanea",
+      "since": "2026-12-08",
+      "reason": "Former combination of Chrysiptera cyanea (WoRMS synonym)."
+    },
+    "montipora-digitata--nuclear-green": {
+      "replaced_by": "montipora-digitata--green-digitata",
+      "since": "2026-12-08",
+      "reason": "Strain renamed to Green Digitata."
+    },
+    "montipora-digitata--contraband": {
+      "replaced_by": "montipora-digitata--contraband-digitata",
+      "since": "2026-12-08",
+      "reason": "Strain renamed to Contraband Digitata."
     }
   }
 }

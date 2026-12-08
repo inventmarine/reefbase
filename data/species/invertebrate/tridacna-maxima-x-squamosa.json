@@ -1,0 +1,112 @@
+{
+  "id": "tridacna-maxima-x-squamosa",
+  "profile": "curated",
+  "scientific_name": "Tridacna maxima x squamosa",
+  "rank": "hybrid",
+  "family": "Cardiidae",
+  "hybrid_of": [
+    "tridacna-maxima",
+    "tridacna-squamosa"
+  ],
+  "other_names": [
+    {
+      "name": "Mimosa Clam",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "genus": "Tridacna"
+  },
+  "group": "invertebrate",
+  "subgroup": "clam",
+  "origin_types": [
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "high",
+    "par": {
+      "min": 200,
+      "max": 500
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hybrid Maxima Clam"
+      ],
+      "summary": "Hatchery-bred cross between the maxima and squamosa giant clams. Needs strong light, stable calcium and alkalinity and a mature reef tank.",
+      "description": "A giant clam made in a hatchery, sold under the playful trade name Mimosa, from maxima and squamosa. Shops describe it as pairing the deep, scalloped shell ridges of the squamosa with the blue, patterned mantle typical of the maxima. Crosses between giant clam species are now produced by several hatcheries, and studies of other pairings, such as maxima with crocea, found that the hybrids grew well and took their shell shape mostly from the mother; little has been published on this particular cross, its adult size or its long-term performance in aquariums. Like both parents it carries symbiotic algae in its mantle and gets most of its food from them. It is commonly confused with its parents, the maxima clam, Tridacna maxima, and the squamosa clam, Tridacna squamosa.",
+      "care": "Suits keepers with a mature, stable reef tank of 150 litres or more and strong lighting; it is not a first-year animal. Every specimen is hatchery-raised. Give it intense light, around 200 to 500 PAR, and moderate flow, and place it on rock or sand with the hinge down; let it attach on its own and never pull it off once attached. Keep calcium, alkalinity and magnesium stable and nitrate and phosphate low. The thing that most often goes wrong is a slow decline from too little light or from parasitic snails; check the shell for them at night.",
+      "feeding": "Most of its food comes from the algae in its mantle. Small clams benefit from phytoplankton added nearby a few times a week with the pumps turned down; larger ones need no target feeding in a well-fed reef tank.",
+      "behaviour": "Peaceful and sessile once attached. It closes quickly when a shadow passes. Mantle-nipping fish such as many angelfish and butterflyfish, some wrasses and certain crabs are a risk, and corals growing over it will shade it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tridacna maxima x squamosa"
+      ],
+      "summary": "Cruzamento de laboratório entre as tridacnas maxima e squamosa. Precisa de luz forte, cálcio e alcalinidade estáveis e um aquário maduro.",
+      "description": "Uma tridacna criada em laboratório, vendida com o nome comercial brincalhão de Mimosa, de maxima com squamosa. As lojas a descrevem como uma combinação das dobras profundas e onduladas da concha da squamosa com o manto azul e estampado típico da maxima. Cruzamentos entre espécies de tridacna hoje são produzidos por vários laboratórios, e estudos de outras combinações, como maxima com crocea, mostraram que os híbridos cresceram bem e herdaram o formato da concha principalmente da mãe; há pouca informação publicada sobre este cruzamento em particular, seu tamanho adulto ou seu desempenho em aquário a longo prazo. Como os dois pais, abriga algas simbióticas no manto e obtém delas a maior parte do alimento. É confundida com os pais, a Tridacna maxima e a Tridacna squamosa.",
+      "care": "Indicada para quem tem um aquário de recife maduro e estável de 150 litros ou mais e iluminação forte; não é animal para o primeiro ano. Todos os exemplares vêm de laboratório. Ofereça luz intensa, de 200 a 500 PAR, e fluxo moderado, e coloque o animal sobre a rocha ou a areia com a charneira para baixo; deixe que se fixe sozinho e nunca o arranque depois de preso. Mantenha cálcio, alcalinidade e magnésio estáveis, e nitrato e fosfato baixos. O problema mais comum é o declínio lento por falta de luz ou por caramujos parasitas; procure-os na concha à noite.",
+      "feeding": "A maior parte do alimento vem das algas do manto. Exemplares pequenos se beneficiam de fitoplâncton colocado por perto algumas vezes por semana, com as bombas desligadas; os maiores não precisam de alimentação direcionada num aquário bem alimentado.",
+      "behaviour": "Pacífica e fixa depois de presa. Fecha depressa quando uma sombra passa. Peixes que beliscam o manto, como muitos peixes-anjo e peixes-borboleta, alguns bodiões e certos caranguejos, são um risco, e corais que crescem por cima vão sombreá-la."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-maxima-x-squamosa-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-maxima-x-squamosa/hero-01-69041988.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Hybrid Maxima Clam (Tridacna maxima x squamosa) on live rock in a reef aquarium.",
+        "pt-BR": "Tridacna maxima x squamosa (Tridacna maxima x squamosa) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

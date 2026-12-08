@@ -1,0 +1,253 @@
+{
+  "id": "montipora-digitata",
+  "profile": "curated",
+  "scientific_name": "Montipora digitata",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207185,
+  "other_names": [
+    {
+      "name": "Branched Montipora",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Finger Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Velvet Finger Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Digi",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Digitata",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Montipora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "maricultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "cream",
+    "orange",
+    "purple",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 400
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Montipora digitata"
+      ],
+      "summary": "Fast-growing finger-branched Montipora sold in green, purple, orange and grafted strains. A forgiving branching SPS for a mature, stable tank.",
+      "description": "In the wild this coral has come through bleaching events better than many of its neighbours. It grows in shallow water as bushy, rounded clumps of upright fingers that fuse here and there, and wild colonies reach 40 cm or more across. Like other Montipora it is a simultaneous hermaphrodite: once a year all colonies in an area release buoyant bundles of eggs and sperm together, which break up at the surface so that gametes from different colonies mix. WoRMS records it from East Africa, Kenya, India and Rodrigues across the Indo-West Pacific to Fiji. In reef tanks it is one of the branching corals keepers try before Acropora, because it grows quickly and tolerates small mistakes better. Aquacultured strains are sold under names such as Forest Fire, Contraband and Nuclear Green. It is commonly confused with Montipora setosa and with branching Porites.",
+      "care": "Suits a keeper with a mature, stable reef tank of 100 litres or more. Aquacultured and maricultured frags adapt much better than wild colonies. Give it moderate to strong light, about 200 to 400 PAR, and moderate to strong, varied flow; in weak light the branches grow thin and pale. Keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 10 cm to neighbours, and raise new frags to full light over a few weeks. The most common problems are swings in alkalinity and sudden light increases, both of which can bleach it. Check new frags, especially the base, for Montipora-eating nudibranchs and their eggs.",
+      "feeding": "It gets most of its energy from its symbiotic algae. The rest comes from plankton the polyps catch at night, so small amounts of fine coral food, rotifers, copepods or phytoplankton help. Keep nitrate and phosphate low but not at zero.",
+      "behaviour": "Peaceful, with no sweeper tentacles; it is easily stung by LPS and soft corals. Thickets grow fast and can shade lower corals. In aquariums it is propagated by snapping off branches, which encrust their base and soon send up new fingers.",
+      "colour": "Wild colonies pale cream, yellow or brown; aquarium strains green, purple, orange or teal, often with red, orange or green polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Montipora digitata"
+      ],
+      "summary": "Montipora de crescimento rápido, com ramos em dedos, vendida em linhagens verdes, roxas, laranja e enxertadas. Um SPS ramificado tolerante para aquário maduro.",
+      "description": "Na natureza, este coral tem resistido aos eventos de branqueamento melhor que muitos de seus vizinhos. Cresce em águas rasas, formando moitas arredondadas de dedos verticais que se fundem aqui e ali, e colônias selvagens passam de 40 cm de diâmetro. Como as outras Montipora, é hermafrodita simultânea: uma vez por ano, todas as colônias de uma área liberam juntas pacotes flutuantes de óvulos e espermatozoides, que se desfazem na superfície para que os gametas de colônias diferentes se misturem. O WoRMS a registra da África Oriental, Quênia, Índia e Rodrigues, pelo Indo-Pacífico ocidental, até Fiji. No aquário, é um dos corais ramificados que o aquarista experimenta antes das Acropora, porque cresce rápido e tolera melhor pequenos erros. Linhagens de aquicultura são vendidas com nomes como Forest Fire, Contraband e Nuclear Green. É confundida com Montipora setosa e com Porites ramificados.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 100 litros. Frags de aquicultura e maricultura se adaptam muito melhor que colônias selvagens. Ofereça luz de moderada a forte, por volta de 200 a 400 de PAR, e fluxo de moderado a forte, variado; com pouca luz os ramos crescem finos e pálidos. Mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 10 cm até os vizinhos, e leve frags novos até a luz total ao longo de algumas semanas. Os problemas mais comuns são oscilações de alcalinidade e aumentos bruscos de luz, que podem branquear a colônia. Examine os frags novos, sobretudo a base, atrás de nudibrânquios comedores de Montipora e das desovas deles.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes. O restante vem do plâncton que os pólipos capturam à noite, então pequenas doses de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam. Mantenha nitrato e fosfato baixos, mas não zerados.",
+      "behaviour": "Pacífica, sem tentáculos varredores; é facilmente queimada por LPS e corais moles. As moitas crescem rápido e podem fazer sombra nos corais de baixo. No aquário, é propagada quebrando ramos, que incrustam a base e logo soltam novos dedos.",
+      "colour": "Na natureza, creme, amarelo-claro ou marrom; linhagens de aquário verdes, roxas, laranja ou turquesa, com pólipos vermelhos, laranja ou verdes."
+    }
+  },
+  "variants": [
+    {
+      "id": "montipora-digitata--forest-fire",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "red",
+        "green",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Forest Fire Montipora"
+          ],
+          "summary": "Orange to red branches covered in orange polyps, with pale green, white or turquoise-blue tips.",
+          "description": "Forest Fire is a trade name for an orange-red Montipora digitata sold as aquacultured frags; some sellers label it M. samarensis. Its branches are covered in red to orange polyps and end in rounded tips paler than the body, cream-white, lime green or turquoise-blue, and listings describe the base between the polyps as light green or teal. Many sellers list it, and it is kept like other M. digitata. Unlike Contraband, the green stays at the tips instead of forming patches along the branches. Strong blue light deepens the red and makes the tips glow, so treat the name as a loose guide."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Montipora Forest Fire"
+          ],
+          "summary": "Galhos laranja a vermelhos cobertos de pólipos laranja, com pontas verde-claras, brancas ou azul-turquesa.",
+          "description": "Forest Fire é o nome comercial de uma Montipora digitata laranja-avermelhada vendida em frags de aquicultura; alguns lojistas a identificam como M. samarensis. Os galhos são cobertos de pólipos vermelhos a laranja e terminam em pontas arredondadas mais claras que o corpo, branco-creme, verde-limão ou azul-turquesa, e os anúncios descrevem a base entre os pólipos como verde-clara ou verde-azulada. Muitos lojistas vendem, e ela é mantida como as outras M. digitata. Diferente da Contraband, o verde fica só nas pontas e não forma manchas ao longo dos galhos. Luz azul forte deixa o vermelho mais intenso e faz as pontas brilharem, então use o nome só como referência solta."
+        }
+      }
+    },
+    {
+      "id": "montipora-digitata--contraband-digitata",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "green",
+        "orange",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Contraband Digitata",
+            "Contraband Montipora"
+          ],
+          "summary": "A grafted piece: red to red-orange digitata and bright green digitata joined into one colony, so whole branches or patches are red or green.",
+          "description": "Contraband is not a single colour form but a graft: a red digitata and a green digitata are fused together on one frag or colony, and the two keep their own colours as they grow. Some branches are entirely red-orange and others entirely green, and where the two tissues meet they form irregular patches along the same branch; tips are often pink or pale. Because each colour is its own coral, the balance between red and green shifts as one side outgrows the other, and a frag cut from one side is just plain red or plain green digitata. Forest Fire, by contrast, is one coral with green only at the tips. Lighting changes the colours a lot, so judge the coral more than the name."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Contraband Digitata",
+            "Montipora Contraband"
+          ],
+          "summary": "Uma peça enxertada: digitata vermelha a vermelho-alaranjada e digitata verde viva unidas numa só colônia, com galhos ou manchas vermelhos ou verdes.",
+          "description": "A Contraband não é uma forma de cor única, e sim um enxerto: uma digitata vermelha e uma digitata verde são fundidas no mesmo frag ou colônia, e cada uma mantém sua cor ao crescer. Alguns galhos são inteiramente vermelho-alaranjados e outros inteiramente verdes, e onde os dois tecidos se encontram formam manchas irregulares no mesmo galho; as pontas costumam ser rosadas ou claras. Como cada cor é um coral diferente, o equilíbrio entre vermelho e verde muda conforme um lado cresce mais que o outro, e um frag cortado de um só lado é apenas uma digitata vermelha ou verde comum. Já a Forest Fire é um único coral, com verde só nas pontas. A iluminação muda muito as cores, então avalie mais o coral do que o nome."
+        }
+      }
+    },
+    {
+      "id": "montipora-digitata--green-digitata",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "white",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Digitata",
+            "Nuclear Green Montipora"
+          ],
+          "summary": "Bright neon green to yellow-green branches covered in green polyps, with white to pale blue growing tips.",
+          "description": "Also sold as Nuclear Green. It is a uniformly neon green to yellow-green branching coral, with the polyps the same colour as the tissue and the growing tips white or pale blue. There is no red or orange anywhere, unlike Forest Fire, Contraband and Bubblegum. Colour intensity shifts with the lighting, and strain names like this one are trade names used loosely, so judge the coral itself rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Green Digitata",
+            "Montipora Nuclear Green"
+          ],
+          "summary": "Galhos verde-neon a verde-amarelados cobertos de pólipos verdes, com pontas de crescimento brancas a azul-claras.",
+          "description": "Também vendida como Nuclear Green. É um coral ramificado uniformemente verde-neon a verde-amarelado, com pólipos da mesma cor do tecido e pontas de crescimento brancas ou azul-claras. Não há vermelho nem laranja, ao contrário da Forest Fire, da Contraband e da Bubblegum. A intensidade da cor varia com a iluminação, e nomes de linhagem como este são comerciais e usados de forma livre, então avalie o coral em si e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "montipora-digitata--bubblegum",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "pink",
+        "red",
+        "green",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Bubblegum Montipora"
+          ],
+          "summary": "Orange to pinkish-red branches dotted with pink to lavender polyps, with white, green or blue tips.",
+          "description": "Bubblegum is a trade name for a pink-cast Montipora digitata sold as aquacultured frags; several sellers label it M. samarensis instead, and one sells it as M. danae. Its orange to pinkish-red branches are dotted with pink to lavender polyps, giving a speckled pink look, and the tips vary from white and cream to green or blue, sometimes with green patches just below them. Many sellers list it, also as Bubble Gum Digi, and one calls it Aussie Bubblegum. It is kept like other M. digitata and is close to Forest Fire, though its polyps read pinker. The name is a loose label and lighting changes the colours."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Montipora Bubblegum"
+          ],
+          "summary": "Galhos laranja a vermelho-rosados pontilhados de pólipos rosa a lilás, com pontas brancas, verdes ou azuis.",
+          "description": "Bubblegum é o nome comercial de uma Montipora digitata de tom rosado vendida em frags de aquicultura; vários lojistas a identificam como M. samarensis, e um a vende como M. danae. Os galhos laranja a vermelho-rosados são pontilhados de pólipos rosa a lilás, o que dá um aspecto rosado salpicado, e as pontas variam de branco e creme a verde ou azul, às vezes com manchas verdes logo abaixo. Muitos lojistas vendem, também como Bubble Gum Digi, e um a chama de Aussie Bubblegum. É mantida como as outras M. digitata e lembra a Forest Fire, mas os pólipos puxam mais para o rosa. O nome é um rótulo solto e a iluminação muda as cores."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

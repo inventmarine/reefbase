@@ -1,0 +1,118 @@
+{
+  "id": "clibanarius-tricolor",
+  "profile": "curated",
+  "scientific_name": "Clibanarius tricolor",
+  "authority": "(Gibbes, 1850)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Blue Leg Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Legged Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-pata-azul",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 367527,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Clibanarius"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dwarf Blue Leg Hermit Crab"
+      ],
+      "summary": "Tiny Caribbean hermit crab sold by the dozen as clean-up crew; grazes algae and detritus among rocks and corals.",
+      "description": "Probably the most widely sold hermit crab in the reef hobby, this little Caribbean species has been part of the standard clean-up crew since reef tanks became popular, often bought in groups of ten or twenty. It lives in huge numbers on shallow rubble and seagrass flats from Florida to Brazil, where it grazes the film of algae and debris that covers every surface. In the aquarium it reaches crevices and coral bases that snails cannot, and it stays small enough not to topple anything. It is often confused with the other dwarf hermits sold in clean-up packs, the red-legged, yellow-footed and zebra hermits.",
+      "care": "Easy and suited to beginners, in reef or fish-only tanks from about 20 litres; keep roughly one per 20 litres so there is enough algae and detritus. All specimens are wild-collected. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. What most often goes wrong is a shortage of shells: a hermit that needs a bigger home may kill a snail to take its shell. Acclimate slowly by drip and never use copper in its tank.",
+      "feeding": "Grazes film algae, hair algae and detritus, and picks up leftover food. In a clean tank, add a pinch of sinking pellets or a small piece of nori two or three times a week so it does not starve. Feeding is rarely a problem.",
+      "behaviour": "Peaceful toward fish, corals and shrimp. Several can live together, though they squabble over shells and may kill one another when shells run short. They scramble over rocks day and night. Larvae are planktonic and it is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-pata-azul"
+      ],
+      "summary": "Ermitão minúsculo do Caribe vendido às dúzias para a equipe de limpeza; pasta algas e detritos entre rochas e corais.",
+      "description": "Provavelmente o ermitão mais vendido no aquarismo marinho, esta pequena espécie caribenha faz parte da equipe de limpeza padrão desde que os aquários reef se popularizaram, muitas vezes comprada em grupos de dez ou vinte. Vive em grandes números em fundos rasos de cascalho e pradarias marinhas da Flórida ao Brasil, pastando o filme de algas e sujeira que cobre todas as superfícies. No aquário alcança fendas e bases de corais onde os caramujos não chegam, e continua pequeno demais para derrubar qualquer coisa. É confundido com os outros ermitões-anões vendidos nos kits de limpeza, como os de pata vermelha, pata amarela e zebra.",
+      "care": "Fácil e indicado para iniciantes, em aquários reef ou só de peixes a partir de uns 20 litros; mantenha cerca de um a cada 20 litros para haver alga e detrito suficientes. Todos os exemplares vêm da natureza. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é faltar concha: um ermitão que precisa de casa maior pode matar um caramujo para tomar a concha dele. Aclimate devagar, por gotejamento, e nunca use cobre no aquário.",
+      "feeding": "Pasta alga filamentosa, filme de algas e detritos, e aproveita as sobras de comida. Num aquário muito limpo, ofereça uma pitada de ração afundante ou um pedacinho de nori duas ou três vezes por semana para ele não passar fome. Alimentação raramente é problema.",
+      "behaviour": "Pacífico com peixes, corais e camarões. Vários podem viver juntos, embora briguem por conchas e possam se matar quando elas faltam. Andam pelas rochas de dia e de noite. As larvas são planctônicas e a espécie não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "clibanarius-tricolor-hero-01",
+      "role": "hero",
+      "file": "media/clibanarius-tricolor/hero-01-7a3a9c9c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dwarf Blue Leg Hermit Crab (Clibanarius tricolor) on live rock in a reef aquarium.",
+        "pt-BR": "Ermitão-pata-azul (Clibanarius tricolor) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

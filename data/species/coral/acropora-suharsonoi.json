@@ -1,0 +1,108 @@
+{
+  "id": "acropora-suharsonoi",
+  "profile": "curated",
+  "scientific_name": "Acropora suharsonoi",
+  "authority": "Wallace, 1994",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 288251,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "maricultured",
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora suharsonoi"
+      ],
+      "summary": "Indonesian Acropora described in 1994, sold mainly as maricultured frags from Bali. Demanding SPS coral for stable reef tanks.",
+      "description": "A comparatively recent addition to the genus: Carden Wallace described it in 1994, naming it after the Indonesian coral researcher Suharsono. Its known range is small and lies in the central Indo-Pacific, centred on Indonesia. Specimens on sale are mostly maricultured frags from Bali, sometimes offered as deepwater colonies. For reef keepers it is one more option among the many branching Acropora, valued for the colour of farmed lines; little is published about its life in the wild beyond its description and range.",
+      "care": "For experienced reef keepers with a mature, stable SPS tank of 150 litres or more. Maricultured frags have already grown under farm conditions and settle in more easily than wild colonies, but they still need acclimation: start them in moderate light and raise it over a few weeks to about 200 to 350 PAR. Give moderate to strong, changing flow and keep at least 15 cm from other corals. As with other Acropora, steady alkalinity, calcium and magnesium and low but measurable nutrients are what decide success; sudden swings cause tissue loss within days.",
+      "feeding": "It depends mainly on light. Fine particulate coral foods, rotifers or copepods a few times a week can support growth, as long as nitrate and phosphate stay low.",
+      "behaviour": "Peaceful, with no sweeper tentacles; it is easily stung by more aggressive corals. In the aquarium it is propagated by cutting branch frags, which is how farms in Indonesia produce it.",
+      "colour": "Green, tan or yellowish branches in farmed colonies, usually with paler growing tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora suharsonoi"
+      ],
+      "summary": "Acropora indonésia descrita em 1994, vendida principalmente como frags de maricultura de Bali. Coral SPS exigente para aquários estáveis.",
+      "description": "Uma adição relativamente recente ao gênero: Carden Wallace a descreveu em 1994 e lhe deu o nome do pesquisador indonésio de corais Suharsono. A área de ocorrência conhecida é pequena e fica no Indo-Pacífico central, com centro na Indonésia. Os exemplares à venda são em geral frags de maricultura de Bali, às vezes oferecidos como colônias de águas profundas. Para os aquaristas, é mais uma opção entre as muitas Acropora ramificadas, apreciada pela cor das linhagens cultivadas; pouco se publicou sobre sua vida na natureza além da descrição e da distribuição.",
+      "care": "Para aquaristas experientes com um aquário de SPS maduro e estável, a partir de 150 litros. Frags de maricultura já cresceram em condições de fazenda e se adaptam com mais facilidade do que colônias selvagens, mas ainda precisam de aclimatação: comece com luz moderada e aumente ao longo de algumas semanas até cerca de 200 a 350 de PAR. Ofereça fluxo de moderado a forte e variável e deixe pelo menos 15 cm de outros corais. Como nas outras Acropora, o que decide o sucesso é alcalinidade, cálcio e magnésio estáveis e nutrientes baixos, mas mensuráveis; oscilações bruscas causam perda de tecido em poucos dias.",
+      "feeding": "Depende principalmente da luz. Alimentos particulados finos para corais, rotíferos ou copépodes algumas vezes por semana podem ajudar no crescimento, desde que nitrato e fosfato fiquem baixos.",
+      "behaviour": "Pacífica e sem tentáculos varredores; é facilmente queimada por corais mais agressivos. No aquário é propagada cortando frags de ramos, que é como as fazendas na Indonésia a produzem.",
+      "colour": "Ramos verdes, castanho-claros ou amarelados nas colônias cultivadas, em geral com pontas de crescimento mais claras."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

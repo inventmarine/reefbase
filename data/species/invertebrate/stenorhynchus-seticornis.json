@@ -1,0 +1,142 @@
+{
+  "id": "stenorhynchus-seticornis",
+  "profile": "curated",
+  "scientific_name": "Stenorhynchus seticornis",
+  "authority": "(Herbst, 1788)",
+  "rank": "species",
+  "family": "Inachoididae",
+  "other_names": [
+    {
+      "name": "Arrow Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowline Arrow Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Caranguejo-aranha",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Caranguejo-flecha",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-aranha",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Cangrejo flecha",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 421957,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenorhynchus"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pest_control",
+      "conspecific_aggressive",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Arrow Crab",
+        "Yellowline Arrow Crab"
+      ],
+      "summary": "Long-legged Atlantic spider crab that hunts bristle worms at night; keep one per tank, away from feather dusters, small shrimp and tiny fish.",
+      "description": "The arrow crab has a job description most reef keepers know before they ever see one: it is the crab people buy to hunt bristle worms. It picks them out of the rockwork at night with its slender claws, and few other animals do that as thoroughly. In the Caribbean and along the coast of Brazil it lives on rocky reefs and wrecks, often sheltering under the tentacles of large anemones or among sponges, where divers find it picking at the reef like a slow, careful spider. That same appetite is the catch: it does not stop at worms, and feather dusters, small shrimp and small sleeping fish are all on its menu once it grows. It is often confused with the Panamic arrow crab, Stenorhynchus debilis, and with the eastern Atlantic Stenorhynchus lanceolatus.",
+      "care": "A hardy crab that suits a beginner, but only in the right tank: 100 litres or more of mature rockwork, with tankmates that are too big to be caught. Nearly all are collected from the wild. Keep one per tank; two arrow crabs fight, and the loser often loses legs. Lost legs grow back over the next few moults. It moults every few weeks and the empty shell looks like a dead crab; leave it, and the crab will be hiding nearby. The thing that most often goes wrong is the choice of tankmates: feather dusters, small cleaner and peppermint shrimp, and small gobies or blennies that sleep in the open are eventually eaten. Like all crustaceans it dies from copper, so never use copper in its tank, and acclimate it slowly by drip.",
+      "feeding": "An opportunistic scavenger and hunter. Bristle worms and leftovers are not enough to keep it fed, so give sinking pellets, frozen mysis or a chopped seafood mix two or three times a week, dropped near it after the lights go out. A well-fed arrow crab is less likely to hunt your shrimp. Feeding difficulties are rare.",
+      "behaviour": "Mostly active at dusk and at night, when it walks slowly over the rock probing every crevice. It ignores large fish and most corals, but it is aggressive toward other arrow crabs and can kill small crustaceans and small fish. Females carry orange eggs under the abdomen, and the larvae drift in the plankton; they are not raised in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo-aranha",
+        "Caranguejo-flecha"
+      ],
+      "summary": "Caranguejo-aranha de pernas longas do Atlântico que caça vermes-de-fogo à noite; mantenha um por aquário, longe de espirógrafos, camarões pequenos e peixinhos.",
+      "description": "O caranguejo-aranha tem uma fama que quase todo aquarista conhece antes mesmo de ver um: é o caranguejo que se compra para caçar vermes-de-fogo (poliquetas). Ele tira os vermes das rochas à noite com as pinças finas, e poucos animais fazem esse serviço com tanto cuidado. No Caribe e no litoral brasileiro vive em costões, recifes e naufrágios, muitas vezes abrigado sob os tentáculos de anêmonas grandes ou entre esponjas, onde os mergulhadores o encontram vasculhando o recife como uma aranha lenta. O problema é que o apetite não para nos vermes: espirógrafos, camarões pequenos e peixinhos que dormem expostos também entram no cardápio quando ele cresce. É frequentemente confundido com o caranguejo-flecha do Pacífico, Stenorhynchus debilis, e com o Stenorhynchus lanceolatus, do Atlântico oriental.",
+      "care": "Um caranguejo resistente, bom para iniciantes, desde que o aquário seja adequado: 100 litros ou mais, com rocha viva madura e companheiros grandes demais para serem caçados. Quase todos os exemplares vêm da natureza. Mantenha só um por aquário; dois caranguejos-aranha brigam, e o perdedor costuma perder pernas, que voltam a crescer nas mudas seguintes. Ele troca o exoesqueleto a cada poucas semanas e deixa uma casca vazia que parece um caranguejo morto; não retire o animal, ele estará escondido por perto. O erro mais comum é a escolha dos companheiros: espirógrafos, camarões cleaner e peppermint pequenos e gobies ou blênios que dormem fora da toca acabam virando comida. Como todo crustáceo, morre com cobre: nunca use cobre no aquário dele e faça a aclimatação lenta, por gotejamento.",
+      "feeding": "Necrófago e caçador oportunista. Os vermes e as sobras não bastam, então ofereça ração afundante, mysis congelado ou um mix de frutos do mar picados duas ou três vezes por semana, perto dele, depois que as luzes apagam. Bem alimentado, ele caça menos os camarões do aquário. Problemas de alimentação são raros.",
+      "behaviour": "Mais ativo ao entardecer e à noite, quando anda devagar pelas rochas sondando cada fenda. Ignora peixes grandes e a maioria dos corais, mas é agressivo com outros caranguejos-aranha e pode matar crustáceos pequenos e peixinhos. As fêmeas carregam ovos laranja sob o abdômen, e as larvas vivem no plâncton; não são criadas em aquário doméstico."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "stenorhynchus-seticornis-hero-01",
+      "role": "hero",
+      "file": "media/stenorhynchus-seticornis/hero-01-ad85b4e7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Arrow Crab (Stenorhynchus seticornis) on live rock in a reef aquarium.",
+        "pt-BR": "Caranguejo-aranha (Stenorhynchus seticornis) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "antigravity-image-generator",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

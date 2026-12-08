@@ -1,0 +1,259 @@
+{
+  "id": "acropora-millepora",
+  "profile": "curated",
+  "scientific_name": "Acropora millepora",
+  "authority": "(Ehrenberg, 1834)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207023,
+  "other_names": [
+    {
+      "name": "Millepora Acro",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Millepora",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "maricultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "pink",
+    "orange",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 500
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Millepora Acropora"
+      ],
+      "summary": "Compact, fast-growing branching Acropora from shallow reef flats, sold in many colour strains. One of the more forgiving acros for a stable SPS tank.",
+      "description": "Few corals have been studied as closely as this one. Researchers use it to follow how coral larvae choose where to settle, how corals respond to heat and how they take up their symbiotic algae. Its larvae prefer vertical surfaces and crusts of coralline algae, and experiments showed that the strain of algae present nearby changes where they settle, even before the larvae have taken any algae in. In the wild it is a common coral of shallow water, mostly on reef flats between 2 and 12 m, from the Red Sea and East Africa to Japan and Australia. The IUCN Red List rates it Near Threatened, because shallow reef-flat corals are exposed to bleaching and disease. Reef keepers value it as one of the Acropora that adapts best to aquarium life: aquacultured colonies grow quickly into compact clumps, and it is sold under many strain names, such as Pink Stardust and Royal Flush. Its name is easily confused with Millepora, the fire corals, which are hydrozoans and not related.",
+      "care": "A good first Acropora for a keeper who already runs a stable SPS tank of 150 litres or more. Aquacultured frags are widely available and settle in far better than wild colonies. Give it strong light, about 250 to 500 PAR, and moderate to strong, turbulent flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 15 cm to its neighbours, and raise new frags to full light over a few weeks. The most common problem is a sudden change in alkalinity or temperature, which can make it lose tissue from the base. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the products of its symbiotic algae and needs no target feeding. Fine coral foods, rotifers, copepods or phytoplankton in small amounts help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals, so give it space. The polyps extend in good flow and more at night. In the wild it spawns once a year together with other Acropora; in the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Green, pink, orange or blue tissue, often green with orange or pink tips; polyps in contrasting shades."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora millepora"
+      ],
+      "summary": "Acropora ramificada e compacta de platôs rasos, cresce rápido e tem muitas linhagens de cor. Uma das acros mais tolerantes para um aquário SPS estável.",
+      "description": "Poucos corais foram tão estudados quanto este. Pesquisadores o usam para entender como as larvas de coral escolhem onde se fixar, como os corais reagem ao calor e como adquirem suas algas simbiontes. As larvas preferem superfícies verticais e crostas de algas coralinas, e experimentos mostraram que a linhagem de alga presente no local muda onde elas se fixam, mesmo antes de as larvas absorverem qualquer alga. Na natureza é um coral comum de águas rasas, sobretudo em platôs recifais entre 2 e 12 m, do Mar Vermelho e da África Oriental ao Japão e à Austrália. A Lista Vermelha da IUCN o classifica como Quase Ameaçado, porque corais de platô raso ficam expostos ao branqueamento e a doenças. Os aquaristas o valorizam como uma das Acropora que melhor se adaptam ao aquário: colônias de aquicultura crescem rápido em tufos compactos, e ele é vendido com muitos nomes de linhagem, como Pink Stardust e Royal Flush. O nome é facilmente confundido com Millepora, os corais-de-fogo, que são hidrozoários e não têm parentesco com ele.",
+      "care": "Uma boa primeira Acropora para quem já mantém um aquário SPS estável a partir de 150 litros. Frags de aquicultura são fáceis de encontrar e se adaptam muito melhor que colônias selvagens. Ofereça luz forte, por volta de 250 a 500 de PAR, fluxo de moderado a forte e turbulento, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 15 cm até os vizinhos, e leve frags novos até a luz total ao longo de algumas semanas. O problema mais comum é uma mudança brusca de alcalinidade ou temperatura, que pode fazê-lo perder tecido a partir da base. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente do que suas algas simbiontes produzem e não precisa de alimentação direcionada. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton em pequenas doses ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífico. Não tem tentáculos varredores e é facilmente queimado por LPS e corais moles, então deixe espaço. Os pólipos se estendem com bom fluxo e ainda mais à noite. Na natureza desova uma vez por ano junto com outras Acropora; no aquário é propagado cortando ramos em frags.",
+      "colour": "Tecido verde, rosa, laranja ou azul, muitas vezes verde com pontas laranja ou rosa; pólipos em tons contrastantes."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-millepora--royal-flush",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "pink",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Royal Flush Acropora"
+          ],
+          "summary": "Magenta to purple branches covered in short corallites, with pale lavender to white tips and blue-tinged polyps.",
+          "description": "Royal Flush is a trade name for a pink-purple Acropora millepora sold as aquacultured frags, and it turned up with a single seller. That seller describes it as bright red to pink with purple-red polyps and says it has grown fast on their farm; the coral has dense, short corallites on magenta to purple branches, with pale lavender to white growth tips and a bluish cast on the polyps. Compared with Screamin Demon, which shares the pink-purple body, its tips stay pale rather than turning bright blue. It is kept like other A. millepora. Whether it reads red, pink or purple depends largely on the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Royal Flush"
+          ],
+          "summary": "Ramos magenta a roxos cobertos de coralitos curtos, com pontas lavanda-claro a brancas e pólipos azulados.",
+          "description": "Royal Flush é um nome comercial para uma Acropora millepora rosa-arroxeada vendida como frags de aquacultura, e apareceu com um único vendedor. Esse vendedor a descreve como vermelho a rosa vivo com pólipos vermelho-arroxeados e diz que cresceu rápido na fazenda dele; o coral tem coralitos curtos e densos sobre ramos magenta a roxos, com pontas de crescimento lavanda-claro a brancas e um tom azulado nos pólipos. Comparada à Screamin Demon, que tem o mesmo corpo rosa-arroxeado, suas pontas ficam claras em vez de azul vivo. O manejo é o mesmo de outras A. millepora. Se ela parece vermelha, rosa ou roxa depende sobretudo da iluminação."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--pink-stardust",
+      "kind": "morph",
+      "colors": [
+        "teal",
+        "pink",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Pink Stardust Acropora"
+          ],
+          "summary": "Teal to blue-green branches dotted with pink corallites and pink to lavender polyps; some pieces are pale pink to cream all over.",
+          "description": "Pink Stardust is a trade name for a green-and-pink Acropora millepora sold as aquacultured frags. Sellers describe a green base that blends into pink tips with burgundy polyps; the teal to blue-green body is studded with pink corallites and pink-lavender polyp tips, giving a speckled look, though some pieces are much paler, pink to cream all over with lavender tips. Only a couple of sellers list it, and one calls it hardy and fast growing. Unlike Royal Flush and Screamin Demon its body is green rather than purple, and care is the same as for other A. millepora. The pink can fade toward cream or deepen toward burgundy depending on the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Pink Stardust"
+          ],
+          "summary": "Ramos turquesa a verde-azulados salpicados de coralitos rosa e pólipos rosa a lavanda; algumas peças são rosa-claro a creme por inteiro.",
+          "description": "Pink Stardust é um nome comercial para uma Acropora millepora verde e rosa vendida como frags de aquacultura. Os vendedores descrevem uma base verde que passa para pontas rosa, com pólipos cor de vinho; o corpo turquesa a verde-azulado é salpicado de coralitos rosa e pólipos de ponta rosa-lavanda, num visual pontilhado, embora algumas peças sejam bem mais claras, rosa a creme por inteiro, com pontas lavanda. Só uns poucos vendedores a oferecem, e um a descreve como resistente e de crescimento rápido. Diferente da Royal Flush e da Screamin Demon, o corpo é verde e não roxo, e o manejo é o mesmo de outras A. millepora. O rosa pode desbotar para creme ou escurecer para vinho conforme a iluminação."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--heaven-and-hell",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "purple",
+        "pink",
+        "green",
+        "blue"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Heaven and Hell Acropora"
+          ],
+          "summary": "Deep red to maroon-purple branches with pink, purple or pale blue tips; some colonies are green-orange with purple tips.",
+          "description": "Heaven and Hell is a trade name for a red-and-purple Acropora millepora sold as aquacultured frags. Most pieces have thick red to maroon-purple branches with pink or lavender tips, sometimes finished in pale blue, but the range is wide: some are orange-green with purple tips, pink with teal between the branches, or purple with green polyps and bright blue tips. The scraped listings add nothing specific beyond the name, but it appears with several sellers under different prefixes and in hobby forum threads. It is kept like other A. millepora, and next to Screamin Demon it reads darker and redder. With this much spread between pieces, the name says less about colour than the coral itself, and lighting widens the gap further."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Heaven and Hell"
+          ],
+          "summary": "Ramos vermelho-escuros a roxo-vinho com pontas rosa, roxas ou azul-claro; algumas colônias são verde-alaranjadas com pontas roxas.",
+          "description": "Heaven and Hell é um nome comercial para uma Acropora millepora vermelha e roxa vendida como frags de aquacultura. A maioria das peças tem ramos grossos vermelhos a roxo-bordô com pontas rosa ou lavanda, às vezes terminando em azul-claro, mas a variação é grande: algumas são laranja-esverdeadas com pontas roxas, rosa com turquesa entre os ramos, ou roxas com pólipos verdes e pontas azul vivo. Os anúncios coletados não trazem nada específico além do nome, mas ela aparece em vários vendedores, com prefixos diferentes, e em tópicos de fórum. O manejo é o mesmo de outras A. millepora e, ao lado da Screamin Demon, ela parece mais escura e mais vermelha. Com tanta diferença entre peças, o nome diz menos sobre a cor do que o próprio coral, e a iluminação aumenta ainda mais essa distância."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--nuclear-green",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Nuclear Green Acropora"
+          ],
+          "summary": "Neon lime-green all over, with long green polyps that give the branches a fuzzy look; frag bases can show blue.",
+          "description": "Nuclear Green is a trade name for an all-green Acropora millepora sold as aquacultured frags, tagged as a new release by the one seller that lists it. Branches and polyps are a vivid lime to yellow-green, and the polyps extend so far that the branches look furry; the tips stay green rather than taking a contrasting colour, and frag bases can show blue-green. Little else is published about it, and a coral sold as Nuclear Green Tenuis also exists, so the name is not tied to one species. It is kept like other A. millepora. Green this intense depends heavily on the lighting and can look yellower under white light."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Nuclear Green"
+          ],
+          "summary": "Verde-limão neon por inteiro, com pólipos verdes longos que deixam os ramos com aspecto felpudo; a base dos frags pode mostrar azul.",
+          "description": "Nuclear Green é um nome comercial para uma Acropora millepora toda verde vendida como frags de aquacultura, marcada como lançamento pelo único vendedor que a anuncia. Ramos e pólipos são verde-limão a verde-amarelado vivo, e os pólipos se estendem tanto que os ramos parecem peludos; as pontas continuam verdes, sem cor contrastante, e a base dos frags pode mostrar verde-azulado. Pouco mais se publica sobre ela, e existe também um coral vendido como Nuclear Green Tenuis, então o nome não está preso a uma só espécie. O manejo é o mesmo de outras A. millepora. Um verde tão intenso depende muito da iluminação e pode parecer mais amarelado sob luz branca."
+        }
+      }
+    },
+    {
+      "id": "acropora-millepora--screamin-demon",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "red",
+        "purple",
+        "blue",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Screamin Demon Acropora"
+          ],
+          "summary": "Hot pink to red branches with pale or bright blue to teal tips; one colony shows orange-yellow polyps on a red body.",
+          "description": "Screamin Demon is a trade name for a hot pink to red Acropora millepora sold as aquacultured frags; little is published about it beyond the name and its species label, and it turned up with a single seller. The branches are pink-magenta to deep red, with tips ranging from pale lavender to bright blue and teal, and some pieces are a warmer red with orange to yellow polyps. Compared with Royal Flush it is pinker with bluer tips, and it is lighter and pinker than Heaven and Hell. It is kept like other A. millepora, and its reds and blues swing noticeably with the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Screamin Demon"
+          ],
+          "summary": "Ramos rosa-choque a vermelhos com pontas azul-claro a azul vivo ou turquesa; uma colônia mostra pólipos amarelo-alaranjados sobre o corpo vermelho.",
+          "description": "Screamin Demon é um nome comercial para uma Acropora millepora rosa-choque a vermelha vendida como frags de aquacultura; pouco se publica sobre ela além do nome e do rótulo da espécie, e ela apareceu com um único vendedor. Os ramos vão de rosa-magenta a vermelho-escuro, com pontas de lavanda-claro a azul vivo e turquesa, e algumas peças são de um vermelho mais quente com pólipos laranja a amarelos. Comparada à Royal Flush é mais rosa e tem pontas mais azuis, e é mais clara e mais rosa que a Heaven and Hell. O manejo é o mesmo de outras A. millepora, e os vermelhos e azuis variam bastante com a iluminação."
+        }
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@ argument-hint: <species-id> [--text-only | --photo-only | --web-photos-only | --
 Create the ReefBase profile for species `$ARGUMENTS` (a baseline id; it may be an old genus name).
 
 The output is `data/species/<group>/<id>.json` (valid against `site/schema/species.schema.json`)
-and `site/media/<id>/hero-01-<hash8>.webp` (the content hash in the name changes the URL when a photo is replaced). Work in the order below. Stop and report if a step fails.
+and `site/media/<id>/hero-01-<hash8>.webp` (the content hash in the name changes the URL when a photo is replaced). Work in the order below, except that step 6 (web photos) runs before step 5 (photo), because the hero reference comes from the web photos. Stop and report if a step fails.
 
 ## 0. Preconditions
 
@@ -15,6 +15,10 @@ and `site/media/<id>/hero-01-<hash8>.webp` (the content hash in the name changes
 - The image step needs `GEMINI_API_KEY`. Fetch it only inline in the command that uses it:
   `GEMINI_API_KEY=$(gcloud secrets versions access latest --secret=GEMINI_API_KEY --project=$REEFBASE_GEMINI_PROJECT --account=$REEFBASE_GEMINI_ACCOUNT) python3 tools/photo/generate.py ...`
   Never write the key to a file or print it.
+- The web-photo and video searches need `SERP_API_KEY`. It lives in the macOS Keychain (service `SERP_API_KEY`), so
+  every worktree can read it; fetch it only inline:
+  `SERP_API_KEY=$(security find-generic-password -s SERP_API_KEY -w) python3 tools/web_photos/search.py ...`
+  Never copy it into a `.env`, a file or the output.
 
 ## 1. Context
 
@@ -58,7 +62,7 @@ Decide every structured field from the evidence plus your own knowledge of the s
 - Never create a variant record without its own hero photo in `media`. The site must never show a text-only variant
   (a name and a summary with no photo). Juveniles, sexes, colour forms and localities without a photo go in the species
   text and, when there are at least 2 good web photos, as a chip in the Variants carousel (step 6), never in `variants`.
-  Named zoanthid strains are the only exception (see step 6). When a photo-less variant turns up in an existing record,
+  Named zoanthid, Acropora and Montipora strains are the only exceptions (see step 6). When a photo-less variant turns up in an existing record,
   remove it and alias its id to the species in `site/data/aliases.json`.
 - Variants use the name hobbyists search for: a generic phenotype name (black, snowflake, misbar, longfin...) or an
   established hobby nickname (Black Ice, Frostbite, Lightning, Forest Fire). Drop ® and ™, shop or breeder prefixes,
@@ -113,44 +117,77 @@ Write `content.en` and `content.pt-BR`: `common_names`, `summary`, `description`
 
 ## 5. Photo
 
+**Fish: use the `reefbase-fish-hero` skill instead of everything below** (`/reefbase-fish-hero <id>`, after step 6).
+It makes the 4:3 hero from the curated web photos, fully automated. It runs in pair mode (male above, female below)
+when the curated photos have both sexes and they look clearly different, and in single mode otherwise. It picks its
+own photos, makes one image (at most two), checks it itself and publishes it (record, `site/data/fish.json`,
+`update_api.py`). There is no before/after sheet and no wait for a go: the user decided on 2026-12-08 that fish heroes
+are automated and reviewed afterwards. Put its report (mode, photos chosen, generations, drifts) in the step 9 report.
+If it can't make a hero (no curated photos), the page keeps no hero and shows its first web photo.
+
+Everything below in this step applies to the other groups (corals, anemones, invertebrates, macroalgae).
+
 The photo component is `tools/photo/generate.py`. It takes the subject facts, a style id and reference photos.
+Run step 6 (web photos) first: the hero is generated from the best screened web photo.
+
+Two styles:
+- `reference-rephoto` (the default for macroalgae, corals, anemones and any organic, irregular subject where
+  generated catalog portraits look like plastic decor): the best real photo of the species is the only reference,
+  and the result is a new, super-realistic photo that stays close to it: same growth form, density, shapes,
+  texture and true colours, with the composition mirrored, the camera moved slightly and the background replaced
+  by a clean reef tank. The style sets `subject_ref_mode: faithful`.
+- `catalog-hero` (shrimp and other mobile invertebrates; fish use `reefbase-fish-hero`, above): `--style-ref` for the look, `--subject-ref` for anatomy only.
 
 1. Write `$REEFBASE_PRIVATE_DIR/profile-work/<id>/subject.json` (format in the `generate.py` docstring):
-   - `appearance`: start with body proportions in numbers (for example "about 5 times as long as deep, head no
-     deeper than the body"), then the exact visual facts for the group (see the `generate.py` docstring): counts and
-     positions of bars, spots, legs and antennae; fin, tentacle or polyp shapes; spine counts where they tell similar
-     species apart. For corals, anemones and clams give the daylight colours, because reference photos are blue-lit.
-   - `scene`: the habitat cue from the style guide (sand for bottom-dwellers, host anemone for clownfish, rock for corals).
-     For corals, anemones, clams and bottom-dwelling fish, ask for bare rock or sand around the subject, with no other
-     corals or polyps in the foreground.
+   - `appearance`: start with proportions in numbers, then the exact visual facts for the group (counts and positions
+     of bars, spots, legs and antennae; fin, tentacle, polyp, frond, branch, bladder or segment shapes; daylight colours).
+   - `scene`: the habitat cue (sand or bare rock for sessile subjects and bottom-dwellers, host anemone for clownfish),
+     with nothing else in the foreground.
    - `avoid`: the mistakes that would turn the image into a look-alike species or a morph, plus the group's usual
-     defects (antennae past the frame edge for shrimp, bare skeleton for corals).
+     defects.
    - Long-antenna animals (shrimp): put the framing in the first `--note`: body at about 40–50 % of the frame width in
      the lower half, antennae arching back over the body and fully inside the frame, head pointing right.
-2. References (look at every image before choosing):
-   - `--style-ref`: 2 images of animals with the same body plan as the subject (long and low, deep-bodied, shrimp,
-     coral colony...). Prefer `catalog_hero_refs` of that body plan; use `style_ref_candidates` only when they match the
-     style guide (side view, daylight, no text, no hands). Never use an image of the subject species, even under
-     another id or genus name, and never a hero of a close look-alike (another species in the same genus or subgroup
-     with a similar shape), because the result becomes a near-copy of it.
-   - `--subject-ref`: 2 different images from `subject_ref_candidates` that show the standard form clearly, from the side
-     for fish and crustaceans. `context.py` already leaves out the style source and near-identical photos.
-     Never use a listing that shows a different species from the one it is filed under.
-3. Run `generate.py --style catalog-hero --n 1 --out $REEFBASE_PRIVATE_DIR/profile-work/<id>/photos` (one image per round).
-   The default model is Nano Banana 2.1 (`gemini-nano-banana-2.1`, 2K).
-4. Review every candidate. Reject it for:
-   - wrong anatomy: counts of bars, spots, legs or antennae; fin, tentacle or tip shapes; a look-alike species;
-   - anything cut off by the frame edge, including antennae and tail tips;
-   - the wrong view for the group (style guide, "Per group");
-   - a second animal or coral in focus, text, hands, or blue-only light.
-   The similarity score and `near_copy` flag are information for the review, not a reason to reject.
+2. Choose the reference (`reference-rephoto`):
+   - Make a contact sheet of the screened keeps for each species (`DIR/<id>/screen-numbers.json` and `DIR/<id>/thumbs/`,
+     with the tile number on each thumbnail; a thumbnail's file name is the start of the candidate's `tbn`), and look at it.
+   - Pick the best one: no logo, watermark or text overlay; sharp; the subject fills a good part of the frame and is
+     clearly shown in its typical, standard form; daylight colours preferred. Prefer an aquarium photo to a cut-out
+     on white, and a large original to a small one.
+   - Download the full-size original into its own folder, `$REEFBASE_PRIVATE_DIR/profile-work/_refs-<batch>/`
+     (`curl -sL -A 'Mozilla/5.0'`; Python's `urllib` fails on some certificates), convert it to JPEG (max 2048 px) with
+     `python3 -I` and PIL, and look at it at full size: watermarks are often invisible on the thumbnail. If it has
+     one, pick the next photo.
+   - If the best original is small (under about 600 px) or shows only part of the form, add a second reference
+     (two `--subject-ref`), and say in the `--note` which features both share.
+   - Never edit, crop, flip or clean the reference itself; it is only sent to the generator.
+3. Generate all heroes of a batch with one `tools/photo/batchgen.py` manifest (JSONL, one job per species:
+   `{"subject": ".../subject.json", "out": ".../photos-rN", "style": "reference-rephoto", "subject_ref": ["..."], "n": 1}`),
+   with no `style_ref`. Generate one image per species (`"n": 1`), never a sample to choose from. Run `--dry-run`
+   first; 10 images or fewer run in realtime, more go to the Batch API (half price, minutes to hours). An image the user supplies goes in as it is (point 7).
+4. Make a before/after contact sheet: for each species the reference on the left and the candidate on the right,
+   labelled with the similarity to the reference and to its left-right mirror (`similarity` and `dhash` in
+   `generate.py`; the tool's `near_copy` flag compares only the unmirrored reference). Review every candidate. Reject it for:
+   - wrong anatomy or growth form, or a look-alike species;
+   - an artificial look: a neat, symmetric, arranged plant on a pedestal rock, plastic decor, a 3D-render look;
+   - anything carried over from the reference that is not the organism (logo, text, jar, plug, hand, glass edge);
+   - blue-only light, a second organism in focus, text or hands.
+   The similarity scores and the `near_copy` flag are shown on the sheet for information only; they are not a
+   reason to reject, and `publish.py` does not check them.
    Framing alone is not a reason to run another round.
-5. If the candidate fails, run again with `--note` naming the defect. At most 3 rounds (3 images).
-   If the second 2.1 round still has wrong anatomy, run the third round with `--model gemini-3-pro-image` (Nano Banana Pro).
-   If none passes, publish the text only and report the defect.
-6. Publish the chosen one with
+5. Do not ask the user to review the candidates and do not wait for a go: publish every candidate that passes your
+   own review (point 7). The user decided on 2026-12-08 that heroes of every group are published first and reviewed
+   afterwards. The user reports a hero they don't like and asks for a regeneration. Put the sheet's path in the step 9 report.
+6. Rerun only what fails, with a better reference or a `--note` naming the defect, again with one image (`--n 1`).
+   If a species has more than one passing candidate (an older round, say), publish the one closest to the reference.
+   At most 3 rounds; round 3 may use `--model gemini-3-pro-image`. If none passes, the page keeps no hero (the site
+   then shows the first web photo in the photo slot), and the report says why.
+7. Publish the chosen one with
    `python3 tools/photo/publish.py <cand.webp> data/species/<group>/<id>.json --alt-en "..." --alt-pt "..."`.
-   Alt text describes what the photo shows, in one sentence.
+   Alt text describes what the photo shows, in one sentence. For an image the user supplies, convert it to WebP and
+   write a `.json` next to it (`model: "user-supplied"`, `style: "user"`, `style_version: 1`, `generated_at`, `width`,
+   `height`), then publish it the same way.
+8. Copy the updated record into `site/data/<group>.json` (replace the record with the same id), run
+   `python3 scripts/update_api.py` and `--check`, and open the page.
 
 ## 6. Variants carousel (web photos)
 
@@ -163,6 +200,7 @@ Every species gets a Variants carousel of Google Images photos, like the yellow 
   or sex forms for fish where they look different. Drop variants with fewer than 2 good photos.
 - Build straight from the screening agent's picks; the user trusts its judgement and does not review them.
   `review.py` stays available for a manual check when the user asks for one.
+- No photo with a logo, watermark or text overlay goes into a carousel, even when the screener kept it; the first photo becomes the card image.
 - If a species has fewer than 4 good photos, write no file.
 
 ### Zoanthids are managed by strain
@@ -173,9 +211,13 @@ a. **Strains, not colours.** The genus record (`zoanthus-sp`, `protopalythoa-sp`
    (Utter Chaos, Rasta, Red People Eater...) as a `morph` variant with its own page, listed on `#/zoanthid-strains`.
    Find strains in the scraped catalogs (names used by 2+ stores) and in the owner's shop; get the strain list
    approved by the user before searching. A new strain is a new variant on the genus record, never a new species.
-c0. **Strain texts describe what the photos show.** Base a strain's look on its photos (the owner's photo first,
-   then the screened web photos), compare it only with strains whose records or photos you checked, and make no claim
-   about a strain's fame, age, origin or relation to another strain unless a source says so.
+c0. **Strain texts are profiles, not photo captions.** Build each strain's about from the scraped store listings that
+   sell it (species label, colour wording, grafted or not, other names it is sold under, how many sellers list it) and
+   from the page titles of its web photos; use the photos only to confirm colours. Open with what the strain is (a
+   trade name for a <colour> <species>, or a graft of ...), then its look as a fact about the coral, then other names
+   and label disagreements, then a short caveat. Never write "the photos show", "in the photos" or any photo/picture
+   wording. Compare it only with strains whose records you read, and make no claim about a strain's fame, age, origin
+   or relation to another strain unless a source says so.
 b. **Every strain gets a Google Images search.** Each strain is a filter in `species.json` with its own query
    in `queries` ("<strain> zoanthids", or "<strain> palythoa"), so one search per strain, screened and built into the
    genus web-photo file under the morph id (variant slug with `_` for `-`). The strain page shows those photos
@@ -185,10 +227,25 @@ c. **No search budget left?** The product photos on the store pages that sell th
    can stand in: put them in the curated list with `thumb` (a small image URL) instead of `tbn`, keeping `page`,
    `site` and `title` for attribution. Drop combo packs, duplicates, circle-cropped or vignetted product shots and photos that don't show the strain's polyps.
 
+### Acropora and Montipora are managed by strain too
+
+Acropora and Montipora strains follow the zoanthid rules above (c0, b, c), with these differences:
+
+- A strain is a `morph` variant on the **species** it is sold as (Royal Flush on `acropora-millepora`, Cherry Bomb
+  on `acropora-tenuis`); a strain whose species the trade does not agree on goes on the genus record `acropora-sp`.
+  They are listed by species on `#/acropora-strains`. Montipora works the same way (Forest Fire on
+  `montipora-digitata`, genus-level strains on `montipora-sp`), listed on `#/montipora-strains`.
+- The scraped catalogs give few names used by 2+ stores (most SPS listings come from one store), so the strain list
+  is a shortlist of hobby-wide names drafted from the dumps and trimmed by the user.
+- Search queries are "<strain> <epithet> acropora" ("<strain> acropora" for genus-level strains and names that already
+  carry the nickname, such as "Oregon Blue Tort"); "<strain> montipora" for Montipora. Grafted pieces (several
+  strains joined on one frag) are not strains, unless the trade sells the graft under one established name
+  (Contraband Digitata); then its text says it is a graft and names the corals joined.
+
 ## 7. Videos
 
 Follow `tools/videos/README.md`: search with `tools/videos/search.py` (3 to 5 SerpApi searches, key in `SERP_API_KEY`,
-loaded inline like the Gemini key), then choose the videos and write `site/data/videos/<id>.json`.
+loaded inline from the Keychain, see step 0), then choose the videos and write `site/data/videos/<id>.json`.
 
 - Only videos specifically about this animal, from reputable channels, with at least one in Brazilian Portuguese
   when one passes the rules.
@@ -208,7 +265,7 @@ loaded inline like the Gemini key), then choose the videos and write `site/data/
 ## 9. Report
 
 List the decided facts that differ from the baseline, with the reason, the originality and schema results,
-the chosen photo and the number of rounds, the web photos per variant, the videos kept (or why there are none), and open questions for the user. Do not commit.
+the published photo, the number of rounds and the before/after sheet's path (for the user to check afterwards), the web photos per variant, the videos kept (or why there are none), and open questions for the user. Do not commit.
 
 ## Rules
 
@@ -232,8 +289,8 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - WoRMS family names often differ from the trade's: *Lysmata* is in Lysmatidae, hammer, frogspawn and branching octopus corals are in *Fimbriaphyllia*.
 - Branching "hammer" corals in the trade are often *Fimbriaphyllia paraancora*, a different species, not a variant.
 - The schema has no value for goby–shrimp partnerships, copper sensitivity, moulting, feeding less than daily, or coral propagation by fragging. These go in the text only.
-- The Gemini image API is paid first from the monthly Google AI Pro plan credit (US$10), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem.
-- Image cost at 2K: Nano Banana 2.1 about US$0.05, Nano Banana Pro US$0.134. In the model test 2.1 matched Pro on fish, shrimp and the hammer coral.
+- The Gemini image API is paid first from the monthly Google AI Pro plan credit (10 US dollars), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem. Credit must be bought on the project that owns the API key (find it with `gcloud services api-keys lookup`); credit on another project does not help.
+- Image cost at 2K: Nano Banana 2.1 about 5 US cents, Nano Banana Pro about 13 US cents. In the model test 2.1 matched Pro on fish, shrimp and the hammer coral.
 - No invented information, anywhere: no made-up facts, history, originators, popularity, rankings or strain relations. A claim that can't be traced to the evidence, a photo you checked or a nameable source is removed (see step 3). Before publishing, scan the texts for words like "classic", "better-known", "famous", "most common", "original" and check each one.
 - Facts in the text that are not in the evidence must be well established. Dates, counts, named studies and court cases need a source you can name (WoRMS, FishBase, a paper); otherwise leave them out.
 - Fish and invertebrate records have no `growth_rate`, `growth_form`, `aggression` or `fluorescence`; baseline values for them come from shop fields and are dropped. Anemones, corals and clams have no `venomous`.
@@ -255,6 +312,25 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Style-source photos of anthias, corals and anemones have blue-water or blue-lit black backgrounds, so they are not usable as style references.
 - The Gemini project has a monthly spend cap. HTTP 429 "rate-limited to prevent exceeding its monthly spending cap" means the cap is reached.
 - Photos supplied as references are never edited, cropped, flipped or de-watermarked into catalog images. They are only used as `--subject-ref`, and the published image is a new generation that passes the near-copy check.
+- Named Acropora and Montipora strains are variants of their species record (genus record `acropora-sp` or `montipora-sp` when the species is unsettled); see step 6, "Acropora and Montipora are managed by strain too". They get no AI image either.
 - Named zoanthid strains (*Zoanthus*, *Palythoa*) are variants of the genus record (see step 6, "Zoanthids are managed by strain"). They get no AI image; `media` only holds the owner's own photo of that strain (credit, CC BY 4.0). The variant page shows the strain's web photos under it. A known strain originator goes in the variant's `originator {name, url}`. Variant slugs equal the web-photo morph ids with `_` replaced by `-`. People Eater strains are *Palythoa*.
 - `protopalythoa-sp` was published before WoRMS's *Palythoa* name was applied, so it keeps its id and holds *Palythoa* sp.
 - The merged dump can be out of step with the published data, so `build_temp_data.py` may drop published ids and fail `update_api.py`. Then splice the curated record into its `site/data/<group>.json` (replacing the record with the same id, sorted by display name) and run `update_api.py`.
+- Text-only generations of macroalgae (catalog-hero, no real reference) look like plastic aquarium decor and were all rejected. A chosen web photo as the only `--subject-ref` with `reference-rephoto` gives realistic results in one round.
+- A `--style-ref` (even a published hero) pulls `reference-rephoto` results back toward the arranged catalog look. Use no style reference with it.
+- Screening thumbnails hide watermarks. Check the full-size original of every reference before generating.
+- Species without a hero show their first web photo in the photo slot and on their cards (site behaviour), so a page with web photos is never photo-less.
+- Web-photo searches with a long base query ("<name> macroalgae aquarium") can return mostly look-alikes. If fewer than 4 photos pass, search again with the bare scientific name; `search.py` merges the new candidates into the old ones, so screen the whole set again.
+- SerpApi HTTP 429 means the plan's searches are used up. Stop searching and report it; do not retry.
+- Rewrite `tools/web_photos/species.json` with `json.dumps(d, indent=1, ensure_ascii=False)` plus a newline, or the whole file shows as changed.
+- When merging main, `tools/web_photos/species.json` and `site/data/web-photos/index.json` conflict as two lists that both grew: take main's version and add your entries. For `site/data/index.json` take main's version. Then run `update_api.py`, which also restamps the asset versions in `index.html`.
+- A giant clam's mantle shows at most two siphon openings: one round, raised exhalant siphon and one slit-shaped incurrent siphon with a fringed edge along the midline. Say so in `appearance`, `avoid` and the `note`, and count the openings on every candidate; a third hole is a rejection.
+- The display name (`common_names[0]`) is the name hobbyists use most (Teardrop Clam), not the vernacular name from Wikipedia or a paper (Noah's Giant Clam); the other goes to `other_names`.
+- A junior synonym (*Tridacna ningaloo*) goes in `synonyms`, in `other_names` with kind `former`, and in `site/data/aliases.json`. A place name in it is not a common name unless a source uses it as one.
+- When a species is not captive-bred or aquacultured, `care` says that every specimen sold is wild-collected.
+- Shop product pages: their photos almost always carry a watermark, and their descriptions can contradict their own title (a "maxima x squamosa" page describing crocea). Check that each page or article is about the same species or cross before using it; use shop facts only as evidence, never as a source to name.
+- A genus record (`rank: genus` or a name ending in "sp.") becomes a genus index page when other records share its genus: it shows the species list instead of a carousel and videos. Set its representative species in `GENUS_COVER` in `site/assets/app.js`.
+- A new subgroup needs a label in `SUB` and a position in `SECTIONS` in `site/assets/app.js`. Invertebrate bivalves: `clam` ("Tridacna clams") holds *Tridacna* and *Hippopus*; `scallop` ("Scallops") holds the file clams (Limidae) and *Spondylus*.
+- `batchgen.py` retries transient HTTP errors. A Batch API job that still stops can be picked up with `--resume <batch name>`; do not start a new batch.
+- Caulerpa: the legal status (California has banned the whole genus since 1 January 2024, Fish and Game Code §2300) and the "going sexual" risk belong in the content of every Caulerpa profile.
+- Pests and nuisance algae (bubble algae, Bryopsis, Dictyota) get no records; they appear only as hitchhiker warnings in the text.

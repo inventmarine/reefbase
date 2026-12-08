@@ -1,0 +1,105 @@
+{
+  "id": "alpheus-sp",
+  "profile": "curated",
+  "scientific_name": "Alpheus sp.",
+  "authority": "Fabricius, 1798",
+  "rank": "genus",
+  "family": "Alpheidae",
+  "other_names": [
+    {
+      "name": "Pistol Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Symbiotic Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Camarão-pistola",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 106978,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Alpheus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "hides",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Snapping Shrimp"
+      ],
+      "summary": "Pistol shrimp sold without a species name: burrowing, reef-safe scavengers known for the loud crack of their snapping claw.",
+      "description": "Snapping shrimp make one of the loudest sounds in the sea. In 2000 a team led by Michel Versluis showed in Science that the crack does not come from the claw halves striking each other: the claw shuts so fast that it shoots out a jet of water and a cavitation bubble, and the bubble's collapse makes the noise and stuns small prey. Shrimp sold simply as Alpheus sp. may belong to any of several hundred species in this genus, so their size and habits vary. Many live with watchman gobies, the nearly blind shrimp digging and maintaining a shared burrow while the goby stands guard at the entrance; others live alone or in pairs in rock and rubble. In the aquarium they are useful sand turners and a source of endless digging to watch. They are often confused with mantis shrimp when heard but not seen.",
+      "care": "Easy in a mature reef tank of 75 litres or more with a sand and rubble bed at least 5 cm deep and rockwork placed on the bottom glass before the sand goes in. All are wild-collected, and because the species is unknown, ask the seller about its adult size and whether it was caught with a goby. Keep one shrimp or a pair, ideally with a shrimp goby such as Amblyeleotris or Stonogobiops. Avoid copper and sudden salinity changes, and drip-acclimate slowly. Hawkfish, triggerfish, dottybacks and large wrasses eat small shrimp.",
+      "feeding": "Scavenges meaty leftovers and detritus. When a goby partner is present it often shares food the goby brings in. Otherwise place a small portion of frozen mysis, brine shrimp or a sinking pellet near the burrow every day or two.",
+      "behaviour": "Peaceful toward fish and corals, but it snaps at intruders in its burrow, including small shrimp and fingers. It digs constantly and can bury frags placed on the sand. In a goby partnership the shrimp keeps one antenna on the goby while outside the burrow and retreats when the goby flicks its tail. Captive breeding of trade Alpheus is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-pistola"
+      ],
+      "summary": "Camarões-pistola vendidos sem nome de espécie: escavadores reef safe, conhecidos pelo estalo alto da garra.",
+      "description": "Os camarões-pistola produzem um dos sons mais altos do mar. Em 2000, uma equipe liderada por Michel Versluis mostrou na revista Science que o estalo não vem do choque entre as partes da garra: ela fecha tão rápido que dispara um jato de água e uma bolha de cavitação, e é a implosão da bolha que faz o barulho e atordoa pequenas presas. Os camarões vendidos apenas como Alpheus sp. podem ser de qualquer uma das centenas de espécies do gênero, então o tamanho e os hábitos variam. Muitos vivem com gobies vigias: o camarão, quase cego, cava e mantém a toca compartilhada enquanto o goby fica de guarda na entrada; outros vivem sozinhos ou em casal entre rochas e cascalho. No aquário, são ótimos para revirar a areia e um espetáculo de escavação sem fim. Quando ouvidos mas não vistos, são confundidos com o tamarutaca.",
+      "care": "Fácil num aquário reef maduro a partir de 75 litros, com leito de areia e cascalho de pelo menos 5 cm e as rochas montadas no vidro do fundo antes de colocar a areia. Todos vêm da natureza e, como a espécie é desconhecida, pergunte ao vendedor o tamanho adulto e se foi coletado junto com um goby. Mantenha um camarão ou um casal, de preferência com um goby simbionte como Amblyeleotris ou Stonogobiops. Evite cobre e mudanças bruscas de salinidade, e aclimate devagar por gotejamento. Peixes-falcão (hawkfish), peixes-porco (triggers), pseudochromis e bodiões grandes comem camarões pequenos.",
+      "feeding": "Aproveita restos cárneos e detritos. Com um goby parceiro, muitas vezes divide a comida que o goby leva para a toca. Sem ele, coloque uma pequena porção de mysis, artêmia congelada ou um grânulo afundante perto da toca a cada um ou dois dias.",
+      "behaviour": "Pacífico com peixes e corais, mas estala contra invasores da toca, inclusive camarões pequenos e dedos. Cava sem parar e pode enterrar frags deixados na areia. Na parceria com o goby, o camarão mantém uma antena encostada no peixe quando sai da toca e volta para dentro quando o goby dá o alerta com a cauda. A reprodução em cativeiro dos Alpheus do comércio não está estabelecida."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

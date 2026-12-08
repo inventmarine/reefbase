@@ -1,0 +1,116 @@
+{
+  "id": "clibanarius-virescens",
+  "profile": "curated",
+  "scientific_name": "Clibanarius virescens",
+  "authority": "(Krauss, 1843)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Yellow Leg Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-pata-amarela",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208688,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Clibanarius"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Foot Hermit Crab"
+      ],
+      "summary": "Small Indo-Pacific hermit crab used as clean-up crew; grazes film algae and detritus and suits nano and larger reefs.",
+      "description": "On rocky shores from East Africa to the central Pacific, this hermit crab gathers in crowds in tide pools and under boulders, where it survives heat, waves and changing salinity at low tide. That toughness is why it travels well and settles into new aquariums easily, and why it has become a common member of clean-up crews outside the Caribbean. It spends its day climbing over rock and grazing whatever grows there. It is often confused with the blue leg hermit and other small Clibanarius sold by colour.",
+      "care": "Easy and suited to beginners, in reef or fish-only tanks from about 20 litres; keep roughly one per 20 litres so there is enough algae and detritus. All specimens are wild-collected. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. What most often goes wrong is a shortage of shells: a hermit that needs a bigger home may kill a snail to take its shell. Acclimate slowly by drip and never use copper in its tank.",
+      "feeding": "Grazes film algae, hair algae and detritus, and picks up leftover food. In a clean tank, add a pinch of sinking pellets or a small piece of nori two or three times a week so it does not starve. Feeding is rarely a problem.",
+      "behaviour": "Peaceful toward fish, corals and shrimp. Several can share a tank if spare shells are available. Active day and night. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-pata-amarela"
+      ],
+      "summary": "Ermitão pequeno do Indo-Pacífico usado na equipe de limpeza; pasta filme de algas e detritos em nanos e aquários maiores.",
+      "description": "Em costões rochosos da África Oriental ao Pacífico central, este ermitão se junta aos montes em poças de maré e debaixo de pedras, onde aguenta calor, ondas e mudanças de salinidade na maré baixa. Essa resistência explica por que ele viaja bem e se adapta fácil a aquários novos, e por que virou um membro comum da equipe de limpeza fora do Caribe. Passa o dia subindo nas rochas e pastando o que cresce nelas. É confundido com o ermitão-pata-azul e outros Clibanarius pequenos vendidos pela cor.",
+      "care": "Fácil e indicado para iniciantes, em aquários reef ou só de peixes a partir de uns 20 litros; mantenha cerca de um a cada 20 litros para haver alga e detrito suficientes. Todos os exemplares vêm da natureza. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é faltar concha: um ermitão que precisa de casa maior pode matar um caramujo para tomar a concha dele. Aclimate devagar, por gotejamento, e nunca use cobre no aquário.",
+      "feeding": "Pasta alga filamentosa, filme de algas e detritos, e aproveita as sobras de comida. Num aquário muito limpo, ofereça uma pitada de ração afundante ou um pedacinho de nori duas ou três vezes por semana para ele não passar fome. Alimentação raramente é problema.",
+      "behaviour": "Pacífico com peixes, corais e camarões. Vários podem dividir o aquário se houver conchas sobrando. Ativo de dia e de noite. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "clibanarius-virescens-hero-01",
+      "role": "hero",
+      "file": "media/clibanarius-virescens/hero-01-ad164234.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow Foot Hermit Crab (Clibanarius virescens) on live rock in a reef aquarium.",
+        "pt-BR": "Ermitão-pata-amarela (Clibanarius virescens) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

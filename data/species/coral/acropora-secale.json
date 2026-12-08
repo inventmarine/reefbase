@@ -1,0 +1,118 @@
+{
+  "id": "acropora-secale",
+  "profile": "curated",
+  "scientific_name": "Acropora secale",
+  "authority": "(Studer, 1878)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207080,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "purple",
+    "brown",
+    "green",
+    "blue",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 300,
+      "max": 500
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora secale",
+        "Secale Acropora"
+      ],
+      "summary": "Shallow-water Acropora that forms low, level-topped clumps of tapering branches. Needs strong light, strong flow and a stable SPS tank.",
+      "description": "This coral has been building reefs for a long time: its oldest fossils date back to the Pleistocene. It was described from Sri Lanka and lives in shallow water across the western Indo-Pacific, from East Africa, Chagos and Rodrigues to Thailand, Indonesia, the Philippines, Taiwan, Japan and Australia. It grows down to about 5 m on outer reef flats, reef edges, slopes and walls, where light is intense and the water moves constantly. Each colony is both male and female and spawns once a year, about six days after a full moon: in November in the Southern Hemisphere and in June in the Northern Hemisphere. Its lower branches grow longer than the upper ones, which gives a colony a flat-topped profile. For reef keepers it is a demanding but rewarding Acropora, and aquacultured frags with coloured tips are the usual way to get one.",
+      "care": "For experienced keepers with a mature, very stable SPS tank of 150 litres or more. As a reef-flat species it wants the upper part of the tank, strong light of about 300 to 500 PAR and strong, turbulent flow. Keep calcium, alkalinity and magnesium steady and raise new frags to full light over a few weeks. Give it about 15 cm to its neighbours. Choose aquacultured frags. The most common problem is instability: a swing in alkalinity or temperature can make it lose tissue from the base within days. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It relies mainly on its symbiotic algae. Fine coral foods, rotifers, copepods or phytoplankton in small amounts help growth, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. The polyps extend more at night. In the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Purple with yellow tips, pale brown with blue tips, or plain green or brown; aquacultured strains often have purple tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora secale"
+      ],
+      "summary": "Acropora de águas rasas que forma tufos baixos e de topo plano, com ramos afinando nas pontas. Exige luz forte, fluxo forte e um aquário SPS estável.",
+      "description": "Este coral constrói recifes há muito tempo: seus fósseis mais antigos datam do Pleistoceno. Foi descrito a partir de exemplares do Sri Lanka e vive em águas rasas por todo o Indo-Pacífico ocidental, da África Oriental, Chagos e Rodrigues até a Tailândia, a Indonésia, as Filipinas, Taiwan, o Japão e a Austrália. Cresce até cerca de 5 m em platôs recifais externos, bordas, encostas e paredões, onde a luz é intensa e a água está sempre em movimento. Cada colônia é ao mesmo tempo macho e fêmea e desova uma vez por ano, cerca de seis dias depois da lua cheia: em novembro no Hemisfério Sul e em junho no Hemisfério Norte. Os ramos de baixo crescem mais que os de cima, o que dá à colônia um perfil de topo plano. Para o aquarista é uma Acropora exigente, mas compensadora, e frags de aquicultura com pontas coloridas são o caminho normal para tê-la.",
+      "care": "Para aquaristas experientes com um aquário SPS maduro e muito estável, a partir de 150 litros. Como espécie de platô recifal, quer a parte alta do aquário, luz forte de cerca de 300 a 500 de PAR e fluxo forte e turbulento. Mantenha cálcio, alcalinidade e magnésio estáveis e leve frags novos até a luz total ao longo de algumas semanas. Deixe uns 15 cm até os vizinhos. Prefira frags de aquicultura. O problema mais comum é a instabilidade: uma oscilação de alcalinidade ou temperatura pode fazê-la perder tecido a partir da base em poucos dias. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Depende principalmente das algas simbiontes. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton em pequenas doses ajudam no crescimento, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por LPS e corais moles. Os pólipos se estendem mais à noite. No aquário é propagada cortando ramos em frags.",
+      "colour": "Roxa com pontas amarelas, marrom-clara com pontas azuis, ou verde ou marrom lisa; linhagens de aquicultura costumam ter pontas roxas."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,296 @@
+{
+  "id": "anacropora-sp",
+  "profile": "curated",
+  "scientific_name": "Anacropora sp.",
+  "authority": "Ridley, 1884",
+  "rank": "genus",
+  "family": "Acroporidae",
+  "worms_aphia_id": 206932,
+  "other_names": [
+    {
+      "name": "Briar Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Anacropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "red",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Anacropora"
+      ],
+      "summary": "Fine-branched relatives of Acropora without a polyp at the branch tips. Faster-growing and more nutrient-tolerant than most SPS, but brittle.",
+      "description": "A close relative of Acropora that is missing the one feature Acropora is named for: the large axial corallite at the tip of every branch. Its small, scattered polyps make it look like a finely branched Montipora instead. The genus was named by Ridley in 1884, and WoRMS accepts eight species. In the wild these are corals of muddy, turbid water and soft bottoms between reefs rather than of the clear reef crest, where they form small, fragile colonies of thin branches, and the common species can spread into lawn-like patches. That background makes them more forgiving of nutrients than most small-polyp stony corals, and reef keepers grow them from aquacultured frags sold under strain names such as TNT, Goldenrod, Green Goblin, Tropicana, The Thing and Electric Lemonade. Records sold only as Anacropora, without a species, are covered here. They are commonly confused with Montipora and with thin-branched Acropora.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more who already keeps small-polyp stony corals. Give it moderate to strong light, about 150 to 300 PAR, and moderate to strong flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle of the rockwork, on a ledge where nothing can fall on it, with about 15 cm to its neighbours. The branches are thin and brittle, so the most common problem is breakage when the colony is moved, bumped by a fish or snail, or knocked over during maintenance. Broken pieces usually keep growing if they are glued down.",
+      "feeding": "It gets most of its energy from its symbiotic algae. Fine coral foods, rotifers, copepods or phytoplankton dosed into the water a few times a week help growth; it tolerates a little more nutrient in the water than most Acropora.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals. Its small polyps are often extended during the day. In the aquarium it is propagated by cutting or snapping off branches.",
+      "colour": "Light brown with pale tips in the wild; aquacultured strains are neon green, yellow or red, with polyps of the same or a contrasting colour."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anacropora"
+      ],
+      "summary": "Parentes da Acropora com galhos finos e sem pólipo na ponta dos galhos. Crescem mais rápido e toleram mais nutrientes que a maioria dos SPS, mas quebram fácil.",
+      "description": "Uma parente próxima da Acropora à qual falta justamente o que dá nome à Acropora: o grande coralito axial na ponta de cada galho. Os pólipos pequenos e espalhados a fazem parecer uma Montipora de galhos finos. O gênero foi descrito por Ridley em 1884, e o WoRMS aceita oito espécies. Na natureza são corais de águas turvas e lamacentas e de fundos moles entre os recifes, e não da crista do recife, onde formam colônias pequenas e frágeis de galhos finos; a espécie mais comum pode se espalhar em manchas que lembram um gramado. Essa origem as torna mais tolerantes a nutrientes que a maioria dos corais SPS, e os aquaristas as cultivam a partir de frags de aquicultura vendidos com nomes de linhagem como TNT, Goldenrod, Green Goblin, Tropicana, The Thing e Electric Lemonade. Exemplares vendidos só como Anacropora, sem espécie, ficam neste registro. São confundidas com Montipora e com Acroporas de galhos finos.",
+      "care": "Indicada para quem tem um aquário marinho estável, a partir de 100 litros, e já mantém corais SPS. Ofereça luz de moderada a forte, entre 150 e 300 de PAR, e fluxo de moderado a forte, e mantenha cálcio, alcalinidade e magnésio estáveis. Coloque-a na parte média da rocha, numa saliência onde nada possa cair sobre ela, com uns 15 cm de distância dos vizinhos. Os galhos são finos e quebradiços, então o problema mais comum é a quebra ao mover a colônia, numa batida de peixe ou caramujo ou durante a manutenção. Pedaços quebrados costumam continuar crescendo se forem colados de volta.",
+      "feeding": "Obtém a maior parte da energia das algas simbiontes. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton dosados na água algumas vezes por semana ajudam no crescimento; tolera um pouco mais de nutrientes na água que a maioria das Acroporas.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é facilmente queimada por corais LPS e corais moles. Os pólipos pequenos costumam ficar abertos durante o dia. No aquário é propagada cortando ou quebrando galhos.",
+      "colour": "Marrom-claro com pontas claras na natureza; linhagens de aquicultura são verde-neon, amarelas ou vermelhas, com pólipos da mesma cor ou contrastantes."
+    }
+  },
+  "variants": [
+    {
+      "id": "anacropora-sp--tnt",
+      "kind": "morph",
+      "colors": [
+        "red",
+        "orange",
+        "pink",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "TNT Anacropora"
+          ],
+          "summary": "Red to orange-red branches with pale pink to white tips and small polyps of the same red, on a thin, spiky branching colony.",
+          "description": "TNT is a trade name for a red Anacropora sold as aquacultured frags; some sellers list it as Anacropora sp. and others as A. forbesi, sometimes under the name Red TNT. Sellers describe a bright red body and polyps; branches are thin and spiky, solid red to orange-red with paler pink to white growth tips, and some colonies read clearly orange with cream tips while others are deep red or pinkish red. It is widely sold, often with a grower's prefix, and hobby forums discuss pieces that fade or pale in some tanks. Tropicana can also look orange but carries green polyps that TNT lacks, and care is as for other Anacropora. The name is used loosely and the red shifts a lot with lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora TNT"
+          ],
+          "summary": "Galhos vermelhos a vermelho-alaranjados com pontas rosa-claras a brancas e pólipos pequenos do mesmo vermelho, numa colônia fina e espinhosa.",
+          "description": "TNT é um nome comercial para uma Anacropora vermelha vendida como frags de aquicultura; alguns vendedores a anunciam como Anacropora sp. e outros como A. forbesi, às vezes com o nome Red TNT. Os vendedores descrevem corpo e pólipos vermelho vivo; os galhos são finos e espinhosos, vermelhos a vermelho-alaranjados por inteiro, com pontas de crescimento mais claras, rosadas a brancas, e algumas colônias ficam bem laranja com pontas creme, enquanto outras são vermelho-escuras ou vermelho-rosadas. É muito vendida, geralmente com o prefixo de um criador, e fóruns de aquarismo discutem peças que desbotam ou empalidecem em alguns aquários. A Tropicana também pode parecer laranja, mas tem pólipos verdes que a TNT não tem, e os cuidados são os de qualquer Anacropora. O nome é usado de forma solta e o vermelho muda bastante com a iluminação."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--goldenrod",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Goldenrod Anacropora"
+          ],
+          "summary": "Golden-yellow to yellow-green branches dotted with darker green to purple corallites, often with pale yellow or white tips.",
+          "description": "Goldenrod is a trade name for a golden-yellow Anacropora sold as aquacultured frags and colonies, labelled Anacropora sp. Its thin yellow to yellow-green branches are covered in small dark green, brown or purple-tinged polyp openings that give a speckled look, with paler tips and lilac rims around the polyps, and some colonies lean lime green. It is widely listed, usually with a grower's prefix and also spelled Golden Rod, and grafted Goldenrod pieces are sold too. Hobbyists who keep it report having to frag it often, in line with the fast growth of the genus. The dark speckling separates it from the smoother, lighter yellow of The Thing, but the name is applied loosely and the yellow depends on the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Goldenrod"
+          ],
+          "summary": "Galhos amarelo-dourados a amarelo-esverdeados pontilhados de coralitos verde-escuros a roxos, muitas vezes com pontas amarelo-claras ou brancas.",
+          "description": "Goldenrod é um nome comercial para uma Anacropora amarelo-dourada vendida como frags e colônias de aquicultura, anunciada como Anacropora sp. Os galhos finos, amarelos a amarelo-esverdeados, são cobertos de pequenas aberturas de pólipos verde-escuras, marrons ou arroxeadas que dão um aspecto pintado, com pontas mais claras e bordas lilás em volta dos pólipos, e algumas colônias puxam para o verde-limão. É muito anunciada, geralmente com o prefixo de um criador, também escrita Golden Rod, e há peças enxertadas de Goldenrod à venda. Aquaristas que a mantêm contam que precisam fragar com frequência, o que combina com o crescimento rápido do gênero. O pontilhado escuro a diferencia do amarelo mais liso e claro da The Thing, mas o nome é usado de forma solta e o amarelo depende da iluminação."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--green-goblin",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "blue",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Green Goblin Anacropora"
+          ],
+          "summary": "Neon to lime-green branches with small green polyps and blue to pale tips; some colonies have a pinkish base.",
+          "description": "Green Goblin is a trade name for a neon green Anacropora sold as aquacultured frags; sellers list it as Anacropora sp. or A. forbesi. It ranges from emerald to lime or yellow-green with fine branches and blue-tinged or pale growth tips, and some pieces carry a pink to lavender base below the green. Many sellers list it, sometimes with a BR prefix, and one describes it as easy-care and beginner-friendly. It is greener and less speckled than Goldenrod and less yellow than The Thing. The name is a loose label, and the green swings with the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Green Goblin"
+          ],
+          "summary": "Galhos verde-neon a verde-limão com pólipos verdes pequenos e pontas azuladas ou claras; algumas colônias têm a base rosada.",
+          "description": "Green Goblin é um nome comercial para uma Anacropora verde-neon vendida como frags de aquicultura; os vendedores a anunciam como Anacropora sp. ou A. forbesi. Vai do esmeralda ao verde-limão ou amarelo-esverdeado, com galhos finos e pontas de crescimento azuladas ou claras, e algumas peças têm a base rosa a lavanda abaixo do verde. Muitos vendedores a oferecem, às vezes com o prefixo BR, e um deles a descreve como fácil de cuidar e boa para iniciantes. É mais verde e menos pintada que a Goldenrod e menos amarela que a The Thing. O nome é um rótulo solto, e o verde varia com a iluminação."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--tropicana",
+      "kind": "morph",
+      "colors": [
+        "orange",
+        "yellow",
+        "green",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Tropicana Anacropora"
+          ],
+          "summary": "Orange to golden branches with pale cream to white tips and bright green polyps scattered along them.",
+          "description": "Tropicana is a trade name for an orange Anacropora with green polyps, sold as aquacultured frags and colonies; most sellers list it as Anacropora sp., and one as A. forbesi. Its base is orange, apricot or golden-yellow with blunt, pale cream to white tips and contrasting green polyps that stand out when extended, and some colonies are more yellow while others come closer to salmon or red-orange. Many sellers list it, usually with a grower's prefix. The green polyps on an orange body set it apart from TNT, which is red with polyps of the same colour, and care is as for other Anacropora. The name is a loose trade label and its colours depend on the lighting."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Tropicana"
+          ],
+          "summary": "Galhos laranja a dourados com pontas creme-claras a brancas e pólipos verde-vivos espalhados por eles.",
+          "description": "Tropicana é um nome comercial para uma Anacropora laranja de pólipos verdes vendida como frags e colônias de aquicultura; a maioria dos vendedores a anuncia como Anacropora sp., e um como A. forbesi. A base é laranja, damasco ou amarelo-dourada, com pontas rombudas creme-claras a brancas e pólipos verdes contrastantes, bem visíveis quando abertos, e algumas colônias são mais amarelas, outras quase salmão ou vermelho-alaranjadas. Muitos vendedores a oferecem, geralmente com o prefixo de um criador. Os pólipos verdes sobre o corpo laranja a separam da TNT, que é vermelha com pólipos da mesma cor, e os cuidados são os de qualquer Anacropora. O nome é um rótulo comercial solto e as cores dependem da iluminação."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--the-thing",
+      "kind": "morph",
+      "colors": [
+        "yellow",
+        "green"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "The Thing Anacropora"
+          ],
+          "summary": "Bright yellow to yellow-green branches with raised corallites tipped pale yellow to white; frags often thick Y-shaped forks.",
+          "description": "The Thing is a trade name for a bright yellow Anacropora sold as aquacultured frags, labelled Anacropora sp. It is lemon-yellow to chartreuse with bumpy corallites whose rims, like the branch tips, are paler and almost white; frags often form thick Y-shaped forks, and some colonies are greener with thinner branches. Few sellers list it, and different growers' prefixes appear in front of the name, so pieces sold under it may not all come from one line. Its yellow is lighter and smoother than Goldenrod's speckle and more yellow than Green Goblin, and care is as for other Anacropora. With a name this loosely used and colours that change with lighting, judge the coral rather than the tag."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora The Thing"
+          ],
+          "summary": "Galhos amarelo-vivos a amarelo-esverdeados com coralitos salientes de ponta amarelo-clara a branca; os frags costumam ser forquilhas grossas em Y.",
+          "description": "The Thing é um nome comercial para uma Anacropora amarelo-viva vendida como frags de aquicultura, anunciada como Anacropora sp. É amarelo-limão a verde-amarelada, com coralitos salientes cujas bordas, assim como as pontas dos galhos, são mais claras, quase brancas; os frags costumam formar forquilhas grossas em Y, e algumas colônias são mais verdes e de galhos mais finos. Poucos vendedores a oferecem, e prefixos de criadores diferentes aparecem antes do nome, então as peças vendidas com ele podem não vir todas da mesma linhagem. O amarelo é mais claro e liso que o pontilhado da Goldenrod e mais amarelo que o da Green Goblin, e os cuidados são os de qualquer Anacropora. Com um nome tão solto e cores que mudam com a luz, avalie o coral e não a etiqueta."
+        }
+      }
+    },
+    {
+      "id": "anacropora-sp--electric-lemonade",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "yellow",
+        "pink",
+        "white"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Electric Lemonade Anacropora"
+          ],
+          "summary": "Fluorescent lime-green to lemon-yellow branches with pale green polyps, fading to a pinkish-white base.",
+          "description": "Electric Lemonade is a trade name for a fluorescent green-yellow Anacropora sold as aquacultured frags and mini colonies, labelled A. forbesi by the sellers that list it. One seller describes an extremely bright fluorescent green-yellow body and polyps; the branches run lime green to lemon-yellow with pale polyps and a base that fades to pinkish white, and some colonies are greener with a pink lower half. Little else is published about it beyond the name and the species label, and nothing suggests its care differs from other Anacropora. It can resemble some Green Goblin pieces, so with a loosely used name and colours that shift with lighting, judge the coral itself."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Anacropora Electric Lemonade"
+          ],
+          "summary": "Galhos fluorescentes verde-limão a amarelo-limão com pólipos verde-claros, clareando para uma base branco-rosada.",
+          "description": "Electric Lemonade é um nome comercial para uma Anacropora verde-amarela fluorescente vendida como frags e minicolônias de aquicultura, identificada como A. forbesi pelos vendedores que a anunciam. Um vendedor descreve corpo e pólipos de um verde-amarelo fluorescente muito intenso; os galhos vão do verde-limão ao amarelo-limão, com pólipos claros e uma base que clareia para branco-rosado, e algumas colônias são mais verdes, com a metade de baixo rosa. Pouco mais se publicou sobre ela além do nome e da espécie, e nada indica cuidados diferentes dos de outras Anacroporas. Pode lembrar algumas peças de Green Goblin, então, com um nome usado de forma solta e cores que mudam com a luz, avalie o coral em si."
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "anacropora-sp-hero-01",
+      "role": "hero",
+      "file": "media/anacropora-sp/hero-01-9e8ec889.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A bushy Anacropora frag with slender yellow-green forked branches and pale tips on live rock in a reef aquarium.",
+        "pt-BR": "Um frag de Anacropora com galhos finos e bifurcados verde-amarelados e pontas claras sobre rocha viva em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

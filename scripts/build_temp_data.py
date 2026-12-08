@@ -33,6 +33,8 @@ REEF = {'yes': 'reef safe', 'with_caution': 'reef safe with caution', 'no': 'not
 SUB_NOUN = {'sps': 'SPS coral', 'lps': 'LPS coral', 'soft': 'soft coral', 'zoanthid_palythoa': 'zoanthid', 'mushroom': 'mushroom coral',
             'host_anemone': 'host anemone', 'dwarf_angelfish': 'dwarf angelfish', 'seahorse_pipefish': 'seahorse or pipefish',
             'shark_ray': 'shark or ray', 'nudibranch_slug': 'sea slug', 'other': None}
+# Genera whose subgroup the sources get wrong (they file Ricordea under soft corals).
+SUBGROUP_BY_GENUS = {'Ricordea': 'mushroom'}
 
 def lo(v): return v['min'] if isinstance(v, dict) else v
 def hi(v): return v['max'] if isinstance(v, dict) else v
@@ -48,7 +50,11 @@ def display_names(rec):
     return out
 
 def pick_display(rec, names):
-    """Prefer a name shared by several listings/sources, then one containing the species epithet, then the shortest."""
+    """Prefer a name shared by several listings/sources, then one containing the species epithet, then the shortest.
+    SPS corals go by their scientific name in the hobby (Montipora digitata, not "Branched Montipora"); shop names for
+    them are colour morphs, so a species shows its binomial and a genus record its genus name."""
+    if rec.get('subgroup') == 'sps' and not rec['scientific_name'].startswith('Spirobranchus'):  # Christmas tree worm rock keeps its trade name
+        return rec['scientific_name'].split(' ')[0] if rec.get('rank') == 'genus' else rec['scientific_name']
     en = [n['name'] for n in names if n['lang'] == 'en'] or [n['name'] for n in names]
     if not en: return rec['scientific_name']
     srcs = collections.defaultdict(set); hits = collections.Counter()
@@ -80,8 +86,11 @@ def main(src):
     recs = json.load(open(src))
     today = datetime.date.today().isoformat()
     by = collections.defaultdict(list)
+    retired = set(json.load(open(os.path.join(OUT, 'aliases.json')))['aliases'])
     for r in recs:
-        if r.get('group') not in GROUPS: continue
+        if r.get('group') not in GROUPS or r['id'] in retired: continue
+        if r.get('scientific_name', '').split(' ')[0] in SUBGROUP_BY_GENUS:
+            r = {**r, 'subgroup': SUBGROUP_BY_GENUS[r['scientific_name'].split(' ')[0]]}
         pub = {k: r[k] for k in PUBLIC if r.get(k) not in (None, [], {})}
         pub = {'id': pub['id'], 'profile': 'basic', **pub}
         care = dict(r.get('care') or {})

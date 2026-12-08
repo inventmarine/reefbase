@@ -150,6 +150,8 @@ body { overflow-x: hidden; }
 .sp { display: grid; grid-template-columns: .95fr 1.05fr; grid-template-areas: "img info" "names info" "rest info"; grid-template-rows: auto auto 1fr; column-gap: 34px; row-gap: 0; padding: 30px 0 50px; align-items: start; }
 .sp-img { grid-area: img; } .sp-names { grid-area: names; } .sp-info { grid-area: info; }
 .sp .hero-img { border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
+.sp .sp-img .hero-img[role=button] { cursor: zoom-in; }
+.sp .sp-img .hero-img[role=button]:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 .sp .hero-img .art { aspect-ratio: 4/3; }
 .sp .note { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
 .sp h1 { font: 900 40px/1.05 var(--display); color: var(--navy); margin: 6px 0 2px; letter-spacing: -1px; }
@@ -433,6 +435,8 @@ body.wp-noscroll { overflow: hidden; }
 .c-no::before { content: "✕"; background: var(--orange); }
 .c-steps li { margin: 6px 0; }
 .c-soon { background: var(--teal-soft); border-radius: 12px; padding: 12px 16px; }
+.c-btn { display: inline-block; background: var(--teal); color: #fff; font-weight: 600; border-radius: 999px; padding: 10px 18px; text-decoration: none; }
+.c-btn:hover { filter: brightness(1.08); }
 @media (max-width: 760px) { .c-ways { grid-template-columns: 1fr; } }
 
 /* ---------- Variant photos */
@@ -528,3 +532,21 @@ body.wp-noscroll { overflow: hidden; }
 .improve b { font-weight: 600; }
 .improve:hover { background: #fff; border-color: var(--teal); }
 .improve:hover b { text-decoration: underline; }
+
+/* sectioned category listing (invertebrates): one section per group */
+.lsec { margin: 4px 0 34px; }
+.lsec .panel-head h2 { font: 800 22px var(--display); color: var(--navy); }
+.lsec .panel-head h2 small { font: 600 14px var(--body); color: var(--muted); margin-left: 4px; }
+
+/* genus link inside the scientific name */
+.sci .genus-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+.sci .genus-link:hover { color: var(--navy); text-decoration-style: solid; }
+#genus .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+#genus .pill.cat { display: none; }
+#genus .card .nm { font-size: 15px; }
+#genus .card .sci { font-size: 13px; }
+.title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.title-row h1 { min-width: 0; }
+.share { flex: none; display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; padding: 7px 13px; border: 1px solid #cfc6b4; border-radius: 999px; background: rgba(255, 255, 255, .7); color: var(--navy); font: 600 13px var(--body); cursor: pointer; }
+.share svg { color: var(--teal); }
+.share:hover { background: #fff; border-color: var(--teal); }
