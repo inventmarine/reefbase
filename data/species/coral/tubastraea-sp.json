@@ -1,0 +1,147 @@
+{
+  "id": "tubastraea-sp",
+  "profile": "curated",
+  "scientific_name": "Tubastraea sp.",
+  "authority": "Lesson, 1830",
+  "rank": "genus",
+  "family": "Dendrophylliidae",
+  "worms_aphia_id": 267930,
+  "synonyms": [
+    "Tubastrea sp."
+  ],
+  "other_names": [
+    {
+      "name": "Sun Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tube Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sun Polyp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Cup Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral-sol",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Tubastrea",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Tubastraea"
+  },
+  "group": "coral",
+  "subgroup": "non_photosynthetic",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "colors": [
+    "orange",
+    "yellow",
+    "black"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 0,
+      "max": 150
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sun Corals",
+        "Tubastraea"
+      ],
+      "summary": "Stony corals without algae: each polyp must be fed by hand. Rewarding for keepers who target-feed, and invasive in the western Atlantic.",
+      "description": "Sun corals are reef-building stony corals that live without the symbiotic algae most reef corals depend on. They catch all of their food with their tentacles, which is why in the wild they grow in caves, under overhangs and on shaded walls, often deep, where light-dependent corals cannot compete. In the hobby this makes them a coral for people who enjoy feeding: light does not matter, and a fed colony is a dense cluster of bright tubes whose polyps open into small yellow flowers. The genus has about twenty species in WoRMS, several of them described only recently. The orange species sold in the trade are hard to tell apart without examining the skeleton, so shop names are often unreliable. In the western Atlantic two species, T. coccinea and T. tagusensis, are invasive. They were first recorded in the Caribbean, at Curaçao and Puerto Rico, in 1943, and reached the Florida Keys and the Flower Garden Banks in the Gulf of Mexico by the early 2000s (Fenner & Banks, Coral Reefs, 2004). In Brazil, where they are called coral-sol, they arrived on oil platforms in the 1980s, first settled in Ilha Grande Bay in Rio de Janeiro and have since spread along much of the coast, overgrowing native corals such as the endemic Mussismilia hispida (Creed, Coral Reefs, 2006; Creed et al., Biological Invasions, 2017). Brazil's federal government adopted a national plan for their prevention, control and monitoring in 2018. Sun corals are commonly confused with Dendrophyllia, Balanophyllia and the Duncan coral.",
+      "care": "For a keeper who can commit to target feeding several times a week; light is irrelevant and only matters because it lets algae grow on the tubes. Most colonies are wild-collected; tank-grown colonies, often from larvae that settled in another hobbyist's tank, are sometimes available. Give moderate to strong, turbulent flow, place them in shade or under overhangs so algae do not overgrow the skeleton, and keep calcium, alkalinity and magnesium stable. They do not sting neighbours, but leave about 10 cm so the polyps can open. The most common failure is slow starvation: polyps stop opening and tissue recedes from the tubes over weeks. A tank with a strong skimmer and little dissolved food needs especially regular feeding. Never release fragments, larvae or tank water into the sea.",
+      "feeding": "Target-feed each polyp with mysis, brine shrimp, chopped seafood or a meaty coral food, at least three times a week and ideally daily. Polyps of newly bought colonies often open only at night; feeding at that time, or with the lights off, trains them to open by day. Turn off the pumps during feeding so the food stays on the tentacles, and remove uneaten food afterwards.",
+      "behaviour": "Peaceful and without sweeper tentacles. Polyps expand when they sense food and retract when touched. Colonies grow by budding new polyps from the base of older ones. They also brood larvae that are released in the tank and can settle on rock, glass and pumps, so a well-fed colony often seeds small new colonies around it.",
+      "colour": "Tubes and polyps bright orange, orange-red or yellow with yellow tentacles; one species forms dark olive-green to black, tree-like colonies."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Corais-sol",
+        "Tubastraea"
+      ],
+      "summary": "Corais duros sem algas simbiontes: cada pólipo precisa ser alimentado. Recompensadores para quem alimenta, e invasores no Atlântico ocidental.",
+      "description": "Os corais-sol são corais duros construtores de recife que vivem sem as algas simbiontes das quais a maioria dos corais depende. Capturam todo o alimento com os tentáculos e, por isso, na natureza crescem em grutas, sob marquises e em paredões sombreados, muitas vezes em profundidade, onde os corais que dependem de luz não competem. No aquarismo, isso faz deles um coral para quem gosta de alimentar: a luz não importa, e uma colônia bem alimentada vira um aglomerado de tubos vivos cujos pólipos se abrem em pequenas flores amarelas. O gênero tem cerca de vinte espécies no WoRMS, várias descritas só recentemente. As espécies laranja do comércio são difíceis de diferenciar sem examinar o esqueleto, então os nomes usados nas lojas são pouco confiáveis. No Atlântico ocidental, duas espécies, T. coccinea e T. tagusensis, são invasoras. Foram registradas no Caribe, em Curaçao e Porto Rico, em 1943, e no início dos anos 2000 já estavam em Florida Keys e nos Flower Garden Banks, no Golfo do México (Fenner & Banks, Coral Reefs, 2004). No Brasil, onde são chamadas de coral-sol, chegaram nos anos 1980 incrustadas em plataformas de petróleo, se estabeleceram primeiro na Baía da Ilha Grande, no Rio de Janeiro, e desde então se espalharam por boa parte da costa, cobrindo corais nativos como o endêmico Mussismilia hispida (Creed, Coral Reefs, 2006; Creed et al., Biological Invasions, 2017). Em 2018 o governo federal adotou um plano nacional de prevenção, controle e monitoramento do coral-sol (MMA, IBAMA e ICMBio). São confundidos com Dendrophyllia, Balanophyllia e o coral duncan.",
+      "care": "Para quem pode se comprometer a alimentar diretamente várias vezes por semana; a luz é irrelevante e só atrapalha porque faz crescer alga nos tubos. A maioria das colônias é coletada na natureza; às vezes aparecem colônias criadas em aquário, muitas vezes de larvas que se fixaram no aquário de outro aquarista. Ofereça fluxo de moderado a forte e turbulento, coloque-os na sombra ou sob marquises para que algas não cubram o esqueleto e mantenha cálcio, alcalinidade e magnésio estáveis. Não queimam os vizinhos, mas deixe uns 10 cm para que os pólipos abram. O problema mais comum é a fome lenta: os pólipos param de abrir e o tecido recua dos tubos ao longo de semanas. Um aquário com skimmer forte e pouco alimento dissolvido exige alimentação ainda mais regular. Nunca solte fragmentos, larvas ou água do aquário no mar.",
+      "feeding": "Alimente cada pólipo diretamente com mysis, artêmia, frutos do mar picados ou alimento carnoso para corais, pelo menos três vezes por semana e, de preferência, todos os dias. Colônias recém-compradas costumam abrir só à noite; alimentar nesse horário, ou com as luzes apagadas, acostuma os pólipos a abrir de dia. Desligue as bombas durante a alimentação para que a comida fique nos tentáculos e retire as sobras depois.",
+      "behaviour": "Pacíficos e sem tentáculos varredores. Os pólipos se expandem ao sentir comida e se recolhem ao toque. As colônias crescem brotando novos pólipos na base dos mais velhos. Também incubam larvas que são liberadas no aquário e podem se fixar em rochas, vidro e bombas, então uma colônia bem alimentada muitas vezes forma pequenas colônias novas ao redor.",
+      "colour": "Tubos e pólipos laranja, laranja-avermelhados ou amarelos com tentáculos amarelos; uma espécie forma colônias arborescentes verde-oliva escuro a pretas."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}
