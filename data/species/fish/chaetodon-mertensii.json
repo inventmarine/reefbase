@@ -1,0 +1,117 @@
+{
+  "id": "chaetodon-mertensii",
+  "profile": "curated",
+  "scientific_name": "Chaetodon mertensii",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Atoll Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowback Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orangebar Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mertensii Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Orangetail Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 273347,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Merten's Butterflyfish"
+      ],
+      "summary": "A small Pacific butterflyfish that eats algae and small invertebrates rather than coral, and takes prepared food. Needs a mature tank.",
+      "description": "Merten's butterflyfish is the Pacific member of a group of closely related look-alikes that replace each other from ocean to ocean: the Seychelles butterflyfish (Chaetodon madagaskariensis) takes its place in the Indian Ocean, the pearlscale butterflyfish (Chaetodon xanthurus) in South-east Asia and the Eritrean butterflyfish (Chaetodon paucifasciatus) in the Red Sea. Where its range meets that of the pearlscale it may hybridise with it. It lives from the Ryukyu Islands and the Philippines east to Lord Howe, Rapa and the Tuamotus, in deep lagoons and on seaward reefs from about 10 to 120 metres, and in 2015 it was first recorded at the Kermadec Islands north of New Zealand. Unlike the coral specialists of its genus, it feeds on algae and small bottom invertebrates. It is usually seen alone or in pairs, and it is named after the German naturalist Karl Heinrich Mertens.",
+      "care": "Suits a keeper with some experience and a mature tank of at least 400 litres with plenty of grazed live rock; a fish-only tank or a reef of stony corals watched closely both work. Every specimen is wild-collected. The usual problem is a new fish slow to take food after shipping, so watch it eat before buying, and quarantine it for white spot, velvet and Brooklynella. Keep one, or a pair added together.",
+      "feeding": "Offer three or four small meals a day: frozen mysis and mixed meaty foods, small pellets and nori or algae-based food. Most individuals accept prepared food once settled, and it keeps busy picking at the rockwork between meals.",
+      "behaviour": "Peaceful with other fish; two butterflyfishes of similar shape may chase each other in a small tank. It lives alone or in pairs, and pairs spawn in open water without caring for the eggs. It is safer with corals than most butterflyfishes, but individuals vary: some pick at LPS polyps, zoanthids, soft corals and clam mantles."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-mertens"
+      ],
+      "summary": "Peixe-borboleta pequeno do Pacífico que come algas e pequenos invertebrados em vez de coral e aceita ração. Precisa de aquário maduro.",
+      "description": "O peixe-borboleta-de-mertens é o representante do Pacífico de um grupo de espécies muito parecidas que se substituem de um oceano para outro: o Chaetodon madagaskariensis ocupa seu lugar no oceano Índico, o Chaetodon xanthurus no Sudeste Asiático e o Chaetodon paucifasciatus no mar Vermelho. Onde sua área encontra a do C. xanthurus, pode hibridizar com ele. Vive das ilhas Ryukyu e das Filipinas até Lord Howe, Rapa e as Tuamotu, em lagunas fundas e recifes externos de uns 10 a 120 metros, e em 2015 foi registrado pela primeira vez nas ilhas Kermadec, ao norte da Nova Zelândia. Ao contrário dos especialistas em coral do gênero, come algas e pequenos invertebrados do fundo. Costuma ser visto sozinho ou em casal, e o nome homenageia o naturalista alemão Karl Heinrich Mertens.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário maduro de pelo menos 400 litros, com bastante rocha viva para catar comida; serve num aquário só de peixes ou num reef de corais duros observado de perto. Todos os exemplares são selvagens. O problema comum é o peixe novo que demora a comer depois do transporte, então veja-o comendo antes de comprar e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um só, ou um casal introduzido junto.",
+      "feeding": "Ofereça três ou quatro refeições pequenas por dia: mysis e misturas cárneas congeladas, ração pequena em grânulos e nori ou alimento à base de algas. A maioria aceita ração depois de ambientada, e entre as refeições ele se ocupa catando comida nas rochas.",
+      "behaviour": "Pacífico com os outros peixes; dois peixes-borboleta de formato parecido podem se perseguir num aquário pequeno. Vive sozinho ou em casal, e os casais desovam na coluna d'água, sem cuidar dos ovos. É mais seguro com corais que a maioria dos peixes-borboleta, mas varia de um indivíduo para outro: alguns beliscam pólipos de LPS, zoantídeos, corais moles e o manto de tridacnas."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

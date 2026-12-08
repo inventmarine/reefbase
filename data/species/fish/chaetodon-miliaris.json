@@ -1,0 +1,99 @@
+{
+  "id": "chaetodon-miliaris",
+  "profile": "curated",
+  "scientific_name": "Chaetodon miliaris",
+  "authority": "Quoy & Gaimard, 1825",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Millet Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Milletseed Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218745,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "hawaii",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "flake",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lemon Butterflyfish"
+      ],
+      "summary": "Hawaiian butterflyfish that feeds on plankton in midwater schools; it takes frozen food readily and is gentler on corals than most of its genus.",
+      "description": "The lemon butterflyfish lives only around the Hawaiian Islands and Johnston Atoll, but it is plentiful there, from shallow reef flats and lagoons down to 250 metres. Unlike most butterflyfishes it gathers in midwater schools to feed on zooplankton, snapping up polychaete worms and other small bottom animals when it can. Schools also mob the guarded egg patches of Hawaiian sergeants, overwhelming the nesting males by numbers, a behaviour known as trophic mobbing. Spawning runs from January to May, and its large gonads suggest group spawning rather than strict pairs. The plankton diet is what makes it far easier to feed than the coral-eating butterflyfishes, and the IUCN considers collection for the aquarium trade to have little impact on its stable population. Its closest relatives include the crochet butterflyfish (Chaetodon guentheri) and the reef butterflyfish (Chaetodon sedentarius).",
+      "care": "A good butterflyfish for a keeper with a mature fish-only tank or a carefully stocked reef of at least 400 litres, more for a group. It eats prepared foods readily, so the usual problems are disease brought in with a new fish (quarantine it for white spot, velvet and Brooklynella) and bullying by larger, rougher tankmates. Every specimen sold is wild-collected. Keep one, or a small group added at the same time to a large tank, with open water to swim in and live rock to pick over between meals.",
+      "feeding": "Feed small meaty and planktonic foods three or four times a day: frozen mysis, brine shrimp and mixed frozen foods, with quality flakes and small pellets. A varied diet keeps its colour bright. Most specimens feed from soon after import.",
+      "behaviour": "Peaceful and sociable. In the wild it forms schools and feeding aggregations instead of holding a territory, so several can share a large tank when added together. It is less of a threat to corals than most Chaetodon, but it may still pick at soft corals, zoanthids and featherduster worms; add it to a reef with caution and watch it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-limão"
+      ],
+      "summary": "Peixe-borboleta do Havaí que come plâncton em cardumes na meia-água; aceita alimento congelado com facilidade e mexe menos nos corais que a maioria do gênero.",
+      "description": "O peixe-borboleta-limão vive só no arquipélago do Havaí e no atol Johnston, mas é abundante por lá, de recifes rasos e lagunas até 250 metros de profundidade. Ao contrário da maioria dos peixes-borboleta, ele se reúne em cardumes na meia-água para comer zooplâncton e aproveita vermes poliquetas e outros bichos pequenos do fundo quando aparecem. Os cardumes também atacam em massa as posturas vigiadas do sargentinho-havaiano, vencendo os machos que guardam os ovos pelo número, comportamento chamado de ataque trófico em grupo (trophic mobbing). A desova vai de janeiro a maio, e as gônadas grandes sugerem desova em grupo, não em casais fixos. A dieta de plâncton é o que o torna muito mais fácil de alimentar que os peixes-borboleta comedores de coral, e a IUCN considera que a coleta para o aquarismo tem pouco impacto sobre sua população estável. Entre os parentes próximos estão o Chaetodon guentheri e o peixe-borboleta-de-recife (Chaetodon sedentarius).",
+      "care": "Um bom peixe-borboleta para quem tem um aquário maduro só de peixes ou um recife montado com cuidado, de pelo menos 400 litros, mais para um grupo. Aceita ração com facilidade, então os problemas comuns são doenças trazidas com o peixe novo (faça quarentena contra ictio, oodinium e Brooklynella) e perseguição por colegas maiores e mais brutos. Todos os exemplares à venda são selvagens. Mantenha um, ou um pequeno grupo introduzido ao mesmo tempo num aquário grande, com água livre para nadar e rocha viva para beliscar entre as refeições.",
+      "feeding": "Ofereça alimentos cárneos pequenos e planctônicos três ou quatro vezes por dia: mysis, artêmia e alimentos congelados variados, com ração em flocos e grânulos pequenos de boa qualidade. Uma dieta variada mantém a cor viva. A maioria dos exemplares come logo depois da importação.",
+      "behaviour": "Pacífico e sociável. Na natureza forma cardumes e agregações para comer, sem defender território, então vários podem dividir um aquário grande se entrarem juntos. Ameaça menos os corais que a maioria dos Chaetodon, mas ainda pode beliscar corais moles, zoantídeos e vermes-espanador; coloque-o num recife com cautela e observe."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

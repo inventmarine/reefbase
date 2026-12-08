@@ -1,0 +1,102 @@
+{
+  "id": "chaetodon-bennetti",
+  "profile": "curated",
+  "scientific_name": "Chaetodon bennetti",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Bennett's Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Eclipse Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218735,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluelashed Butterflyfish"
+      ],
+      "summary": "Coral-eating butterflyfish of rich Indo-Pacific reefs, rarely imported and extremely hard to keep because it lives on coral polyps.",
+      "description": "The bluelashed butterflyfish is a coral feeder of reefs with rich coral growth, and it is known as extremely difficult to keep and very rarely imported. Adults live in pairs in lagoons and on seaward reefs, down to about 50 m, while juveniles hide in shallow thickets of branching Acropora. It ranges across the Indo-Pacific from East Africa to the Pitcairn Islands, north to Japan and south to Lord Howe and Rapa. Because it feeds on coral polyps, it is a fish for divers and public aquariums rather than home tanks.",
+      "care": "Not for the home aquarium unless the keeper can supply live coral for it to eat. Only specialists with a large, mature system of at least 500 litres and a steady supply of sacrificial coral should consider it. Every specimen sold is wild-collected. Most specimens never accept prepared food and starve. Quarantine it before adding it to a display, as butterflyfishes often carry white spot, velvet and Brooklynella. Keep one, or a mated pair.",
+      "feeding": "It feeds on coral polyps in the wild. Offer live coral fragments to graze and, three or four times a day, small portions of frozen mysis, chopped clam and mussel and live brine shrimp to try to wean it. Few specimens switch to prepared food; watch closely that the fish is actually swallowing.",
+      "behaviour": "Peaceful with other fish; adults live in pairs and keep to their own patch of reef. It eats coral, so it cannot be kept with stony corals. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-bennett"
+      ],
+      "summary": "Peixe-borboleta coralívoro de recifes ricos do Indo-Pacífico, raro no comércio e muito difícil de manter porque vive de pólipos de coral.",
+      "description": "O peixe-borboleta-de-bennett se alimenta de corais em recifes com muito coral vivo, e tem fama de ser extremamente difícil de manter e muito raramente importado. Os adultos vivem em casais em lagunas e recifes de mar aberto, até uns 50 m, enquanto os jovens se escondem em moitas rasas de Acropora ramificada. Ocorre no Indo-Pacífico da África Oriental às ilhas Pitcairn, ao norte até o Japão e ao sul até Lord Howe e Rapa. Como come pólipos de coral, é um peixe para mergulhadores e aquários públicos, não para aquários domésticos.",
+      "care": "Não é para aquário doméstico, a não ser que o aquarista consiga oferecer coral vivo para ele comer. Só especialistas com um sistema grande e maduro, de pelo menos 500 litros, e um estoque constante de coral para sacrificar devem considerá-lo. Todos os exemplares à venda são selvagens. A maioria nunca aceita alimento preparado e morre de fome. Faça quarentena antes de colocá-lo no aquário principal: peixes-borboleta costumam trazer ictio, velvet e Brooklynella. Mantenha um, ou um casal formado.",
+      "feeding": "Na natureza se alimenta de pólipos de coral. Ofereça fragmentos de coral vivo para pastar e, três ou quatro vezes por dia, porções pequenas de mysis congelado, marisco e mexilhão picados e artêmia viva para tentar a transição. Poucos exemplares passam a comer alimento preparado; observe com atenção se o peixe está mesmo engolindo.",
+      "behaviour": "Pacífico com outros peixes; os adultos vivem em casais e ficam no seu trecho de recife. Come coral, então não pode conviver com corais duros. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
