@@ -3452,6 +3452,296 @@
     "yellow": "Dendronephthya carnation tree coral",
     "white": "Dendronephthya carnation tree coral"
    }
+  },
+  {
+   "id": "anampses-chrysocephalus",
+   "base": "Anampses chrysocephalus wrasse",
+   "colour_term": "anampses chrysocephalus",
+   "match": [
+    "chrysocephalus",
+    "psychedelic",
+    "redtail tamarin",
+    "red tail tamarin"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "anampses-femininus",
+   "base": "Anampses femininus wrasse",
+   "colour_term": "anampses femininus",
+   "match": [
+    "femininus",
+    "blue striped tamarin",
+    "blue-striped"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "anampses-meleagrides",
+   "base": "Anampses meleagrides wrasse",
+   "colour_term": "anampses meleagrides",
+   "match": [
+    "meleagrides",
+    "yellowtail tamarin",
+    "spotted wrasse"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "anampses-neoguinaicus",
+   "base": "Anampses neoguinaicus wrasse",
+   "colour_term": "anampses neoguinaicus",
+   "match": [
+    "neoguinaicus",
+    "new guinea"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "anampses-twistii",
+   "base": "Anampses twistii wrasse",
+   "colour_term": "anampses twistii",
+   "match": [
+    "twistii",
+    "twisti",
+    "yellowbreasted",
+    "yellow breasted",
+    "yellowchest"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "cheilinus-fasciatus",
+   "base": "Cheilinus fasciatus wrasse",
+   "colour_term": "cheilinus fasciatus",
+   "match": [
+    "red breast",
+    "redbreast",
+    "fasciatus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "cheilinus-lunulatus",
+   "base": "Cheilinus lunulatus wrasse",
+   "colour_term": "cheilinus lunulatus",
+   "match": [
+    "broomtail",
+    "lunulatus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "choerodon-anchorago",
+   "base": "Choerodon anchorago wrasse",
+   "colour_term": "choerodon anchorago",
+   "match": [
+    "anchor tusk",
+    "anchorago"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "choerodon-jordani",
+   "base": "Choerodon jordani wrasse",
+   "colour_term": "choerodon jordani",
+   "match": [
+    "jordani",
+    "jordan"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "dotalabrus-alleni",
+   "base": "Dotalabrus alleni wrasse",
+   "colour_term": "dotalabrus alleni",
+   "match": [
+    "alleni",
+    "little rainbow"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "epibulus-insidiator",
+   "base": "Epibulus insidiator wrasse",
+   "colour_term": "epibulus insidiator",
+   "match": [
+    "insidiator",
+    "sling",
+    "slingjaw"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "hemigymnus-fasciatus",
+   "base": "Hemigymnus fasciatus wrasse",
+   "colour_term": "hemigymnus fasciatus",
+   "match": [
+    "barred thicklip",
+    "thicklip",
+    "fasciatus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "hemigymnus-melapterus",
+   "base": "Hemigymnus melapterus wrasse",
+   "colour_term": "hemigymnus melapterus",
+   "match": [
+    "blackeye thicklip",
+    "half and half",
+    "melapterus",
+    "thicklip"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "labroides-bicolor",
+   "base": "Labroides bicolor wrasse",
+   "colour_term": "labroides bicolor",
+   "match": [
+    "bicolor cleaner",
+    "bicolor"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "labroides-phthirophagus",
+   "base": "Labroides phthirophagus wrasse",
+   "colour_term": "labroides phthirophagus",
+   "match": [
+    "hawaiian cleaner",
+    "phthirophagus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "larabicus-quadrilineatus",
+   "base": "Labroides quadrilineatus wrasse",
+   "colour_term": "labroides quadrilineatus",
+   "match": [
+    "quadrilineatus",
+    "fourline cleaner",
+    "four line cleaner",
+    "arabian cleaner"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "novaculichthys-macrolepidotus",
+   "base": "Novaculoides macrolepidotus wrasse",
+   "colour_term": "novaculoides macrolepidotus",
+   "match": [
+    "macrolepidotus",
+    "seagrass",
+    "sea grass"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "novaculichthys-taeniourus",
+   "base": "Novaculichthys taeniourus wrasse",
+   "colour_term": "novaculichthys taeniourus",
+   "match": [
+    "dragon wrasse",
+    "rockmover",
+    "rock mover",
+    "taeniourus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "oxycheilinus-bimaculatus",
+   "base": "Oxycheilinus bimaculatus wrasse",
+   "colour_term": "oxycheilinus bimaculatus",
+   "match": [
+    "bimaculatus",
+    "two spot",
+    "twospot"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "pseudodax-moluccanus",
+   "base": "Pseudodax moluccanus wrasse",
+   "colour_term": "pseudodax moluccanus",
+   "match": [
+    "chiseltooth",
+    "moluccanus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "pseudojuloides-cerasinus",
+   "base": "Pseudojuloides cerasinus wrasse",
+   "colour_term": "pseudojuloides cerasinus",
+   "match": [
+    "cerasinus",
+    "smalltail",
+    "pencil"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "pseudojuloides-severnsi",
+   "base": "Pseudojuloides severnsi wrasse",
+   "colour_term": "pseudojuloides severnsi",
+   "match": [
+    "severnsi",
+    "severn"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "pteragogus-cryptus",
+   "base": "Pteragogus cryptus wrasse",
+   "colour_term": "pteragogus cryptus",
+   "match": [
+    "cryptus",
+    "cryptic"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "stethojulis-bandanensis",
+   "base": "Stethojulis bandanensis wrasse",
+   "colour_term": "stethojulis bandanensis",
+   "match": [
+    "bandanensis",
+    "red shoulder",
+    "red-shoulder"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "wetmorella-albofasciata",
+   "base": "Wetmorella albofasciata wrasse",
+   "colour_term": "wetmorella albofasciata",
+   "match": [
+    "albofasciata",
+    "possum"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "wetmorella-nigropinnata",
+   "base": "Wetmorella nigropinnata wrasse",
+   "colour_term": "wetmorella nigropinnata",
+   "match": [
+    "nigropinnata",
+    "possum"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "wetmorella-tanakai",
+   "base": "Wetmorella tanakai wrasse",
+   "colour_term": "wetmorella tanakai",
+   "match": [
+    "tanakai",
+    "possum"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
   }
  ]
 }

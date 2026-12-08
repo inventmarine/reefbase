@@ -1,0 +1,132 @@
+{
+  "id": "anampses-neoguinaicus",
+  "profile": "curated",
+  "scientific_name": "Anampses neoguinaicus",
+  "authority": "Bleeker, 1878",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Black-backed Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "China Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "New Guinea Tamarin Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 279174,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Anampses"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_ornamental_shrimp"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "New Guinea Wrasse"
+      ],
+      "summary": "Western Pacific tamarin wrasse that sleeps in sand and forages over rubble all day. Needs a mature reef of 500 litres, deep fine sand and a tight lid.",
+      "description": "This tamarin wrasse is a fish of the shallow reef: it lives inshore on coral reefs with patches of sand and rubble, along the upper slopes and on reef crests among Acropora, from about 4 to 30 metres. Adults move in small, loose groups of females with a dominant male close by, while juveniles live alone among the corals. Its range covers the western Pacific from the Philippines and Taiwan to Fiji, north to the Izu Islands of Japan and south to the Great Barrier Reef and New Caledonia, with a more recent record from Tonga. Besides the aquarium trade it turns up now and then in local fish markets. In the hobby it is often confused with the yellowbreasted wrasse (Anampses twistii), with which it can hybridise.",
+      "care": "For an experienced keeper with a stable reef of at least 500 litres that has been running for months and has rockwork full of amphipods and copepods. Every specimen sold is wild-collected. The usual problem is a newly imported fish that does not start eating, so buy one that already takes frozen food in the shop. It needs a wide area of fine, soft sand at least 5 cm deep for sleeping; coarse gravel is unsuitable. It jumps, so the tank needs a tight lid or mesh cover. Juveniles can be kept together, but adults turn on each other, so keep one male per tank.",
+      "feeding": "Feed three to five small meals a day. Offer thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, and add small pellets and flake once it eats well. Between meals it hunts small invertebrates in the rock and sand, which helps it through the first weeks.",
+      "behaviour": "Peaceful with unrelated fish and safe with corals, but large adults may pick at fanworms, small shrimp and other crustaceans. All fish start as females and the dominant female can change into a male; two males fight, and adults of the same species often quarrel. A new fish may stay buried for a few days before it comes out. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião da Nova Guiné"
+      ],
+      "summary": "Bodião-tamarin do Pacífico ocidental que dorme na areia e procura comida no cascalho o dia todo. Precisa de recife maduro de 500 litros, areia fina e tampa.",
+      "description": "Esse bodião-tamarin é um peixe do recife raso: vive perto da costa, em recifes de coral com manchas de areia e cascalho, na parte alta dos taludes e nas cristas de recife entre Acropora, de cerca de 4 a 30 metros. Os adultos andam em grupos pequenos e soltos de fêmeas, com um macho dominante por perto, enquanto os jovens vivem sozinhos entre os corais. Ocorre no Pacífico ocidental, das Filipinas e Taiwan até Fiji, ao norte até as ilhas Izu, no Japão, e ao sul até a Grande Barreira de Corais e a Nova Caledônia, com um registro mais recente em Tonga. Além do comércio de aquário, aparece às vezes em mercados de peixe locais. No hobby costuma ser confundido com o Anampses twistii, com o qual pode hibridizar.",
+      "care": "Para aquaristas com experiência e um aquário de recife estável de pelo menos 500 litros, montado há meses e com rochas cheias de anfípodes e copépodes. Todos os exemplares à venda são selvagens. O problema mais comum é o peixe recém-importado que não começa a comer, por isso compre um que já aceite congelado na loja. Precisa de uma área larga de areia fina e macia com pelo menos 5 cm para dormir; cascalho grosso não serve. Pula, então o aquário precisa de tampa ou tela bem fechada. Jovens podem ficar juntos, mas os adultos brigam entre si, por isso mantenha um macho por aquário.",
+      "feeding": "Dê três a cinco refeições pequenas por dia. Ofereça mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, e inclua ração pequena em grânulos e flocos quando ele já estiver comendo bem. Entre as refeições caça pequenos invertebrados na rocha e na areia, o que ajuda nas primeiras semanas.",
+      "behaviour": "Pacífico com peixes de outros grupos e seguro com corais, mas adultos grandes podem beliscar vermes-espanadores, camarões pequenos e outros crustáceos. Todos nascem fêmeas, e a fêmea dominante pode virar macho; dois machos brigam, e adultos da mesma espécie costumam se desentender. Recém-introduzido, pode ficar alguns dias enterrado antes de aparecer. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "anampses-neoguinaicus-hero-01",
+      "role": "hero",
+      "file": "media/anampses-neoguinaicus/hero-01-48d447d1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female New Guinea wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião da Nova Guiné nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

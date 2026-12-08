@@ -1,0 +1,130 @@
+{
+  "id": "anampses-femininus",
+  "profile": "curated",
+  "scientific_name": "Anampses femininus",
+  "authority": "Randall, 1972",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Femininus Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue-striped Orange Tamarin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bluetail Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 279171,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Anampses"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 700,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "copepod_population",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 24,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Striped Tamarin Wrasse"
+      ],
+      "summary": "South Pacific tamarin wrasse whose female is the colourful sex. Sleeps in sand and grazes tiny prey; expert-only, needs 700 litres, deep sand and a lid.",
+      "description": "In most wrasses the male is the showpiece, but here it is the female, and the species name, Latin for feminine, refers to her. The species lives in the subtropical south-western Pacific: the Coral Sea, the southern Great Barrier Reef and the coast of New South Wales, New Caledonia, French Polynesia, Pitcairn and Easter Island, where the first specimens were collected. Adults swim over clear rocky and coral reefs down to about 30 metres, often in small groups, and pick small invertebrates off rock and sand; at night they bury themselves. Reef keepers seek it out for the female's colours, but most specimens fail unless the tank was set up for its feeding habits. It can be confused with Lennard's wrasse (Anampses lennardi).",
+      "care": "Only for an expert with a large, long-running reef of at least 700 litres and plenty of live rock carrying amphipods and copepods. Every specimen sold is wild-collected. What most often goes wrong is starvation: new arrivals tend to be thin and to ignore prepared food, so buy one that has been eating in the shop for a while and keep it away from bullies and other pod hunters. It needs a wide bed of fine, soft sand at least 5 cm deep to sleep in; coarse gravel injures it. The tank must have a tight lid or mesh cover, because it jumps. Keep one male; a few females can share a large tank if they go in together.",
+      "feeding": "Forages all day, so feed three to five small portions daily. Offer live copepods and amphipods, enriched live brine shrimp, thawed mysis and fine frozen mixes, and try small pellets once it eats reliably. A fish that has not yet accepted prepared food depends on the tank's own pods.",
+      "behaviour": "Peaceful with other fish and safe with corals, but it hunts copepods, amphipods, worms and other small invertebrates. All fish start as females; the dominant female can change into a much plainer male, and two males fight. Aggressive tankmates can stop it from feeding. It often stays buried for days after being added. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião listrado de azul"
+      ],
+      "summary": "Bodião-tamarin do Pacífico Sul em que a fêmea é o sexo colorido. Dorme na areia e cata presas minúsculas; só para experientes, 700 litros, areia e tampa.",
+      "description": "Na maioria dos bodiões o macho é o mais vistoso, mas aqui é a fêmea, e o nome da espécie, que em latim quer dizer feminino, se refere a ela. Vive no Pacífico sudoeste subtropical: mar de Coral, sul da Grande Barreira de Corais e litoral de Nova Gales do Sul, Nova Caledônia, Polinésia Francesa, Pitcairn e ilha de Páscoa, de onde vieram os primeiros exemplares estudados. Os adultos nadam sobre recifes rochosos e de coral de águas claras até cerca de 30 metros, muitas vezes em pequenos grupos, catando pequenos invertebrados na rocha e na areia; à noite se enterram. Aquaristas o procuram pelas cores da fêmea, mas a maioria dos exemplares não se adapta se o aquário não foi preparado para o seu jeito de comer. Pode ser confundido com o Anampses lennardi.",
+      "care": "Só para aquaristas experientes, com um aquário de recife grande e antigo, de pelo menos 700 litros, e muita rocha viva com anfípodes e copépodes. Todos os exemplares à venda são selvagens. O problema mais comum é a fome: os recém-chegados costumam vir magros e ignorar alimento preparado, por isso compre um que já coma na loja há algum tempo e mantenha-o longe de peixes valentões e de outros caçadores de microfauna. Precisa de uma camada larga de areia fina e macia com pelo menos 5 cm para dormir; cascalho grosso o machuca. O aquário precisa de tampa ou tela bem fechada, porque ele pula. Mantenha um macho; algumas fêmeas podem dividir um aquário grande se entrarem juntas.",
+      "feeding": "Procura comida o dia inteiro, então ofereça três a cinco porções pequenas por dia. Dê copépodes e anfípodes vivos, artêmia viva enriquecida, mysis descongelado e misturas congeladas finas, e tente ração pequena em grânulos quando ele já comer bem. Enquanto não aceita alimento preparado, depende da microfauna do aquário.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais, mas caça copépodes, anfípodes, vermes e outros pequenos invertebrados. Todos nascem fêmeas; a fêmea dominante pode virar um macho bem mais apagado, e dois machos brigam. Companheiros agressivos podem impedir que ele coma. Costuma passar dias enterrado depois de introduzido. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "anampses-femininus-hero-01",
+      "role": "hero",
+      "file": "media/anampses-femininus/hero-01-e0b86c59.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blue striped tamarin wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião listrado de azul nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
