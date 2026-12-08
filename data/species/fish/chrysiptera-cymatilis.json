@@ -1,0 +1,98 @@
+{
+  "id": "chrysiptera-cymatilis",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera cymatilis",
+  "authority": "Allen, 1999",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 276829,
+  "other_names": [
+    {
+      "name": "Melanesian Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Milne Bay Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Malenesian Blue Devil",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 80,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "flake",
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 4.5,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Melanesian Blue Devil"
+      ],
+      "summary": "A tiny damsel from Papua New Guinea and the Solomon Islands, described in 1999, that lives in groups inside branching corals.",
+      "description": "Gerald Allen described Chrysiptera cymatilis in 1999, and its whole range fits into one corner of Melanesia: the Bismarck Archipelago and Milne Bay Province of Papua New Guinea, and the Solomon Islands. It lives in sheltered lagoons and on seaward reefs between about 3 and 20 metres, in groups that stay inside thickets of Acropora and bird's-nest coral (Seriatopora hystrix), and it is thought to feed on zooplankton. Little has been written about it in aquariums, so its care follows that of the other small Chrysiptera. Fish of this species are sometimes sold under the blue devil's name, and it is easily confused with the blue devil, the South Seas devil and Springer's damselfish.",
+      "care": "There is little aquarium experience with it, so treat it like the other small Chrysiptera: a cycled tank of 80 litres or more with rock and branching shelter suits one fish or a small group. All fish sold are wild-collected. Because it is easily mixed up with the blue devil, check the scientific name before buying; the blue devil grows larger and is more aggressive. Add it after the shy fish and keep it with peaceful to semi-aggressive tankmates of similar size.",
+      "feeding": "Probably a zooplankton feeder in the wild. Offer small foods three to five times a day: fine flake, small pellets and thawed mysis, brine shrimp and mixed frozen foods.",
+      "behaviour": "Lives in groups in the wild and, like its relatives, is expected to defend its shelter more as it matures; in a small tank rivals chase each other. Not a threat to corals or invertebrates. Pairs spawn on hard surfaces and the male guards and fans the eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela cymatilis"
+      ],
+      "summary": "Donzela minúscula de Papua-Nova Guiné e das Ilhas Salomão, descrita em 1999, que vive em grupos dentro de corais ramificados.",
+      "description": "Gerald Allen descreveu Chrysiptera cymatilis em 1999, e toda a sua área de ocorrência cabe num canto da Melanésia: o arquipélago de Bismarck e a província de Milne Bay, em Papua-Nova Guiné, e as Ilhas Salomão. Vive em lagoas abrigadas e em recifes voltados para o mar aberto, entre uns 3 e 20 metros, em grupos que ficam dentro de moitas de Acropora e de coral ninho-de-passarinho (Seriatopora hystrix), e provavelmente come zooplâncton. Pouco se escreveu sobre ela em aquário, então os cuidados seguem os das outras Chrysiptera pequenas. Às vezes é vendida com o nome da donzela azul, e é fácil de confundir com a donzela azul, a South Seas devil e a donzela springeri.",
+      "care": "Há pouca experiência com ela em aquário, então trate-a como as outras Chrysiptera pequenas: um aquário ciclado de 80 litros ou mais, com rocha e abrigos ramificados, serve para um peixe ou um grupo pequeno. Todos os exemplares à venda são selvagens. Como é fácil confundi-la com a donzela azul, confira o nome científico antes de comprar; a donzela azul fica maior e é mais agressiva. Coloque-a depois dos peixes tímidos e mantenha com companheiros pacíficos a semi-agressivos de tamanho parecido.",
+      "feeding": "Na natureza provavelmente come zooplâncton. Ofereça alimentos pequenos de três a cinco vezes por dia: ração em flocos finos, grânulos pequenos e mysis, artêmia e mix congelados e descongelados.",
+      "behaviour": "Vive em grupos na natureza e, como as parentes, deve defender o abrigo cada vez mais conforme amadurece; em aquário pequeno, as rivais se perseguem. Não oferece risco a corais nem a invertebrados. Os casais desovam em superfícies duras e o macho guarda e ventila os ovos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

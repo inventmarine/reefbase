@@ -6904,6 +6904,130 @@
     "woodhead"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-cymatilis",
+   "base": "Chrysiptera cymatilis damselfish",
+   "colour_term": "chrysiptera cymatilis",
+   "match": [
+    "cymatilis",
+    "blue devil",
+    "sapphire"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-galba",
+   "base": "Chrysiptera galba canary damselfish",
+   "colour_term": "chrysiptera galba",
+   "match": [
+    "galba",
+    "canary"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-hemicyanea",
+   "base": "Chrysiptera hemicyanea azure damselfish",
+   "colour_term": "chrysiptera hemicyanea",
+   "match": [
+    "hemicyanea",
+    "azure",
+    "half blue",
+    "half-blue",
+    "yellow belly",
+    "yellowbelly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-parasema",
+   "base": "Chrysiptera parasema yellowtail damselfish",
+   "colour_term": "chrysiptera parasema",
+   "match": [
+    "parasema",
+    "yellowtail",
+    "yellow tail",
+    "yellow-tail",
+    "goldtail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-rollandi",
+   "base": "Chrysiptera rollandi damselfish",
+   "colour_term": "chrysiptera rollandi",
+   "match": [
+    "rollandi",
+    "rolland"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-springeri",
+   "base": "Chrysiptera springeri damselfish",
+   "colour_term": "chrysiptera springeri",
+   "match": [
+    "springeri",
+    "springer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-starcki",
+   "base": "Chrysiptera starcki damselfish",
+   "colour_term": "chrysiptera starcki",
+   "match": [
+    "starcki",
+    "starck"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-talboti",
+   "base": "Chrysiptera talboti damselfish",
+   "colour_term": "chrysiptera talboti",
+   "match": [
+    "talboti",
+    "talbot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-taupou",
+   "base": "Chrysiptera taupou South Seas devil damselfish",
+   "colour_term": "chrysiptera taupou",
+   "match": [
+    "taupou",
+    "south seas",
+    "fiji blue devil",
+    "fiji devil",
+    "fiji damsel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-traceyi",
+   "base": "Chrysiptera traceyi damselfish",
+   "colour_term": "chrysiptera traceyi",
+   "match": [
+    "traceyi",
+    "tracey"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-tricincta",
+   "base": "Amblypomacentrus tricinctus tuxedo damselfish",
+   "colour_term": "amblypomacentrus tricinctus",
+   "match": [
+    "tricinct",
+    "tuxedo",
+    "three band",
+    "threeband",
+    "three-band"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

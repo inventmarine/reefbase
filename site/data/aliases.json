@@ -630,6 +630,41 @@
       "replaced_by": "centropyge-venustus",
       "since": "2026-12-09",
       "reason": "WoRMS places the species in Centropyge (Centropyge venusta); duplicate merged into it."
+    },
+    "chrysiptera-starck": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chrysiptera starcki; merged into it."
+    },
+    "abudefduf-parasema": {
+      "replaced_by": "chrysiptera-parasema",
+      "since": "2026-12-09",
+      "reason": "Former name Abudefduf parasema; WoRMS now accepts Chrysiptera parasema."
+    },
+    "abudefduf-starcki": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Former name Abudefduf starcki; WoRMS now accepts Chrysiptera starcki."
+    },
+    "glyphidodontops-starcki": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops starcki; WoRMS now accepts Chrysiptera starcki."
+    },
+    "glyphidodontops-talboti": {
+      "replaced_by": "chrysiptera-talboti",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops talboti; WoRMS now accepts Chrysiptera talboti."
+    },
+    "pomacentrus-traceyi": {
+      "replaced_by": "chrysiptera-traceyi",
+      "since": "2026-12-09",
+      "reason": "Former name Pomacentrus traceyi; WoRMS now accepts Chrysiptera traceyi."
+    },
+    "glyphidodontops-tricinctus": {
+      "replaced_by": "chrysiptera-tricincta",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops tricinctus; WoRMS now accepts Amblypomacentrus tricinctus."
     }
   }
 }
