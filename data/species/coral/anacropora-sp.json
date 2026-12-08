@@ -272,5 +272,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "anacropora-sp-hero-01",
+      "role": "hero",
+      "file": "media/anacropora-sp/hero-01-9e8ec889.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A bushy Anacropora frag with slender yellow-green forked branches and pale tips on live rock in a reef aquarium.",
+        "pt-BR": "Um frag de Anacropora com galhos finos e bifurcados verde-amarelados e pontas claras sobre rocha viva em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
