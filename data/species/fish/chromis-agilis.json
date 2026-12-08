@@ -1,0 +1,87 @@
+{
+  "id": "chromis-agilis",
+  "profile": "curated",
+  "scientific_name": "Pycnochromis agilis",
+  "authority": "(Smith, 1960)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "synonyms": [
+    "Chromis agilis"
+  ],
+  "other_names": [
+    {
+      "name": "Chromis agilis",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pycnochromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "flake",
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Agile Chromis"
+      ],
+      "summary": "Western Indian Ocean chromis of lagoons and seaward reefs, living in loose groups near caves and ledges; a peaceful planktivore for a roomy reef.",
+      "description": "Its range was cut down in 2020. Until then the agile chromis was taken to live across both the Indian and the Pacific oceans, but that year Gerald Allen and Mark Erdmann described the Pacific fish as a species of their own, Chromis pacifica. The agile chromis in the strict sense is now known only from the western Indian Ocean: the Maldives, the Chagos Archipelago, the Seychelles, Madagascar, the Comoro Islands and the East African coast from Kenya to Mozambique. A fish collected in the Pacific and sold under this name is, by current taxonomy, Chromis pacifica. On the reef it lives in clear lagoons and on seaward reefs, in loose groups near caves and ledges, from about 10 m down to more than 100 m, and it is plentiful over branching corals on sheltered coasts. For reef keepers it offers what chromis usually do: a peaceful, coral-safe planktivore for the open water. It was described in Chromis in 1960 and now belongs to Pycnochromis.",
+      "care": "Suits beginners with a stable reef or fish-only tank of 150 litres or more, with open water and caves or overhangs in the rockwork, which it stays near in the wild. Every fish on sale is wild-collected; quarantine new arrivals, since wild damselfish often carry white spot and marine velvet. Keep one fish on its own, or five or more in an odd number, all added on the same day, and give a group a large tank. The most common failure is a shrinking group: as the fish mature, the strongest bully the others, and over months a school can dwindle to one or two. Rockwork that breaks lines of sight helps.",
+      "feeding": "A planktivore that takes most small prepared foods. Feed small amounts three to five times a day: marine flake, small pellets and thawed frozen mysis, brine shrimp and mixed meaty foods. Frequent light meals keep a group in condition and cut down on squabbles over food.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. Groups have a pecking order, and dominant fish chase the others, so a group is calmest in a roomy tank. Fish pair off to spawn; the eggs are laid on the bottom, where the male guards and fans them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis agilis"
+      ],
+      "summary": "Chromis do oeste do oceano Índico, de lagoas e recifes externos, que vive em grupos soltos perto de tocas; planctívoro pacífico para um reef espaçoso.",
+      "description": "A distribuição dele encolheu em 2020. Até então se achava que o chromis agilis vivia tanto no oceano Índico quanto no Pacífico, mas naquele ano Gerald Allen e Mark Erdmann descreveram os peixes do Pacífico como uma espécie própria, Chromis pacifica. O chromis agilis no sentido estrito hoje só é conhecido do oeste do oceano Índico: Maldivas, arquipélago de Chagos, Seychelles, Madagascar, Comores e a costa da África Oriental, do Quênia a Moçambique. Um peixe coletado no Pacífico e vendido com este nome é, pela taxonomia atual, Chromis pacifica. No recife vive em lagoas de água clara e em recifes externos, em grupos soltos perto de tocas e paredões, de uns 10 m até mais de 100 m de profundidade, e é abundante sobre corais ramificados em costas abrigadas. Para o aquarista oferece o que os chromis costumam oferecer: um planctívoro pacífico, seguro com corais, para a coluna d'água. Foi descrito em Chromis em 1960 e hoje pertence a Pycnochromis.",
+      "care": "Indicado para iniciantes com um aquário marinho estável, reef ou só de peixes, a partir de 150 litros, com água livre e tocas ou fendas nas rochas, que ele frequenta na natureza. Todos os exemplares à venda são selvagens; faça quarentena, porque donzelas selvagens costumam trazer ictio e oodínio. Mantenha um peixe sozinho ou cinco ou mais, em número ímpar, todos colocados no mesmo dia, e dê ao grupo um aquário grande. A falha mais comum é o grupo que encolhe: com a idade, os mais fortes perseguem os outros, e em alguns meses o cardume pode se reduzir a um ou dois. Rochas que quebrem a linha de visão ajudam.",
+      "feeding": "Planctívoro que aceita quase toda ração pequena. Alimente com pouco de três a cinco vezes ao dia: ração em flocos, grânulos pequenos e mysis, artêmia e mix carnívoro congelados e descongelados. Refeições leves e frequentes mantêm o grupo em forma e reduzem as brigas por comida.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O grupo tem hierarquia, e os dominantes perseguem os outros, por isso o grupo fica mais calmo num aquário espaçoso. Na desova formam casais; os ovos são postos no fundo, e o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
