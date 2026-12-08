@@ -113,5 +113,25 @@
       "behaviour": "Pacífico com peixes de outro formato e não mexe em corais nem invertebrados. Escolhe um buraco para descansar e pode perseguir outros blênios-dente-de-sabre e peixes finos parecidos, principalmente em aquários pequenos. Na corte o macho leva as fêmeas até o buraco dele, onde os ovos ficam presos na parede e são guardados por ele até eclodirem; as larvas vivem no plâncton. Já foi criado em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "meiacanthus-smithi-hero-01",
+      "role": "hero",
+      "file": "media/meiacanthus-smithi/hero-01-322514f9.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Disco blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio disco nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

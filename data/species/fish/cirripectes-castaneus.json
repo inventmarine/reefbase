@@ -95,5 +95,25 @@
       "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados, embora, como outros Cirripectes, possa bicar pequenos animais na rocha. Defende o abrigo e persegue outros blênios, principalmente do mesmo gênero. Formam casais para desovar e prendem os ovos adesivos na rocha."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cirripectes-castaneus-hero-01",
+      "role": "hero",
+      "file": "media/cirripectes-castaneus/hero-01-a8ae7137.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female chestnut blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de blênio castanho nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
