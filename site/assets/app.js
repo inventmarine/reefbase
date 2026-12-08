@@ -264,22 +264,55 @@
     return true;
   }
   const loadAll = async () => (await Promise.all((await loadIndex()).categories.map((c) => loadCat(c.id)))).flat();
+  // Search text: lower case, no accents, punctuation and hyphens as spaces ("Peixe-palhaço" -> "peixe palhaco").
+  const fold = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  // Spelling skeleton that hides the commonest typos: doubled letters, ph/f, k/c, y/i, z/s ("micromusa" = "micromussa").
+  const skel = (t) => t.replace(/ph/g, 'f').replace(/k/g, 'c').replace(/y/g, 'i').replace(/z/g, 's').replace(/([a-z])\1+/g, '$1');
+  // Smallest edit distance (with swapped neighbours) between a and any start of t: "acropra" vs "acropora" = 1, "tangs" vs "tang" = 1.
+  const prefixDist = (a, t, max) => {
+    let p2 = null, p1 = Array.from({ length: t.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const row = [i];
+      for (let j = 1; j <= t.length; j++) {
+        let v = Math.min(p1[j] + 1, row[j - 1] + 1, p1[j - 1] + (a[i - 1] === t[j - 1] ? 0 : 1));
+        if (p2 && i > 1 && j > 1 && a[i - 1] === t[j - 2] && a[i - 2] === t[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+        row.push(v);
+      }
+      if (Math.min(...row) > max) return max + 1;
+      p2 = p1; p1 = row;
+    }
+    return Math.min(...p1);
+  };
+  // How far a search word is from the record's names: 0 when it appears exactly inside a name. In forgiving mode,
+  // 0.5 when only the spelling skeleton matches, else 1 typo (words of 4-6 letters) or 2 (7 letters or more) at the
+  // start of a name word that begins with the same letter. Infinity when it does not match.
+  const wordScore = (o, w, forgiving) => {
+    if (o._hay.includes(w)) return 0;
+    if (!forgiving || w.length < 4) return Infinity;
+    if (!o._skel) { o._skel = skel(o._hay); o._tok = [...new Set(o._skel.split(' '))]; }
+    const sw = skel(w);
+    if (o._skel.includes(sw)) return 0.5;
+    const max = w.length >= 7 ? 2 : 1;
+    const d = Math.min(...o._tok.map((t) => (t[0] === sw[0] && t.length >= sw.length - max ? prefixDist(sw, t, max) : Infinity)));
+    return d <= max ? d : Infinity;
+  };
+  const textScore = (o, words, forgiving) => words.reduce((n, w) => n + wordScore(o, w, forgiving), 0);
   function prep(s) {
     s.name = s.content?.en?.common_names?.[0] || s.scientific_name;
-    s._hay = [s.name, s.scientific_name, ...(s.synonyms || []), s.family, s.subgroup, ...(s.other_names || []).map((n) => n.name)].join(' ').toLowerCase();
+    s._hay = fold([s.name, s.scientific_name, ...(s.synonyms || []), s.family, s.subgroup, ...(s.other_names || []).map((n) => n.name)].join(' '));
     // Each variant is searchable by every name it is sold under, in every language, plus its parent's names.
     (s.variants || []).forEach((v) => {
-      v._hay = [...Object.values(v.content || {}).flatMap((c) => c.common_names || []), s.name, s.scientific_name].join(' ').toLowerCase();
+      v._hay = fold([...Object.values(v.content || {}).flatMap((c) => c.common_names || []), s.name, s.scientific_name].join(' '));
     });
     s._hay += ' ' + (s.variants || []).map((v) => v._hay).join(' ');
     return s;
   }
   // Variants whose names contain every search word, best matches (the query inside the display name) first.
-  const variantHits = (all, q) => {
-    const words = q.split(/\s+/).filter(Boolean);
+  const variantHits = (all, q, forgiving) => {
+    const words = q.split(' ').filter(Boolean);
     if (!words.length) return [];
-    const hits = all.flatMap((s) => (s.variants || []).filter((v) => words.every((w) => v._hay.includes(w))).map((v) => ({ s, v })));
-    const score = ({ v }) => (vName(v).toLowerCase().includes(q) ? 0 : 1);
+    const hits = all.flatMap((s) => (s.variants || []).filter((v) => textScore(v, words, forgiving) < Infinity).map((v) => ({ s, v })));
+    const score = ({ v }) => (fold(vName(v)).includes(q) ? 0 : 1) + textScore(v, words, forgiving);
     return hits.sort((a, b) => score(a) - score(b));
   };
 
@@ -419,19 +452,27 @@
     const meta = idx.categories.find((c) => c.id === cat);
     const all = isSearch ? await loadAll() : await loadCat(cat);
     if (!isSearch && !meta) return notFound();
-    const q = (params.get('q') || '').toLowerCase().trim();
+    const q = fold(params.get('q'));
     const sel = Object.fromEntries(FILTERS.map((f) => [f.key, new Set((params.get(f.key) || '').split(',').filter(Boolean))]));
     const sort = params.get('sort') || 'name';
     const by = params.get('by') === 'genus' ? 'genus' : params.get('by') === 'none' ? 'none' : '';
-    const words = q.split(/\s+/).filter(Boolean);
+    const words = q.split(' ').filter(Boolean);
+    let forgiving = false; // turned on only when the exact spelling finds nothing
     const TANK_ORDER = FILTERS.find((f) => f.key === 'tank').order;
     const passes = (s, skip) => FILTERS.every((f) => {
       if (f.key === skip || !sel[f.key].size) return true;
       const v = f.get(s);
       if (f.cumulative) { const max = Math.max(...[...sel.tank].map((x) => TANK_ORDER.indexOf(x))); return v && TANK_ORDER.indexOf(v) <= max; }
       return [].concat(v ?? []).some((x) => sel[f.key].has(x));
-    }) && words.every((w) => s._hay.includes(w));
-    const list = all.filter((s) => passes(s)).sort(SORTS[sort] || SORTS.name);
+    }) && textScore(s, words, forgiving) < Infinity;
+    let list = all.filter((s) => passes(s));
+    if (!list.length && words.length) { forgiving = true; list = all.filter((s) => passes(s)); }
+    list.sort(SORTS[sort] || SORTS.name);
+    // Forgiving results: closest spellings first, then those that match the display name.
+    if (forgiving) {
+      list.forEach((s) => { s._score = textScore(s, words, true) + (textScore({ _hay: fold(s.name) }, words, true) < Infinity ? 0 : 0.25); });
+      list.sort((a, b) => a._score - b._score);
+    }
     const title = isSearch ? (q ? `Results for “${params.get('q')}”` : 'All species') : meta.label;
     setTitle(title); setActiveNav(isSearch ? 'all' : cat);
 
@@ -475,7 +516,7 @@
         <a class="panel-link" href="#/c/${cat}?sub=${esc(k)}">Only ${esc(subLabel(k).toLowerCase())} →</a></div>
         <div class="grid">${by[k].map(card).join('')}</div></section>`).join('');
     };
-    const vhits = isSearch ? variantHits(all, q) : [];
+    const vhits = isSearch ? variantHits(all, q, forgiving) : [];
     const designer = designerOf(all);
     const strains = strainsOf(all);
     // SPS strain collections (Acropora, Montipora) show on the coral list, under SPS and under their genus.
@@ -487,6 +528,7 @@
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
       <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
+      ${forgiving && list.length ? `<div class="wrap"><p class="fuzzy-note">No exact match for “${esc(params.get('q'))}”. Showing similar spellings.</p></div>` : ''}
       ${vhits.length ? `<div class="wrap"><section class="vhits"><h2>Morphs and variants <small>${vhits.length}</small></h2><div class="vgrid">${vhits.slice(0, 12).map(({ s, v }) => vcard(s, v, true)).join('')}</div></section></div>` : ''}
       <div class="wrap listing">
         <aside class="filters" id="filters">${filterHtml}<button class="btn ghost reset" id="reset">Clear filters</button></aside>

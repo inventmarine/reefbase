@@ -550,3 +550,4 @@ body.wp-noscroll { overflow: hidden; }
 .share { flex: none; display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; padding: 7px 13px; border: 1px solid #cfc6b4; border-radius: 999px; background: rgba(255, 255, 255, .7); color: var(--navy); font: 600 13px var(--body); cursor: pointer; }
 .share svg { color: var(--teal); }
 .share:hover { background: #fff; border-color: var(--teal); }
+.fuzzy-note { margin: 18px 0 0; color: var(--muted); }
