@@ -535,6 +535,36 @@
       "replaced_by": "oxycheilinus-bimaculatus",
       "since": "2026-12-08",
       "reason": "Former combination of Oxycheilinus bimaculatus (WoRMS synonym); merged into it."
+    },
+    "amblyeleotris-decora": {
+      "replaced_by": "nemateleotris-decora",
+      "since": "2026-12-09",
+      "reason": "No such Amblyeleotris species; the Decora Goby of the trade is Nemateleotris decora. Merged into it."
+    },
+    "amblygobius-palaena": {
+      "replaced_by": "amblygobius-phalaena",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Amblygobius phalaena; merged into it."
+    },
+    "amblygobius-rainfordi": {
+      "replaced_by": "koumansetta-rainfordi",
+      "since": "2026-12-09",
+      "reason": "Old genus name of Koumansetta rainfordi (WoRMS); merged into it."
+    },
+    "cryptocentrus-helfrichi": {
+      "replaced_by": "nemateleotris-helfrichi",
+      "since": "2026-12-09",
+      "reason": "No such Cryptocentrus species; the Helfrichi Goby of the trade is Nemateleotris helfrichi. Merged into it."
+    },
+    "elactinus-oceanops": {
+      "replaced_by": "elacatinus-oceanops",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Elacatinus oceanops; merged into it."
+    },
+    "gobiidae-sp": {
+      "replaced_by": "stonogobiops-yasha",
+      "since": "2026-12-09",
+      "reason": "The Yasha White Ray Shrimp Goby is Stonogobiops yasha; merged into it."
     }
   }
 }
