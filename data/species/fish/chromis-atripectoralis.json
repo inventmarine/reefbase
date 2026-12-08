@@ -82,5 +82,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. O grupo se organiza numa hierarquia, e os peixes maiores perseguem os outros com mais frequência à medida que envelhecem. Desova em casais bem definidos: os ovos ficam grudados no fundo, e o macho os vigia e abana até a eclosão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-atripectoralis-hero-01",
+      "role": "hero",
+      "file": "media/chromis-atripectoralis/hero-01-04cef1ed.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Black-axil chromis swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Chromis black-axil nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
