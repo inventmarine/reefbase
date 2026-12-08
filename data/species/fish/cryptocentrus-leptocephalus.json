@@ -40,7 +40,8 @@
     "south_china_sea"
   ],
   "origin_types": [
-    "wild"
+    "wild",
+    "captive_bred"
   ],
   "tank_requirements": {
     "min_tank_size": 110,
@@ -82,7 +83,8 @@
       "pair_forming",
       "territorial",
       "conspecific_aggressive"
-    ]
+    ],
+    "reproduction": "breeds_in_captivity"
   },
   "content": {
     "en": {
@@ -91,9 +93,9 @@
       ],
       "summary": "Tough, long-bodied watchman goby that guards a sand burrow; it can share it with a pistol shrimp but may eat very small crustaceans.",
       "description": "A watchman goby at home in places most reef fish avoid: mangroves, large tide pools, inner lagoons and silty, muddy coastal flats down to about 10 metres. Like the rest of its genus it is built for life in a burrow, and in the aquarium it will often team up with an Alpheus pistol shrimp, the shrimp digging while the goby watches for danger. Keepers value it as a hardy bottom fish with plenty of character that settles into most peaceful community tanks. Its range covers the western Pacific from Indonesia to New Caledonia, north to the Yaeyama Islands of southern Japan and south to north-western Australia, with a record from Tonga. It is easily confused with other watchman gobies, such as the yellow watchman and the bluespotted watchman.",
-      "care": "A sound choice for beginners with a tank of 110 litres or more, a fine sand bed at least 5 cm deep and rubble or a flat stone to dig under. Every fish sold is wild-collected. Keep one, or a pair introduced together; two adults that are not a pair will fight over burrows. An adult can catch very small crustaceans, so very small shrimp and amphipods are at risk. Rest the rockwork on the glass before adding sand. Jumping is the usual risk, so keep the tank and the overflow covered.",
+      "care": "A sound choice for beginners with a tank of 110 litres or more, a fine sand bed at least 5 cm deep and rubble or a flat stone to dig under. Most fish sold are wild-collected; captive-bred ones have been produced commercially but are seldom available. Keep one, or a pair introduced together; two adults that are not a pair will fight over burrows. An adult can catch very small crustaceans, so very small shrimp and amphipods are at risk. Rest the rockwork on the glass before adding sand. Jumping is the usual risk, so keep the tank and the overflow covered.",
       "feeding": "A carnivore that takes small animal prey near its burrow. Give two or three small meals a day of frozen mysis, brine shrimp and meaty mixes, plus sinking pellets once it accepts them. Make sure some food lands close to its burrow before faster fish eat it all. New arrivals may refuse food for a few days.",
-      "behaviour": "Peaceful toward fish that stay off the bottom, but it defends its burrow against its own species and other bottom-dwelling gobies. Pairs share one burrow and spawn inside it. Captive breeding of this species has not been reported."
+      "behaviour": "Peaceful toward fish that stay off the bottom, but it defends its burrow against its own species and other bottom-dwelling gobies. Pairs share one burrow and spawn inside it. It has been bred in captivity on a commercial scale."
     },
     "pt-BR": {
       "common_names": [
@@ -101,9 +103,9 @@
       ],
       "summary": "Góbio-vigia resistente e alongado que vigia uma toca na areia; pode dividi-la com um camarão-pistola, mas come crustáceos bem pequenos.",
       "description": "Um góbio-vigia que vive bem onde a maioria dos peixes de recife não fica: manguezais, grandes poças de maré, lagunas internas e planícies costeiras de lodo e areia até uns 10 metros. Como o resto do gênero, é feito para a vida numa toca, e no aquário muitas vezes forma dupla com um camarão-pistola do gênero Alpheus: o camarão cava e o góbio vigia. Os aquaristas o valorizam como peixe de fundo resistente e cheio de personalidade, que se adapta à maioria dos aquários comunitários pacíficos. A distribuição cobre o Pacífico ocidental, da Indonésia à Nova Caledônia, ao norte até as ilhas Yaeyama, no sul do Japão, e ao sul até o noroeste da Austrália, com um registro em Tonga. É facilmente confundido com outros góbios-vigia, como o góbio-vigia-amarelo e o góbio-vigia-de-pintas-azuis.",
-      "care": "Boa escolha para iniciantes com aquário a partir de 110 litros, areia fina de pelo menos 5 cm e cascalho ou uma pedra chata para cavar por baixo. Todo exemplar vendido é coletado na natureza. Mantenha um só, ou um casal introduzido junto; dois adultos que não são casal brigam pela toca. O adulto pode caçar crustáceos bem pequenos, então camarões muito pequenos e anfípodes correm risco. Apoie as rochas no vidro antes de colocar a areia. O maior risco é o salto, então mantenha o aquário e o overflow tampados.",
+      "care": "Boa escolha para iniciantes com aquário a partir de 110 litros, areia fina de pelo menos 5 cm e cascalho ou uma pedra chata para cavar por baixo. A maioria dos exemplares vendidos é coletada na natureza; já houve produção comercial em cativeiro, mas esses peixes raramente aparecem à venda. Mantenha um só, ou um casal introduzido junto; dois adultos que não são casal brigam pela toca. O adulto pode caçar crustáceos bem pequenos, então camarões muito pequenos e anfípodes correm risco. Apoie as rochas no vidro antes de colocar a areia. O maior risco é o salto, então mantenha o aquário e o overflow tampados.",
       "feeding": "Carnívoro que caça pequenos animais perto da toca. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelado, e ração afundante quando ele aceitar. Garanta que parte da comida caia perto da toca antes que os peixes mais rápidos comam tudo. Recém-chegados podem recusar comida por alguns dias.",
-      "behaviour": "Pacífico com peixes que nadam longe do fundo, mas defende a toca contra outros da mesma espécie e outros góbios de fundo. O casal divide a mesma toca e desova dentro dela. Não há registro de reprodução em cativeiro desta espécie."
+      "behaviour": "Pacífico com peixes que nadam longe do fundo, mas defende a toca contra outros da mesma espécie e outros góbios de fundo. O casal divide a mesma toca e desova dentro dela. Já foi reproduzido em cativeiro em escala comercial."
     }
   },
   "updated_at": "2026-12-09"

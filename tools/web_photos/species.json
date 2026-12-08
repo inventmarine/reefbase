@@ -8168,27 +8168,159 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "arothron-meleagris",
-   "base": "Arothron meleagris guineafowl puffer",
-   "colour_term": "arothron meleagris",
+   "id": "pseudochromis-fridmani",
+   "base": "Pseudochromis fridmani orchid dottyback",
+   "colour_term": "orchid dottyback",
    "match": [
-    "meleagris",
-    "guineafowl",
-    "golden puffer",
-    "golden pufferfish"
+    "fridmani",
+    "orchid dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-aldabraensis",
+   "base": "Pseudochromis aldabraensis neon dottyback",
+   "colour_term": "neon dottyback",
+   "match": [
+    "aldabraensis",
+    "neon dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-springeri",
+   "base": "Pseudochromis springeri dottyback",
+   "colour_term": "springeri dottyback",
+   "match": [
+    "springeri",
+    "blue-striped dottyback",
+    "blue striped dottyback",
+    "bluelined dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-flavivertex",
+   "base": "Pseudochromis flavivertex sunrise dottyback",
+   "colour_term": "sunrise dottyback",
+   "match": [
+    "flavivertex",
+    "sunrise dottyback"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-fuscus",
+   "base": "Pseudochromis fuscus dusky dottyback",
+   "colour_term": "dusky dottyback",
+   "match": [
+    "fuscus",
+    "dusky dottyback",
+    "yellow dottyback",
+    "brown dottyback"
+   ],
+   "filters": "yellow:Yellow,brown:Brown",
+   "queries": {
+    "yellow": "Pseudochromis fuscus yellow dottyback"
+   }
+  },
+  {
+   "id": "pseudochromis-dilectus",
+   "base": "Pseudochromis dilectus dottyback",
+   "colour_term": "dilectus dottyback",
+   "match": [
+    "dilectus",
+    "dilectis"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-aldabraensis-x-springeri",
+   "base": "black neon dottyback",
+   "colour_term": "black neon dottyback",
+   "match": [
+    "black neon"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "pseudochromis-fridmani-x-sankeyi",
+   "base": "electric indigo dottyback",
+   "colour_term": "indigo dottyback",
+   "match": [
+    "indigo"
+   ],
+   "filters": ""
+  },
+  {
+   "id": "cypho-purpurascens",
+   "base": "Cypho purpurascens oblique dottyback",
+   "colour_term": "oblique dottyback",
+   "match": [
+    "purpurascens",
+    "oblique",
+    "mccullochi",
+    "cypho"
+   ],
+   "filters": "male:Male,female:Female",
+   "queries": {
+    "female": "Cypho purpurascens female dottyback"
+   }
+  },
+  {
+   "id": "manonichthys-splendens",
+   "base": "Manonichthys splendens splendid dottyback",
+   "colour_term": "splendid dottyback",
+   "match": [
+    "splendens",
+    "splendid dottyback"
    ],
    "filters": "standard:Standard"
   },
   {
-   "id": "arothron-nigropunctatus",
-   "base": "Arothron nigropunctatus dogface puffer",
-   "colour_term": "arothron nigropunctatus",
+   "id": "ogilbyina-novaehollandiae",
+   "base": "Ogilbyina novaehollandiae multicolor dottyback",
+   "colour_term": "multicolor dottyback",
    "match": [
-    "nigropunctatus",
-    "dogface",
-    "dog face",
-    "blackspotted puffer",
-    "black spotted puffer"
+    "novaehollandiae",
+    "multicolor dottyback",
+    "multicolour dottyback",
+    "australian dottyback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudoplesiops-typus",
+   "base": "Pseudoplesiops typus",
+   "colour_term": "pseudoplesiops",
+   "match": [
+    "typus",
+    "pseudoplesiops",
+    "ring eyed",
+    "ring-eyed"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-diadematus",
+   "base": "Arothron diadematus masked puffer",
+   "colour_term": "arothron diadematus",
+   "match": [
+    "diadematus",
+    "masked puffer",
+    "panda puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-hispidus",
+   "base": "Arothron hispidus stars and stripes puffer",
+   "colour_term": "arothron hispidus",
+   "match": [
+    "hispidus",
+    "stars and stripes",
+    "white-spotted puffer",
+    "whitespotted puffer"
    ],
    "filters": "standard:Standard"
   },
@@ -8217,13 +8349,38 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "arothron-diadematus",
-   "base": "Arothron diadematus masked puffer",
-   "colour_term": "arothron diadematus",
+   "id": "arothron-mappa",
+   "base": "Arothron mappa map puffer",
+   "colour_term": "arothron mappa",
    "match": [
-    "diadematus",
-    "masked puffer",
-    "panda puffer"
+    "mappa",
+    "map puffer",
+    "scribbled"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-meleagris",
+   "base": "Arothron meleagris guineafowl puffer",
+   "colour_term": "arothron meleagris",
+   "match": [
+    "meleagris",
+    "guineafowl",
+    "golden puffer",
+    "golden pufferfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "arothron-nigropunctatus",
+   "base": "Arothron nigropunctatus dogface puffer",
+   "colour_term": "arothron nigropunctatus",
+   "match": [
+    "nigropunctatus",
+    "dogface",
+    "dog face",
+    "blackspotted puffer",
+    "black spotted puffer"
    ],
    "filters": "standard:Standard"
   },
@@ -8238,17 +8395,6 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "arothron-mappa",
-   "base": "Arothron mappa map puffer",
-   "colour_term": "arothron mappa",
-   "match": [
-    "mappa",
-    "map puffer",
-    "scribbled"
-   ],
-   "filters": "standard:Standard"
-  },
-  {
    "id": "arothron-stellatus",
    "base": "Arothron stellatus starry puffer",
    "colour_term": "arothron stellatus",
@@ -8256,18 +8402,6 @@
     "stellatus",
     "starry puffer",
     "stellate puffer"
-   ],
-   "filters": "standard:Standard"
-  },
-  {
-   "id": "arothron-hispidus",
-   "base": "Arothron hispidus stars and stripes puffer",
-   "colour_term": "arothron hispidus",
-   "match": [
-    "hispidus",
-    "stars and stripes",
-    "white-spotted puffer",
-    "whitespotted puffer"
    ],
    "filters": "standard:Standard"
   },

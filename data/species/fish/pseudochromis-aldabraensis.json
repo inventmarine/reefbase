@@ -1,0 +1,93 @@
+{
+  "id": "pseudochromis-aldabraensis",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis aldabraensis",
+  "authority": "Bauchot-Boutin, 1958",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 218333,
+  "other_names": [
+    {
+      "name": "Orange Dottyback",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Neon Dottyback"
+      ],
+      "summary": "Hardy, captive-bred dottyback from the northern Indian Ocean; bold and territorial, so keep it with larger fish and away from small shrimp.",
+      "description": "The neon dottyback takes its scientific name from Aldabra Atoll in the Seychelles, yet most of its known range lies far to the north-east, in the Persian Gulf, the Gulf of Oman and along the coasts of Pakistan and Sri Lanka. It lives on offshore coral and rocky reefs down to about 25 metres and is quick to vanish into shelter. Like some other dottybacks it can change sex in both directions, female to male and back again, as a 2008 review of sex change in fishes records for this species. Fish were once collected in the Persian Gulf for the trade, but today nearly all come from hatcheries, and they are tough fish that take prepared food at once. In a reef tank it is a keen hunter of bristleworms. Older works misapplied the name Pseudochromis dutoiti, a different species, to it.",
+      "care": "Easy to keep for a beginner who plans the stocking around it. It is bolder than many dottybacks, so give it at least 120 litres with plenty of caves and rockwork, and choose tank mates that are larger and not easily pushed around; small gobies, blennies and other dottybacks are poor choices. Buy captive-bred fish, which is what is almost always offered. Keep one per tank. Most problems come from adding it to a tank of small, peaceful fish or small ornamental shrimp, which it harasses or eats, so add it last to an established community. Keep the tank covered, as it can jump.",
+      "feeding": "Carnivore with a strong appetite. Offer marine pellets and thawed frozen mysis, brine shrimp and mixed meaty foods two to three times a day. Captive-bred fish accept these from the start.",
+      "behaviour": "Assertive for its size: it patrols a stretch of rockwork and drives off fish that come close, above all smaller fish of a similar shape. Two of them fight unless they are a pair. Pairs spawn in a cave, the male guarding the eggs, and the species is bred commercially."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Neon Dottyback",
+        "Aldabraensis"
+      ],
+      "summary": "Dottyback resistente e criado em cativeiro, do norte do oceano Índico; ousado e territorial, fica melhor com peixes maiores e longe de camarões pequenos.",
+      "description": "O neon dottyback leva no nome científico o atol de Aldabra, nas Seychelles, mas a maior parte da sua área conhecida fica bem mais a nordeste, no golfo Pérsico, no golfo de Omã e no litoral do Paquistão e do Sri Lanka. Vive em recifes de coral e de rocha afastados da costa, até cerca de 25 metros, e some num abrigo ao menor susto. Como alguns outros dottybacks, pode mudar de sexo nos dois sentidos, de fêmea para macho e de volta, segundo uma revisão de 2008 sobre mudança de sexo em peixes. Antes, exemplares eram coletados no golfo Pérsico para o comércio, mas hoje quase todos vêm de criadouros, e são peixes rústicos que aceitam ração logo de cara. No aquário reef é um ótimo caçador de poliquetas (bristleworms). Trabalhos antigos aplicaram a ele, por engano, o nome Pseudochromis dutoiti, que é outra espécie.",
+      "care": "Fácil de manter para o iniciante que monta a população pensando nele. É mais ousado que muitos dottybacks, então ofereça pelo menos 120 litros com bastante rocha e tocas, e escolha companheiros maiores, que não se deixem intimidar; gobis pequenos, blênios e outros dottybacks não são boa ideia. Compre exemplares criados em cativeiro, que é o que quase sempre se encontra. Mantenha um por aquário. A maioria dos problemas vem de colocá-lo num aquário de peixes pequenos e pacíficos ou de camarões ornamentais pequenos, que ele persegue ou come; coloque-o por último num aquário já estabelecido. Use tampa, porque ele pode pular.",
+      "feeding": "Carnívoro de bom apetite. Ofereça ração em grânulos e mysis, artêmia e mix carnívoro congelados e descongelados duas a três vezes ao dia. Os criados em cativeiro aceitam tudo isso desde o início.",
+      "behaviour": "Atrevido para o tamanho que tem: patrulha um trecho de rocha e expulsa os peixes que chegam perto, principalmente os menores e de formato parecido. Dois deles brigam, a não ser que formem um casal. O casal desova numa toca, com o macho guardando os ovos, e a espécie é criada comercialmente."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
