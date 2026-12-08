@@ -229,6 +229,13 @@
     if (cap) { cap.textContent = b.dataset.label; cap.hidden = !b.dataset.label; }
     if (b.classList.contains('var-t')) sp?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
+  // A genus record with no hero of its own shows its genus cover on cards: the GENUS_COVER species, else the first
+  // species of the genus (A-Z) with a hero, as on the genus page.
+  const setGenusCovers = (list) => list.filter((s) => isGenusRec(s) && !heroOf(s)).forEach((s) => {
+    const g = genusOf(s);
+    s._cover = [list.find((x) => x.id === GENUS_COVER[g]), ...list.filter((x) => genusOf(x) === g && !isGenusRec(x)).sort(SORTS.name)]
+      .find((x) => x && heroOf(x));
+  });
   const pic = (s, cls = '') => {
     const m = heroOf(s);
     return m ? `<div class="art photo ${cls}" style="--ar:${ratio(m)}"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || s.name)}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group, cls);
@@ -245,6 +252,7 @@
     if (!cache[id]) {
       const c = (await loadIndex()).categories.find((x) => x.id === id);
       cache[id] = c ? (await getJSON(c.path)).map(prep) : [];
+      setGenusCovers(cache[id]);
     }
     return cache[id];
   };
@@ -290,8 +298,8 @@
     if (c.care_level) facts.push(`<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>`);
     if (c.max_size_cm) facts.push(`<span class="fact">${c.max_size_cm} cm</span>`);
     if (t.min_tank_size) facts.push(`<span class="fact">≥ ${litres(t.min_tank_size)} L</span>`);
-    return `<a class="card" href="#/s/${s.id}"${heroOf(s) ? '' : ` data-sp="${esc(s.id)}"`}>
-      <div style="position:relative">${pic(s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
+    return `<a class="card" href="#/s/${s.id}"${heroOf(s) || s._cover ? '' : ` data-sp="${esc(s.id)}"`}>
+      <div style="position:relative">${pic(!heroOf(s) && s._cover ? s._cover : s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
       ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
       <div class="cb"><span class="nm">${esc(s.name)}</span><span class="sci">${esc(s.scientific_name)}</span><div class="facts">${facts.join('')}</div></div></a>`;
   }
@@ -333,7 +341,7 @@
   const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
   const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
   // The species whose photo stands for its genus: the type species or the one the hobby knows best.
-  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis' };
+  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea' };
   const genusOfAll = (all, g) => {
     const members = all.filter((x) => genusOf(x) === g);
     const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);
