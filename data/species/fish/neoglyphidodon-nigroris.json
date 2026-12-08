@@ -1,0 +1,107 @@
+{
+  "id": "neoglyphidodon-nigroris",
+  "profile": "curated",
+  "scientific_name": "Neoglyphidodon nigroris",
+  "authority": "(Cuvier, 1830)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 278813,
+  "other_names": [
+    {
+      "name": "Behn's Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackmouth Bicolor Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blackmouth Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-and-gold Chromis",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Neoglyphidodon"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black and Gold Chromis"
+      ],
+      "summary": "Hardy damsel sold as a small juvenile that grows to about 13 cm and becomes a territorial bully; best as the last fish in a robust tank.",
+      "description": "Despite its trade name it is not a chromis but a Neoglyphidodon damsel, and it may be two species: the population from the Andaman Sea to Japan differs from the one in the rest of the western Pacific, which may deserve its own name, Neoglyphidodon xanthurus, and the two meet on the north coast of Bali. It lives alone in coral-rich lagoons and on seaward reefs between about 2 and 23 metres, from the Andaman Sea through Indonesia and the Philippines to Taiwan, the Ryukyu Islands, Palau, New Guinea, the Solomon Islands, Vanuatu and northern Australia. It feeds on algae, small crustaceans and drifting tunicates and salps. Juveniles are the stage usually seen in shops, and the adult looks very different.",
+      "care": "An easy, hardy fish for a tank of 200 litres or more with plenty of caves. All fish sold are wild-collected. The thing that most often goes wrong is buying the small juvenile for a peaceful community: as it matures it grows to about 13 centimetres and starts chasing other fish. Keep one per tank, add it last, and choose tankmates that can stand up for themselves. It leaves corals alone.",
+      "feeding": "An omnivore that takes prepared food readily. Feed two or three times a day: marine pellets and flake, thawed frozen mysis, brine shrimp and mixed meaty foods, with nori or an algae-based food.",
+      "behaviour": "Territorial, and increasingly so with age. It chases smaller fish away from its patch of rock and retreats into crevices when bigger fish come near. It does not tolerate another of its kind in most tanks. Females lay their eggs on hard ground and males guard and fan them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela nigroris"
+      ],
+      "summary": "Donzela resistente, vendida como filhote, que chega a uns 13 cm e vira valentona territorial; melhor como último peixe de um aquário robusto.",
+      "description": "Apesar do nome comercial de chromis, é uma donzela do gênero Neoglyphidodon, e talvez sejam duas espécies: a população do mar de Andamão ao Japão é diferente da do resto do Pacífico ocidental, que pode merecer nome próprio, Neoglyphidodon xanthurus, e as duas se encontram no litoral norte de Bali. Vive sozinha em lagunas ricas em coral e em recifes externos, entre uns 2 e 23 metros, do mar de Andamão, pela Indonésia e Filipinas, até Taiwan, as Ilhas Ryukyu, Palau, Nova Guiné, as Ilhas Salomão, Vanuatu e o norte da Austrália. Come algas, pequenos crustáceos e tunicados e salpas à deriva. Os filhotes são a fase que costuma aparecer nas lojas, e o adulto tem aparência bem diferente.",
+      "care": "Peixe fácil e resistente para aquários a partir de 200 litros, com muitas tocas. Todos os exemplares à venda são selvagens. O erro mais comum é comprar o filhote pequeno para uma comunidade pacífica: ao amadurecer ela chega a uns 13 centímetros e passa a perseguir os outros peixes. Mantenha uma por aquário, coloque-a por último e escolha companheiros que saibam se defender. Não mexe com corais.",
+      "feeding": "Onívora que aceita ração com facilidade. Alimente duas ou três vezes ao dia: ração marinha em grânulos e flocos, mysis, artêmia e mix carnívoro congelados e descongelados, com nori ou ração com algas.",
+      "behaviour": "Territorial, e cada vez mais com a idade. Persegue peixes menores para longe do seu trecho de rocha e se esconde nas fendas quando chegam peixes maiores. Na maioria dos aquários não tolera outra da mesma espécie. As fêmeas põem os ovos em fundo duro e os machos os guardam e ventilam até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

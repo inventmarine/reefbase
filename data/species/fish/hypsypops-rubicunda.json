@@ -1,0 +1,123 @@
+{
+  "id": "hypsypops-rubicunda",
+  "profile": "curated",
+  "scientific_name": "Hypsypops rubicundus",
+  "authority": "(Girard, 1854)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 281130,
+  "other_names": [
+    {
+      "name": "Garibaldi",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garibaldi Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Catalina Goldfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garibaldi",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Hypsypops rubicunda",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "synonyms": [
+    "Hypsypops rubicunda"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hypsypops"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 18,
+        "max": 23
+      }
+    },
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Garibaldi Damsel"
+      ],
+      "summary": "The largest damselfish: a long-lived, fiercely territorial fish of cool Californian and Mexican rocky reefs that needs a big, chilled tank.",
+      "description": "The garibaldi is the official marine state fish of California, and since 1995 it has been protected from commercial and recreational fishing in Californian waters, so fish in the trade come from Mexico. It is the largest member of the damselfish family, and a wild fish aged at 57 years is the oldest damselfish on record. It lives over clear, rocky bottoms with crevices and small caves, sometimes in kelp, from Monterey Bay to southern Baja California and Guadalupe Island, down to about 30 metres. Adults of both sexes hold the same territory all year. Males cultivate a patch of red algae as a nest, females choose nests that already hold young eggs, and the male drives off anything that comes close, divers included. For keepers it is a fish for a dedicated cool-water system rather than a tropical reef tank.",
+      "care": "Suits keepers prepared to run a large cool-water tank: 680 litres or more, kept at about 18 to 23 °C, which in most homes means a chiller. All fish sold are wild-collected. The most common problem is keeping it in a tropical tank or a tank that is too small; it grows to about 30 centimetres and can live for decades. Keep one per tank: adults do not tolerate another garibaldi. Provide caves and solid rockwork, and choose robust tankmates from the same cool waters that are not chased off easily.",
+      "feeding": "An omnivore that in the wild picks invertebrates off the rocks: worms, small anemones, sponges, bryozoans and molluscs, plus red algae. Feed two or three times a day with meaty frozen foods such as mysis and mixed seafood, large pellets and some nori or other algae.",
+      "behaviour": "Strongly territorial and aggressive toward its own kind and toward fish that enter its cave. It is not reef safe: it eats anemones, sponges, small snails and other sessile invertebrates. Juveniles tolerate each other in the wild but fight when confined together. During the breeding season males guard the nest and the eggs and attack much larger animals."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garibaldi"
+      ],
+      "summary": "A maior das donzelas: peixe longevo e muito territorial dos costões frios da Califórnia e do México, que pede um aquário grande e refrigerado.",
+      "description": "O garibaldi é o peixe marinho oficial do estado da Califórnia e, desde 1995, é protegido da pesca comercial e esportiva nas águas californianas, por isso os exemplares do comércio vêm do México. É o maior membro da família das donzelas, e um peixe selvagem com idade estimada em 57 anos é a donzela mais velha já registrada. Vive sobre fundos rochosos de água clara, com fendas e pequenas tocas, às vezes entre kelp, da baía de Monterey até o sul da Baixa Califórnia e a Ilha Guadalupe, até uns 30 metros. Adultos dos dois sexos mantêm o mesmo território o ano todo. Os machos cultivam uma mancha de alga vermelha como ninho, as fêmeas escolhem ninhos que já têm ovos novos, e o macho expulsa qualquer animal que se aproxime, inclusive mergulhadores. Para o aquarista é um peixe para um sistema de água fria dedicado, e não para um reef tropical.",
+      "care": "Serve para quem está disposto a manter um aquário grande de água fria: 680 litros ou mais, entre 18 e 23 °C, o que na maioria das casas exige chiller. Todos os exemplares à venda são selvagens. O problema mais comum é mantê-lo em aquário tropical ou pequeno demais; ele chega a uns 30 centímetros e pode viver décadas. Mantenha um por aquário: adultos não toleram outro garibaldi. Ofereça tocas e rocha bem firme, e escolha companheiros robustos das mesmas águas frias, que não se deixem intimidar.",
+      "feeding": "Onívoro que na natureza cata invertebrados da rocha: vermes, pequenas anêmonas, esponjas, briozoários e moluscos, além de algas vermelhas. Alimente duas ou três vezes ao dia com congelados carnívoros como mysis e mix de frutos do mar, ração em grânulos grandes e um pouco de nori ou outras algas.",
+      "behaviour": "Muito territorial e agressivo com a própria espécie e com peixes que entram na sua toca. Não é reef safe: come anêmonas, esponjas, caramujos pequenos e outros invertebrados fixos. Os jovens se toleram na natureza, mas brigam quando ficam juntos no aquário. Na época de reprodução os machos guardam o ninho e os ovos e atacam animais bem maiores."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
