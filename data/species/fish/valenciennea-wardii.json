@@ -1,0 +1,111 @@
+{
+  "id": "valenciennea-wardii",
+  "profile": "curated",
+  "scientific_name": "Valenciennea wardii",
+  "authority": "(Playfair, 1867)",
+  "rank": "species",
+  "worms_aphia_id": 219596,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Ward's Sleeper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tiger Sleeper Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Tiger Wardi Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Tiger Watchman Goby",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Valenciennea"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tiger Watchman Goby"
+      ],
+      "summary": "Mid-sized sand-sifting sleeper goby that usually lives in pairs; needs a mature sand bed, a lid and several sinking meals a day.",
+      "description": "Sold as a watchman goby, this fish is in fact a sleeper goby: it does not share a burrow with a pistol shrimp but digs its own and earns its living by sifting sand. In the wild it is seldom seen. FishBase describes it as known from widely scattered places in the Indian Ocean and the western Pacific, from the Red Sea and East Africa to Japan and New Caledonia, mostly on silty slopes of coastal bays and inner reefs from about 15 metres down, and it has been recorded as deep as 88 metres. Pairs keep a burrow in the sand and feed close to it. For reef keepers it is a mid-sized member of its genus with the same appetite for a mature sand bed. It is often confused with the true watchman gobies of the genus Cryptocentrus.",
+      "care": "For keepers with a mature tank of 150 litres or more and a wide bed of fine sand at least 5 cm deep. Every fish sold is wild-collected. Like other sleeper gobies it starves easily in a young or small tank, so add it only to a system that has run for months, with a sand bed full of small life, and make sure it takes prepared food. It needs no pistol shrimp. Keep one, or a pair bought together. Place rocks on the glass before the sand, since it digs under them, and cover the tank, as it jumps.",
+      "feeding": "Carnivore that sifts small invertebrates from the sand. Give sinking frozen mysis, enriched brine shrimp, mixed meaty food and small sinking pellets two or three times a day, and see that some reaches the bottom near it. A sunken belly is the first sign that it needs more food.",
+      "behaviour": "Peaceful with other fish and harmless to invertebrates, but it drops sand on corals placed low. Pairs share one burrow and forage together. It fights with others of its own kind except its mate and may quarrel with other sand-sifting gobies. Breeding in aquariums has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-tigre"
+      ],
+      "summary": "Góbio-dorminhoco de tamanho médio que peneira areia e costuma viver em casal; pede areia madura, tampa e várias refeições que afundam.",
+      "description": "Vendido como góbio-vigia, este peixe é na verdade um góbio-dorminhoco: não divide a toca com um camarão-pistola, mas cava a própria e vive de peneirar a areia. Na natureza é pouco visto. O FishBase o descreve como conhecido de locais espalhados no oceano Índico e no Pacífico ocidental, do mar Vermelho e da África Oriental até o Japão e a Nova Caledônia, principalmente em encostas lodosas de baías costeiras e recifes internos a partir de uns 15 metros, com registros até 88 metros. Os casais mantêm uma toca na areia e se alimentam perto dela. Para o aquarista, é um membro de tamanho médio do gênero, com a mesma necessidade de uma areia madura. É confundido com frequência com os verdadeiros góbios-vigia do gênero Cryptocentrus.",
+      "care": "Para quem tem um aquário maduro a partir de 150 litros, com uma área larga de areia fina de pelo menos 5 cm. Todos os exemplares à venda são selvagens. Como outros góbios-dorminhocos, passa fome facilmente num aquário novo ou pequeno, então coloque-o só num sistema montado há meses, com areia cheia de pequena vida, e confira se ele aceita alimento preparado. Não precisa de camarão-pistola. Mantenha um só ou um casal comprado junto. Apoie as rochas no vidro antes da areia, porque ele cava por baixo delas, e tampe o aquário, pois ele salta.",
+      "feeding": "Carnívoro que peneira pequenos invertebrados da areia. Ofereça mysis, artêmia enriquecida, mix carnívoro congelado e ração pequena afundante duas ou três vezes ao dia, e confira se parte chega ao fundo perto dele. Barriga funda é o primeiro sinal de que precisa de mais comida.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para invertebrados, mas joga areia sobre corais colocados baixo. O casal divide uma toca e procura comida junto. Briga com outros da mesma espécie, exceto o parceiro, e pode se estranhar com outros góbios peneiradores. A reprodução em aquário não está documentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

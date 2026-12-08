@@ -1,0 +1,108 @@
+{
+  "id": "valenciennea-helsdingenii",
+  "profile": "curated",
+  "scientific_name": "Valenciennea helsdingenii",
+  "authority": "(Bleeker, 1858)",
+  "rank": "species",
+  "worms_aphia_id": 219594,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Twostripe Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Railway Sleeper Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sleeper Railway Glider Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Valenciennea"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Railway Glider Goby"
+      ],
+      "summary": "Very large sand-sifting sleeper goby that builds rubble mounds; only for big, mature tanks with a wide, deep sand bed.",
+      "description": "With a wild maximum of about 25 cm, this is one of the largest gobies of its genus. Pairs build mounds of rubble at their burrow, usually over silty sand patches at the foot of coral or rocky drop-offs on outer reefs, and only rarely in lagoons. It ranges from the southern Red Sea and East Africa, where it is common, through Indonesia to southern Japan and the Great Barrier Reef, from shallow water to about 45 metres. Pairs are monogamous. FishBase records a spawning in aquariums in which the eggs hatched after two days and the larvae were raised for 35 days, so the species has at least been bred that far.",
+      "care": "Only for experienced keepers with a mature tank of 300 litres or more and a long, open bed of fine sand at least 8 cm deep. Every fish sold is wild-collected. A fish this size moves a lot of sand and needs a lot of food: in a young or small tank it soon runs out of prey and starves. Feed it generously from the first day and keep it with calm tankmates that do not steal every meal. Keep one or a mated pair. Build all rockwork on the glass and glue frags, because it digs under rock and piles rubble. A tight cover is needed, as it jumps.",
+      "feeding": "Carnivore that feeds on small burrowing animals sifted from the sand. Offer larger sinking foods than for smaller gobies: frozen mysis, mixed meaty frozen food, enriched brine shrimp and sinking pellets, two or three times a day. Check the belly regularly; a thin fish needs more and richer food.",
+      "behaviour": "Peaceful towards other fish, but its size and constant digging make it hard on low corals and loose rock. Pairs stay together and work their mound. It does not accept others of its kind except its mate and may harass smaller sand-sifting gobies."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-de-duas-listras"
+      ],
+      "summary": "Góbio peneirador muito grande que constrói montes de cascalho; só para aquários grandes e maduros, com areia larga e funda.",
+      "description": "Com tamanho máximo de cerca de 25 cm na natureza, é um dos maiores góbios do gênero. Os casais constroem montes de cascalho na toca, em geral sobre manchas de areia lodosa ao pé de paredões de coral ou rocha em recifes externos, e só raramente em lagoas. Ocorre do sul do mar Vermelho e da África Oriental, onde é comum, passando pela Indonésia, até o sul do Japão e a Grande Barreira de Corais, da água rasa até uns 45 metros. Os casais são monogâmicos. O FishBase registra uma desova em aquário em que os ovos eclodiram em dois dias e as larvas foram criadas por 35 dias, então a espécie já foi reproduzida pelo menos até essa fase.",
+      "care": "Só para aquaristas experientes, com aquário maduro a partir de 300 litros e uma área longa e aberta de areia fina de pelo menos 8 cm. Todos os exemplares à venda são selvagens. Um peixe deste tamanho mexe muita areia e precisa de muita comida: num aquário novo ou pequeno, logo fica sem presas e passa fome. Alimente-o bem desde o primeiro dia e mantenha-o com companheiros calmos que não roubem todas as refeições. Mantenha um só ou um casal formado. Monte toda a rocha no vidro e cole as mudas de coral, porque ele cava sob as pedras e empilha cascalho. Precisa de tampa bem fechada, pois salta.",
+      "feeding": "Carnívoro que come pequenos animais escavadores peneirados da areia. Ofereça alimentos que afundam, maiores do que para góbios pequenos: mysis, mix carnívoro congelado, artêmia enriquecida e ração afundante, duas ou três vezes ao dia. Confira a barriga com frequência; um peixe magro precisa de mais comida e mais nutritiva.",
+      "behaviour": "Pacífico com outros peixes, mas o tamanho e a escavação constante castigam corais baixos e rochas soltas. O casal fica junto e cuida do monte. Não aceita outros da mesma espécie além do parceiro e pode perseguir góbios peneiradores menores."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

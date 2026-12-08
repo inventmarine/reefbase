@@ -1,0 +1,107 @@
+{
+  "id": "chrysiptera-taupou",
+  "profile": "curated",
+  "scientific_name": "Chrysiptera taupou",
+  "authority": "(Jordan & Seale, 1906)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 276846,
+  "other_names": [
+    {
+      "name": "South Seas Devil Damselfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Southseas Devil",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "South Seas Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Village Belle",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chrysiptera"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fiji Blue Devil Damselfish"
+      ],
+      "summary": "A blue devil relative from the Coral Sea to Samoa, as hardy and as aggressive; best kept singly with robust tankmates.",
+      "description": "The species name is a Samoan word: the taupou is the ceremonial maiden of a Samoan village. David Starr Jordan and Alvin Seale described it in 1906, in their work on the fishes of Samoa. It lives in lagoons and on offshore coral reefs down to about 10 metres, from the Coral Sea and the northern Great Barrier Reef east to Samoa, and is sold as the Fiji blue devil or the South Seas devil. For reef keepers it is a tough little fish with the same catch as the blue devil: once settled, it is fiercely territorial. It is often confused with the blue devil, the azure damselfish and the Melanesian blue devil.",
+      "care": "Hardy enough for a beginner who plans the stocking around it: 120 litres or more with plenty of rock and caves. All fish sold are wild-collected. Keep one per tank and add it last, after the other fish have settled. The usual mistake is keeping it with small, peaceful fish, which it harasses until they hide or stop eating. Choose robust tankmates of similar size or larger.",
+      "feeding": "An omnivore that takes almost anything. Two or three small meals a day of flake, small pellets, thawed mysis, brine shrimp and mixed frozen foods, plus nori or an algae-based food.",
+      "behaviour": "Aggressive and strongly territorial, more so with age. It chases other damsels and fish of a similar shape or colour, and two of its kind seldom live together in a home aquarium. It does not bother corals or ornamental invertebrates. The male guards a nest of eggs on hard ground until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela taupou"
+      ],
+      "summary": "Parente da donzela azul, do mar de Coral a Samoa, tão resistente e tão agressiva quanto ela; melhor sozinha e com companheiros robustos.",
+      "description": "O nome da espécie é uma palavra samoana: taupou é a donzela cerimonial de uma aldeia de Samoa. David Starr Jordan e Alvin Seale a descreveram em 1906, no trabalho sobre os peixes de Samoa. Vive em lagoas e recifes oceânicos até uns 10 metros, do mar de Coral e do norte da Grande Barreira de Corais até Samoa, e é vendida como Fiji blue devil ou South Seas devil. Para o aquarista é um peixinho duro na queda com o mesmo porém da donzela azul: depois de ambientada, é extremamente territorial. É muito confundida com a donzela azul, a donzela azure e a donzela cymatilis.",
+      "care": "Resistente o bastante para iniciantes que planejem a lista de peixes em torno dela: 120 litros ou mais, com bastante rocha e tocas. Todos os exemplares à venda são selvagens. Mantenha uma por aquário e coloque-a por último, depois que os outros peixes estiverem ambientados. O erro comum é mantê-la com peixes pequenos e pacíficos, que ela persegue até se esconderem ou pararem de comer. Escolha companheiros robustos, do mesmo tamanho ou maiores.",
+      "feeding": "Onívora que come quase tudo. Duas ou três refeições pequenas por dia de ração em flocos, grânulos pequenos, mysis, artêmia e mix congelados e descongelados, além de nori ou ração com algas.",
+      "behaviour": "Agressiva e muito territorial, mais ainda com a idade. Persegue outras donzelas e peixes de formato ou cor parecidos, e duas da mesma espécie raramente convivem num aquário doméstico. Não incomoda corais nem invertebrados ornamentais. O macho guarda um ninho de ovos em fundo duro até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

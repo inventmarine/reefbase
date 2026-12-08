@@ -1,0 +1,104 @@
+{
+  "id": "valenciennea-longipinnis",
+  "profile": "curated",
+  "scientific_name": "Valenciennea longipinnis",
+  "authority": "(Lay & Bennett, 1839)",
+  "rank": "species",
+  "worms_aphia_id": 277032,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Long-finned Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pink Spot Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Valenciennea"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Striped Sleeper Goby"
+      ],
+      "summary": "Large sand-sifting sleeper goby that lives in pairs and piles rubble over its burrow; for big, mature tanks with a deep sand bed.",
+      "description": "After spawning, the female of a pair carries dead coral fragments to the burrow and piles them into a mound over it, while the male stays inside guarding the eggs. Research cited by FishBase found that the mound improves water exchange in the burrow, that its height shows how much the female invests, and that males prefer larger females that build taller mounds. Its wild home is fine sand around shallow lagoon reefs, mostly in less than 3 metres of water, from the Andaman Sea through Indonesia and the Philippines to the Ryukyu Islands, Australia, New Caledonia and Tonga. Pairs feed on copepods, amphipods, ostracods, nematodes and foraminiferans sifted from the sand. Its trade name invites confusion with the pink-spotted watchman goby, a shrimp goby of a different genus.",
+      "care": "A fish for experienced keepers with a mature tank of 200 litres or more, a wide sand bed of fine grain at least 8 cm deep and some loose rubble it can move. Every fish sold is wild-collected. Starvation is the main risk: it needs a sand bed rich in small animals plus regular feeding, and a young tank cannot supply that. Keep one or a mated pair. Set the main rockwork on the glass and glue frags in place; it can carry small pieces of rubble and tip anything resting on the sand. Cover the tank, because it jumps.",
+      "feeding": "Carnivore that lives on tiny crustaceans and worms from the sand. Offer sinking frozen mysis, enriched brine shrimp, mixed meaty food and small sinking pellets two or three times a day, placed so that they reach the bottom. Watch the belly: a hollow one means it needs more food.",
+      "behaviour": "Peaceful with other fish and with invertebrates, but its digging buries low corals in sand and can shift rubble around its burrow. Pairs stay together and share the work. Unpaired adults of its own kind fight, and it may chase other sand-sifting gobies. Breeding in aquariums has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-de-nadadeira-longa"
+      ],
+      "summary": "Góbio-dorminhoco grande que peneira a areia, vive em casal e empilha cascalho sobre a toca; para aquários grandes e maduros com areia funda.",
+      "description": "Depois da desova, a fêmea do casal leva fragmentos de coral morto até a toca e os empilha num monte por cima dela, enquanto o macho fica lá dentro cuidando dos ovos. Uma pesquisa citada no FishBase mostrou que o monte melhora a troca de água na toca, que a altura dele indica quanto a fêmea investe e que os machos preferem fêmeas maiores, que constroem montes mais altos. Na natureza vive em areia fina ao redor de recifes rasos de lagoa, quase sempre a menos de 3 metros, do mar de Andamão, passando pela Indonésia e Filipinas, até as ilhas Ryukyu, Austrália, Nova Caledônia e Tonga. Os casais comem copépodes, anfípodes, ostrácodes, nematoides e foraminíferos separados da areia. O nome comercial em inglês faz com que seja confundido com o pink-spotted watchman, um góbio-camarão de outro gênero.",
+      "care": "Peixe para aquaristas experientes, com aquário maduro a partir de 200 litros, uma área larga de areia fina de pelo menos 8 cm e um pouco de cascalho solto que ele possa mover. Todos os exemplares à venda são selvagens. O principal risco é a fome: ele precisa de uma areia rica em pequenos animais e de alimentação regular, e um aquário novo não oferece isso. Mantenha um só ou um casal formado. Apoie a rocha principal no vidro e cole as mudas de coral; ele pode carregar pedaços de cascalho e derrubar o que estiver apoiado na areia. Tampe o aquário, porque ele salta.",
+      "feeding": "Carnívoro que vive de pequenos crustáceos e vermes da areia. Ofereça mysis, artêmia enriquecida, mix carnívoro congelado e ração pequena afundante duas ou três vezes ao dia, de modo que cheguem ao fundo. Observe a barriga: se estiver funda, ele precisa de mais comida.",
+      "behaviour": "Pacífico com peixes e invertebrados, mas a escavação enterra corais baixos na areia e pode mudar o cascalho de lugar ao redor da toca. O casal fica junto e divide o trabalho. Adultos sem par da mesma espécie brigam, e ele pode perseguir outros góbios peneiradores. A reprodução em aquário não está documentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

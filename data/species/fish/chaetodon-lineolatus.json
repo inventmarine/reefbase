@@ -1,0 +1,110 @@
+{
+  "id": "chaetodon-lineolatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon lineolatus",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Lined Butterfly",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "New-moon Coralfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218734,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lined Butterflyfish"
+      ],
+      "summary": "The largest Chaetodon, reaching 30 cm in the wild. A coral and anemone eater that needs a very large fish-only tank.",
+      "description": "The lined butterflyfish is the giant of its genus: wild adults reach about 30 centimetres, a size matched among Chaetodon only by the saddle butterflyfish. It ranges from the Red Sea and East Africa across the Indian Ocean and the Pacific to Hawaii, the Marquesas and Ducie Island, and from southern Japan to the Great Barrier Reef and Lord Howe Island, on coral-rich lagoon and outer reefs from a couple of metres down to more than 150. Adults are usually seen in pairs, which are thought to stay together for life, and each pair keeps to its own feeding grounds. Its food is mostly coral polyps and anemones, with small invertebrates and algae on the side, and studies suggest its grazing harms coral more than once believed. Wild fish have been aged at ten years. It is regularly confused with the spot-nape butterflyfish (Chaetodon oxycephalus), and for aquarists it is a striking but space-hungry fish for big fish-only systems.",
+      "care": "Only for a keeper with a very large, mature fish-only tank: at least 1000 litres, long and tall, with plenty of grazed live rock. Every specimen is wild-collected. The commonest mistake is buying a small juvenile for a tank that cannot hold a dinner-plate sized adult; the other is a fish that will not switch from coral to prepared food. Quarantine it for white spot, velvet and Brooklynella. Keep one, or a pair introduced together; it is not a fish for a coral reef tank.",
+      "feeding": "Offer three or four meals a day of frozen mysis and mixed meaty foods, chopped clam and mussel, pellets and some nori. Many individuals adapt to prepared food once settled, but a new fish may need fresh clam or mussel to start eating. In the wild most of its diet is coral polyps and anemones.",
+      "behaviour": "Peaceful with other fish and too large to be bullied by most of them, but it may chase other butterflyfishes that compete for the same food. Pairs stay together and spawn in open water without caring for the eggs. It eats stony and soft coral polyps, anemones, zoanthids and clam mantles, so it does not belong in a reef tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-listrado"
+      ],
+      "summary": "O maior Chaetodon, chega a 30 cm na natureza. Come corais e anêmonas e precisa de um aquário só de peixes muito grande.",
+      "description": "O peixe-borboleta-listrado é o gigante do gênero: os adultos selvagens chegam a cerca de 30 centímetros, tamanho que entre os Chaetodon só o Chaetodon ephippium alcança. Vai do mar Vermelho e da África Oriental, passando pelo oceano Índico e pelo Pacífico, até o Havaí, as Marquesas e a ilha Ducie, e do sul do Japão até a Grande Barreira de Corais e a ilha Lord Howe, em lagunas e recifes externos ricos em coral, de poucos metros até mais de 150 de profundidade. Os adultos costumam ser vistos em casal, que se acredita durar a vida toda, e cada casal se mantém em suas próprias áreas de alimentação. Come principalmente pólipos de coral e anêmonas, com pequenos invertebrados e algas como complemento, e estudos indicam que esse pastejo prejudica mais os corais do que se pensava. Já foram registrados peixes selvagens com dez anos. É confundido com frequência com o Chaetodon oxycephalus, e no aquarismo é um peixe vistoso, mas que exige muito espaço, para grandes sistemas só de peixes.",
+      "care": "Só para quem tem um aquário só de peixes muito grande e maduro: pelo menos 1000 litros, comprido e alto, com bastante rocha viva para catar comida. Todos os exemplares são selvagens. O erro mais comum é comprar um jovem pequeno para um aquário que não comporta um adulto do tamanho de um prato; o outro é um peixe que não troca o coral pela ração. Faça quarentena contra ictio, velvet e Brooklynella. Mantenha um só, ou um casal introduzido junto; não é peixe para aquário de corais.",
+      "feeding": "Ofereça três ou quatro refeições por dia de mysis e misturas cárneas congeladas, marisco e mexilhão picados, ração em grânulos e um pouco de nori. Muitos exemplares aceitam ração depois de ambientados, mas um peixe recém-chegado pode precisar de marisco ou mexilhão fresco para começar a comer. Na natureza a maior parte da dieta é pólipo de coral e anêmona.",
+      "behaviour": "Pacífico com os outros peixes e grande demais para ser incomodado pela maioria deles, mas pode perseguir outros peixes-borboleta que disputam a mesma comida. Os casais ficam juntos e desovam na coluna d'água, sem cuidar dos ovos. Come pólipos de corais duros e moles, anêmonas, zoantídeos e o manto de tridacnas, por isso não combina com aquário reef."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

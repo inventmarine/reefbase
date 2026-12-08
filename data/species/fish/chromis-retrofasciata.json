@@ -1,0 +1,94 @@
+{
+  "id": "chromis-retrofasciata",
+  "profile": "curated",
+  "scientific_name": "Pycnochromis retrofasciatus",
+  "authority": "(Weber, 1913)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "synonyms": [
+    "Chromis retrofasciata"
+  ],
+  "other_names": [
+    {
+      "name": "Blackbar Chromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chromis retrofasciata",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pycnochromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "flake",
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black-bar Chromis"
+      ],
+      "summary": "Western Pacific chromis that stays close to thick branching coral, alone or in small groups; a peaceful planktivore for a reef tank.",
+      "description": "Most chromis hang in open water above the reef; this one keeps close to cover. In coral-rich parts of clear lagoons and seaward reefs it lives alone or in small groups right next to thickly branching coral, which it uses as shelter. Its range covers the western Pacific from Indonesia to Fiji, north to the Ryukyu Islands and south to New Caledonia, and it has also been recorded from Tonga. It occurs from about 12 m down to deep reef slopes. In the aquarium trade it turns up only occasionally. For reef keepers it is a peaceful, coral-safe planktivore that suits a tank with branching corals or dense rockwork, where it behaves as it does on the reef. It was described in Chromis in 1913 and now belongs to Pycnochromis, as P. retrofasciatus.",
+      "care": "Suits beginners with a stable reef tank of 120 litres or more, with branching corals or dense rockwork close to open water. Every fish on sale is wild-collected; quarantine new arrivals, since wild damselfish often carry white spot and marine velvet. In the wild it lives alone or in small groups, so a single fish is a good choice. For a group, keep five or more in an odd number, all added on the same day, in a larger tank. The usual problem with groups is that they shrink: as the fish mature, the strongest chase the others until only one or two remain. Plenty of cover and rockwork that breaks lines of sight help.",
+      "feeding": "A planktivore that accepts small prepared foods. Give small meals three to five times a day: marine flake, small pellets and thawed frozen mysis, brine shrimp and mixed meaty foods. Because it stays near cover, make sure food reaches it before faster fish in the open water eat it all.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. It rarely strays far from its shelter. In a group there is a pecking order, and dominant fish chase the others. Fish pair off to spawn; the eggs stick to the bottom and the male guards and fans them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis retrofasciata"
+      ],
+      "summary": "Chromis do Pacífico ocidental que fica junto a corais ramificados densos, sozinho ou em grupos pequenos; planctívoro pacífico para aquário reef.",
+      "description": "A maioria dos chromis fica na água aberta acima do recife; este fica perto do abrigo. Em áreas ricas em corais de lagoas claras e recifes externos, vive sozinho ou em grupos pequenos colado a corais ramificados densos, que usa como esconderijo. Ocorre no Pacífico ocidental, da Indonésia a Fiji, ao norte até as Ilhas Ryukyu e ao sul até a Nova Caledônia, e também já foi registrado em Tonga. Vive de uns 12 m até taludes profundos. No comércio de aquarismo aparece só de vez em quando. Para o aquarista é um planctívoro pacífico, seguro com corais, que combina com um aquário com corais ramificados ou rochas densas, onde se comporta como no recife. Foi descrito em Chromis em 1913 e hoje pertence a Pycnochromis, como P. retrofasciatus.",
+      "care": "Indicado para iniciantes com um aquário reef estável a partir de 120 litros, com corais ramificados ou rochas densas perto de água livre. Todos os exemplares à venda são selvagens; faça quarentena, porque donzelas selvagens costumam trazer ictio e oodínio. Na natureza vive sozinho ou em grupos pequenos, então um peixe só é uma boa escolha. Para um grupo, mantenha cinco ou mais, em número ímpar, todos colocados no mesmo dia, em um aquário maior. O problema comum dos grupos é que encolhem: com a idade, os mais fortes perseguem os outros até sobrarem um ou dois. Bastante abrigo e rochas que quebrem a linha de visão ajudam.",
+      "feeding": "Planctívoro que aceita ração pequena. Ofereça porções pequenas de três a cinco vezes ao dia: ração em flocos, grânulos pequenos e mysis, artêmia e mix carnívoro congelados e descongelados. Como fica perto do abrigo, confira se a comida chega até ele antes que peixes mais rápidos na água aberta comam tudo.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. Raramente se afasta do esconderijo. Em grupo existe hierarquia, e os dominantes perseguem os outros. Na desova formam casais; os ovos ficam grudados no fundo, e o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

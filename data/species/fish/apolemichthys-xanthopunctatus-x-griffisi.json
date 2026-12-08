@@ -1,0 +1,107 @@
+{
+  "id": "apolemichthys-xanthopunctatus-x-griffisi",
+  "profile": "curated",
+  "scientific_name": "Apolemichthys xanthopunctatus x griffisi",
+  "rank": "hybrid",
+  "hybrid_of": [
+    "apolemichthys-xanthopunctatus",
+    "apolemichthys-griffisi"
+  ],
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Goldflake x Griffis Hybrid Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Griffiths x Goldflake Angel",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Apolemichthys"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Griffis x Goldflake Angelfish"
+      ],
+      "summary": "A rare natural cross of the goldflake and Griffis angelfishes from the Line Islands. Each fish differs; care follows its parents.",
+      "description": "A hybrid made on the reef. The goldflake angelfish lives on a handful of central Pacific atolls, and the Griffis angelfish ranges from the Indo-Malayan region east to the same Line Islands; where the two meet, at Kiritimati (Christmas Island), fish with features of both parents are occasionally collected. The hobby press began reporting such fish in 2016 and called the cross very poorly documented. No genetic study has confirmed the parentage, and hobby writers have questioned whether some fish sold as this hybrid are simply unusual goldflakes, so treat the name as the trade's best guess. Each specimen is an individual somewhere between its parents, and juveniles can change a lot as they grow. Like both parents it is a sponge and tunicate eater from outer reef slopes. It is confused with both parents, the goldflake angelfish (Apolemichthys xanthopunctatus) and the Griffis angelfish (Apolemichthys griffisi).",
+      "care": "Care follows its parents: a mature tank of at least 680 litres with caves, overhangs and rock to graze, plus open swimming room. Every specimen is wild-collected from remote atolls, so buy a fish that is already eating, quarantine it, and give it a calm start. Like its parents it can be tried in a reef tank with caution; an individual may pick at large-polyp stony corals, zoanthids or clam mantles. Keep one per tank as the only Apolemichthys, and move it in a container rather than a net.",
+      "feeding": "Feed it like its parents, as an omnivore that eats sponges and tunicates in nature: two or three meals a day of angelfish pellets or frozen angelfish food with sponge, mysis and other marine frozen foods, plus nori or other marine algae.",
+      "behaviour": "Behaves like its parents: usually peaceful with unrelated fish of similar size, territorial toward other angelfish, especially Apolemichthys. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo híbrido griffis x goldflake"
+      ],
+      "summary": "Cruzamento natural e raro entre os anjos goldflake e griffis, das ilhas Line. Cada peixe é diferente; os cuidados seguem os dos pais.",
+      "description": "Um híbrido feito no recife. O anjo goldflake vive em poucos atóis do Pacífico central, e o anjo griffis vai da região indo-malaia até as mesmas ilhas Line; onde os dois se encontram, em Kiritimati (ilha Christmas), de vez em quando são coletados peixes com traços dos dois pais. A imprensa do hobby começou a relatar esses peixes em 2016 e descreveu o cruzamento como muito pouco documentado. Nenhum estudo genético confirmou a origem, e autores do hobby já questionaram se alguns peixes vendidos como esse híbrido não seriam apenas goldflakes incomuns, então trate o nome como a melhor hipótese do comércio. Cada exemplar é único, em algum ponto entre os pais, e os jovens podem mudar bastante ao crescer. Como os dois pais, come esponjas e tunicados em encostas externas de recife. É confundido com os dois pais, o anjo goldflake (Apolemichthys xanthopunctatus) e o anjo griffis (Apolemichthys griffisi).",
+      "care": "Os cuidados seguem os dos pais: aquário maduro de pelo menos 680 litros, com tocas, saliências e rochas para pastar, além de espaço livre para nadar. Todo exemplar é coletado na natureza em atóis remotos, então compre um peixe que já esteja comendo, faça quarentena e dê a ele um começo tranquilo. Como os pais, pode ser tentado em aquário reef com cautela; um exemplar pode beliscar corais LPS, zoantídeos ou o manto de tridacnas. Mantenha um por aquário, como único Apolemichthys, e transfira-o com um pote, não com rede.",
+      "feeding": "Alimente como os pais, um onívoro que na natureza come esponjas e tunicados: duas ou três refeições por dia de ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, além de nori ou outras algas marinhas.",
+      "behaviour": "Comporta-se como os pais: costuma ser pacífico com peixes de outras famílias e de tamanho parecido, e territorial com outros peixes-anjo, principalmente Apolemichthys. Não há reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

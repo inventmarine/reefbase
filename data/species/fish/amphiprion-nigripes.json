@@ -1,0 +1,109 @@
+{
+  "id": "amphiprion-nigripes",
+  "profile": "curated",
+  "scientific_name": "Amphiprion nigripes",
+  "authority": "Regan, 1908",
+  "rank": "species",
+  "worms_aphia_id": 278399,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Maldive Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackfinned Anemonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Maldives Skunk Clownfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Palhaço das Maldivas",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amphiprion"
+  },
+  "group": "fish",
+  "subgroup": "clownfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 90,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "hosts_anemone"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Maldives Clownfish"
+      ],
+      "summary": "Indian Ocean clownfish of the Maldives, Lakshadweep and Sri Lanka that lives almost only in the magnificent sea anemone.",
+      "description": "This clownfish belongs to a small corner of the Indian Ocean: it is known only from the Maldives, the Lakshadweep Islands and Sri Lanka, where small groups live on outer reef slopes between 2 and 25 metres. There it depends on a single host, the magnificent sea anemone, which shelters the group and its nest; the fish in turn drive off reef fish such as butterflyfish that would bite the tentacles. In aquariums it is considered mostly peaceful, and it has been raised in captivity, though most fish in the trade are still wild-caught.",
+      "care": "A clownfish for a stable tank of at least 90 litres. Most fish on sale are wild-collected, so quarantine new arrivals and offer several foods until they eat well. It does not need an anemone. Its natural host, the magnificent sea anemone, needs strong light, strong flow and a large, mature reef, and should only be added to a tank built for it. Keep a single fish or one pair, and avoid larger, pushier clownfish as tankmates.",
+      "feeding": "An omnivore that eats zooplankton, small bottom-living crustaceans and algae in the wild. In the aquarium it takes mysis, brine shrimp and chopped seafood, and tank-raised fish accept flakes and pellets. Feed small portions two or three times a day and add some algae-based food.",
+      "behaviour": "Active by day. Every fish hatches male, and in a group the largest becomes the female while the others keep a strict rank below her. Mostly peaceful in the aquarium, it turns aggressive only when defending its host or nest. Pairs lay eggs beside the anemone and the male guards them. It does not share a tank well with other clownfish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Palhaço das Maldivas"
+      ],
+      "summary": "Palhaço do Oceano Índico, das Maldivas, Laquedivas e Sri Lanka, que vive quase só na anêmona Heteractis magnifica.",
+      "description": "Este palhaço pertence a um canto pequeno do Oceano Índico: só é conhecido das Maldivas, das Ilhas Laquedivas e do Sri Lanka, onde pequenos grupos vivem em encostas de recife externo entre 2 e 25 metros. Ali depende de uma única hospedeira, a Heteractis magnifica, que abriga o grupo e o ninho; em troca, os peixes afastam peixes de recife, como os peixes-borboleta, que morderiam os tentáculos. No aquário é considerado em geral pacífico e já foi criado em cativeiro, mas a maioria dos peixes no comércio ainda vem da natureza.",
+      "care": "Um palhaço para aquários estáveis a partir de 90 litros. A maioria dos peixes à venda é coletada na natureza, então faça quarentena e ofereça vários alimentos até que comam bem. Não precisa de anêmona. A hospedeira natural, a Heteractis magnifica, exige luz forte, fluxo forte e um aquário grande e maduro, e só deve entrar num sistema montado para ela. Mantenha um peixe sozinho ou um casal e evite palhaços maiores e mais agressivos como companheiros.",
+      "feeding": "Onívoro que na natureza come zooplâncton, pequenos crustáceos do fundo e algas. No aquário aceita mysis, artêmia e frutos do mar picados, e os peixes de cativeiro aceitam flocos e grânulos. Ofereça pequenas porções duas ou três vezes ao dia e inclua algum alimento à base de algas.",
+      "behaviour": "Ativo de dia. Todos nascem machos, e no grupo o maior vira fêmea enquanto os outros mantêm uma hierarquia rígida abaixo dela. Em geral pacífico no aquário, só fica agressivo ao defender a hospedeira ou o ninho. Os casais põem os ovos ao lado da anêmona e o macho cuida deles. Não convive bem com outros palhaços."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

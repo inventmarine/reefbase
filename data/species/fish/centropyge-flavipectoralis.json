@@ -1,0 +1,107 @@
+{
+  "id": "centropyge-flavipectoralis",
+  "profile": "curated",
+  "scientific_name": "Centropyge flavipectoralis",
+  "authority": "Randall & Klausewitz, 1977",
+  "rank": "species",
+  "worms_aphia_id": 278835,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Moonbeam Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pygmy Yellowfin Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowfin Angelfish"
+      ],
+      "summary": "A small dwarf angelfish from Sri Lanka, the Maldives and the Andaman Sea. Reputed to be hardy but rarely imported; may nip corals.",
+      "description": "One of the dwarf angels with the smallest range: it is known only from Sri Lanka, the Maldives and the Andaman Sea between Thailand and northern Sumatra. It was described in 1977 from Trincomalee on the east coast of Sri Lanka. Unlike many relatives it prefers open rubble with little coral, where small groups graze algae and pick worms and small crustaceans between 3 and 20 metres. Like all dwarf angels it starts life as a female and can change into a male later. Keepers who have it describe a hardy fish, but its plainer colours keep demand low, so it is imported only now and then. It is most often confused with the bluefin angelfish, which shares much of its range.",
+      "care": "Suits a keeper with a mature aquarium of at least 270 litres, live rock to graze and caves to retreat into. Every fish sold is wild-collected. Once settled it is among the sturdier dwarf angels, so the usual problem is not health but coral nipping: LPS corals, zoanthids and clam mantles may be picked at. Keep one per tank and do not combine it with other dwarf angels or similar-shaped fish in a small system.",
+      "feeding": "An omnivore that grazes algae and takes worms and small crustaceans. Feed two or three times a day with angelfish pellets or flakes, thawed mysis and other frozen foods, and nori or another algae food. Grazing on mature live rock fills the gaps between meals.",
+      "behaviour": "Bold for its size but always near a hiding place. It defends its corner of the tank against other dwarf angels and newcomers of similar shape. In the wild it lives in small groups; in an aquarium a male and female can only be tried in a large tank with plenty of rockwork."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo flavipectoralis"
+      ],
+      "summary": "Peixe-anjo-anão pequeno do Sri Lanka, das Maldivas e do Mar de Andamão. Tem fama de resistente, mas é raro no comércio e pode beliscar corais.",
+      "description": "Um dos anjos anões de área mais restrita: só é conhecido do Sri Lanka, das Maldivas e do Mar de Andamão, entre a Tailândia e o norte de Sumatra. Foi descrito em 1977 a partir de exemplares de Trincomalee, na costa leste do Sri Lanka. Ao contrário de muitos parentes, prefere cascalho aberto com poucos corais, onde pequenos grupos pastam algas e catam vermes e pequenos crustáceos entre 3 e 20 metros. Como todos os anjos anões, começa a vida como fêmea e pode virar macho mais tarde. Quem já manteve descreve um peixe resistente, mas as cores mais discretas mantêm a procura baixa, então ele só é importado de vez em quando. É confundido principalmente com o anjo multispinis, que vive em boa parte da mesma área.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 270 litros, com rocha viva para pastar e tocas para se esconder. Todos os exemplares vendidos são selvagens. Depois de adaptado está entre os anjos anões mais resistentes, então o problema mais comum não é saúde, e sim beliscar corais: LPS, zoantídeos e o manto de tridacnas podem ser atacados. Mantenha um por aquário e não junte com outros anjos anões ou peixes de formato parecido num sistema pequeno.",
+      "feeding": "Onívoro que pasta algas e come vermes e pequenos crustáceos. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixes-anjo, mysis e outros congelados, e nori ou outro alimento à base de algas. Pastar na rocha viva madura completa o intervalo entre as refeições.",
+      "behaviour": "Ousado para o tamanho, mas sempre perto de um esconderijo. Defende seu canto do aquário contra outros anjos anões e recém-chegados de formato parecido. Na natureza vive em pequenos grupos; no aquário, um macho e uma fêmea só podem ser tentados num aquário grande com bastante rocha."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

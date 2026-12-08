@@ -1,0 +1,106 @@
+{
+  "id": "centropyge-aurantia",
+  "profile": "curated",
+  "scientific_name": "Centropyge aurantia",
+  "authority": "Randall & Wass, 1974",
+  "worms_aphia_id": 278828,
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Golden Angel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Angelfish"
+      ],
+      "summary": "A shy, cryptic dwarf angelfish from the western Pacific, seldom seen by divers. Slow to settle; may nip LPS corals, zoanthids and clams.",
+      "description": "Divers seldom see it: it keeps to crevices among coral and sponge on seaward reef slopes and rarely comes into the open, and it is only rarely exported for the aquarium trade. Its range runs from eastern Indonesia through Papua New Guinea and the Solomon Islands to Fiji and Samoa, and south to the northern Great Barrier Reef, at depths of about 3 to 60 metres. It feeds on algae, detritus and small invertebrates. The species name is Latin for orange. An Indonesian hatchery raised it from eggs in 2021, and hatchery-raised fish have since been offered from time to time. Wild fish arrive rarely and are often slow to start eating.",
+      "care": "Suits an experienced keeper with a quiet, mature tank. Plan for at least 270 litres with shaded caves, overhangs and plenty of grazing rock. Wild fish are shy and can take weeks to eat, so add it early among calm tankmates, and choose a captive-bred fish when one is available. Quarantine it before the display. In a reef it may nip large-polyp stony corals, zoanthids, soft corals such as Xenia and clam mantles, though many only pick lightly. Keep one per tank as the only dwarf angel; boisterous or larger angels will keep it hidden.",
+      "feeding": "An omnivore that picks algae, detritus and tiny invertebrates from rock and sponge. Offer two or three small meals a day: angelfish pellets or flakes with sponge and algae, thawed mysis and other frozen foods, and nori. A newly imported wild fish may only graze rock at first; small live or frozen foods near its cave help it start.",
+      "behaviour": "Retiring and cautious, it spends much of the day close to its caves and becomes more visible only in a calm tank. It rarely bothers unrelated fish but will not accept other dwarf angels. Like other Centropyge it starts life as a female, and males and females look alike."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo golden"
+      ],
+      "summary": "Peixe-anjo anão tímido e escondido do Pacífico ocidental, raramente visto por mergulhadores. Demora a se adaptar; pode beliscar LPS, zoantídeos e tridacnas.",
+      "description": "Mergulhadores raramente o veem: ele fica em fendas entre corais e esponjas nas encostas externas e quase não sai para o aberto, e só raramente é exportado para o aquarismo. Sua distribuição vai do leste da Indonésia, passando por Papua-Nova Guiné e ilhas Salomão, até Fiji e Samoa, e ao sul até o norte da Grande Barreira de Corais, entre uns 3 e 60 metros de profundidade. Come algas, detritos e pequenos invertebrados. O nome da espécie é a palavra latina para laranja. Um criadouro da Indonésia o criou a partir de ovos em 2021, e desde então peixes criados em cativeiro aparecem de vez em quando. Os selvagens chegam raramente e muitas vezes demoram a comer.",
+      "care": "Indicado para aquaristas experientes com aquário calmo e maduro. Planeje pelo menos 270 litros, com tocas sombreadas, saliências e bastante rocha para pastar. Peixes selvagens são tímidos e podem levar semanas para comer, então coloque-o cedo, entre companheiros tranquilos, e prefira um criado em cativeiro quando houver. Faça quarentena antes do aquário principal. No reef pode beliscar corais LPS, zoantídeos, corais moles como Xenia e o manto de tridacnas, embora muitos só mordisquem de leve. Mantenha um por aquário, como único anjo anão; anjos maiores ou agitados o deixam sempre escondido.",
+      "feeding": "Onívoro que cata algas, detritos e pequenos invertebrados em rochas e esponjas. Ofereça duas ou três pequenas refeições por dia: ração em grânulos ou flocos para peixe-anjo com esponja e algas, mysis e outros congelados, e nori. Um peixe selvagem recém-chegado pode só pastar a rocha no começo; alimentos vivos ou congelados pequenos perto da toca ajudam a fazê-lo comer.",
+      "behaviour": "Reservado e cauteloso, passa boa parte do dia perto das tocas e só fica mais à vista num aquário calmo. Raramente incomoda peixes de outras famílias, mas não aceita outros anjos anões. Como os outros Centropyge, nasce fêmea, e machos e fêmeas têm a mesma aparência."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
