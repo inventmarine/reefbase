@@ -50,7 +50,11 @@ def display_names(rec):
     return out
 
 def pick_display(rec, names):
-    """Prefer a name shared by several listings/sources, then one containing the species epithet, then the shortest."""
+    """Prefer a name shared by several listings/sources, then one containing the species epithet, then the shortest.
+    SPS corals go by their scientific name in the hobby (Montipora digitata, not "Branched Montipora"); shop names for
+    them are colour morphs, so a species shows its binomial and a genus record its genus name."""
+    if rec.get('subgroup') == 'sps' and not rec['scientific_name'].startswith('Spirobranchus'):  # Christmas tree worm rock keeps its trade name
+        return rec['scientific_name'].split(' ')[0] if rec.get('rank') == 'genus' else rec['scientific_name']
     en = [n['name'] for n in names if n['lang'] == 'en'] or [n['name'] for n in names]
     if not en: return rec['scientific_name']
     srcs = collections.defaultdict(set); hits = collections.Counter()

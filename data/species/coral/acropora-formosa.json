@@ -1,0 +1,137 @@
+{
+  "id": "acropora-formosa",
+  "profile": "curated",
+  "scientific_name": "Acropora muricata",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "synonyms": [
+    "Acropora formosa"
+  ],
+  "family": "Acroporidae",
+  "worms_aphia_id": 207007,
+  "other_names": [
+    {
+      "name": "Acropora formosa",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Antler Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Acropora formosa",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "maricultured",
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true,
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "care_level": "difficult",
+    "max_size_cm": 60,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Staghorn Coral",
+        "Antler Coral"
+      ],
+      "summary": "Fast-growing staghorn Acropora, the type species of the genus. Long branches need light, strong flow and room.",
+      "description": "This is the coral the genus Acropora is built on: WoRMS names it the type species, the one that fixes what the name Acropora means. Linnaeus described it in 1758 as Millepora muricata. Reef keepers and many older references know the same coral as Acropora formosa, a name WoRMS now treats as a junior synonym. In the wild it grows as open thickets of long branches that can cover several metres of reef slope and lagoon floor, from the Red Sea and the Persian Gulf across the Indian Ocean to the central Pacific, at depths of about 5 to 30 m. Thickets of this kind give shelter to large schools of small reef fish. For reef keepers its appeal is speed: a short branch grows into a tall, open colony within a year or two, and maricultured branches from Indonesia are widely sold. It is commonly confused with Acropora teres and with the Caribbean staghorn, Acropora cervicornis.",
+      "care": "For keepers who already run a stable reef tank with steady calcium, alkalinity and magnesium. Allow at least 200 litres, because the branches soon reach the surface and spread sideways. Most specimens on sale are maricultured or aquacultured fragments, which settle in better than wild colonies. Give it moderate to high light, around 250 to 450 PAR, and moderate to strong, changing flow. Place it mid-tank or high on the rockwork with about 15 cm free on every side, as branches stung by a neighbour die back. The most common problem is a sudden change in water chemistry or lighting: the tissue can peel off the branches within days, so acclimate new pieces to light slowly and keep dosing steady.",
+      "feeding": "It gets most of its energy from the algae in its tissue, so good light matters more than food. Fine particle foods, rotifers or copepods added to the water a few times a week help growth and colour. Large foods such as mysis are too big for the small polyps.",
+      "behaviour": "Peaceful. It has no sweeper tentacles, so corals with long stinging tentacles easily damage it. Broken branches regrow into new colonies, which is how it spreads on the reef and how hobbyists propagate it by cutting fragments. In the wild colonies spawn eggs and sperm together once a year.",
+      "colour": "Cream, brown or blue branches, usually with paler or blue to purple growing tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral chifre-de-veado",
+        "Acropora formosa"
+      ],
+      "summary": "Acropora galhada de crescimento rápido, espécie-tipo do gênero. Os galhos longos pedem luz, fluxo forte e espaço.",
+      "description": "Este é o coral que define o gênero Acropora: o WoRMS o registra como a espécie-tipo, aquela que fixa o que o nome Acropora significa. Lineu o descreveu em 1758 como Millepora muricata. Aquaristas e muitas referências mais antigas conhecem o mesmo coral como Acropora formosa, nome que o WoRMS hoje trata como sinônimo. Na natureza forma moitas abertas de galhos longos que cobrem vários metros de encosta de recife e fundo de laguna, do Mar Vermelho e do Golfo Pérsico ao Pacífico central, entre cerca de 5 e 30 m de profundidade. Essas moitas abrigam grandes cardumes de peixes pequenos. No aquário marinho o atrativo é a velocidade: um galho curto vira uma colônia alta e aberta em um ou dois anos, e galhos de maricultura da Indonésia são vendidos com frequência. É confundido com Acropora teres e com o chifre-de-veado do Caribe, Acropora cervicornis.",
+      "care": "Indicado para quem já mantém um aquário de recife estável, com cálcio, alcalinidade e magnésio constantes. Reserve pelo menos 200 litros, porque os galhos logo chegam à superfície e se espalham para os lados. A maioria dos exemplares à venda são frags de maricultura ou aquicultura, que se adaptam melhor do que colônias selvagens. Ofereça luz de moderada a forte, entre 250 e 450 de PAR, e fluxo de moderado a forte e variável. Coloque-o no meio ou no alto da rocha com uns 15 cm livres em volta, pois galhos queimados por um vizinho morrem. O problema mais comum é uma mudança brusca na química da água ou na iluminação: o tecido pode descolar dos galhos em poucos dias, então aclimate os frags à luz aos poucos e mantenha a dosagem estável.",
+      "feeding": "Tira a maior parte da energia das algas nos tecidos, então boa iluminação importa mais do que comida. Alimentos de partículas finas, rotíferos ou copépodes colocados na água algumas vezes por semana ajudam no crescimento e na cor. Alimentos grandes como mysis não servem para os pólipos pequenos.",
+      "behaviour": "Pacífico. Não tem tentáculos varredores, por isso corais com tentáculos urticantes longos o danificam com facilidade. Galhos quebrados voltam a crescer como colônias novas, que é como ele se espalha no recife e como os aquaristas o propagam, cortando frags. Na natureza as colônias liberam óvulos e espermatozoides juntos uma vez por ano.",
+      "colour": "Galhos creme, marrons ou azuis, em geral com pontas de crescimento mais claras ou de azul a roxo."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

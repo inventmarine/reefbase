@@ -1,0 +1,112 @@
+{
+  "id": "acropora-microclados",
+  "profile": "curated",
+  "scientific_name": "Acropora microclados",
+  "authority": "(Ehrenberg, 1834)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207101,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "pink",
+    "brown",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora microclados"
+      ],
+      "summary": "Indo-Pacific Acropora forming flat-topped clumps of short branchlets, sold as Strawberry Shortcake. Demanding SPS coral.",
+      "description": "A coral whose polyps stay out in daylight. Many Acropora retract their polyps by day, but colonies of this species usually show grey tentacles extended over the whole surface, which gives them a fuzzy look under the lights. The name is one of the oldest in the genus: Christian Gottfried Ehrenberg described it in 1834 as Heteropora microclados, and the World Register of Marine Species now marks the name as a nomen dubium, a name whose application is uncertain, although field guides and the trade still use it. In the wild it forms flat-topped, corymbose colonies up to about 1 m across on upper reef slopes between 5 and 20 m, over a wide range from the Red Sea and the Gulf of Aden through the Indian Ocean, Southeast Asia and Australia to Samoa and the Cook Islands; it is uncommon throughout. In the aquarium trade it is sold under the trade name Strawberry Shortcake, used for aquacultured pink and green colonies. It is commonly confused with Acropora lamarcki, Acropora macrostoma and Acropora massawensis.",
+      "care": "For keepers with a mature, stable SPS tank of 150 litres or more and steady calcium, alkalinity and magnesium. Aquacultured frags are the usual supply and adapt far better than wild colonies. Give it moderate to high light, about 250 to 450 PAR, and moderate to strong, alternating flow; strong light keeps the pink colouring, while low light turns it browner. Place it in the middle or upper rockwork, at least 15 cm from other corals. The usual problem is tissue loss after swings in alkalinity or temperature, or after nutrients drop to zero for weeks; keep nitrate and phosphate low but measurable.",
+      "feeding": "Mostly photosynthetic. Its extended daytime polyps catch fine particles, so small doses of particulate coral food, rotifers or copepods a few times a week are useful, as long as nutrients stay under control.",
+      "behaviour": "Peaceful, with no sweeper tentacles; it is easily damaged by stinging neighbours. The polyps extend during the day and pull back when touched. Colonies grow into compact clumps of short, evenly spaced branchlets. In the aquarium it is propagated by cutting branch frags.",
+      "colour": "Pale pink to pinkish brown branchlets with grey daytime tentacles; aquarium strains are pink and green."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora microclados"
+      ],
+      "summary": "Acropora do Indo-Pacífico que forma touceiras de topo plano com ramos curtos, vendida como Strawberry Shortcake. Coral SPS exigente.",
+      "description": "Um coral que mantém os pólipos para fora durante o dia. Muitas Acropora recolhem os pólipos de dia, mas as colônias desta espécie costumam mostrar tentáculos cinza estendidos por toda a superfície, o que dá um aspecto aveludado sob a iluminação. O nome é um dos mais antigos do gênero: Christian Gottfried Ehrenberg a descreveu em 1834 como Heteropora microclados, e o Registro Mundial de Espécies Marinhas (WoRMS) hoje marca o nome como nomen dubium, um nome de aplicação incerta, embora guias de campo e o comércio continuem a usá-lo. Na natureza forma colônias corimbosas de topo plano com até cerca de 1 m de diâmetro, em encostas superiores de recifes entre 5 e 20 m, numa área ampla do Mar Vermelho e do Golfo de Áden ao Oceano Índico, Sudeste Asiático e Austrália, até Samoa e as Ilhas Cook; é pouco comum em toda essa área. No comércio é vendida com o nome Strawberry Shortcake, usado para colônias de aquicultura rosa e verdes. É confundida com Acropora lamarcki, Acropora macrostoma e Acropora massawensis.",
+      "care": "Para quem tem um aquário de SPS maduro e estável, a partir de 150 litros, com cálcio, alcalinidade e magnésio constantes. Frags de aquicultura são o que se encontra normalmente e se adaptam muito melhor do que colônias selvagens. Ofereça luz de moderada a forte, cerca de 250 a 450 de PAR, e fluxo de moderado a forte e alternado; luz forte mantém o rosa, enquanto luz fraca deixa a colônia mais marrom. Posicione no meio ou no alto da rocha, a pelo menos 15 cm de outros corais. O problema mais frequente é perda de tecido depois de oscilações de alcalinidade ou temperatura, ou depois de semanas com nutrientes zerados; mantenha nitrato e fosfato baixos, mas mensuráveis.",
+      "feeding": "Principalmente fotossintética. Os pólipos abertos de dia capturam partículas finas, então pequenas doses de alimento particulado para corais, rotíferos ou copépodes algumas vezes por semana ajudam, desde que os nutrientes fiquem sob controle.",
+      "behaviour": "Pacífica e sem tentáculos varredores; sofre facilmente com vizinhos que queimam. Os pólipos ficam abertos de dia e se recolhem ao toque. As colônias formam touceiras compactas de ramos curtos e regulares. No aquário é propagada cortando frags de ramos.",
+      "colour": "Raminhos rosa-claros a marrom-rosados com tentáculos cinza de dia; linhagens de aquário são rosa e verdes."
+    }
+  },
+  "updated_at": "2026-12-08"
+}
