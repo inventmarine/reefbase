@@ -2551,6 +2551,50 @@
     "lunate"
    ],
    "filters": "standard:Standard,female:Female,male:Male"
+  },
+  {
+   "id": "mirolabrichthys-tuka",
+   "base": "Mirolabrichthys tuka purple anthias",
+   "colour_term": "purple anthias",
+   "match": [
+    "tuka",
+    "purple queen",
+    "yellowstripe",
+    "purple anthias"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-bartlettorum",
+   "base": "Pseudanthias bartlettorum bartlett anthias",
+   "colour_term": "bartlett anthias",
+   "match": [
+    "bartlett"
+   ],
+   "filters": "standard:Standard,female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-evansi",
+   "base": "Pseudanthias evansi evansi anthias",
+   "colour_term": "evansi anthias",
+   "match": [
+    "evansi",
+    "yellowback",
+    "yellow back",
+    "yellowtail anthias"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-pascalus",
+   "base": "Mirolabrichthys pascalus purple queen anthias",
+   "colour_term": "purple queen anthias",
+   "match": [
+    "pascalus",
+    "purple queen",
+    "amethyst"
+   ],
+   "filters": "female:Female,male:Male"
   }
  ]
 }
