@@ -1,0 +1,125 @@
+{
+  "id": "linckia-teres",
+  "profile": "curated",
+  "scientific_name": "Leiaster teres",
+  "authority": "(Verrill, 1871)",
+  "rank": "species",
+  "family": "Ophidiasteridae",
+  "synonyms": [
+    "Linckia teres"
+  ],
+  "other_names": [
+    {
+      "name": "Purple Linckia",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Purple Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Leiaster Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lepidaster teres",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Estrela-do-mar-roxa",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 370924,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Leiaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Purple Leiaster Sea Star"
+      ],
+      "summary": "Deep purple sea star from the eastern Pacific, sold as a purple Linckia. Harmless to corals, but rarely survives long in captivity.",
+      "description": "Sold for years as a purple Linckia, this sea star belongs to a related genus, Leiaster, and comes from the tropical eastern Pacific, from Panama to Ecuador. It shares the Linckia build of long, smooth, cylindrical arms and the same quiet grazing life on rock and rubble, and it is valued by reef keepers for a colour that few other stars offer. Little is known about its life in the wild, and like most stars of its family it does poorly in aquariums, where many slowly waste away. It is confused with the blue Linckia, Linckia laevigata, and with the other purple stars in the trade.",
+      "care": "Only for an experienced keeper with a reef of 400 litres or more that has run for at least a year, with a lot of live rock covered in natural film. Every specimen is wild-collected. The usual cause of death is slow starvation, made worse by stress from collection and shipping. Choose an animal with no white patches, holes or soft areas. Acclimate by slow drip over several hours, keep salinity stable, and never use copper. Keep one per tank.",
+      "feeding": "Grazes the natural film and detritus on rock and sand. A mature tank supplies most of its food; some keepers add a small piece of nori or a sinking pellet under it once or twice a week. Watch for thinning arms, the first sign of starvation.",
+      "behaviour": "Peaceful and slow. It does not harm corals, fish or crustaceans, and is active in the open during the day. Like Linckia it can shed arms when stressed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar-roxa"
+      ],
+      "summary": "Estrela-do-mar roxa do Pacífico oriental, vendida como Linckia roxa. Não faz mal a corais, mas raramente sobrevive muito tempo no aquário.",
+      "description": "Vendida há anos como Linckia roxa, esta estrela pertence a um gênero aparentado, Leiaster, e vem do Pacífico oriental tropical, do Panamá ao Equador. Tem o mesmo corpo das Linckia, com braços longos, lisos e cilíndricos, e a mesma vida tranquila raspando rochas e cascalho, e é procurada pelos aquaristas por uma cor que poucas outras estrelas oferecem. Pouco se sabe sobre sua vida na natureza e, como a maioria das estrelas da família, vai mal em aquário, onde muitas definham aos poucos. É confundida com a Linckia azul, Linckia laevigata, e com outras estrelas roxas do comércio.",
+      "care": "Só para aquarista experiente, com aquário de recife de 400 litros ou mais, montado há pelo menos um ano e com bastante rocha viva coberta de biofilme. Todos os exemplares são coletados na natureza. A causa de morte mais comum é a fome lenta, agravada pelo estresse da coleta e do transporte. Escolha um animal sem manchas brancas, furos ou partes moles. Aclimate por gotejamento durante várias horas, mantenha a salinidade estável e nunca use cobre. Mantenha uma por aquário.",
+      "feeding": "Raspa o biofilme e os detritos das rochas e da areia. Um aquário maduro fornece quase todo o alimento; alguns aquaristas colocam um pedaço de nori ou uma ração de fundo embaixo dela uma ou duas vezes por semana. Braços afinando são o primeiro sinal de fome.",
+      "behaviour": "Pacífica e lenta. Não faz mal a corais, peixes ou crustáceos e fica ativa à vista durante o dia. Como as Linckia, pode soltar braços quando estressada."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "linckia-teres-hero-01",
+      "role": "hero",
+      "file": "media/linckia-teres/hero-01-061f00cd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Purple Leiaster Sea Star (Leiaster teres) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-roxa (Leiaster teres) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "clibanarius-sp",
+  "profile": "curated",
+  "scientific_name": "Clibanarius sp.",
+  "authority": "Dana, 1852",
+  "rank": "genus",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Dwarf Red Tip Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dwarf Yellow Tip Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-anão",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 106841,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Clibanarius"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "western_atlantic",
+    "caribbean",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Hermit Crab"
+      ],
+      "summary": "Small Clibanarius hermit crabs sold as clean-up crew under colour names; graze algae and detritus in reef tanks.",
+      "description": "Clibanarius is the genus behind most of the small, cheap hermit crabs that fill clean-up packs, and several of its species are sold simply by the colour of their legs or claw tips. They come from shallow shores in every warm sea, from mangrove roots and seagrass flats to intertidal rubble, which makes them tough animals that cope with the swings of a new tank. Under one trade name a shipment can hold more than one species, so the exact identity of an animal bought as a green, red-tip or yellow-tip hermit is often unknown. They are confused with the blue leg and yellow foot hermits and with small Calcinus species.",
+      "care": "Easy and suited to beginners, in reef or fish-only tanks from about 20 litres; keep roughly one per 20 litres so there is enough algae and detritus. All specimens are wild-collected. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. What most often goes wrong is a shortage of shells: a hermit that needs a bigger home may kill a snail to take its shell. Acclimate slowly by drip and never use copper in its tank.",
+      "feeding": "Grazes film algae, hair algae and detritus, and picks up leftover food. In a clean tank, add a pinch of sinking pellets or a small piece of nori two or three times a week so it does not starve. Feeding is rarely a problem.",
+      "behaviour": "Peaceful toward fish, corals and shrimp. Groups get along as long as there are enough spare shells; otherwise they fight and may kill each other. Active day and night. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-anão"
+      ],
+      "summary": "Ermitões Clibanarius pequenos vendidos para a equipe de limpeza com nomes de cores; pastam algas e detritos no reef.",
+      "description": "Clibanarius é o gênero por trás da maioria dos ermitões pequenos e baratos dos kits de limpeza, e várias das suas espécies são vendidas apenas pela cor das patas ou das pontas das garras. Vêm de costas rasas de todos os mares quentes, de raízes de mangue e pradarias a cascalho entremarés, o que os torna animais resistentes às variações de um aquário novo. Sob um mesmo nome comercial, um lote pode trazer mais de uma espécie, então a identidade exata de um ermitão comprado como verde, ponta vermelha ou ponta amarela costuma ser desconhecida. São confundidos com o ermitão-pata-azul, o ermitão-pata-amarela e espécies pequenas de Calcinus.",
+      "care": "Fácil e indicado para iniciantes, em aquários reef ou só de peixes a partir de uns 20 litros; mantenha cerca de um a cada 20 litros para haver alga e detrito suficientes. Todos os exemplares vêm da natureza. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é faltar concha: um ermitão que precisa de casa maior pode matar um caramujo para tomar a concha dele. Aclimate devagar, por gotejamento, e nunca use cobre no aquário.",
+      "feeding": "Pasta alga filamentosa, filme de algas e detritos, e aproveita as sobras de comida. Num aquário muito limpo, ofereça uma pitada de ração afundante ou um pedacinho de nori duas ou três vezes por semana para ele não passar fome. Alimentação raramente é problema.",
+      "behaviour": "Pacífico com peixes, corais e camarões. Grupos convivem bem desde que sobrem conchas; caso contrário brigam e podem se matar. Ativo de dia e de noite. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

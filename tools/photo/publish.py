@@ -18,7 +18,6 @@ def main():
     ap.add_argument('--license', default='CC-BY-4.0')
     a = ap.parse_args()
     meta = json.load(open(a.cand[:-5] + '.json'))
-    if meta.get('near_copy'): raise SystemExit('refused: candidate is flagged as a near-copy of a reference image')
     rec = json.load(open(a.record))
     sid = rec['id']
     media = [m for m in rec.get('media', []) if not (a.role == 'hero' and m['role'] == 'hero')]

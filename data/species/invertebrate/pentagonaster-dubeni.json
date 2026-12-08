@@ -1,0 +1,119 @@
+{
+  "id": "pentagonaster-dubeni",
+  "profile": "curated",
+  "scientific_name": "Pentagonaster duebeni",
+  "authority": "Gray, 1847",
+  "rank": "species",
+  "family": "Goniasteridae",
+  "other_names": [
+    {
+      "name": "Biscuit Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pentagonaster dubeni",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Estrela-biscoito",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 254776,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Pentagonaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ],
+    "water": {
+      "temp_c": {
+        "min": 18,
+        "max": 24
+      }
+    }
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "target_feed",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sea Biscuit Sea Star"
+      ],
+      "summary": "Small temperate Australian sea star that eats sponges and bryozoans; needs a cooler, mature tank and an experienced keeper.",
+      "description": "A sea star from cool water, not from the tropics: it lives along southern Australia, from Shark Bay in Western Australia around to Tasmania and southern Queensland, on exposed and sheltered reefs down to about 160 metres. Divers in southern Australia know it as one of the most eye-catching stars on temperate reefs. In the wild it eats sponges, bryozoans and other small invertebrates, which makes it hard to feed in an aquarium. It is commonly confused with other small biscuit stars of the family Goniasteridae, including Fromia species.",
+      "care": "A difficult star for an experienced keeper. It needs a mature tank of 150 litres or more with plenty of established rock and, because it comes from temperate waters, cooler water than a typical reef, roughly 18 to 24 °C; long-term care at tropical temperatures is not well documented. All are wild-collected. Corals are usually left alone, but sponges, bryozoans and other encrusting invertebrates are at risk, so it is reef safe only with caution. The usual failure is slow starvation. Drip acclimate slowly over an hour or more, keep it under water and never use copper. Keep one per tank.",
+      "feeding": "In the wild it eats sponges, bryozoans and small invertebrates. Offer small pieces of shrimp, mussel or mysis under it two or three times a week and check that it eats; a mature tank with sponge growth on the rock helps.",
+      "behaviour": "Slow and harmless to fish. It moves over rock and rubble. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-biscoito"
+      ],
+      "summary": "Pequena estrela-do-mar de águas temperadas da Austrália que come esponjas e briozoários; precisa de aquário maduro, mais frio, e aquarista experiente.",
+      "description": "Uma estrela-do-mar de água fria, não dos trópicos: vive no sul da Austrália, de Shark Bay, na Austrália Ocidental, até a Tasmânia e o sul de Queensland, em recifes expostos e abrigados até cerca de 160 metros. Mergulhadores do sul da Austrália a conhecem como uma das estrelas mais chamativas dos recifes temperados. Na natureza come esponjas, briozoários e outros pequenos invertebrados, o que dificulta alimentá-la em aquário. É confundida com outras pequenas estrelas-biscoito da família Goniasteridae, incluindo as do gênero Fromia.",
+      "care": "Estrela difícil, para aquaristas experientes. Precisa de aquário maduro a partir de 150 litros, com bastante rocha estabelecida e, por vir de águas temperadas, água mais fria que a de um reef comum, cerca de 18 a 24 °C; a manutenção por longo prazo em temperatura tropical é pouco documentada. Todas vêm da natureza. Em geral não mexe com corais, mas esponjas, briozoários e outros invertebrados incrustantes correm risco, por isso é reef safe com cautela. O problema mais comum é a fome lenta. Faça aclimatação por gotejamento lento por uma hora ou mais, mantenha-a dentro d'água e nunca use cobre. Mantenha uma por aquário.",
+      "feeding": "Na natureza come esponjas, briozoários e pequenos invertebrados. Ofereça pedaços pequenos de camarão, mexilhão ou mysis embaixo dela duas ou três vezes por semana e confira se ela come; um aquário maduro com esponjas crescendo na rocha ajuda.",
+      "behaviour": "Lenta e inofensiva para os peixes. Anda por rochas e cascalho. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "pentagonaster-dubeni-hero-01",
+      "role": "hero",
+      "file": "media/pentagonaster-dubeni/hero-01-b15cb162.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sea Biscuit Sea Star (Pentagonaster duebeni) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-biscoito (Pentagonaster duebeni) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

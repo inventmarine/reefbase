@@ -1,0 +1,116 @@
+{
+  "id": "astropecten-sp",
+  "profile": "curated",
+  "scientific_name": "Astropecten sp.",
+  "authority": "Gray, 1840",
+  "rank": "genus",
+  "family": "Astropectinidae",
+  "other_names": [
+    {
+      "name": "Blue & Pink Sea Star",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sand Sifting Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Comb Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela Astropecten",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 123245,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Paxillosida",
+    "genus": "Astropecten"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "deep_sand_bed",
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails",
+      "eats_clams",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "burrower",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Astropecten Sea Star"
+      ],
+      "summary": "Sand-burrowing comb stars sold without a species name. They eat the life in the sand bed and usually starve outside very large, mature tanks.",
+      "description": "This record covers comb stars sold only under the genus name, sometimes as blue and pink or sand sifting sea stars. Astropecten is one of the largest sea star genera, with well over a hundred species on sandy and muddy bottoms in every ocean, from shallow tropical lagoons to the Mediterranean and deep water. All share the same way of life: they bury themselves in soft sediment, move quickly on pointed tube feet without suckers, and swallow small snails, bivalves, worms and crustaceans whole. Shops use the genus name when the species is unknown or when mixed shipments arrive. The species most often behind the name are the Indo-Pacific sand sifting sea star, Astropecten polyacanthus, and the Caribbean beaded sea star, Astropecten articulatus. They are often confused with the sand sea star, Archaster typicus.",
+      "care": "For experienced keepers with a mature tank of at least 300 litres and a large, deep, living sand bed. Animals on sale are wild-collected. Keep one per tank, and ask for the scientific name when possible. The usual failure is slow starvation after the star has eaten the sand fauna. Acclimate by slow drip over an hour or more and never expose it to copper.",
+      "feeding": "Eats small animals living in the sand plus detritus. Most tanks cannot supply enough, so bury a piece of shrimp, mussel or frozen mysis under it two or three times a week and watch its arms for shrinking.",
+      "behaviour": "Peaceful toward fish and corals. Buried by day and active at night. It hunts small snails, clams and crustaceans in the sand, including ornamental snails that bury themselves. Keep only one."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela Astropecten"
+      ],
+      "summary": "Estrelas que se enterram na areia, vendidas sem nome de espécie. Comem a vida do substrato e costumam morrer de fome fora de aquários grandes e maduros.",
+      "description": "Este registro cobre as estrelas vendidas apenas pelo nome do gênero, às vezes como estrela azul e rosa ou estrela peneiradora. Astropecten é um dos maiores gêneros de estrelas-do-mar, com bem mais de cem espécies em fundos de areia e lama de todos os oceanos, de lagunas tropicais rasas ao Mediterrâneo e águas profundas. Todas vivem do mesmo jeito: enterram-se no sedimento fofo, andam depressa sobre pés ambulacrais pontudos e sem ventosas e engolem inteiros pequenos caramujos, bivalves, vermes e crustáceos. As lojas usam o nome do gênero quando a espécie é desconhecida ou chegam lotes misturados. As espécies mais comuns por trás do nome são a estrela peneiradora do Indo-Pacífico, Astropecten polyacanthus, e a do Caribe, Astropecten articulatus. São confundidas com a estrela-de-areia Archaster typicus.",
+      "care": "Para aquaristas experientes, com aquário maduro de pelo menos 300 litros e leito de areia grande, profundo e vivo. Os exemplares são de captura. Mantenha uma por aquário e peça o nome científico quando possível. O problema mais comum é a fome lenta depois que a estrela esgota a fauna da areia. Aclimate por gotejamento lento por uma hora ou mais e nunca use cobre.",
+      "feeding": "Come pequenos animais da areia e detritos. A maioria dos aquários não fornece o suficiente, então enterre um pedaço de camarão, mexilhão ou mysis congelado sob ela duas ou três vezes por semana e observe se os braços encolhem.",
+      "behaviour": "Pacífica com peixes e corais. Fica enterrada de dia e ativa à noite. Caça caramujos, bivalves e crustáceos pequenos na areia, inclusive caramujos ornamentais que se enterram. Mantenha apenas uma."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

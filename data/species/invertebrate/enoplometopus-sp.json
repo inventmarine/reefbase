@@ -1,0 +1,107 @@
+{
+  "id": "enoplometopus-sp",
+  "profile": "curated",
+  "scientific_name": "Enoplometopus sp.",
+  "authority": "A. Milne-Edwards, 1862",
+  "rank": "genus",
+  "family": "Enoplometopidae",
+  "worms_aphia_id": 106861,
+  "other_names": [
+    {
+      "name": "Reef Lobster",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lagosta-de-recife",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Enoplometopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "lobster",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Reef Lobster"
+      ],
+      "summary": "Small, colourful reef lobster that claims a cave and hunts at night; safe with corals, risky with small shrimp, crabs and snails.",
+      "description": "Reef lobsters look like lobsters in miniature, painted in reds, oranges and purples, and they are one of the few lobsters small enough for a home reef. Keepers like them for their colour and character, and because, unlike spiny lobsters, they leave corals alone. The genus lives on tropical reefs from the Indian Ocean to Hawaii, with one species in the Atlantic, always in caves and crevices that the animals leave only at night. This record covers reef lobsters sold without a species name. The trade species are often confused with one another: Enoplometopus occidentalis, Enoplometopus daumi and Enoplometopus debelius.",
+      "care": "Hardy and easy to feed, it suits a mature tank of 150 litres or more with a cave or overhang it can claim, ideally with its back to the glass so it can be seen. All specimens are wild-collected. Keep one per tank: two reef lobsters fight unless they are a settled pair, and it also chases off shrimp and crabs that share its cave. The thing that most often goes wrong is tankmates: small shrimp, crabs, snails and fish small enough to catch at night can disappear, while corals and larger fish are left alone. Acclimate slowly by drip, keep copper out of the tank, and expect it to hide for days around each moult.",
+      "feeding": "A scavenger and opportunistic predator. It finds leftovers on its own, but target-feed a piece of frozen mysis, mixed seafood or a sinking pellet into its cave two or three times a week, ideally after lights-out, so it does not go hungry and hunt tankmates.",
+      "behaviour": "Shy and mostly nocturnal: by day it stays in its cave with only the claws showing, and at night it walks the rock and sand. It defends its cave against other lobsters, shrimp and crabs. It ignores corals. Breeding in captivity has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lagosta-de-recife"
+      ],
+      "summary": "Lagosta-de-recife pequena e colorida que ocupa uma toca e caça à noite; segura com corais, arriscada com camarões, caranguejos e caramujos.",
+      "description": "As lagostas-de-recife parecem lagostas em miniatura, pintadas de vermelho, laranja e roxo, e estão entre as poucas lagostas pequenas o bastante para um reef doméstico. Os aquaristas gostam delas pela cor e pela personalidade e porque, ao contrário das lagostas espinhosas, deixam os corais em paz. O gênero vive em recifes tropicais do Oceano Índico ao Havaí, com uma espécie no Atlântico, sempre em tocas e fendas de onde só sai à noite. Este registro cobre as lagostas-de-recife vendidas sem nome de espécie. As espécies do comércio são confundidas entre si: Enoplometopus occidentalis, Enoplometopus daumi e Enoplometopus debelius.",
+      "care": "Resistente e fácil de alimentar, vai bem em um aquário maduro a partir de 150 litros com uma toca ou saliência que possa ocupar, de preferência encostada no vidro para ficar à vista. Todos os exemplares vêm da natureza. Mantenha um por aquário: duas lagostas-de-recife brigam, a não ser que formem um casal estável, e ela também expulsa camarões e caranguejos da sua toca. O erro mais comum são os companheiros: camarões pequenos, caranguejos, caramujos e peixes pequenos o bastante para serem pegos à noite podem sumir, enquanto corais e peixes maiores são ignorados. Aclimate devagar, por gotejamento, não use cobre e espere que ela se esconda por dias perto de cada muda.",
+      "feeding": "Necrófaga e predadora oportunista. Encontra restos sozinha, mas ofereça na toca um pedaço de mysis, mix de frutos do mar congelados ou ração afundante duas ou três vezes por semana, de preferência depois que as luzes apagam, para que não passe fome e comece a caçar os companheiros.",
+      "behaviour": "Tímida e principalmente noturna: de dia fica na toca, mostrando só as garras, e à noite anda pela rocha e pela areia. Defende a toca de outras lagostas, camarões e caranguejos. Ignora os corais. A reprodução em cativeiro não foi documentada."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

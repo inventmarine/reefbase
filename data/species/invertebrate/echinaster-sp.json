@@ -1,0 +1,105 @@
+{
+  "id": "echinaster-sp",
+  "profile": "curated",
+  "scientific_name": "Echinaster sp.",
+  "authority": "Müller & Troschel, 1840",
+  "rank": "genus",
+  "family": "Echinasteridae",
+  "other_names": [
+    {
+      "name": "Orange Sea Star",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Burgundy Sea Star",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red Sea Star",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Estrela Echinaster",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 123275,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Spinulosida",
+    "genus": "Echinaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Echinaster Sea Star"
+      ],
+      "summary": "Firm, rock-grazing sea stars sold without a species name, often as orange or burgundy sea stars. Corals are safe, but they need mature live rock.",
+      "description": "This record covers sea stars sold only under the genus name, usually as orange, red or burgundy sea stars. Echinaster has a few dozen species in warm and temperate seas, from the Indo-Pacific and the Red Sea to the Caribbean, the Atlantic and the Mediterranean. They are firm, rough-skinned stars with round arms that graze sponges, the film on rock and organic debris instead of hunting live prey. Some, such as Echinaster luzonicus, reproduce by shedding an arm that grows into a new star, which is why trade specimens often have arms of uneven length or six arms instead of five. The species most often behind the name are the Indo-Pacific Echinaster luzonicus and Echinaster callosus and the Caribbean Echinaster sentus and Echinaster echinophorus. They are confused with Fromia sea stars.",
+      "care": "Suits keepers with a mature reef of 200 litres or more and plenty of established live rock. Animals on sale are wild-collected. One per tank unless the rockwork is large. The usual failure is starvation in a young, clean tank. Acclimate by slow drip over an hour or more, keep salinity steady and never use copper.",
+      "feeding": "Grazes sponges, biofilm and detritus on rock and glass. Supplement two or three times a week with a small piece of shrimp, frozen mysis or a sinking pellet placed under its arms, and watch for shrinking arms.",
+      "behaviour": "Peaceful toward fish, shrimp and corals, but may eat small sponges and other encrusting animals on the rock. Slow-moving and active day and night."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela Echinaster"
+      ],
+      "summary": "Estrelas firmes que raspam a rocha, vendidas sem nome de espécie, muitas vezes como estrela laranja ou bordô. Não ameaçam corais, mas pedem rocha viva madura.",
+      "description": "Este registro cobre as estrelas vendidas apenas pelo nome do gênero, em geral como estrela laranja, vermelha ou bordô. Echinaster tem algumas dezenas de espécies em mares quentes e temperados, do Indo-Pacífico e do Mar Vermelho ao Caribe, ao Atlântico e ao Mediterrâneo. São estrelas firmes, de pele áspera e braços arredondados, que raspam esponjas, biofilme e detritos em vez de caçar presas vivas. Algumas, como Echinaster luzonicus, se reproduzem soltando um braço que cresce e vira uma nova estrela, por isso exemplares do comércio muitas vezes têm braços de tamanhos diferentes ou seis braços em vez de cinco. As espécies mais comuns por trás do nome são Echinaster luzonicus e Echinaster callosus, do Indo-Pacífico, e Echinaster sentus e Echinaster echinophorus, do Caribe. São confundidas com as estrelas Fromia.",
+      "care": "Indicada para quem tem recife maduro de 200 litros ou mais, com bastante rocha viva estabelecida. Os exemplares são de captura. Uma por aquário, a não ser que a rocha seja abundante. O problema mais comum é a fome em aquário novo e limpo demais. Aclimate por gotejamento lento por uma hora ou mais, mantenha a salinidade estável e nunca use cobre.",
+      "feeding": "Raspa esponjas, biofilme e detritos da rocha e do vidro. Complemente duas ou três vezes por semana com um pedacinho de camarão, mysis congelado ou ração afundante sob os braços e observe se os braços encolhem.",
+      "behaviour": "Pacífica com peixes, camarões e corais, mas pode comer pequenas esponjas e outros animais incrustantes da rocha. Lenta, ativa de dia e de noite."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

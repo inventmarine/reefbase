@@ -1,0 +1,106 @@
+{
+  "id": "stenopus-zanzibaricus",
+  "profile": "curated",
+  "scientific_name": "Stenopus zanzibaricus",
+  "authority": "Bruce, 1976",
+  "rank": "species",
+  "family": "Stenopodidae",
+  "other_names": [
+    {
+      "name": "Gold Banded Coral Shrimp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Boxer Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-boxeador-de-zanzibar",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210369,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Stenopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indian_ocean",
+    "red_sea",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "max_size_cm": 5,
+    "behaviour": [
+      "cleaner",
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Zanzibar Boxer Shrimp"
+      ],
+      "summary": "Hardy Indo-Pacific boxer shrimp with gold markings. Leaves corals alone, but fights other boxer shrimp and may take tiny crustaceans.",
+      "description": "Described only in 1976 from specimens collected off Zanzibar, this is the Indian Ocean and western Pacific counterpart of the familiar banded coral shrimp, and is sold under several gold or yellow trade names that also cover other species. Like all boxer shrimps it lifts its long third pair of claws in front of the body as if guarding its face. Pairs live in crevices on outer reef slopes and clean the skin of fish that visit them. For reef keepers it offers the toughness of the banded coral shrimp in warmer colours, at a smaller size. It is often confused with the golden coral shrimp, Stenopus scutellatus, the blue-legged boxer shrimp, Stenopus cyanoscelis, and Stenopus hispidus.",
+      "care": "A good first boxer shrimp for a mature reef or fish-only tank of 75 litres or more with ledges and caves. All specimens are wild-collected. Keep a single animal or a known pair, and no other Stenopus species in the same tank. Trade names are loose, so check the scientific name when buying. Drip-acclimate slowly; shrimp lost in the first days usually die from a fast change of salinity, and copper kills them at any time. Avoid hawkfish, triggerfish and large wrasses. After each moult it hides for a day or two; the empty shell is not a dead shrimp.",
+      "feeding": "Eats almost any meaty food: frozen mysis, brine shrimp, chopped seafood and pellets, every day or every other day. It also scavenges leftovers and may pull food from corals with its claws. Feeding problems are rare.",
+      "behaviour": "Peaceful toward fish and corals, aggressive toward its own kind. Pairs stay together for long periods and defend a crevice. It sets up a cleaning station and picks at fish that pause near it. Most active at night but often visible by day. Eggs are carried by the female after a moult; the larvae are not raised in home tanks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-boxeador-de-zanzibar"
+      ],
+      "summary": "Camarão-boxeador resistente do Indo-Pacífico, com marcas douradas. Poupa os corais, mas briga com outros boxeadores e pode pegar crustáceos minúsculos.",
+      "description": "Descrito só em 1976, a partir de exemplares coletados em Zanzibar, é o equivalente do Oceano Índico e do Pacífico Ocidental ao conhecido Stenopus hispidus, e é vendido com vários nomes comerciais de \"dourado\" ou \"amarelo\" que também valem para outras espécies. Como todo camarão-boxeador, ergue o longo terceiro par de pinças à frente do corpo, como quem protege o rosto. Os casais vivem em fendas nas encostas externas do recife e limpam a pele dos peixes que os visitam. Para o aquarista, oferece a resistência do Stenopus hispidus em cores mais quentes e num tamanho menor. É muito confundido com o Stenopus scutellatus, com o Stenopus cyanoscelis e com o Stenopus hispidus.",
+      "care": "Bom primeiro camarão-boxeador para um aquário marinho maduro, reef ou só de peixes, a partir de 75 litros, com saliências e tocas. Todos os exemplares são coletados na natureza. Mantenha um animal ou um casal conhecido, sem outras espécies de Stenopus no mesmo aquário. Os nomes comerciais são vagos, então confira o nome científico na compra. Aclimate devagar, por gotejamento; os camarões perdidos nos primeiros dias costumam morrer de mudança rápida de salinidade, e cobre os mata em qualquer momento. Evite peixes-falcão, peixes-porco e bodiões grandes. Depois de cada muda ele se esconde por um ou dois dias; a casca vazia não é um camarão morto.",
+      "feeding": "Aceita quase qualquer alimento cárneo: mysis, artêmia, frutos do mar picados congelados e ração, todo dia ou em dias alternados. Também cata sobras e pode puxar comida dos corais com as pinças. Raramente tem problemas para comer.",
+      "behaviour": "Pacífico com peixes e corais, agressivo com a própria espécie. Os casais ficam juntos por muito tempo e defendem uma fenda. Monta uma estação de limpeza e cata os peixes que param perto dele. É mais ativo à noite, mas costuma aparecer de dia. A fêmea carrega os ovos depois da muda; as larvas não são criadas em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

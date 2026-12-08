@@ -1,0 +1,44 @@
+ReefBase data license
+=====================
+
+The ReefBase catalog data, texts and ReefBase's own images are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 ReefBase contributors
+
+What this covers
+----------------
+- The species records: site/data/<category>.json, data/species/**, site/data/defaults.json,
+  site/data/index.json, site/data/changes.json and site/data/aliases.json.
+- The texts in those records (summaries, descriptions, care, feeding and behaviour notes)
+  in every language.
+- ReefBase's own images: media items that carry "generation" (AI-generated for ReefBase),
+  under site/media/.
+- The JSON Schemas under site/schema/.
+
+The code (site/assets/, scripts/, tools/) is under the MIT License in LICENSE.
+
+Attribution
+-----------
+Credit ReefBase wherever you show or redistribute the data, for example:
+
+    Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/
+
+In an app, an "About" or "Data sources" screen with that line and the link is enough.
+Say if you changed the data.
+
+Not covered (third-party material)
+----------------------------------
+- site/data/web-photos/*: links to photos found through an image search. The photos
+  belong to their owners. ReefBase stores only the links and the attribution shown with
+  them, and grants no rights to the photos. Keep the attribution, or leave them out.
+- site/data/videos/*: YouTube video ids with channel attribution. The videos belong to
+  their channels and are subject to YouTube's terms.
+- Contributed photos: a media item with "credit" instead of "generation" is a real photo
+  licensed by its photographer, who keeps the copyright, under the license in its
+  "license" field (CC BY 4.0 so far). Credit the name in "credit", as in
+  "Photo by <name> (CC BY 4.0)".
+- Scientific names, taxonomy and plain facts are not copyrightable as such; the license
+  covers ReefBase's selection, arrangement and writing.

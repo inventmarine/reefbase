@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the "Colour variants" web-photo file for one species.
+"""Build the "Variants" web-photo file for one species.
 
 Input   a curated JSON list (from tools/web_photos/extract.js, with "morph" filled in on every photo to keep):
           [{"morph": "green", "tbn": "ANd9Gc...", "thumb_width": 300, "thumb_height": 300,
@@ -7,13 +7,15 @@ Input   a curated JSON list (from tools/web_photos/extract.js, with "morph" fill
             "page": "https://...", "site": "Site name", "title": "Page title"}, ...]
 Output  site/data/web-photos/<species-id>.json, and the species id added to site/data/web-photos/index.json.
 
+A photo taken straight from a store page (not from Google) gives "thumb" (a small image URL) instead of "tbn".
+
 Photos keep their order within a morph; the "All" view interleaves the morphs so every colour shows early.
 
   python3 tools/web_photos/build.py <species-id> curated.json --query "Trachyphyllia geoffroyi coral" \
       [--filters green:Green,red:Red,...] [--exclude-names FILE] [--retrieved YYYY-MM-DD]
 
 --exclude-names takes a file of regular expressions (one per line). Photos whose site, page or image
-matches any of them are dropped, so the output passes the repository's commit guard.
+matches any of them are dropped. Use it only for sites that should not be shown; every photo kept keeps its attribution.
 """
 import argparse, datetime, json, os, re, sys
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
@@ -51,15 +53,17 @@ def main():
         blob = ' '.join(str(r.get(k, '')) for k in ('site', 'page', 'image', 'title'))
         if any(p.search(blob) for p in pats):
             dropped += 1; continue
-        for k in ('tbn', 'image', 'page', 'site'):
+        for k in ('image', 'page', 'site'):
             if not r.get(k):
                 sys.exit(f'photo {r.get("image")} has no {k}')
+        if not (r.get('tbn') or r.get('thumb')):
+            sys.exit(f'photo {r.get("image")} has no tbn or thumb')
         if r['image'] in seen:
             continue
         seen.add(r['image'])
         photos.append({
             'morph': r['morph'],
-            'thumb': f'https://encrypted-tbn0.gstatic.com/images?q=tbn:{r["tbn"]}',
+            'thumb': r.get('thumb') or f'https://encrypted-tbn0.gstatic.com/images?q=tbn:{r["tbn"]}',
             'thumb_width': r.get('thumb_width'), 'thumb_height': r.get('thumb_height'),
             'image': r['image'], 'width': r.get('width'), 'height': r.get('height'),
             'page': clean_url(r['page']), 'site': r['site'].strip(), 'title': (r.get('title') or '').strip(),

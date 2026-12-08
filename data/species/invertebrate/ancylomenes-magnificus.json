@@ -1,0 +1,119 @@
+{
+  "id": "ancylomenes-magnificus",
+  "profile": "curated",
+  "scientific_name": "Ancylomenes magnificus",
+  "authority": "(Bruce, 1979)",
+  "rank": "species",
+  "other_names": [
+    {
+      "name": "Periclimenes magnificus",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Camarão-de-anêmona-magnífico",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 514491,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Ancylomenes"
+  },
+  "family": "Palaemonidae",
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "host_anemone",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hosts_anemone",
+      "cleaner",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Magnificent Anemone Shrimp"
+      ],
+      "summary": "Small transparent shrimp that lives in an anemone and cleans fish that visit it; needs a host and a peaceful reef.",
+      "description": "Few shrimps combine two partnerships like this one: it lives among the tentacles of a sea anemone and, from that safe base, cleans parasites off the fish that come to it. In the western Pacific it is found on several anemone species and sometimes on corals, usually in pairs or small groups. In the aquarium it is a quiet, close-up animal for a reef built around a host anemone, where its swaying and its visits to resting fish are the attraction. It is one of a group of look-alike anemone shrimps and is often confused with the Holthuis anemone shrimp and the Venus anemone shrimp.",
+      "care": "For keepers with a mature reef of 75 litres or more and an established host anemone, such as a bubble-tip or carpet anemone; a long-tentacled coral may do. All specimens are wild-collected. Keep one, a pair or a small group per large host. The most common losses are a tank with no host, where the shrimp hides and starves or is eaten, and tankmates that eat shrimp, such as hawkfish, dottybacks and wrasses. Acclimate slowly by drip, never treat with copper, and leave moulted shells alone.",
+      "feeding": "Eats scraps from its host, plankton and what it picks off fish. Offer tiny pieces of frozen mysis, brine shrimp or a mixed seafood blend near the host, or small sinking pellets, a few times a week.",
+      "behaviour": "Peaceful. It stays on its host and sways to signal fish, which then stop to be cleaned. Pairs and small groups share a host without trouble. Eggs are carried under the female's tail; the larvae are planktonic and are not raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-de-anêmona-magnífico"
+      ],
+      "summary": "Camarão pequeno e transparente que vive numa anêmona e limpa os peixes que o visitam; precisa de hospedeiro e de um reef pacífico.",
+      "description": "Poucos camarões juntam duas parcerias como este: vive entre os tentáculos de uma anêmona e, dessa base segura, tira parasitas dos peixes que se aproximam. No Pacífico ocidental vive em várias espécies de anêmona e às vezes em corais, normalmente em casais ou pequenos grupos. No aquário é um animal para observar de perto, num reef montado em torno de uma anêmona, onde o balanço do corpo e as visitas aos peixes parados são a atração. Faz parte de um grupo de camarões-de-anêmona parecidos e é confundido com o camarão-de-anêmona de Holthuis e o camarão-vênus.",
+      "care": "Para quem tem um reef maduro a partir de 75 litros e uma anêmona hospedeira estabelecida, como bubble tip ou carpete; um coral de tentáculos longos também pode servir. Todos os exemplares vêm da natureza. Mantenha um, um casal ou um pequeno grupo por hospedeiro grande. As perdas mais comuns são o aquário sem hospedeiro, onde o camarão se esconde e definha ou é comido, e peixes que comem camarão, como peixes-falcão, pseudocromis e bodiões. Aclimate devagar por gotejamento, nunca use cobre e deixe as mudas em paz.",
+      "feeding": "Come sobras do hospedeiro, plâncton e o que retira dos peixes. Ofereça pedacinhos de mysis, artêmia ou mix de frutos do mar congelados perto do hospedeiro, ou ração afundante pequena, algumas vezes por semana.",
+      "behaviour": "Pacífico. Fica no hospedeiro e balança o corpo para chamar os peixes, que param para ser limpos. Casais e pequenos grupos dividem o hospedeiro sem problemas. A fêmea carrega os ovos sob a cauda; as larvas são planctônicas e não são criadas em casa."
+    }
+  },
+  "media": [
+    {
+      "id": "ancylomenes-magnificus-hero-01",
+      "role": "hero",
+      "file": "media/ancylomenes-magnificus/hero-01-e70b43d7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Magnificent Anemone Shrimp (Ancylomenes magnificus) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-de-anêmona-magnífico (Ancylomenes magnificus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "synonyms": [
+    "Periclimenes magnificus"
+  ],
+  "updated_at": "2026-12-08"
+}

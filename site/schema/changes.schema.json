@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inventmarine.github.io/reefbase/schema/changes.schema.json",
+  "title": "ReefBase changes listing",
+  "description": "data/changes.json: every live species id with its category, updated_at and a content hash, plus every retired id. Lets an app sync without downloading the category files: fetch only the categories holding records whose hash or updated_at changed. Written by scripts/update_api.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "api_version",
+    "updated_at",
+    "records",
+    "removed"
+  ],
+  "properties": {
+    "api_version": {
+      "type": "integer"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "category",
+          "profile",
+          "updated_at",
+          "hash"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*)?$"
+          },
+          "category": {
+            "type": "string"
+          },
+          "profile": {
+            "enum": [
+              "curated",
+              "basic"
+            ]
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{16}$",
+            "description": "Opaque content hash of the record (including its variants). Compare for equality only."
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*)?$"
+            },
+            "description": "Ids of the variants nested in this record"
+          }
+        }
+      }
+    },
+    "removed": {
+      "type": "array",
+      "description": "Copy of data/aliases.json as a list",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "replaced_by",
+          "since"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*)?$"
+          },
+          "replaced_by": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "since": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

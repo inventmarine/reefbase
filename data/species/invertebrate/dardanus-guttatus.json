@@ -1,0 +1,115 @@
+{
+  "id": "dardanus-guttatus",
+  "profile": "curated",
+  "scientific_name": "Dardanus guttatus",
+  "authority": "(Olivier, 1812)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Paguro-joelho-azul",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208734,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Dardanus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_snails",
+      "eats_small_crustaceans",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Knee Hermit Crab"
+      ],
+      "summary": "Large, bold Indo-Pacific hermit crab for fish-only tanks; it eats snails, small crabs and anything else it can catch.",
+      "description": "Divers on Indo-Pacific reefs know this hermit crab as one of the boldest animals of the night reef, marching across sand and rubble in search of anything edible. It belongs to the same genus as the anemone hermit crabs, but it rarely carries anemones and relies on a thick, heavy shell instead. For aquarists it is a showpiece scavenger for large fish-only systems, active and easy to watch, but it is not a clean-up crab. It is found from the Red Sea and East Africa to Hawaii, usually on shallow reef flats and lagoons. It is often sold beside the giant red hermit crab and confused with other large Dardanus species.",
+      "care": "Easy to keep in a fish-only or predator tank of about 200 litres or more; it is not safe with snails, small crustaceans or loose corals. All specimens are wild-collected. Keep one per tank. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. What most often goes wrong is buying it as part of a clean-up crew: it eats the other members. It is strong enough to move rocks, so build a stable aquascape, and it is sensitive to copper like all crustaceans.",
+      "feeding": "Eats any meaty food and leftovers. Offer sinking pellets, frozen mysis or chopped seafood two or three times a week, more if the tank is very clean. It has no feeding problems.",
+      "behaviour": "Ignores most fish but hunts small invertebrates, mostly at night. Two adults fight over shells. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Paguro-joelho-azul"
+      ],
+      "summary": "Ermitão grande e ousado do Indo-Pacífico para aquários só de peixes; come caramujos, caranguejos pequenos e o que conseguir pegar.",
+      "description": "Mergulhadores do Indo-Pacífico conhecem este ermitão como um dos animais mais atrevidos do recife à noite, atravessando areia e cascalho atrás de qualquer coisa comestível. É do mesmo gênero dos paguros-anêmona, mas raramente carrega anêmonas e confia numa concha grossa e pesada. Para o aquarista é um necrófago de destaque para sistemas grandes só de peixes, ativo e fácil de observar, mas não é um ermitão de limpeza. Ocorre do Mar Vermelho e da África Oriental até o Havaí, em geral em platôs rasos e lagunas. É vendido ao lado do ermitão-vermelho-gigante e confundido com outras espécies grandes de Dardanus.",
+      "care": "Fácil de manter num aquário só de peixes ou de predadores a partir de uns 200 litros; não é seguro com caramujos, crustáceos pequenos ou corais soltos. Todos os exemplares vêm da natureza. Mantenha um por aquário. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é comprá-lo para a equipe de limpeza: ele come os outros membros. É forte o bastante para mover rochas, então monte um layout firme, e é sensível ao cobre como todo crustáceo.",
+      "feeding": "Come qualquer alimento cárneo e as sobras. Ofereça ração afundante, mysis ou frutos do mar picados duas ou três vezes por semana, mais se o aquário estiver muito limpo. Não tem problemas de alimentação.",
+      "behaviour": "Ignora a maioria dos peixes, mas caça invertebrados pequenos, principalmente à noite. Dois adultos brigam por conchas. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "dardanus-guttatus-hero-01",
+      "role": "hero",
+      "file": "media/dardanus-guttatus/hero-01-2585d60f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blue Knee Hermit Crab (Dardanus guttatus) on live rock in a reef aquarium.",
+        "pt-BR": "Paguro-joelho-azul (Dardanus guttatus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

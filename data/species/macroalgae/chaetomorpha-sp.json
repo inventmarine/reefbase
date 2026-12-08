@@ -1,0 +1,117 @@
+{
+  "id": "chaetomorpha-sp",
+  "profile": "curated",
+  "scientific_name": "Chaetomorpha sp.",
+  "authority": "Kützing, 1845",
+  "rank": "genus",
+  "family": "Cladophoraceae",
+  "worms_aphia_id": 143995,
+  "other_names": [
+    {
+      "name": "Spaghetti Algae",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Alga espaguete",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Chaetomorpha linum",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chlorophyta",
+    "class": "Ulvophyceae",
+    "order": "Cladophorales",
+    "genus": "Chaetomorpha"
+  },
+  "group": "macroalgae",
+  "subgroup": "refugium",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "red_sea",
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "green"
+  ],
+  "tank_requirements": {
+    "features": [
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "none"
+      ]
+    },
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "flow": "moderate",
+    "growth_rate": "fast"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chaeto"
+      ],
+      "summary": "Fast-growing green macroalga grown in refugia to strip nitrate and phosphate from reef tanks and to shelter copepods.",
+      "description": "Chaeto is the standard refugium alga of the reef hobby. It does one job well: it grows quickly on the nitrate and phosphate a reef tank produces, and every handful the keeper throws away takes those nutrients out of the water for good. Two traits made it the favourite over other algae. It has no holdfast or runners, so it stays a loose tumbling ball and cannot creep over the rockwork of the display. It also does not suddenly dissolve and release its stored nutrients back into the water, which is a known problem with Caulerpa. The dense tangle is a safe nursery for copepods and amphipods, which then drift into the display as live food for mandarins, wrasses and corals. In the wild, species of Chaetomorpha form floating or loosely attached mats in shallow lagoons, bays and tide pools in warm and temperate seas around the world. The trade material is rarely identified to species. It is often confused with Caulerpa, Cladophora and nuisance hair algae.",
+      "care": "Suits any reef keeper with a refugium, either a lit chamber in the sump or a hang-on refugium box. It is not a display plant. Give it a full-spectrum or red and blue plant light, often run on the opposite schedule to the display lights for 12 to 18 hours a day, which also steadies the night-time pH. Flow should be strong enough to roll the ball slowly; if it does not tumble, turn it by hand every few days so the centre does not shade out and rot. Harvest regularly: when it fills the chamber, remove about half. The usual failure is starvation. When nitrate and phosphate fall close to zero, chaeto stops growing, pales and breaks into short pieces that can block pumps. New portions can carry Aiptasia, bubble algae, snails and other hitchhikers, so rinse and inspect them in tank water before adding them. Nearly all of it is grown on in hobby and farm systems.",
+      "feeding": "It is never fed. It takes nitrate, phosphate and carbon dioxide from the water and needs light to use them. In very clean tanks it can stall even with some nitrate present; some keepers then add a small dose of an iron supplement made for macroalgae, but overdosing feeds nuisance algae.",
+      "behaviour": "It does not attach to rock and does not shade or sting corals. It competes with nuisance algae for the same nutrients, which is why a healthy chaeto ball helps keep the display clean. It spreads only by breaking into pieces. Fragments that reach the display usually wash around without settling, but they should be netted out."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chaeto"
+      ],
+      "summary": "Macroalga verde de crescimento rápido, cultivada no refúgio para tirar nitrato e fosfato do aquário marinho e abrigar copépodes.",
+      "description": "A chaeto é a alga padrão de refúgio no aquarismo marinho. Ela faz bem uma coisa: cresce rápido com o nitrato e o fosfato que o aquário produz, e cada punhado retirado leva esses nutrientes para fora do sistema de vez. Duas características a tornaram preferida em relação a outras algas. Ela não tem rizoides nem estolões, então continua sendo uma bola solta que rola e não invade as rochas do display. Também não se desfaz de repente devolvendo os nutrientes acumulados para a água, problema conhecido da Caulerpa. O emaranhado denso é um berçário seguro para copépodes e anfípodes, que depois chegam ao display como alimento vivo para mandarins, bodiões e corais. Na natureza, as espécies de Chaetomorpha formam tapetes flutuantes ou pouco presos em lagoas rasas, baías e poças de maré de mares quentes e temperados do mundo todo. O material do comércio raramente é identificado até espécie. Costuma ser confundida com Caulerpa, Cladophora e algas cabelo.",
+      "care": "Serve para qualquer aquarista com refúgio, seja um compartimento iluminado no sump, seja um refúgio de mochila. Não é planta de display. Use uma luz de espectro completo ou uma luz de cultivo vermelha e azul, muitas vezes com fotoperíodo invertido em relação ao display, de 12 a 18 horas por dia, o que também ajuda a segurar o pH à noite. O fluxo deve ser suficiente para a bola girar devagar; se ela não rolar, vire-a com a mão a cada poucos dias para o miolo não ficar sem luz e apodrecer. Faça podas regulares: quando ela encher o compartimento, retire cerca de metade. A falha mais comum é falta de nutrientes. Com nitrato e fosfato perto de zero, a chaeto para de crescer, fica clara e se quebra em pedaços que podem entupir bombas. Porções novas podem trazer aiptasia, alga bolha, caramujos e outros caronas, então enxágue e inspecione em água do aquário antes de colocar. Quase toda a chaeto vendida é cultivada em sistemas de aquaristas e fazendas.",
+      "feeding": "Não precisa ser alimentada. Ela absorve nitrato, fosfato e gás carbônico da água e precisa de luz para usá-los. Em aquários muito limpos pode parar de crescer mesmo com algum nitrato; alguns aquaristas então dosam um pouco de ferro próprio para macroalgas, mas o excesso alimenta algas indesejadas.",
+      "behaviour": "Não se prende à rocha e não faz sombra nem queima corais. Disputa os mesmos nutrientes com as algas indesejadas, por isso uma bola de chaeto saudável ajuda a manter o display limpo. Só se espalha quando se quebra em pedaços. Fragmentos que chegam ao display costumam ficar soltos sem se fixar, mas devem ser retirados com um puçá."
+    }
+  },
+  "updated_at": "2026-12-07",
+  "media": [
+    {
+      "id": "chaetomorpha-sp-hero-01",
+      "role": "hero",
+      "file": "media/chaetomorpha-sp/hero-01-f557a252.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A loose, round tangle of curly bright-green Chaetomorpha filaments floating just above white sand in a reef aquarium.",
+        "pt-BR": "Uma bola solta de filamentos verdes e encaracolados de chaeto flutuando logo acima da areia branca de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

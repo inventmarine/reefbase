@@ -1,99 +1,194 @@
 {
- "status": "temporary",
- "note": "Test data for the website. Curated profiles come from data/species; all other records are facts with template summaries.",
- "generated_at": "2026-12-07",
- "categories": [
-  {
-   "id": "fish",
-   "label": "Fish",
-   "count": 869,
-   "file": "fish.json",
-   "subgroups": {
-    "wrasse": 133,
-    "other": 75,
-    "butterflyfish": 71,
-    "goby": 70,
-    "damselfish": 55,
-    "tang": 54,
-    "blenny": 42,
-    "angelfish": 39,
-    "anthias": 34,
-    "dwarf_angelfish": 33,
-    "puffer": 28,
-    "dottyback": 24,
-    "eel": 21,
-    "triggerfish": 20,
-    "clownfish": 19,
-    "grouper": 19,
-    "rabbitfish": 17,
-    "cardinalfish": 16,
-    "seahorse_pipefish": 15,
-    "lionfish": 15,
-    "hogfish": 12,
-    "hawkfish": 11,
-    "filefish": 10,
-    "shark_ray": 9,
-    "basslet": 8,
-    "dragonet": 7,
-    "frogfish": 6,
-    "jawfish": 6
-   }
+  "name": "ReefBase",
+  "description": "Open catalog of reef aquarium livestock: taxonomy, care facts in metric units, texts and images. These static JSON files are the API; the website reads the same files.",
+  "api_version": 1,
+  "updated_at": "2026-12-08",
+  "base_url": "https://inventmarine.github.io/reefbase/",
+  "docs": {
+    "html": "https://inventmarine.github.io/reefbase/#/developers",
+    "markdown": "https://github.com/inventmarine/reefbase/blob/main/docs/api.md",
+    "llms_txt": "https://inventmarine.github.io/reefbase/llms.txt",
+    "openapi": "https://inventmarine.github.io/reefbase/openapi.json"
   },
-  {
-   "id": "coral",
-   "label": "Corals",
-   "count": 144,
-   "file": "coral.json",
-   "subgroups": {
-    "lps": 55,
-    "sps": 31,
-    "soft": 28,
-    "other": 23,
-    "zoanthid_palythoa": 3,
-    "mushroom": 2,
-    "non_photosynthetic": 1,
-    "gorgonian": 1
-   }
+  "license": {
+    "data": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "covers": "Records, texts and ReefBase's own images (media items with \"generation\")."
+    },
+    "code": {
+      "id": "MIT",
+      "url": "https://github.com/inventmarine/reefbase/blob/main/LICENSE"
+    },
+    "attribution": "Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/",
+    "third_party": "Not covered by the ReefBase licenses: data/web-photos/* and data/videos/* only link to photos and videos owned by others (shown with their attribution), and a contributed photo (a media item with \"credit\") is licensed by its photographer under the license in its \"license\" field and must be credited as given there."
   },
-  {
-   "id": "invertebrate",
-   "label": "Invertebrates",
-   "count": 200,
-   "file": "invertebrate.json",
-   "subgroups": {
-    "shrimp": 42,
-    "starfish": 34,
-    "snail": 33,
-    "crab": 25,
-    "other": 12,
-    "urchin": 12,
-    "cucumber": 11,
-    "clam": 11,
-    "nudibranch_slug": 10,
-    "cephalopod": 5,
-    "worm": 4,
-    "sps": 1
-   }
+  "schemas": {
+    "index": "schema/index.schema.json",
+    "species": "schema/species.schema.json",
+    "aliases": "schema/aliases.schema.json",
+    "changes": "schema/changes.schema.json",
+    "web_photos": "schema/web-photos.schema.json",
+    "videos": "schema/videos.schema.json"
   },
-  {
-   "id": "anemone",
-   "label": "Anemones",
-   "count": 13,
-   "file": "anemone.json",
-   "subgroups": {
-    "host_anemone": 11,
-    "other": 2
-   }
-  },
-  {
-   "id": "macroalgae",
-   "label": "Macroalgae",
-   "count": 1,
-   "file": "macroalgae.json",
-   "subgroups": {
-    "refugium": 1
-   }
+  "categories": [
+    {
+      "id": "fish",
+      "label": "Fish",
+      "path": "data/fish.json",
+      "file": "fish.json",
+      "count": 864,
+      "variants": 27,
+      "profiles": {
+        "basic": 793,
+        "curated": 71
+      },
+      "subgroups": {
+        "wrasse": 133,
+        "other": 75,
+        "butterflyfish": 71,
+        "goby": 70,
+        "damselfish": 55,
+        "tang": 48,
+        "blenny": 42,
+        "angelfish": 39,
+        "anthias": 34,
+        "dwarf_angelfish": 33,
+        "puffer": 28,
+        "dottyback": 24,
+        "eel": 21,
+        "triggerfish": 20,
+        "clownfish": 19,
+        "grouper": 19,
+        "rabbitfish": 17,
+        "cardinalfish": 16,
+        "lionfish": 15,
+        "seahorse_pipefish": 15,
+        "hogfish": 12,
+        "hawkfish": 11,
+        "filefish": 10,
+        "basslet": 9,
+        "shark_ray": 9,
+        "dragonet": 7,
+        "frogfish": 6,
+        "jawfish": 6
+      }
+    },
+    {
+      "id": "coral",
+      "label": "Corals",
+      "path": "data/coral.json",
+      "file": "coral.json",
+      "count": 144,
+      "variants": 202,
+      "profiles": {
+        "basic": 135,
+        "curated": 9
+      },
+      "subgroups": {
+        "lps": 55,
+        "sps": 31,
+        "soft": 25,
+        "other": 23,
+        "mushroom": 4,
+        "zoanthid_palythoa": 4,
+        "gorgonian": 1,
+        "non_photosynthetic": 1
+      }
+    },
+    {
+      "id": "invertebrate",
+      "label": "Invertebrates",
+      "path": "data/invertebrate.json",
+      "file": "invertebrate.json",
+      "count": 196,
+      "variants": 0,
+      "profiles": {
+        "basic": 109,
+        "curated": 87
+      },
+      "subgroups": {
+        "snail": 35,
+        "shrimp": 31,
+        "starfish": 22,
+        "crab": 13,
+        "clam": 12,
+        "urchin": 12,
+        "brittle_star": 11,
+        "cucumber": 11,
+        "hermit_crab": 11,
+        "nudibranch_slug": 8,
+        "lobster": 6,
+        "worm": 6,
+        "cephalopod": 5,
+        "sponge": 4,
+        "jellyfish": 3,
+        "mantis_shrimp": 3,
+        "tunicate": 2,
+        "other": 1
+      }
+    },
+    {
+      "id": "anemone",
+      "label": "Anemones",
+      "path": "data/anemone.json",
+      "file": "anemone.json",
+      "count": 12,
+      "variants": 1,
+      "profiles": {
+        "curated": 12
+      },
+      "subgroups": {
+        "host_anemone": 8,
+        "other": 4
+      }
+    },
+    {
+      "id": "macroalgae",
+      "label": "Macroalgae",
+      "path": "data/macroalgae.json",
+      "file": "macroalgae.json",
+      "count": 12,
+      "variants": 0,
+      "profiles": {
+        "curated": 12
+      },
+      "subgroups": {
+        "display": 8,
+        "refugium": 4
+      }
+    }
+  ],
+  "files": {
+    "changes": {
+      "path": "data/changes.json",
+      "count": 1228,
+      "schema": "schema/changes.schema.json",
+      "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
+    },
+    "aliases": {
+      "path": "data/aliases.json",
+      "count": 75,
+      "schema": "schema/aliases.schema.json",
+      "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
+    },
+    "defaults": {
+      "path": "data/defaults.json",
+      "description": "Typical water parameters per group; a record lists tank_requirements.water only where it differs."
+    },
+    "web_photos": {
+      "path": "data/web-photos/index.json",
+      "count": 172,
+      "schema": "schema/web-photos.schema.json",
+      "third_party": true,
+      "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
+    },
+    "videos": {
+      "path": "data/videos/index.json",
+      "count": 55,
+      "schema": "schema/videos.schema.json",
+      "third_party": true,
+      "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
+    }
   }
- ],
- "defaults": "defaults.json"
 }

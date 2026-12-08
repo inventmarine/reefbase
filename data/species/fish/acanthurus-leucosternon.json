@@ -1,0 +1,117 @@
+{
+  "id": "acanthurus-leucosternon",
+  "profile": "curated",
+  "scientific_name": "Acanthurus leucosternon",
+  "authority": "Bennett, 1833",
+  "rank": "species",
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Powder Blue Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Powderblue Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 23,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Powder Blue Tang"
+      ],
+      "summary": "Indian Ocean surgeonfish known for catching white spot. It needs a large, mature tank with strong flow, strict quarantine and a mainly algae diet.",
+      "description": "A tang with a hard reputation. Reef keepers know it as the fish that comes down with white spot after a stressful move, and as one that is often lost in its first weeks in a new tank. It is a fish of the Indian Ocean, found from East Africa and the Maldives to the Andaman Sea and the islands of western Indonesia. On shallow reef flats and upper slopes it often moves in large feeding schools that sweep over the reef grazing algae, a sociable habit that a single fish in an aquarium quickly forgets once another tang is added. Where its range meets that of the gold rim tang, at Christmas Island and the Cocos (Keeling) Islands, the two species interbreed, and some of those hybrids reach the trade. It is confused with the gold rim tang (Acanthurus nigricans), the powder brown tang (Acanthurus japonicus) and that hybrid.",
+      "care": "Only for experienced keepers with a stable, mature reef or fish-only tank of at least 680 litres and about 180 cm in length, with strong flow, plenty of oxygen and open water to swim in. All specimens are wild-caught. White spot (Cryptocaryon) is what most often goes wrong, so quarantine every new fish for four to six weeks, acclimate it slowly, and add it to a tank without other tangs or as the last tang in a very large one. Keep one per tank. A cramped tank, a young system with unstable water and bullying tankmates all make disease more likely. Poor water and a diet low in algae lead to head and lateral line erosion. A lid or mesh cover is recommended, because tangs can jump.",
+      "feeding": "Mainly a grazer of fine algae. Offer marine seaweed on a clip every day and two or three small meals of a herbivore pellet or flake, and add thawed mysis or a mixed frozen food a few times a week to keep its weight up. A new fish should be eating well before it leaves quarantine. One that eats but stays thin should be checked for internal parasites.",
+      "behaviour": "Usually ignores fish from other families but is intolerant of other tangs, above all Acanthurus of a similar shape and colour, and slashes at newcomers with the sharp spine on each side of its tail base. Two of them share a tank only when it is very large and both go in on the same day. It swims almost without pause through the day and needs room to turn at speed. It does not breed in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Powder blue tang"
+      ],
+      "summary": "Cirurgião do oceano Índico conhecido por pegar íctio. Precisa de aquário grande e maduro, fluxo forte, quarentena rigorosa e dieta baseada em algas.",
+      "description": "Um cirurgião de fama difícil. Os aquaristas o conhecem como o peixe que pega íctio depois de uma mudança estressante e que muitas vezes se perde nas primeiras semanas num aquário novo. É um peixe do oceano Índico, encontrado do leste da África e das Maldivas até o mar de Andamão e as ilhas do oeste da Indonésia. Em platôs rasos e no alto das encostas de recife, costuma andar em grandes cardumes que varrem o recife raspando algas, um hábito social que o peixe sozinho no aquário esquece logo que outro cirurgião é colocado. Onde sua área encontra a do gold rim tang, na Ilha Christmas e nas Ilhas Cocos (Keeling), as duas espécies cruzam entre si, e alguns desses híbridos chegam ao comércio. É confundido com o gold rim tang (Acanthurus nigricans), o powder brown tang (Acanthurus japonicus) e esse híbrido.",
+      "care": "Só para aquaristas experientes, com um aquário estável e maduro, reef ou só de peixes, de pelo menos 680 litros e cerca de 180 cm de comprimento, com fluxo forte, muita oxigenação e água aberta para nadar. Todos os exemplares são selvagens. O íctio (Cryptocaryon) é o problema mais comum, então faça quarentena de quatro a seis semanas com cada peixe novo, aclimate devagar e coloque-o num aquário sem outros cirurgiões ou como o último cirurgião de um aquário muito grande. Mantenha um por aquário. Aquário apertado, sistema novo com água instável e companheiros que o perseguem aumentam a chance de doença. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Vale ter tampa ou tela, porque cirurgiões podem pular.",
+      "feeding": "Come principalmente algas finas. Ofereça alga marinha num prendedor todo dia e duas ou três refeições pequenas de ração em grânulos ou flocos para herbívoros, e acrescente mysis ou mix de congelados descongelados algumas vezes por semana para manter o peso. O peixe novo deve estar comendo bem antes de sair da quarentena. Um peixe que come mas continua magro deve ser avaliado para parasitas internos.",
+      "behaviour": "Costuma ignorar os peixes de outras famílias, mas não tolera outros cirurgiões, principalmente Acanthurus de formato e cor parecidos, e ataca recém-chegados com o espinho afiado de cada lado da base da cauda. Dois deles só dividem um aquário muito grande, colocados no mesmo dia. Nada quase sem parar durante o dia e precisa de espaço para fazer curvas em velocidade. Não se reproduz em aquários."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-leucosternon-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-leucosternon/hero-01-304dc704.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Powder blue tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Powder blue tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

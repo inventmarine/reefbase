@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Build the TEMPORARY per-category JSON store used by the website while the
-real catalog (data/species/**) is being written.
+"""Build the per-category API files site/data/<category>.json from the merged
+baseline: a `basic` fact record per species, replaced by the `curated` profile
+in data/species where one exists.
 
 Usage: python3 scripts/build_temp_data.py <path/to/merged/species.json>
 
@@ -11,8 +12,12 @@ prices) are dropped. The summary is generated here from the facts.
 Curated records in data/species/<group>/<id>.json (written by /create-profile)
 replace the generated record with the same id, unchanged. A curated record whose
 genus was renamed also replaces the generated records named by its synonyms.
+
+Afterwards it runs scripts/update_api.py, which sets updated_at (unchanged records
+keep their date), refreshes data/changes.json and the data/index.json manifest, and
+refuses to finish if a published id disappeared without an entry in data/aliases.json.
 """
-import datetime, glob, json, os, re, sys, collections
+import datetime, glob, json, os, re, subprocess, sys, collections
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 OUT = os.path.join(ROOT, 'site', 'data')
@@ -28,6 +33,8 @@ REEF = {'yes': 'reef safe', 'with_caution': 'reef safe with caution', 'no': 'not
 SUB_NOUN = {'sps': 'SPS coral', 'lps': 'LPS coral', 'soft': 'soft coral', 'zoanthid_palythoa': 'zoanthid', 'mushroom': 'mushroom coral',
             'host_anemone': 'host anemone', 'dwarf_angelfish': 'dwarf angelfish', 'seahorse_pipefish': 'seahorse or pipefish',
             'shark_ray': 'shark or ray', 'nudibranch_slug': 'sea slug', 'other': None}
+# Genera whose subgroup the sources get wrong (they file Ricordea under soft corals).
+SUBGROUP_BY_GENUS = {'Ricordea': 'mushroom'}
 
 def lo(v): return v['min'] if isinstance(v, dict) else v
 def hi(v): return v['max'] if isinstance(v, dict) else v
@@ -75,9 +82,13 @@ def main(src):
     recs = json.load(open(src))
     today = datetime.date.today().isoformat()
     by = collections.defaultdict(list)
+    retired = set(json.load(open(os.path.join(OUT, 'aliases.json')))['aliases'])
     for r in recs:
-        if r.get('group') not in GROUPS: continue
+        if r.get('group') not in GROUPS or r['id'] in retired: continue
+        if r.get('scientific_name', '').split(' ')[0] in SUBGROUP_BY_GENUS:
+            r = {**r, 'subgroup': SUBGROUP_BY_GENUS[r['scientific_name'].split(' ')[0]]}
         pub = {k: r[k] for k in PUBLIC if r.get(k) not in (None, [], {})}
+        pub = {'id': pub['id'], 'profile': 'basic', **pub}
         care = dict(r.get('care') or {})
         if r['group'] not in ('coral', 'anemone'):
             for k in ('lighting', 'par', 'flow', 'growth_rate', 'growth_form', 'aggression', 'supplements', 'fluorescence'): care.pop(k, None)
@@ -103,18 +114,14 @@ def main(src):
         by[rec['group']].append(rec)
     print('curated', len(curated))
     os.makedirs(OUT, exist_ok=True)
-    index = {'status': 'temporary', 'note': 'Test data for the website. Curated profiles come from data/species; all other records are facts with template summaries.',
-             'generated_at': today, 'categories': []}
-    for g, label in GROUPS.items():
+    for g in GROUPS:
         items = sorted(by.get(g, []), key=lambda x: x['content']['en']['common_names'][0].lower())
         if not items: continue
         with open(os.path.join(OUT, f'{g}.json'), 'w') as f: json.dump(items, f, ensure_ascii=False, separators=(',', ':'))
-        subs = collections.Counter(i.get('subgroup') or 'other' for i in items)
-        index['categories'].append({'id': g, 'label': label, 'count': len(items), 'file': f'{g}.json', 'subgroups': dict(subs.most_common())})
         print(g, len(items))
-    index['defaults'] = 'defaults.json'
-    with open(os.path.join(OUT, 'index.json'), 'w') as f: json.dump(index, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, 'defaults.json'), 'w') as f: json.dump(json.load(open(os.path.join(ROOT, 'data', 'defaults.json'))), f, ensure_ascii=False, indent=1)
+    # updated_at, data/changes.json and the data/index.json manifest
+    sys.exit(subprocess.call([sys.executable, os.path.join(ROOT, 'scripts', 'update_api.py')]))
 
 if __name__ == '__main__':
     if len(sys.argv) != 2: sys.exit(__doc__)

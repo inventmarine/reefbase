@@ -1,0 +1,122 @@
+{
+  "id": "acanthurus-dussumieri",
+  "profile": "curated",
+  "scientific_name": "Acanthurus dussumieri",
+  "authority": "Valenciennes, 1835",
+  "rank": "species",
+  "worms_aphia_id": 219641,
+  "family": "Acanthuridae",
+  "other_names": [
+    {
+      "name": "Eyestripe Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dussumier's Surgeonfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthurus"
+  },
+  "group": "fish",
+  "subgroup": "tang",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dussumieri Tang"
+      ],
+      "summary": "Large, long-lived Indo-Pacific surgeonfish that grazes algal film and detritus. It needs a very large tank, quarantine and an algae-rich diet.",
+      "description": "A surgeonfish that can live for 30 years, and one that feeds less on hair algae than on the thin film of fine algae, diatoms and detritus that covers sand. Its name honours Jean-Jacques Dussumier, the French voyager who collected specimens for the Paris museum. It ranges from East Africa and the Mascarene Islands to Hawaii and the Line Islands, north to southern Japan and south to the southern Great Barrier Reef and Lord Howe Island, but is absent from most of the central Pacific. Adults live mainly on deeper coastal slopes and outer reef walls, often around deep wrecks, singly or in groups, while juveniles stay on rocky reefs with algae. It is thought to spawn in pairs. Reef keepers value it as a hardy, reef-safe grazer for very large systems, and it is calmer than many large Acanthurus. It is often confused with the yellowfin surgeonfish (Acanthurus xanthopterus) and the ringtail surgeonfish (Acanthurus blochii).",
+      "care": "A tang for keepers with some experience and a very large, mature tank: at least 1000 litres and about 240 cm in length, and more for a full-grown adult, with open swimming room, rock to graze and some open sand. All specimens are wild-caught. It commonly reaches 35 cm and can grow to over 50 cm in the wild, so a small juvenile soon needs the big tank. White spot (Cryptocaryon) and marine velvet are what most often go wrong, so give every new fish several weeks of quarantine. Keep one per tank; if you mix tangs, add them together in a large system. Poor water and a diet short of algae lead to head and lateral line erosion. Cover the tank, because it can jump.",
+      "feeding": "In the wild it eats the film of algae, diatoms and detritus on sand. Keep marine algae on offer all day, such as a sheet of nori on a clip, and give two or three meals of a seaweed-based pellet or flake. Thawed mysis and mixed frozen foods a few times a week help keep a large fish in condition but should not replace the algae. Most specimens start eating quickly.",
+      "behaviour": "Gets on with most fish from other families and is among the milder large Acanthurus, but it defends its space against other surgeonfish, above all its own kind and similar shapes, and becomes pushier in a tank that is too small. In the wild it is active by day and lives singly or in groups. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dussumieri tang"
+      ],
+      "summary": "Cirurgião grande e longevo do Indo-Pacífico que raspa filme de algas e detritos. Precisa de aquário muito grande, quarentena e dieta rica em algas.",
+      "description": "Um cirurgião que pode viver 30 anos e que come menos alga filamentosa do que a película fina de algas, diatomáceas e detritos que cobre a areia. O nome homenageia Jean-Jacques Dussumier, o viajante francês que coletou exemplares para o museu de Paris. Ocorre da África Oriental e das ilhas Mascarenhas até o Havaí e as ilhas Line, ao norte até o sul do Japão e ao sul até o sul da Grande Barreira de Corais e a ilha Lord Howe, mas falta na maior parte do Pacífico central. Os adultos vivem principalmente em encostas costeiras mais fundas e paredões de recife externo, muitas vezes em volta de naufrágios profundos, sozinhos ou em grupos, enquanto os jovens ficam em recifes rochosos com algas. Acredita-se que desove em pares. Os aquaristas o valorizam como pastador resistente e reef safe para sistemas muito grandes, e ele é mais calmo que muitos Acanthurus grandes. É muitas vezes confundido com o Acanthurus xanthopterus e o Acanthurus blochii.",
+      "care": "Cirurgião para aquaristas com alguma experiência e um aquário maduro e muito grande: pelo menos 1000 litros e cerca de 240 cm de comprimento, e mais para um adulto completo, com espaço livre para nadar, rocha para raspar e alguma área de areia aberta. Todos os exemplares vêm da natureza. Chega com frequência a 35 cm e pode passar de 50 cm na natureza, então um jovem pequeno logo precisa do aquário grande. Íctio (Cryptocaryon) e oodínio são os problemas mais comuns, então faça quarentena de algumas semanas com cada peixe novo. Mantenha um por aquário; se for misturar cirurgiões, coloque-os juntos num sistema grande. Água ruim e pouca alga na dieta levam à erosão da cabeça e da linha lateral (HLLE). Tampe o aquário, porque ele pode pular.",
+      "feeding": "Na natureza come a película de algas, diatomáceas e detritos sobre a areia. Deixe alga marinha disponível o dia todo, como uma folha de nori presa num prendedor, e ofereça duas ou três refeições de ração em grânulos ou flocos à base de algas. Mysis e mix de congelados algumas vezes por semana ajudam a manter um peixe grande em forma, sem substituir as algas. A maioria começa a comer rápido.",
+      "behaviour": "Convive bem com a maioria dos peixes de outras famílias e está entre os Acanthurus grandes mais tranquilos, mas defende seu espaço contra outros cirurgiões, principalmente os da mesma espécie e os de formato parecido, e fica mais agressivo num aquário pequeno demais. Na natureza é ativo de dia e vive sozinho ou em grupos. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "acanthurus-dussumieri-hero-01",
+      "role": "hero",
+      "file": "media/acanthurus-dussumieri/hero-01-b8b3e8f6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dussumieri tang swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Dussumieri tang nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-07",
+        "status": "approved"
+      }
+    }
+  ]
+}

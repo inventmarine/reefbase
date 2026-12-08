@@ -1,59 +1,56 @@
-name: Deploy site to GitHub Pages
+name: Check the API and deploy the site
 
 on:
   push:
     branches: [main]
-    paths: ['site/**', '.github/workflows/pages.yml']
+    paths: ['site/**', 'data/**', 'scripts/**', '.github/workflows/pages.yml']
+  pull_request:
+    paths: ['site/**', 'data/**', 'scripts/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  check:
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'jsonschema>=4.18'
+      # Schemas, unique ids, aliases, manifest counts, changes.json, updated_at, curated copies,
+      # web photos and videos; and no id published at the base is gone (ids are permanent).
+      - name: Check the public JSON API
+        run: |
+          if [ "${{ github.event_name }}" = pull_request ]; then BASE="origin/${{ github.base_ref }}";
+          elif [ "${{ github.event.before }}" != "" ] && git cat-file -e "${{ github.event.before }}" 2>/dev/null; then BASE="${{ github.event.before }}";
+          else BASE="HEAD~1"; fi
+          python3 scripts/update_api.py --check --base-ref "$BASE"
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Validate catalog JSON against the schema
-        run: |
-          pip install --quiet jsonschema
-          python3 - <<'PY'
-          import glob, json, jsonschema, sys
-          schema = json.load(open('schema/species.schema.json'))
-          v = jsonschema.Draft202012Validator(schema)
-          bad = 0
-          for f in sorted(glob.glob('site/data/*.json')):
-              if f.endswith(('index.json', 'defaults.json')):
-                  continue
-              for rec in json.load(open(f)):
-                  for e in v.iter_errors(rec):
-                      bad += 1
-                      print(f"{f}: {rec.get('id')}: {e.message}")
-          wv = jsonschema.Draft202012Validator(json.load(open('schema/web-photos.schema.json')))
-          listed = set(json.load(open('site/data/web-photos/index.json'))['species']) if glob.glob('site/data/web-photos/index.json') else set()
-          for f in sorted(glob.glob('site/data/web-photos/*.json')):
-              if f.endswith('index.json'):
-                  continue
-              doc = json.load(open(f))
-              errs = [e.message for e in wv.iter_errors(doc)]
-              morphs = {x['id'] for x in doc.get('filters', [])}
-              errs += [f"photo morph '{p['morph']}' has no filter" for p in doc.get('photos', []) if p.get('morph') not in morphs]
-              if doc.get('species_id') not in listed:
-                  errs.append('species_id missing from web-photos/index.json')
-              for m in errs:
-                  bad += 1
-                  print(f"{f}: {m}")
-          sys.exit(1 if bad else 0)
-          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

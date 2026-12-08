@@ -1,35 +1,74 @@
-/* ReefBase "Colour variants" carousel: curated image-search photos of a species (site/data/web-photos/<id>.json).
+/* ReefBase "Variants" carousel: curated image-search photos of a species (site/data/web-photos/<id>.json).
    Thumbnails come from the search engine, the enlarged view hotlinks the original image, and every photo
    links to the page it appears on. Nothing is copied to ReefBase. */
 (() => {
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const getJSON = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
   let INDEX = null;
+  const CHIPS_SHOWN = 8; // "All" plus 7 variants; the rest behind "+N more"
   const docs = {};
 
-  async function mount(speciesId, el) {
-    if (!el) return;
+  // The species' web-photo file, or null. Cached.
+  async function load(speciesId) {
     try {
       INDEX ||= await getJSON('data/web-photos/index.json').catch(() => ({ species: [] }));
-      if (!INDEX.species.includes(speciesId)) return;
+      if (!INDEX.species.includes(speciesId)) return null;
       docs[speciesId] ||= await getJSON(`data/web-photos/${speciesId}.json`);
-    } catch (e) { console.warn('web photos:', e.message); return; }
-    if (!el.isConnected) return;
-    render(el, docs[speciesId]);
+      return docs[speciesId];
+    } catch (e) { console.warn('web photos:', e.message); return null; }
+  }
+  // A variant page shows only the photos of its own morph: the morph id is the variant slug with "_" for "-".
+  const morphOf = (slug) => slug.replace(/-/g, '_');
+
+  // Renders the carousel into el; with opts.slug, only that variant's photos. Returns the number of photos shown.
+  async function mount(speciesId, el, opts = {}) {
+    if (!el) return 0;
+    const full = await load(speciesId);
+    if (!full || !el.isConnected) return 0;
+    let doc = full;
+    if (opts.slug) {
+      const m = morphOf(opts.slug);
+      doc = { ...full, filters: full.filters.filter((f) => f.id === m), photos: full.photos.filter((p) => p.morph === m) };
+      if (!doc.photos.length) { renderSearchOnly(el, doc, opts); return 0; }
+    }
+    render(el, doc, opts);
+    return doc.photos.length;
   }
 
-  function render(el, doc) {
+  // First photo of each variant slug, for variant cards that have no photo of their own.
+  async function thumbs(speciesId) {
+    const doc = await load(speciesId);
+    const out = {};
+    for (const p of doc?.photos || []) out[p.morph.replace(/_/g, '-')] ||= p;
+    return out;
+  }
+
+  // Google Images search for the species, or for one variant of it ("purple monster Zoanthus zoanthid coral").
+  const searchUrl = (doc, label) => 'https://www.google.com/search?udm=2&q=' + encodeURIComponent(label ? `${label} ${doc.query}` : doc.query);
+
+  // A variant with no screened photos still gets a link to search Google Images for it.
+  function renderSearchOnly(el, doc, opts) {
+    if (!opts.label) return;
+    el.innerHTML = `
+      <section class="panel wp">
+        <div class="wp-head"><h2>Photos</h2></div>
+        <p class="wp-lead">No web photos of this ${opts.slug ? 'variant' : 'species'} are on the page yet.</p>
+        <div class="wp-foot"><span></span><a class="wp-more" target="_blank" rel="noopener" href="${esc(searchUrl(doc, opts.label))}">Search Google Images ↗</a></div>
+      </section>`;
+  }
+
+  function render(el, doc, opts = {}) {
     const state = { doc, morph: 'all' };
     const filters = [{ id: 'all', label: 'All' }, ...doc.filters];
     const count = (id) => (id === 'all' ? doc.photos.length : doc.photos.filter((p) => p.morph === id).length);
     el.innerHTML = `
       <section class="panel wp" aria-labelledby="wpTitle">
         <div class="wp-head">
-          <h2 id="wpTitle">Colour variants</h2>
+          <h2 id="wpTitle">${opts.slug ? 'Photos' : 'Variants'}</h2>
           <span class="wp-src"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Google Images</span>
         </div>
-        <p class="wp-lead">Real photos of this coral from around the web. Tap one to enlarge it and visit the page it comes from.</p>
-        ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by colour">${filters.map((f) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}">${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}</div>` : ''}
+        <p class="wp-lead">Real photos of this ${opts.slug ? 'variant' : 'species'} from around the web. Tap one to enlarge it and visit the page it comes from.</p>
+        ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by variant">${filters.map((f, i) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}"${i >= CHIPS_SHOWN && filters.length > CHIPS_SHOWN + 1 ? ' class="wp-extra"' : ''}>${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}${filters.length > CHIPS_SHOWN + 1 ? `<button type="button" class="wp-toggle" aria-expanded="false">+${filters.length - CHIPS_SHOWN} more</button>` : ''}</div>` : ''}
         <div class="wp-car">
           <button type="button" class="wp-nav prev" aria-label="Previous photos">‹</button>
           <div class="wp-track" tabindex="0" aria-label="Photos"></div>
@@ -54,11 +93,17 @@
         </button>`).join('');
       track.scrollLeft = 0;
       const f = doc.filters.find((x) => x.id === state.morph);
-      const q = f ? `${f.label.split(/[ &]/)[0].toLowerCase()} ${doc.query}` : doc.query;
-      el.querySelector('.wp-more').href = 'https://www.google.com/search?udm=2&q=' + encodeURIComponent(q);
+      el.querySelector('.wp-more').href = searchUrl(doc, opts.label || (f ? f.label.split(' & ')[0].toLowerCase() : ''));
       requestAnimationFrame(updateNav);
     };
     el.querySelector('.wp-chips')?.addEventListener('click', (e) => {
+      const t = e.target.closest('.wp-toggle');
+      if (t) {
+        const open = e.currentTarget.classList.toggle('open');
+        t.setAttribute('aria-expanded', open);
+        t.textContent = open ? 'Show fewer' : `+${filters.length - CHIPS_SHOWN} more`;
+        return;
+      }
       const b = e.target.closest('[data-morph]'); if (!b) return;
       state.morph = b.dataset.morph;
       el.querySelectorAll('.wp-chips button').forEach((x) => x.setAttribute('aria-pressed', x === b));
@@ -101,10 +146,10 @@
     const p = list[at];
     box.innerHTML = `<figure>
         <button type="button" class="wp-lb-x" aria-label="Close">×</button>
-        <a class="wp-lb-img" href="${esc(p.page)}" target="_blank" rel="noopener" title="Open the page this photo comes from"><img src="${esc(p.thumb)}" alt="${esc(p.title || p.site)}" referrerpolicy="no-referrer"></a>
+        ${p.page ? `<a class="wp-lb-img" href="${esc(p.page)}" target="_blank" rel="noopener" title="Open the page this photo comes from">` : '<div class="wp-lb-img">'}<img src="${esc(p.thumb)}" alt="${esc(p.title || p.site)}" referrerpolicy="no-referrer">${p.page ? '</a>' : '</div>'}
         <figcaption>
           <span class="wp-lb-t">${p.title ? `<b>${esc(p.title)}</b>` : ''}<small>${esc(p.site)} · ${at + 1} of ${list.length}</small></span>
-          <a href="${esc(p.page)}" target="_blank" rel="noopener">Visit page ↗</a>
+          ${p.page ? `<a href="${esc(p.page)}" target="_blank" rel="noopener">Visit page ↗</a>` : ''}
         </figcaption>
         ${list.length > 1 ? '<button type="button" class="wp-lb-nav l" data-go="-1" aria-label="Previous photo">‹</button><button type="button" class="wp-lb-nav r" data-go="1" aria-label="Next photo">›</button>' : ''}
       </figure>`;
@@ -115,5 +160,15 @@
     hi.src = p.image;
   }
 
-  window.WebPhotos = { mount };
+  // The species page's main photo opens here: the species' own photos first (`lead`), then all its web photos,
+  // starting at the photo shown (`start`: a lead index, or the image URL of a web photo used as the main photo).
+  async function open(speciesId, lead, start, from) {
+    const doc = await load(speciesId);
+    const items = [...lead, ...(doc?.photos || [])];
+    if (!items.length) return;
+    const i = typeof start === 'number' ? start : Math.max(0, items.findIndex((p) => p.image === start || p.thumb === start));
+    lightbox(items, i, from);
+  }
+
+  window.WebPhotos = { mount, thumbs, open };
 })();

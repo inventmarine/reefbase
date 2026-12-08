@@ -1,0 +1,108 @@
+{
+  "id": "ancylomenes-pedersoni",
+  "profile": "curated",
+  "scientific_name": "Ancylomenes pedersoni",
+  "authority": "(Chace, 1958)",
+  "rank": "species",
+  "other_names": [
+    {
+      "name": "Pederson's Cleaner Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Caribbean Anemone Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Periclimenes pedersoni",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Camarão-limpador-de-pederson",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 514493,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Ancylomenes"
+  },
+  "family": "Palaemonidae",
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "host_anemone",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "cleaner",
+      "hosts_anemone",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pederson Cleaner Shrimp"
+      ],
+      "summary": "Small Caribbean cleaner shrimp that lives on an anemone and cleans visiting fish; best with a host in a peaceful reef.",
+      "description": "On Caribbean reefs this little shrimp runs a cleaning station from inside a sea anemone: fish of many kinds, from small grunts to large groupers, stop beside the anemone and let it pick parasites and dead skin from their bodies, mouths and gills. The anemone protects it, and the fish leave it alone because it is useful to them. The cleaning behaviour is what makes it worth keeping. It is often confused with the Indo-Pacific anemone shrimps, which look similar, and with the spotted cleaner shrimp, which shares its anemones in the wild.",
+      "care": "For keepers with a mature reef of 75 litres or more. In the wild it lives mainly on the corkscrew anemone and the giant Caribbean anemone, and in the aquarium it does best with one of these or another anemone it accepts. All specimens are wild-collected. Keep one or a pair. Without a host it hides and is often eaten; hawkfish, dottybacks, wrasses and other shrimp-eaters are the usual cause of losses. Acclimate slowly by drip, never use copper, and leave the moulted shells.",
+      "feeding": "Cleaning gives it some food, but not enough. Feed tiny portions of frozen mysis, brine shrimp or a seafood blend, or small sinking pellets, near the host a few times a week.",
+      "behaviour": "Peaceful. It waves its antennae and sways to invite fish to be cleaned, and may even try to clean a hand in the water. Pairs share a host. Females carry eggs under the tail; the larvae are planktonic and are not raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão-limpador de Pederson"
+      ],
+      "summary": "Pequeno camarão limpador do Caribe que vive numa anêmona e limpa os peixes que chegam; ideal com hospedeiro num reef pacífico.",
+      "description": "Nos recifes do Caribe este camarãozinho mantém uma estação de limpeza dentro de uma anêmona: peixes de muitos tipos, de pequenos roncadores a garoupas grandes, param ao lado da anêmona e deixam que ele retire parasitas e pele morta do corpo, da boca e das brânquias. A anêmona o protege, e os peixes não o atacam porque ele lhes é útil. O comportamento de limpeza é o que faz valer a pena mantê-lo. É confundido com os camarões-de-anêmona do Indo-Pacífico, muito parecidos, e com o camarão-limpador-pintado, que divide as mesmas anêmonas na natureza.",
+      "care": "Para quem tem um reef maduro a partir de 75 litros. Na natureza vive principalmente na anêmona corkscrew e na anêmona-gigante do Caribe, e no aquário vai melhor com uma delas ou com outra anêmona que aceite. Todos vêm da natureza. Mantenha um ou um casal. Sem hospedeiro ele se esconde e costuma ser comido; peixes-falcão, pseudocromis, bodiões e outros comedores de camarão são a causa habitual das perdas. Aclimate devagar por gotejamento, nunca use cobre e deixe as mudas no aquário.",
+      "feeding": "A limpeza rende algum alimento, mas não basta. Dê porções mínimas de mysis, artêmia ou mix de frutos do mar congelados, ou ração afundante pequena, perto do hospedeiro algumas vezes por semana.",
+      "behaviour": "Pacífico. Agita as antenas e balança o corpo para chamar os peixes, e pode até tentar limpar a mão do aquarista. Casais dividem o hospedeiro. A fêmea carrega os ovos sob a cauda; as larvas são planctônicas e não são criadas em casa."
+    }
+  },
+  "synonyms": [
+    "Periclimenes pedersoni"
+  ],
+  "updated_at": "2026-12-08"
+}

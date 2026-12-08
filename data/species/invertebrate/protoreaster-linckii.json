@@ -1,0 +1,123 @@
+{
+  "id": "protoreaster-linckii",
+  "profile": "curated",
+  "scientific_name": "Protoreaster lincki",
+  "authority": "(Blainville, 1830)",
+  "rank": "species",
+  "family": "Oreasteridae",
+  "other_names": [
+    {
+      "name": "Red Spine Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "African Red Knob Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red-knobbed Starfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Protoreaster linckii",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Estrela-do-mar-africana",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 213286,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Protoreaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Knob Sea Star"
+      ],
+      "summary": "Hardy Indian Ocean sea star for fish-only tanks; it hunts soft corals, sponges, clams, tube worms and other stars.",
+      "description": "Few sea stars eat more of a reef tank's other animals: this one takes soft corals, sponges, tube worms, clams and even other sea stars, so it is a classic fish-only animal. It comes from the Indian Ocean, mostly the coast of East Africa and Madagascar, north to India and Sri Lanka, with a small outpost at Coral Bay in Western Australia. In the wild it forages over sand and mud, from tide pools down to about 100 metres, by day and by night. Heavy collecting for the curio trade, where it is sold dried, has reduced it in places. It is commonly confused with the chocolate chip sea star, Protoreaster nodosus.",
+      "care": "An easy sea star for a fish-only tank of 300 litres or more with open sand and rock to roam over. All are wild-collected. It is not reef safe and should not share a tank with soft corals, clams, feather dusters, sponges or other sea stars. Like all sea stars it dies from copper and from sudden changes in salinity: drip acclimate it slowly over an hour or more and keep it under water during the transfer. Keep one per tank. Triggerfish, large puffers and some angelfish pick at it.",
+      "feeding": "A predator and scavenger. Target feed pieces of shrimp, mussel, clam or squid, or sinking pellets, two or three times a week by placing the food under it. Watch for slow shrinking, the sign of a star that is not getting enough.",
+      "behaviour": "Harmless to fish and active day and night. It patrols sand and rock looking for food and climbs the glass. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar-africana"
+      ],
+      "summary": "Estrela-do-mar resistente do Índico para aquário só de peixes; caça corais moles, esponjas, mariscos, poliquetas e outras estrelas.",
+      "description": "Poucas estrelas-do-mar comem tantos outros animais de um aquário reef: esta come corais moles, esponjas, poliquetas tubícolas, mariscos e até outras estrelas, por isso é um animal clássico de aquário só de peixes. Vem do oceano Índico, principalmente da costa da África Oriental e de Madagascar, até a Índia e o Sri Lanka, com uma pequena população em Coral Bay, na Austrália Ocidental. Na natureza procura comida sobre areia e lama, de poças de maré até cerca de 100 metros, de dia e de noite. A coleta intensa para o comércio de souvenirs, onde é vendida seca, reduziu a espécie em alguns lugares. É confundida com a estrela-do-mar chocolate chip, Protoreaster nodosus.",
+      "care": "Estrela fácil para aquário só de peixes a partir de 300 litros, com areia livre e rochas para percorrer. Todas vêm da natureza. Não é reef safe e não deve dividir o aquário com corais moles, mariscos, espirógrafos, esponjas ou outras estrelas. Como toda estrela-do-mar, morre com cobre e com mudanças bruscas de salinidade: faça aclimatação por gotejamento lento por uma hora ou mais e mantenha-a dentro d'água na transferência. Mantenha uma por aquário. Peixes-porco, baiacus grandes e alguns peixes-anjo beliscam a estrela.",
+      "feeding": "Predadora e necrófaga. Ofereça pedaços de camarão, mexilhão, marisco ou lula, ou ração de fundo, duas ou três vezes por semana, colocando o alimento embaixo dela. Se ela encolher aos poucos, está comendo pouco.",
+      "behaviour": "Inofensiva para os peixes e ativa de dia e de noite. Percorre areia e rochas atrás de comida e sobe no vidro. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "protoreaster-linckii-hero-01",
+      "role": "hero",
+      "file": "media/protoreaster-linckii/hero-01-878d2a3c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red Knob Sea Star (Protoreaster lincki) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-africana (Protoreaster lincki) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

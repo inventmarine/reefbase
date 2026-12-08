@@ -1,5 +1,6 @@
 {
   "id": "cryptocentrus-cinctus",
+  "profile": "curated",
   "scientific_name": "Cryptocentrus cinctus",
   "authority": "(Herre, 1936)",
   "rank": "species",
@@ -104,32 +105,7 @@
       "behaviour": "Passa o dia parado na boca da toca, entra correndo ao menor sinal de perigo e volta a aparecer logo depois. É tranquilo com os outros peixes, mas defende a toca contra outros da mesma espécie e outros góbios de fundo, e peixes agitados podem persegui-lo. Macho e fêmea dividem a mesma toca. O casal desova dentro dela, e o macho cuida dos ovos. A espécie já é criada comercialmente em cativeiro, mas a reprodução em aquário doméstico é rara."
     }
   },
-  "variants": [
-    {
-      "id": "cryptocentrus-cinctus--brown",
-      "kind": "morph",
-      "colors": [
-        "brown",
-        "grey",
-        "blue"
-      ],
-      "content": {
-        "en": {
-          "common_names": [
-            "Spotted Watchman Goby"
-          ],
-          "summary": "Natural grey-brown form with faint dark saddles and the same small pale-blue spots on head and fins. Lives alongside the yellow form."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Góbio-vigia marrom"
-          ],
-          "summary": "Forma natural cinza-amarronzada, com faixas escuras discretas e as mesmas pintinhas azul-claras na cabeça e nas nadadeiras."
-        }
-      }
-    }
-  ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-08",
   "media": [
     {
       "id": "cryptocentrus-cinctus-hero-01",
