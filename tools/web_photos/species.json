@@ -5554,6 +5554,97 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "ptereleotris-heteroptera",
+   "base": "Ptereleotris heteroptera dartfish",
+   "colour_term": "heteroptera dartfish",
+   "match": [
+    "heteroptera",
+    "blue gudgeon",
+    "spot-tail dartfish",
+    "spottail dartfish",
+    "blacktail goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ptereleotris-hanae",
+   "base": "Ptereleotris hanae dartfish",
+   "colour_term": "hanae dartfish",
+   "match": [
+    "hanae",
+    "filament dartfish",
+    "blue gudgeon"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gunnelichthys-curiosus",
+   "base": "Gunnellichthys curiosus wormfish",
+   "colour_term": "curiosus wormfish",
+   "match": [
+    "curiosus",
+    "curious wormfish",
+    "gunnelichthys curiosus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ptereleotris-microlepis",
+   "base": "Ptereleotris microlepis dartfish",
+   "colour_term": "microlepis dartfish",
+   "match": [
+    "microlepis",
+    "green gudgeon",
+    "blue gudgeon",
+    "pearly dartfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ptereleotris-grammica",
+   "base": "Ptereleotris grammica dartfish",
+   "colour_term": "grammica dartfish",
+   "match": [
+    "grammica",
+    "lined dartfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parioglossus-raoi",
+   "base": "Parioglossus raoi dartfish",
+   "colour_term": "raoi dartfish",
+   "match": [
+    "raoi",
+    "rao's"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ptereleotris-evides",
+   "base": "Ptereleotris evides dartfish",
+   "colour_term": "evides dartfish",
+   "match": [
+    "evides",
+    "scissortail",
+    "scissor tail",
+    "blackfin dartfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ptereleotris-zebra",
+   "base": "Ptereleotris zebra dartfish",
+   "colour_term": "zebra dartfish",
+   "match": [
+    "zebra",
+    "zebra dartfish",
+    "zebra barred",
+    "chinese zebra goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

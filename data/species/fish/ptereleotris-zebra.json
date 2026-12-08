@@ -1,0 +1,115 @@
+{
+  "id": "ptereleotris-zebra",
+  "profile": "curated",
+  "scientific_name": "Ptereleotris zebra",
+  "authority": "(Fowler, 1938)",
+  "rank": "species",
+  "worms_aphia_id": 219618,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Chinese Zebra Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Zebra Dartfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bar Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Zebra Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Zebra Dart Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ptereleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Zebra Barred Dartfish"
+      ],
+      "summary": "Peaceful dartfish that lives in groups rather than pairs, hovering in the current above rocky reef. Easy to feed; keep it in a group with a closed lid.",
+      "description": "Where most dartfish live in pairs, this one is a schooling fish. It is found on exposed seaward reefs in fairly shallow water over hard bottom, often where the current is strong, in small to large aggregations, and many fish crowd into the same refuge when threatened. A group hovering together in the open water of a tank is its main appeal for reef keepers, and it is harmless to corals and invertebrates. It ranges from the Red Sea and the western Indian Ocean to the Line and Marquesas Islands, north to the Ryukyus and south to the southern Great Barrier Reef, usually in just a few metres of water.",
+      "care": "An easy, hardy fish for a beginner with a peaceful reef of 200 litres or more, which leaves room for a small group to swim in open water. Every fish sold is wild-collected. Buy the group at the same time and add them together; a single fish added later to an established group is often chased. Provide rockwork with caves where the group can shelter, good water movement and a fully covered top, since these dartfish jump when startled and jumping is how most are lost. Groups and pairs settle better than a single fish.",
+      "feeding": "Picks plankton from the current. Offer thawed mysis, brine shrimp and mixed frozen meaty foods, and small pellets, three to five times a day in small portions spread through the water so every fish in the group gets a share.",
+      "behaviour": "Peaceful toward other species and reef safe. Fish added at different times may be chased by the group already in the tank. The group shares shelters and dives into the rockwork together when frightened."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Zebra barred dartfish"
+      ],
+      "summary": "Peixe-dardo pacífico que vive em grupo, e não em casal, pairando na correnteza acima do recife rochoso. Come fácil; mantenha em grupo e com tampa.",
+      "description": "Enquanto a maioria dos peixes-dardo vive em casal, este forma cardumes. Vive em recifes externos expostos, em água relativamente rasa sobre fundo duro, muitas vezes onde a correnteza é forte, em agregações pequenas ou grandes, e muitos peixes se enfiam no mesmo abrigo quando ameaçados. Um grupo pairando junto na água aberta do aquário é o grande atrativo para o aquarista, e ele não mexe com corais nem invertebrados. Ocorre do Mar Vermelho e do oeste do Oceano Índico até as Ilhas Line e Marquesas, ao norte até as Ryukyu e ao sul até o sul da Grande Barreira de Corais, geralmente a poucos metros de profundidade.",
+      "care": "Peixe fácil e resistente para iniciantes com um reef pacífico a partir de 200 litros, o que deixa espaço para um pequeno grupo nadar na água aberta. Todos os exemplares à venda são selvagens. Compre o grupo de uma vez e coloque todos juntos; um peixe colocado depois num grupo já formado costuma ser perseguido. Ofereça rochas com tocas onde o grupo possa se abrigar, boa circulação e o topo totalmente tampado, porque esses peixes-dardo saltam quando se assustam e é assim que a maioria se perde. Grupos e casais se adaptam melhor que um peixe sozinho.",
+      "feeding": "Cata plâncton na correnteza. Ofereça mysis, artêmia e misturas carnívoras congeladas, descongeladas, e ração em grânulos pequenos, de três a cinco vezes ao dia em porções pequenas espalhadas pela água, para que todos do grupo comam.",
+      "behaviour": "Pacífico com outras espécies e seguro para reef. Peixes colocados em momentos diferentes podem ser perseguidos pelo grupo já instalado. O grupo divide os abrigos e mergulha junto nas rochas quando se assusta."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
