@@ -1,0 +1,94 @@
+{
+  "id": "pseudochromis-sp",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis sp.",
+  "authority": "Rüppell, 1835",
+  "rank": "genus",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 205515,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pseudochromis"
+      ],
+      "summary": "Pseudochromis: small, bold dottybacks of Indo-Pacific reefs. Hardy and often captive-bred, but territorial and hard on small shrimp.",
+      "description": "Pseudochromis is the largest genus of dottybacks, with 72 accepted species in WoRMS, from the Red Sea and the Persian Gulf across the Indian Ocean and the western Pacific to Australia, Vanuatu and the Marshall and Gilbert Islands. Its best-studied member is the dusky dottyback, Pseudochromis fuscus: a 2015 study in Current Biology showed that it changes colour to resemble the damselfish living around it, which lets it approach and catch their young. Dottybacks live in holes and crevices of the reef, close to shelter, and hunt small crabs, shrimps, isopods, copepods and worms. For reef keepers the genus matters because several species are bred in captivity on a commercial scale, so hardy, tank-raised fish are easy to find. Several fish still sold under Pseudochromis, among them the royal, diadema and strawberry dottybacks, have been placed in Pictichromis since 2004, and the splendid dottyback in Manonichthys. The royal dottyback is often confused with the royal gramma, a basslet of the Caribbean. The family Pseudochromidae also holds the eel-like green wolf eel.",
+      "care": "Captive-bred dottybacks are hardy, eat prepared food from the start and suit a beginner, as long as their temper is planned for. A tank of 120 litres with plenty of rockwork, caves and crevices suits one of the smaller species; the larger and more aggressive ones need more room and tank mates of their own size. Captive-bred fish are calmer and better adapted than wild-collected ones, and are the better choice where both are offered. Keep one per tank: two of the same or similar species fight unless they are a bonded pair. The usual mistake is adding a dottyback to a tank of small, peaceful fish or small ornamental shrimp, which it then bullies or eats; add it last to an established community. Dottybacks jump, so a lid or mesh cover is advisable.",
+      "feeding": "Carnivores that accept prepared food readily. Feed two to three times a day: pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods.",
+      "behaviour": "Territorial: each fish claims a cave or crevice and chases intruders, especially fish of similar shape and colour. Aggression varies a lot between species and individuals. Several species pair up in aquariums; the male guards a ball of eggs in its cave until they hatch, and many species are raised in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pseudochromis"
+      ],
+      "summary": "Pseudochromis: dottybacks pequenos e ousados dos recifes do Indo-Pacífico. Resistentes e muitas vezes criados em cativeiro, mas territoriais.",
+      "description": "Pseudochromis é o maior gênero de dottybacks, com 72 espécies aceitas no WoRMS, do mar Vermelho e do golfo Pérsico, passando pelo oceano Índico e pelo Pacífico ocidental, até a Austrália, Vanuatu e as ilhas Marshall e Gilbert. O membro mais estudado é o dottyback-escuro, Pseudochromis fuscus: um estudo de 2015 na Current Biology mostrou que ele muda de cor para se parecer com as donzelas que vivem ao seu redor, o que permite chegar perto dos filhotes delas e caçá-los. Os dottybacks vivem em buracos e frestas do recife, sempre perto de um abrigo, e caçam pequenos caranguejos, camarões, isópodes, copépodes e vermes. Para o aquarista marinho o gênero importa porque várias espécies são criadas em cativeiro em escala comercial, e é fácil encontrar peixes resistentes nascidos em aquário. Vários peixes ainda vendidos como Pseudochromis, entre eles o royal, o diadema e o strawberry dottyback, estão no gênero Pictichromis desde 2004, e o splendid dottyback em Manonichthys. O royal dottyback é muito confundido com o grama loreto, um basslet do Caribe. A família Pseudochromidae também inclui a enguia-lobo-verde, de corpo alongado.",
+      "care": "Dottybacks criados em cativeiro são resistentes, aceitam ração desde o início e servem para iniciantes, desde que o temperamento seja levado em conta. Um aquário de 120 litros com bastante rocha, tocas e frestas atende uma das espécies menores; as maiores e mais agressivas pedem mais espaço e companheiros do mesmo porte. Os criados em cativeiro são mais calmos e mais adaptados que os selvagens, e são a melhor escolha quando há os dois. Mantenha um por aquário: dois da mesma espécie ou de espécies parecidas brigam, a não ser que formem um casal. O erro típico é colocar um dottyback num aquário de peixes pequenos e pacíficos ou de camarões ornamentais pequenos, que ele persegue ou come; coloque-o por último num aquário já estabelecido. Dottybacks pulam, então uma tampa ou tela é recomendável.",
+      "feeding": "Carnívoros que aceitam ração com facilidade. Alimente duas a três vezes ao dia: grânulos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados.",
+      "behaviour": "Territoriais: cada peixe toma posse de uma toca ou fresta e expulsa os intrusos, principalmente peixes de forma e cor parecidas. A agressividade varia muito entre espécies e entre indivíduos. Várias espécies formam casais no aquário; o macho guarda uma bola de ovos dentro da toca até a eclosão, e muitas espécies são criadas em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
