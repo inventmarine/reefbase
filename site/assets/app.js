@@ -160,6 +160,13 @@
   // Cards with no photo of their own show the first web photo: a variant card (named coral strains) that of its
   // variant, a species card (species with no hero, such as the macroalgae) the first standard photo of the species.
   const fillVcardThumbs = async (root) => {
+    root.querySelectorAll('img.promo-web[data-web]').forEach(async (img) => {
+      for (const id of img.dataset.web.split(' ')) {
+        const t = await window.WebPhotos?.thumbs(id);
+        const p = t && (t.standard || Object.values(t)[0]);
+        if (p) { img.src = p.thumb; img.hidden = false; return; }
+      }
+    });
     const cards = [...root.querySelectorAll('a.vcard[data-sp], a.card[data-sp]')].filter((a) => !a.querySelector('.photo'));
     const pick = (t, a) => (a.dataset.slug ? t[a.dataset.slug] : t.standard || Object.values(t)[0]);
     for (const sp of new Set(cards.map((a) => a.dataset.sp))) {
@@ -310,14 +317,16 @@
     const groups = all.filter((s) => col.test(s) && (s.variants || []).some(isMorph))
       .map((s) => ({ s, vs: s.variants.filter(isMorph) }))
       .sort((a, b) => b.vs.length - a.vs.length || a.s.name.localeCompare(b.s.name));
-    return { groups, count: groups.reduce((n, g) => n + g.vs.length, 0), cover: groups.map((g) => heroOf(g.s)).find(Boolean) };
+    return { groups, count: groups.reduce((n, g) => n + g.vs.length, 0), cover: groups.map((g) => heroOf(g.s)).find(Boolean),
+      webIds: groups.map((g) => g.s.id) };
   };
   // The banner that leads from a species or category to its collection page.
-  const collectionPromo = (href, cover, title, text) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
+  // With no hero to show, webIds names species whose first web photo stands in (filled by fillVcardThumbs).
+  const collectionPromo = (href, cover, title, text, webIds) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : webIds?.length ? `<img class="promo-web" data-web="${esc(webIds.join(' '))}" alt="" loading="lazy" referrerpolicy="no-referrer" hidden>` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
   const strainsPromo = (st, col = STRAIN_COLS[0]) => collectionPromo(`#/${col.route}`, st.cover, col.title, col.by === 'genus'
     ? `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`
     : (() => { const n = st.groups.filter((g) => g.s.rank !== 'genus').length, g = st.groups.length > n;
-        return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })());
+        return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })(), st.webIds);
   // Genus grouping: every record whose scientific name starts with the same genus, across categories. A genus record
   // ("Stenopus sp.") is the profile for animals sold under the genus name only; the genus page lists the species.
   const genusOf = (s) => (s.scientific_name || '').split(/\s+/)[0];
@@ -495,7 +504,7 @@
           <div class="more"><button class="btn ghost" id="more" hidden>Show more</button></div>
         </div>
       </div>`;
-    if (vhits.length) fillVcardThumbs(app);
+    fillVcardThumbs(app); // variant hits, and the strain banners' stand-in photo
     $('#sort').value = sort;
     if (sectioned) fillVcardThumbs($('#sections'));
     else {
