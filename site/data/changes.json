@@ -372,7 +372,7 @@
     {"id": "chromis-viridis", "category": "fish", "profile": "curated", "updated_at": "2026-12-06", "hash": "91abeec9e7811581"},
     {"id": "chromis-weberi", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "cfa88f01a8fbdf61"},
     {"id": "chromis-xanthura", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "ff7ad0f5ea523b83"},
-    {"id": "chrysiptera-cyanea", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "ff0429318a504d5b"},
+    {"id": "chrysiptera-cyanea", "category": "fish", "profile": "curated", "updated_at": "2026-12-08", "hash": "5732597fd5c46bc5"},
     {"id": "chrysiptera-cymatilis", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "2888928e8e89fb3e"},
     {"id": "chrysiptera-galba", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "195c138c98832173"},
     {"id": "chrysiptera-hemicyanea", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "4c8c4eff6a5ef962"},
@@ -1261,6 +1261,7 @@
     {"id": "zoramia-viridiventer", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "ad9eb76cd9b8a2b0"}
   ],
   "removed": [
+    {"id": "abudefduf-cyaneus", "replaced_by": "chrysiptera-cyanea", "since": "2026-12-08"},
     {"id": "acanthastrea-bowerbanki", "replaced_by": "homophyllia-bowerbanki", "since": "2026-12-08"},
     {"id": "acanthastrea-lordhowensis", "replaced_by": "micromussa-lordhowensis", "since": "2026-12-08"},
     {"id": "acanthurus-coeruleus--juvenile", "replaced_by": "acanthurus-coeruleus", "since": "2026-12-08"},
@@ -1303,6 +1304,7 @@
     {"id": "fimbriaphyllia-ancora--gold", "replaced_by": "fimbriaphyllia-ancora", "since": "2026-12-08"},
     {"id": "fimbriaphyllia-ancora--green", "replaced_by": "fimbriaphyllia-ancora", "since": "2026-12-08"},
     {"id": "fimbriaphyllia-ancora--purple", "replaced_by": "fimbriaphyllia-ancora", "since": "2026-12-08"},
+    {"id": "glyphisodon-cyaneus", "replaced_by": "chrysiptera-cyanea", "since": "2026-12-08"},
     {"id": "hymenocera-elegans", "replaced_by": "hymenocera-picta", "since": "2026-12-08"},
     {"id": "limaria-orientalis", "replaced_by": "promantellum-vigens", "since": "2026-12-08"},
     {"id": "linckia-purpurea", "replaced_by": "linckia-teres", "since": "2026-12-08"},

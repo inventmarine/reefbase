@@ -3416,6 +3416,24 @@
     "sun coral"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "chrysiptera-cyanea",
+   "base": "Chrysiptera cyanea blue devil damselfish",
+   "colour_term": "blue devil damselfish",
+   "match": [
+    "cyanea",
+    "blue devil",
+    "blue damsel",
+    "orange tail",
+    "orangetail",
+    "sapphire devil",
+    "sapphire damsel"
+   ],
+   "filters": "male:Male orange tail,female:Female",
+   "queries": {
+    "male": "Chrysiptera cyanea male orange tail"
+   }
   }
  ]
 }
