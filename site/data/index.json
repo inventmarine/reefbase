@@ -79,15 +79,15 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 167,
-      "variants": 266,
+      "count": 175,
+      "variants": 292,
       "profiles": {
-        "basic": 113,
-        "curated": 54
+        "basic": 107,
+        "curated": 68
       },
       "subgroups": {
+        "sps": 61,
         "lps": 56,
-        "sps": 53,
         "soft": 25,
         "other": 23,
         "mushroom": 4,
@@ -163,7 +163,7 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1248,
+      "count": 1256,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
@@ -179,7 +179,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 251,
+      "count": 259,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
