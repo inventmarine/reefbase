@@ -8166,6 +8166,118 @@
     "purple pseudochromis"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-polyzona",
+   "base": "Echidna polyzona barred moray",
+   "colour_term": "echidna polyzona",
+   "match": [
+    "polyzona",
+    "barred moray",
+    "banded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-catenata",
+   "base": "Echidna catenata chain moray",
+   "colour_term": "echidna catenata",
+   "match": [
+    "catenata",
+    "chain moray",
+    "chain eel",
+    "chainlink"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-nebulosa",
+   "base": "Echidna nebulosa snowflake moray",
+   "colour_term": "echidna nebulosa",
+   "match": [
+    "nebulosa",
+    "snowflake",
+    "starry moray",
+    "clouded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-xanthospilos",
+   "base": "Echidna xanthospilos moray",
+   "colour_term": "echidna xanthospilos",
+   "match": [
+    "xanthospilos",
+    "skeletor"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "enchelycore-pardalis",
+   "base": "Enchelycore pardalis dragon moray",
+   "colour_term": "enchelycore pardalis",
+   "match": [
+    "pardalis",
+    "dragon moray",
+    "dragon eel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnomuraena-zebra",
+   "base": "Gymnomuraena zebra zebra moray",
+   "colour_term": "gymnomuraena zebra",
+   "match": [
+    "gymnomuraena",
+    "zebra moray",
+    "zebra eel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "muraena-lentiginosa",
+   "base": "Muraena lentiginosa jewel moray",
+   "colour_term": "muraena lentiginosa",
+   "match": [
+    "lentiginosa",
+    "jewel moray",
+    "jeweled moray",
+    "jewelled moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudechidna-brummeri",
+   "base": "Pseudechidna brummeri white ribbon eel",
+   "colour_term": "pseudechidna brummeri",
+   "match": [
+    "brummeri",
+    "white ribbon",
+    "ghost eel",
+    "ghost moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinomuraena-quaesita",
+   "base": "Rhinomuraena quaesita ribbon eel",
+   "colour_term": "rhinomuraena quaesita",
+   "match": [
+    "quaesita",
+    "ribbon eel",
+    "ribbon moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "taenioconger-hassi",
+   "base": "Heteroconger hassi spotted garden eel",
+   "colour_term": "heteroconger hassi",
+   "match": [
+    "hassi",
+    "garden eel"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
