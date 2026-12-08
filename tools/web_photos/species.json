@@ -5554,6 +5554,72 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "gobiodon-citrinus",
+   "base": "Gobiodon citrinus goby",
+   "colour_term": "citrinus goby",
+   "match": [
+    "citrinus",
+    "citron goby",
+    "citron clown goby",
+    "citron coral goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gobiodon-atrangulatus",
+   "base": "Gobiodon atrangulatus goby",
+   "colour_term": "atrangulatus goby",
+   "match": [
+    "atrangulatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gobiodon-histrio",
+   "base": "Gobiodon histrio goby",
+   "colour_term": "histrio goby",
+   "match": [
+    "histrio",
+    "green clown goby",
+    "broad-barred goby",
+    "green coral goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paragobius-lacunicolus",
+   "base": "Paragobiodon lacunicola goby",
+   "colour_term": "lacunicola goby",
+   "match": [
+    "lacunicola",
+    "panda goby",
+    "paragobiodon lacunicolus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paragobiodon-modestus",
+   "base": "Paragobiodon modestus goby",
+   "colour_term": "modestus goby",
+   "match": [
+    "modestus",
+    "warthead goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gobiodon-okinawae",
+   "base": "Gobiodon okinawae goby",
+   "colour_term": "okinawae goby",
+   "match": [
+    "okinawae",
+    "yellow clown goby",
+    "yellow coral goby",
+    "okinawa goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
