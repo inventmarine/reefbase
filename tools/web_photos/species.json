@@ -4913,6 +4913,66 @@
    "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
   },
   {
+   "id": "forcipiger-flavissimus",
+   "base": "Forcipiger flavissimus butterflyfish",
+   "colour_term": "forcipiger flavissimus",
+   "match": [
+    "flavissimus",
+    "long nose butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "forcipiger-longirostris",
+   "base": "Forcipiger longirostris butterflyfish",
+   "colour_term": "forcipiger longirostris",
+   "match": [
+    "longirostris",
+    "extra longnose butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hemitaurichthys-polylepis",
+   "base": "Hemitaurichthys polylepis butterflyfish",
+   "colour_term": "hemitaurichthys polylepis",
+   "match": [
+    "polylepis",
+    "pyramid butterfly"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hemitaurichthys-zoster",
+   "base": "Hemitaurichthys zoster butterflyfish",
+   "colour_term": "hemitaurichthys zoster",
+   "match": [
+    "zoster",
+    "zoster butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "prognathodes-aculeatus",
+   "base": "Prognathodes aculeatus butterflyfish",
+   "colour_term": "prognathodes aculeatus",
+   "match": [
+    "aculeatus",
+    "longnose atlantic butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "prognathodes-marcellae",
+   "base": "Prognathodes marcellae butterflyfish",
+   "colour_term": "prognathodes marcellae",
+   "match": [
+    "marcellae",
+    "marcella butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "heniochus-acuminatus",
    "base": "Heniochus acuminatus bannerfish",
    "colour_term": "heniochus acuminatus",

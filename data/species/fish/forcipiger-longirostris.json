@@ -1,0 +1,108 @@
+{
+  "id": "forcipiger-longirostris",
+  "profile": "curated",
+  "scientific_name": "Forcipiger longirostris",
+  "authority": "(Broussonet, 1782)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Extra Longnose Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Longnose Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Long-nosed Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218759,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Forcipiger"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "nips_corals"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 22,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Big Longnose Butterflyfish"
+      ],
+      "summary": "Uncommon Indo-Pacific longnose butterflyfish that feeds mainly on small crustaceans; it needs a mature tank and keeps away from other Forcipiger.",
+      "description": "Divers meet the big longnose butterflyfish far less often than its yellow cousin: FishBase calls it generally uncommon, a fish of seaward reefs that goes deeper than 60 m and has been recorded to 200 m. Its diet is narrower too. Where the yellow longnose butterflyfish nips bits off urchins, worms and sea stars, this species mostly swallows small crustaceans whole, picked from deep crevices with its very long snout. It is usually seen in pairs, which stay together to spawn. It ranges from East Africa to Hawaii, the Marquesas and Pitcairn, north to the Ogasawara Islands and south to New Caledonia, but not into the Red Sea; at Cenderawasih Bay in Indonesia a close relative, Forcipiger wanai, takes its place. It is commonly confused with the yellow longnose butterflyfish (Forcipiger flavissimus).",
+      "care": "For a keeper with a mature reef or fish-only tank of at least 450 litres, rich in live rock with deep gaps to search. Every specimen sold is wild-collected, and it is offered much less often than its yellow relative. Quarantine it first: butterflyfishes often carry white spot, velvet or Brooklynella. The usual failure is a fish that never settles onto prepared food, so buy one that is already eating. Keep one, or an established pair, and no other Forcipiger.",
+      "feeding": "Feed three or four small meals a day. Because its wild diet is mostly whole small crustaceans, frozen mysis and enriched brine shrimp are the easiest way to start it; add chopped shrimp, clam and mixed frozen seafood, then small pellets once it eats reliably.",
+      "behaviour": "Peaceful with other fish, but it fights with other longnose butterflyfishes over space. In the wild it lives in pairs. Small shrimp and other little crustaceans are prey, and like its relatives it may pick at tubeworms, featherdusters and coral polyps when it is underfed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-nariz-extralongo"
+      ],
+      "summary": "Peixe-borboleta de focinho longo do Indo-Pacífico, pouco comum, que come sobretudo pequenos crustáceos; pede aquário maduro e nenhum outro Forcipiger.",
+      "description": "Mergulhadores encontram este peixe-borboleta muito menos do que o primo amarelo: o FishBase o descreve como pouco comum, típico de recifes externos, passando dos 60 m e registrado até 200 m de profundidade. A dieta também é mais restrita. Enquanto a borboleta-de-nariz-comprido arranca pedaços de ouriços, vermes e estrelas-do-mar, esta espécie engole inteiros os pequenos crustáceos que tira das frestas mais fundas com o focinho muito longo. Costuma ser visto em casais, que ficam juntos para a desova. Vai da África Oriental ao Havaí, às Marquesas e a Pitcairn, ao norte até as ilhas Ogasawara e ao sul até a Nova Caledônia, mas não entra no mar Vermelho; na baía de Cenderawasih, na Indonésia, um parente próximo, Forcipiger wanai, ocupa o seu lugar. É muito confundido com a borboleta-de-nariz-comprido (Forcipiger flavissimus).",
+      "care": "Para quem tem um aquário maduro, de recife ou só de peixes, com pelo menos 450 litros e muita rocha viva com frestas profundas para explorar. Todos os exemplares à venda são selvagens, e ele aparece bem menos à venda do que o parente amarelo. Faça quarentena antes: peixes-borboleta trazem com frequência ictio, velvet ou Brooklynella. O problema mais comum é o peixe que nunca aceita comida preparada, então compre um que já esteja comendo. Mantenha um, ou um casal já formado, e nenhum outro Forcipiger.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia. Como na natureza come sobretudo pequenos crustáceos inteiros, mysis congelado e artêmia enriquecida são o jeito mais fácil de começar; depois acrescente camarão e marisco picados e misturas congeladas de frutos do mar e, quando já comer com segurança, ração em grânulos pequenos.",
+      "behaviour": "Pacífico com outros peixes, mas briga com outros peixes-borboleta de focinho longo por espaço. Na natureza vive em casais. Camarões pequenos e outros crustáceos miúdos são presas, e, como os parentes, pode beliscar vermes tubícolas, espirógrafos e pólipos de coral quando está mal alimentado."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
