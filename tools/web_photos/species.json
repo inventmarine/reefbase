@@ -3228,6 +3228,21 @@
    "queries": {
     "purple": "Scolymia wellsi roxa coral esmeralda"
    }
+  },
+  {
+   "id": "homophyllia-bowerbanki",
+   "base": "Homophyllia bowerbanki coral",
+   "colour_term": "bowerbanki",
+   "match": [
+    "bowerbank",
+    "homophyllia",
+    "acanthastrea bowerbanki"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green",
+   "queries": {
+    "red": "red bowerbanki acan coral",
+    "green": "green bowerbanki acan coral"
+   }
   }
  ]
 }

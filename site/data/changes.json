@@ -698,7 +698,7 @@
     {"id": "holothuria-hilla", "category": "invertebrate", "profile": "basic", "updated_at": "2026-12-07", "hash": "30fe3503d5f668f8"},
     {"id": "holothuria-sp", "category": "invertebrate", "profile": "basic", "updated_at": "2026-12-07", "hash": "cfffb85f72ba5103"},
     {"id": "homophyllia-australis", "category": "coral", "profile": "basic", "updated_at": "2026-12-07", "hash": "b561bfd009fa2756"},
-    {"id": "homophyllia-bowerbanki", "category": "coral", "profile": "basic", "updated_at": "2026-12-07", "hash": "a6c722e8308bd751"},
+    {"id": "homophyllia-bowerbanki", "category": "coral", "profile": "curated", "updated_at": "2026-12-08", "hash": "105e0332e52d0566"},
     {"id": "hoplolatilus-cuniculus", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "b29ffd4f999e76fa"},
     {"id": "hoplolatilus-oreni", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "863bb478b64548e0"},
     {"id": "hoplolatilus-purpureus", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "a3bd334ce258b412"},
@@ -1252,6 +1252,7 @@
     {"id": "zoramia-viridiventer", "category": "fish", "profile": "basic", "updated_at": "2026-12-07", "hash": "ad9eb76cd9b8a2b0"}
   ],
   "removed": [
+    {"id": "acanthastrea-bowerbanki", "replaced_by": "homophyllia-bowerbanki", "since": "2026-12-08"},
     {"id": "acanthastrea-lordhowensis", "replaced_by": "micromussa-lordhowensis", "since": "2026-12-08"},
     {"id": "acanthurus-coeruleus--juvenile", "replaced_by": "acanthurus-coeruleus", "since": "2026-12-08"},
     {"id": "acanthurus-olivaceus--juvenile", "replaced_by": "acanthurus-olivaceus", "since": "2026-12-08"},
