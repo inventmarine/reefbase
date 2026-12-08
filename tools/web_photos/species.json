@@ -58,10 +58,11 @@
    "base": "Acanthastrea echinata coral",
    "colour_term": "acanthastrea echinata",
    "match": [
-    "acan",
-    "echinata"
+    "echinata",
+    "acanthastrea",
+    "acan"
    ],
-   "filters": "standard:Standard,rainbow:Rainbow,orange:Orange,green:Green,purple:Purple,red:Red"
+   "filters": "standard:Standard,green:Green,orange:Orange,blue:Blue & Teal,rainbow:Rainbow"
   },
   {
    "id": "homophyllia-australis",
@@ -153,10 +154,12 @@
    "colour_term": "goniopora coral",
    "match": [
     "goniopora",
+    "gonipora",
+    "flowerpot",
     "flower pot",
-    "flowerpot"
+    "goni"
    ],
-   "filters": "standard:Standard,green:Green,red:Red,purple:Purple,yellow:Yellow"
+   "filters": "standard:Standard,red:Red,green:Green,purple:Purple,pink:Pink"
   },
   {
    "id": "acropora-millepora",
@@ -2607,6 +2610,16 @@
     "lord"
    ],
    "filters": "standard:Standard,rainbow:Rainbow,red:Red,green:Green,purple:Purple,orange:Orange"
+  },
+  {
+   "id": "alveopora-sp",
+   "base": "Alveopora coral",
+   "colour_term": "alveopora coral",
+   "match": [
+    "alveopora",
+    "alveo"
+   ],
+   "filters": "standard:Standard,green:Green,pink:Pink,rainbow:Rainbow"
   }
  ]
 }
