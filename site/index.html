@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (Analytics), loaded only on the published site so local previews send nothing -->
+<script>
+if (location.hostname === 'inventmarine.github.io') {
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gt = document.createElement('script'); gt.async = true;
+  gt.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KH8L6G58';
+  document.head.appendChild(gt);
+}
+</script>
 <title>ReefBase · open reef livestock catalog</title>
 <meta name="description" content="An open, community-built catalog of reef aquarium fish, corals and invertebrates with care facts in metric units.">
 <meta name="theme-color" content="#12355b">
@@ -52,6 +63,6 @@
 </footer>
 <script src="assets/webphotos.js?v=f4dd0f52"></script>
 <script src="assets/videos.js?v=ed0250b4"></script>
-<script src="assets/app.js?v=946c66f4"></script>
+<script src="assets/app.js?v=f7960bb0"></script>
 </body>
 </html>
