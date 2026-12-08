@@ -4,3 +4,6 @@ __pycache__/
 .DS_Store
 /tmp/
 /.dev/
+# Link-preview pages and images, built at deploy time (scripts/build_share_pages.py)
+/site/s/
+/site/og/

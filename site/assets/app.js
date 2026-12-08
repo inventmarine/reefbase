@@ -143,6 +143,24 @@
     const q = new URLSearchParams({ template: 'improve-page.yml', title: `Improve: ${title} (${id})`, page_url: location.href, species_id: id, scientific_name: sci || '' });
     return `<a class="improve" href="https://github.com/inventmarine/reefbase/issues/new?${q}" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span><i>AI can make mistakes</i> · <b>Suggest an improvement to this page</b></span></a>`;
   };
+  // "Share": copies (or hands to the phone's share sheet) the link-preview page s/<id>/ built at deploy time by
+  // scripts/build_share_pages.py. Chat apps never see the #/s/... part of an address, so only that link previews properly.
+  const shareBtn = (path, title) => `<button type="button" class="share" data-share="${esc(path)}" data-title="${esc(title)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>`;
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('button[data-share]');
+    if (!b) return;
+    const url = location.href.split('#')[0].replace(/index\.html$/, '') + b.dataset.share;
+    const label = b.querySelector('span');
+    try {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: b.dataset.title, url });
+      await navigator.clipboard.writeText(url);
+      label.textContent = 'Link copied';
+    } catch (err) {
+      if (err?.name === 'AbortError') return;
+      window.prompt('Copy this link', url);
+    }
+    setTimeout(() => { label.textContent = 'Share'; }, 2000);
+  });
   // In-page jumps (hash links would trigger the router): any element with data-jump="section-id".
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches?.('div[data-jump]')) e.target.click(); });
   document.addEventListener('click', (e) => {
@@ -572,7 +590,7 @@
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
-            <h1>${esc(s.name)}</h1>
+            <div class="title-row"><h1>${esc(s.name)}</h1>${shareBtn(`s/${s.id}/`, s.name)}</div>
             <div class="sci">${genusLink(s, all)}${s.authority ? ` <span class="auth">${esc(s.authority)}</span>` : ''}${s.rank === 'genus' ? ' (genus level)' : ''}</div>
             ${s.synonyms?.length ? `<div class="formerly">formerly <i>${s.synonyms.map(esc).join('</i>, <i>')}</i></div>` : ''}
             ${chips ? `<div class="chips">${chips}</div>` : ''}
@@ -669,7 +687,7 @@
           ${aka.length ? `<div class="sp-names panel"><h2>Also sold as</h2><div class="names">${aka.map(({ n, lang }) => `<span>${esc(n)}${lang ? `<i>${esc(lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${designer ? 'Designer clownfish' : zoaStrain ? 'Zoanthid strain' : 'Variant'}</span>
-            <h1>${esc(name)}</h1>
+            <div class="title-row"><h1>${esc(name)}</h1>${shareBtn(`s/${s.id}/v/${vSlug(s, v)}/`, name)}</div>
             <div class="sci">${esc(s.scientific_name)} · variant of <a href="#/s/${s.id}">${esc(s.name)}</a></div>
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
