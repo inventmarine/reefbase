@@ -1,0 +1,112 @@
+{
+  "id": "arothron-stellatus",
+  "profile": "curated",
+  "scientific_name": "Arothron stellatus",
+  "authority": "(Anonymous, 1798)",
+  "rank": "species",
+  "worms_aphia_id": 219928,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Stellate Puffer",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Starry Toadfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Starry Puffer"
+      ],
+      "summary": "The giant of the puffers: over a metre long in the wild and around 60 cm in aquariums, it suits only the very largest fish-only systems.",
+      "description": "This is the giant among puffers: wild fish can exceed a metre and reach about 120 cm, and in aquariums it rarely grows much past 60 cm. That size is the first thing a buyer needs to know, because it is sold as a small juvenile. Its life moves through very different habitats as it grows. Juveniles live inshore on muddy or weedy bottoms, often in estuaries, and their pattern changes as they grow; adults move to clear lagoons, coral slopes near sand and outer reefs down to about 58 metres, and sometimes swim well above the bottom or just under the surface. Larvae drift far in open water, so young fish also appear in subtropical seas. Adults are solitary and territorial and feed on invertebrates, sponges, algae and the polyps of corals such as Acropora. It ranges from the Red Sea and East Africa to the Tuamotus, north to southern Japan and south to Lord Howe Island. Its ovaries, and to a lesser degree its skin and liver, contain tetrodotoxin.",
+      "care": "Only for the largest private systems or public aquariums: at least 1,500 litres for one adult, with a long footprint, open swimming space, solid rockwork and heavy-duty filtration and skimming. All fish sold are wild-collected. The usual failure is underestimating its growth; a 5 cm juvenile becomes a fish of 60 cm or more. Its beak grows throughout life and needs hard-shelled food or periodic trimming. Transfer it in a container of water, never in a net, so it does not inflate with air. Keep one per tank, with large, robust fish.",
+      "feeding": "An eager eater. Feed clams, mussels and cockles in the shell, whole shrimp and crab, squid and frozen meaty mixes, with some algae-based food. Juveniles eat once or twice a day; big adults do best on about one meal a day. Feed measured portions and remove leftovers, as a large puffer produces a heavy waste load.",
+      "behaviour": "Solitary and territorial. It is usually tolerant of fish too large to eat, but bites small or slow fish and long fins, and it does not accept another large puffer. All crustaceans, snails, clams, urchins and starfish are prey, and it eats coral, so it never belongs in a reef. When threatened it inflates with water or air. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu estrelado"
+      ],
+      "summary": "O gigante dos baiacus: mais de um metro na natureza e uns 60 cm em aquário, serve apenas para os maiores sistemas só de peixes.",
+      "description": "Este é o gigante entre os baiacus: na natureza passa de um metro e chega a uns 120 cm, e em aquário raramente passa muito de 60 cm. Esse tamanho é a primeira coisa que o comprador precisa saber, porque ele é vendido como filhote pequeno. A vida dele passa por ambientes muito diferentes à medida que cresce. Os jovens vivem perto da costa, em fundos de lodo ou com algas, muitas vezes em estuários, e o padrão muda com o crescimento; os adultos vão para lagoas de água clara, encostas de coral perto da areia e recifes externos até uns 58 metros, e às vezes nadam bem acima do fundo ou logo abaixo da superfície. As larvas viajam longe em mar aberto, por isso jovens aparecem também em mares subtropicais. Os adultos são solitários e territoriais e comem invertebrados, esponjas, algas e pólipos de corais como Acropora. Ocorre do mar Vermelho e da África Oriental até as Tuamotu, ao norte até o sul do Japão e ao sul até a ilha Lord Howe. Os ovários, e em menor grau a pele e o fígado, têm tetrodotoxina.",
+      "care": "Só para os maiores sistemas particulares ou aquários públicos: pelo menos 1.500 litros para um adulto, com base longa, espaço livre para nadar, rocha firme e filtragem e skimmer de grande porte. Todos os exemplares à venda são selvagens. A falha comum é subestimar o crescimento; um filhote de 5 cm vira um peixe de 60 cm ou mais. O bico cresce a vida toda e precisa de comida com casca ou de cortes periódicos. Transfira-o num pote com água, nunca com puçá, para que não infle com ar. Mantenha um por aquário, com peixes grandes e robustos.",
+      "feeding": "Come com vontade. Dê mariscos, mexilhões e berbigões com casca, camarão e caranguejo inteiros, lula e mix carnívoro congelado, com um pouco de ração à base de algas. Jovens comem uma ou duas vezes ao dia; adultos grandes vão melhor com mais ou menos uma refeição por dia. Dê porções medidas e retire as sobras, porque um baiacu grande gera muita sujeira.",
+      "behaviour": "Solitário e territorial. Costuma tolerar peixes grandes demais para comer, mas morde peixes pequenos ou lentos e nadadeiras longas, e não aceita outro baiacu grande. Crustáceos, caramujos, mariscos, ouriços e estrelas-do-mar são presas, e ele come coral, então nunca vai em reef. Quando ameaçado, infla com água ou ar. Não há reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
