@@ -2150,6 +2150,18 @@
     "fathead"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-huchtii",
+   "base": "Pseudanthias huchtii threadfin anthias",
+   "colour_term": "threadfin anthias",
+   "match": [
+    "huchti",
+    "threadfin",
+    "red-cheeked",
+    "redcheek"
+   ],
+   "filters": "female:Female,male:Male"
   }
  ]
 }
