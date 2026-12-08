@@ -570,6 +570,21 @@
       "replaced_by": "heniochus-singularius",
       "since": "2026-12-09",
       "reason": "Misspelled duplicate of Heniochus singularius; merged into it."
+    },
+    "ecsenius-flavipes": {
+      "replaced_by": "enchelyurus-flavipes",
+      "since": "2026-12-09",
+      "reason": "\"Ecsenius flavipes\" is not a valid name; the record was a duplicate of Enchelyurus flavipes (Flametail Blenny) and was merged into it."
+    },
+    "meiacanthus-smithii": {
+      "replaced_by": "meiacanthus-smithi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Meiacanthus smithi; merged into it."
+    },
+    "pholidichthyidae-sp": {
+      "replaced_by": "pholidichthys-leucotaenia",
+      "since": "2026-12-09",
+      "reason": "Family-level duplicate of the Engineer Goby, Pholidichthys leucotaenia; merged into it."
     }
   }
 }
