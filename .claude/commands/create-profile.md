@@ -197,6 +197,7 @@ Every species gets a Variants carousel of Google Images photos, like the yellow 
   or sex forms for fish where they look different. Drop variants with fewer than 2 good photos.
 - Build straight from the screening agent's picks; the user trusts its judgement and does not review them.
   `review.py` stays available for a manual check when the user asks for one.
+- No photo with a logo, watermark or text overlay goes into a carousel, even when the screener kept it; the first photo becomes the card image.
 - If a species has fewer than 4 good photos, write no file.
 
 ### Zoanthids are managed by strain
@@ -266,7 +267,7 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - WoRMS family names often differ from the trade's: *Lysmata* is in Lysmatidae, hammer, frogspawn and branching octopus corals are in *Fimbriaphyllia*.
 - Branching "hammer" corals in the trade are often *Fimbriaphyllia paraancora*, a different species, not a variant.
 - The schema has no value for goby–shrimp partnerships, copper sensitivity, moulting, feeding less than daily, or coral propagation by fragging. These go in the text only.
-- The Gemini image API is paid first from the monthly Google AI Pro plan credit (10 US dollars), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem.
+- The Gemini image API is paid first from the monthly Google AI Pro plan credit (10 US dollars), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem. Credit must be bought on the project that owns the API key (find it with `gcloud services api-keys lookup`); credit on another project does not help.
 - Image cost at 2K: Nano Banana 2.1 about 5 US cents, Nano Banana Pro about 13 US cents. In the model test 2.1 matched Pro on fish, shrimp and the hammer coral.
 - No invented information, anywhere: no made-up facts, history, originators, popularity, rankings or strain relations. A claim that can't be traced to the evidence, a photo you checked or a nameable source is removed (see step 3). Before publishing, scan the texts for words like "classic", "better-known", "famous", "most common", "original" and check each one.
 - Facts in the text that are not in the evidence must be well established. Dates, counts, named studies and court cases need a source you can name (WoRMS, FishBase, a paper); otherwise leave them out.
@@ -300,7 +301,13 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - SerpApi HTTP 429 means the plan's searches are used up. Stop searching and report it; do not retry.
 - Rewrite `tools/web_photos/species.json` with `json.dumps(d, indent=1, ensure_ascii=False)` plus a newline, or the whole file shows as changed.
 - When merging main, `tools/web_photos/species.json` and `site/data/web-photos/index.json` conflict as two lists that both grew: take main's version and add your entries. For `site/data/index.json` take main's version. Then run `update_api.py`, which also restamps the asset versions in `index.html`.
+- A giant clam's mantle shows at most two siphon openings: one round, raised exhalant siphon and one slit-shaped incurrent siphon with a fringed edge along the midline. Say so in `appearance`, `avoid` and the `note`, and count the openings on every candidate; a third hole is a rejection.
+- The display name (`common_names[0]`) is the name hobbyists use most (Teardrop Clam), not the vernacular name from Wikipedia or a paper (Noah's Giant Clam); the other goes to `other_names`.
+- A junior synonym (*Tridacna ningaloo*) goes in `synonyms`, in `other_names` with kind `former`, and in `site/data/aliases.json`. A place name in it is not a common name unless a source uses it as one.
+- When a species is not captive-bred or aquacultured, `care` says that every specimen sold is wild-collected.
+- Shop product pages: their photos almost always carry a watermark, and their descriptions can contradict their own title (a "maxima x squamosa" page describing crocea). Check that each page or article is about the same species or cross before using it; use shop facts only as evidence, never as a source to name.
+- A genus record (`rank: genus` or a name ending in "sp.") becomes a genus index page when other records share its genus: it shows the species list instead of a carousel and videos. Set its representative species in `GENUS_COVER` in `site/assets/app.js`.
+- A new subgroup needs a label in `SUB` and a position in `SECTIONS` in `site/assets/app.js`. Invertebrate bivalves: `clam` ("Tridacna clams") holds *Tridacna* and *Hippopus*; `scallop` ("Scallops") holds the file clams (Limidae) and *Spondylus*.
+- `batchgen.py` retries transient HTTP errors. A Batch API job that still stops can be picked up with `--resume <batch name>`; do not start a new batch.
 - Caulerpa: the legal status (California has banned the whole genus since 1 January 2024, Fish and Game Code §2300) and the "going sexual" risk belong in the content of every Caulerpa profile.
 - Pests and nuisance algae (bubble algae, Bryopsis, Dictyota) get no records; they appear only as hitchhiker warnings in the text.
-- The Gemini image API is paid first from the monthly Google AI Pro plan credit (US$10), then from prepaid credit on its Google project. Promotional credit only applies while the prepaid balance is above zero. An HTTP 402 `RESOURCE_EXHAUSTED` error means both are used up; it is not a prompt problem.
-- Image cost at 2K: Nano Banana 2.1 about US$0.05, Nano Banana Pro US$0.134. In the model test 2.1 matched Pro on fish, shrimp and the hammer coral.
