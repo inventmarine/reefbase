@@ -2162,6 +2162,18 @@
     "redcheek"
    ],
    "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-bimaculatus",
+   "base": "Pseudanthias bimaculatus twospot anthias",
+   "colour_term": "twospot anthias",
+   "match": [
+    "bimaculatus",
+    "two spot",
+    "twospot",
+    "two-spot"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
