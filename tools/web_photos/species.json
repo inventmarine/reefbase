@@ -4192,6 +4192,222 @@
     "four-line"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "halichoeres-biocellatus",
+   "base": "Halichoeres biocellatus wrasse",
+   "colour_term": "halichoeres biocellatus",
+   "match": [
+    "biocellatus",
+    "red-lined",
+    "red lined",
+    "redlined",
+    "biocellate"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-chloropterus",
+   "base": "Halichoeres chloropterus wrasse",
+   "colour_term": "halichoeres chloropterus",
+   "match": [
+    "chloropterus",
+    "pastel green",
+    "green wrasse"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-chrysotaenia",
+   "base": "Halichoeres chrysotaenia wrasse",
+   "colour_term": "halichoeres chrysotaenia",
+   "match": [
+    "chrysotaenia",
+    "chrysotaenia",
+    "vrolik"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-chrysus",
+   "base": "Halichoeres chrysus wrasse",
+   "colour_term": "halichoeres chrysus",
+   "match": [
+    "chrysus",
+    "canary wrasse",
+    "yellow coris",
+    "golden wrasse"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-claudia",
+   "base": "Halichoeres claudia wrasse",
+   "colour_term": "halichoeres claudia",
+   "match": [
+    "claudia",
+    "christmas",
+    "claudia"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-cosmetus",
+   "base": "Halichoeres cosmetus wrasse",
+   "colour_term": "halichoeres cosmetus",
+   "match": [
+    "cosmetus",
+    "adorned"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-cyanocephalus",
+   "base": "Halichoeres cyanocephalus wrasse",
+   "colour_term": "halichoeres cyanocephalus",
+   "match": [
+    "cyanocephalus",
+    "yellowcheek",
+    "yellow cheek",
+    "yellow-cheek"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-garnoti",
+   "base": "Halichoeres garnoti wrasse",
+   "colour_term": "halichoeres garnoti",
+   "match": [
+    "garnoti",
+    "yellowhead wrasse",
+    "yellow head wrasse",
+    "yellow-head wrasse"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-hortulanus",
+   "base": "Halichoeres hortulanus wrasse",
+   "colour_term": "halichoeres hortulanus",
+   "match": [
+    "hortulanus",
+    "checkerboard",
+    "marble wrasse",
+    "hortulanus"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-iridis",
+   "base": "Halichoeres iridis wrasse",
+   "colour_term": "halichoeres iridis",
+   "match": [
+    "iridis",
+    "radiant"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-leucoxanthus",
+   "base": "Halichoeres leucoxanthus wrasse",
+   "colour_term": "halichoeres leucoxanthus",
+   "match": [
+    "leucoxanthus",
+    "canarytop",
+    "canary top"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-leucurus",
+   "base": "Halichoeres leucurus wrasse",
+   "colour_term": "halichoeres leucurus",
+   "match": [
+    "leucurus",
+    "grey-head",
+    "greyhead",
+    "grey head"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-margaritaceus",
+   "base": "Halichoeres margaritaceus wrasse",
+   "colour_term": "halichoeres margaritaceus",
+   "match": [
+    "margaritaceus",
+    "pearly",
+    "weedy surge"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-marginatus",
+   "base": "Halichoeres marginatus wrasse",
+   "colour_term": "halichoeres marginatus",
+   "match": [
+    "marginatus",
+    "dusky wrasse"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-melanurus",
+   "base": "Halichoeres melanurus wrasse",
+   "colour_term": "halichoeres melanurus",
+   "match": [
+    "melanurus",
+    "tail-spot",
+    "tailspot",
+    "hoeven",
+    "pinstripe"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-nebulosus",
+   "base": "Halichoeres nebulosus wrasse",
+   "colour_term": "halichoeres nebulosus",
+   "match": [
+    "nebulosus",
+    "nebulous",
+    "clouded"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-prosopeion",
+   "base": "Halichoeres prosopeion wrasse",
+   "colour_term": "halichoeres prosopeion",
+   "match": [
+    "prosopeion",
+    "two tone",
+    "twotone",
+    "two-tone",
+    "halfgrey",
+    "half grey"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-richmondi",
+   "base": "Halichoeres richmondi wrasse",
+   "colour_term": "halichoeres richmondi",
+   "match": [
+    "richmondi",
+    "richmond"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "halichoeres-timorensis",
+   "base": "Halichoeres timorensis wrasse",
+   "colour_term": "halichoeres timorensis",
+   "match": [
+    "timorensis",
+    "timor"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
   }
  ]
 }

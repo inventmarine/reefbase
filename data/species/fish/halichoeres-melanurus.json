@@ -1,0 +1,128 @@
+{
+  "id": "halichoeres-melanurus",
+  "profile": "curated",
+  "scientific_name": "Halichoeres melanurus",
+  "authority": "(Bleeker, 1851)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Tailspot Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hoeven's Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pinstriped Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 275776,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Melanurus Wrasse"
+      ],
+      "summary": "Hardy sand wrasse kept to hunt pest flatworms, bristleworms and snails. Needs 250 litres, 5 cm of fine sand and a lid; may eat small shrimp.",
+      "description": "Reef keepers often add this wrasse on purpose to fight pests: it hunts flatworms, bristleworms and pyramidellid snails that live on corals and clams. In the wild it feeds on small bottom animals such as worms, copepods, isopods and forams on shallow coral reefs and rocky shores, alone or in small groups, from about 1 to 15 metres. Its range runs from Bali and Western Australia east to Micronesia and Samoa, north to Japan and south to Australia. It has been raised from eggs in a research breeding programme, but fish in the trade are still collected from the wild. It is often confused with Vrolik's wrasse (Halichoeres vrolikii) and the grey head wrasse (Halichoeres leucurus).",
+      "care": "A good first Halichoeres for a keeper with a stable reef of at least 250 litres that has rockwork to forage over and an open bed of fine, soft sand at least 5 cm deep, where it sleeps every night and hides when frightened. Every specimen sold is wild-collected. New fish often stay buried for several days; leave them alone until they come out to feed. It jumps when startled, so the tank needs a tight lid or mesh cover. Keep one male per tank; a male with one or two females works when they go in together.",
+      "feeding": "Eats almost any meaty food. Feed two to three times a day with thawed mysis, enriched brine shrimp and meaty frozen mixes, plus small pellets and flake. Between meals it searches the rock for worms, small crustaceans and snails, but pest control is no reason to stop feeding it.",
+      "behaviour": "Peaceful with other fish and safe with corals. Larger fish can eat small ornamental shrimp, tiny snails and tubeworms, and some adults have been seen picking at giant clams. All fish start as females and a dominant female can change into a male; two males in one tank fight. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião melanurus"
+      ],
+      "summary": "Bodião resistente usado para caçar planárias, poliquetas e caramujos-praga. Precisa de 250 litros, 5 cm de areia fina e tampa; pode comer camarões pequenos.",
+      "description": "Muitos aquaristas colocam esse bodião de propósito para combater pragas: ele caça planárias, poliquetas e caramujos piramidelídeos que vivem sobre corais e tridacnas. Na natureza come pequenos animais do fundo, como vermes, copépodes, isópodes e foraminíferos, em recifes de coral rasos e costões rochosos, sozinho ou em pequenos grupos, de 1 a uns 15 metros. Ocorre de Bali e da Austrália Ocidental a leste até a Micronésia e Samoa, ao norte até o Japão e ao sul até a Austrália. Já foi criado a partir de ovos num programa de pesquisa, mas os peixes do comércio continuam sendo coletados na natureza. Costuma ser confundido com o Halichoeres vrolikii e o Halichoeres leucurus.",
+      "care": "Um bom primeiro Halichoeres para quem tem um aquário de recife estável com pelo menos 250 litros, rocha para forragear e uma área aberta de areia fina e macia com no mínimo 5 cm, onde ele dorme toda noite e se esconde quando se assusta. Todos os exemplares à venda são selvagens. Os recém-chegados costumam ficar enterrados por vários dias; deixe-os em paz até saírem para comer. Pula quando se assusta, por isso o aquário precisa de tampa ou tela bem fechada. Mantenha um macho por aquário; um macho com uma ou duas fêmeas funciona quando entram juntos.",
+      "feeding": "Come quase qualquer alimento de carne. Alimente duas a três vezes por dia com mysis descongelado, artêmia enriquecida e misturas congeladas de carne, além de ração pequena em grânulos e flocos. Entre as refeições vasculha a rocha atrás de vermes, pequenos crustáceos e caramujos, mas caçar pragas não substitui a comida.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais. Exemplares maiores podem comer camarões ornamentais pequenos, caramujos minúsculos e vermes tubícolas, e há relatos de adultos beliscando tridacnas. Todos nascem fêmeas e uma fêmea dominante pode virar macho; dois machos no mesmo aquário brigam. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-melanurus-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-melanurus/hero-01-ec456fcf.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female melanurus wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião melanurus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
