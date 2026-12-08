@@ -8166,6 +8166,138 @@
     "purple pseudochromis"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-miliaris",
+   "base": "Gymnothorax miliaris goldentail moray",
+   "colour_term": "gymnothorax miliaris",
+   "match": [
+    "miliaris",
+    "goldentail",
+    "golden tail",
+    "banana eel",
+    "banana moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-saxicola",
+   "base": "Gymnothorax saxicola honeycomb moray",
+   "colour_term": "gymnothorax saxicola",
+   "match": [
+    "saxicola",
+    "black edge",
+    "blackedge",
+    "ocellated moray",
+    "honeycomb moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-melatremus",
+   "base": "Gymnothorax melatremus dwarf moray",
+   "colour_term": "gymnothorax melatremus",
+   "match": [
+    "melatremus",
+    "dwarf moray",
+    "golden dwarf"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-enigmaticus",
+   "base": "Gymnothorax enigmaticus moray",
+   "colour_term": "gymnothorax enigmaticus",
+   "match": [
+    "enigmaticus",
+    "enigmatic moray",
+    "banded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-fimbriatus",
+   "base": "Gymnothorax fimbriatus fimbriated moray",
+   "colour_term": "gymnothorax fimbriatus",
+   "match": [
+    "fimbriatus",
+    "fimbriated"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-funebris",
+   "base": "Gymnothorax funebris green moray",
+   "colour_term": "gymnothorax funebris",
+   "match": [
+    "funebris",
+    "green moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-pseudothyrsoideus",
+   "base": "Gymnothorax pseudothyrsoideus moray",
+   "colour_term": "gymnothorax pseudothyrsoideus",
+   "match": [
+    "pseudothyrsoideus",
+    "highfin moray",
+    "high fin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-favagineus",
+   "base": "Gymnothorax favagineus laced moray",
+   "colour_term": "gymnothorax favagineus",
+   "match": [
+    "favagineus",
+    "laced moray",
+    "tessellate",
+    "tessalata",
+    "honeycomb moray",
+    "leopard moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-meleagris",
+   "base": "Gymnothorax meleagris whitemouth moray",
+   "colour_term": "gymnothorax meleagris",
+   "match": [
+    "meleagris",
+    "whitemouth",
+    "white mouth",
+    "comet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-flavimarginatus",
+   "base": "Gymnothorax flavimarginatus yellow-edged moray",
+   "colour_term": "gymnothorax flavimarginatus",
+   "match": [
+    "flavimarginatus",
+    "yellow-edged",
+    "yellow edged",
+    "yellowmargin",
+    "yellow margin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siderea-thysoidea",
+   "base": "Gymnothorax thyrsoideus white-eyed moray",
+   "colour_term": "gymnothorax thyrsoideus",
+   "match": [
+    "thyrsoide",
+    "thysoide",
+    "white-eyed",
+    "white eyed",
+    "greyface",
+    "grey face"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

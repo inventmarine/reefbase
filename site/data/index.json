@@ -37,16 +37,16 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 835,
+      "count": 834,
       "variants": 28,
       "profiles": {
-        "basic": 287,
-        "curated": 548
+        "basic": 275,
+        "curated": 559
       },
       "subgroups": {
         "wrasse": 132,
-        "other": 70,
         "butterflyfish": 69,
+        "other": 69,
         "goby": 65,
         "damselfish": 56,
         "tang": 48,
@@ -163,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1232,
+      "count": 1231,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 153,
+      "count": 155,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 199,
+      "count": 201,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
