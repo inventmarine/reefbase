@@ -1,0 +1,123 @@
+{
+  "id": "halichoeres-chrysus",
+  "profile": "curated",
+  "scientific_name": "Halichoeres chrysus",
+  "authority": "Randall, 1981",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Canary Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Coris Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 275759,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Wrasse"
+      ],
+      "summary": "Hardy, reef-safe wrasse that sleeps in the sand and hunts flatworms and pest snails. Needs 200 litres, 5 cm of fine sand and a tight lid.",
+      "description": "Its species name comes from the Greek word for gold. Reef keepers buy it as much for its work as for its looks: it hunts flatworms, pyramidellid snails and small bristleworms, leaves corals alone and takes prepared food readily. In the wild it lives at the reef edge, over sand and rubble and around isolated coral heads on sand, usually in small groups, from about 2 to 70 metres. It ranges from Christmas Island in the eastern Indian Ocean through the western Pacific, from the Solomon Islands north to southern Japan and south to north-western Australia and New South Wales, and has been reported from Tonga. Elsewhere in the Indian Ocean it is replaced by Halichoeres leucoxanthus, and the two overlap in Indonesia. It is often confused with Halichoeres leucoxanthus, and it is sometimes sold as banana wrasse, a name that belongs to Thalassoma lutescens.",
+      "care": "A good choice for a keeper with a stable reef tank of at least 200 litres that has open sand as well as rockwork. Every specimen sold is wild-collected. It sleeps buried in the sand every night and dives into it when frightened, so it needs a bed of fine, soft sand at least 5 cm deep. A newly added fish often stays buried for several days before it comes out; leave it alone and keep feeding the tank. It jumps when startled, so the tank needs a tight lid or mesh cover. Keep one male per tank; several females, or a male with females, can share a larger tank if they are added together.",
+      "feeding": "Hunts small crustaceans, worms and snails on rock and sand. Feed two to three times a day with thawed mysis, enriched brine shrimp and fine frozen mixes, plus small pellets and flake, which it usually takes from the first days. Pest flatworms, pyramidellid snails and bristleworms are welcome extras, not a diet.",
+      "behaviour": "Peaceful with other fish and safe with corals, clams and most invertebrates, although very small shrimp and tiny fan worms can be eaten. All fish start as females, and a dominant female can change into a male; two males in one tank fight. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-amarelo"
+      ],
+      "summary": "Bodião resistente e seguro para recife que dorme na areia e caça planárias e caramujos-praga. Precisa de 200 litros, 5 cm de areia fina e tampa.",
+      "description": "O nome da espécie vem da palavra grega para ouro. Aquaristas compram esse bodião tanto pelo trabalho quanto pela beleza: caça planárias, caramujos piramidelídeos e poliquetas pequenas, não mexe nos corais e aceita alimento preparado com facilidade. Na natureza vive na borda do recife, sobre areia e cascalho e em volta de cabeças de coral isoladas na areia, quase sempre em pequenos grupos, de cerca de 2 a 70 metros. Ocorre da ilha Christmas, no leste do oceano Índico, pelo Pacífico ocidental, das ilhas Salomão ao norte até o sul do Japão e ao sul até o noroeste da Austrália e Nova Gales do Sul, com registro em Tonga. No resto do oceano Índico é substituído pelo Halichoeres leucoxanthus, e os dois se sobrepõem na Indonésia. Costuma ser confundido com o Halichoeres leucoxanthus, e às vezes é vendido como banana wrasse, nome que pertence ao Thalassoma lutescens.",
+      "care": "Uma boa escolha para quem tem um aquário de recife estável com pelo menos 200 litros, com área de areia livre além da rocha. Todos os exemplares à venda são selvagens. Dorme enterrado na areia toda noite e mergulha nela quando se assusta, por isso precisa de uma camada de areia fina e macia com pelo menos 5 cm. Um peixe recém-colocado muitas vezes fica enterrado vários dias antes de aparecer; deixe-o em paz e continue alimentando o aquário. Pula quando se assusta, então o aquário precisa de tampa ou tela bem fechada. Mantenha um macho por aquário; várias fêmeas, ou um macho com fêmeas, podem dividir um aquário maior se entrarem juntos.",
+      "feeding": "Caça pequenos crustáceos, vermes e caramujos na rocha e na areia. Alimente de duas a três vezes por dia com mysis descongelado, artêmia enriquecida e misturas congeladas finas, além de ração pequena em grânulos e flocos, que costuma aceitar desde os primeiros dias. Planárias, caramujos piramidelídeos e poliquetas são um complemento bem-vindo, não a dieta.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais, tridacnas e a maioria dos invertebrados, embora possa comer camarões muito pequenos e vermes-espanadores minúsculos. Todos nascem fêmeas, e uma fêmea dominante pode virar macho; dois machos no mesmo aquário brigam. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-chrysus-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-chrysus/hero-01-dbc0c232.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-amarelo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "halichoeres-leucurus",
+  "profile": "curated",
+  "scientific_name": "Halichoeres leucurus",
+  "authority": "(Walbaum, 1792)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Greyhead Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chain-lined Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chain-spot Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 275771,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Grey Head Wrasse"
+      ],
+      "summary": "Sand-sleeping wrasse whose males and females look like different fish. Needs 250 litres, fine sand and a lid; may eat small shrimp and crabs.",
+      "description": "Females and young fish of this wrasse wear a completely different pattern from the terminal males, so the two phases are easily taken for separate species. It lives in coral-rich lagoons and inner channel reefs from the surface to about 15 metres, among mixed coral and algae, alone or in pairs, feeding on small animals living on the bottom. Its range runs from the Philippines to New Guinea, north to the Yaeyama Islands of southern Japan, south to Flores in Indonesia, and east to Palau. Reef keepers value it as an active bottom forager that hunts pests and ignores corals. It is often confused with the tailspot wrasse (Halichoeres melanurus).",
+      "care": "For a keeper with an established reef of at least 250 litres, with open swimming room and a bed of fine, soft sand at least 5 cm deep, where it sleeps every night and hides when frightened. Every specimen sold is wild-collected. New fish often stay buried for several days; leave them alone until they come out to feed. It jumps when startled, so the tank needs a tight lid or mesh cover. Keep one male per tank; a male with one or two females works when they go in together.",
+      "feeding": "A bottom hunter of small crustaceans, worms and snails. Feed two to three times a day with thawed mysis, enriched brine shrimp and meaty frozen mixes, plus small pellets and flake. It also hunts bristleworms, flatworms and pyramidellid snails in the rockwork.",
+      "behaviour": "Peaceful with other fish and safe with corals and clams. Larger fish can eat small ornamental shrimp and small crabs, and they pick off tubeworms and tiny feather dusters. All fish start as females and a dominant female can change into a male; two males in one tank fight. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião leucurus"
+      ],
+      "summary": "Bodião que dorme na areia, com macho e fêmea tão diferentes que parecem outra espécie. Precisa de 250 litros, areia fina e tampa; pode comer camarões.",
+      "description": "As fêmeas e os jovens desse bodião têm um padrão completamente diferente do macho terminal, por isso as duas fases são facilmente tomadas por espécies distintas. Vive em lagoas ricas em coral e em canais internos do recife, da superfície até uns 15 metros, entre corais e algas, sozinho ou em pares, comendo pequenos animais que vivem no fundo. Ocorre das Filipinas à Nova Guiné, ao norte até as ilhas Yaeyama, no sul do Japão, ao sul até Flores, na Indonésia, e a leste até Palau. Os aquaristas o valorizam como um forrageador de fundo ativo que caça pragas e ignora os corais. Costuma ser confundido com o Halichoeres melanurus.",
+      "care": "Para quem tem um aquário de recife maduro com pelo menos 250 litros, espaço livre para nadar e uma camada de areia fina e macia com no mínimo 5 cm, onde ele dorme toda noite e se esconde quando se assusta. Todos os exemplares à venda são selvagens. Os recém-chegados costumam ficar enterrados por vários dias; deixe-os em paz até saírem para comer. Pula quando se assusta, por isso o aquário precisa de tampa ou tela bem fechada. Mantenha um macho por aquário; um macho com uma ou duas fêmeas funciona quando entram juntos.",
+      "feeding": "Caça no fundo pequenos crustáceos, vermes e caramujos. Alimente duas a três vezes por dia com mysis descongelado, artêmia enriquecida e misturas congeladas de carne, além de ração pequena em grânulos e flocos. Também caça poliquetas, planárias e caramujos piramidelídeos na rocha.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e tridacnas. Exemplares maiores podem comer camarões ornamentais pequenos e caranguejos pequenos, e arrancam vermes tubícolas e espirógrafos minúsculos. Todos nascem fêmeas e uma fêmea dominante pode virar macho; dois machos no mesmo aquário brigam. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-leucurus-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-leucurus/hero-01-636013a8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female grey head wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião leucurus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

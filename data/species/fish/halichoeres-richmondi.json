@@ -1,0 +1,115 @@
+{
+  "id": "halichoeres-richmondi",
+  "profile": "curated",
+  "scientific_name": "Halichoeres richmondi",
+  "authority": "Fowler & Bean, 1928",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Chain-lined Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 275795,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Richmond's Wrasse"
+      ],
+      "summary": "Active sand-sleeping wrasse that hunts pest worms and snails but may eat small shrimp. Needs 300 litres, fine sand, a tight lid and two or three meals a day.",
+      "description": "Reaching about 19 cm in the wild, this wrasse lives in shallow lagoons and channels with rich soft-coral growth, down to at least 12 metres, where it forages in small loose groups. Terminal males look quite different from females and juveniles. In the aquarium it is active, bold and always on the move, and it hunts the bristleworms, flatworms and pyramidellid snails reef keepers want gone. Its range runs from Java and the Moluccas north through the Philippines to the Ryukyu Islands and east through Palau to the Caroline and Marshall Islands.",
+      "care": "Suits a keeper with an established reef tank of at least 300 litres, with swimming room and an open area of fine, soft sand at least 5 cm deep. Every specimen sold is wild-collected. It sleeps buried and dives into the sand at any sign of danger, and a new arrival may stay hidden for several days; let it come out on its own. Coarse substrate scratches it. It jumps, so cover the tank with a tight lid or mesh. Keep one male per tank; females can be kept with him if added at the same time.",
+      "feeding": "A carnivore that hunts small invertebrates over sand and rock. Feed two or three small meals a day of thawed mysis, enriched brine shrimp, meaty frozen mixes, pellets and flake. It accepts prepared foods readily.",
+      "behaviour": "Peaceful with other fish and safe with corals and clams, but adults can eat small ornamental shrimp, tiny crabs, small snails, tubeworms and feather dusters. Males fight each other. All fish start as females, and a female can later change into a male; pairs form to spawn in the wild. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião de Richmond"
+      ],
+      "summary": "Bodião ativo que dorme na areia e caça vermes e caramujos-praga, mas pode comer camarões pequenos. Precisa de 300 litros, areia fina, tampa e 2–3 refeições.",
+      "description": "Chega a cerca de 19 cm na natureza e vive em lagunas e canais rasos com muitos corais moles, até pelo menos 12 metros, onde procura comida em pequenos grupos soltos. Os machos terminais são bem diferentes das fêmeas e dos jovens. No aquário é ativo, ousado e está sempre em movimento, e caça as poliquetas, planárias e caramujos piramidelídeos que o aquarista quer eliminar. Ocorre de Java e das Molucas, passando pelas Filipinas, até as ilhas Ryukyu, e a leste por Palau até as ilhas Carolinas e Marshall.",
+      "care": "Indicado para quem tem um aquário de recife estabelecido com pelo menos 300 litros, espaço para nadar e uma área aberta de areia fina e macia com no mínimo 5 cm de profundidade. Todos os exemplares à venda são selvagens. Dorme enterrado e mergulha na areia ao menor sinal de perigo, e um recém-chegado pode ficar escondido vários dias; deixe que saia sozinho. Substrato grosso o arranha. Ele pula, então cubra o aquário com tampa ou tela bem fechada. Mantenha um macho por aquário; fêmeas podem ficar com ele se entrarem ao mesmo tempo.",
+      "feeding": "Carnívoro que caça pequenos invertebrados sobre a areia e a rocha. Dê duas ou três refeições pequenas por dia de mysis descongelado, artêmia enriquecida, misturas congeladas de carne, ração em grânulos e flocos. Aceita bem alimento preparado.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e tridacnas, mas adultos podem comer camarões ornamentais pequenos, caranguejinhos, caramujos pequenos, vermes tubícolas e espirógrafos. Machos brigam entre si. Todos nascem fêmeas, e uma fêmea pode virar macho depois; na natureza formam casais para a desova. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-richmondi-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-richmondi/hero-01-a60fbd55.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female Richmond's wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião de Richmond nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

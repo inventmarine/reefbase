@@ -1,0 +1,110 @@
+{
+  "id": "halichoeres-chrysotaenia",
+  "profile": "curated",
+  "scientific_name": "Halichoeres chrysotaenia",
+  "authority": "(Bleeker, 1853)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Vrolik's Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 308608,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Halichoeres"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Indian Ocean Pinstriped Wrasse"
+      ],
+      "summary": "Hardy Indian Ocean wrasse that sleeps in the sand and hunts small invertebrates. Needs 250 litres, 5 cm of fine sand and a tight lid.",
+      "description": "The aquarium trade sells this fish as Vrolik's wrasse, yet Halichoeres vrolikii is a separate species that WoRMS also accepts, so the trade name and the scientific name point at different fish. Unlike most reef wrasses it avoids rich coral growth and lives in shallow, weedy areas along rocky shores. Its range lies in the Indian Ocean, from the Maldives and Sri Lanka east to the Andaman Sea and western Indonesia. Reef keepers like it as an active, easy-feeding wrasse that searches rock and sand all day and leaves corals alone. It is often confused with Halichoeres vrolikii and Halichoeres melanurus.",
+      "care": "Suits a keeper with a stable reef tank of at least 250 litres that has open sand as well as rockwork. Every specimen sold is wild-collected. It sleeps buried in the sand every night and hides there when frightened, so it needs a bed of fine, soft sand at least 5 cm deep; a newly added fish can stay buried for several days. It jumps, so the tank needs a tight lid or mesh cover. Keep one male per tank; females can be kept with him if they go in together.",
+      "feeding": "A bottom hunter of small crustaceans, worms and snails. Feed two to three times a day with thawed mysis, enriched brine shrimp and fine frozen mixes, plus small pellets and flake, which it accepts readily. It also hunts bristleworms and pyramidellid snails.",
+      "behaviour": "Peaceful with other fish and safe with corals. Larger specimens may eat small shrimp, fan worms and other small invertebrates, so keep them away from prized small crustaceans. All fish start as females, and a dominant female can change into a male; two males in one tank fight. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-listrado-do-índico"
+      ],
+      "summary": "Bodião resistente do oceano Índico que dorme na areia e caça invertebrados pequenos. Precisa de 250 litros, 5 cm de areia fina e tampa.",
+      "description": "O comércio vende esse peixe como Vrolik's wrasse, mas o Halichoeres vrolikii é outra espécie, também aceita pelo WoRMS, então o nome comercial e o nome científico apontam para peixes diferentes. Ao contrário da maioria dos bodiões de recife, evita áreas ricas em coral e vive em trechos rasos e cheios de algas ao longo de costões rochosos. Ocorre no oceano Índico, das Maldivas e do Sri Lanka até o mar de Andamão e o oeste da Indonésia. No aquário marinho agrada por ser ativo, comer fácil, vasculhar rocha e areia o dia todo e não mexer nos corais. Costuma ser confundido com o Halichoeres vrolikii e o Halichoeres melanurus.",
+      "care": "Serve para quem tem um aquário de recife estável com pelo menos 250 litros, com área de areia livre além da rocha. Todos os exemplares à venda são selvagens. Dorme enterrado na areia toda noite e se esconde nela quando se assusta, por isso precisa de uma camada de areia fina e macia com pelo menos 5 cm; um peixe recém-colocado pode ficar enterrado vários dias. Pula, então o aquário precisa de tampa ou tela bem fechada. Mantenha um macho por aquário; fêmeas podem ficar com ele se entrarem juntas.",
+      "feeding": "Caçador de fundo de pequenos crustáceos, vermes e caramujos. Alimente de duas a três vezes por dia com mysis descongelado, artêmia enriquecida e misturas congeladas finas, além de ração pequena em grânulos e flocos, que aceita bem. Também caça poliquetas (vermes-de-fogo) e caramujos piramidelídeos.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais. Exemplares maiores podem comer camarões pequenos, vermes-espanadores e outros invertebrados pequenos, então mantenha-os longe de crustáceos pequenos valiosos. Todos nascem fêmeas, e uma fêmea dominante pode virar macho; dois machos no mesmo aquário brigam. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "halichoeres-chrysotaenia-hero-01",
+      "role": "hero",
+      "file": "media/halichoeres-chrysotaenia/hero-01-7b0ede71.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female Indian Ocean pinstriped wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-listrado-do-índico nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
