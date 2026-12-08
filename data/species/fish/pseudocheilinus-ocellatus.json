@@ -1,0 +1,129 @@
+{
+  "id": "pseudocheilinus-ocellatus",
+  "profile": "curated",
+  "scientific_name": "Pseudocheilinus ocellatus",
+  "authority": "Randall, 1999",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "White-barred Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "White-barred Pink Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fivebarred Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bodião mystery",
+      "lang": "pt",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278385,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudocheilinus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "hides",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mystery Wrasse"
+      ],
+      "summary": "Rare wrasse from deep reefs, usually calm with other fish. Hardy once eating, reef-safe and a pest hunter; needs caves, a lid and 250 litres.",
+      "description": "This is a deep-reef wrasse: it lives in shaded areas between about 20 and 60 metres, with records to 100 metres, so it is hard to collect and seldom offered for sale. Science only named it in 1999. On the reef it keeps to dark crevices and feeds on small bottom-living invertebrates; in reef tanks it hunts flatworms, pyramidellid snails and other small pests. It is usually calmer with other fish than its relatives, the six-line and eight-line wrasses. It lives in the western Pacific, from Japan south to the Coral Sea. Colour changes with age: young fish can show more green, and the pale bars may fade in older fish.",
+      "care": "A good choice for a keeper with an established reef tank of at least 250 litres and rockwork full of caves and overhangs. Every fish sold is wild-collected, usually from deep water, so buy one that is already eating well and acclimate it slowly. Once settled it is hardy. Keep one per tank. Like its relatives it jumps, so cover the tank fully.",
+      "feeding": "Accepts thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, and learns to take small pellets and flake. Feed two or three small meals a day. It also picks small animals off the rock between meals.",
+      "behaviour": "Calm towards most tankmates, including many other wrasses, though it can be territorial with small wrasses of similar shape in a small tank. Large adults may catch very small shrimp added after them; corals and clams are safe. Like other wrasses it starts life as a female and can change into a male. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião mystery"
+      ],
+      "summary": "Bodião raro de recifes profundos, em geral calmo com outros peixes. Resistente quando já come, seguro para recife e caça pragas; precisa de 250 litros.",
+      "description": "É um bodião de recife profundo: vive em áreas sombreadas entre uns 20 e 60 metros, com registros até 100 metros, por isso é difícil de coletar e aparece pouco à venda. A ciência só o descreveu em 1999. No recife fica em frestas escuras e come pequenos invertebrados de fundo; no aquário caça planárias, caracóis piramidelídeos e outras pequenas pragas. Costuma ser mais calmo com outros peixes do que os parentes six line e eight line. Vive no Pacífico ocidental, do Japão até o mar de Coral. A coloração muda com a idade: jovens podem ter mais verde, e as barras claras podem desbotar nos mais velhos.",
+      "care": "Boa escolha para quem tem um aquário de recife estabelecido com pelo menos 250 litros e rocha cheia de tocas e beiradas. Todos os exemplares à venda são selvagens, em geral coletados em águas profundas, então compre um que já esteja comendo bem e faça a aclimatação devagar. Depois de instalado é resistente. Mantenha um por aquário. Como os parentes, ele pula, então tampe o aquário por completo.",
+      "feeding": "Aceita mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, e aprende a comer ração pequena e flocos. Dê duas ou três refeições pequenas por dia. Entre elas ainda cata bichinhos na rocha.",
+      "behaviour": "Calmo com a maioria dos vizinhos, inclusive muitos outros bodiões, mas pode ser territorial com bodiões pequenos de formato parecido em aquários pequenos. Adultos grandes podem pegar camarões muito pequenos colocados depois deles; corais e tridacnas ficam a salvo. Como outros bodiões, nasce fêmea e pode virar macho. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "pseudocheilinus-ocellatus-hero-01",
+      "role": "hero",
+      "file": "media/pseudocheilinus-ocellatus/hero-01-7e549784.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Mystery Wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião mystery nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
