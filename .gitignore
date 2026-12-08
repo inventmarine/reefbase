@@ -4,6 +4,15 @@ __pycache__/
 .DS_Store
 /tmp/
 /.dev/
-# Link-preview pages and images, built at deploy time (scripts/build_share_pages.py)
+# Page copies and preview images, built at deploy time (scripts/build_share_pages.py)
 /site/s/
 /site/og/
+/site/c/
+/site/g/
+/site/search/
+/site/about/
+/site/contribute/
+/site/developers/
+/site/designer-clownfish/
+/site/zoanthid-strains/
+/site/404.html
