@@ -1,0 +1,95 @@
+{
+  "id": "chromis-acares",
+  "profile": "curated",
+  "scientific_name": "Pycnochromis acares",
+  "authority": "(Randall & Swerdloff, 1973)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "synonyms": [
+    "Chromis acares"
+  ],
+  "other_names": [
+    {
+      "name": "Midget Reef Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Chromis acares",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pycnochromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "flake",
+        "pellet",
+        "copepods",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Midget Chromis"
+      ],
+      "summary": "Small Pacific island chromis that gathers over the upper reef slope; a peaceful, coral-safe planktivore for a group in an open reef tank.",
+      "description": "A fish of exposed Pacific island reefs. From the Mariana Islands east to Hawaii and the Society Islands, and south to Vanuatu and the Austral Islands, it gathers in small to large groups along the upper edge of the outer reef slope, hanging over live coral or rubble and picking plankton from the passing water. Now and then it enters clear lagoons and channels. It is described as uncommon on the reef, and it reaches the aquarium trade only occasionally. Its appeal for reef keepers is the appeal of the chromis in general: a peaceful planktivore that leaves corals and invertebrates alone and, kept as a group, fills the open water with movement. It was described in Chromis in 1973 and now belongs to Pycnochromis, though shops still list it under the old name.",
+      "care": "Suits beginners with a stable reef or fish-only tank of 100 litres or more, with open water above the rockwork and caves to retreat into. Every fish on sale is wild-collected, and wild damselfish often bring white spot and marine velvet, so quarantine new arrivals. Keep one fish on its own, or five or more in an odd number, all added on the same day; the bigger the tank, the better a group holds together. What most often goes wrong is a group that shrinks: once the fish settle, the strongest start chasing the rest, and over months a school can dwindle to one or two. Rockwork that breaks lines of sight softens this. Because it is so small, boisterous tankmates can crowd it out at feeding time.",
+      "feeding": "A planktivore that accepts small prepared foods. Give small meals three to five times a day: fine flake or micro pellets, and thawed frozen copepods, mysis, brine shrimp and mixed meaty foods in small pieces. Its mouth is small, so choose the finest sizes. Several light feeds suit it far better than one large one.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. A group has a pecking order, and dominant fish chase the smaller ones, more so in a cramped tank. For spawning, fish pair off: the eggs stick to the bottom, and the male guards them and fans them with his fins until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis acares"
+      ],
+      "summary": "Chromis pequeno das ilhas do Pacífico que se reúne no alto do talude do recife; planctívoro pacífico, seguro com corais, para manter em grupo.",
+      "description": "Um peixe dos recifes expostos das ilhas do Pacífico. Das Ilhas Marianas até o Havaí e as Ilhas da Sociedade, e ao sul até Vanuatu e as Ilhas Austrais, ele se junta em grupos pequenos ou grandes na borda superior do talude externo do recife, parado sobre coral vivo ou cascalho, catando plâncton na água que passa. De vez em quando entra em lagoas e canais de água clara. É considerado pouco comum no recife e só aparece de vez em quando no comércio de aquarismo. O atrativo para o aquarista é o mesmo dos chromis em geral: um planctívoro pacífico, que não mexe em corais nem invertebrados e que, mantido em grupo, enche a coluna d'água de movimento. Foi descrito no gênero Chromis em 1973 e hoje pertence a Pycnochromis, mas as lojas ainda usam o nome antigo.",
+      "care": "Indicado para iniciantes com um aquário marinho estável, reef ou só de peixes, a partir de 100 litros, com água livre acima das rochas e tocas para se esconder. Todos os exemplares à venda são selvagens, e donzelas selvagens costumam trazer ictio e oodínio, então faça quarentena. Mantenha um peixe sozinho ou cinco ou mais, em número ímpar, todos colocados no mesmo dia; quanto maior o aquário, melhor o grupo se mantém. O que mais dá errado é o grupo que encolhe: depois que os peixes se acostumam, os mais fortes passam a perseguir os outros, e em alguns meses o cardume pode se reduzir a um ou dois. Rochas que quebrem a linha de visão ajudam. Por ser tão pequeno, companheiros agitados podem deixá-lo sem comida.",
+      "feeding": "Planctívoro que aceita ração pequena. Ofereça porções pequenas de três a cinco vezes ao dia: ração em flocos finos ou microgrânulos e copépodes, mysis, artêmia e mix carnívoro congelados, descongelados e em pedaços pequenos. A boca é pequena, então escolha os tamanhos mais finos. Várias refeições leves funcionam bem melhor do que uma grande.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. No grupo existe uma hierarquia, e os dominantes perseguem os menores, mais ainda em aquário apertado. Na desova os peixes formam casais: os ovos ficam grudados no fundo, e o macho os vigia e abana com as nadadeiras até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

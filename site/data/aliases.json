@@ -515,6 +515,11 @@
       "replaced_by": "montipora-digitata--contraband-digitata",
       "since": "2026-12-08",
       "reason": "Strain renamed to Contraband Digitata."
+    },
+    "chromis-cyaneus": {
+      "replaced_by": "chromis-cyanea",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Azurina cyanea (Chromis cyaneus is a misspelled form of Chromis cyanea); merged into it."
     }
   }
 }
