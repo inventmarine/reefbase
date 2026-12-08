@@ -1,0 +1,140 @@
+{
+  "id": "thalassoma-lutescens",
+  "profile": "curated",
+  "scientific_name": "Thalassoma lutescens",
+  "authority": "(Lay & Bennett, 1839)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Sunset Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow-brown Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Moon Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Moon Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lime Green Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 273585,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Thalassoma"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Banana Wrasse"
+      ],
+      "summary": "Hardy, restless wrasse that eats shrimp, crabs and snails. Needs 600 litres, a long tank, a tight lid and robust tankmates.",
+      "description": "Its yellow initial phase and its blue-green terminal males look so different that they are easily taken for two species. In the wild it swims in groups over clear outer lagoons and seaward reefs, over open sand and rubble as well as dense coral, and is common in shallow, wave-exposed places down to about 30 metres. Its range runs from Sri Lanka across the Indo-Pacific to Ducie Island, north to southern Japan and Hawaii and south to southeastern Australia, Lord Howe Island, the Kermadecs and Rapa; in the tropical eastern Pacific it is replaced by Thalassoma grammaticum. It hunts shelled prey such as crabs, shrimps, snails, small clams, brittle stars and sea urchins, plus worms and fish eggs. In Hawaii it hybridises with the saddle wrasse (Thalassoma duperrey). It is often confused with the lunar wrasse (Thalassoma lunare) and, as a yellow wrasse, with the much smaller yellow coris wrasse (Halichoeres chrysus).",
+      "care": "For a keeper with a large tank of at least 600 litres, ideally 180 cm long, with open water to race through and rockwork with caves and crevices. It is hardy and eats from the first day. Every specimen sold is wild-collected. What usually goes wrong is the stocking: it eats ornamental shrimp within days and pushes calm or small fish aside, so pair it with tangs, angelfish and other robust fish. It jumps, especially in its first weeks, so cover every gap. Keep one per tank, added last.",
+      "feeding": "Feed two or three times a day with meaty foods: thawed mysis, chopped shrimp and shellfish, enriched brine shrimp, pellets and flake. It eats a lot and fast. Shell-on foods match its wild diet.",
+      "behaviour": "Aggressive in most home tanks: constantly on the move, first at every feeding, and hard on later additions and other wrasses. Corals are safe, but shrimp, crabs, snails and fanworms are prey, and its fast swimming can knock over loose frags. All fish start in the yellow initial phase; some become blue-green terminal males. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-banana"
+      ],
+      "summary": "Bodião resistente e inquieto que come camarões, caranguejos e caramujos. Precisa de 600 litros, aquário comprido, tampa e companheiros fortes.",
+      "description": "A fase inicial amarela e os machos terminais azul-esverdeados são tão diferentes que facilmente passam por duas espécies. Na natureza nada em grupos sobre lagunas externas de água clara e recifes externos, tanto sobre areia e cascalho quanto sobre coral denso, e é comum em locais rasos e batidos pelas ondas até uns 30 metros. Ocorre do Sri Lanka, atravessando o Indo-Pacífico, até a ilha Ducie, ao norte até o sul do Japão e o Havaí e ao sul até o sudeste da Austrália, Lord Howe, as Kermadec e Rapa; no Pacífico oriental tropical é substituído pelo Thalassoma grammaticum. Caça presas com concha ou carapaça, como caranguejos, camarões, caramujos, pequenos bivalves, ofiúros e ouriços, além de vermes e ovos de peixe. No Havaí cruza com o Thalassoma duperrey. Costuma ser confundido com o bodião-lunar (Thalassoma lunare) e, quando chamado de bodião amarelo, com o Halichoeres chrysus, bem menor.",
+      "care": "Para quem tem um aquário grande, de pelo menos 600 litros e de preferência 180 cm de comprimento, com água livre para correr e rochas com tocas e frestas. É resistente e come desde o primeiro dia. Todos os exemplares à venda são selvagens. O que costuma dar errado é a escolha dos companheiros: ele come camarões ornamentais em poucos dias e atropela peixes calmos ou pequenos, então combine-o com cirurgiões, peixes-anjo e outros peixes robustos. Pula, principalmente nas primeiras semanas, então feche todas as frestas. Mantenha um por aquário, colocado por último.",
+      "feeding": "Alimente duas ou três vezes por dia com alimentos de carne: mysis descongelado, camarão e marisco picados, artêmia enriquecida, ração em grânulos e flocos. Come muito e rápido. Alimentos com casca combinam com a dieta da natureza.",
+      "behaviour": "Agressivo na maioria dos aquários domésticos: sempre em movimento, o primeiro em toda alimentação e duro com quem chega depois e com outros bodiões. Corais ficam seguros, mas camarões, caranguejos, caramujos e vermes-espanador são presas, e o nado rápido pode derrubar frags soltos. Todos começam na fase inicial amarela; alguns viram machos terminais azul-esverdeados. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "thalassoma-lutescens-hero-01",
+      "role": "hero",
+      "file": "media/thalassoma-lutescens/hero-01-34d5d1b5.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female banana wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-banana nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

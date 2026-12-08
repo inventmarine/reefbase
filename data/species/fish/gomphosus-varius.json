@@ -1,0 +1,129 @@
+{
+  "id": "gomphosus-varius",
+  "profile": "curated",
+  "scientific_name": "Gomphosus varius",
+  "authority": "Lacepède, 1801",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Birdnose Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Bird Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Brown Bird Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pacific Bird Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218975,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gomphosus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "yes"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bird Wrasse"
+      ],
+      "summary": "Fast, hardy wrasse with a beak-like snout that swims all day. Needs 600 litres of open water, a tight lid and no small shrimp.",
+      "description": "Its long, beak-like snout gives it its name, and it uses it like tweezers, probing between coral branches and into crevices for small crustaceans; it also takes the odd small fish, brittle star or mollusc. Its genus is so close to the Thalassoma wrasses that wild hybrids with the moon wrasse (Thalassoma lunare) and the saddle wrasse (Thalassoma duperrey) have been recorded in Western Australia, on the Great Barrier Reef and in Hawaii. It lives on coral-rich lagoon and seaward reefs down to about 30 metres across the Pacific, from Cocos-Keeling to Hawaii, the Marquesas and the Tuamotus, north to southern Japan and south to Lord Howe and Rapa. Keepers like it for its constant motion and its hardiness. In the Indian Ocean it is replaced by the green birdmouth wrasse (Gomphosus caeruleus), which is often confused with it.",
+      "care": "A hardy fish for a keeper with a large tank of at least 600 litres, with a long swimming lane above rockwork and plenty of open water: it rarely stops moving during the day. Every specimen sold is wild-collected. The most common loss is a jump, so the tank needs a tight lid with no gaps. The most common mistake is keeping it with ornamental shrimp or very small fish, which it hunts as it grows. Keep one per tank, or a male with a female added first.",
+      "feeding": "An eager eater. Offer two or three meals a day of thawed mysis, enriched brine shrimp, frozen mixes with chopped shellfish, pellets and flake. Its fast swimming burns energy, so a well-fed fish stays fuller and calmer with tankmates.",
+      "behaviour": "Semi-aggressive. It ignores corals, but chases and harasses small, slow fish and can eat very small ones, and it often bullies other wrasses. Two males fight. All fish start as females; dominant ones become males, which are larger and coloured differently. Wild fish spawn in pairs. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-pássaro"
+      ],
+      "summary": "Bodião rápido e resistente, com focinho em forma de bico, que nada o dia todo. Precisa de 600 litros de água livre, tampa e nada de camarões pequenos.",
+      "description": "O focinho comprido em forma de bico dá nome ao peixe, e ele o usa como pinça, sondando entre galhos de coral e frestas atrás de pequenos crustáceos; às vezes também pega um peixe pequeno, uma estrela-serpente ou um molusco. Seu gênero é tão próximo dos bodiões Thalassoma que já foram registrados híbridos selvagens com o Thalassoma lunare e o Thalassoma duperrey, na Austrália Ocidental, na Grande Barreira de Corais e no Havaí. Vive em recifes de lagoa e recifes externos ricos em coral até cerca de 30 metros, por todo o Pacífico, de Cocos-Keeling até o Havaí, as Marquesas e as Tuamotu, ao norte até o sul do Japão e ao sul até Lord Howe e Rapa. Aquaristas gostam dele pelo movimento constante e pela resistência. No oceano Índico ele é substituído pelo Gomphosus caeruleus, com o qual é muito confundido.",
+      "care": "Um peixe resistente para quem tem um aquário grande, de pelo menos 600 litros, com uma faixa longa para nadar acima das rochas e bastante água livre: durante o dia ele quase não para. Todos os exemplares à venda são selvagens. A perda mais comum é o salto, então o aquário precisa de tampa bem fechada, sem frestas. O erro mais comum é mantê-lo com camarões ornamentais ou peixes muito pequenos, que ele caça ao crescer. Mantenha um por aquário, ou um macho com uma fêmea colocada antes.",
+      "feeding": "Come com vontade. Ofereça duas ou três refeições por dia de mysis descongelado, artêmia enriquecida, misturas congeladas com frutos do mar picados, ração em grânulos e flocos. Como nada rápido e gasta muita energia, um peixe bem alimentado fica mais cheio e mais calmo com os companheiros.",
+      "behaviour": "Semiagressivo. Não mexe em corais, mas persegue e incomoda peixes pequenos e lentos, pode comer os muito pequenos e costuma intimidar outros bodiões. Dois machos brigam. Todos nascem fêmeas; os dominantes viram machos, maiores e com outra coloração. Na natureza desovam em pares. Não é reproduzido em cativeiro."
+    }
+  },
+  "media": [
+    {
+      "id": "gomphosus-varius-hero-01",
+      "role": "hero",
+      "file": "media/gomphosus-varius/hero-01-99dddd4e.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female bird wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-pássaro nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

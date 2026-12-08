@@ -1,0 +1,129 @@
+{
+  "id": "coris-aygula",
+  "profile": "curated",
+  "scientific_name": "Coris aygula",
+  "authority": "Lacepède, 1801",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Clown Coris",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Twinspot Coris",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Redblotched Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218957,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Coris"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Twin Spot Wrasse"
+      ],
+      "summary": "Huge sand-burying wrasse sold as a small juvenile that grows into a rock-flipping predator. Only for systems of 1,500 litres or more.",
+      "description": "The small juveniles sold in shops are the young of one of the biggest wrasses in its genus. Adults reach about 60 cm in the wild, and lengths up to 120 cm have been reported, although the identity of fish over 70 cm has been questioned. Juveniles live in shallow tide pools, while adults roam alone over sand and rubble patches on outer reef flats, in lagoons and on seaward reefs, often in surge zones, from 2 to 30 metres. They feed on hard-shelled animals: crabs and other crustaceans, molluscs and sea urchins. The range is vast, from the Red Sea and East Africa to the Line and Ducie islands, north to southern Japan and south to Lord Howe and Rapa. For most keepers the honest choice is to admire it rather than buy it: an adult needs a tank the size of a small public aquarium display.",
+      "care": "Only for keepers who already run, or will build, a very large system of at least 1,500 litres with a long, wide footprint and a deep bed of fine sand, at least 10 cm, for sleeping and hiding. Every specimen sold is wild-collected. What most often goes wrong is buying the juvenile for an ordinary reef tank: within a year or two it is too big, and it starts flipping rock and eating every crab, shrimp, snail and urchin it can reach. It jumps, so the tank needs a solid cover. Keep one per tank, with robust tankmates of similar size.",
+      "feeding": "Eats readily. Feed juveniles two or three small meals a day and adults once or twice, with meaty foods: thawed mysis, chopped shrimp, clam, mussel and squid, and large pellets. Shell-on prey such as whole shrimp, small crabs and mussels in the shell suits its diet in the wild.",
+      "behaviour": "Aggressive once it grows. Adults dominate the tank, chase smaller fish and bottom dwellers and do not accept other large wrasses or their own kind. Not safe with ornamental invertebrates, and its digging and rock-moving make a coral tank impractical. All fish start as females; the largest become males and change colour. Wild fish spawn in pairs. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-de-duas-manchas"
+      ],
+      "summary": "Bodião enorme que se enterra na areia, vendido filhote e que vira um predador que revira rochas. Só para sistemas de 1.500 litros ou mais.",
+      "description": "Os filhotes pequenos vendidos nas lojas são jovens de um dos maiores bodiões do gênero. Na natureza os adultos chegam a cerca de 60 cm, e há relatos de até 120 cm, embora a identificação de peixes acima de 70 cm seja questionada. Os filhotes vivem em poças de maré rasas, e os adultos circulam sozinhos sobre manchas de areia e cascalho em platôs de recife externo, lagoas e recifes expostos, muitas vezes em zonas de arrebentação, de 2 a 30 metros. Comem animais de casca dura: caranguejos e outros crustáceos, moluscos e ouriços. A distribuição é enorme, do mar Vermelho e da África Oriental até as ilhas Line e Ducie, ao norte até o sul do Japão e ao sul até Lord Howe e Rapa. Para a maioria dos aquaristas o mais sensato é admirá-lo em vez de comprá-lo: um adulto precisa de um aquário do porte de uma exposição pública pequena.",
+      "care": "Só para quem já tem, ou vai montar, um sistema muito grande, de pelo menos 1.500 litros, com base comprida e larga e uma camada funda de areia fina, de no mínimo 10 cm, para dormir e se esconder. Todos os exemplares à venda são selvagens. O que mais dá errado é comprar o filhote para um aquário de recife comum: em um ou dois anos ele fica grande demais e passa a virar rochas e comer todo caranguejo, camarão, caramujo e ouriço que alcança. Pula, então o aquário precisa de tampa firme. Mantenha um por aquário, com companheiros robustos de tamanho parecido.",
+      "feeding": "Come bem. Dê aos filhotes duas ou três refeições pequenas por dia e aos adultos uma ou duas, com alimentos de carne: mysis descongelado, camarão, marisco, mexilhão e lula picados, e ração em grânulos grandes. Presas com casca, como camarões inteiros, caranguejos pequenos e mexilhões na concha, combinam com a dieta da natureza.",
+      "behaviour": "Agressivo depois de crescer. Os adultos dominam o aquário, perseguem peixes menores e de fundo e não aceitam outros bodiões grandes nem a própria espécie. Não é seguro com invertebrados ornamentais, e o hábito de cavar e mover rochas torna inviável um aquário de corais. Todos nascem fêmeas; os maiores viram machos e mudam de cor. Na natureza desovam em pares. Não é reproduzido em cativeiro."
+    }
+  },
+  "media": [
+    {
+      "id": "coris-aygula-hero-01",
+      "role": "hero",
+      "file": "media/coris-aygula/hero-01-a7852d76.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female twin spot wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-de-duas-manchas nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

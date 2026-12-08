@@ -1,0 +1,50 @@
+{
+ "species_id": "coris-atlantica",
+ "source": "google_images",
+ "query": "Coris atlantica wrasse",
+ "retrieved": "2026-12-08",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB_MU8dJGh6aBTBvRm11PPpIyz6JjL9gd1OC0HDQ39ng",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.fishbase.se/images/thumbnails/jpg/tn_Coatl_m0.jpg",
+   "width": 211,
+   "height": 140,
+   "page": "https://www.fishbase.se/summary/Coris-atlantica.html",
+   "site": "FishBase",
+   "title": "Coris atlantica"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-dwaMmpsb3htDmW7z4nvTqh7SQoFSp3xPnw98NGdXGA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Coris_atlantica.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+   "width": 2048,
+   "height": 1164,
+   "page": "https://en.wikipedia.org/wiki/Coris_atlantica",
+   "site": "Wikipedia",
+   "title": "Coris atlantica - Wikipedia"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFtL9mlrXfCw_vG7m4ONiYWSgEHSC_2zVP6uXTBSIhww",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://skfqeznlqqprmvamwyrf.supabase.co/storage/v1/object/public/species-photos/inat-b01ff3c39fe56279.jpg",
+   "width": 1600,
+   "height": 1148,
+   "page": "https://species.blue/en/species/coris-atlantica",
+   "site": "speCies.blue",
+   "title": "Atlantic rainbow wrasse (Coris atlantica) · speCies.blue"
+  }
+ ]
+}
