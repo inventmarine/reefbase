@@ -1,0 +1,112 @@
+{
+  "id": "chaetodon-baronessa",
+  "profile": "curated",
+  "scientific_name": "Chaetodon baronessa",
+  "authority": "Cuvier, 1829",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Triangular Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Eastern Triangular Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pacific Triangular Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Baroness Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273328,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "indian_ocean",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Baronessa Butterflyfish"
+      ],
+      "summary": "Western Pacific butterflyfish that feeds only on the polyps of Acropora corals. It almost never adapts to aquarium food.",
+      "description": "The baronessa butterflyfish is a strict specialist: it feeds on the polyps of Acropora corals and on little else. Adults swim in pairs over lagoon and seaward reefs at about 5 to 20 m and defend a patch of coral as their feeding territory. It ranges from the Cocos-Keeling Islands in the eastern Indian Ocean and Indonesia east to Fiji and Tonga, north to southern Japan and south to New Caledonia and New South Wales. In the rest of the Indian Ocean it is replaced by its close relative, Chaetodon triangulum, with which it is often confused. Its tie to Acropora makes it a fish of the reef rather than of the aquarium: it is sometimes imported, but very few specimens survive the change of diet.",
+      "care": "Not for the home aquarium unless the keeper can supply live Acropora for it to graze every day. Only a specialist with a large, mature system of at least 400 litres, a supply of sacrificial coral and the patience to wean the fish should try it. Every specimen sold is wild-collected. The common outcome is a fish that picks at frozen food without swallowing it and wastes away over weeks. Quarantine it first, as butterflyfishes often carry white spot, velvet and Brooklynella. Keep one, or a mated pair.",
+      "feeding": "In the wild it eats Acropora polyps and almost nothing else. Give live Acropora fragments to graze and, three or four times a day, small portions of frozen mysis, chopped clam and mussel or live brine shrimp, ideally pressed onto coral skeletons or rock. Weaning rarely succeeds; a fish that ignores prepared food after a few weeks will not survive on it.",
+      "behaviour": "Peaceful with other fish, but territorial towards its own kind and other coral-eating butterflyfishes; a mated pair stays together. It eats stony coral, so it cannot share a reef with Acropora. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-baronesa"
+      ],
+      "summary": "Peixe-borboleta do Pacífico Ocidental que come só pólipos de corais Acropora. Quase nunca se adapta à comida de aquário.",
+      "description": "O peixe-borboleta-baronesa é um especialista estrito: come os pólipos de corais Acropora e pouca coisa além disso. Os adultos nadam em casais sobre recifes de laguna e de mar aberto, a uns 5 a 20 m, e defendem um trecho de coral como território de alimentação. Vai das ilhas Cocos (Keeling), no leste do oceano Índico, e da Indonésia até Fiji e Tonga, ao norte até o sul do Japão e ao sul até a Nova Caledônia e Nova Gales do Sul. No restante do oceano Índico é substituído por um parente próximo, Chaetodon triangulum, com quem é muito confundido. A dependência de Acropora faz dele um peixe de recife, não de aquário: às vezes é importado, mas pouquíssimos exemplares sobrevivem à mudança de dieta.",
+      "care": "Não é para aquário doméstico, a não ser que o aquarista consiga oferecer Acropora viva todos os dias. Só um especialista com um sistema grande e maduro, de pelo menos 400 litros, um estoque de coral para sacrificar e paciência para a transição deve tentar. Todos os exemplares à venda são selvagens. O desfecho comum é um peixe que belisca a comida congelada sem engolir e definha em semanas. Faça quarentena antes, porque peixes-borboleta costumam trazer ictio, velvet e Brooklynella. Mantenha um, ou um casal formado.",
+      "feeding": "Na natureza come pólipos de Acropora e quase nada mais. Dê fragmentos de Acropora viva para pastar e, três ou quatro vezes por dia, porções pequenas de mysis congelado, marisco e mexilhão picados ou artêmia viva, de preferência presos em esqueletos de coral ou na rocha. A transição raramente funciona; um peixe que ignora alimento preparado depois de algumas semanas não vai sobreviver com ele.",
+      "behaviour": "Pacífico com outros peixes, mas territorial com os da mesma espécie e com outros peixes-borboleta coralívoros; o casal formado fica junto. Come coral duro, então não pode dividir um reef com Acropora. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
