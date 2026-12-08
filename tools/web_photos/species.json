@@ -5554,6 +5554,101 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "cryptocentrus-pavoninoides",
+   "base": "Cryptocentrus pavoninoides goby",
+   "colour_term": "pavoninoides goby",
+   "match": [
+    "pavoninoides",
+    "bluespotted watchman",
+    "blue spotted watchman"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stonogobiops-dracula",
+   "base": "Stonogobiops dracula goby",
+   "colour_term": "dracula goby",
+   "match": [
+    "dracula",
+    "dracula goby",
+    "dracula shrimp goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stonogobiops-yasha",
+   "base": "Stonogobiops yasha goby",
+   "colour_term": "yasha goby",
+   "match": [
+    "yasha",
+    "yasha goby",
+    "yasha haze",
+    "yasha hashe",
+    "white ray shrimp goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "stonogobiops-nematodes",
+   "base": "Stonogobiops nematodes goby",
+   "colour_term": "nematodes goby",
+   "match": [
+    "nematodes",
+    "hi fin",
+    "high fin",
+    "black-ray",
+    "blackray",
+    "filament-finned prawn goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cryptocentrus-cyanotaenia",
+   "base": "Cryptocentrus cyanotaenia goby",
+   "colour_term": "cyanotaenia goby",
+   "match": [
+    "cyanotaenia",
+    "lagoon shrimp goby",
+    "blue-lined shrimp goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cryptocentrus-leptocephalus",
+   "base": "Cryptocentrus leptocephalus goby",
+   "colour_term": "leptocephalus goby",
+   "match": [
+    "leptocephalus",
+    "pink spotted watchman",
+    "pink-speckled shrimpgoby",
+    "singapore shrimp goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ctenogobiops-tangaroai",
+   "base": "Ctenogobiops tangaroai goby",
+   "colour_term": "tangaroai goby",
+   "match": [
+    "tangaroai",
+    "tangaroa goby",
+    "tangaroa shrimp goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lotilia-graciliosa",
+   "base": "Lotilia graciliosa goby",
+   "colour_term": "graciliosa goby",
+   "match": [
+    "graciliosa",
+    "white cap goby",
+    "whitecap goby",
+    "white-cap goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
