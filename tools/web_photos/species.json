@@ -3201,6 +3201,21 @@
    "filters": "standard:Standard,green:Green,pink:Pink,rainbow:Rainbow"
   },
   {
+   "id": "caulastrea-echinulata",
+   "base": "Caulastrea echinulata coral",
+   "colour_term": "caulastrea echinulata",
+   "match": [
+    "echinulata",
+    "big pipe",
+    "caulastrea",
+    "caulastraea"
+   ],
+   "filters": "standard:Standard,green:Green",
+   "queries": {
+    "standard": "big pipe trumpet coral"
+   }
+  },
+  {
    "id": "scolymia-wellsii",
    "base": "Scolymia wellsi coral",
    "colour_term": "scolymia wellsi",
