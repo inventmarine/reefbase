@@ -1,0 +1,120 @@
+{
+  "id": "chelmon-rostratus",
+  "profile": "curated",
+  "scientific_name": "Chelmon rostratus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Copperband Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Beaked Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Beaked Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Copperband Butterfly",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Copperband",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218758,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chelmon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive",
+      "pest_control"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Copperband Butterflyfish"
+      ],
+      "summary": "Long-snouted butterflyfish from the western Pacific, prized for eating Aiptasia but often slow to accept prepared food after import.",
+      "description": "The copperband is the butterflyfish reef keepers buy to clear glass anemones (Aiptasia): its long, thin snout reaches into crevices where pests hide. That reputation has a cost, because many imported fish never learn to eat prepared food and slowly starve. In 2021 a University of Florida team working with Rising Tide Conservation reported raising it from egg to juvenile, after a 2016 study had only spawned it and kept the larvae alive for ten days. In the wild it lives from the Andaman Sea to the Ryukyu Islands and Australia, on coral reefs and rocky shores and also in estuaries and silty inner reefs, from 1 to 25 m. Adults are territorial and live alone or in monogamous pairs. It is one of three Chelmon species and is most often confused with the margined coralfish (Chelmon marginalis) and the blackfin coralfish (Chelmon muelleri).",
+      "care": "Suits an experienced keeper with a mature reef or fish-only tank of at least 450 litres, with plenty of live rock to pick at. Nearly every specimen sold is wild-collected; the captive-raised fish have gone to public aquariums. The usual failure is a fish that never takes prepared food and wastes away, so buy one you have seen eating frozen food at the shop, and quarantine it against white spot, velvet and Brooklynella. Keep one per tank, or a known pair; two unrelated copperbands fight.",
+      "feeding": "Offer small meals three or four times a day: frozen mysis, enriched brine shrimp and meaty marine mixes, and later small pellets. New fish often refuse everything except live food at first; live brine shrimp, blackworms, or an opened clam or mussel and mysis pressed into a rock crevice help start them. It also hunts worms and small crustaceans in the rock and eats Aiptasia, though some individuals ignore the pest when better food is offered.",
+      "behaviour": "Peaceful and somewhat shy with other fish, and easily outcompeted at feeding time by boisterous tankmates. It defends its space against other Chelmon and similar butterflyfishes. In a reef it is fairly safe with most stony corals, but it may pick at featherdusters and other tube worms, clam mantles and some fleshy LPS and zoanthid polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Borboleta-bicuda"
+      ],
+      "summary": "Peixe-borboleta de focinho longo do Pacífico ocidental, procurado por comer Aiptasia, mas que muitas vezes demora a aceitar ração após a importação.",
+      "description": "O copperband é o peixe-borboleta que muito aquarista compra para acabar com a Aiptasia: o focinho comprido e fino alcança as frestas onde a praga se esconde. Essa fama tem um preço, porque muitos exemplares importados nunca aprendem a comer alimento preparado e definham aos poucos. Em 2021 uma equipe da Universidade da Flórida, junto com a Rising Tide Conservation, relatou a criação da espécie do ovo até o juvenil; um estudo de 2016 tinha conseguido apenas a desova e larvas com dez dias de vida. Na natureza vive do mar de Andamão às ilhas Ryukyu e à Austrália, em recifes de coral e costões rochosos e também em estuários e recifes costeiros com sedimento, de 1 a 25 m. Os adultos são territoriais e vivem sozinhos ou em casais monogâmicos. É uma das três espécies de Chelmon e costuma ser confundido com Chelmon marginalis e Chelmon muelleri.",
+      "care": "Para aquaristas experientes, com aquário maduro (reef ou só de peixes) de pelo menos 450 litros e bastante rocha viva para beliscar. Quase todos os exemplares à venda são selvagens; os criados em cativeiro foram para aquários públicos. O fracasso mais comum é o peixe que nunca aceita alimento preparado e vai emagrecendo, então compre um que você viu comendo congelado na loja e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um por aquário, ou um casal já formado; dois copperbands sem vínculo brigam.",
+      "feeding": "Ofereça pequenas porções três ou quatro vezes por dia: mysis congelado, artêmia enriquecida, misturas marinhas cárneas e, depois, ração em grânulos pequenos. Peixes recém-chegados muitas vezes só aceitam alimento vivo no começo; artêmia viva, blackworm, ou um marisco ou mexilhão aberto e mysis apertado numa fresta da rocha ajudam a fazê-lo comer. Ele também caça vermes e pequenos crustáceos na rocha e come Aiptasia, mas alguns exemplares ignoram a praga quando há comida melhor.",
+      "behaviour": "Pacífico e um tanto tímido com outros peixes, e perde fácil a comida para colegas agitados. Defende seu espaço contra outros Chelmon e peixes-borboleta parecidos. No reef costuma respeitar a maioria dos corais duros, mas pode beliscar espirógrafos e outros vermes tubícolas, o manto de tridacnas e alguns LPS carnudos e zoantídeos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "parachaetodon-ocellatus",
+  "profile": "curated",
+  "scientific_name": "Parachaetodon ocellatus",
+  "authority": "(Cuvier, 1831)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Ocellate Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ocellate Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Eyespot Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Occulate Butterflyfish",
+      "lang": "en",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Peixe-borboleta-de-seis-espinhos",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 282012,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Parachaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "pest_control"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sixspine Butterflyfish"
+      ],
+      "summary": "The only species of its genus, a butterflyfish of sandy and silty coastal bottoms from Sri Lanka to Fiji, kept by some reefers to eat Aiptasia.",
+      "description": "The sixspine butterflyfish is the only member of the genus Parachaetodon. Unlike most butterflyfishes it lives away from rich coral, in pairs over flat sand or silt on coastal and inner reefs with scattered sponges, while adults can gather in large groups over open muddy bottoms in deeper water; juveniles sometimes shelter in seagrass in bays and lagoons. Its range runs from eastern India and Sri Lanka through South-East Asia to Fiji, north to the Ryukyu and Ogasawara Islands and south to Australia, at 5 to 40 m. It feeds on small bottom invertebrates and perhaps some sponge. In the hobby it is uncommon and very rare in Brazil; European reefers have filmed it clearing glass anemones (Aiptasia).",
+      "care": "Suits a keeper with some experience and a mature tank of at least 450 litres, with live rock and open sand. Nearly every specimen sold is wild-collected, although in 2015 a Thai government coastal fisheries research centre in Samut Sakhon reported raising it from spawning to settled juveniles. Most accept frozen food after a settling period; the usual problem is a new fish that eats too little at first, so offer small meals often and quarantine it against white spot, velvet and Brooklynella. Keep one, or a pair.",
+      "feeding": "Small meals three or four times a day: frozen mysis, enriched brine shrimp and marine mixes, then pellets and flake once it eats well. It picks at the rock and sand between meals and eats Aiptasia, which is no substitute for regular feeding.",
+      "behaviour": "Peaceful with other fish; two of its kind fight unless they are a pair. In a reef it is usually reported as fairly safe with stony corals, but it may pick at fleshy polyps, featherdusters and clam mantles."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-ocelado"
+      ],
+      "summary": "Única espécie do gênero, peixe-borboleta de fundos de areia e sedimento do Sri Lanka a Fiji, mantido por alguns aquaristas para comer Aiptasia.",
+      "description": "O peixe-borboleta-ocelado é o único representante do gênero Parachaetodon. Ao contrário da maioria dos peixes-borboleta, vive longe dos corais mais ricos, em casais sobre fundos planos de areia ou sedimento de recifes costeiros com esponjas espalhadas, e os adultos podem se juntar em grandes grupos sobre fundos lamosos abertos em águas mais fundas; os jovens às vezes se abrigam em pradarias de capim-marinho em baías e lagunas. Ocorre do leste da Índia e do Sri Lanka, pelo Sudeste Asiático, até Fiji, ao norte até as ilhas Ryukyu e Ogasawara e ao sul até a Austrália, de 5 a 40 m. Come pequenos invertebrados do fundo e talvez um pouco de esponja. No aquarismo é incomum e muito raro no Brasil; aquaristas europeus já filmaram a espécie limpando Aiptasia.",
+      "care": "Para quem já tem alguma experiência e um aquário maduro de pelo menos 450 litros, com rocha viva e áreas de areia aberta. Quase todos os exemplares à venda são selvagens, embora em 2015 um centro governamental de pesquisa pesqueira costeira em Samut Sakhon, na Tailândia, tenha relatado a criação da desova até juvenis assentados. A maioria aceita congelado depois de se ambientar; o problema comum é o peixe novo comer pouco no começo, então ofereça porções pequenas com frequência e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal.",
+      "feeding": "Pequenas porções três ou quatro vezes por dia: mysis congelado, artêmia enriquecida e misturas marinhas, depois ração em grânulos e flocos quando estiver comendo bem. Entre as refeições belisca a rocha e a areia e come Aiptasia, o que não substitui a alimentação regular.",
+      "behaviour": "Pacífico com outros peixes; dois da mesma espécie brigam, a não ser que sejam um casal. No reef costuma ser descrito como razoavelmente seguro com corais duros, mas pode beliscar pólipos carnudos, espirógrafos e o manto de tridacnas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
