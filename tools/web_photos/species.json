@@ -3375,6 +3375,47 @@
    "queries": {
     "cookies_n_cream": "Cookies n Cream montipora"
    }
+  },
+  {
+   "id": "tubastraea-aurea",
+   "base": "Tubastraea aurea sun coral",
+   "colour_term": "sun coral tubastraea",
+   "match": [
+    "tubastr",
+    "sun coral",
+    "sun polyp",
+    "aurea",
+    "tube coral",
+    "cup coral"
+   ],
+   "filters": "standard:Standard,yellow:Yellow"
+  },
+  {
+   "id": "tubastraea-coccinea",
+   "base": "Tubastraea coccinea",
+   "colour_term": "tubastraea coccinea",
+   "match": [
+    "coccinea",
+    "tubastr",
+    "sun coral",
+    "coral-sol",
+    "coral sol",
+    "cup coral"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tubastraea-micranthus",
+   "base": "Tubastraea micranthus black sun coral",
+   "colour_term": "black sun coral",
+   "match": [
+    "micranth",
+    "tubastr",
+    "black sun",
+    "black tube",
+    "sun coral"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

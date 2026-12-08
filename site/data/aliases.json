@@ -460,6 +460,41 @@
       "replaced_by": "homophyllia-bowerbanki",
       "since": "2026-12-08",
       "reason": "Acanthastrea bowerbanki is a former combination; WoRMS accepts Homophyllia bowerbanki."
+    },
+    "dendrophyllia-aurea": {
+      "replaced_by": "tubastraea-aurea",
+      "since": "2026-12-08",
+      "reason": "Dendrophyllia aurea is a former combination of Tubastraea aurea (WoRMS)."
+    },
+    "tubastraea-micrantha": {
+      "replaced_by": "tubastraea-micranthus",
+      "since": "2026-12-08",
+      "reason": "Tubastraea micrantha is an incorrect spelling of Tubastraea micranthus (WoRMS)."
+    },
+    "tubastraea-pedersenii": {
+      "replaced_by": "tubastraea-coccinea",
+      "since": "2026-12-08",
+      "reason": "Tubastraea pedersenii is a junior synonym of Tubastraea coccinea (WoRMS)."
+    },
+    "tubastraea-tenuilamellosa": {
+      "replaced_by": "tubastraea-coccinea",
+      "since": "2026-12-08",
+      "reason": "Tubastraea tenuilamellosa is a junior synonym of Tubastraea coccinea (WoRMS)."
+    },
+    "tubastrea-aurea": {
+      "replaced_by": "tubastraea-aurea",
+      "since": "2026-12-08",
+      "reason": "Misspelt genus: the accepted name is Tubastraea aurea (WoRMS)."
+    },
+    "tubastrea-micrantha": {
+      "replaced_by": "tubastraea-micranthus",
+      "since": "2026-12-08",
+      "reason": "Misspelt name: the accepted name is Tubastraea micranthus (WoRMS)."
+    },
+    "tubastrea-sp": {
+      "replaced_by": "tubastraea-sp",
+      "since": "2026-12-08",
+      "reason": "Misspelt genus: the accepted name is Tubastraea (WoRMS)."
     }
   }
 }
