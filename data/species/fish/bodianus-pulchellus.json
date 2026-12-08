@@ -1,0 +1,133 @@
+{
+  "id": "bodianus-pulchellus",
+  "profile": "curated",
+  "scientific_name": "Bodianus pulchellus",
+  "authority": "(Poey, 1860)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Spotfin Hogfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bodião",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Budião",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Gudião",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273540,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Bodianus"
+  },
+  "group": "fish",
+  "subgroup": "hogfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "cleaner"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cuban Hogfish"
+      ],
+      "summary": "Hardy western Atlantic hogfish whose range reaches southern Brazil. Grows to about 20 cm, eats shrimp, crabs and snails, and needs 470 L and a lid.",
+      "description": "In 2017 Rising Tide Conservation and the University of Florida announced that they had reared the Cuban hogfish in captivity for the first time. Earlier attempts had produced eggs but no young; their first two batches of larvae gave 2 and then 26 juveniles. The species ranges from South Carolina and Bermuda through the Gulf of Mexico and the Caribbean to Santa Catarina in southern Brazil, and it has also been recorded at São Tomé in the Gulf of Guinea. Adults live on coral and rocky reefs, mostly between 15 and 24 metres but recorded down to 120 metres, and feed on crabs, shrimp, snails and other small shelled animals. A dominant male holds a territory with several females. Juveniles act as cleaners and pick parasites off other fish. For aquarists it is a hardy hogfish that stays smaller than its neighbour on the same reefs, the Spanish hogfish (Bodianus rufus), with which it sometimes hybridises.",
+      "care": "Suits a keeper with a large, stable tank: at least 470 litres for an adult, with caves in solid rockwork to sleep in and open water to cruise. It is hardy and eats well. What most often goes wrong is the clean-up crew: shrimp, small crabs and snails disappear once it has settled. It has been reared in a research centre, but the fish sold are wild-collected. Hogfish jump, so cover the tank with a tight lid. Keep one per tank unless the system is very large, and choose robust tankmates too big to be swallowed.",
+      "feeding": "Feed meaty foods two or three times a day: frozen mysis and krill, chopped shrimp, squid and mussel, and sinking pellets. It eats eagerly and can push shy fish aside at feeding time, so spread the food around the tank.",
+      "behaviour": "Semi-aggressive: it usually ignores fish its own size or larger but asserts itself at feeding time and towards newer or smaller tankmates. Corals are left alone; crustaceans, snails and worms are hunted. Young fish may try to clean their tankmates. All start as females, and in the wild one male keeps a group of females; two males in a tank fight. Captive rearing has been achieved at a research centre, not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-cubano"
+      ],
+      "summary": "Bodião resistente do Atlântico ocidental que chega ao sul do Brasil. Cresce até uns 20 cm, come camarões, caranguejos e caramujos e pede 470 L e tampa.",
+      "description": "Em 2017 a Rising Tide Conservation e a Universidade da Flórida anunciaram a primeira criação em cativeiro do bodião-cubano. Tentativas anteriores tinham conseguido ovos, mas nenhum filhote; os dois primeiros lotes de larvas deram 2 e depois 26 juvenis. A espécie vai da Carolina do Sul e das Bermudas, pelo golfo do México e o Caribe, até Santa Catarina, no sul do Brasil, e também já foi registrada em São Tomé, no golfo da Guiné. Os adultos vivem em recifes de coral e de rocha, quase sempre entre 15 e 24 metros, mas com registros até 120 metros, e comem caranguejos, camarões, caramujos e outros bichos de concha. Um macho dominante defende um território com várias fêmeas. Os jovens trabalham como limpadores e tiram parasitas de outros peixes. No aquário marinho é um bodião resistente que fica menor que o vizinho dos mesmos recifes, o bodião-papagaio (Bodianus rufus), com quem às vezes hibridiza.",
+      "care": "Indicado para quem tem um aquário grande e estável: pelo menos 470 litros para um adulto, com tocas em rocha firme para dormir e água livre para nadar. É resistente e come bem. O que mais dá errado é a equipe de limpeza: camarões, caranguejos pequenos e caramujos somem depois que ele se adapta. Já foi criado num centro de pesquisa, mas os peixes à venda são selvagens. Bodiões pulam, então use tampa bem fechada. Mantenha um por aquário, a não ser em sistemas muito grandes, e escolha colegas robustos e grandes demais para serem engolidos.",
+      "feeding": "Ofereça alimento cárneo duas ou três vezes por dia: mysis e krill congelados, camarão, lula e mexilhão picados e ração afundante em grânulos. Come com vontade e pode afastar peixes tímidos na hora da comida, por isso espalhe o alimento pelo aquário.",
+      "behaviour": "Semiagressivo: costuma ignorar peixes do mesmo tamanho ou maiores, mas se impõe na hora da comida e com colegas novos ou menores. Não mexe em corais; caça crustáceos, caramujos e vermes. Os jovens podem tentar limpar os colegas de aquário. Todos nascem fêmeas, e na natureza um macho mantém um grupo de fêmeas; dois machos no mesmo aquário brigam. A criação em cativeiro foi feita num centro de pesquisa, não em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "bodianus-pulchellus-hero-01",
+      "role": "hero",
+      "file": "media/bodianus-pulchellus/hero-01-1776c041.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Cuban hogfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-cubano nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

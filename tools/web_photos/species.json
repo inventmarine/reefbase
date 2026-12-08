@@ -3452,6 +3452,116 @@
     "yellow": "Dendronephthya carnation tree coral",
     "white": "Dendronephthya carnation tree coral"
    }
+  },
+  {
+   "id": "bodianus-anthioides",
+   "base": "Bodianus anthioides hogfish",
+   "colour_term": "bodianus anthioides",
+   "match": [
+    "anthioides",
+    "lyretail hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-axillaris",
+   "base": "Bodianus axillaris hogfish",
+   "colour_term": "bodianus axillaris",
+   "match": [
+    "axillaris",
+    "axilspot hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-bilunulatus",
+   "base": "Bodianus bilunulatus hogfish",
+   "colour_term": "bodianus bilunulatus",
+   "match": [
+    "bilunulatus",
+    "saddleback hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-bimaculatus",
+   "base": "Bodianus bimaculatus hogfish",
+   "colour_term": "bodianus bimaculatus",
+   "match": [
+    "bimaculatus",
+    "yellow candy hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-diana",
+   "base": "Bodianus diana hogfish",
+   "colour_term": "bodianus diana",
+   "match": [
+    "diana",
+    "red diana hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-mesothorax",
+   "base": "Bodianus mesothorax hogfish",
+   "colour_term": "bodianus mesothorax",
+   "match": [
+    "mesothorax",
+    "coral hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-perditio",
+   "base": "Bodianus perditio hogfish",
+   "colour_term": "bodianus perditio",
+   "match": [
+    "perditio",
+    "golden spot hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-pulchellus",
+   "base": "Bodianus pulchellus hogfish",
+   "colour_term": "bodianus pulchellus",
+   "match": [
+    "pulchellus",
+    "cuban hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-rufus",
+   "base": "Bodianus rufus hogfish",
+   "colour_term": "bodianus rufus",
+   "match": [
+    "rufus",
+    "spanish hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-sepiacaudus",
+   "base": "Bodianus sepiacaudus hogfish",
+   "colour_term": "bodianus sepiacaudus",
+   "match": [
+    "sepiacaudus",
+    "candy striped hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "bodianus-speciosus",
+   "base": "Bodianus speciosus hogfish",
+   "colour_term": "bodianus speciosus",
+   "match": [
+    "speciosus",
+    "blackbar hogfish"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
   }
  ]
 }
