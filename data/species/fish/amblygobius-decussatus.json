@@ -1,0 +1,104 @@
+{
+  "id": "amblygobius-decussatus",
+  "profile": "curated",
+  "scientific_name": "Amblygobius decussatus",
+  "authority": "(Bleeker, 1855)",
+  "rank": "species",
+  "worms_aphia_id": 278651,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Orange-striped Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crosshatch Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange-lined Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amblygobius"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orangemarked Goby"
+      ],
+      "summary": "Small sand-sifting goby from silty Pacific lagoons; it needs a mature sand bed full of tiny life to stay fed and is kept singly or as a pair.",
+      "description": "Most sand-sifting gobies live on clean coral sand, but this one is at home in mud. It lives on silty bottoms of sheltered bays, lagoons and inner reefs in the western Pacific, from the Philippines and the Yaeyama Islands of southern Japan to New Caledonia and the Great Barrier Reef, between about 3 and 25 metres. Rather than digging a home of its own, it shelters in the vertical, tube-like burrow of some other invertebrate. It feeds like its larger relative the sleeper banded goby, Amblygobius phalaena: it takes in mouthfuls of sediment, keeps the small invertebrates and organic matter and lets the rest fall out. For reef keepers it is a sand sifter that stays at around 10 cm, small enough for a medium tank. It is easily confused with other Amblygobius species and with the sleeper gobies of the genus Valenciennea.",
+      "care": "Suits keepers with a well-established reef of 100 litres or more and a deep bed of fine to medium sand with plenty of small life in it. Every fish sold is wild-collected. Like other sand sifters it often starves in new or very clean tanks, where the sand holds too little to eat, so add it to a tank that has run for months, ideally one with a refugium, and make sure it takes frozen food. Keep one, or a mated pair; two unpaired adults fight. It jumps, so a tight lid is needed.",
+      "feeding": "Picks small worms, crustaceans and organic matter out of the sand and takes some algae as well. Feed two or three times a day with small frozen foods such as mysis and brine shrimp, a mixed meaty food and small sinking pellets or flakes, and add an algae-based food now and then. The food has to reach the bottom before faster fish take it.",
+      "behaviour": "Peaceful with other fish and harmless to corals and invertebrates, apart from the tiny animals in the sand. It spends the day working the sand near its shelter. It is territorial towards its own kind and other small sand sifters, except for a mate, and a pair can share one tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Orangemarked Goby"
+      ],
+      "summary": "Pequeno góbio peneirador de lagunas lodosas do Pacífico; precisa de areia madura cheia de vida para se alimentar e vive sozinho ou em casal.",
+      "description": "A maioria dos góbios peneiradores vive em areia coralina limpa, mas este se sente em casa no lodo. Habita fundos lodosos de baías abrigadas, lagunas e recifes internos do Pacífico ocidental, das Filipinas e das ilhas Yaeyama, no sul do Japão, até a Nova Caledônia e a Grande Barreira de Corais, entre cerca de 3 e 25 metros. Em vez de cavar a própria casa, ele se abriga na toca vertical, em forma de tubo, de algum outro invertebrado. Come como o seu parente maior, o Amblygobius phalaena: abocanha o sedimento, fica com os pequenos invertebrados e a matéria orgânica e solta o resto. Para o aquarista, é um peneirador que fica em torno de 10 cm, pequeno o bastante para um aquário médio. É facilmente confundido com outras espécies de Amblygobius e com os góbios do gênero Valenciennea.",
+      "care": "Indicado para quem tem um aquário marinho bem estabelecido, de 100 litros ou mais, com um leito profundo de areia fina a média e cheio de pequenos organismos. Todos os exemplares à venda são selvagens. Como outros peneiradores, costuma morrer de fome em aquários novos ou muito limpos, onde a areia tem pouco para comer. Coloque-o num aquário montado há meses, de preferência com refúgio, e confirme que ele aceita comida congelada. Mantenha um, ou um casal formado; dois adultos sem par brigam. Ele salta, então é preciso tampa bem fechada.",
+      "feeding": "Cata pequenos vermes, crustáceos e matéria orgânica na areia e também come um pouco de alga. Alimente duas ou três vezes ao dia com congelados pequenos, como mysis e artêmia, um mix carnívoro e ração afundante pequena ou flocos, e de vez em quando um alimento à base de algas. A comida precisa chegar ao fundo antes que peixes mais rápidos a peguem.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados, exceto os bichinhos da areia. Passa o dia peneirando a areia perto do abrigo. É territorial com outros da mesma espécie e com outros peneiradores pequenos, exceto o par, e um casal pode dividir o mesmo aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
