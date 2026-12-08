@@ -3452,6 +3452,219 @@
     "yellow": "Dendronephthya carnation tree coral",
     "white": "Dendronephthya carnation tree coral"
    }
+  },
+  {
+   "id": "coris-atlantica",
+   "base": "Coris atlantica wrasse",
+   "colour_term": "coris atlantica",
+   "match": [
+    "atlantica",
+    "julis"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "coris-aygula",
+   "base": "Coris aygula wrasse",
+   "colour_term": "coris aygula",
+   "match": [
+    "clown coris",
+    "twinspot",
+    "twin spot",
+    "aygula"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "coris-formosa",
+   "base": "Allocoris formosa wrasse",
+   "colour_term": "allocoris formosa",
+   "match": [
+    "formosa",
+    "queen coris",
+    "african coris"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "coris-gaimard",
+   "base": "Coris gaimard wrasse",
+   "colour_term": "coris gaimard",
+   "match": [
+    "gaimard",
+    "red coris",
+    "yellowtail coris",
+    "clown wrasse"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "gomphosus-caeruleus",
+   "base": "Gomphosus caeruleus wrasse",
+   "colour_term": "gomphosus caeruleus",
+   "match": [
+    "caeruleus",
+    "green bird",
+    "birdnose"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "gomphosus-varius",
+   "base": "Gomphosus varius wrasse",
+   "colour_term": "gomphosus varius",
+   "match": [
+    "bird wrasse",
+    "birdmouth",
+    "varius"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "hologymnosus-doliatus",
+   "base": "Hologymnosus doliatus wrasse",
+   "colour_term": "hologymnosus doliatus",
+   "match": [
+    "doliatus",
+    "ring wrasse",
+    "pastel ring",
+    "longface"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "hologymnosus-rhodonotus",
+   "base": "Hologymnosus rhodonotus wrasse",
+   "colour_term": "hologymnosus rhodonotus",
+   "match": [
+    "rhodonotus",
+    "candy cane"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-amblycephalum",
+   "base": "Thalassoma amblycephalum wrasse",
+   "colour_term": "thalassoma amblycephalum",
+   "match": [
+    "amblycephalum",
+    "blunthead",
+    "two-tone",
+    "twotone",
+    "bicolor"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-bifasciatum",
+   "base": "Thalassoma bifasciatum wrasse",
+   "colour_term": "thalassoma bifasciatum",
+   "match": [
+    "bluehead",
+    "blue head",
+    "bifasciatum"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-hardwicke",
+   "base": "Thalassoma hardwicke wrasse",
+   "colour_term": "thalassoma hardwicke",
+   "match": [
+    "hardwicke",
+    "hardwick",
+    "sixbar",
+    "six bar"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-hebraicum",
+   "base": "Thalassoma hebraicum wrasse",
+   "colour_term": "thalassoma hebraicum",
+   "match": [
+    "hebraicum",
+    "goldbar",
+    "gold bar"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-jansenii",
+   "base": "Thalassoma jansenii wrasse",
+   "colour_term": "thalassoma jansenii",
+   "match": [
+    "jansenii",
+    "jansen"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-lucasanum",
+   "base": "Thalassoma lucasanum wrasse",
+   "colour_term": "thalassoma lucasanum",
+   "match": [
+    "cortez",
+    "paddlefin",
+    "lucasanum"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-lunare",
+   "base": "Thalassoma lunare wrasse",
+   "colour_term": "thalassoma lunare",
+   "match": [
+    "lunar",
+    "moon wrasse",
+    "lunare"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-lutescens",
+   "base": "Thalassoma lutescens wrasse",
+   "colour_term": "thalassoma lutescens",
+   "match": [
+    "banana",
+    "sunset",
+    "lutescens"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-newtoni",
+   "base": "Thalassoma newtoni wrasse",
+   "colour_term": "thalassoma newtoni",
+   "match": [
+    "newtoni",
+    "newton"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-quinquevittatum",
+   "base": "Thalassoma quinquevittatum wrasse",
+   "colour_term": "thalassoma quinquevittatum",
+   "match": [
+    "fivestripe",
+    "five stripe",
+    "pinkface",
+    "quinquevittatum"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "thalassoma-rueppellii",
+   "base": "Thalassoma rueppellii wrasse",
+   "colour_term": "thalassoma rueppellii",
+   "match": [
+    "rueppellii",
+    "klunzinger",
+    "rueppell",
+    "klunzingeri"
+   ],
+   "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
   }
  ]
 }

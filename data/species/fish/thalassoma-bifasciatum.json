@@ -1,0 +1,126 @@
+{
+  "id": "thalassoma-bifasciatum",
+  "profile": "curated",
+  "scientific_name": "Thalassoma bifasciatum",
+  "authority": "(Bloch, 1791)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Bluehead",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue-headed Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Head Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 159786,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Thalassoma"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "cleaner",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluehead Wrasse"
+      ],
+      "summary": "Hardy, restless Caribbean wrasse whose young clean other fish. Needs 400 litres, a tight lid and care with small shrimp.",
+      "description": "On western Atlantic reefs this is a working fish: small initial-phase blueheads set up cleaning stations and pick parasites and dead tissue off larger reef fish. It lives from Bermuda and Florida through the Gulf of Mexico and the Caribbean to northern South America, on reefs, in inshore bays and over seagrass, often in large schools that feed on plankton and small bottom animals. Its reproduction is unusual. All fish start as females, some are born male, and the largest fish become terminal males that hold a spawning site on the reef and spawn there with many females a day, around midday and all year round; smaller fish spawn in groups. The larvae drift for six to eight weeks and then settle into the sand to change into juveniles. Do not confuse it with the bluehead fairy wrasse (Cirrhilabrus cyanopleura) or with Thalassoma amblycephalum, which is also called bluehead wrasse in Australia.",
+      "care": "Hardy and easy to feed, but not a fish for a small tank: give it at least 400 litres and 120 cm length, open swimming room and rockwork with caves. Every specimen sold is wild-collected. It sleeps in the rockwork and dives into the sand when frightened, so a sand bed helps. The most common loss is a jump, so the tank needs a tight lid with no gaps. Keep one terminal male per tank; it can be kept with a few smaller fish of its kind only in large systems. Wild adults reach 25 cm, though most stay well below that.",
+      "feeding": "Feed three to five small meals a day: thawed mysis, enriched brine shrimp, chopped seafood, frozen mixes, pellets and flake. It eats from the first day and competes hard at feeding time, so make sure slower tankmates get their share.",
+      "behaviour": "Semi-aggressive and always moving. It bullies small, slow fish and fights with its own kind, especially males. Corals are safe, but small shrimp, crabs and worms are food. Small specimens may try to clean their tankmates. All fish start as females, and the dominant one takes about a month to change into a terminal male. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião de cabeça azul"
+      ],
+      "summary": "Bodião caribenho resistente e agitado, cujos jovens limpam outros peixes. Precisa de 400 litros, tampa fechada e cuidado com camarões.",
+      "description": "Nos recifes do Atlântico ocidental este peixe trabalha: os pequenos na fase inicial montam estações de limpeza e tiram parasitas e tecido morto de peixes maiores. Vive das Bermudas e da Flórida, passando pelo golfo do México e pelo Caribe, até o norte da América do Sul, em recifes, baías costeiras e bancos de capim marinho, muitas vezes em grandes cardumes que comem plâncton e pequenos animais do fundo. Sua reprodução é incomum. Todos começam como fêmeas, alguns já nascem machos, e os maiores viram machos terminais, que ocupam um ponto de desova no recife e ali desovam com muitas fêmeas por dia, perto do meio-dia e o ano todo; os menores desovam em grupo. As larvas ficam de seis a oito semanas no plâncton e depois se enterram na areia para virar juvenis. Não confunda com o bodião-fada de cabeça azul (Cirrhilabrus cyanopleura) nem com o Thalassoma amblycephalum, que na Austrália também é chamado de bluehead wrasse.",
+      "care": "Resistente e fácil de alimentar, mas não é peixe para aquário pequeno: dê pelo menos 400 litros e 120 cm de comprimento, espaço livre para nadar e rochas com tocas. Todos os exemplares à venda são selvagens. Dorme na rocha e se enterra na areia quando se assusta, por isso um leito de areia ajuda. A perda mais comum é o salto, então o aquário precisa de tampa bem fechada, sem frestas. Mantenha um macho terminal por aquário; vários da espécie juntos só em sistemas grandes. Na natureza os adultos chegam a 25 cm, mas a maioria fica bem abaixo disso.",
+      "feeding": "Ofereça de três a cinco refeições pequenas por dia: mysis descongelado, artêmia enriquecida, frutos do mar picados, misturas congeladas, ração em grânulos e flocos. Come desde o primeiro dia e disputa a comida, então garanta que os peixes mais lentos também recebam.",
+      "behaviour": "Semi-agressivo e sempre em movimento. Persegue peixes pequenos e lentos e briga com os da própria espécie, principalmente entre machos. Não mexe em corais, mas camarões pequenos, caranguejos e vermes viram comida. Exemplares pequenos podem tentar limpar os companheiros. Todos começam como fêmeas, e o dominante leva cerca de um mês para virar macho terminal. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "thalassoma-bifasciatum-hero-01",
+      "role": "hero",
+      "file": "media/thalassoma-bifasciatum/hero-01-4fe6c141.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female bluehead wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião de cabeça azul nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

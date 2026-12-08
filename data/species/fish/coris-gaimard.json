@@ -1,0 +1,132 @@
+{
+  "id": "coris-gaimard",
+  "profile": "curated",
+  "scientific_name": "Coris gaimard",
+  "authority": "(Quoy & Gaimard, 1824)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Yellowtail Coris",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Clown Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gaimard Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218960,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Coris"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 38,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "conspecific_aggressive",
+      "pest_control"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Coris Wrasse"
+      ],
+      "summary": "Large sand-sleeping wrasse that changes completely as it grows. Needs 750 litres, a deep fine sand bed, a tight lid and no small shrimp or snails.",
+      "description": "The juvenile and the adult look like two different species, and many buyers of a small juvenile do not expect what it turns into. In the wild it lives alone over mixed coral, sand and rubble on outer reef flats, in lagoons and on seaward reefs down to about 50 metres, turning over debris for molluscs, crabs and hermit crabs. Its range covers the Pacific from Christmas and Cocos-Keeling islands in the eastern Indian Ocean to the Society and Tuamotu islands, north to Japan and Hawaii and south to Australia. In the rest of the Indian Ocean the African coris (Allocoris cuvieri) takes its place, and the two are often mixed up; young fish are also confused with the young formosa wrasse (Allocoris formosa). Keepers like it as a bold, hardy fish that hunts bristleworms, but at up to 40 cm it belongs only in very large systems. A Hawaiian hatchery raised it in captivity in 2019.",
+      "care": "For an experienced keeper with a tank of at least 750 litres and a long footprint, open rockwork and a deep bed of fine sand, at least 8 cm, where it buries itself every night and whenever it is frightened. New arrivals often stay under the sand for several days. Nearly every fish sold is wild-collected; captive-bred ones have been offered only in tiny numbers. What most often goes wrong is buying a small juvenile for a reef tank: as it grows it flips loose rock and frags and eats ornamental shrimp, crabs, snails, small urchins and worms. It jumps, so cover the tank tightly. Keep one per tank.",
+      "feeding": "A meat eater that takes food readily. Offer two or three meals a day of thawed mysis, enriched brine shrimp, chopped shrimp, clam and mussel, plus sinking pellets. Shell-on foods such as small whole shrimp match what it hunts on the reef.",
+      "behaviour": "Semi-aggressive. Juveniles are shy, but adults become bold and push around smaller, peaceful fish and other wrasses, and two in one tank fight. It does not eat corals, but adults move rock and topple frags while hunting. All fish start as females and the largest become males. Wild fish spawn in pairs; captive breeding has been done in a commercial hatchery, not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-coris-vermelho"
+      ],
+      "summary": "Bodião grande que dorme na areia e muda totalmente ao crescer. Precisa de 750 litros, areia fina funda, tampa e nada de camarões ou caramujos pequenos.",
+      "description": "Filhote e adulto parecem espécies diferentes, e muita gente que compra um filhote pequeno não espera o que ele vai virar. Na natureza vive sozinho sobre corais, areia e cascalho em platôs de recife externo, lagoas e recifes expostos até cerca de 50 metros, revirando detritos atrás de moluscos, caranguejos e ermitões. Ocorre no Pacífico, das ilhas Christmas e Cocos-Keeling, no leste do Índico, até as ilhas da Sociedade e Tuamotu, ao norte até o Japão e o Havaí e ao sul até a Austrália. No restante do Índico seu lugar é ocupado pelo Allocoris cuvieri, e os dois costumam ser confundidos; os filhotes também são confundidos com os do bodião-formosa (Allocoris formosa). Aquaristas gostam dele por ser ousado, resistente e caçar vermes-de-fogo, mas com até 40 cm só cabe em sistemas muito grandes. Uma criação no Havaí conseguiu reproduzi-lo em cativeiro em 2019.",
+      "care": "Para aquaristas com experiência e um aquário de pelo menos 750 litros, com base comprida, rochas abertas e uma camada funda de areia fina, de no mínimo 8 cm, onde se enterra toda noite e sempre que se assusta. Recém-chegados costumam ficar dias embaixo da areia. Quase todos os exemplares à venda são selvagens; peixes de criação apareceram só em quantidades mínimas. O que mais dá errado é comprar um filhote pequeno para um aquário de recife: ao crescer ele vira rochas soltas e frags e come camarões ornamentais, caranguejos, caramujos, ouriços pequenos e vermes. Pula, então mantenha o aquário bem tampado. Mantenha um por aquário.",
+      "feeding": "Carnívoro que aceita comida com facilidade. Ofereça duas ou três refeições por dia de mysis descongelado, artêmia enriquecida, camarão, marisco e mexilhão picados, além de ração afundante em grânulos. Alimentos com casca, como camarões pequenos inteiros, lembram o que ele caça no recife.",
+      "behaviour": "Semiagressivo. Os filhotes são tímidos, mas os adultos ficam ousados, empurram peixes menores e pacíficos e outros bodiões, e dois no mesmo aquário brigam. Não come corais, mas os adultos movem rochas e derrubam frags enquanto caçam. Todos nascem fêmeas e os maiores viram machos. Na natureza desovam em pares; a reprodução em cativeiro foi feita numa criação comercial, não em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "coris-gaimard-hero-01",
+      "role": "hero",
+      "file": "media/coris-gaimard/hero-01-f0200583.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female red coris wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-coris-vermelho nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

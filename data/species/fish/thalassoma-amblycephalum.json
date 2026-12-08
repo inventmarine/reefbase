@@ -1,0 +1,133 @@
+{
+  "id": "thalassoma-amblycephalum",
+  "profile": "curated",
+  "scientific_name": "Thalassoma amblycephalum",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Bluntheaded Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two-tone Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Rainbow Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blunt Head Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 212216,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Thalassoma"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blunthead Wrasse"
+      ],
+      "summary": "Small, fast Thalassoma that picks plankton in open water. Needs 400 litres, a tight lid and care with small shrimp.",
+      "description": "Few wrasses cover as much ocean: this one lives from Somalia and South Africa across the Indian Ocean and the western Pacific to the Line, Marquesas and Tuamotu islands, north to southern Japan and south to northern New Zealand and Lord Howe Island. On the reef it gathers in loose groups over shallow lagoons, reef flats and seaward slopes, mostly in the top 15 metres, and feeds mainly on small crustaceans drifting in the plankton. Spawning happens at dusk in the water above the reef. Juveniles have been seen sheltering among the tentacles of sea anemones. For reef keepers it is a tireless swimmer that keeps the upper and middle water busy, and at about 16 cm it stays smaller than the sixbar or goldbar wrasses. The colourful males are sometimes mixed up with the Cortez rainbow wrasse (Thalassoma lucasanum).",
+      "care": "Suits a keeper with some experience and a tank of at least 400 litres and 120 cm length, with open water above rockwork that has caves and crevices. Every specimen sold is wild-collected. Like other Thalassoma it rests in the rockwork at night and dives into the sand when frightened, so a sand bed helps. The most common loss is a jump: keep a tight lid or mesh cover with no gaps. Keep one per tank unless the tank is very large, and add it after the peaceful, slow fish so they settle first.",
+      "feeding": "A plankton eater with a fast metabolism: offer three to five small meals a day. It takes thawed mysis, enriched brine shrimp, copepods, fine frozen mixes, small pellets and flake without fuss. Thin fish recover quickly with frequent feeding.",
+      "behaviour": "Semi-aggressive: it chases smaller, slower fish and its own kind, and two males fight. Corals are safe, but small ornamental shrimp and tiny crustaceans may be eaten. All fish start as females, and a dominant fish can turn into a male with brighter colours. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião de cabeça rombuda"
+      ],
+      "summary": "Thalassoma pequeno e rápido que caça plâncton em águas abertas. Precisa de 400 litros, tampa bem fechada e cuidado com camarões pequenos.",
+      "description": "Poucos bodiões ocupam uma área tão grande: vive da Somália e da África do Sul, atravessando o Índico e o Pacífico ocidental, até as ilhas Line, Marquesas e Tuamotu, ao norte até o sul do Japão e ao sul até o norte da Nova Zelândia e a ilha Lord Howe. No recife forma grupos soltos sobre lagoas rasas, platôs recifais e encostas externas, quase sempre nos primeiros 15 metros, e se alimenta sobretudo de pequenos crustáceos do plâncton. A desova acontece ao entardecer, na coluna d'água acima do recife. Já foram vistos juvenis abrigados entre os tentáculos de anêmonas. Para o aquarista, é um nadador incansável que movimenta o meio e o alto do aquário, e com cerca de 16 cm fica menor que o bodião de seis faixas ou o de barra dourada. Os machos coloridos às vezes são confundidos com o Thalassoma lucasanum.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário de pelo menos 400 litros e 120 cm de comprimento, com água livre acima de rochas com tocas e frestas. Todos os exemplares à venda são selvagens. Como os outros Thalassoma, passa a noite na rocha e se enterra na areia quando se assusta, por isso um leito de areia ajuda. A perda mais comum é o salto: use tampa ou tela bem fechada, sem frestas. Mantenha um por aquário, a não ser em sistemas muito grandes, e coloque-o depois dos peixes calmos e lentos, para que eles se ambientem antes.",
+      "feeding": "Come plâncton e tem metabolismo rápido: ofereça de três a cinco refeições pequenas por dia. Aceita sem problema mysis descongelado, artêmia enriquecida, copépodes, misturas congeladas finas, ração em grânulos pequenos e flocos. Peixes magros se recuperam rápido com alimentação frequente.",
+      "behaviour": "Semi-agressivo: persegue peixes menores e mais lentos e os da própria espécie, e dois machos brigam. Não mexe em corais, mas pode comer camarões ornamentais pequenos e crustáceos miúdos. Todos nascem fêmeas, e um peixe dominante pode virar macho, com cores mais fortes. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "thalassoma-amblycephalum-hero-01",
+      "role": "hero",
+      "file": "media/thalassoma-amblycephalum/hero-01-26ba75cc.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female blunthead wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião de cabeça rombuda nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
