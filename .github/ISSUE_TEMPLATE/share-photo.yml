@@ -1,0 +1,59 @@
+name: Share a photo
+description: A photo you took of an animal or coral in your own tank, for its ReefBase page.
+title: "Photo: "
+labels: ["photo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing. Every photo is checked by a person before it appears on ReefBase, and accepted photos are published under the name you give below. The full terms are on the [contribute page](https://inventmarine.github.io/reefbase/#/contribute).
+
+        **The photo you attach here is public on GitHub as soon as you submit this form.** If your camera stores your location in photos, remove it before attaching.
+  - type: input
+    id: species
+    attributes:
+      label: Species
+      description: The ReefBase page address, the species id (the last part of the address) or the scientific name.
+      placeholder: https://inventmarine.github.io/reefbase/#/s/amphiprion-ocellaris
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photo
+      description: Drag the photo into this box, or paste it. One animal or one coral colony per photo; you can attach several photos of the same species. At least 1200 px on the short side if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: lighting
+    attributes:
+      label: Lighting
+      options:
+        - Daylight or white light
+        - Blue or actinic light
+        - Mixed or not sure
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit name
+      description: The name shown under the photo. Your real name, a nickname or your GitHub username.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: Variant or colour form, age, anything else we should know.
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I took this photo myself, or the photographer allowed me to share it under these terms. It is not a store or website photo.
+          required: true
+        - label: I license this photo to everyone under CC BY 4.0, credited to the name above. ReefBase may crop, resize and compress it, or decline it.
+          required: true
