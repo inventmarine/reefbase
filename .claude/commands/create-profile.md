@@ -62,7 +62,7 @@ Decide every structured field from the evidence plus your own knowledge of the s
 - Never create a variant record without its own hero photo in `media`. The site must never show a text-only variant
   (a name and a summary with no photo). Juveniles, sexes, colour forms and localities without a photo go in the species
   text and, when there are at least 2 good web photos, as a chip in the Variants carousel (step 6), never in `variants`.
-  Named zoanthid strains are the only exception (see step 6). When a photo-less variant turns up in an existing record,
+  Named zoanthid and Acropora strains are the only exceptions (see step 6). When a photo-less variant turns up in an existing record,
   remove it and alias its id to the species in `site/data/aliases.json`.
 - Variants use the name hobbyists search for: a generic phenotype name (black, snowflake, misbar, longfin...) or an
   established hobby nickname (Black Ice, Frostbite, Lightning, Forest Fire). Drop ® and ™, shop or breeder prefixes,
@@ -220,6 +220,18 @@ c. **No search budget left?** The product photos on the store pages that sell th
    can stand in: put them in the curated list with `thumb` (a small image URL) instead of `tbn`, keeping `page`,
    `site` and `title` for attribution. Drop combo packs, duplicates, circle-cropped or vignetted product shots and photos that don't show the strain's polyps.
 
+### Acropora is managed by strain too
+
+Acropora strains follow the zoanthid rules above (c0, b, c), with these differences:
+
+- A strain is a `morph` variant on the **species** it is sold as (Royal Flush on `acropora-millepora`, Cherry Bomb
+  on `acropora-tenuis`); a strain whose species the trade does not agree on goes on the genus record `acropora-sp`.
+  They are listed by species on `#/acropora-strains`.
+- The scraped catalogs give few names used by 2+ stores (most SPS listings come from one store), so the strain list
+  is a shortlist of hobby-wide names drafted from the dumps and trimmed by the user.
+- Search queries are "<strain> <epithet> acropora" ("<strain> acropora" for genus-level strains and names that already
+  carry the nickname, such as "Oregon Blue Tort").
+
 ## 7. Videos
 
 Follow `tools/videos/README.md`: search with `tools/videos/search.py` (3 to 5 SerpApi searches, key in `SERP_API_KEY`,
@@ -290,6 +302,7 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Style-source photos of anthias, corals and anemones have blue-water or blue-lit black backgrounds, so they are not usable as style references.
 - The Gemini project has a monthly spend cap. HTTP 429 "rate-limited to prevent exceeding its monthly spending cap" means the cap is reached.
 - Photos supplied as references are never edited, cropped, flipped or de-watermarked into catalog images. They are only used as `--subject-ref`, and the published image is a new generation that passes the near-copy check.
+- Named Acropora strains are variants of their species record (genus record `acropora-sp` when the species is unsettled); see step 6, "Acropora is managed by strain too". They get no AI image either.
 - Named zoanthid strains (*Zoanthus*, *Palythoa*) are variants of the genus record (see step 6, "Zoanthids are managed by strain"). They get no AI image; `media` only holds the owner's own photo of that strain (credit, CC BY 4.0). The variant page shows the strain's web photos under it. A known strain originator goes in the variant's `originator {name, url}`. Variant slugs equal the web-photo morph ids with `_` replaced by `-`. People Eater strains are *Palythoa*.
 - `protopalythoa-sp` was published before WoRMS's *Palythoa* name was applied, so it keeps its id and holds *Palythoa* sp.
 - The merged dump can be out of step with the published data, so `build_temp_data.py` may drop published ids and fail `update_api.py`. Then splice the curated record into its `site/data/<group>.json` (replacing the record with the same id, sorted by display name) and run `update_api.py`.

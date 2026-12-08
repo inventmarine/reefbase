@@ -108,5 +108,60 @@
       "colour": "Raminhos rosa-claros a marrom-rosados com tentáculos cinza de dia; linhagens de aquário são rosa e verdes."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-microclados--strawberry-shortcake",
+      "kind": "morph",
+      "colors": [
+        "pink",
+        "green",
+        "teal",
+        "cream",
+        "red"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Strawberry Shortcake Acropora"
+          ],
+          "summary": "Pink to red corallites over a cream, pale green or neon green base, usually with teal to blue-green branch tips.",
+          "description": "Photos vary a lot: many show a pale cream to pinkish colony speckled with pink-red corallites and teal tips, while others are neon green with pink or purple corallites, or teal with red polyps. A small frag shows pastel pink tips over a blue-white base. The common thread is pink corallites on a lighter body, which fits the strawberry-and-cream idea behind the name. Next to Flame Tip, the tips here are teal or pink rather than orange-red. Strain names are trade names used loosely and colours change with lighting, so judge the colony rather than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Strawberry Shortcake"
+          ],
+          "summary": "Coralitos rosa a vermelhos sobre base creme, verde-clara ou verde neon, geralmente com pontas turquesa a verde-azuladas.",
+          "description": "As fotos variam bastante: muitas mostram uma colônia creme-clara a rosada salpicada de coralitos rosa-avermelhados e pontas turquesa, enquanto outras são verde neon com coralitos rosa ou roxos, ou turquesa com pólipos vermelhos. Um frag pequeno mostra pontas rosa-pastel sobre base branco-azulada. O ponto em comum são os coralitos rosa sobre um corpo mais claro, o que combina com a ideia de morango com creme do nome. Ao lado do Flame Tip, as pontas aqui são turquesa ou rosa, não laranja-avermelhadas. Nomes de linhagem são comerciais e usados de forma livre, e as cores mudam com a iluminação, então avalie a colônia e não o rótulo."
+        }
+      }
+    },
+    {
+      "id": "acropora-microclados--flame-tip",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "orange",
+        "red",
+        "pink"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Flame Tip Acropora"
+          ],
+          "summary": "Neon green branches with orange, red or pink tips and red to pink corallites; some colonies show a magenta base.",
+          "description": "All six photos show bright neon green branches finished in orange, red or pink tips, which is where the 'flame' in the name comes from. Some colonies are speckled with red corallites along the branches, one has a magenta-red base between green tips, and small frags can show a blue-green base. Compared with Strawberry Shortcake, the green is stronger and the tips are warm rather than teal. It is a trade name used loosely, and colours shift with the lights, so trust the coral more than the label."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Acropora Flame Tip"
+          ],
+          "summary": "Ramos verde neon com pontas laranja, vermelhas ou rosa e coralitos vermelhos a rosa; algumas colônias têm a base magenta.",
+          "description": "As seis fotos mostram ramos verde neon com pontas laranja, vermelhas ou rosa, que é de onde vem a \"chama\" do nome. Algumas colônias têm coralitos vermelhos espalhados pelos ramos, uma tem base magenta-avermelhada entre as pontas verdes, e frags pequenos podem mostrar base verde-azulada. Comparada ao Strawberry Shortcake, o verde é mais forte e as pontas são quentes em vez de turquesa. É um nome comercial usado de forma livre e as cores mudam com a luz, então confie mais no coral do que no rótulo."
+        }
+      }
+    }
+  ]
 }

@@ -167,7 +167,14 @@
     "acro",
     "milli"
    ],
-   "filters": "standard:Standard,green:Green,purple:Purple,orange:Orange,blue:Blue"
+   "filters": "standard:Standard,green:Green,purple:Purple,orange:Orange,blue:Blue,royal_flush:Royal Flush,pink_stardust:Pink Stardust,heaven_and_hell:Heaven and Hell,nuclear_green:Nuclear Green,screamin_demon:Screamin Demon",
+   "queries": {
+    "royal_flush": "Royal Flush millepora acropora",
+    "pink_stardust": "Pink Stardust millepora acropora",
+    "heaven_and_hell": "Heaven and Hell millepora acropora",
+    "nuclear_green": "Nuclear Green millepora acropora",
+    "screamin_demon": "Screamin Demon millepora acropora"
+   }
   },
   {
    "id": "montipora-capricornis",
@@ -2595,6 +2602,461 @@
     "amethyst"
    ],
    "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "acropora-caroliniana",
+   "base": "Acropora caroliniana coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "caroliniana"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-echinata",
+   "base": "Acropora echinata coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "echinata"
+   ],
+   "filters": "standard:Standard,hawkins:Hawkins",
+   "queries": {
+    "hawkins": "Hawkins echinata acropora"
+   }
+  },
+  {
+   "id": "acropora-efflorescens",
+   "base": "Acropora cytherea coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "cytherea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-formosa",
+   "base": "Acropora muricata coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "muricata"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-granulosa",
+   "base": "Acropora granulosa coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "granulosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-microclados",
+   "base": "Acropora microclados coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "microclados"
+   ],
+   "filters": "standard:Standard,strawberry_shortcake:Strawberry Shortcake,flame_tip:Flame Tip",
+   "queries": {
+    "strawberry_shortcake": "Strawberry Shortcake microclados acropora",
+    "flame_tip": "Flame Tip microclados acropora"
+   }
+  },
+  {
+   "id": "acropora-nana",
+   "base": "Acropora nana coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "nana"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-nobilis",
+   "base": "Acropora robusta coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "robusta"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-sp",
+   "base": "Acropora coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps"
+   ],
+   "filters": "standard:Standard,pink_floyd:Pink Floyd,garf_bonsai:Garf Bonsai,tyree_pink_lemonade:Tyree Pink Lemonade,fruity_pebbles:Fruity Pebbles,voodoo_majick:Voodoo Majick,maleficent:Maleficent,fox_flame:Fox Flame,fireworks:Fireworks,dallas:Dallas,pearlberry:Pearlberry,pineapple_juice:Pineapple Juice,banana_hammock:Banana Hammock,grape_ape:Grape Ape,green_dragon:Green Dragon,black_sabbath_dragon:Black Sabbath Dragon,purple_people_eater:Purple People Eater,hells_bells:Hells Bells,rainbow_sherbet:Rainbow Sherbet,orange_creamsicle:Orange Creamsicle,bill_murray:Bill Murray",
+   "queries": {
+    "pink_floyd": "Pink Floyd acropora",
+    "garf_bonsai": "Garf Bonsai acropora",
+    "tyree_pink_lemonade": "Tyree Pink Lemonade acropora",
+    "fruity_pebbles": "Fruity Pebbles acropora",
+    "voodoo_majick": "Voodoo Majick acropora",
+    "maleficent": "Maleficent acropora",
+    "fox_flame": "Fox Flame acropora",
+    "fireworks": "Fireworks acropora",
+    "dallas": "Dallas acropora",
+    "pearlberry": "Pearlberry acropora",
+    "pineapple_juice": "Pineapple Juice acropora",
+    "banana_hammock": "Banana Hammock acropora",
+    "grape_ape": "Grape Ape acropora",
+    "green_dragon": "Green Dragon acropora",
+    "black_sabbath_dragon": "Black Sabbath Dragon acropora",
+    "purple_people_eater": "Purple People Eater acropora",
+    "hells_bells": "Hells Bells acropora",
+    "rainbow_sherbet": "Rainbow Sherbet acropora",
+    "orange_creamsicle": "Orange Creamsicle acropora",
+    "bill_murray": "Bill Murray acropora"
+   }
+  },
+  {
+   "id": "acropora-suharsonoi",
+   "base": "Acropora suharsonoi coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "suharsonoi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-tenuis",
+   "base": "Acropora tenuis coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "tenuis"
+   ],
+   "filters": "standard:Standard,cherry_bomb:Cherry Bomb,mai_tai:Mai Tai,blueberry_mai_tai:Blueberry Mai Tai,homewrecker:Homewrecker,doctor_manhattan:Doctor Manhattan,walt_disney:Walt Disney,sour_diesel:Sour Diesel,rocky_balboa:Rocky Balboa,sin_city:Sin City,peter_pan:Peter Pan,mango_passion:Mango Passion",
+   "queries": {
+    "cherry_bomb": "Cherry Bomb tenuis acropora",
+    "mai_tai": "Mai Tai tenuis acropora",
+    "blueberry_mai_tai": "Blueberry Mai Tai tenuis acropora",
+    "homewrecker": "Homewrecker tenuis acropora",
+    "doctor_manhattan": "Doctor Manhattan tenuis acropora",
+    "walt_disney": "Walt Disney tenuis acropora",
+    "sour_diesel": "Sour Diesel tenuis acropora",
+    "rocky_balboa": "Rocky Balboa tenuis acropora",
+    "sin_city": "Sin City tenuis acropora",
+    "peter_pan": "Peter Pan tenuis acropora",
+    "mango_passion": "Mango Passion tenuis acropora"
+   }
+  },
+  {
+   "id": "acropora-valida",
+   "base": "Acropora valida coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "valida"
+   ],
+   "filters": "standard:Standard,tricolor_valida:Tricolor Valida",
+   "queries": {
+    "tricolor_valida": "Tricolor Valida acropora"
+   }
+  },
+  {
+   "id": "acropora-secale",
+   "base": "Acropora secale coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "secale"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-tortuosa",
+   "base": "Acropora tortuosa coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "tortuosa",
+    "tort"
+   ],
+   "filters": "standard:Standard,oregon_blue_tort:Oregon Blue Tort,miyagi_tort:Miyagi Tort,jake_adams_immortal_tort:Jake Adams Immortal Tort,aussie_gold_tort:Aussie Gold Tort,ice_tort:Ice Tort",
+   "queries": {
+    "oregon_blue_tort": "Oregon Blue Tort acropora",
+    "miyagi_tort": "Miyagi Tort acropora",
+    "jake_adams_immortal_tort": "Jake Adams Immortal Tort acropora",
+    "aussie_gold_tort": "Aussie Gold Tort acropora",
+    "ice_tort": "Ice Tort acropora"
+   }
+  },
+  {
+   "id": "acropora-carduus",
+   "base": "Acropora carduus coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "carduus"
+   ],
+   "filters": "standard:Standard,red_dragon:Red Dragon,fire_dragon:Fire Dragon",
+   "queries": {
+    "red_dragon": "Red Dragon carduus acropora",
+    "fire_dragon": "Fire Dragon carduus acropora"
+   }
+  },
+  {
+   "id": "acropora-yongei",
+   "base": "Acropora yongei coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "yongei",
+    "stag",
+    "slimer"
+   ],
+   "filters": "standard:Standard,green_slimer:Green Slimer,bali_blue_slimer:Bali Blue Slimer,aquamarine_stag:Aquamarine Stag,candlelight_stag:Candlelight Stag",
+   "queries": {
+    "green_slimer": "Green Slimer acropora",
+    "bali_blue_slimer": "Bali Blue Slimer acropora",
+    "aquamarine_stag": "Aquamarine Stag acropora",
+    "candlelight_stag": "Candlelight Stag acropora"
+   }
+  },
+  {
+   "id": "acropora-sarmentosa",
+   "base": "Acropora sarmentosa coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "sarmentosa"
+   ],
+   "filters": "standard:Standard,grinch:Grinch,blueberry:Blueberry",
+   "queries": {
+    "grinch": "Grinch sarmentosa acropora",
+    "blueberry": "Blueberry sarmentosa acropora"
+   }
+  },
+  {
+   "id": "acropora-lokani",
+   "base": "Acropora lokani coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "lokani"
+   ],
+   "filters": "standard:Standard,banana_lokani:Banana Lokani",
+   "queries": {
+    "banana_lokani": "Banana Lokani acropora"
+   }
+  },
+  {
+   "id": "acropora-loripes",
+   "base": "Acropora loripes coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "loripes"
+   ],
+   "filters": "standard:Standard,fire_truck:Fire Truck",
+   "queries": {
+    "fire_truck": "Fire Truck loripes acropora"
+   }
+  },
+  {
+   "id": "acropora-samoensis",
+   "base": "Acropora samoensis coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "samoensis"
+   ],
+   "filters": "standard:Standard,grimace:Grimace",
+   "queries": {
+    "grimace": "Grimace samoensis acropora"
+   }
+  },
+  {
+   "id": "acropora-spathulata",
+   "base": "Acropora spathulata coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "spathulata"
+   ],
+   "filters": "standard:Standard,eternal:Eternal",
+   "queries": {
+    "eternal": "Eternal spathulata acropora"
+   }
+  },
+  {
+   "id": "acropora-hoeksemai",
+   "base": "Acropora hoeksemai coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "hoeksemai"
+   ],
+   "filters": "standard:Standard,luigi:Luigi",
+   "queries": {
+    "luigi": "Luigi hoeksemai acropora"
+   }
+  },
+  {
+   "id": "acropora-microphthalma",
+   "base": "Acropora microphthalma coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "microphthalma"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-humilis",
+   "base": "Acropora humilis coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "humilis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-gemmifera",
+   "base": "Acropora gemmifera coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "gemmifera"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-abrotanoides",
+   "base": "Acropora abrotanoides coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "abrotanoides"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-hyacinthus",
+   "base": "Acropora hyacinthus coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "hyacinthus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-desalwii",
+   "base": "Acropora desalwii coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "desalwii"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-austera",
+   "base": "Acropora austera coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "austera"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-kimbeensis",
+   "base": "Acropora kimbeensis coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "kimbeensis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acropora-subglabra",
+   "base": "Acropora subglabra coral",
+   "colour_term": "acropora",
+   "match": [
+    "acropora",
+    "acro",
+    "sps",
+    "subglabra"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

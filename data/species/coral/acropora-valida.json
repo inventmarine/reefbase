@@ -113,5 +113,33 @@
     }
   },
   "media": [],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "variants": [
+    {
+      "id": "acropora-valida--tricolor-valida",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "green",
+        "purple",
+        "teal"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Tricolor Valida"
+          ],
+          "summary": "Blue to purple branches dotted with bright green polyps, with pale blue or lavender tips.",
+          "description": "Photos show slender to medium branches in blue, purple or teal with small green polyps spread over them, and light blue to lavender growth tips. The 'tricolor' matches the three colours most photos show: blue or purple base, green polyps and pale tips. Some colonies look mostly teal-grey, one mostly purple. The name is a trade label used loosely and colours shift with the light, so go by the coral itself."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Tricolor Valida"
+          ],
+          "summary": "Ramos azuis a roxos pontilhados de pólipos verde vivo, com pontas azul-claro ou lavanda.",
+          "description": "As fotos mostram ramos finos a médios em azul, roxo ou verde-azulado com pequenos pólipos verdes espalhados, e pontas de crescimento azul-claro a lavanda. O \"tricolor\" combina com as três cores que a maioria das fotos mostra: base azul ou roxa, pólipos verdes e pontas claras. Algumas colônias parecem quase todas verde-azuladas acinzentadas, uma quase toda roxa. O nome é um rótulo comercial usado livremente e as cores mudam com a luz, então avalie o próprio coral."
+        }
+      }
+    }
+  ]
 }
