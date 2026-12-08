@@ -1,0 +1,108 @@
+{
+  "id": "heniochus-pleurotaenia",
+  "profile": "curated",
+  "scientific_name": "Heniochus pleurotaenia",
+  "authority": "Ahl, 1923",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Indian Bannerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Indian Ocean Bannerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Phantom Heniochus",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 276749,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Heniochus"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 17,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Phantom Bannerfish"
+      ],
+      "summary": "Indian Ocean bannerfish of shallow, surge-swept reef crests; pairs inshore, big schools offshore, and shy for its first weeks.",
+      "description": "The phantom bannerfish is an Indian Ocean species, found from the Maldives and Sri Lanka to Java and north to the Andaman Sea. In Indonesian coastal waters it usually lives in pairs, but offshore it can form schools, and in the Maldives it occurs in great numbers. It often holds position on shallow reef crests in surge, in mixed algae and coral habitats down to about 15 m. It closely resembles the humphead bannerfish (Heniochus varius) of the western Pacific.",
+      "care": "For a keeper with a large, calm tank: 600 litres or more, with caves to hide in and open water to swim. Every specimen sold is wild-collected, and it is only occasionally collected for the trade. New fish are shy and need peaceful tankmates; the usual failure is a fish that keeps hiding and does not eat enough. Quarantine it for white spot, velvet and Brooklynella. Keep one, or a pair or small group added together.",
+      "feeding": "Feed three or four small meals a day of frozen mysis, brine shrimp and mixed seafood, with pellets, flakes and some nori. Once settled it usually takes prepared foods; offer food near its shelter at first.",
+      "behaviour": "Peaceful, timid at first and bolder once settled. It can be territorial towards other bannerfishes added later, so introduce bannerfishes together. Use it with caution in a reef: it may nip corals, tube worms and clam mantles. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-bandeira-fantasma"
+      ],
+      "summary": "Peixe-bandeira do oceano Índico, de cristas rasas batidas pelas ondas; casal na costa, cardumes ao largo, e tímido nas primeiras semanas.",
+      "description": "O Heniochus pleurotaenia é uma espécie do oceano Índico, encontrada das Maldivas e do Sri Lanka até Java e, ao norte, até o mar de Andamão. Nas águas costeiras da Indonésia costuma viver em casal, mas longe da costa pode formar cardumes, e nas Maldivas aparece em grande número. Muitas vezes fica parado em cristas rasas do recife com arrebentação, em áreas mistas de algas e coral até uns 15 m. Parece-se muito com o Heniochus varius, do Pacífico ocidental.",
+      "care": "Para quem tem um aquário grande e calmo: 600 litros ou mais, com tocas para se esconder e água livre para nadar. Todos os exemplares à venda são selvagens, e ele só é coletado para o comércio de vez em quando. Os peixes novos são tímidos e precisam de companheiros pacíficos; o erro comum é o peixe continuar escondido e não comer o suficiente. Faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal ou grupo pequeno colocado de uma só vez.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia de mysis, artêmia e mix de frutos do mar congelados, com ração em grânulos, flocos e um pouco de nori. Depois de adaptado costuma aceitar alimento preparado; no começo, ofereça a comida perto do esconderijo.",
+      "behaviour": "Pacífico, tímido no começo e mais ousado depois de adaptado. Pode ser territorial com outros peixes-bandeira colocados depois, então introduza os peixes-bandeira juntos. Em reef, use com cautela: pode beliscar corais, vermes tubícolas e o manto de tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

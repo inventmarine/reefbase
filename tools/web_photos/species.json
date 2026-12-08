@@ -4971,6 +4971,78 @@
     "marcella butterflyfish"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-acuminatus",
+   "base": "Heniochus acuminatus bannerfish",
+   "colour_term": "heniochus acuminatus",
+   "match": [
+    "acuminatus",
+    "bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-chrysostomus",
+   "base": "Heniochus chrysostomus bannerfish",
+   "colour_term": "heniochus chrysostomus",
+   "match": [
+    "chrysostomus",
+    "three band pennant bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-diphreutes",
+   "base": "Heniochus diphreutes bannerfish",
+   "colour_term": "heniochus diphreutes",
+   "match": [
+    "diphreutes",
+    "schooling bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-intermedius",
+   "base": "Heniochus intermedius bannerfish",
+   "colour_term": "heniochus intermedius",
+   "match": [
+    "intermedius",
+    "red sea bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-monocerus",
+   "base": "Heniochus monoceros bannerfish",
+   "colour_term": "heniochus monoceros",
+   "match": [
+    "monoceros",
+    "masked bannerfish",
+    "monocerus"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "heniochus-pleurotaenia",
+   "base": "Heniochus pleurotaenia bannerfish",
+   "colour_term": "heniochus pleurotaenia",
+   "match": [
+    "pleurotaenia",
+    "phantom bannerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "heniochus-singularius",
+   "base": "Heniochus singularius bannerfish",
+   "colour_term": "heniochus singularius",
+   "match": [
+    "singularius",
+    "singular bannerfish",
+    "singularis"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+  "id": "heniochus-singularius",
+  "profile": "curated",
+  "scientific_name": "Heniochus singularius",
+  "authority": "Smith & Radcliffe, 1911",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "synonyms": [
+    "Heniochus singularis"
+  ],
+  "other_names": [
+    {
+      "name": "Singularis Bannerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Heniochus singularis",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 218766,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Heniochus"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "corallivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Singular Bannerfish"
+      ],
+      "summary": "The largest bannerfish, at up to 30 cm: an uncommon coral-polyp eater of deep Pacific reefs that needs a very large fish-only tank.",
+      "description": "At up to 30 cm, the singular bannerfish is the largest member of its genus. It is an uncommon fish of deep lagoon and seaward reefs, usually at 15 to 40 m and recorded down to 250 m, where adults live alone or in small groups in areas with rich coral and high relief. Juveniles are solitary and secretive on inshore reefs. It feeds on coral polyps. The range runs from the Andaman Sea across the western Pacific to Samoa, north to southern Japan and south to the Rowley Shoals and New Caledonia.",
+      "care": "Only for an experienced keeper with a very large fish-only tank: 1000 litres or more, a long footprint, caves and overhangs. Every specimen sold is wild-collected. It eats coral in the wild, so the usual failure is a new fish that takes too little prepared food during its first weeks; buy one already eating frozen food. Quarantine it for white spot, velvet and Brooklynella. Keep one per tank unless the tank is huge.",
+      "feeding": "Offer three or four small meals a day of frozen mysis, brine shrimp and chopped seafood, also pressed into rock crevices, then pellets, flakes and nori once it feeds well. Weaning can take weeks.",
+      "behaviour": "Peaceful with other fish but shy and slow to settle, especially in a busy tank. It is not reef-safe: it eats stony and soft coral polyps, zoanthids and clam mantles. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-bandeira-singular"
+      ],
+      "summary": "O maior peixe-bandeira, com até 30 cm: comedor incomum de pólipos de coral de recifes fundos do Pacífico, para aquário só de peixes enorme.",
+      "description": "Com até 30 cm, o Heniochus singularius é o maior do gênero. É um peixe incomum de lagunas fundas e recifes externos, em geral entre 15 e 40 m e já registrado a 250 m, onde os adultos vivem sozinhos ou em grupos pequenos em áreas com muito coral e relevo alto. Os jovens vivem sozinhos e escondidos em recifes perto da costa. Come pólipos de coral. Ocorre do mar de Andamão, pelo Pacífico ocidental, até Samoa, ao norte até o sul do Japão e ao sul até os baixios de Rowley e a Nova Caledônia.",
+      "care": "Só para aquarista experiente com um aquário só de peixes muito grande: 1000 litros ou mais, bastante comprimento, tocas e marquises. Todos os exemplares à venda são selvagens. Na natureza come coral, então o erro comum é o peixe novo aceitar pouco alimento preparado nas primeiras semanas; compre um que já esteja comendo congelado. Faça quarentena contra ictio, velvet e Brooklynella. Mantenha um por aquário, a menos que o aquário seja enorme.",
+      "feeding": "Ofereça três ou quatro refeições pequenas por dia de mysis, artêmia e frutos do mar picados congelados, também prensados nas frestas da rocha, e depois ração em grânulos, flocos e nori quando estiver comendo bem. A adaptação pode levar semanas.",
+      "behaviour": "Pacífico com outros peixes, mas tímido e lento para se adaptar, principalmente num aquário agitado. Não é reef safe: come pólipos de corais duros e moles, zoantídeos e o manto de tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
