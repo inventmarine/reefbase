@@ -90,5 +90,25 @@
       "behaviour": "Pacífico e inofensivo para corais e peixes. Cimentado ao substrato para sempre, abre a concha para se alimentar e fecha de repente quando incomodado. Não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "spondyllus-sp-hero-01",
+      "role": "hero",
+      "file": "media/spondyllus-sp/hero-01-6edf0636.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Thorny Oyster (Spondylus sp.) on live rock in a reef aquarium.",
+        "pt-BR": "Spondylus sp. (Spondylus sp.) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

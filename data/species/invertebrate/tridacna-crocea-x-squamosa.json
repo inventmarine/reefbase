@@ -81,5 +81,25 @@
       "behaviour": "Pacífico e fixo depois de preso. Fecha quando uma sombra passa por cima. Peixes-anjo, peixes-borboleta, alguns bodiões e caranguejos podem beliscar o manto, e corais que crescem por cima vão sombreá-lo."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-crocea-x-squamosa-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-crocea-x-squamosa/hero-01-f78f7d78.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Hybrid Crocea Clam (Tridacna crocea x squamosa) on live rock in a reef aquarium.",
+        "pt-BR": "Tridacna crocea x squamosa (Tridacna crocea x squamosa) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
