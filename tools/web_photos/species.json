@@ -2126,6 +2126,18 @@
     "boxer"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-pleurotaenia",
+   "base": "Pseudanthias pleurotaenia squareback anthias",
+   "colour_term": "squareback anthias",
+   "match": [
+    "pleurotaenia",
+    "square",
+    "squareback",
+    "square-spot"
+   ],
+   "filters": "female:Female,male:Male"
   }
  ]
 }
