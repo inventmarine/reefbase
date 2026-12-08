@@ -1,0 +1,100 @@
+{
+  "id": "chaetodon-melapterus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon melapterus",
+  "authority": "Guichenot, 1863",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Blackfin Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-finned Melon Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218751,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Arabian Butterflyfish"
+      ],
+      "summary": "An Arabian Sea and Persian Gulf butterflyfish that feeds only on coral polyps. Rarely survives in aquariums; for specialists only.",
+      "description": "The Arabian butterflyfish is an obligate corallivore: on its home reefs it feeds on nothing but coral polyps, which is why it is generally judged unsuitable for aquariums even though it turns up in the trade from time to time. It has a small range in the north-western Indian Ocean, from the Persian Gulf and the Gulf of Oman along southern Arabia to the Gulf of Aden and the southern Red Sea, where it lives on shallow coastal reefs with rich coral growth, usually between 2 and 16 metres. It is usually seen in pairs, sometimes in loose groups. Its original description gave Réunion as the place it was collected, but the species has never been found in the Mascarenes and that record is thought to be an error. It belongs to the same coral-eating subgenus as the melon butterflyfish (Chaetodon trifasciatus) and the blacktail butterflyfish (Chaetodon austriacus), and is most often confused with the latter. Globally it is listed as Least Concern, but in the Persian Gulf it is rated Vulnerable.",
+      "care": "Not for the home aquarium unless the keeper can supply live coral and has experience weaning corallivores. A mature tank of at least 400 litres with grazed live rock and calm tankmates is the minimum. Every specimen is wild-collected. Most die of slow starvation: they peck at frozen food but never eat enough. A few specialists have weaned young fish onto fresh mussel and clam and then onto prepared food, so buy only a fish seen eating, quarantine it carefully for white spot, velvet and Brooklynella, and keep it alone or as a pair.",
+      "feeding": "Its natural food is coral polyps. Start with live stony coral and freshly opened mussels or clams, then mix in frozen mysis, finely chopped meaty foods and soft pellets, offered four or five times a day. Expect weeks of effort, and accept that many individuals never switch.",
+      "behaviour": "Peaceful with other fish. It lives in pairs, which stay together and spawn in open water without caring for the eggs; a pair can be kept if added together. It eats stony coral polyps, so it cannot be kept with corals."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-árabe"
+      ],
+      "summary": "Peixe-borboleta do mar da Arábia e do golfo Pérsico que só come pólipos de coral. Raramente sobrevive em aquário; só para especialistas.",
+      "description": "O peixe-borboleta-árabe é um coralívoro obrigatório: nos recifes de origem não come nada além de pólipos de coral, e por isso em geral é considerado impróprio para aquário, embora apareça no comércio de vez em quando. Tem uma distribuição pequena no noroeste do oceano Índico, do golfo Pérsico e do golfo de Omã ao longo do sul da Arábia até o golfo de Áden e o sul do mar Vermelho, onde vive em recifes costeiros rasos ricos em coral, em geral entre 2 e 16 metros. Costuma ser visto em casais, às vezes em grupos soltos. A descrição original citava a ilha Reunião como local de coleta, mas a espécie nunca foi encontrada nas Mascarenhas e esse registro é considerado um erro. Pertence ao mesmo subgênero coralívoro do Chaetodon trifasciatus e do Chaetodon austriacus, com quem é confundido com mais frequência. Globalmente é classificado como pouco preocupante, mas no golfo Pérsico é considerado vulnerável.",
+      "care": "Não é para o aquário doméstico, a não ser que o aquarista possa oferecer coral vivo e tenha experiência em adaptar peixes coralívoros. O mínimo é um aquário maduro de 400 litros, com rocha viva para catar comida e colegas calmos. Todos os exemplares são selvagens. A maioria morre de fome aos poucos: bicam o congelado mas nunca comem o suficiente. Alguns especialistas conseguiram adaptar peixes jovens a mexilhão e marisco frescos e depois à ração, então só compre um peixe que você viu comendo, faça uma quarentena cuidadosa contra ictio, velvet e Brooklynella e mantenha-o sozinho ou em casal.",
+      "feeding": "O alimento natural são pólipos de coral. Comece com coral duro vivo e mexilhão ou marisco recém-abertos, depois misture mysis congelado, alimentos cárneos bem picados e ração macia, em quatro ou cinco refeições por dia. Conte com semanas de esforço e aceite que muitos exemplares nunca trocam de dieta.",
+      "behaviour": "Pacífico com os outros peixes. Vive em casais, que ficam juntos e desovam na coluna d'água, sem cuidar dos ovos; um casal pode ser mantido se introduzido junto. Come pólipos de corais duros, por isso não pode viver com corais."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

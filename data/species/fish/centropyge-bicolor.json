@@ -1,0 +1,116 @@
+{
+  "id": "centropyge-bicolor",
+  "profile": "curated",
+  "scientific_name": "Centropyge bicolor",
+  "authority": "(Bloch, 1787)",
+  "rank": "species",
+  "worms_aphia_id": 211780,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Oriole Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two-colored Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pacific Rock Beauty",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bicolor Angelfish"
+      ],
+      "summary": "A larger dwarf angelfish that can be slow to start eating after shipping and, once settled, may pick at LPS corals, zoanthids and clams.",
+      "description": "Its reputation is decided in the first few weeks: this species often travels badly and can refuse food for days in a new tank, yet a fish that gets through that period can live for many years. On the reef it ranges from East Africa across the Indo-Pacific to Samoa and southern Japan, living between 1 and 25 metres on lagoon reefs, channels and sheltered outer slopes among coral and rubble. A single male rules a harem of females, defends a territory of up to about 200 square metres and visits his females to spawn at dusk. Every fish starts out female, and when the male is lost the top-ranking female becomes the new male in about 18 to 20 days. Wild fish have been aged at up to 13 years. A captive-bred bicolor has been listed in the trade press, but without published proof, so treat every fish on sale as wild-caught. The bicolor blenny shares part of its trade name, which causes the occasional mix-up in stock lists.",
+      "care": "Best for a keeper who already runs a mature, stable reef or fish tank. Give it at least 300 litres with plenty of live rock to graze and several caves. Every fish sold is wild-collected, so the first weeks decide everything: buy one that is already eating in the shop, quarantine it, and add it before boisterous tangs and other angels have claimed the rockwork. In a reef, picking at large-polyp stony corals, zoanthids and clam mantles is the usual problem, and some individuals are far worse than others. Keep one per tank unless you are setting up a pair in a large system.",
+      "feeding": "Grazes algae and picks small crustaceans and worms from the rock. Offer food two or three times a day: an angelfish pellet or flake with sponge and spirulina, thawed mysis and mixed frozen foods, and nori clipped to the rock. Newly imported fish may ignore food at first; live rock and frozen mysis are usually what gets them started.",
+      "behaviour": "Moves in short dashes from one hiding place to the next and spends the day close to the rockwork. It chases other dwarf angels and fish of a similar shape, and two males will not tolerate each other. In nature a male keeps several females ranked by size; in an aquarium a pair works only when the fish differ clearly in size and go in together."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo bicolor"
+      ],
+      "summary": "Peixe-anjo-anão de porte maior que pode demorar a comer depois do transporte e, já adaptado, beliscar corais LPS, zoantídeos e tridacnas.",
+      "description": "Sua fama se decide nas primeiras semanas: a espécie costuma sofrer com o transporte e pode recusar comida por dias no aquário novo, mas o peixe que passa dessa fase pode viver muitos anos. No recife, ocorre da África Oriental, passando pelo Indo-Pacífico, até Samoa e o sul do Japão, entre 1 e 25 metros de profundidade, em lagunas, canais e encostas externas protegidas, no meio de corais e cascalho. Um único macho comanda um harém de fêmeas, defende um território de até cerca de 200 metros quadrados e visita as fêmeas para desovar ao entardecer. Todo exemplar começa a vida como fêmea, e quando o macho desaparece a fêmea de maior posição vira o novo macho em cerca de 18 a 20 dias. Na natureza já foram encontrados peixes com até 13 anos. A imprensa do hobby chegou a listar um bicolor criado em cativeiro, mas sem prova publicada, então considere todo exemplar à venda como selvagem. O nome comercial se confunde às vezes com o do blênio bicolor nas listas de estoque.",
+      "care": "Indicado para quem já mantém um aquário marinho maduro e estável. Precisa de pelo menos 300 litros, com bastante rocha viva para pastar e várias tocas. Todos os exemplares vendidos são coletados na natureza, então as primeiras semanas decidem tudo: compre um peixe que já esteja comendo na loja, faça quarentena e coloque-o antes que cirurgiões agitados e outros anjos tomem conta das rochas. No reef, o problema mais comum é beliscar corais LPS, zoantídeos e o manto de tridacnas, e alguns exemplares fazem isso bem mais que outros. Mantenha um por aquário, a não ser que vá montar um casal num sistema grande.",
+      "feeding": "Pasta algas e cata pequenos crustáceos e vermes na rocha. Ofereça comida duas ou três vezes ao dia: ração em grânulos ou flocos para peixes-anjo, com esponja e espirulina, mysis e congelados variados, e nori preso na rocha. Peixes recém-importados podem ignorar a comida no começo; rocha viva e mysis congelado costumam ser o que faz eles começarem a comer.",
+      "behaviour": "Anda em arrancadas curtas de um esconderijo a outro e passa o dia perto das rochas. Persegue outros anjos anões e peixes de formato parecido, e dois machos não se toleram. Na natureza, um macho mantém várias fêmeas organizadas por tamanho; no aquário, um casal só dá certo quando os peixes têm tamanhos bem diferentes e entram juntos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

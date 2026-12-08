@@ -1,0 +1,100 @@
+{
+  "id": "chaetodon-pelewensis",
+  "profile": "curated",
+  "scientific_name": "Chaetodon pelewensis",
+  "authority": "Kner, 1868",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Dot-and-dash Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273353,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "corallivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sunset Butterflyfish"
+      ],
+      "summary": "South Pacific butterflyfish that eats coral polyps and small invertebrates; many learn to take frozen food, but it is not reef safe.",
+      "description": "Its scientific name rests on a mistake: Kner named it in 1868 after Palau, the 'Pelew Islands', where the type specimen was said to come from, but the species does not live there and the true type locality was probably the Society Islands. It ranges across the South Pacific from Papua New Guinea and eastern Australia, where it is abundant on the Great Barrier Reef and in the Coral Sea, to Fiji, Samoa and the Tuamotu Archipelago, on reefs down to about 30 metres. Adults feed mainly on coral polyps and small bottom invertebrates and live in monogamous pairs, while juveniles are solitary. Where its range meets that of the spotband butterflyfish (Chaetodon punctatofasciatus) the two sometimes form mixed pairs and hybridise, and the two species are easily confused.",
+      "care": "For a keeper with a mature fish-only tank of at least 400 litres and plenty of live rock to graze; it is not for a reef with stony corals. Specimens differ: many adapt to tank life and take most foods, while others are shy, slow feeders that need live or frozen foods to get started, and that slow start is the usual failure. Quarantine against white spot, velvet and Brooklynella. Every specimen sold is wild-collected. Keep one, or a pair, and avoid similar butterflyfishes.",
+      "feeding": "Three or four small feeds a day: frozen mysis, enriched brine shrimp, chopped cockle or clam, mixed frozen foods and seaweed-based foods. Offer variety until it shows what it will take, and keep live rock in the tank for it to pick over between meals.",
+      "behaviour": "Peaceful towards unrelated fish, but it quarrels with its own species and with similar butterflyfishes, so keep one or a single pair. It is not reef safe: coral polyps are its main natural food, and it also picks at zoanthids, tubeworms and other invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-palau"
+      ],
+      "summary": "Peixe-borboleta do Pacífico Sul que come pólipos de coral e pequenos invertebrados; muitos aprendem a aceitar congelados, mas não é seguro para recife.",
+      "description": "O nome científico vem de um engano: Kner o batizou em 1868 em homenagem a Palau, as 'ilhas Pelew', de onde teria vindo o exemplar-tipo, mas a espécie não vive lá e a localidade-tipo verdadeira provavelmente são as ilhas da Sociedade. Ocorre no Pacífico Sul, de Papua-Nova Guiné e do leste da Austrália, onde é abundante na Grande Barreira de Corais e no mar de Coral, até Fiji, Samoa e o arquipélago de Tuamotu, em recifes até uns 30 metros. Os adultos comem sobretudo pólipos de coral e pequenos invertebrados de fundo e vivem em casais monogâmicos, enquanto os jovens são solitários. Onde sua área encontra a do Chaetodon punctatofasciatus, as duas espécies às vezes formam casais mistos e hibridizam, e são fáceis de confundir.",
+      "care": "Para quem tem um aquário maduro só de peixes, de pelo menos 400 litros e com bastante rocha viva para beliscar; não serve para recife com corais duros. Os exemplares variam: muitos se adaptam ao aquário e aceitam quase tudo, enquanto outros são tímidos e lentos para comer e precisam de alimento vivo ou congelado para começar, e esse começo lento é o fracasso mais comum. Faça quarentena contra ictio, oodinium e Brooklynella. Todos os exemplares à venda são selvagens. Mantenha um, ou um casal, e evite peixes-borboleta parecidos.",
+      "feeding": "Três ou quatro refeições pequenas por dia: mysis congelado, artêmia enriquecida, berbigão ou marisco picado, alimentos congelados variados e alimentos à base de algas. Varie até descobrir o que ele aceita, e mantenha rocha viva no aquário para ele beliscar entre as refeições.",
+      "behaviour": "Pacífico com peixes de outras famílias, mas briga com a própria espécie e com peixes-borboleta parecidos, então mantenha um ou um só casal. Não é seguro para recife: pólipos de coral são seu principal alimento natural, e ele também belisca zoantídeos, vermes tubícolas e outros invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

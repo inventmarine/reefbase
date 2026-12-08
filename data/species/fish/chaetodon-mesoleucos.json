@@ -1,0 +1,104 @@
+{
+  "id": "chaetodon-mesoleucos",
+  "profile": "curated",
+  "scientific_name": "Chaetodon mesoleucos",
+  "authority": "Forsskål, 1775",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "White-face Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "White Faced Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218739,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "corallivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Whiteface Butterflyfish"
+      ],
+      "summary": "A little-studied Red Sea and Gulf of Aden butterflyfish that eats coral polyps but adapts to aquarium food. Fish-only tanks only.",
+      "description": "The whiteface butterflyfish is one of the least studied members of its genus. It was described in 1775 from fish collected at Mocha in Yemen by Peter Forsskål, the naturalist of the Danish Arabia expedition, and much of its biology is still not confirmed. It lives only in the central and southern Red Sea, the Gulf of Aden and around Socotra, on coral reefs from about 1 to 25 metres, where it is usually seen in pairs. It is thought to feed mainly on coral polyps while also taking a range of bottom invertebrates. It is uncommon in the aquarium trade, but the fish that do arrive are not considered hard to keep.",
+      "care": "Suits a keeper with a mature fish-only tank of at least 400 litres and plenty of grazed live rock. Every specimen is wild-collected. It is hardier than its coral-feeding habits suggest, but a new fish can be slow to eat, so watch it feed before buying and offer fresh clam or mussel at first. Quarantine it for white spot, velvet and Brooklynella. Keep a single fish or a pair: it is aggressive towards others of its own kind.",
+      "feeding": "Offer three or four small meals a day: frozen mysis and enriched brine shrimp, finely chopped meaty foods, and nori or spirulina-based food. In the wild it eats mainly coral polyps and small invertebrates, so live rock to graze between meals helps it settle.",
+      "behaviour": "Peaceful towards other fish, but it fights with its own species; keep one or a pair. Pairs spawn in open water without caring for the eggs. It eats coral polyps, so it is not reef safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-cara-branca"
+      ],
+      "summary": "Peixe-borboleta pouco estudado do mar Vermelho e do golfo de Áden que come pólipos de coral, mas aceita comida de aquário. Só para FOWLR.",
+      "description": "O peixe-borboleta-de-cara-branca é um dos membros menos estudados do gênero. Foi descrito em 1775 a partir de peixes coletados em Mocha, no Iêmen, por Peter Forsskål, naturalista da expedição dinamarquesa à Arábia, e boa parte da sua biologia ainda não foi confirmada. Vive apenas no centro e no sul do mar Vermelho, no golfo de Áden e em torno de Socotra, em recifes de coral de 1 a 25 metros, onde costuma ser visto em casais. Acredita-se que coma principalmente pólipos de coral, além de vários invertebrados do fundo. É pouco comum no comércio, mas os exemplares que chegam não são considerados difíceis de manter.",
+      "care": "Indicado para quem tem um aquário maduro só de peixes, com pelo menos 400 litros e bastante rocha viva para catar comida. Todos os exemplares são selvagens. É mais resistente do que os hábitos coralívoros sugerem, mas um peixe recém-chegado pode demorar a comer, então veja-o comendo antes de comprar e ofereça marisco ou mexilhão fresco no começo. Faça quarentena contra ictio, velvet e Brooklynella. Mantenha um só ou um casal: é agressivo com outros da mesma espécie.",
+      "feeding": "Ofereça três ou quatro refeições pequenas por dia: mysis e artêmia enriquecida congelados, alimentos cárneos bem picados e nori ou alimento com espirulina. Na natureza come principalmente pólipos de coral e pequenos invertebrados, então rocha viva para catar comida entre as refeições ajuda na adaptação.",
+      "behaviour": "Pacífico com os outros peixes, mas briga com a própria espécie; mantenha um só ou um casal. Os casais desovam na coluna d'água, sem cuidar dos ovos. Come pólipos de coral, por isso não é reef safe."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
