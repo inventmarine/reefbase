@@ -1,0 +1,113 @@
+{
+  "id": "acropora-granulosa",
+  "profile": "curated",
+  "scientific_name": "Acropora granulosa",
+  "authority": "(Milne Edwards, 1860)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207093,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "maricultured",
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "cream",
+    "grey"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true,
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "care_level": "difficult",
+    "max_size_cm": 40,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "plating"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora granulosa"
+      ],
+      "summary": "Plating Acropora from deeper reef slopes, with evenly spaced branches. Needs stable water and careful light acclimation.",
+      "description": "An Acropora of the deeper reef. It reaches depths of 40 m and grows as a single flat plate of evenly spaced branches with short, inclined branchlets, usually less than a metre across. Its range covers the Red Sea and the northern and southwestern Indian Ocean, Southeast Asia, Australia, Japan and the western and central Pacific, at depths of 8 to 40 m. The IUCN Red List rates it as Vulnerable, with populations thought to be falling as reefs decline, and like all Acropora it is listed in Appendix II of CITES. Milne Edwards described it in 1860 as Madrepora granulosa. Reef keepers meet it mostly as maricultured pieces from Indonesia, valued for the neat, flat form a single plate adds to the rockwork.",
+      "care": "For experienced reef keepers with a mature, stable tank and steady calcium, alkalinity and magnesium. Allow at least 200 litres so the plate has room to spread. Maricultured pieces settle in better than wild colonies. As a deeper-water species it does well at moderate light, around 150 to 300 PAR, with moderate to strong flow across and under the plate. Place it mid-tank, level on a firm base, with about 15 cm to its neighbours. The most common problem is putting it straight under strong light, which bleaches it; raise the light over several weeks if it colours up well.",
+      "feeding": "It feeds mainly through the algae in its tissue, but at lower light extra food matters more. Fine coral foods, rotifers or copepods a few times a week help.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by corals that have them. A growing plate shades corals beneath it. Hobbyists propagate it by cutting pieces from the plate edge. In the wild colonies spawn eggs and sperm together once a year.",
+      "colour": "Pale blue, cream or grey plates of evenly spaced branches."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora granulosa"
+      ],
+      "summary": "Acropora em placa das encostas mais profundas, com galhos bem espaçados. Pede água estável e aclimatação cuidadosa à luz.",
+      "description": "Uma Acropora do recife mais profundo. Chega a 40 m de profundidade e cresce como uma única placa plana de galhos bem espaçados com raminhos curtos e inclinados, em geral com menos de um metro de diâmetro. Ocorre no Mar Vermelho, no norte e no sudoeste do Oceano Índico, no Sudeste Asiático, na Austrália, no Japão e no Pacífico ocidental e central, entre 8 e 40 m. A Lista Vermelha da IUCN a classifica como vulnerável, com populações que provavelmente estão caindo com o declínio dos recifes, e, como toda Acropora, está no Apêndice II da CITES. Milne Edwards a descreveu em 1860 como Madrepora granulosa. No aquário marinho aparece sobretudo em peças de maricultura da Indonésia, valorizadas pela forma plana e organizada que uma placa dá à rocha.",
+      "care": "Para aquaristas experientes com um aquário maduro e estável, com cálcio, alcalinidade e magnésio constantes. Reserve pelo menos 200 litros para a placa ter espaço. Peças de maricultura se adaptam melhor do que colônias selvagens. Por ser de águas mais profundas, vai bem com luz moderada, entre 150 e 300 de PAR, e fluxo de moderado a forte passando por cima e por baixo da placa. Coloque-a no meio do aquário, nivelada sobre uma base firme, com uns 15 cm até os vizinhos. O erro mais comum é colocá-la direto sob luz forte, o que a branqueia; aumente a luz ao longo de várias semanas se ela estiver ganhando cor.",
+      "feeding": "Alimenta-se principalmente pelas algas nos tecidos, mas com menos luz a comida extra pesa mais. Alimentos finos para corais, rotíferos ou copépodes algumas vezes por semana ajudam.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e é queimada com facilidade por corais que os têm. Uma placa em crescimento faz sombra nos corais de baixo. Os aquaristas a propagam cortando pedaços da borda da placa. Na natureza as colônias liberam óvulos e espermatozoides juntos uma vez por ano.",
+      "colour": "Placas azul-claras, creme ou cinza, de galhos bem espaçados."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}

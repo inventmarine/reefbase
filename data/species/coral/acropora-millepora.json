@@ -1,0 +1,129 @@
+{
+  "id": "acropora-millepora",
+  "profile": "curated",
+  "scientific_name": "Acropora millepora",
+  "authority": "(Ehrenberg, 1834)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207023,
+  "other_names": [
+    {
+      "name": "Millepora Acro",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Millepora",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "maricultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "pink",
+    "orange",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 500
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Millepora Acropora"
+      ],
+      "summary": "Compact, fast-growing branching Acropora from shallow reef flats, sold in many colour strains. One of the more forgiving acros for a stable SPS tank.",
+      "description": "Few corals have been studied as closely as this one. Researchers use it to follow how coral larvae choose where to settle, how corals respond to heat and how they take up their symbiotic algae. Its larvae prefer vertical surfaces and crusts of coralline algae, and experiments showed that the strain of algae present nearby changes where they settle, even before the larvae have taken any algae in. In the wild it is a common coral of shallow water, mostly on reef flats between 2 and 12 m, from the Red Sea and East Africa to Japan and Australia. The IUCN Red List rates it Near Threatened, because shallow reef-flat corals are exposed to bleaching and disease. Reef keepers value it as one of the Acropora that adapts best to aquarium life: aquacultured colonies grow quickly into compact clumps, and it is sold under many strain names, such as Pink Stardust and Royal Flush. Its name is easily confused with Millepora, the fire corals, which are hydrozoans and not related.",
+      "care": "A good first Acropora for a keeper who already runs a stable SPS tank of 150 litres or more. Aquacultured frags are widely available and settle in far better than wild colonies. Give it strong light, about 250 to 500 PAR, and moderate to strong, turbulent flow, and keep calcium, alkalinity and magnesium steady. Place it in the middle or upper rockwork with about 15 cm to its neighbours, and raise new frags to full light over a few weeks. The most common problem is a sudden change in alkalinity or temperature, which can make it lose tissue from the base. Dip new frags against Acropora-eating flatworms and red bugs.",
+      "feeding": "It lives mainly on the products of its symbiotic algae and needs no target feeding. Fine coral foods, rotifers, copepods or phytoplankton in small amounts help growth and colour, as long as nitrate and phosphate stay low but measurable.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and is easily stung by large-polyp stony corals and soft corals, so give it space. The polyps extend in good flow and more at night. In the wild it spawns once a year together with other Acropora; in the aquarium it is propagated by cutting branches into frags.",
+      "colour": "Green, pink, orange or blue tissue, often green with orange or pink tips; polyps in contrasting shades."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora millepora"
+      ],
+      "summary": "Acropora ramificada e compacta de platôs rasos, cresce rápido e tem muitas linhagens de cor. Uma das acros mais tolerantes para um aquário SPS estável.",
+      "description": "Poucos corais foram tão estudados quanto este. Pesquisadores o usam para entender como as larvas de coral escolhem onde se fixar, como os corais reagem ao calor e como adquirem suas algas simbiontes. As larvas preferem superfícies verticais e crostas de algas coralinas, e experimentos mostraram que a linhagem de alga presente no local muda onde elas se fixam, mesmo antes de as larvas absorverem qualquer alga. Na natureza é um coral comum de águas rasas, sobretudo em platôs recifais entre 2 e 12 m, do Mar Vermelho e da África Oriental ao Japão e à Austrália. A Lista Vermelha da IUCN o classifica como Quase Ameaçado, porque corais de platô raso ficam expostos ao branqueamento e a doenças. Os aquaristas o valorizam como uma das Acropora que melhor se adaptam ao aquário: colônias de aquicultura crescem rápido em tufos compactos, e ele é vendido com muitos nomes de linhagem, como Pink Stardust e Royal Flush. O nome é facilmente confundido com Millepora, os corais-de-fogo, que são hidrozoários e não têm parentesco com ele.",
+      "care": "Uma boa primeira Acropora para quem já mantém um aquário SPS estável a partir de 150 litros. Frags de aquicultura são fáceis de encontrar e se adaptam muito melhor que colônias selvagens. Ofereça luz forte, por volta de 250 a 500 de PAR, fluxo de moderado a forte e turbulento, e mantenha cálcio, alcalinidade e magnésio estáveis. Posicione no meio ou no alto da rocha, com uns 15 cm até os vizinhos, e leve frags novos até a luz total ao longo de algumas semanas. O problema mais comum é uma mudança brusca de alcalinidade ou temperatura, que pode fazê-lo perder tecido a partir da base. Faça banho (dip) nos frags novos contra planárias-comedoras-de-acropora e red bugs.",
+      "feeding": "Vive principalmente do que suas algas simbiontes produzem e não precisa de alimentação direcionada. Alimentos finos para corais, rotíferos, copépodes ou fitoplâncton em pequenas doses ajudam no crescimento e na cor, desde que nitrato e fosfato fiquem baixos, mas mensuráveis.",
+      "behaviour": "Pacífico. Não tem tentáculos varredores e é facilmente queimado por LPS e corais moles, então deixe espaço. Os pólipos se estendem com bom fluxo e ainda mais à noite. Na natureza desova uma vez por ano junto com outras Acropora; no aquário é propagado cortando ramos em frags.",
+      "colour": "Tecido verde, rosa, laranja ou azul, muitas vezes verde com pontas laranja ou rosa; pólipos em tons contrastantes."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

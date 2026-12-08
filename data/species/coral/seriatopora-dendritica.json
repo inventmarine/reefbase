@@ -1,0 +1,128 @@
+{
+  "id": "seriatopora-dendritica",
+  "profile": "curated",
+  "scientific_name": "Seriatopora dendritica",
+  "authority": "Veron, 2000",
+  "rank": "species",
+  "family": "Pocilloporidae",
+  "worms_aphia_id": 288066,
+  "other_names": [
+    {
+      "name": "Birdnest Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Phonape Birdnest",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Coral ninho-de-pássaro",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Seriatopora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "green",
+    "pink",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": {
+      "min": "slow",
+      "max": "moderate"
+    },
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Seriatopora dendritica",
+        "Dendritica Birdnest Coral"
+      ],
+      "summary": "Rare birdnest coral with thick, Acropora-like branches. Grows slowly, tolerates lower light than most SPS, but is hard to frag.",
+      "description": "A birdnest coral that is easy to mistake for an Acropora. Most Seriatopora grow fine, needle-like branch tips, but this species builds thicker, denser branches covered in protruding corallites, and a wild colony that reached an Australian coral farm arrived labelled as an Acropora and was only identified once it grew out and coloured up. It was described by the coral taxonomist Charlie Veron in 2000 and is rarely seen in the wild or in the trade. A captive line kept in the hobby since the early 2000s comes from a colony collected at Pohnpei in Micronesia, which is why it is also sold as the Phonape birdnest, after an old spelling of the island's name. Reef keepers value it as an unusual birdnest that keeps its dense shape, grows slowly and needs less pruning than its relatives. It is listed as Vulnerable on the IUCN Red List. In the wild it is known from the western Pacific, from Indonesia to Papua New Guinea and Micronesia. It is commonly confused with Seriatopora hystrix and branching Acropora.",
+      "care": "Suited to a reef keeper who already keeps stony corals in a stable, mature tank of 100 litres or more. Specimens on sale are aquacultured frags. It does well under moderate to high light, about 150 to 350 PAR, and tolerates lower light than most small-polyp stony corals. Give it moderate to strong flow: colonies grow dense and compact in strong flow and more open and sprawling in gentle flow. Place it in the middle or upper part of the rockwork with about 10 cm of space around it, because stronger corals will sting it. Keep calcium, alkalinity and magnesium stable. The one thing that most often goes wrong is fragging: unlike other birdnests it recovers poorly from cutting, so let a frag grow into a solid colony before taking pieces from it, and use clean, single cuts.",
+      "feeding": "It gets most of its energy from the algae in its tissue. Fine particulate foods, rotifers or copepods dosed into the water a few times a week help growth and colour but are not essential in a tank with fish.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and does not attack neighbours, but its tissue is easily stung by larger corals. The polyps extend during the day. In aquariums it is propagated only by fragmenting colonies.",
+      "colour": "Green branches with pink tips, the polyps showing a faint blue at their tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Seriatopora dendritica",
+        "Coral ninho-de-pássaro dendritica"
+      ],
+      "summary": "Ninho-de-pássaro raro com galhos grossos, parecidos com os de uma Acropora. Cresce devagar, tolera menos luz que a maioria dos SPS, mas é difícil de fragar.",
+      "description": "Um ninho-de-pássaro fácil de confundir com uma Acropora. A maioria das Seriatopora tem pontas finas como agulhas, mas esta espécie forma galhos mais grossos e densos, cobertos de coralitos salientes, e uma colônia selvagem que chegou a uma fazenda de corais na Austrália chegou identificada como Acropora e só foi reconhecida depois de crescer e ganhar cor. Foi descrita pelo taxonomista de corais Charlie Veron em 2000 e é raramente vista na natureza ou no comércio. Uma linhagem mantida no hobby desde o início dos anos 2000 vem de uma colônia coletada em Pohnpei, na Micronésia, e por isso também é vendida como ninho-de-pássaro Phonape, uma grafia antiga do nome da ilha. Os aquaristas a valorizam por ser um ninho-de-pássaro diferente, que mantém a forma densa, cresce devagar e precisa de menos poda que as parentes. Consta como Vulnerável na Lista Vermelha da IUCN. Na natureza é conhecida do Pacífico ocidental, da Indonésia à Papua-Nova Guiné e à Micronésia. É confundida com Seriatopora hystrix e Acroporas ramificadas.",
+      "care": "Indicada para quem já mantém corais duros em um aquário maduro e estável, a partir de 100 litros. Os exemplares à venda são frags de aquicultura. Vai bem com luz de moderada a forte, entre 150 e 350 de PAR, e aceita menos luz que a maioria dos corais SPS. Ofereça fluxo de moderado a forte: no fluxo forte a colônia cresce densa e compacta, no fluxo fraco fica mais aberta e espalhada. Coloque-a na parte média ou alta da rocha, com uns 10 cm de espaço ao redor, porque corais mais fortes a queimam. Mantenha cálcio, alcalinidade e magnésio estáveis. O erro mais comum é a fragagem: ao contrário dos outros ninhos-de-pássaro, ela se recupera mal do corte, então espere o frag virar uma colônia sólida antes de tirar pedaços e faça cortes limpos e únicos.",
+      "feeding": "Obtém a maior parte da energia das algas nos tecidos. Alimentos em partículas finas, rotíferos ou copépodes dosados na água algumas vezes por semana ajudam no crescimento e na cor, mas não são essenciais em um aquário com peixes.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e não ataca vizinhos, mas seu tecido é facilmente queimado por corais maiores. Os pólipos ficam abertos durante o dia. No aquário é propagada apenas pela fragmentação de colônias.",
+      "colour": "Galhos verdes com pontas rosadas e pólipos com um leve tom azul nas pontas."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

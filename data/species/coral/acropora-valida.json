@@ -1,0 +1,117 @@
+{
+  "id": "acropora-valida",
+  "profile": "curated",
+  "scientific_name": "Acropora valida",
+  "authority": "(Dana, 1846)",
+  "rank": "species",
+  "family": "Acroporidae",
+  "worms_aphia_id": 207072,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Acropora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "yellow",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true,
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "care_level": "difficult",
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 250,
+      "max": 450
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Acropora valida"
+      ],
+      "summary": "Compact branching Acropora with a huge natural range. Often colourful at the tips; needs a stable, brightly lit reef.",
+      "description": "Its natural range is vast. Acropora valida ranges from the Red Sea, the Gulf of Aden and the Persian Gulf across the Indian Ocean and Southeast Asia to Australia, Japan, the far eastern Pacific, the northwestern Hawaiian Islands and Johnston Atoll. It lives in many reef habitats between 1 and 15 m and takes many colony shapes, usually as compact, bushy clumps of short branches. The IUCN Red List rates it as Least Concern, though its numbers are thought to be falling with the decline of reefs. Dana described it in 1846 as Madrepora valida. For reef keepers it is a small, bushy Acropora that stays manageable in a mid-sized tank and often shows coloured branch tips. It is commonly confused with Acropora variabilis.",
+      "care": "For keepers with a stable reef tank and steady calcium, alkalinity and magnesium; a tank of 150 litres or more keeps conditions steady enough. Aquacultured fragments adapt better than wild colonies. Give it moderate to high light, around 250 to 450 PAR, and moderate to strong, changing flow. Place it mid-tank or high on the rockwork with about 15 cm to its neighbours. Tip colour tends to fade under weak light and returns as the coral grows well. The most common problem is unstable alkalinity, which shows first as pale tissue and receding branch bases.",
+      "feeding": "It feeds mainly through the algae in its tissue. Fine coral foods, rotifers or copepods added a few times a week help growth.",
+      "behaviour": "Peaceful. It has no sweeper tentacles and loses out to corals that have them. Hobbyists propagate it by cutting branches. In the wild colonies spawn eggs and sperm together once a year.",
+      "colour": "Brown, cream or yellow branches, often with purple or paler tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Acropora valida"
+      ],
+      "summary": "Acropora galhada e compacta com enorme distribuição natural. Pontas muitas vezes coloridas; precisa de recife estável e bem iluminado.",
+      "description": "Sua distribuição natural é enorme. A Acropora valida vai do Mar Vermelho, do Golfo de Áden e do Golfo Pérsico, pelo Oceano Índico e o Sudeste Asiático, até a Austrália, o Japão, o Pacífico oriental distante, o noroeste do Havaí e o Atol Johnston. Vive em muitos ambientes de recife entre 1 e 15 m e assume várias formas, em geral tufos compactos de galhos curtos. A Lista Vermelha da IUCN a classifica como pouco preocupante, embora se acredite que suas populações estejam caindo com o declínio dos recifes. Dana a descreveu em 1846 como Madrepora valida. No aquário marinho é uma Acropora pequena e arbustiva, que continua administrável em aquários médios e muitas vezes mostra pontas coloridas. É confundida com Acropora variabilis.",
+      "care": "Para quem tem um aquário de recife estável, com cálcio, alcalinidade e magnésio constantes; um aquário de 150 litros ou mais mantém a estabilidade necessária. Frags de aquicultura se adaptam melhor do que colônias selvagens. Ofereça luz de moderada a forte, entre 250 e 450 de PAR, e fluxo de moderado a forte e variável. Coloque-a no meio ou no alto da rocha com uns 15 cm até os vizinhos. A cor das pontas tende a sumir com luz fraca e volta quando o coral cresce bem. O problema mais comum é alcalinidade instável, que aparece primeiro como tecido pálido e base dos galhos perdendo tecido.",
+      "feeding": "Alimenta-se principalmente pelas algas nos tecidos. Alimentos finos para corais, rotíferos ou copépodes algumas vezes por semana ajudam no crescimento.",
+      "behaviour": "Pacífica. Não tem tentáculos varredores e perde a disputa para corais que os têm. Os aquaristas a propagam cortando galhos. Na natureza as colônias liberam óvulos e espermatozoides juntos uma vez por ano.",
+      "colour": "Galhos marrons, creme ou amarelos, muitas vezes com pontas roxas ou mais claras."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}
