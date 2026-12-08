@@ -3152,11 +3152,9 @@
     "anacropora",
     "anacro"
    ],
-   "filters": "standard:Standard,tnt:TNT,goldenrod:Goldenrod,tropicana:Tropicana",
+   "filters": "standard:Standard,tnt:TNT",
    "queries": {
-    "tnt": "TNT anacropora",
-    "goldenrod": "Goldenrod anacropora",
-    "tropicana": "Tropicana anacropora"
+    "tnt": "TNT anacropora"
    }
   },
   {
@@ -3168,9 +3166,11 @@
     "anacro",
     "forbesi"
    ],
-   "filters": "standard:Standard,green_goblin:Green Goblin",
+   "filters": "standard:Standard,green_goblin:Green Goblin,tropicana:Tropicana,goldenrod:Goldenrod",
    "queries": {
-    "green_goblin": "Green Goblin anacropora"
+    "green_goblin": "Green Goblin anacropora",
+    "tropicana": "Tropicana anacropora",
+    "goldenrod": "Goldenrod anacropora"
    }
   },
   {
