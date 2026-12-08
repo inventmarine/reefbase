@@ -1,0 +1,114 @@
+{
+  "id": "paguristes-cadenati",
+  "profile": "curated",
+  "scientific_name": "Paguristes cadenati",
+  "authority": "Forest, 1954",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Red Reef Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Scarlet Hermit Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-vermelho",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 368215,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Paguristes"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Scarlet Reef Hermit Crab"
+      ],
+      "summary": "Small Caribbean hermit crab with a reputation as the most reef-safe hermit; a steady grazer of hair and film algae.",
+      "description": "Among the hermit crabs sold for clean-up, this Caribbean species has the best reputation: it eats hair algae readily and is far less likely than other hermits to bother snails or corals. It lives on deeper reef rubble and slopes than the common blue leg hermit, often in small numbers, which is why it costs more. Many reef keepers use it as their main algae-eating hermit. It is often confused with red-legged Clibanarius hermits sold under similar names.",
+      "care": "Easy and suited to beginners, in reef tanks from about 20 litres; one per 20 to 40 litres is a good number. All specimens are wild-collected. Keep a few empty shells slightly larger than the one it wears, of the same shape, so it can move up as it grows. The thing that most often goes wrong is starvation in a very clean tank, so feed it once the algae is gone. Acclimate slowly and never use copper.",
+      "feeding": "Grazes hair algae, film algae and detritus. When algae runs short, offer nori or algae wafers and a pinch of sinking pellets two or three times a week. Feeding is easy.",
+      "behaviour": "Peaceful toward fish, corals, shrimp and, as a rule, snails. Groups get along well. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-vermelho"
+      ],
+      "summary": "Ermitão pequeno do Caribe com fama de ser o mais seguro para reef; pastador constante de alga filamentosa e filme.",
+      "description": "Entre os ermitões vendidos para limpeza, esta espécie caribenha tem a melhor reputação: come alga filamentosa com vontade e é bem menos propensa que outros ermitões a incomodar caramujos ou corais. Vive em cascalho e encostas recifais mais profundas que o ermitão-pata-azul comum, em geral em pequenos números, o que explica o preço mais alto. Muitos aquaristas o usam como principal ermitão comedor de algas. É confundido com ermitões Clibanarius de patas vermelhas vendidos com nomes parecidos.",
+      "care": "Fácil e indicado para iniciantes, em aquários reef a partir de uns 20 litros; um a cada 20 a 40 litros é uma boa quantidade. Todos os exemplares vêm da natureza. Deixe no aquário algumas conchas vazias um pouco maiores que a atual, do mesmo formato, para ele trocar conforme cresce. O erro mais comum é ele passar fome num aquário muito limpo, então alimente quando as algas acabarem. Aclimate devagar e nunca use cobre.",
+      "feeding": "Pasta alga filamentosa, filme de algas e detritos. Quando a alga acabar, ofereça nori ou pastilhas de algas e uma pitada de ração afundante duas ou três vezes por semana. A alimentação é fácil.",
+      "behaviour": "Pacífico com peixes, corais, camarões e, em geral, caramujos. Grupos convivem bem. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "paguristes-cadenati-hero-01",
+      "role": "hero",
+      "file": "media/paguristes-cadenati/hero-01-93a75f3f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Scarlet Reef Hermit Crab (Paguristes cadenati) on live rock in a reef aquarium.",
+        "pt-BR": "Ermitão-vermelho (Paguristes cadenati) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "mithraculus-sculptus",
+  "profile": "curated",
+  "scientific_name": "Mithraculus sculptus",
+  "authority": "(Lamarck, 1818)",
+  "rank": "species",
+  "family": "Mithracidae",
+  "other_names": [
+    {
+      "name": "Emerald Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Clinging Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mithrax Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Mithrax sculptus",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Caranguejo esmeralda",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Cangrejo esmeralda",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 421990,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Mithraculus"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "nori",
+        "algae",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "pest_control",
+      "hides",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Emerald Crab"
+      ],
+      "summary": "Caribbean crab famous for eating bubble algae; a useful clean-up crew member that needs extra food so it leaves corals and small fish alone.",
+      "description": "Ask reef keepers how to get rid of bubble algae and most will name this crab first. It is one of the very few animals that crack open and eat the green bubbles of Valonia and Ventricaria, which few fish or snails will touch, and it also grazes hair algae and scavenges leftovers. In the wild it lives in shallow water from Florida and the Bahamas through the Caribbean to Brazil, tucked into coral rubble, rock crevices and the bases of corals. Its usefulness has made it one of the most widely sold crabs in the hobby, and also one of the most debated, because large, hungry individuals can turn on corals and fish. It is often sold beside its close relative, the red ridged clinging crab, Mithraculus forceps.",
+      "care": "Easy to keep in a mature reef tank of 40 litres or more with plenty of live rock and hiding places. Nearly all are wild-collected. One emerald crab per 40 to 75 litres is a sensible limit, because they fight over caves. It moults every few weeks and leaves a complete empty shell. The thing that most often goes wrong is hunger in a clean tank: once the bubble algae is gone, a large emerald crab may start nipping zoanthids and fleshy corals or grab a sleeping small fish, so keep feeding it and remove one that turns predatory. Copper kills it; acclimate it slowly.",
+      "feeding": "Eats bubble algae, hair algae and leftover food. Once the nuisance algae is under control, give a piece of nori, an algae wafer or sinking pellets two or three times a week, with an occasional piece of frozen mysis. Feeding difficulties are rare.",
+      "behaviour": "Hides by day and becomes active at dusk. Usually peaceful toward fish, but it is territorial toward other emerald crabs and some other crabs, and big adults can become opportunistic predators. Females carry their eggs under the abdomen; the planktonic larvae are not raised in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo esmeralda"
+      ],
+      "summary": "Caranguejo do Caribe famoso por comer algas-bolha; útil na equipe de limpeza, mas precisa de comida extra para deixar corais e peixinhos em paz.",
+      "description": "Pergunte a qualquer aquarista como acabar com algas-bolha e a maioria vai citar este caranguejo primeiro. Ele é um dos pouquíssimos animais que abrem e comem as bolhas verdes de Valonia e Ventricaria, que quase nenhum peixe ou caramujo toca, e ainda pasta algas filamentosas e aproveita sobras de comida. Na natureza vive em águas rasas da Flórida e das Bahamas ao Caribe e ao Brasil, escondido em cascalho de coral, fendas de rocha e na base dos corais. A utilidade fez dele um dos caranguejos mais vendidos no hobby, e também um dos mais discutidos, porque exemplares grandes e famintos podem atacar corais e peixes. Costuma ser vendido ao lado do parente próximo, o caranguejo mitrax, Mithraculus forceps.",
+      "care": "Fácil de manter em aquário reef maduro de 40 litros ou mais, com bastante rocha viva e esconderijos. Quase todos vêm da natureza. Um caranguejo esmeralda para cada 40 a 75 litros é um limite sensato, porque eles disputam tocas. Faz muda a cada poucas semanas e deixa a casca inteira para trás. O erro mais comum é a fome num aquário limpo: quando as algas-bolha acabam, um esmeralda grande pode começar a beliscar zoantídeos e corais carnosos ou pegar um peixinho dormindo, então continue alimentando-o e retire o que se tornar predador. O cobre mata; faça a aclimatação lenta.",
+      "feeding": "Come algas-bolha, algas filamentosas e sobras. Quando as algas indesejadas estiverem controladas, ofereça um pedaço de nori, uma pastilha de algas ou ração afundante duas ou três vezes por semana, e de vez em quando um pouco de mysis congelado. Problemas de alimentação são raros.",
+      "behaviour": "Fica escondido de dia e se torna ativo ao entardecer. Costuma ser pacífico com os peixes, mas é territorial com outros caranguejos esmeralda e alguns outros caranguejos, e adultos grandes podem virar predadores oportunistas. As fêmeas carregam os ovos sob o abdômen; as larvas planctônicas não são criadas em aquário doméstico."
+    }
+  },
+  "synonyms": [
+    "Mithrax sculptus"
+  ],
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "mithraculus-sculptus-hero-01",
+      "role": "hero",
+      "file": "media/mithraculus-sculptus/hero-01-b2af16f8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Emerald Crab (Mithraculus sculptus) on live rock in a reef aquarium.",
+        "pt-BR": "Caranguejo esmeralda (Mithraculus sculptus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

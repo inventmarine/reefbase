@@ -16,10 +16,15 @@
       "since": "2026-12-07",
       "reason": "Not a hybrid: a cross of two ocellaris morphs is an ocellaris. The bogus record was removed."
     },
-    "amplexidiscus-sp": {
-      "replaced_by": "amplexidiscus-fenestrafer",
+    "ancylocaris-brevicarpalis": {
+      "replaced_by": "periclimenes-brevicarpalis",
       "since": "2026-12-08",
-      "reason": "Amplexidiscus has a single species (WoRMS); the genus record is A. fenestrafer."
+      "reason": "Ancylocaris brevicarpalis is a synonym or former name of this species."
+    },
+    "ancylomenes-venustus": {
+      "replaced_by": "anclyomenes-venustus",
+      "since": "2026-12-08",
+      "reason": "Ancylomenes venustus is a synonym or former name of this species."
     },
     "ceriathus-sp": {
       "replaced_by": "cerianthus-sp",
@@ -61,6 +66,11 @@
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Euphyllia ancora to Fimbriaphyllia."
     },
+    "hymenocera-elegans": {
+      "replaced_by": "hymenocera-picta",
+      "since": "2026-12-08",
+      "reason": "Hymenocera elegans is a junior synonym of H. picta (WoRMS); the record was merged."
+    },
     "macrodactyla-doreensis--green": {
       "replaced_by": "macrodactyla-doreensis",
       "since": "2026-12-07",
@@ -70,6 +80,31 @@
       "replaced_by": "macrodactyla-doreensis",
       "since": "2026-12-07",
       "reason": "text-only colour variant removed"
+    },
+    "mithrax-sculptus": {
+      "replaced_by": "mithraculus-sculptus",
+      "since": "2026-12-08",
+      "reason": "Mithrax sculptus is a synonym or former name of this species."
+    },
+    "neopetrolisthes-ohshimai": {
+      "replaced_by": "neopetrolisthes-maculatus",
+      "since": "2026-12-08",
+      "reason": "Neopetrolisthes ohshimai is a synonym or former name of this species."
+    },
+    "periclimenes-holthuisi": {
+      "replaced_by": "ancylomenes-holthuisi",
+      "since": "2026-12-08",
+      "reason": "Periclimenes holthuisi is a synonym or former name of this species."
+    },
+    "periclimenes-magnificus": {
+      "replaced_by": "ancylomenes-magnificus",
+      "since": "2026-12-08",
+      "reason": "Periclimenes magnificus is a synonym or former name of this species."
+    },
+    "periclimenes-pedersoni": {
+      "replaced_by": "ancylomenes-pedersoni",
+      "since": "2026-12-08",
+      "reason": "Periclimenes pedersoni is a synonym or former name of this species."
     },
     "premnas-biaculeatus": {
       "replaced_by": "amphiprion-biaculeatus",
@@ -85,11 +120,6 @@
       "replaced_by": "zoanthus-sp--sunny-d",
       "since": "2026-12-07",
       "reason": "Sunny D is a Zoanthus strain; it moved from Palythoa to Zoanthus."
-    },
-    "ricordea-sp": {
-      "replaced_by": "ricordea-florida",
-      "since": "2026-12-08",
-      "reason": "Ricordea has only two accepted species (WoRMS). The genus record's listings were Ricordea florida; merged into it."
     },
     "stichodactyla-gigantea--green": {
       "replaced_by": "stichodactyla-gigantea",
@@ -320,6 +350,31 @@
       "replaced_by": "zebrasoma-velifer",
       "since": "2026-12-08",
       "reason": "text-only variant removed"
+    },
+    "astropecten-polycanthus": {
+      "replaced_by": "astropecten-polyacanthus",
+      "since": "2026-12-08",
+      "reason": "Misspelled duplicate of Astropecten polyacanthus; merged into it."
+    },
+    "scytaster-galatheae": {
+      "replaced_by": "nardoa-galatheae",
+      "since": "2026-12-08",
+      "reason": "Former name of Nardoa galatheae."
+    },
+    "amplexidiscus-sp": {
+      "replaced_by": "amplexidiscus-fenestrafer",
+      "since": "2026-12-08",
+      "reason": "Amplexidiscus has a single species (WoRMS); the genus record is A. fenestrafer."
+    },
+    "ricordea-sp": {
+      "replaced_by": "ricordea-florida",
+      "since": "2026-12-08",
+      "reason": "Ricordea has only two accepted species (WoRMS). The genus record's listings were Ricordea florida; merged into it."
+    },
+    "linckia-purpurea": {
+      "replaced_by": "linckia-teres",
+      "since": "2026-12-08",
+      "reason": "Linckia purpurea is not an accepted species; the purple Linckia sold under this name is the star in the linckia-teres record."
     }
   }
 }

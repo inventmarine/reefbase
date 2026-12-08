@@ -1,0 +1,109 @@
+{
+  "id": "iconaster-longimanus",
+  "profile": "curated",
+  "scientific_name": "Iconaster longimanus",
+  "authority": "(Möbius, 1859)",
+  "rank": "species",
+  "family": "Goniasteridae",
+  "other_names": [
+    {
+      "name": "Icon Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estrela Iconaster",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 254823,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Iconaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indo_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 550,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "target_feed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Double Sea Star"
+      ],
+      "summary": "Reef-safe Indo-Pacific sea star that grazes rock surfaces; needs a large, mature reef to avoid starving.",
+      "description": "Its name is a portrait: Iconaster comes from the Greek for image, probably for the way its border plates frame the disc like a picture. It lives on lower reef slopes and rubble from south-eastern Arabia through Southeast Asia to northern and western Australia, between about 6 and 85 metres, and is common in Singapore's waters. Unlike most sea stars it skips the drifting larva: its large, yolky eggs develop straight into tiny stars. Little is known about its diet; it is thought to graze the film of microorganisms, detritus and small invertebrates on rock and coral rubble, which is why it is regarded as reef safe. It is commonly confused with other goniasterid stars such as Fromia species.",
+      "care": "A difficult star for an experienced keeper with a large, mature reef of 550 litres or more and plenty of established live rock to graze. All are wild-collected. It is considered reef safe, though its diet in the wild is poorly known. The usual cause of death is slow starvation in tanks too young or too small to feed it. Drip acclimate slowly over an hour or more, keep it under water during the transfer and never treat its tank with copper. Keep one per tank.",
+      "feeding": "It grazes biofilm and detritus from rock. Target feed small pieces of shrimp or mysis, or a sinking pellet, under it once or twice a week, and watch for loss of size.",
+      "behaviour": "Slow, peaceful and harmless to fish and corals as far as is known. It moves over rock and rubble. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela Iconaster"
+      ],
+      "summary": "Estrela-do-mar reef safe do Indo-Pacífico que raspa a superfície das rochas; precisa de um reef grande e maduro para não passar fome.",
+      "description": "O nome é um retrato: Iconaster vem do grego para imagem, provavelmente pelo modo como as placas da borda emolduram o disco como um quadro. Vive em encostas baixas de recife e cascalho de coral, do sudeste da Arábia, passando pelo Sudeste Asiático, até o norte e o oeste da Austrália, entre cerca de 6 e 85 metros, e é comum nas águas de Singapura. Ao contrário da maioria das estrelas-do-mar, ela pula a fase de larva: os ovos grandes e cheios de vitelo se desenvolvem direto em estrelinhas. Pouco se sabe da sua dieta; acredita-se que ela raspe a película de microrganismos, detritos e pequenos invertebrados das rochas e do cascalho, e por isso é considerada reef safe. É confundida com outras estrelas da família Goniasteridae, como as do gênero Fromia.",
+      "care": "Estrela difícil, para aquaristas experientes com um reef grande e maduro a partir de 550 litros e bastante rocha viva estabelecida para raspar. Todas vêm da natureza. É considerada reef safe, embora a dieta na natureza seja pouco conhecida. A causa de morte mais comum é a fome lenta em aquários novos ou pequenos demais. Faça aclimatação por gotejamento lento por uma hora ou mais, mantenha-a dentro d'água na transferência e nunca use cobre no aquário dela. Mantenha uma por aquário.",
+      "feeding": "Raspa película e detritos das rochas. Ofereça pequenos pedaços de camarão ou mysis, ou uma ração de fundo, embaixo dela uma ou duas vezes por semana e observe se ela perde tamanho.",
+      "behaviour": "Lenta, pacífica e, pelo que se sabe, inofensiva para peixes e corais. Anda por rochas e cascalho. Não foi reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "iconaster-longimanus-hero-01",
+      "role": "hero",
+      "file": "media/iconaster-longimanus/hero-01-2aee1553.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Double Sea Star (Iconaster longimanus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela Iconaster (Iconaster longimanus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

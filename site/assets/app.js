@@ -250,6 +250,24 @@
   // The banner that leads from a species or category to its collection page.
   const collectionPromo = (href, cover, title, text) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
   const strainsPromo = (st) => collectionPromo('#/zoanthid-strains', st.cover, 'Zoanthid strains', `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`);
+  // Genus grouping: every record whose scientific name starts with the same genus, across categories. A genus record
+  // ("Stenopus sp.") is the profile for animals sold under the genus name only; the genus page lists the species.
+  const genusOf = (s) => (s.scientific_name || '').split(/\s+/)[0];
+  const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
+  const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
+  // The species whose photo stands for its genus: the type species or the one the hobby knows best.
+  const GENUS_COVER = { Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis' };
+  const genusOfAll = (all, g) => {
+    const members = all.filter((x) => genusOf(x) === g);
+    const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);
+    const rec = members.find(isGenusRec);
+    const cover = [all.find((x) => x.id === GENUS_COVER[g]), ...species].find((x) => x && heroOf(x));
+    return { g, members, species, rec, cover };
+  };
+  const genusLink = (s, all) => {
+    const g = genusOf(s), sci = esc(s.scientific_name);
+    return g && all.filter((x) => genusOf(x) === g).length > 1 ? sci.replace(esc(g), `<a class="genus-link" href="${gHref(g)}" title="All ${esc(g)}">${esc(g)}</a>`) : sci;
+  };
   const setActiveNav = (id) => document.querySelectorAll('#catnavInner a').forEach((a) => a.classList.toggle('on', a.dataset.id === id));
   const setTitle = (t) => (document.title = t ? `${t} · ReefBase` : 'ReefBase · open reef livestock catalog');
 
@@ -326,6 +344,7 @@
     const q = (params.get('q') || '').toLowerCase().trim();
     const sel = Object.fromEntries(FILTERS.map((f) => [f.key, new Set((params.get(f.key) || '').split(',').filter(Boolean))]));
     const sort = params.get('sort') || 'name';
+    const by = params.get('by') === 'genus' ? 'genus' : params.get('by') === 'none' ? 'none' : '';
     const words = q.split(/\s+/).filter(Boolean);
     const TANK_ORDER = FILTERS.find((f) => f.key === 'tank').order;
     const passes = (s, skip) => FILTERS.every((f) => {
@@ -338,7 +357,11 @@
     const title = isSearch ? (q ? `Results for “${params.get('q')}”` : 'All species') : meta.label;
     setTitle(title); setActiveNav(isSearch ? 'all' : cat);
 
-    const filterHtml = FILTERS.map((f) => {
+    // "Group by": the category's own sections (Type) where it has them, a flat list, or one section per genus.
+    const order = !isSearch && SECTIONS[cat];
+    const BYS = [order ? ['', 'Type'] : ['', 'None'], ...(order ? [['none', 'None']] : []), ['genus', 'Genus']];
+    const byHtml = `<h3>Group by</h3><div class="chips">${BYS.map(([k, l]) => `<button class="chip ${by === k ? 'on' : ''}" data-by="${k}">${l}</button>`).join('')}</div>`;
+    const filterHtml = byHtml + FILTERS.map((f) => {
       const counts = {};
       all.filter((s) => passes(s, f.key)).forEach((s) => [].concat(f.get(s) ?? []).forEach((v) => { counts[v] = (counts[v] || 0) + 1; }));
       const keys = (f.order || Object.keys(counts).sort(f.alpha ? (a, b) => String(f.label(a)).localeCompare(String(f.label(b))) : (a, b) => counts[b] - counts[a])).filter((k) => counts[k] || sel[f.key].has(k));
@@ -349,9 +372,23 @@
     let shown = 0;
     const PAGE = 48;
     // sectioned listing: one section per subgroup while no group filter is chosen
-    const order = SECTIONS[cat];
-    const sectioned = !isSearch && order && !sel.sub.size && list.length > 0;
+    const byGenus = by === 'genus' && list.length > 0;
+    const sectioned = byGenus || (!by && order && !sel.sub.size && list.length > 0);
+    // One section per genus with two or more records, A–Z; genera with a single record share a last section.
+    const genusSectionsHtml = () => {
+      const by = {};
+      list.forEach((s) => { const g = genusOf(s) || '?'; (by[g] = by[g] || []).push(s); });
+      const multi = Object.keys(by).filter((g) => by[g].length > 1).sort((a, b) => a.localeCompare(b));
+      const single = Object.keys(by).filter((g) => by[g].length === 1).flatMap((g) => by[g]);
+      return multi.map((g) => `
+        <section class="lsec"><div class="panel-head"><h2><i>${esc(g)}</i> <small>${by[g].length}</small></h2>
+        <a class="panel-link" href="${gHref(g)}">Genus page →</a></div>
+        <div class="grid">${by[g].map(card).join('')}</div></section>`).join('') + (single.length ? `
+        <section class="lsec"><div class="panel-head"><h2>One per genus <small>${single.length}</small></h2></div>
+        <div class="grid">${single.map(card).join('')}</div></section>` : '');
+    };
     const sectionsHtml = () => {
+      if (byGenus) return genusSectionsHtml();
       const by = {};
       list.forEach((s) => { const k = s.subgroup || 'other'; (by[k] = by[k] || []).push(s); });
       const rank = (k) => (k === 'other' ? 1e9 : order.includes(k) ? order.indexOf(k) : order.length);
@@ -403,6 +440,7 @@
     };
     $('#filters').onclick = (e) => {
       const b = e.target.closest('.chip'); if (!b) return;
+      if (b.dataset.by !== undefined) return go((p) => p.set('by', b.dataset.by));
       const set = new Set(sel[b.dataset.k]); set.has(b.dataset.v) ? set.delete(b.dataset.v) : set.add(b.dataset.v);
       go((p) => p.set(b.dataset.k, [...set].join(',')));
     };
@@ -503,25 +541,39 @@
     const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length) ? '' : vs.length >= GRID_MIN
       ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${s.subgroup === ZOA_SUB && toCollection ? `<a class="panel-link" href="#/zoanthid-strains">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vrows.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
-    const related = all.filter((x) => x.id !== s.id && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
+    const G = genusOfAll(all, genusOf(s));
+    const isRec = isGenusRec(s);
+    const kin = G.species.filter((x) => x.id !== s.id);
+    // A genus record opens with its species, so a reader who knows the animal's species goes straight to it.
+    const genusPanel = isRec && kin.length ? `<div class="panel" id="genus"><div class="panel-head"><h2>Species of <i>${esc(G.g)}</i> <small>${kin.length}</small></h2><a class="panel-link" href="${gHref(G.g)}">Genus page →</a></div>
+      <p class="note" style="margin:0 0 12px">This page covers animals sold only as <i>${esc(s.scientific_name)}</i>. If you know the species, its own page has the exact care.</p>
+      <div class="grid">${kin.map(card).join('')}</div></div>` : '';
+    // A genus record with species is an index: no carousel or videos of its own (they belong to the species), and
+    // without its own photo it shows the photo of the species that stands for the genus.
+    const index = isRec && kin.length > 0;
+    const rep = index && !heroOf(s) ? (all.find((x) => x.id === GENUS_COVER[G.g]) || G.cover) : null;
+    const stand = rep && heroOf(rep) ? rep : null;
+    const shown = (x) => `Shown: <a href="#/s/${x.id}">${esc(x.name)}</a> (<i>${esc(x.scientific_name)}</i>), the best-known species of the genus.`;
+    const moreGenus = !isRec && (kin.length || G.rec) ? `<section class="section" style="padding-top:0"><div class="panel-head"><h2 style="font:800 24px var(--display);color:var(--navy)">More <i>${esc(G.g)}</i></h2><a class="panel-link" href="${gHref(G.g)}">Genus page →</a></div><div class="grid">${[...kin, ...(G.rec ? [G.rec] : [])].map(card).join('')}</div></section>` : '';
+    const kinIds = new Set([...kin, G.rec].filter(Boolean).map((x) => x.id));
+    const related = all.filter((x) => x.id !== s.id && !kinIds.has(x.id) && x.group === s.group && x.subgroup === s.subgroup).slice(0, 4);
     app.innerHTML = `
       <div class="wrap">
         <div class="crumbs" style="color:var(--muted);padding-top:20px"><a href="#/" style="color:var(--navy)">Home</a> / <a href="#/c/${s.group}" style="color:var(--navy)">${esc(INDEX.categories.find((x) => x.id === s.group)?.label || s.group)}</a> / <a href="#/c/${s.group}?sub=${s.subgroup}" style="color:var(--navy)">${esc(subLabel(s.subgroup))}</a></div>
         ${topPromo ? `<div class="sp-promo">${topPromo}</div>` : ''}
         <div class="sp">
           <div class="sp-img">
-            <div class="hero-img">${pic(s)}</div>
-            ${gallery(s)}
-            <p class="note">${mediaNote(heroOf(s))}</p>
+            <div class="hero-img">${stand ? `<a href="#/s/${stand.id}">${pic(stand)}</a>` : pic(s)}</div>
+            ${stand ? '' : gallery(s)}
+            <p class="note">${stand ? shown(stand) : mediaNote(heroOf(s))}</p>
           </div>
           ${variants ? `<div class="sp-var">${variants}</div>` : ''}
-          <div class="sp-web" id="webPhotos"></div>
-          <div class="sp-vid" id="videos"></div>
+          ${index ? `<div class="sp-web">${genusPanel}</div>` : '<div class="sp-web" id="webPhotos"></div><div class="sp-vid" id="videos"></div>'}
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
             <h1>${esc(s.name)}</h1>
-            <div class="sci">${esc(s.scientific_name)}${s.authority ? ` <span class="auth">${esc(s.authority)}</span>` : ''}${s.rank === 'genus' ? ' (genus level)' : ''}</div>
+            <div class="sci">${genusLink(s, all)}${s.authority ? ` <span class="auth">${esc(s.authority)}</span>` : ''}${s.rank === 'genus' ? ' (genus level)' : ''}</div>
             ${s.synonyms?.length ? `<div class="formerly">formerly <i>${s.synonyms.map(esc).join('</i>, <i>')}</i></div>` : ''}
             ${chips ? `<div class="chips">${chips}</div>` : ''}
             ${en.summary ? `<p class="summary">${esc(en.summary)}</p>` : ''}
@@ -531,12 +583,16 @@
             <p class="json-link">Data: <a href="data/${s.group}.json">${s.group}.json</a> · id <code>${s.id}</code></p>
           </div>
         </div>
+        ${moreGenus}
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
-    window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    if (!index) window.WebPhotos?.mount(s.id, $('#webPhotos'));
     fitVariants(app);
     // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
-    if (!heroOf(s)) window.WebPhotos?.thumbs(s.id).then((t) => {
+    // A genus index tries its representative species' web photo first.
+    if (!heroOf(s) && !stand) (async () => {
+      const r = rep && await window.WebPhotos?.thumbs(rep.id), fromRep = r && Object.keys(r).length ? r : null;
+      const t = fromRep || await window.WebPhotos?.thumbs(s.id);
       const p = t && (t.standard || Object.values(t)[0]);
       const box = app.querySelector('.sp-img');
       if (!p || !box?.isConnected) return;
@@ -544,10 +600,10 @@
       box.querySelector('.hero-img').innerHTML = `<a class="art photo web" style="--ar:${ar}" href="${esc(p.page)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.title || s.name)}" referrerpolicy="no-referrer"></a>`;
       const img = box.querySelector('.hero-img img');
       img.addEventListener('error', () => { if (img.src !== p.thumb) img.src = p.thumb; }, { once: true });
-      box.querySelector('.note').innerHTML = `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo; more under Variants.`;
-    });
+      box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
+    })();
     fillVcardThumbs(app);
-    window.Videos?.mount(s.id, $('#videos'));
+    if (!index) window.Videos?.mount(s.id, $('#videos'));
   }
 
   // One variant: its photo, names, how it differs from the wild form, and a link back to the species for care.
@@ -632,6 +688,27 @@
           <div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div></section>`).join('')}
         ${hybrids.length ? `<section class="dc-sec" id="dc-hybrids"><div class="dc-head"><h2>Hybrid crosses</h2><span class="sci">crosses between two clownfish species</span></div><div class="grid">${hybrids.map(card).join('')}</div></section>` : ''}
       </div>`;
+  }
+
+  // One genus: its species across categories, and the genus record for animals sold under the genus name only.
+  async function genusPage(slug) {
+    const all = await loadAll();
+    const g = genusOf(all.find((x) => genusOf(x).toLowerCase() === decodeURIComponent(slug)) || {});
+    if (!g) return notFound();
+    const { species, rec, cover, members } = genusOfAll(all, g);
+    const first = members[0];
+    const cat = INDEX.categories.find((x) => x.id === first.group);
+    const fams = [...new Set(members.map((x) => x.family).filter((f) => f && f !== 'Unknown'))];
+    setTitle(g); setActiveNav(first.group);
+    app.innerHTML = `
+      <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/${first.group}">${esc(cat?.label || first.group)}</a> / <a href="#/c/${first.group}?by=genus">By genus</a> / <i>${esc(g)}</i></div>
+        <h1><i>${esc(g)}</i></h1>
+        <p>${species.length} species in the genus${fams.length ? ` · ${fams.map(esc).join(', ')}` : ''}</p></div></div>
+      <div class="wrap dc">
+        ${rec ? collectionPromo(`#/s/${rec.id}`, heroOf(rec) || cover && heroOf(cover), `Sold as ${rec.scientific_name}?`, `${rec.name}: care for animals sold under the genus name only`) : ''}
+        <div class="grid" style="margin-top:20px">${species.map(card).join('')}</div>
+      </div>`;
+    fillVcardThumbs(app);
   }
 
   // Every named zoanthid strain, grouped by genus (Zoanthus, Palythoa).
@@ -787,6 +864,7 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
       else if (parts[0] === 'search') await listing(null, params, true);
       else if (parts[0] === 's' && parts[2] === 'v') await variantPage(parts[1], parts[3]);
       else if (parts[0] === 's') await species(parts[1]);
+      else if (parts[0] === 'g' && parts[1]) await genusPage(parts[1]);
       else if (parts[0] === 'designer-clownfish') await designerPage();
       else if (parts[0] === 'zoanthid-strains') await strainsPage();
       else if (parts[0] === 'about') about();

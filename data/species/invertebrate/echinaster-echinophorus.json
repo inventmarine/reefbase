@@ -1,0 +1,103 @@
+{
+  "id": "echinaster-echinophorus",
+  "profile": "curated",
+  "scientific_name": "Echinaster echinophorus",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Echinasteridae",
+  "other_names": [
+    {
+      "name": "Estrela-do-mar espinhosa",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 178748,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Spinulosida",
+    "genus": "Echinaster"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Thorny Sea Star"
+      ],
+      "summary": "Small Caribbean sea star that grazes films and sponges on live rock. Leaves corals alone, but needs a mature rockwork to feed on.",
+      "description": "One of the few small, spiny reef stars from the tropical western Atlantic that reach the aquarium trade, found from Florida and the Gulf of Mexico through the Caribbean to the coast of Brazil, in shallow tide pools and on reefs down to about 30 metres. It belongs to the Echinasteridae, a family of firm-bodied stars that feed on sponges, the film on rock and organic debris rather than on live prey, which makes them far less of a threat to a reef than predatory sea stars. Its species name means spine bearer. Hobbyists value it as a small, slow, colourful grazer for the rockwork. It is confused with other Caribbean Echinaster species, such as Echinaster sentus.",
+      "care": "Suits keepers with a mature reef of 200 litres or more with plenty of established live rock to graze. Specimens are wild-collected. One per tank is safest unless the rockwork is large. The usual failure is slow starvation in a young tank with little film or sponge growth. Acclimate by slow drip over an hour or more, keep salinity stable and never use copper.",
+      "feeding": "Grazes sponges, biofilm and detritus on rock and glass. Supplement two or three times a week with a small piece of shrimp, frozen mysis or a sinking pellet placed under its arms. Shrinking arms are the sign it needs more.",
+      "behaviour": "Peaceful toward fish, shrimp and corals. It may eat small sponges and other encrusting animals on the rock, so it is reef safe with caution. Moves slowly over the rock day and night."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar espinhosa"
+      ],
+      "summary": "Pequena estrela do Caribe que raspa biofilme e esponjas na rocha viva. Não mexe com corais, mas precisa de rochas maduras para se alimentar.",
+      "description": "É uma das poucas estrelas pequenas e espinhosas do Atlântico ocidental tropical que chegam ao aquarismo, encontrada da Flórida e do Golfo do México, pelo Caribe, até o litoral do Brasil, em poças de maré e recifes até cerca de 30 metros. Pertence à família Echinasteridae, de estrelas de corpo firme que comem esponjas, o biofilme da rocha e detritos orgânicos em vez de presas vivas, o que as torna bem menos perigosas para o recife do que as estrelas predadoras. O nome da espécie quer dizer portadora de espinhos. Os aquaristas a apreciam como uma pastadora pequena, lenta e colorida para a rocha. É confundida com outras Echinaster do Caribe, como Echinaster sentus.",
+      "care": "Indicada para quem tem um recife maduro de 200 litros ou mais, com bastante rocha viva estabelecida para raspar. Os exemplares são de captura. Uma por aquário é o mais seguro, a não ser que a rocha seja abundante. O problema mais comum é a fome lenta em aquário novo, com pouco biofilme ou esponja. Aclimate por gotejamento lento por uma hora ou mais, mantenha a salinidade estável e nunca use cobre.",
+      "feeding": "Raspa esponjas, biofilme e detritos da rocha e do vidro. Complemente duas ou três vezes por semana com um pedacinho de camarão, mysis congelado ou ração afundante colocado sob os braços. Braços encolhendo indicam que precisa de mais comida.",
+      "behaviour": "Pacífica com peixes, camarões e corais. Pode comer pequenas esponjas e outros animais incrustantes da rocha, por isso é segura para recife com cautela. Anda devagar pela rocha de dia e de noite."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "echinaster-echinophorus-hero-01",
+      "role": "hero",
+      "file": "media/echinaster-echinophorus/hero-01-3f040819.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Red Thorny Sea Star (Echinaster echinophorus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar espinhosa (Echinaster echinophorus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

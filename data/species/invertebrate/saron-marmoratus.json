@@ -1,0 +1,111 @@
+{
+  "id": "saron-marmoratus",
+  "profile": "curated",
+  "scientific_name": "Saron marmoratus",
+  "authority": "(Olivier, 1811)",
+  "rank": "species",
+  "family": "Hippolytidae",
+  "other_names": [
+    {
+      "name": "Marbled Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Common Marble Shrimp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão saron",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Camarão-mármore",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210450,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Saron"
+  },
+  "group": "invertebrate",
+  "subgroup": "shrimp",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Saron Shrimp"
+      ],
+      "summary": "Hardy, nocturnal marble shrimp for fish-only or careful reef tanks; it eats small invertebrates and may pick at corals.",
+      "description": "Described in 1811, this is one of the longest-known shrimp of the Indo-Pacific, ranging from the Red Sea to Hawaii, and WoRMS also lists records from the eastern Mediterranean off Israel and Lebanon, where it has turned up beyond its native range. It is a night animal: by day it wedges itself into a dark crevice, and after lights-out it walks the rockwork hunting and scavenging, its camouflage blending with rubble and coralline algae. Hobbyists who keep it value it as a hardy, long-lived shrimp with a lot of character, but it is not a cleaner and not a safe guest in a coral tank. It is often confused with other marble shrimp of the genus Saron, which are sold under the same names.",
+      "care": "Easy in a fish-only tank with live rock or in a reef tank where the keeper accepts some risk, at 75 litres or more with deep caves it can retreat into. All are wild-collected. Keep one, or a male and female; two males fight. It may eat small shrimp, crabs and snails and pick at soft corals, zoanthids and the fleshy polyps of LPS corals, especially if hungry. Feed it well to reduce the damage. Copper and sudden salinity changes kill it, so drip-acclimate slowly. Large wrasses, triggerfish and hawkfish will eat it.",
+      "feeding": "An opportunistic omnivore that takes meaty foods and scavenges at night. Feed a few pieces of frozen mysis, krill or mixed seafood, or a sinking pellet, after the lights go out or near its cave every day or two.",
+      "behaviour": "Peaceful toward fish but predatory toward small invertebrates. It hides all day at first, and with time may come out at feeding time in daylight. Males are territorial toward each other. Breeding in captivity is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Camarão saron"
+      ],
+      "summary": "Camarão-mármore resistente e noturno, para aquários só de peixes ou reef com cuidado; come invertebrados pequenos e pode beliscar corais.",
+      "description": "Descrito em 1811, é um dos camarões do Indo-Pacífico conhecidos há mais tempo, com distribuição do Mar Vermelho ao Havaí, e o WoRMS também registra ocorrências no leste do Mediterrâneo, em Israel e no Líbano, fora da sua área nativa. É um animal da noite: de dia se enfia numa fresta escura e, quando as luzes apagam, percorre as rochas caçando e catando restos, com uma camuflagem que se confunde com o cascalho e as algas coralinas. Quem mantém o saron o valoriza como um camarão resistente, longevo e cheio de personalidade, mas ele não é limpador e não é um hóspede seguro num aquário de corais. É confundido com outros camarões-mármore do gênero Saron, vendidos com os mesmos nomes.",
+      "care": "Fácil num aquário só de peixes com rocha viva ou num reef em que o aquarista aceite algum risco, a partir de 75 litros e com tocas profundas para se esconder. Todos vêm da natureza. Mantenha um, ou um macho e uma fêmea; dois machos brigam. Pode comer camarões pequenos, caranguejos e caramujos e beliscar corais moles, zoanthus e os pólipos carnudos de corais LPS, principalmente com fome. Alimente bem para reduzir os estragos. Cobre e mudanças bruscas de salinidade o matam, então aclimate devagar por gotejamento. Bodiões grandes, peixes-porco (triggers) e peixes-falcão (hawkfish) vão comê-lo.",
+      "feeding": "Onívoro oportunista que aceita alimentos cárneos e cata restos à noite. Ofereça alguns pedaços de mysis, krill ou mix de frutos do mar congelados, ou um grânulo afundante, depois de apagar as luzes ou perto da toca, a cada um ou dois dias.",
+      "behaviour": "Pacífico com peixes, mas predador de invertebrados pequenos. No começo passa o dia todo escondido e, com o tempo, pode sair na hora da comida mesmo com a luz acesa. Os machos são territoriais entre si. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

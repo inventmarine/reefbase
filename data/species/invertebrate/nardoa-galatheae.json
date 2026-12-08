@@ -1,0 +1,123 @@
+{
+  "id": "nardoa-galatheae",
+  "profile": "curated",
+  "scientific_name": "Nardoa galatheae",
+  "authority": "(Lütken, 1864)",
+  "rank": "species",
+  "family": "Ophidiasteridae",
+  "synonyms": [
+    "Scytaster galatheae"
+  ],
+  "other_names": [
+    {
+      "name": "Brown Mesh Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Galathea Sea Star",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Scytaster galatheae",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Estrela-do-mar-verde",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 212315,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "genus": "Nardoa"
+  },
+  "group": "invertebrate",
+  "subgroup": "starfish",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Sea Star"
+      ],
+      "summary": "Large, sturdy reef sea star that cleans up detritus. Safe with corals; big ones may eat small, slow invertebrates.",
+      "description": "A sea star that does better in aquariums than its showier Linckia relatives, because it does not depend only on the film growing on the rock: in the wild it feeds on detritus and on small invertebrates. It lives on coral reefs and rocky bottoms across the Indo-Pacific, usually in less than 30 metres of water. It was first described in 1864 under another genus, Scytaster. Reef keepers value it as a large star that moves around in the open and helps clear detritus. It is confused with other Nardoa stars, such as Nardoa tuberculata and Nardoa frianti.",
+      "care": "Suits a keeper with some experience and a mature reef of 250 litres or more, with live rock and an open sand area. All are wild-collected. It is hardier than Linckia stars, but it still suffers from rapid changes in salinity: acclimate by slow drip over several hours and never use copper. The usual problem is a slow decline from too little food in a young or very clean tank, so feed it directly. Large specimens may take small snails or other slow invertebrates. Keep one per tank.",
+      "feeding": "Grazes detritus and film on rock and sand, and accepts meaty foods. Place a piece of thawed mysis, mixed frozen food or a sinking pellet under the star two or three times a week, so fish do not steal it.",
+      "behaviour": "Peaceful toward fish and corals and active in the open. It may prey on very small, slow invertebrates. It can shed arms under stress, like other members of its family."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Estrela-do-mar-verde"
+      ],
+      "summary": "Estrela-do-mar grande e resistente que ajuda a limpar detritos. Segura com corais; as grandes podem comer invertebrados pequenos e lentos.",
+      "description": "Uma estrela-do-mar que se dá melhor em aquário que suas parentes Linckia, mais vistosas, porque não depende só do biofilme das rochas: na natureza se alimenta de detritos e de pequenos invertebrados. Vive em recifes de coral e fundos rochosos de todo o Indo-Pacífico, em geral a menos de 30 metros. Foi descrita em 1864 em outro gênero, Scytaster. Os aquaristas a valorizam como uma estrela grande que anda à vista e ajuda a limpar detritos. É confundida com outras Nardoa, como Nardoa tuberculata e Nardoa frianti.",
+      "care": "Para quem já tem alguma experiência, com aquário de recife maduro de 250 litros ou mais, rocha viva e uma área de areia livre. Todas são coletadas na natureza. É mais resistente que as Linckia, mas ainda sofre com mudanças rápidas de salinidade: aclimate por gotejamento durante várias horas e nunca use cobre. O problema mais comum é definhar por falta de comida num aquário novo ou muito limpo, então alimente-a diretamente. Exemplares grandes podem comer caramujos pequenos ou outros invertebrados lentos. Mantenha uma por aquário.",
+      "feeding": "Raspa detritos e biofilme das rochas e da areia e aceita alimentos carnosos. Coloque um pedaço de misis descongelado, alimento congelado variado ou ração de fundo embaixo da estrela duas ou três vezes por semana, para os peixes não roubarem.",
+      "behaviour": "Pacífica com peixes e corais e ativa à vista. Pode predar invertebrados muito pequenos e lentos. Como outras estrelas da família, pode soltar braços sob estresse."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "nardoa-galatheae-hero-01",
+      "role": "hero",
+      "file": "media/nardoa-galatheae/hero-01-6e6782ff.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Green Sea Star (Nardoa galatheae) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-do-mar-verde (Nardoa galatheae) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

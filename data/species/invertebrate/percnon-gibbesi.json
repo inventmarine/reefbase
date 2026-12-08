@@ -1,0 +1,139 @@
+{
+  "id": "percnon-gibbesi",
+  "profile": "curated",
+  "scientific_name": "Percnon gibbesi",
+  "authority": "(H. Milne Edwards, 1853)",
+  "rank": "species",
+  "family": "Percnidae",
+  "other_names": [
+    {
+      "name": "Sally Lightfoot Crab",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Nimble Spray Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Urchin Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Caranguejo sally lightfoot",
+      "lang": "pt-BR",
+      "kind": "trade"
+    },
+    {
+      "name": "Cangrejo araña",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 107458,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Percnon"
+  },
+  "group": "invertebrate",
+  "subgroup": "crab",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_small_fish",
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 7.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sally Lightfoot Crab",
+        "Nimble Spray Crab"
+      ],
+      "summary": "Fast, flat Atlantic crab that grazes hair algae; a good algae eater while small, but large ones may catch small fish and shrimp.",
+      "description": "This is one of the fastest crabs on the reef, able to vanish under a rock in the blink of an eye, and it has proved just as quick at spreading: since it was first recorded near Sicily in 1999 it has become one of the most widespread introduced crabs in the Mediterranean. Its native home is wide too, from Florida and the Caribbean to Brazil, around the Atlantic islands off West Africa, and along the Pacific coast of the Americas, where it lives under boulders and ledges in the surf zone, often among sea urchins. Reef keepers buy it as a grazer of hair algae. Its trade name is borrowed from a different animal: the true Sally Lightfoot is Grapsus grapsus, the large red shore crab of the Galápagos.",
+      "care": "An easy crab for a mature tank of 75 litres or more with plenty of rock to hide under and a fitted lid or cover, since it can climb out. Specimens are wild-collected. Keep one per tank. While small it is a useful algae grazer, but the thing that most often goes wrong is a large adult with too little algae, which may catch small shrimp, snails or small bottom-dwelling fish. It moults every few weeks and leaves an empty shell. Copper kills it; acclimate it slowly.",
+      "feeding": "Grazes hair algae and the film on rocks and glass, and scavenges leftovers. Once the algae is under control, give nori, algae wafers or sinking pellets two or three times a week, with an occasional piece of frozen mysis. Feeding difficulties are rare.",
+      "behaviour": "Shy and fast; it spends most of the day pressed under ledges and darts out to feed. It is territorial toward other crabs and can be an opportunistic predator when it grows large. Females carry eggs under the flat abdomen; the larvae are planktonic and are not raised at home."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo sally lightfoot"
+      ],
+      "summary": "Caranguejo achatado e veloz do Atlântico que pasta algas filamentosas; bom comedor de algas quando pequeno, mas os grandes podem caçar peixinhos e camarões.",
+      "description": "É um dos caranguejos mais rápidos do recife, capaz de sumir sob uma pedra num piscar de olhos, e se mostrou igualmente rápido para se espalhar: desde o primeiro registro perto da Sicília, em 1999, virou um dos caranguejos introduzidos mais difundidos do Mediterrâneo. A área de origem também é ampla, da Flórida e do Caribe ao Brasil, das ilhas atlânticas próximas à África Ocidental e da costa pacífica das Américas, onde vive sob pedras e saliências na zona de arrebentação, muitas vezes entre ouriços. Os aquaristas o compram para pastar algas filamentosas. O nome comercial foi emprestado de outro animal: o verdadeiro Sally Lightfoot é o Grapsus grapsus, o grande caranguejo vermelho dos costões de Galápagos.",
+      "care": "Caranguejo fácil para aquário maduro de 75 litros ou mais, com bastante rocha para se esconder e tampa ou tela, porque ele consegue escalar para fora. Os exemplares vêm da natureza. Mantenha só um por aquário. Enquanto pequeno é um bom pastador de algas, mas o erro mais comum é um adulto grande com pouca alga, que pode caçar camarões pequenos, caramujos ou peixinhos de fundo. Faz muda a cada poucas semanas e deixa uma casca vazia. O cobre mata; faça a aclimatação lenta.",
+      "feeding": "Pasta algas filamentosas e a película das rochas e do vidro, e come sobras. Quando as algas estiverem controladas, ofereça nori, pastilhas de algas ou ração afundante duas ou três vezes por semana, e de vez em quando um pouco de mysis congelado. Problemas de alimentação são raros.",
+      "behaviour": "Tímido e veloz; passa a maior parte do dia colado sob as saliências e sai em disparadas para comer. É territorial com outros caranguejos e pode virar predador oportunista quando cresce. As fêmeas carregam os ovos sob o abdômen achatado; as larvas são planctônicas e não são criadas em casa."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "percnon-gibbesi-hero-01",
+      "role": "hero",
+      "file": "media/percnon-gibbesi/hero-01-908b287b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sally Lightfoot Crab (Percnon gibbesi) on live rock in a reef aquarium.",
+        "pt-BR": "Caranguejo sally lightfoot (Percnon gibbesi) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

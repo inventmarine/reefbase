@@ -1,0 +1,117 @@
+{
+  "id": "ciliopagurus-strigatus",
+  "profile": "curated",
+  "scientific_name": "Ciliopagurus strigatus",
+  "authority": "(Herbst, 1804)",
+  "rank": "species",
+  "family": "Diogenidae",
+  "other_names": [
+    {
+      "name": "Halloween Hermit",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ermitão-halloween",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 246257,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "genus": "Ciliopagurus"
+  },
+  "group": "invertebrate",
+  "subgroup": "hermit_crab",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "algae"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "nocturnal"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Halloween Hermit Crab"
+      ],
+      "summary": "Strikingly banded Indo-Pacific hermit crab that lives in narrow cone shells; a scavenger for reef and fish-only tanks.",
+      "description": "This hermit crab has an unusually flat body, adapted to the narrow slit openings of cone shells, which it uses almost exclusively in the wild. That choice of home makes it one of the few hermits that cannot simply move into any snail shell in the tank. It lives on reef slopes and rubble across the Indo-Pacific, from the Red Sea to Hawaii, and is mainly active at night. Aquarists keep it as a showy scavenger rather than as an algae eater. It is sometimes confused with other banded Ciliopagurus species.",
+      "care": "Easy to keep in a reef or fish-only tank of about 40 litres or more. All specimens are wild-collected. Offer a few empty cone-type shells with narrow openings slightly larger than its current one, since it rarely accepts round shells. What most often goes wrong is the lack of suitable shells, which can drive it to attack snails. Acclimate slowly and never use copper.",
+      "feeding": "A scavenger of meaty leftovers rather than an algae grazer. Offer sinking pellets or frozen mysis two or three times a week, especially in a clean tank. Feeding is easy.",
+      "behaviour": "Peaceful toward fish, corals and shrimp. Usually hides by day and forages at night. One per small tank; two may fight over shells. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ermitão-halloween"
+      ],
+      "summary": "Ermitão listrado do Indo-Pacífico que vive em conchas estreitas de cone; necrófago para aquários reef e só de peixes.",
+      "description": "Este ermitão tem o corpo bem achatado, adaptado às aberturas estreitas das conchas de cone, que ele usa quase exclusivamente na natureza. Essa preferência faz dele um dos poucos ermitões que não se mudam para qualquer concha de caramujo do aquário. Vive em encostas recifais e cascalho em todo o Indo-Pacífico, do Mar Vermelho ao Havaí, e é ativo principalmente à noite. Os aquaristas o mantêm como necrófago vistoso, não como comedor de algas. Às vezes é confundido com outras espécies listradas de Ciliopagurus.",
+      "care": "Fácil de manter em aquário reef ou só de peixes a partir de uns 40 litros. Todos os exemplares vêm da natureza. Deixe algumas conchas vazias do tipo cone, de abertura estreita e um pouco maiores que a atual, porque ele raramente aceita conchas redondas. O erro mais comum é faltar concha adequada, o que pode levá-lo a atacar caramujos. Aclimate devagar e nunca use cobre.",
+      "feeding": "Necrófago de sobras cárneas, não um pastador de algas. Ofereça ração afundante ou mysis congelado duas ou três vezes por semana, principalmente num aquário limpo. A alimentação é fácil.",
+      "behaviour": "Pacífico com peixes, corais e camarões. Costuma se esconder de dia e procurar comida à noite. Um por aquário pequeno; dois podem brigar por conchas. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "ciliopagurus-strigatus-hero-01",
+      "role": "hero",
+      "file": "media/ciliopagurus-strigatus/hero-01-b3375603.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Halloween Hermit Crab (Ciliopagurus strigatus) on live rock in a reef aquarium.",
+        "pt-BR": "Ermitão-halloween (Ciliopagurus strigatus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

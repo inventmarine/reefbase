@@ -533,3 +533,11 @@ body.wp-noscroll { overflow: hidden; }
 .lsec { margin: 4px 0 34px; }
 .lsec .panel-head h2 { font: 800 22px var(--display); color: var(--navy); }
 .lsec .panel-head h2 small { font: 600 14px var(--body, inherit); color: var(--muted); margin-left: 4px; }
+
+/* genus link inside the scientific name */
+.sci .genus-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+.sci .genus-link:hover { color: var(--navy); text-decoration-style: solid; }
+#genus .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+#genus .pill.cat { display: none; }
+#genus .card .nm { font-size: 15px; }
+#genus .card .sci { font-size: 13px; }
