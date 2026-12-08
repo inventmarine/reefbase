@@ -1,0 +1,106 @@
+{
+  "id": "pseudochromis-fuscus",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis fuscus",
+  "authority": "Müller & Troschel, 1849",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 278179,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "other_names": [
+    {
+      "name": "Dusky Dottyback",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brown Dottyback",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Dottyback",
+        "Dusky Dottyback"
+      ],
+      "summary": "A bold Indo-Pacific dottyback sold in yellow and brown forms. Hardy and easy to feed, but one of the tougher members of its genus.",
+      "description": "This dottyback is a mimic that changes its colour to match its neighbours. A 2015 study in Current Biology by Cortesi and colleagues showed that it turns yellow among yellow damselfish and brown among brown ones, which lets it get close to the young damselfish it hunts and also helps it hide from its own predators. That is why it reaches the trade in both a yellow and a brown form: they are the same species, and the name fuscus, Latin for dusky, refers to the dark form. It lives from Sri Lanka east to Vanuatu, north to Hong Kong and the Ryukyu Islands and south to Western Australia and the southern Great Barrier Reef, in lagoons and on outer reef slopes from 2 to 30 metres. It usually stays close to branching Acropora and Pocillopora corals, ledges and crevices, and lives alone. In the wild it feeds on small fish, larger zooplankton and small bottom-living crustaceans. For reef keepers it is a hardy, active fish that spends much of its time in the open, but it needs tank mates able to stand up to it.",
+      "care": "A hardy fish for a beginner who plans the tank around its temper. Give it at least 150 litres with plenty of rockwork and caves. Fish in the trade are mostly wild-collected; the species has been raised in captivity. Keep a single fish: two of them, or another dottyback, will fight. The usual mistake is adding it to a tank of small, peaceful fish or small ornamental shrimp, which it bullies or eats; it will also challenge fish well above its own size. Add it last, with robust tank mates. It jumps, so a lid or mesh cover is advisable.",
+      "feeding": "A carnivore that takes prepared food without trouble. Feed two to three times a day with pellets, flake and thawed frozen mysis, brine shrimp and mixed meaty foods. A varied, vitamin-rich diet helps keep the yellow form bright.",
+      "behaviour": "Solitary and territorial. It claims a cave or crevice and chases intruders, including fish much larger than itself, and it hunts small fish and shrimp. Its colour can shift over time with its surroundings, so a yellow fish may darken. It has been bred in captivity; the male guards the eggs in its cave."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dottyback amarelo",
+        "Dottyback escuro"
+      ],
+      "summary": "Dottyback ousado do Indo-Pacífico, vendido nas formas amarela e marrom. Resistente e fácil de alimentar, mas um dos mais brigões do gênero.",
+      "description": "Este dottyback é um mímico que muda de cor para imitar os vizinhos. Um estudo de 2015 na Current Biology, de Cortesi e colegas, mostrou que ele fica amarelo no meio de donzelas amarelas e marrom no meio de donzelas marrons, o que permite chegar perto dos filhotes de donzela que ele caça e também ajuda a se esconder dos próprios predadores. Por isso chega ao comércio na forma amarela e na forma marrom: é a mesma espécie, e o nome fuscus, \"escuro\" em latim, se refere à forma escura. Vive do Sri Lanka até Vanuatu, ao norte até Hong Kong e as ilhas Ryukyu e ao sul até a Austrália Ocidental e o sul da Grande Barreira de Corais, em lagunas e encostas externas do recife, de 2 a 30 metros. Costuma ficar perto de corais ramificados como Acropora e Pocillopora, de saliências e frestas, e vive sozinho. Na natureza come peixes pequenos, zooplâncton graúdo e pequenos crustáceos de fundo. Para o aquarista marinho é um peixe resistente e ativo, que passa boa parte do tempo à vista, mas precisa de companheiros capazes de encará-lo.",
+      "care": "Peixe resistente para iniciantes que montam o aquário pensando no temperamento dele. Dê pelo menos 150 litros, com bastante rocha e tocas. Os exemplares à venda são quase todos de captura; a espécie já foi criada em cativeiro. Mantenha só um: dois deles, ou outro dottyback, vão brigar. O erro típico é colocá-lo com peixes pequenos e pacíficos ou camarões ornamentais pequenos, que ele persegue ou come; ele enfrenta até peixes duas a três vezes maiores. Coloque-o por último, com companheiros robustos. Ele pula, então use tampa ou tela.",
+      "feeding": "Carnívoro que aceita ração sem dificuldade. Alimente duas a três vezes ao dia com grânulos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. Uma dieta variada e rica em vitaminas ajuda a manter a forma amarela bem viva.",
+      "behaviour": "Solitário e territorial. Toma posse de uma toca ou fresta e expulsa os intrusos, inclusive peixes bem maiores, e caça peixinhos e camarões. A cor pode mudar com o tempo conforme o ambiente, então um peixe amarelo pode escurecer. Já foi reproduzido em cativeiro; o macho guarda os ovos dentro da toca."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
