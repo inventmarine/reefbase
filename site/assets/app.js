@@ -790,7 +790,8 @@
           <li>We remove location and camera data (EXIF) from every photo before it is stored.</li>
           <li>If you see your own photo here without permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a> and we take it down.</li>
         </ul>
-        <p class="c-soon"><b>Uploading from this site is coming soon.</b> Until then, photos are accepted as pull requests (see below): add the image to <code>contrib/photos/&lt;species-id&gt;/</code> with a short note of your credit name and the licence.</p>
+        <p class="c-soon"><b>Send your photo through GitHub.</b> The <i>Share a photo</i> form asks for the species, your credit name and the licence; drag your photo into it and submit. You need a free GitHub account. The photo is public on GitHub as soon as you submit, so remove location data first if your camera stores it.</p>
+        <p><a class="c-btn" href="https://github.com/inventmarine/reefbase/issues/new?template=share-photo.yml" target="_blank" rel="noopener">Share a photo on GitHub</a></p>
 
         <h2 id="profiles">Write species profiles with Claude Code</h2>
         <p>Profiles are written with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and a repeatable command, so every profile follows the same rules: facts checked against WoRMS and FishBase, original text and metric units.</p>
