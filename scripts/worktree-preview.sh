@@ -102,6 +102,8 @@ open_browser() {
 
 cmd_up() {
     [ -d "$ROOT/site" ] || die "no site/ directory in $ROOT"
+    # Page copies at every path (s/<id>/, c/fish/...), so reloading a page works; no preview images.
+    [ -f "$ROOT/scripts/build_share_pages.py" ] && python3 "$ROOT/scripts/build_share_pages.py" --site "$ROOT/site" --fast >/dev/null
     pick_port
     if ! loaded || [ "$(http_code "http://127.0.0.1:$PORT/")" != 200 ]; then
         loaded && launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null

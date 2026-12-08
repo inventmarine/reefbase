@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""Build link-preview pages for sharing species and variant pages.
+"""Build a copy of index.html at every page path, with that page's own link-preview tags.
 
-The site is a hash-routed single page (#/s/<id>). Link-preview crawlers (WhatsApp, Facebook, Telegram, X, Slack...)
-do not run JavaScript and never send the #fragment, so every shared #/s/... link previews as the home page.
+The site is a single page app with clean paths (s/<id>/, c/fish/, about/...). GitHub Pages only serves files, so
+each path gets its own index.html: a copy of the app shell with <base href> pointing at the site root, and its own
+<title>, description and Open Graph tags. Link-preview crawlers (WhatsApp, Facebook, Telegram, X, Slack...) do not run
+JavaScript, so these tags are what they show.
 
-This writes, for every species and variant, a small static page with its own Open Graph tags that sends visitors on
-to the app:
+    s/<id>/index.html, s/<id>/v/<slug>/index.html   species and variants, og:image = og/<id>.jpg
+    c/<cat>/, search/, g/<genus>/, about/, contribute/, developers/, designer-clownfish/, zoanthid-strains/
+    404.html                                         any other path (absolute <base>), the app shows "Not found"
+    og/<id>.jpg                                      1200x630 preview image from the hero; og/default.jpg otherwise
 
-    s/<id>/index.html            -> #/s/<id>
-    s/<id>/v/<slug>/index.html   -> #/s/<id>/v/<slug>
-    og/<id>.jpg                  1200x630 preview image made from the hero (records without a hero use og/default.jpg)
-
-The share URL is <base_url>s/<id>/ ; the Share button on species pages copies it.
 The output is generated at deploy time (see .github/workflows/pages.yml) and is not committed.
+Local previews run it with --fast (no images).
 
-Usage: python3 scripts/build_share_pages.py [--site site] [--out site]
+Usage: python3 scripts/build_share_pages.py [--site site] [--out site] [--fast]
 """
-import argparse, html, json, os, sys
+import argparse, html, json, os, re, sys
+from urllib.parse import quote, urlparse
 
 from PIL import Image, ImageFilter
 
@@ -62,18 +63,13 @@ def default_card(heroes, dst):
     card.save(dst, 'JPEG', quality=82, optimize=True, progressive=True)
 
 
-def page(base, depth, route, title, desc, image, alt, url):
-    e = lambda s: html.escape(s or '', quote=True)
-    up = '../' * depth
-    return f'''<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title>
+def shell(template, base_href, title, desc, image, alt, url, kind='article'):
+    """index.html with its own base, title, description and Open Graph tags."""
+    e = lambda x: html.escape(x or '', quote=True)
+    head = f'''<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">
-<meta property="og:type" content="article">
+<meta property="og:type" content="{kind}">
 <meta property="og:site_name" content="ReefBase">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -83,22 +79,23 @@ def page(base, depth, route, title, desc, image, alt, url):
 <meta property="og:image:width" content="{OG_W}">
 <meta property="og:image:height" content="{OG_H}">
 <meta property="og:image:alt" content="{e(alt)}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="robots" content="noindex, follow">
-<script>location.replace('{up}' + (location.hash.length > 1 ? location.hash : '#{route}'));</script>
-</head>
-<body><p><a href="{up}#{e(route)}">{e(title)}</a></p></body>
-</html>
-'''
+<meta name="twitter:card" content="summary_large_image">'''
+    out = template.replace('<head>\n', f'<head>\n<base href="{e(base_href)}">\n', 1)
+    out = re.sub(r'<title>.*?</title>\n<meta name="description"[^>]*>', lambda m: '@@HEAD@@', out, count=1, flags=re.S)
+    out = re.sub(r'<meta property="og:type".*?<meta name="twitter:card"[^>]*>\n?', '', out, count=1, flags=re.S)
+    assert '@@HEAD@@' in out and '<base ' in out, 'index.html head layout changed'
+    return out.replace('@@HEAD@@', head)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--site', default='site')
     ap.add_argument('--out', default=None, help='output root (default: the site folder)')
+    ap.add_argument('--fast', action='store_true', help='skip the preview images (local previews)')
     a = ap.parse_args()
     site, out = a.site, a.out or a.site
     base = json.load(open(os.path.join(site, 'data/index.json')))['base_url'].rstrip('/') + '/'
+    template = open(os.path.join(site, 'index.html')).read()
     os.makedirs(os.path.join(out, 'og'), exist_ok=True)
 
     recs = []
@@ -107,16 +104,25 @@ def main():
         if os.path.exists(p):
             recs += json.load(open(p))
     heroes = {r['id']: os.path.join(site, hero(r)['file']) for r in recs if hero(r)}
-    default_card(heroes, os.path.join(out, 'og/default.jpg'))
+    if not a.fast:
+        default_card(heroes, os.path.join(out, 'og/default.jpg'))
+    DEFAULT = (f'{base}og/default.jpg', 'Reef aquarium fish, corals and invertebrates')
 
     def image_for(rid, h):
         if h and os.path.exists(os.path.join(site, h['file'])):
-            dst = os.path.join(out, 'og', f'{rid}.jpg')
-            og_image(os.path.join(site, h['file']), dst)
+            if not a.fast:
+                og_image(os.path.join(site, h['file']), os.path.join(out, 'og', f'{rid}.jpg'))
             return f'{base}og/{rid}.jpg', (h.get('alt') or {}).get('en', '')
-        return f'{base}og/default.jpg', 'Reef aquarium fish, corals and invertebrates'
+        return DEFAULT
 
     n = imgs = 0
+    def write(path, depth, *args, **kw):
+        nonlocal n
+        d = os.path.join(out, path)
+        os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'index.html'), 'w').write(shell(template, '../' * depth, *args, url=f'{base}{path}/', **kw))
+        n += 1
+
     for r in recs:
         en = (r.get('content') or {}).get('en') or {}
         sci = r.get('scientific_name') or r['id']
@@ -126,11 +132,7 @@ def main():
         h = hero(r)
         image, alt = image_for(r['id'], h)
         imgs += bool(h)
-        route = f'/s/{r["id"]}'
-        d = os.path.join(out, 's', r['id'])
-        os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, 'index.html'), 'w').write(page(base, 2, route, title, desc, image, alt, f'{base}s/{r["id"]}/'))
-        n += 1
+        write(f's/{r["id"]}', 2, title, desc, image, alt)
         for v in r.get('variants') or []:
             slug = v['id'][len(r['id']) + 2:]
             ven = (v.get('content') or {}).get('en') or {}
@@ -138,14 +140,22 @@ def main():
             vh = hero(v)
             vimage, valt = image_for(v['id'], vh) if vh else (image, alt)
             imgs += bool(vh)
-            route = f'/s/{r["id"]}/v/{slug}'
-            d = os.path.join(out, 's', r['id'], 'v', slug)
-            os.makedirs(d, exist_ok=True)
-            open(os.path.join(d, 'index.html'), 'w').write(page(
-                base, 4, route, f'{vname} ({sci}) · ReefBase', ven.get('summary') or desc, vimage, valt,
-                f'{base}s/{r["id"]}/v/{slug}/'))
-            n += 1
-    print(f'share pages: {n} pages, {imgs} preview images, default card from {len([i for i in DEFAULT_CARD if i in heroes][:3])} heroes')
+            write(f's/{r["id"]}/v/{slug}', 4, f'{vname} ({sci}) · ReefBase', ven.get('summary') or desc, vimage, valt)
+
+    # Other pages: their own title, the site description and the default card.
+    index = json.load(open(os.path.join(site, 'data/index.json')))
+    pages = [(f'c/{c["id"]}', f'{c.get("label") or c["id"]} · ReefBase') for c in index['categories']]
+    pages += [('search', 'All species · ReefBase'), ('about', 'About ReefBase'), ('contribute', 'Contribute · ReefBase'),
+              ('developers', 'Developers and AI agents · ReefBase'), ('designer-clownfish', 'Designer clownfish · ReefBase'),
+              ('zoanthid-strains', 'Zoanthid strains · ReefBase')]
+    genera = sorted({(r.get('scientific_name') or '').split()[0] for r in recs if r.get('scientific_name')})
+    pages += [(f'g/{quote(g.lower())}', f'{g} · ReefBase') for g in genera]
+    for path, title in pages:
+        write(path, path.count('/') + 1, title, SITE_DESC, *DEFAULT, kind='website')
+    # Any other path: absolute base, the app shows "Not found" (or follows an alias).
+    open(os.path.join(out, '404.html'), 'w').write(
+        shell(template, urlparse(base).path, 'Not found · ReefBase', SITE_DESC, *DEFAULT, url=base, kind='website'))
+    print(f'pages: {n} paths + 404.html, {imgs} preview images{" (skipped, --fast)" if a.fast else ""}')
 
 
 if __name__ == '__main__':

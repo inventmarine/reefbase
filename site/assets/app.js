@@ -76,6 +76,45 @@
   };
   const vSlug = (s, v) => v.id.slice(s.id.length + 2);
   const vName = (v) => v.content?.en?.common_names?.[0] || v.id;
+  // ---------- addresses
+  // Pages live at clean paths (s/<id>/, c/fish/?sub=tang, about/...) under the site root, so a copied address
+  // previews properly in chat apps. Templates still write "#/..." hrefs; toPath() turns them into paths, and the
+  // static copies of index.html built by scripts/build_share_pages.py make a reload on any path work.
+  // Old "#/..." addresses keep working: they are rewritten to their path on load.
+  const ROOT = (() => {
+    const b = document.querySelector('base');
+    if (b) return new URL(b.href);
+    const u = new URL(location.href); u.hash = ''; u.search = ''; u.pathname = u.pathname.replace(/[^/]*$/, '');
+    const el = document.createElement('base'); el.href = u.href; document.head.prepend(el); // keeps data/ and media/ paths right after pushState
+    return u;
+  })();
+  const toPath = (h) => {
+    const [path, qs] = h.replace(/^#?\/?/, '').split('?');
+    return ROOT.href + (path ? path.replace(/\/?$/, '/') : '') + (qs ? '?' + qs : '');
+  };
+  const relPath = () => decodeURI(location.pathname).slice(decodeURI(ROOT.pathname).length).replace(/index\.html$/, '');
+  const pageKey = () => relPath().split('/').filter(Boolean).slice(0, 2).join('/');
+  function navigate(h, replace) {
+    const url = toPath(h), sameList = /^(c|search)\b/.test(pageKey()) && new URL(url).pathname === location.pathname, y = window.scrollY;
+    history[replace ? 'replaceState' : 'pushState'](null, '', url);
+    route().then(() => sameList && window.scrollTo(0, y));
+  }
+  // Rewrites "#/..." hrefs to paths as they appear, and opens site paths without reloading the page.
+  const fixLinks = (root) => root.querySelectorAll?.('a[href^="#/"]').forEach((a) => a.setAttribute('href', toPath(a.getAttribute('href'))));
+  new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { if (n.matches('a[href^="#/"]')) n.setAttribute('href', toPath(n.getAttribute('href'))); fixLinks(n); } })))
+    .observe(document.documentElement, { childList: true, subtree: true });
+  fixLinks(document);
+  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains)(\/|$)/;
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
+    const u = new URL(a.href);
+    if (u.origin !== ROOT.origin || !u.pathname.startsWith(ROOT.pathname)) return;
+    const rel = decodeURI(u.pathname).slice(decodeURI(ROOT.pathname).length);
+    if (rel && rel !== 'index.html' && !ROUTES.test(rel)) return; // data/, media/, llms.txt...
+    e.preventDefault();
+    if (u.href !== location.href) navigate(rel + u.search);
+  });
   const vHref = (s, v) => `#/s/${s.id}/v/${vSlug(s, v)}`;
   const isMorph = (v) => v.kind === 'morph';
   // One variant as a photo card linking to its own page.
@@ -150,7 +189,7 @@
   document.addEventListener('click', async (e) => {
     const b = e.target.closest('button[data-share]');
     if (!b) return;
-    const url = location.href.split('#')[0].replace(/index\.html$/, '') + b.dataset.share;
+    const url = ROOT.href + b.dataset.share;
     const label = b.querySelector('span');
     try {
       if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: b.dataset.title, url });
@@ -212,7 +251,7 @@
     const hit = ids.find((x) => x && al[x]);
     if (!hit) return false;
     const a = al[hit];
-    if (a.replaced_by) { location.replace(idHref(a.replaced_by)); return true; }
+    if (a.replaced_by) { navigate(idHref(a.replaced_by), true); return true; }
     setTitle('Removed');
     app.innerHTML = `<div class="wrap"><div class="empty" style="margin:40px 0">The record <code>${esc(hit)}</code> was removed on ${esc(a.since)}: ${esc(a.reason)} <a href="#/">Go home</a></div></div>`;
     return true;
@@ -456,7 +495,7 @@
       const p = new URLSearchParams(params); mut(p);
       [...p.keys()].forEach((k) => !p.get(k) && p.delete(k));
       const base = isSearch ? '#/search' : `#/c/${cat}`;
-      location.hash = base + (p.toString() ? '?' + p : '');
+      navigate(base + (p.toString() ? '?' + p : ''));
     };
     $('#filters').onclick = (e) => {
       const b = e.target.closest('.chip'); if (!b) return;
@@ -654,7 +693,7 @@
       // A retired species id with the variant now under the replacing species.
       const a = (await loadAliases())[id];
       const t = a?.replaced_by && all.find((x) => x.id === a.replaced_by);
-      if (t && (t.variants || []).some((x) => x.id === `${t.id}--${slug}`)) return location.replace(`#/s/${t.id}/v/${slug}`);
+      if (t && (t.variants || []).some((x) => x.id === `${t.id}--${slug}`)) return navigate(`#/s/${t.id}/v/${slug}`, true);
       return (await followAlias([id])) || notFound();
     }
     const en = v.content?.en || {}, pt = v.content?.['pt-BR'] || {};
@@ -894,8 +933,8 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
 
   // ---------- router
   async function route() {
-    const [path, qs] = (location.hash.slice(1) || '/').split('?');
-    const params = new URLSearchParams(qs || '');
+    const path = relPath();
+    const params = new URLSearchParams(location.search);
     const parts = path.split('/').filter(Boolean);
     try {
       if (!parts.length) await home();
@@ -916,20 +955,16 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
     }
     window.scrollTo(0, 0);
   }
-  let lastPath = '';
-  window.addEventListener('hashchange', () => {
-    const p = location.hash.split('?')[0];
-    const sameList = p === lastPath && p.startsWith('#/c/') || (p === lastPath && p === '#/search');
-    const y = window.scrollY; lastPath = p;
-    route().then(() => sameList && window.scrollTo(0, y));
-  });
+  window.addEventListener('popstate', () => route());
+  // An old "#/..." address (bookmarks, links shared before paths): show it at its path.
+  window.addEventListener('hashchange', () => location.hash.startsWith('#/') && navigate(location.hash, true));
 
   // ---------- chrome
-  $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); location.hash = '#/search' + (q ? '?q=' + encodeURIComponent(q) : ''); };
+  $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); navigate('#/search' + (q ? '?q=' + encodeURIComponent(q) : '')); };
   loadIndex().then((idx) => {
     $('#catnavInner').innerHTML = idx.categories.map((c) => `<a href="#/c/${c.id}" data-id="${c.id}">${esc(c.label)}<span>${c.count}</span></a>`).join('') + '<a href="#/search" data-id="all">All species</a>';
     $('#statusNote').innerHTML = 'Beta version · the catalog is under construction. Check <a href="#/contribute">how to contribute</a>.';
   }).catch(() => {});
-  lastPath = location.hash.split('?')[0];
+  if (location.hash.startsWith('#/')) history.replaceState(null, '', toPath(location.hash));
   route();
 })();

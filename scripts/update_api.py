@@ -228,7 +228,7 @@ def main():
         'api_version': API_VERSION,
         'updated_at': updated,
         'base_url': BASE_URL,
-        'docs': {'html': BASE_URL + '#/developers', 'markdown': f'{REPO}/blob/main/docs/api.md',
+        'docs': {'html': BASE_URL + 'developers/', 'markdown': f'{REPO}/blob/main/docs/api.md',
                  'llms_txt': BASE_URL + 'llms.txt', 'openapi': BASE_URL + 'openapi.json'},
         'license': {
             'data': {'id': 'CC-BY-4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/',
