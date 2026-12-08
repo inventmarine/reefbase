@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-ulietensis",
+  "profile": "curated",
+  "scientific_name": "Chaetodon ulietensis",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Double Saddled Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pacific Double-saddle Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "False Falcula Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218717,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Double Saddle Butterflyfish"
+      ],
+      "summary": "Hardy Pacific butterflyfish that takes prepared food readily and is used to clear Aiptasia, but may still pick at corals.",
+      "description": "The double saddle butterflyfish is one of the Chaetodon that aquarists keep for a job: it hunts the pest anemones Aiptasia and Majano, and in a tank with an outbreak it usually clears them within a few weeks. Unlike many relatives it moves onto frozen and dry food without fuss, and FishBase notes that it is easily maintained in tanks. In the wild it is an opportunistic omnivore of coral-rich lagoons and reefs from the Cocos (Keeling) Islands to the Tuamotu Islands and north to Japan, usually above 20 m, grazing algae, small sessile invertebrates and plankton over a wide area rather than defending a territory. Juveniles grow up in shallow lagoons, estuaries and harbours. Its closest relative is the black-wedged butterflyfish (Chaetodon falcula), with which it is most often confused.",
+      "care": "Suits an intermediate keeper with a fish-only tank, or a reef with hardy corals where some nipping is acceptable, of at least 450 litres with plenty of live rock to graze. Every specimen sold is wild-collected, so quarantine it for white spot, velvet and Brooklynella. The usual problem is not feeding but the tank: once the Aiptasia are gone it may turn to soft corals, large-polyp stony corals, zoanthids, featherdusters or clam mantles. Keep one, or a pair added at the same time.",
+      "feeding": "Feed three or four small meals a day: frozen mysis and brine shrimp, mixed frozen blends with algae, chopped seafood, quality flakes and pellets, and a sheet of nori. It grazes the rockwork between meals, which keeps it in good condition and helps it settle.",
+      "behaviour": "Peaceful with other fish, including most other butterflyfishes in a large tank, and not territorial in the wild. It is found alone, in pairs or now and then in groups at good feeding spots. It eats Aiptasia and Majano anemones, which is why it is kept, but the same habit makes it a risk for corals and other sessile invertebrates. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-sela-dupla"
+      ],
+      "summary": "Peixe-borboleta resistente do Pacífico que aceita bem ração e é usado contra Aiptasia, mas ainda pode beliscar corais.",
+      "description": "O peixe-borboleta-de-sela-dupla é um dos Chaetodon que o aquarista mantém para um serviço: ele caça as anêmonas-praga Aiptasia e Majano e, num aquário infestado, costuma acabar com elas em poucas semanas. Diferente de muitos parentes, passa para congelados e rações sem dificuldade, e o FishBase registra que é fácil de manter em aquário. Na natureza é um onívoro oportunista de lagunas e recifes ricos em coral, das Ilhas Cocos (Keeling) às Ilhas Tuamotu e ao norte até o Japão, em geral acima de 20 m, e pasta algas, pequenos invertebrados sésseis e plâncton numa área grande em vez de defender território. Os jovens crescem em lagunas rasas, estuários e portos. O parente mais próximo é Chaetodon falcula, com quem é confundido com mais frequência.",
+      "care": "Indicado para aquaristas de nível intermediário com aquário só de peixes, ou com corais resistentes em que alguma beliscada seja aceitável, de pelo menos 450 litros e com bastante rocha viva para pastar. Todos os exemplares à venda são selvagens, então faça quarentena para ictio, velvet e Brooklynella. O problema mais comum não é a alimentação, e sim o aquário: depois que as Aiptasias acabam, ele pode passar para corais moles, LPS, zoantídeos, vermes-espanadores ou o manto de tridacnas. Mantenha um só, ou um casal colocado ao mesmo tempo.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia: mysis e artêmia congeladas, misturas congeladas com algas, frutos do mar picados, ração em flocos e grânulos de boa qualidade e uma folha de nori. Entre as refeições ele pasta na rocha, o que o mantém em boa forma e ajuda na adaptação.",
+      "behaviour": "Pacífico com outros peixes, inclusive com a maioria dos outros peixes-borboleta num aquário grande, e não é territorial na natureza. Vive sozinho, em casal ou às vezes em grupos onde há muita comida. Come anêmonas Aiptasia e Majano, e é por isso que é mantido, mas o mesmo hábito o torna um risco para corais e outros invertebrados sésseis. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
