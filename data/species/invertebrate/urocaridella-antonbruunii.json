@@ -98,6 +98,25 @@
       "behaviour": "Pacífico e social. Os grupos se reúnem na entrada de uma toca e se revezam na limpeza dos peixes. A fêmea carrega os ovos sob a cauda; as larvas são planctônicas e não são criadas em casa."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "urocaridella-antonbruunii-hero-01",
+      "role": "hero",
+      "file": "media/urocaridella-antonbruunii/hero-01-07e91670.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Helicopter Shrimp (Urocaridella antonbruunii) on live rock in a reef aquarium.",
+        "pt-BR": "Camarão-helicóptero (Urocaridella antonbruunii) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-08"
 }

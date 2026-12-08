@@ -92,5 +92,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e camarões. Passa boa parte do dia meio enterrada e percorre a areia ao entardecer. Na natureza se reproduz em casais, mas não é reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "archaster-typicus-hero-01",
+      "role": "hero",
+      "file": "media/archaster-typicus/hero-01-310e8785.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sand Sea Star (Archaster typicus) on rock in a reef aquarium.",
+        "pt-BR": "Estrela-de-areia (Archaster typicus) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
