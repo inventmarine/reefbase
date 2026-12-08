@@ -1,0 +1,116 @@
+{
+  "id": "cirrhilabrus-beauperryi",
+  "profile": "curated",
+  "scientific_name": "Cirrhilabrus beauperryi",
+  "authority": "Allen, Drew & Barber, 2008",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Beau's Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Melanesian Fairy Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 398566,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhilabrus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Beau's Fairy Wrasse"
+      ],
+      "summary": "Reef-safe fairy wrasse from Papua New Guinea and the Solomon Islands that swims in open water. Needs 250 litres, a tight lid and several meals a day.",
+      "description": "This fish was long sold as a local form of Cirrhilabrus punctatus; only when specimens from Papua New Guinea proved genetically distinct was it described as its own species, in 2008. It is named after Beau Perry, son of Claire and Noel Perry, supporters of Conservation International. It lives from northeastern New Guinea to the Solomon Islands, alone or in groups over rubble near lagoons and on seaward slopes, from about 5 to 32 metres and mostly between 6 and 12. For reef keepers it is a lesser-seen fairy wrasse that leaves corals and invertebrates alone and feeds in open water.",
+      "care": "Suits a keeper with a stable reef tank of at least 250 litres, with open swimming room above rockwork that has caves and crevices, where it sleeps inside a mucus cocoon. Every specimen sold is wild-collected. The one thing that most often goes wrong with fairy wrasses is a jump, so the tank needs a tight lid or mesh cover. Keep one male per tank; a male with several females needs a larger system, and the females should go in first or together with him.",
+      "feeding": "Picks zooplankton from the water and does best on three to five small meals a day. Offer thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, plus small pellets and flake once it is eating. Feed new arrivals often until they have gained weight.",
+      "behaviour": "Peaceful with unrelated fish and safe with corals and invertebrates, though males can be pushy with other fairy wrasses, and two males fight. All fish start as females, and a dominant female can become a male. Males court females with raised fins and brighter colours. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-fada de Beau"
+      ],
+      "summary": "Bodião-fada seguro para recife, de Papua-Nova Guiné e ilhas Salomão, que nada à vista. Precisa de 250 litros, tampa bem fechada e várias refeições por dia.",
+      "description": "Esse peixe foi vendido por muito tempo como uma forma local do Cirrhilabrus punctatus; só quando exemplares de Papua-Nova Guiné se mostraram geneticamente distintos ele foi descrito como espécie própria, em 2008. O nome homenageia Beau Perry, filho de Claire e Noel Perry, apoiadores da Conservation International. Vive do nordeste da Nova Guiné até as ilhas Salomão, sozinho ou em grupos sobre cascalho perto de lagunas e em taludes voltados para o mar aberto, de uns 5 a 32 metros, quase sempre entre 6 e 12. Para o aquarista, é um bodião-fada pouco visto que não mexe em corais nem invertebrados e come em águas abertas.",
+      "care": "Indicado para quem tem um aquário de recife estável com pelo menos 250 litros, com espaço livre para nadar acima de rochas com tocas e frestas, onde ele dorme dentro de um casulo de muco. Todos os exemplares à venda são selvagens. O que mais dá errado com bodiões-fada é o salto, por isso o aquário precisa de tampa ou tela bem fechada. Mantenha um macho por aquário; um macho com várias fêmeas pede um sistema maior, e as fêmeas devem entrar antes ou junto com ele.",
+      "feeding": "Cata zooplâncton na água e vai melhor com três a cinco refeições pequenas por dia. Ofereça mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, além de ração pequena em grânulos e flocos depois que estiver comendo. Alimente os recém-chegados com frequência até ganharem peso.",
+      "behaviour": "Pacífico com peixes de outros grupos e seguro com corais e invertebrados, mas o macho pode ser insistente com outros bodiões-fada, e dois machos brigam. Todos nascem fêmeas, e uma fêmea dominante pode virar macho. O macho corteja as fêmeas com as nadadeiras erguidas e cores mais fortes. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "cirrhilabrus-beauperryi-hero-01",
+      "role": "hero",
+      "file": "media/cirrhilabrus-beauperryi/hero-01-6bfb19b4.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female beau's fairy wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-fada de Beau nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
