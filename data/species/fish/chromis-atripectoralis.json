@@ -1,0 +1,86 @@
+{
+  "id": "chromis-atripectoralis",
+  "profile": "curated",
+  "scientific_name": "Chromis atripectoralis",
+  "authority": "Welander & Schultz, 1951",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 212812,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black-axil Chromis"
+      ],
+      "summary": "Peaceful schooling chromis that is often sold as, and with, the green chromis; a hardy planktivore for a group in a roomy reef tank.",
+      "description": "Its story is one of mistaken identity. Welander and Schultz described it in 1951 as a new damselfish, separate from but very close to the green chromis, and the two are still mixed up today, both by divers and in the aquarium trade, where they travel under the same names. For a reef keeper the mix-up costs little: both are peaceful, leave corals alone and look their best as a shoal moving over the rockwork. In the wild it forms large aggregations above thickets of staghorn Acropora in clear lagoons, channels and seaward reef slopes, from near the surface to about 30 m, and stomach contents show a diet of copepods, amphipods and crab larvae picked from the water. It occurs across most of Oceania, though not at Hawaii, the Marquesas or Pitcairn, north to the Ryukyu Islands and west into the Indian Ocean, with records from the Seychelles, Thailand and Western Australia. It is commonly confused with the green chromis.",
+      "care": "A sound choice for a beginner with a cycled reef or fish-only tank of 200 litres or more, with clear swimming room above the rock. Every fish sold is wild-collected, and new arrivals can bring white spot or marine velvet with them, so a few weeks of quarantine pays off. Keep a group of five or more, ideally an odd number, all added on the same day, or keep just one. The usual disappointment is a shrinking group: as the fish mature, one or two dominant individuals harass the others until the weakest hide, stop eating and die, and only one or two are left. A large tank and rockwork that breaks lines of sight slow this down.",
+      "feeding": "A planktivore that switches to prepared food without trouble. Give small meals three to five times a day: fine pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods. Several small portions match its habit of picking drifting food all day better than one big feed, and they keep squabbling at feeding time down.",
+      "behaviour": "Peaceful towards other fish, corals and invertebrates. A group sorts itself into a pecking order, and the larger fish chase the rest more often as they age. It spawns in distinct pairs: the eggs stick to the bottom, and the male guards and fans them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis black-axil"
+      ],
+      "summary": "Chromis pacífico de cardume, muitas vezes vendido como chromis verde ou junto com ele; planctívoro resistente para um grupo em aquário espaçoso.",
+      "description": "A história dele é de identidade trocada. Welander e Schultz o descreveram em 1951 como uma donzela nova, separada do chromis verde mas muito próxima dele, e até hoje os dois se confundem, tanto no mergulho quanto no comércio de aquarismo, onde circulam com os mesmos nomes. Para o aquarista a confusão custa pouco: os dois são pacíficos, não mexem em corais e ficam mais bonitos em cardume, nadando sobre as rochas. Na natureza forma grandes agregações sobre moitas de Acropora ramificada em lagoas de água clara, canais e encostas externas do recife, da superfície até uns 30 m, e o conteúdo estomacal mostra uma dieta de copépodes, anfípodes e larvas de caranguejo capturados na água. Ocorre na maior parte da Oceania, mas não no Havaí, nas Marquesas nem em Pitcairn, ao norte até as ilhas Ryukyu e a oeste no oceano Índico, com registros em Seicheles, Tailândia e Austrália Ocidental. É muito confundido com o chromis verde.",
+      "care": "Boa escolha para iniciantes com um aquário marinho ciclado, reef ou só de peixes, a partir de 200 litros, com espaço livre para nadar acima das rochas. Todos os exemplares à venda são selvagens, e peixes recém-chegados podem trazer ictio ou oodínio, então algumas semanas de quarentena compensam. Mantenha um grupo de cinco ou mais, de preferência em número ímpar, todos colocados no mesmo dia, ou mantenha só um. A decepção típica é o grupo que diminui: conforme os peixes amadurecem, um ou dois dominantes perseguem os outros até que os mais fracos se escondam, parem de comer e morram, e sobram só um ou dois. Um aquário grande e rochas que quebrem a linha de visão retardam esse processo.",
+      "feeding": "Planctívoro que passa para a ração sem dificuldade. Ofereça porções pequenas de três a cinco vezes ao dia: ração em grânulos finos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. Várias porções pequenas combinam melhor com o hábito de catar alimento na água o dia inteiro do que uma refeição grande, e diminuem as brigas na hora de comer.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O grupo se organiza numa hierarquia, e os peixes maiores perseguem os outros com mais frequência à medida que envelhecem. Desova em casais bem definidos: os ovos ficam grudados no fundo, e o macho os vigia e abana até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -5554,6 +5554,184 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-acares",
+   "base": "Chromis acares fish",
+   "colour_term": "chromis acares",
+   "match": [
+    "acares",
+    "midget chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-agilis",
+   "base": "Chromis agilis fish",
+   "colour_term": "chromis agilis",
+   "match": [
+    "agilis",
+    "agile chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-nitida",
+   "base": "Chromis nitida fish",
+   "colour_term": "chromis nitida",
+   "match": [
+    "nitida",
+    "barrier reef chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-margaritifer",
+   "base": "Chromis margaritifer fish",
+   "colour_term": "chromis margaritifer",
+   "match": [
+    "margaritifer",
+    "bicolor chromis",
+    "black & white chromis",
+    "black and white chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-retrofasciata",
+   "base": "Chromis retrofasciata fish",
+   "colour_term": "chromis retrofasciata",
+   "match": [
+    "retrofasciat",
+    "black bar chromis",
+    "blackbar chromis",
+    "black-bar chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-cyanea",
+   "base": "Chromis cyanea blue chromis",
+   "colour_term": "chromis cyanea blue chromis",
+   "match": [
+    "cyanea",
+    "cyaneus",
+    "blue chromis",
+    "blue reef chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-iomelas",
+   "base": "Chromis iomelas fish",
+   "colour_term": "chromis iomelas",
+   "match": [
+    "iomelas",
+    "half and half chromis",
+    "half & half chromis",
+    "half-and-half"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-opercularis",
+   "base": "Chromis opercularis fish",
+   "colour_term": "chromis opercularis",
+   "match": [
+    "opercularis",
+    "double bar chromis",
+    "doublebar chromis",
+    "double-bar chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-limbaughi",
+   "base": "Chromis limbaughi fish",
+   "colour_term": "chromis limbaughi",
+   "match": [
+    "limbaughi",
+    "limbaugh"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-xanthura",
+   "base": "Chromis xanthura fish",
+   "colour_term": "chromis xanthura",
+   "match": [
+    "xanthura",
+    "paletail",
+    "pale tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-insolata",
+   "base": "Chromis insolata fish",
+   "colour_term": "chromis insolata",
+   "match": [
+    "insolata",
+    "sunshinefish",
+    "sunshine chromis"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "chromis-ternatensis",
+   "base": "Chromis ternatensis fish",
+   "colour_term": "chromis ternatensis",
+   "match": [
+    "ternatensis",
+    "ternate chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-dimidiata",
+   "base": "Chromis dimidiata fish",
+   "colour_term": "chromis dimidiata",
+   "match": [
+    "dimidiat",
+    "chocolate dip",
+    "chocolate-dip",
+    "two tone chromis",
+    "two toned chromis",
+    "two-tone chromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-vanderbilti",
+   "base": "Chromis vanderbilti fish",
+   "colour_term": "chromis vanderbilti",
+   "match": [
+    "vanderbilti",
+    "vanderbilt"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-weberi",
+   "base": "Chromis weberi fish",
+   "colour_term": "chromis weberi",
+   "match": [
+    "weberi",
+    "weber"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chromis-atripectoralis",
+   "base": "Chromis atripectoralis fish",
+   "colour_term": "chromis atripectoralis",
+   "match": [
+    "atripectoralis",
+    "black axil",
+    "blackaxil",
+    "black-axil"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

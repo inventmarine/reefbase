@@ -1,0 +1,93 @@
+{
+  "id": "chromis-sp",
+  "profile": "curated",
+  "scientific_name": "Chromis sp.",
+  "authority": "Cuvier, 1814",
+  "rank": "genus",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 126045,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii",
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chromis"
+      ],
+      "summary": "The chromis: schooling, plankton-eating damselfish of reefs worldwide. Peaceful and reef-safe, they are kept in groups in roomy tanks.",
+      "description": "Chromis is a large genus of damselfish, with 83 accepted species in WoRMS, living on tropical and warm-temperate reefs around the world: from the Red Sea across the Indo-Pacific to Hawaii and the eastern Pacific, through the Caribbean and the western Atlantic to Brazil, and in the eastern Atlantic and the Mediterranean, home of Chromis chromis. Unlike the territorial damselfish that guard a patch of algae, chromis hang in the water column in groups, picking zooplankton from the current, and retreat into the reef when threatened. Some species stay in the shallows over branching corals, others live on deep reef slopes. In aquariums the green chromis and the black-axil chromis are the ones usually sold, and the two are often confused. Several fish long sold as chromis, among them the blue chromis and the half-and-half and bicolor chromis, are now placed in the genera Azurina and Pycnochromis.",
+      "care": "A typical aquarium chromis is hardy and suits a beginner with a cycled reef or fish-only tank of 150 litres or more and open water above the rock; the larger species, at 15 cm or so, need 300 litres or more for a group. Nearly every chromis sold is wild-collected, and quarantine against white spot and marine velvet is worth the effort. Keep five or more, ideally an odd number, all added together, or a single fish. The usual trouble is a group that shrinks over months as dominant fish bully the others until one or two remain; space, rockwork that breaks sight lines and a large group slow it down.",
+      "feeding": "Planktivores that take prepared food readily. Feed small meals three to five times a day: small pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. Inside a group a pecking order develops, and larger species can be territorial with their own kind as they mature. Chromis spawn in pairs: the eggs stick to the bottom, and the male guards and aerates them until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis"
+      ],
+      "summary": "Os chromis: donzelas de cardume que comem plâncton, em recifes do mundo todo. Pacíficos e seguros para reef, vivem em grupo em aquários espaçosos.",
+      "description": "Chromis é um gênero grande de donzelas, com 83 espécies aceitas no WoRMS, que vive em recifes tropicais e temperados quentes do mundo todo: do mar Vermelho, passando pelo Indo-Pacífico, até o Havaí e o Pacífico oriental, pelo Caribe e pelo Atlântico ocidental até o Brasil, e no Atlântico oriental e no Mediterrâneo, onde vive Chromis chromis. Ao contrário das donzelas territoriais que defendem um pedaço de alga, os chromis ficam em grupo na coluna d'água, catando zooplâncton na correnteza, e se abrigam no recife quando ameaçados. Algumas espécies ficam no raso, sobre corais ramificados; outras vivem em encostas profundas. No aquarismo, os que costumam ser vendidos são o chromis verde e o chromis black-axil, e os dois são muito confundidos. Vários peixes vendidos há tempos como chromis, entre eles o chromis azul, o half-and-half e o bicolor, hoje estão nos gêneros Azurina e Pycnochromis.",
+      "care": "Um chromis típico de aquário é resistente e indicado para iniciantes com um aquário marinho ciclado, reef ou só de peixes, a partir de 150 litros, com água livre acima das rochas; as espécies maiores, de uns 15 cm, pedem 300 litros ou mais para um grupo. Quase todos os chromis à venda são selvagens, e a quarentena contra ictio e oodínio vale o esforço. Mantenha cinco ou mais, de preferência em número ímpar, todos colocados juntos, ou um peixe só. O problema típico é o grupo que encolhe com os meses, porque os dominantes perseguem os outros até sobrarem um ou dois; espaço, rochas que quebrem a linha de visão e um grupo grande retardam isso.",
+      "feeding": "Planctívoros que aceitam ração com facilidade. Dê porções pequenas de três a cinco vezes ao dia: grânulos pequenos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados.",
+      "behaviour": "Pacíficos com outros peixes, corais e invertebrados. Dentro do grupo surge uma hierarquia, e as espécies maiores podem ficar territoriais com a própria espécie ao amadurecer. Os chromis desovam em casais: os ovos ficam grudados no fundo, e o macho os vigia e oxigena até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
