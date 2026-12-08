@@ -1,0 +1,92 @@
+{
+  "id": "acanthemblemaria-macrospilus",
+  "profile": "curated",
+  "scientific_name": "Acanthemblemaria macrospilus",
+  "authority": "Brock, 1940",
+  "rank": "species",
+  "worms_aphia_id": 279455,
+  "family": "Chaenopsidae",
+  "other_names": [
+    {
+      "name": "Barnacle Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthemblemaria"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mexican Barnacle Blenny"
+      ],
+      "summary": "Small Pacific tube blenny that moves into empty barnacle shells and worm tubes and lunges out for plankton. Peaceful, reef safe and fun in a small tank.",
+      "description": "Most fish hide in a cave; this one moves into a shell. Along the Pacific coast of Mexico, from the southern tip of Baja California to Acapulco and out to the Revillagigedo Islands, it takes over empty barnacles and the old tubes of worms and molluscs on rocky reefs between about 2 and 15 m deep. From that doorway it watches the water and makes short, fast dashes after passing zooplankton before reversing back inside. In a small reef tank that constant guard duty gives it far more character than its size suggests. It is one of the tube blennies, family Chaenopsidae, which are found only in the Americas and are not combtooth blennies. Close relatives in its genus look much the same, and it is often confused with the Panamic barnacle blenny, Acanthemblemaria hancocki, and with Acanthemblemaria hastingsi from the Gulf of California.",
+      "care": "A good choice for a beginner with a settled tank of at least 75 litres and peaceful fish. Give it rock with small holes or a few empty barnacle shells and narrow tubes in a spot that looks out over open water; without a hole of the right size it stays stressed and hidden. Specimens in the trade are wild-collected. The thing that most often goes wrong is starvation among fast, greedy tankmates, so keep it with calm fish and check that it gets food at every meal. Keep one, or a pair only when there are many holes. A lid or mesh cover is recommended because blennies can jump.",
+      "feeding": "Feeds on zooplankton in the wild. Give small meaty foods, such as frozen mysis, enriched brine shrimp, copepods and finely chopped mixed frozen foods, three to five times a day in small amounts. A pipette or a slow drift of food past its tube makes sure it eats. Most also take small pellets once settled.",
+      "behaviour": "Ignores corals, shrimp and most other invertebrates, and leaves fish of different shape alone. Around its tube it is bold: it flares its fins and gapes at fish that come close, and two tube blennies in a small tank will fight. The male guards the eggs inside his shelter; the larvae are planktonic."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-de-craca mexicano"
+      ],
+      "summary": "Pequeno blênio-de-tubo do Pacífico que se muda para cracas vazias e tubos de verme e dá botes no plâncton. Pacífico, seguro para recife e divertido.",
+      "description": "A maioria dos peixes se esconde numa toca; este se muda para uma concha. Na costa pacífica do México, da ponta sul da Baja California até Acapulco e as ilhas Revillagigedo, ele ocupa cracas vazias e tubos velhos de vermes e moluscos em recifes rochosos, entre uns 2 e 15 m de profundidade. Da porta de casa ele observa a água e dá arrancadas curtas e rápidas atrás do zooplâncton, voltando de ré para dentro. Num aquário de recife pequeno, essa vigilância constante lhe dá muito mais personalidade do que o tamanho sugere. É um blênio-de-tubo, da família Chaenopsidae, que só existe nas Américas e não faz parte dos blênios de dentes de pente. Parentes próximos do mesmo gênero são muito parecidos, e ele é confundido com frequência com o blênio-de-craca panamenho, Acanthemblemaria hancocki, e com Acanthemblemaria hastingsi, do golfo da Califórnia.",
+      "care": "Boa escolha para iniciantes com um aquário maduro de pelo menos 75 litros e peixes tranquilos. Ofereça rocha com furinhos ou algumas cracas vazias e tubos estreitos num ponto voltado para a coluna d'água; sem um furo do tamanho certo ele fica estressado e escondido. Os exemplares do comércio são selvagens. O problema mais comum é passar fome no meio de peixes rápidos e gulosos, então mantenha-o com peixes calmos e confira se ele come em todas as refeições. Mantenha um, ou um casal só se houver muitos furos. Use tampa ou tela, porque blênios podem saltar.",
+      "feeding": "Na natureza come zooplâncton. Dê alimentos carnosos pequenos, como mysis congelado, artêmia enriquecida, copépodes e congelados mistos bem picados, de três a cinco vezes ao dia em pouca quantidade. Uma pipeta ou deixar a comida passar devagar diante do tubo garante que ele coma. A maioria também aceita ração granulada pequena depois de adaptada.",
+      "behaviour": "Não mexe em corais, camarões e na maioria dos invertebrados, e deixa em paz peixes de outro formato. Perto do tubo é valente: abre as nadadeiras e escancara a boca para peixes que se aproximam, e dois blênios-de-tubo num aquário pequeno brigam. O macho guarda os ovos dentro do abrigo; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "salarias-segmentatus",
+  "profile": "curated",
+  "scientific_name": "Salarias segmentatus",
+  "authority": "Bath & Randall, 1991",
+  "rank": "species",
+  "worms_aphia_id": 278377,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Segmented Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Tiger Blenny",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Salarias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Segmented Sailfin Blenny"
+      ],
+      "summary": "Algae-grazing Salarias blenny from shallow lagoon reefs. Good in mature tanks, but it may nip the bases of SPS corals.",
+      "description": "In the wild this blenny feeds on the algae that grow around the bases of corals, sitting alone on coral outcrops in shallow lagoons and on algae-covered rock and rubble down to about 12 m. That habit explains both its appeal and its one drawback in a reef tank: it works over the rock all day like other rockskippers, but the same grazing can take it onto the tissue at the edge of stony corals. It comes from a fairly small area of the western Pacific, from Indonesia and New Guinea to the Solomon Islands and Palau. Keepers like it for its perching, hopping style. It is easily confused with the starry blenny, Salarias ramosus, the lawnmower blenny, Salarias fasciatus, and other Salarias species.",
+      "care": "A fish for a keeper with an established tank of at least 110 litres with plenty of algae-covered rock. Every specimen sold is wild-collected. As with all algae-grazing blennies, the usual failure is slow starvation in a tank that is too clean, so offer seaweed from the first day and check that its belly stays full. In a tank with many small Acropora or Montipora colonies it may nip polyps or the coral base, so mature, well-grown colonies are safer. Keep one per tank unless a true pair is kept in a large system. A lid or mesh cover is recommended because combtooth blennies jump.",
+      "feeding": "Spends much of the day grazing film and hair algae. Supplement once or twice a day with nori on a clip, spirulina-based pellets and frozen herbivore preparations. Without enough algae in the tank it is more likely to turn to corals.",
+      "behaviour": "Peaceful toward most fish but defends its perch and hole, and chases other blennies and fish of similar shape. It may nip the tissue of small-polyp stony corals. Like other Salarias it forms pairs and lays sticky eggs on hard surfaces; the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio segmentado"
+      ],
+      "summary": "Blênio Salarias pastador de algas de recifes rasos de laguna. Bom para aquário maduro, mas pode beliscar a base de corais SPS.",
+      "description": "Na natureza este blênio come as algas que crescem em volta da base dos corais, vivendo sozinho sobre cabeças de coral em lagunas rasas e sobre rochas e cascalho cobertos de algas até uns 12 m. Esse hábito explica o seu atrativo e o seu único defeito no aquário de recife: passa o dia raspando a rocha como os outros blênios pastadores, mas a mesma raspagem pode levá-lo ao tecido da borda dos corais duros. Vem de uma área bem pequena do Pacífico ocidental, da Indonésia e Nova Guiné às ilhas Salomão e Palau. Os aquaristas gostam do jeito de ficar empoleirado e dos pulinhos de pedra em pedra. É confundido com facilidade com o blênio starry, Salarias ramosus, com o blênio lawnmower, Salarias fasciatus, e com outras espécies de Salarias.",
+      "care": "Para quem tem um aquário estabelecido de pelo menos 110 litros, com bastante rocha coberta de algas. Todos os exemplares vendidos são capturados na natureza. Como acontece com todo blênio pastador, o problema mais comum é definhar de fome num aquário limpo demais, então ofereça alga desde o primeiro dia e confira se a barriga continua cheia. Num aquário com muitas colônias pequenas de Acropora ou Montipora ele pode beliscar pólipos ou a base do coral; colônias maduras e grandes correm menos risco. Mantenha um por aquário, a não ser que seja um casal formado num sistema grande. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Passa boa parte do dia raspando a película de algas e algas filamentosas. Complemente uma ou duas vezes ao dia com nori num clipe, ração com espirulina e congelados para herbívoros. Sem algas suficientes no aquário, fica mais propenso a mexer nos corais.",
+      "behaviour": "Pacífico com a maioria dos peixes, mas defende o seu poleiro e o seu buraco e persegue outros blênios e peixes de formato parecido. Pode beliscar o tecido de corais duros de pólipo pequeno. Como outros Salarias, forma casais e põe ovos adesivos em superfícies duras; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "congrogadus-subducens",
+  "profile": "curated",
+  "scientific_name": "Congrogadus subducens",
+  "authority": "(Richardson, 1843)",
+  "rank": "species",
+  "worms_aphia_id": 280379,
+  "family": "Pseudochromidae",
+  "other_names": [
+    {
+      "name": "Carpet Eel Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Wolf Eel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Green Wolf Eel Blenny",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Eared Eel Blenny",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Congrogadus"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 45,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Wolf Eel"
+      ],
+      "summary": "The largest dottyback: an eel-like ambush predator that eats small fish and crustaceans. Hardy, but only for a large tank with big tankmates.",
+      "description": "Not an eel, not a wolf eel and not a blenny: this is the largest member of the dottyback family, Pseudochromidae, where it sits in the subfamily Congrogadinae with the other eel-like dottybacks. It is unrelated to the true wolf eel of the North Pacific. It can change its colour to match its surroundings, and individuals range from green to brown, black or bluish, often with darker spots and blotches. Keepers of predator and oddball tanks value it as a hardy, long-bodied fish that hunts from cover. In the wild it lives close to shore from the Nicobar Islands and the Andaman Sea to Japan and the tropical coasts of Australia, hiding among rocks, coral rubble, reef crevices and seagrass, often in brackish water, down to about 10 m.",
+      "care": "Suited to a fish-only or predator tank, or a reef without small fish and shrimp, of at least 470 litres with plenty of caves and crevices in stable rock. Every specimen in the trade is wild-collected. The usual mistake is to add it to a community tank: anything small enough to swallow, including firefish, gobies, cleaner shrimp and small crabs, will disappear. Keep one per tank, with tankmates too large to fit in its mouth. It escapes through small gaps, so a tight-fitting lid is needed. It tolerates a wide range of conditions and settles in well, and it can live in normal reef salinity.",
+      "feeding": "A carnivore that takes meaty foods readily: chopped fish, prawn, clam and squid, mysis, mixed frozen foods and large carnivore pellets. Feed young fish daily; large adults do well on a meal every day or two. Use feeding tongs, keep portions moderate and remove leftovers from the caves.",
+      "behaviour": "An ambush predator that spends most of its time with its body inside a cave and its head out, striking at prey that comes close. It ignores corals and fish clearly too large to eat, but it treats every small fish and crustacean as food."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Enguia-lobo-verde"
+      ],
+      "summary": "O maior pseudocromídeo: um predador de emboscada com corpo de enguia, que come peixes e crustáceos pequenos. Resistente, só para aquário grande.",
+      "description": "Não é enguia, nem a enguia-lobo de verdade, nem blênio: é o maior membro da família dos pseudocromídeos (Pseudochromidae), onde fica na subfamília Congrogadinae junto com os outros pseudocromídeos de corpo alongado. Não tem parentesco com a enguia-lobo do Pacífico Norte. Consegue mudar de cor para combinar com o ambiente, e os exemplares variam do verde ao marrom, preto ou azulado, muitas vezes com pintas e manchas mais escuras. Aquaristas de aquários de predadores e de peixes exóticos gostam dele por ser resistente, comprido e caçar a partir de uma toca. Na natureza vive perto da costa, das ilhas Nicobar e do mar de Andamã até o Japão e o litoral tropical da Austrália, escondido entre rochas, cascalho de coral, fendas do recife e pradarias marinhas, muitas vezes em água salobra, até uns 10 m.",
+      "care": "Indicado para aquário só de peixes, de predadores ou de recife sem peixes pequenos e camarões, com pelo menos 470 litros e muitas tocas e fendas em rocha firme. Todos os exemplares do comércio são selvagens. O erro mais comum é colocá-lo num aquário comunitário: tudo o que couber na boca, como peixes-dardo, góbios, camarões-limpadores e caranguejos pequenos, vai sumir. Mantenha um por aquário, com companheiros grandes demais para ele engolir. Foge por frestas pequenas, então a tampa precisa ser bem fechada. Tolera bem variações, se adapta rápido e vive bem na salinidade normal de aquário marinho.",
+      "feeding": "Carnívoro que aceita alimentos carnosos com facilidade: peixe, camarão, marisco e lula picados, mysis, misturas congeladas e ração grande para carnívoros. Alimente jovens todos os dias; adultos grandes vão bem com uma refeição a cada um ou dois dias. Use pinça, ofereça porções moderadas e retire as sobras das tocas.",
+      "behaviour": "Predador de emboscada que passa a maior parte do tempo com o corpo dentro da toca e a cabeça para fora, atacando presas que se aproximam. Ignora corais e peixes claramente grandes demais para comer, mas trata qualquer peixe ou crustáceo pequeno como comida."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

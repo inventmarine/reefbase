@@ -1,0 +1,90 @@
+{
+  "id": "cirripectes-chelomatus",
+  "profile": "curated",
+  "scientific_name": "Cirripectes chelomatus",
+  "authority": "Williams & Maugé, 1984",
+  "rank": "species",
+  "worms_aphia_id": 276718,
+  "family": "Blenniidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirripectes"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lady Musgrave Blenny"
+      ],
+      "summary": "Eyelash blenny from the southwestern Pacific that grazes algae on rock and coral reefs. It needs a mature, algae-rich tank.",
+      "description": "Its common name comes from Lady Musgrave Reef at the southern end of the Great Barrier Reef, where its range begins. From there it is known northward along eastern Australia to the Sir Charles Hardy Islands and to southeastern Papua New Guinea, south to Lord Howe Island and east to Fiji and Tonga. Unlike several of its relatives that crowd into the surf zone, it is commonly found a little deeper, on rocky and coral reefs around 7 to 10 m and down to about 16 m. It belongs to the eyelash blennies, Cirripectes, which graze algae on the rock and can breathe air as well as water. It is confused with the chestnut blenny, Cirripectes castaneus, and other Cirripectes species.",
+      "care": "For a keeper with a mature tank of at least 120 litres with algae-covered rock, good water movement and holes to shelter in. Every specimen sold is wild-collected. As with other grazing blennies, the usual failure is slow starvation in a tank without enough algae, so offer seaweed and small meaty foods from the start and watch its belly. Keep one per tank unless two are added together in a large system. A lid or mesh cover is recommended because combtooth blennies jump.",
+      "feeding": "Grazes algae and detritus from the rock. Offer nori on a clip every day plus spirulina-based pellets, frozen mysis and mixed frozen foods two or three times a day in small portions.",
+      "behaviour": "Peaceful with fish of other shapes and safe with corals and invertebrates. It is territorial toward other blennies around its shelter. Pairs form to spawn and attach their sticky eggs to the rock."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio Lady Musgrave"
+      ],
+      "summary": "Blênio de cílios do sudoeste do Pacífico que raspa algas em recifes de rocha e coral. Precisa de aquário maduro e rico em algas.",
+      "description": "O nome comum vem do recife Lady Musgrave, no extremo sul da Grande Barreira de Corais, onde começa a sua distribuição. Dali é conhecido para o norte, ao longo do leste da Austrália, até as ilhas Sir Charles Hardy e o sudeste de Papua-Nova Guiné, ao sul até a ilha Lord Howe e a leste até Fiji e Tonga. Diferente de vários parentes que se concentram na arrebentação, costuma ficar um pouco mais fundo, em recifes de rocha e coral por volta de 7 a 10 m, chegando a uns 16 m. Pertence aos blênios de cílios, Cirripectes, que raspam algas na rocha e conseguem respirar ar além de água. É confundido com o blênio castanho, Cirripectes castaneus, e com outras espécies de Cirripectes.",
+      "care": "Para quem tem um aquário maduro de pelo menos 120 litros, com rochas cobertas de algas, boa circulação e buracos para se abrigar. Todos os exemplares vendidos são capturados na natureza. Como em outros blênios pastadores, o problema mais comum é definhar aos poucos num aquário sem algas suficientes, então ofereça alga e pequenos alimentos carnosos desde o início e observe a barriga. Mantenha um por aquário, a não ser que coloque dois juntos num sistema grande. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Raspa algas e detrito das rochas. Ofereça nori num clipe todos os dias, além de ração com espirulina, mysis congelado e congelados variados duas ou três vezes ao dia, em porções pequenas.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados. É territorial com outros blênios em volta do abrigo. Formam casais para desovar e prendem os ovos adesivos na rocha."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

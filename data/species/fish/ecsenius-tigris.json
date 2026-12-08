@@ -1,0 +1,100 @@
+{
+  "id": "ecsenius-tigris",
+  "profile": "curated",
+  "scientific_name": "Ecsenius tigris",
+  "authority": "Springer, 1988",
+  "rank": "species",
+  "worms_aphia_id": 277689,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Tiger Combtooth Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tiger Blenny",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ecsenius"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "flake",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tiger Blenny"
+      ],
+      "summary": "Small combtooth blenny known only from a few reefs in the Coral Sea. Peaceful, reef safe and easy to keep if it has algae to graze.",
+      "description": "Its known home is tiny: as far as is recorded, this blenny lives only on Osprey, Bougainville and Holmes Reefs in the western Coral Sea, off north-eastern Australia. Victor Springer described it in 1988, in his revision of the genus Ecsenius, and every fish in the trade comes from those few reefs. For reef keepers it is a small, calm grazer for nano and small reef tanks, spending its time perched on rock or glass and working over the algae film. It can be confused with other small Ecsenius sold under similar names.",
+      "care": "An easy fish for a mature reef tank of at least 75 litres with rockwork to perch on and natural algae growth. Every specimen sold is wild-collected. Keep one per tank: it may turn on other blennies that look like it, above all in a small tank. In a very clean or young tank it slowly loses weight unless it gets algae-based food every day. As a scaleless fish it should not be treated with copper. Combtooth blennies jump, so a lid is recommended.",
+      "feeding": "Mainly an algae grazer. In an established tank it finds much of its food on the rock; add nori, algae wafers or spirulina-based foods, plus small portions of thawed frozen brine shrimp or mixed frozen food and a fine pellet, two or three times a day.",
+      "behaviour": "It ignores corals, clams and other invertebrates, and gets on with most peaceful fish. It holds a small territory and may chase other blennies that come near. Like other Ecsenius it lays sticky eggs on a hard surface, and the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio tigre"
+      ],
+      "summary": "Blênio pequeno conhecido só de alguns recifes do mar de Coral. Pacífico, seguro para recife e fácil de manter se tiver algas para pastar.",
+      "description": "A área onde é conhecido é minúscula: pelo que se sabe, este blênio vive só nos recifes Osprey, Bougainville e Holmes, no oeste do mar de Coral, ao largo do nordeste da Austrália. Victor Springer o descreveu em 1988, na revisão do gênero Ecsenius, e todos os peixes do comércio vêm desses poucos recifes. Para o aquarista, é um pastador pequeno e calmo para nanos e aquários de recife pequenos, que passa o tempo pousado na rocha ou no vidro raspando a película de algas. Pode ser confundido com outros Ecsenius pequenos vendidos com nomes parecidos.",
+      "care": "Peixe fácil para um aquário de recife maduro de pelo menos 75 litros, com rocha para pousar e algas crescendo naturalmente. Todos os exemplares vendidos são selvagens. Mantenha um por aquário: pode ser territorial com outros blênios de formato e cor parecidos, principalmente em aquário pequeno. Num aquário muito limpo ou novo, emagrece aos poucos se não receber alimento à base de algas todos os dias. Como não tem escamas, não deve ser tratado com cobre. Blênios saltam, então tampa é recomendada.",
+      "feeding": "Principalmente pastador de algas. Num aquário estabelecido encontra boa parte da comida na rocha; complemente com nori, pastilhas de algas ou alimentos à base de spirulina, além de porções pequenas de artêmia ou misturas congeladas descongeladas e ração fina, duas ou três vezes ao dia.",
+      "behaviour": "Pacífico e seguro para recife, não mexe em corais, tridacnas nem outros invertebrados. Defende um território pequeno e pode perseguir outros blênios que se aproximem. Como outros Ecsenius, põe ovos adesivos numa superfície dura, e as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

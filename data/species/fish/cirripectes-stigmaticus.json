@@ -1,0 +1,102 @@
+{
+  "id": "cirripectes-stigmaticus",
+  "profile": "curated",
+  "scientific_name": "Cirripectes stigmaticus",
+  "authority": "Strasburg & Schultz, 1953",
+  "rank": "species",
+  "worms_aphia_id": 219265,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Red-streaked Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Scarlet-spotted Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirripectes"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ember Blenny"
+      ],
+      "summary": "Colourful eyelash blenny from surf-swept reef edges. It grazes algae but also needs small meaty foods in the aquarium.",
+      "description": "It lives where the reef meets the surf: on the upper edge of seaward reef slopes and on surf-swept algal ridges among Acropora and Pocillopora corals, usually shallower than 10 m, as well as on coastal reef flats rich in coral and algae. Males are larger than females and go through a series of colour changes when they breed. It is one of the eyelash blennies of the genus Cirripectes, which can breathe air as well as water. Its range runs from Kenya and Mozambique across the Indian Ocean to the Marshall Islands and Samoa. Alone or in small groups, it spends the day grazing the rock. It is confused with the chestnut blenny, Cirripectes castaneus, and the filamentous blenny, Cirripectes filamentosus.",
+      "care": "For a keeper with a mature tank of at least 120 litres with plenty of rock for perching and grazing, good water movement and holes to hide in. Every specimen sold is wild-collected. The usual failure is slow starvation: it needs both algae on the rock and regular small meaty meals, and a clean, new tank cannot provide the first. Keep one per tank, or add two at the same time in a large system. A lid or mesh cover is recommended because combtooth blennies jump.",
+      "feeding": "Unlike the strictly herbivorous rockskippers, it needs meaty food as well as algae. Offer finely chopped seafood, frozen mysis and enriched brine shrimp, along with frozen herbivore preparations, spirulina-based pellets and nori, two or three times a day.",
+      "behaviour": "Peaceful with fish of other shapes and safe with corals and invertebrates. It is territorial toward other blennies, and two added at different times usually fight. Pairs form to spawn and lay sticky eggs on hard surfaces; the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio ember"
+      ],
+      "summary": "Blênio de cílios colorido das bordas de recife batidas pelas ondas. Raspa algas, mas no aquário também precisa de alimento carnoso.",
+      "description": "Vive onde o recife encontra a arrebentação: na borda superior das encostas voltadas para o mar aberto e nas cristas de algas batidas pelas ondas, entre corais Acropora e Pocillopora, em geral a menos de 10 m, e também em platôs costeiros ricos em corais e algas. Os machos são maiores que as fêmeas e passam por uma série de mudanças de cor na época de reprodução. É um dos blênios de cílios do gênero Cirripectes, capazes de respirar ar além de água. Ocorre do Quênia e Moçambique, atravessando o oceano Índico, até as ilhas Marshall e Samoa. Sozinho ou em pequenos grupos, passa o dia raspando as rochas. É confundido com o blênio castanho, Cirripectes castaneus, e com o blênio filamentoso, Cirripectes filamentosus.",
+      "care": "Para quem tem um aquário maduro de pelo menos 120 litros, com bastante rocha para se empoleirar e raspar, boa circulação e buracos para se esconder. Todos os exemplares vendidos são capturados na natureza. O problema mais comum é definhar aos poucos: ele precisa de algas nas rochas e de refeições carnosas pequenas e frequentes, e um aquário novo e limpo não oferece as algas. Mantenha um por aquário, ou coloque dois ao mesmo tempo num sistema grande. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Diferente dos blênios estritamente herbívoros, precisa de alimento carnoso além de algas. Ofereça frutos do mar bem picados, mysis congelado e artêmia enriquecida, junto com congelados para herbívoros, ração com espirulina e nori, duas ou três vezes ao dia.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados. É territorial com outros blênios, e dois colocados em momentos diferentes costumam brigar. Formam casais para desovar e põem ovos adesivos em superfícies duras; as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

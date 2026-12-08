@@ -1,0 +1,94 @@
+{
+  "id": "plagiotremus-laudandus",
+  "profile": "curated",
+  "scientific_name": "Plagiotremus laudandus",
+  "authority": "(Whitley, 1961)",
+  "rank": "species",
+  "worms_aphia_id": 293706,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Bicolour Fangblenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Plagiotremus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bicolor Fang Blenny"
+      ],
+      "summary": "Small sabre-tooth blenny that copies a venomous fang blenny so it can get close to other fish and bite off skin and scales. Not a community fish.",
+      "description": "A mimic with a bite of its own. On western Pacific reefs this little sabre-tooth blenny copies the forktail fang blenny, Meiacanthus atrodorsalis, a fish with venom glands in its lower fangs that predators spit out after one try. Under that borrowed protection it mixes with other reef fish and takes quick bites of their skin, scales, fins and mucus, which is all it eats in the wild. It has no venom of its own. It lives alone on coastal, lagoon and outer reefs, from just below the surge zone to about 30 m, from the Philippines and southern Japan across Micronesia to New Caledonia, Samoa and Lord Howe Island. A separate subspecies, Plagiotremus laudandus flavus, lives in Fiji and Tonga. For reef keepers it is a living example of aggressive mimicry rather than a fish for a mixed tank. It is easily mistaken for its model, Meiacanthus atrodorsalis, and for other Plagiotremus species.",
+      "care": "For a keeper who plans the stocking around it, in a mature reef of at least 100 litres with plenty of small holes for cover. Every specimen sold is wild-collected. The usual mistake is putting it in a community tank: it keeps biting its tankmates, and the frayed fins and lost scales can become infected. Slow, timid or long-finned fish suffer most; fast, sturdy fish larger than it cope better, and a species tank avoids the problem altogether. It may also nip a hand working in the tank. Keep one per tank. Corals, shrimp and other invertebrates are safe with it. Use a lid or mesh cover, as combtooth blennies jump.",
+      "feeding": "A carnivore that in the wild lives on pieces of other fish. In the aquarium most take small meaty foods readily: thawed mysis, enriched brine shrimp, frozen carnivore mixes and meaty pellets or flakes, two or three times a day. Good meals keep it in condition, but they do not end the biting, which is part of how it feeds.",
+      "behaviour": "A loner that hovers close to the rock, darts out at passing fish and returns to its shelter. Two of the same species, or two sabre-tooth blennies, fight in most tanks. In the wild it forms pairs to spawn; the adhesive eggs are fixed to hard surfaces and the larvae drift in the plankton."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio-dente-de-sabre bicolor"
+      ],
+      "summary": "Blênio-dente-de-sabre pequeno que imita um blênio venenoso para chegar perto de outros peixes e arrancar pele e escamas. Não serve para aquário comunitário.",
+      "description": "Um imitador que morde de verdade. Nos recifes do Pacífico ocidental, este pequeno blênio copia o Meiacanthus atrodorsalis, um blênio com glândulas de veneno nos dentes inferiores que os predadores cospem logo na primeira tentativa. Protegido por essa semelhança, ele circula entre outros peixes do recife e dá mordidas rápidas na pele, nas escamas, nas nadadeiras e no muco deles, que é tudo o que come na natureza. Ele próprio não tem veneno. Vive sozinho em recifes costeiros, de laguna e externos, de logo abaixo da zona de arrebentação até cerca de 30 m, das Filipinas e do sul do Japão, passando pela Micronésia, até a Nova Caledônia, Samoa e a ilha Lord Howe. Uma subespécie à parte, Plagiotremus laudandus flavus, vive em Fiji e Tonga. Para o aquarista, é um exemplo vivo de mimetismo agressivo, não um peixe para aquário misto. É fácil confundi-lo com o modelo que imita, o Meiacanthus atrodorsalis, e com outras espécies de Plagiotremus.",
+      "care": "Para quem monta a população do aquário em função dele, num recife maduro de pelo menos 100 litros com muitos buraquinhos para se abrigar. Todos os exemplares vendidos são coletados na natureza. O erro mais comum é colocá-lo num aquário comunitário: ele morde os companheiros sem parar, e as nadadeiras desfiadas e as escamas arrancadas podem infeccionar. Peixes lentos, tímidos ou de nadadeiras longas são os que mais sofrem; peixes rápidos, robustos e maiores que ele aguentam melhor, e um aquário só para ele elimina o problema. Também pode beliscar a mão de quem mexe no aquário. Mantenha um por aquário. Corais, camarões e outros invertebrados ficam seguros. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Carnívoro que na natureza vive de pedaços de outros peixes. No aquário, a maioria aceita bem alimentos carnosos pequenos: mysis descongelado, artêmia enriquecida, misturas congeladas para carnívoros e ração carnosa em grânulos ou flocos, duas ou três vezes ao dia. Boa alimentação mantém o peixe em forma, mas não acaba com as mordidas, que fazem parte do seu jeito de comer.",
+      "behaviour": "Solitário, fica pairando perto da rocha, dispara contra os peixes que passam e volta para o abrigo. Dois da mesma espécie, ou dois blênios-dente-de-sabre, brigam na maioria dos aquários. Na natureza forma casais para desovar; os ovos adesivos ficam presos em superfícies duras e as larvas vivem no plâncton."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

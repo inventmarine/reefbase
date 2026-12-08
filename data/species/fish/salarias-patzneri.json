@@ -1,0 +1,93 @@
+{
+  "id": "salarias-patzneri",
+  "profile": "curated",
+  "scientific_name": "Salarias patzneri",
+  "authority": "Bath, 1992",
+  "rank": "species",
+  "worms_aphia_id": 278375,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Patzneri Sailfin Blenny",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Salarias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Patzner's Blenny"
+      ],
+      "summary": "Tiny Salarias blenny that grazes film algae on coral rock. It needs a mature tank with steady algae growth to stay fed.",
+      "description": "At about 5 cm this is a dwarf among the rockskipper blennies of the genus Salarias, small enough to sit on a single coral head. In the wild it lives alone on live and dead coral in water no deeper than about 5 m, around Indonesia, the Philippines and northern Australia, where it scrapes the thin algae film off the rock and swallows the detritus and fine sediment that come with it. For a reef keeper it is a chance to keep a grazing blenny in a modest tank, with the same perching, head-swivelling habits as its larger relatives. It can be confused with the young of the lawnmower blenny, Salarias fasciatus, and with other small Salarias species.",
+      "care": "Suited to a keeper with a mature tank of at least 75 litres whose rock already carries a film of algae. Every specimen sold is wild-collected. Its small size makes starvation the main danger: a new or very clean tank cannot feed it, so watch its belly closely in the first weeks. Keep one per tank, or a pair that arrived together, and avoid other small bottom-dwelling blennies. Provide holes and crevices in the rock, and keep a lid on the tank, since combtooth blennies jump.",
+      "feeding": "Grazes algae film and detritus from rock through the day. Add nori on a clip or a spirulina-based food every day and offer small herbivore pellets or frozen herbivore food two or three times a day. Tiny portions suit its small mouth.",
+      "behaviour": "Peaceful with fish of other shapes and safe with corals and invertebrates. It defends a small home range and its shelter against other blennies. It forms pairs to spawn, and the sticky eggs are attached to the rock."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio de Patzner"
+      ],
+      "summary": "Blênio Salarias minúsculo que raspa a película de algas das rochas. Precisa de aquário maduro com algas crescendo para se manter.",
+      "description": "Com cerca de 5 cm, é um anão entre os blênios do gênero Salarias, pequeno o bastante para ocupar uma única cabeça de coral. Na natureza vive sozinho sobre corais vivos e mortos, em água de até uns 5 m, na Indonésia, nas Filipinas e no norte da Austrália, raspando a película de algas da rocha e engolindo junto o detrito e o sedimento fino. Para o aquarista, é a chance de manter um blênio pastador num aquário modesto, com o mesmo jeito de ficar empoleirado e girar a cabeça dos parentes maiores. Pode ser confundido com filhotes do blênio lawnmower, Salarias fasciatus, e com outras espécies pequenas de Salarias.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 75 litros, com rochas já cobertas por uma película de algas. Todos os exemplares vendidos são capturados na natureza. Por ser tão pequeno, a fome é o maior risco: um aquário novo ou muito limpo não o sustenta, então acompanhe a barriga de perto nas primeiras semanas. Mantenha um por aquário, ou um casal que chegou junto, e evite outros blênios pequenos de fundo. Ofereça buracos e frestas na rocha e use tampa, porque blênios saltam.",
+      "feeding": "Raspa algas e detrito das rochas ao longo do dia. Coloque nori num clipe ou um alimento com espirulina todos os dias e ofereça ração pequena para herbívoros ou congelado vegetal duas ou três vezes ao dia. Porções bem pequenas, adequadas à boca miúda.",
+      "behaviour": "Pacífico com peixes de outro formato e seguro com corais e invertebrados. Defende uma pequena área e o seu abrigo contra outros blênios. Forma casais para desovar, e os ovos adesivos ficam presos à rocha."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

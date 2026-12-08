@@ -1,0 +1,112 @@
+{
+  "id": "atrosalarias-fuscus",
+  "profile": "curated",
+  "scientific_name": "Atrosalarias fuscus",
+  "authority": "(Rüppell, 1838)",
+  "rank": "species",
+  "worms_aphia_id": 293549,
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Dusky Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brown Coral Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brown Combtooth Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Atrosalarias"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "algae",
+        "nori",
+        "pellet",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Sailfin Blenny"
+      ],
+      "summary": "Dark, algae-grazing blenny that hides among coral branches. A keen hair algae eater that may nip SPS corals and clam mantles.",
+      "description": "Most combtooth blennies perch on open rock, but this one lives inside the reef: on sheltered, shallow reefs it hides among the branches of live and dead coral, from estuaries to outer lagoons at 2 to 12 m. Reef keepers buy it as a grazer that also tackles hair algae, and it keeps busy working over the rock all day. Its name has a twist: current taxonomy limits Atrosalarias fuscus to the Red Sea and the western Indian Ocean, and treat the black sailfin blennies of the western Pacific as a separate species, Atrosalarias holomelas, so fish collected in Indonesia and sold under this name are likely that species. It is confused with Atrosalarias holomelas and with dark Ecsenius and Cirripectes blennies.",
+      "care": "For a keeper with a mature tank of at least 120 litres with plenty of algae on the rock and branching or cave-rich rockwork to hide in. Every specimen sold is wild-collected. Like other grazing blennies it starves in a clean, new tank, so give it seaweed from the start. In a reef tank it may bite at SPS coral tissue and at the mantles of giant clams, so it is a risky choice for an SPS or clam display. Keep one per tank; if you want two, add them at the same time. A lid or mesh cover is recommended because blennies jump.",
+      "feeding": "A dedicated grazer of microalgae and hair algae. Supplement every day with nori on a clip and offer spirulina-based pellets and frozen herbivore preparations once or twice a day. A thin belly means it is not finding enough algae.",
+      "behaviour": "Peaceful with fish of other shapes and sizes, but territorial toward its own kind and other blennies. It spends much of the time hidden in the rockwork and can nip stony corals and clams. In the wild it lives alone outside spawning, when pairs form and lay sticky eggs on hard surfaces."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio black sailfin"
+      ],
+      "summary": "Blênio escuro pastador de algas que se esconde entre galhos de coral. Come alga cabelo, mas pode beliscar SPS e tridacnas.",
+      "description": "A maioria dos blênios fica empoleirada em rocha aberta, mas este vive dentro do recife: em recifes rasos e protegidos ele se esconde entre os galhos de corais vivos e mortos, de estuários até lagunas externas, entre 2 e 12 m. Os aquaristas o compram como pastador que também ataca a alga cabelo, e ele passa o dia ocupado raspando as rochas. O nome tem uma pegadinha: a taxonomia atual restringe Atrosalarias fuscus ao mar Vermelho e ao oeste do oceano Índico, e tratam os blênios negros do Pacífico ocidental como outra espécie, Atrosalarias holomelas; por isso, os peixes coletados na Indonésia e vendidos com este nome provavelmente são essa espécie. É confundido com Atrosalarias holomelas e com blênios escuros dos gêneros Ecsenius e Cirripectes.",
+      "care": "Para quem tem um aquário maduro de pelo menos 120 litros, com bastante alga nas rochas e muitos galhos ou tocas para se esconder. Todos os exemplares vendidos são capturados na natureza. Como outros blênios pastadores, passa fome num aquário novo e limpo, então ofereça alga desde o início. No aquário de recife pode beliscar corais duros de pólipo pequeno e o manto de tridacnas, o que o torna uma escolha arriscada para aquários de SPS ou de tridacnas. Mantenha um por aquário; se quiser dois, coloque os dois ao mesmo tempo. Use tampa ou tela, porque blênios saltam.",
+      "feeding": "Pastador dedicado de microalgas e alga cabelo. Complemente todos os dias com nori num clipe e ofereça ração com espirulina e congelados para herbívoros uma ou duas vezes ao dia. Barriga fina indica que ele não está achando alga suficiente.",
+      "behaviour": "Pacífico com peixes de outro formato e tamanho, mas territorial com a própria espécie e com outros blênios. Passa boa parte do tempo escondido nas rochas e pode beliscar corais duros e tridacnas. Na natureza vive sozinho fora da época de desova, quando forma casais que põem ovos adesivos em superfícies duras."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

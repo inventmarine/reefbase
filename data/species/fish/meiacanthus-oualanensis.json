@@ -1,0 +1,109 @@
+{
+  "id": "meiacanthus-oualanensis",
+  "profile": "curated",
+  "scientific_name": "Meiacanthus oualanensis",
+  "authority": "(Günther, 1880)",
+  "worms_aphia_id": 279316,
+  "rank": "species",
+  "family": "Blenniidae",
+  "other_names": [
+    {
+      "name": "Canary Fang Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Canary Fangblenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Oualan Forktail Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fiji Fangblenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Meiacanthus"
+  },
+  "group": "fish",
+  "subgroup": "blenny",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Canary Blenny"
+      ],
+      "summary": "Fang blenny found wild only around Fiji, now also captive-bred. Hardy, peaceful and reef safe, it swims in open water and bites only in defence.",
+      "description": "In the wild this fish lives only around Fiji, yet reef keepers far from the South Pacific can buy it, because it is also bred in captivity. It is a fang blenny: two big canines in the lower jaw connect to venom glands, and a predator that grabs one gets a bite inside the mouth and lets it go. Free from that threat, it cruises the open water of the tank all day like a small wrasse instead of perching on the rock like most blennies. In Fiji it takes the place of the forktail blenny, which lives across much of the western Pacific but not there. It is easily confused with the yellow form of the midas blenny, Ecsenius midas, and with the green canary blenny, Meiacanthus tongaensis.",
+      "care": "A good beginner fish for a stable reef tank of at least 100 litres with open swimming room and rockwork with holes. Captive-bred fish are sold alongside wild-collected ones from Fiji; the captive-bred ones are used to prepared food and are the better choice. Keep one per tank unless you have a pair. The most common problem is aggression towards other fang blennies and slim yellow fish, so do not combine it with look-alikes in small tanks. Keep it away from large predators and handle it with a cup, not with fingers. A tight lid is recommended.",
+      "feeding": "Takes small meaty foods from the water column: frozen mysis, enriched brine shrimp, mixed frozen foods and fine pellets or flakes, three to five small meals a day. Wild-collected fish may need a few days of frozen food before they accept pellets.",
+      "behaviour": "Peaceful with most tankmates and safe with corals, shrimp, snails and other invertebrates. It defends a favourite hole and is often aggressive to its own kind. Adults pair, and the male guards eggs laid in his shelter; captive spawning and rearing are well established for this species."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blênio canário"
+      ],
+      "summary": "Blênio-dente-de-sabre que na natureza só vive em Fiji e hoje também é criado em cativeiro. Resistente, pacífico e seguro para recife.",
+      "description": "Na natureza este peixe só vive em Fiji, e mesmo assim aquaristas longe do Pacífico Sul conseguem comprá-lo, porque ele também é criado em cativeiro. É um blênio-dente-de-sabre: dois caninos grandes na mandíbula inferior se ligam a glândulas de veneno, e o predador que o abocanha leva uma mordida dentro da boca e o solta. Livre dessa ameaça, ele passeia pela água aberta do aquário o dia todo, como um pequeno bodião, em vez de ficar pousado na rocha como a maioria dos blênios. Em Fiji ele ocupa o lugar do blênio forktail, que vive em grande parte do Pacífico ocidental mas não lá. É fácil confundi-lo com a forma amarela do blênio midas, Ecsenius midas, e com o blênio canário-verde, Meiacanthus tongaensis.",
+      "care": "Bom peixe para iniciantes, num aquário de recife estável de pelo menos 100 litros, com espaço livre para nadar e rochas com buracos. Exemplares criados em cativeiro são vendidos ao lado dos selvagens de Fiji; os criados já estão acostumados a ração e são a melhor escolha. Mantenha um por aquário, a não ser que tenha um casal. O problema mais comum é a agressividade com outros blênios-dente-de-sabre e peixes amarelos e finos, então não junte parecidos em aquários pequenos. Mantenha-o longe de predadores grandes e transfira-o com um copo, não com os dedos. Tampa bem fechada é recomendada.",
+      "feeding": "Pega alimentos carnosos pequenos na coluna d'água: mysis congelado, artêmia enriquecida, misturas congeladas e ração fina em grânulos ou flocos, de três a cinco refeições pequenas por dia. Exemplares selvagens podem precisar de alguns dias de congelado antes de aceitar ração.",
+      "behaviour": "Pacífico com a maioria dos companheiros e seguro com corais, camarões, caramujos e outros invertebrados. Defende um buraco preferido e costuma ser agressivo com outros da mesma espécie. Os adultos formam casais, e o macho guarda os ovos postos no abrigo dele; a desova e a criação em cativeiro estão bem estabelecidas para esta espécie."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
