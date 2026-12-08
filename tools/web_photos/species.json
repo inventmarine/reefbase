@@ -3452,6 +3452,92 @@
     "yellow": "Dendronephthya carnation tree coral",
     "white": "Dendronephthya carnation tree coral"
    }
+  },
+  {
+   "id": "macropharyngodon-bipartitus",
+   "base": "Macropharyngodon bipartitus leopard wrasse",
+   "colour_term": "macropharyngodon bipartitus",
+   "match": [
+    "bipartitus",
+    "blue star",
+    "divided",
+    "vermiculate"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-choati",
+   "base": "Macropharyngodon choati leopard wrasse",
+   "colour_term": "macropharyngodon choati",
+   "match": [
+    "choati",
+    "choat"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-geoffroyi",
+   "base": "Macropharyngodon geoffroy leopard wrasse",
+   "colour_term": "macropharyngodon geoffroy",
+   "match": [
+    "geoffroy",
+    "potter"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-kuiteri",
+   "base": "Macropharyngodon kuiteri leopard wrasse",
+   "colour_term": "macropharyngodon kuiteri",
+   "match": [
+    "kuiteri",
+    "kuiter"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-meleagris",
+   "base": "Macropharyngodon meleagris leopard wrasse",
+   "colour_term": "macropharyngodon meleagris",
+   "match": [
+    "meleagris",
+    "eclipse",
+    "blackspotted",
+    "black-spotted"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-moyeri",
+   "base": "Macropharyngodon moyeri leopard wrasse",
+   "colour_term": "macropharyngodon moyeri",
+   "match": [
+    "moyeri",
+    "moyer"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-negrosensis",
+   "base": "Macropharyngodon negrosensis leopard wrasse",
+   "colour_term": "macropharyngodon negrosensis",
+   "match": [
+    "negrosensis",
+    "black leopard",
+    "yellowspotted",
+    "yellow-spotted"
+   ],
+   "filters": "male:Male,female:Female"
+  },
+  {
+   "id": "macropharyngodon-ornatus",
+   "base": "Macropharyngodon ornatus leopard wrasse",
+   "colour_term": "macropharyngodon ornatus",
+   "match": [
+    "ornatus",
+    "ornate"
+   ],
+   "filters": "male:Male,female:Female"
   }
  ]
 }
