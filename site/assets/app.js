@@ -18,7 +18,7 @@
   const SUB = {
     dwarf_angelfish: 'Dwarf angelfish', seahorse_pipefish: 'Seahorses & pipefish', shark_ray: 'Sharks & rays', sps: 'SPS', lps: 'LPS',
     soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', ricordea: 'Ricordea',
-    acropora: 'Acropora', montipora: 'Montipora', seriatopora: 'Seriatopora', stylophora: 'Stylophora', non_photosynthetic: 'Non-photosynthetic',
+    acropora: 'Acropora', montipora: 'Montipora', seriatopora: 'Seriatopora', stylophora: 'Stylophora', anacropora: 'Anacropora', non_photosynthetic: 'Non-photosynthetic',
     host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
     shrimp: 'Shrimp', mantis_shrimp: 'Mantis shrimp', lobster: 'Lobsters', crab: 'Crabs', hermit_crab: 'Hermit crabs', snail: 'Snails',
     starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Tridacna clams', scallop: 'Scallops',
@@ -387,7 +387,7 @@
 
   // Genera that get their own Group chip as well as their subgroup's (a Ricordea shows under Mushrooms and Ricordea,
   // an Acropora under SPS and Acropora). SPS genera with two or more records each get one.
-  const GENUS_SUB = { Ricordea: 'ricordea', Acropora: 'acropora', Montipora: 'montipora', Seriatopora: 'seriatopora', Stylophora: 'stylophora' };
+  const GENUS_SUB = { Ricordea: 'ricordea', Acropora: 'acropora', Montipora: 'montipora', Seriatopora: 'seriatopora', Stylophora: 'stylophora', Anacropora: 'anacropora' };
   const FILTERS = [
     { key: 'photo', title: 'Photo', get: (s) => (heroOf(s) ? 'yes' : null), label: () => 'With photo only' },
     { key: 'sub', title: 'Group', get: (s) => [s.subgroup || 'other', GENUS_SUB[s.scientific_name.split(' ')[0]]].filter(Boolean), label: subLabel, alpha: true },
