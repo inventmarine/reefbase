@@ -138,18 +138,18 @@
     {
       "id": "tridacna-maxima-hero-01",
       "role": "hero",
-      "file": "media/tridacna-maxima/hero-01-e8158a14.webp",
+      "file": "media/tridacna-maxima/hero-01-4d21af62.webp",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Maxima clam with a wavy blue mantle spread open over its scaly grey shell, sitting on coralline-covered live rock in a reef aquarium.",
-        "pt-BR": "Tridacna maxima com o manto azul ondulado aberto sobre a concha cinza escamosa, apoiada numa rocha viva coberta de algas coralinas num aquário marinho."
+        "en": "Maxima Clam (Tridacna maxima) on live rock in a reef aquarium.",
+        "pt-BR": "Tridacna maxima (Tridacna maxima) sobre rocha em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
-        "model": "gemini-3-pro-image-preview",
-        "prompt_id": "catalog-hero-v2",
-        "generated_at": "2026-12-06",
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
         "status": "approved"
       }
     }

@@ -104,5 +104,25 @@
       "behaviour": "Pacífica e fixa. Recolhe o manto e fecha parcialmente quando passam sombras. Peixes-anjo, peixes-borboleta e alguns bodiões podem beliscá-la, e caramujos piramidelídeos se alimentam dela à noite. Ao crescer, faz sombra em tudo o que está perto. É hermafrodita, libera esperma e depois óvulos; a reprodução acontece em laboratórios, não em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-gigas-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-gigas/hero-01-9b074744.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Gigas Clam (Tridacna gigas) on a coral reef.",
+        "pt-BR": "Tridacna gigas (Tridacna gigas) em um recife de coral."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -105,5 +105,25 @@
       "behaviour": "Pacífica e lenta. Fecha quando passam sombras. Poucos peixes se interessam pelo manto pequeno, mas peixes-anjo e peixes-borboleta ainda podem beliscá-lo, e caramujos piramidelídeos se alimentam dela à noite. É hermafrodita e libera o esperma antes dos óvulos; as larvas só são criadas em laboratórios."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "hippopus-hippopus-hero-01",
+      "role": "hero",
+      "file": "media/hippopus-hippopus/hero-01-257d1df1.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Hippopus Clam (Hippopus hippopus) on the sand bed of a reef aquarium.",
+        "pt-BR": "Hippopus hippopus (Hippopus hippopus) sobre a areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

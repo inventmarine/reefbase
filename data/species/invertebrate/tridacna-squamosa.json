@@ -111,5 +111,25 @@
       "behaviour": "Pacífica e parada depois de assentada. Fecha quando passam sombras e pode esguichar água. Peixes-anjo, peixes-borboleta e alguns bodiões podem beliscar o manto, e caramujos piramidelídeos atacam à noite. Não deixe os corais lhe fazerem sombra. É hermafrodita e libera o esperma antes dos óvulos; as larvas não são criadas em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-squamosa-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-squamosa/hero-01-db2c687f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Squamosa Clam (Tridacna squamosa) on the sand bed of a reef aquarium.",
+        "pt-BR": "Tridacna squamosa (Tridacna squamosa) sobre a areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

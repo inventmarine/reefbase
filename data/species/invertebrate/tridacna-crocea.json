@@ -105,5 +105,25 @@
       "behaviour": "Pacífica e fixa depois de enterrada. Fecha de repente quando passa uma sombra e pode esguichar água. Peixes-anjo, peixes-borboleta e alguns bodiões beliscam o manto, e caramujos piramidelídeos se alimentam dele à noite. Não deixe os corais crescerem por cima dela nem lhe fazerem sombra. Como as outras tridacnas, é hermafrodita e libera o esperma antes dos óvulos; a desova em aquário é ocasional e as larvas não são criadas em casa."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-crocea-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-crocea/hero-01-01ff9281.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Crocea Clam (Tridacna crocea) on live rock in a reef aquarium.",
+        "pt-BR": "Tridacna crocea (Tridacna crocea) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

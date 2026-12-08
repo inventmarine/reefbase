@@ -99,5 +99,25 @@
       "behaviour": "Pacífica e fixa depois de assentada. Fecha quando passa uma sombra e pode esguichar água. Peixes-anjo, peixes-borboleta e alguns bodiões podem beliscar o manto, e caramujos piramidelídeos se alimentam dela à noite. Não deixe os corais lhe fazerem sombra. Como as outras tridacnas, é hermafrodita e libera o esperma antes dos óvulos; as larvas não são criadas em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "tridacna-noae-hero-01",
+      "role": "hero",
+      "file": "media/tridacna-noae/hero-01-85069721.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Noah's Giant Clam (Tridacna noae) on live rock in a reef aquarium.",
+        "pt-BR": "Tridacna noae (Tridacna noae) sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
