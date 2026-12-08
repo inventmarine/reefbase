@@ -117,5 +117,25 @@
       "colour": "Marrom-claro ou creme com pontas claras na natureza; frags de aquicultura vendidos com esse nome são verde-vivo, amarelos ou vermelhos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "anacropora-forbesi-hero-01",
+      "role": "hero",
+      "file": "media/anacropora-forbesi/hero-01-4853b843.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Slender pinkish-tan branches of Anacropora forbesi forking at their rounded tips, dotted with small pale corallites.",
+        "pt-BR": "Ramos finos castanho-rosados de Anacropora forbesi, bifurcados nas pontas arredondadas e pontilhados de pequenos coralitos claros."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
