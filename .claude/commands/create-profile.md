@@ -162,8 +162,8 @@ Two styles:
    - Never edit, crop, flip or clean the reference itself; it is only sent to the generator.
 3. Generate all heroes of a batch with one `tools/photo/batchgen.py` manifest (JSONL, one job per species:
    `{"subject": ".../subject.json", "out": ".../photos-rN", "style": "reference-rephoto", "subject_ref": ["..."], "n": 1}`),
-   with no `style_ref`. Run `--dry-run` first; 10 images or fewer run in realtime, more go to the Batch API (half price,
-   minutes to hours). An image the user supplies goes in as it is (point 7).
+   with no `style_ref`. Generate one image per species (`"n": 1`), never a sample to choose from. Run `--dry-run`
+   first; 10 images or fewer run in realtime, more go to the Batch API (half price, minutes to hours). An image the user supplies goes in as it is (point 7).
 4. Make a before/after contact sheet: for each species the reference on the left and the candidate on the right,
    labelled with the similarity to the reference and to its left-right mirror (`similarity` and `dhash` in
    `generate.py`; the tool's `near_copy` flag compares only the unmirrored reference). Review every candidate. Reject it for:
@@ -177,7 +177,8 @@ Two styles:
 5. Do not ask the user to review the candidates and do not wait for a go: publish every candidate that passes your
    own review (point 7). The user decided on 2026-12-08 that heroes of every group are published first and reviewed
    afterwards. The user reports a hero they don't like and asks for a regeneration. Put the sheet's path in the step 9 report.
-6. Rerun only what fails, with a better reference or a `--note` naming the defect, and `--n 2` to have a choice.
+6. Rerun only what fails, with a better reference or a `--note` naming the defect, again with one image (`--n 1`).
+   If a species has more than one passing candidate (an older round, say), publish the one closest to the reference.
    At most 3 rounds; round 3 may use `--model gemini-3-pro-image`. If none passes, the page keeps no hero (the site
    then shows the first web photo in the photo slot), and the report says why.
 7. Publish the chosen one with
