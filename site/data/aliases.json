@@ -706,6 +706,66 @@
       "since": "2026-12-09",
       "reason": "Goldenrod is an Anacropora forbesi strain; it moved from the genus record."
     },
+    "cypho-purpurescens": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Cypho purpurascens; merged into it."
+    },
+    "pseudochromis-mccullochi": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Pseudochromis mccullochi is a synonym of Cypho purpurascens (WoRMS); merged into it."
+    },
+    "pseudochromis-purpurascens": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Synonym of Cypho purpurascens (WoRMS)."
+    },
+    "nesiotes-purpurascens": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Synonym of Cypho purpurascens (WoRMS)."
+    },
+    "pseudochromis-novaehollandiae": {
+      "replaced_by": "ogilbyina-novaehollandiae",
+      "since": "2026-12-09",
+      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
+    },
+    "dampiera-longipinnis": {
+      "replaced_by": "ogilbyina-novaehollandiae",
+      "since": "2026-12-09",
+      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
+    },
+    "labracinus-longipinnis": {
+      "replaced_by": "ogilbyina-novaehollandiae",
+      "since": "2026-12-09",
+      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
+    },
+    "pseudochromis-splendens": {
+      "replaced_by": "manonichthys-splendens",
+      "since": "2026-12-09",
+      "reason": "Former combination of Manonichthys splendens (WoRMS)."
+    },
+    "pseudoplesiops-sargenti": {
+      "replaced_by": "pseudoplesiops-typus",
+      "since": "2026-12-09",
+      "reason": "Synonym of Pseudoplesiops typus (WoRMS)."
+    },
+    "pseudochromis-paccagnellae": {
+      "replaced_by": "pictichromis-paccagnellae",
+      "since": "2026-12-09",
+      "reason": "Old combination of Pictichromis paccagnellae (WoRMS); merged into the accepted name."
+    },
+    "pseudochromis-diadema": {
+      "replaced_by": "pictichromis-diadema",
+      "since": "2026-12-09",
+      "reason": "Old combination of Pictichromis diadema (WoRMS); merged into the accepted name."
+    },
+    "pseudochromis-porphyreus": {
+      "replaced_by": "pictichromis-porphyrea",
+      "since": "2026-12-09",
+      "reason": "Old combination of Pictichromis porphyrea (WoRMS); merged into the accepted name."
+    },
     "pseudochromis-fridmani-x-sankey": {
       "replaced_by": "pseudochromis-fridmani-x-sankeyi",
       "since": "2026-12-09",

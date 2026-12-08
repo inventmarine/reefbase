@@ -8131,6 +8131,43 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "pictichromis-paccagnellae",
+   "base": "Pictichromis paccagnellae royal dottyback",
+   "colour_term": "royal dottyback",
+   "match": [
+    "paccagnellae",
+    "royal dottyback",
+    "bicolor dottyback",
+    "bicolour dottyback",
+    "bicolor pseudochromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pictichromis-diadema",
+   "base": "Pictichromis diadema diadem dottyback",
+   "colour_term": "diadem dottyback",
+   "match": [
+    "diadema",
+    "diadem dottyback",
+    "purple stripe dottyback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pictichromis-porphyrea",
+   "base": "Pictichromis porphyrea purple dottyback",
+   "colour_term": "purple dottyback",
+   "match": [
+    "porphyre",
+    "purple dottyback",
+    "magenta dottyback",
+    "strawberry dottyback",
+    "purple pseudochromis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "pseudochromis-fridmani",
    "base": "Pseudochromis fridmani orchid dottyback",
    "colour_term": "orchid dottyback",

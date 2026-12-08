@@ -34,7 +34,8 @@
     "indo_pacific"
   ],
   "origin_types": [
-    "wild"
+    "wild",
+    "captive_bred"
   ],
   "tank_requirements": {
     "min_tank_size": 75,
@@ -79,7 +80,8 @@
       "conspecific_aggressive",
       "algae_grazer",
       "hides"
-    ]
+    ],
+    "reproduction": "breeds_in_captivity"
   },
   "content": {
     "en": {
@@ -88,7 +90,7 @@
       ],
       "summary": "Small combtooth blenny with a canine tooth on each side of both jaws. Hardy and easy to feed; keep one per tank and watch giant clams.",
       "description": "A small blenny that has long been sold under the wrong genus. The trade often lists it as Ecsenius flavipes, a name with no standing in taxonomy; it belongs to Enchelyurus, a genus of only five species in the Omobranchini tribe of combtooth blennies. Unlike most algae-grazing blennies it carries a large curved canine at the side of each jaw, upper and lower, but it has no venom glands and is harmless to people. For reef keepers it is a lively perching fish that stays small, settles in quickly and spends the day moving between holes and ledges in the rock. In the wild it lives on shallow coral reefs of the western Pacific, including the South China Sea, Indonesia and the Philippines. It forms distinct pairs, its eggs stick to hard surfaces by an adhesive pad, and the larvae drift in the plankton. It is commonly confused with the bicolor blenny, Ecsenius bicolor.",
-      "care": "An easy fish for a stable reef or fish-only tank of 75 litres or more with plenty of rock that has holes and ledges. Every specimen in the trade is wild-collected. Keep a single one: two males fight from the first day, and it may also chase other blennies, small gobies, firefish and similar slender bottom fish. Corals and most invertebrates are left alone, but one aquarium database reports that it picks at the mantle of giant clams, so watch it closely if you keep Tridacna. It can jump, so cover the tank.",
+      "care": "An easy fish for a stable reef or fish-only tank of 75 litres or more with plenty of rock that has holes and ledges. Most specimens in the trade are wild-collected, but captive-bred fish are also offered in small numbers. Keep a single one: two males fight from the first day, and it may also chase other blennies, small gobies, firefish and similar slender bottom fish. Corals and most invertebrates are left alone, but one aquarium database reports that it picks at the mantle of giant clams, so watch it closely if you keep Tridacna. It can jump, so cover the tank.",
       "feeding": "An omnivore that takes almost anything. Offer small frozen foods such as mysis, enriched brine shrimp and mixed preparations, marine pellets or flakes two or three times a day, and add nori or macroalgae for the plant part of its diet. It grazes film algae on the rock, but in most tanks it does not live on that alone, so do not rely on it as an algae control fish.",
       "behaviour": "Peaceful with fish of a different shape and size, but it claims a hole or ledge as home and defends it against fish that look like itself. Males are intolerant of each other. It perches on the rock to watch the tank and darts back into cover when disturbed."
     },
@@ -98,10 +100,30 @@
       ],
       "summary": "Blênio pequeno com um canino em cada lado das duas mandíbulas. Resistente e fácil de alimentar; mantenha um por aquário e cuidado com tridacnas.",
       "description": "Um blênio pequeno que há muito tempo é vendido com o gênero errado. O comércio costuma chamá-lo de Ecsenius flavipes, nome que não existe na taxonomia; ele pertence a Enchelyurus, gênero de apenas cinco espécies da tribo Omobranchini dos blênios de dentes de pente. Ao contrário da maioria dos blênios que raspam algas, tem um canino grande e curvo na lateral de cada mandíbula, em cima e embaixo, mas não tem glândulas de veneno e é inofensivo para pessoas. Para o aquarista, é um peixe ativo que fica pousado na rocha, continua pequeno, se adapta rápido e passa o dia indo de um buraco a outro. Na natureza vive em recifes de coral rasos do Pacífico ocidental, incluindo o mar da China Meridional, a Indonésia e as Filipinas. Forma casais bem definidos, os ovos ficam presos a superfícies duras por uma base adesiva e as larvas vivem no plâncton. É confundido com frequência com o blênio-bicolor, Ecsenius bicolor.",
-      "care": "Peixe fácil para um aquário de recife ou só de peixes, estável, com pelo menos 75 litros e bastante rocha com buracos e saliências. Todos os exemplares do comércio são selvagens. Mantenha só um: dois machos brigam desde o primeiro dia, e ele pode perseguir outros blênios, góbios pequenos, peixes-dardo e peixes de fundo alongados parecidos. Não mexe em corais nem na maioria dos invertebrados, mas uma base de dados de aquarismo relata que ele bica o manto de tridacnas; observe com atenção se tiver uma. Pode saltar, então use tampa.",
+      "care": "Peixe fácil para um aquário de recife ou só de peixes, estável, com pelo menos 75 litros e bastante rocha com buracos e saliências. A maioria dos exemplares do comércio é selvagem, mas peixes criados em cativeiro também aparecem em pequeno número. Mantenha só um: dois machos brigam desde o primeiro dia, e ele pode perseguir outros blênios, góbios pequenos, peixes-dardo e peixes de fundo alongados parecidos. Não mexe em corais nem na maioria dos invertebrados, mas uma base de dados de aquarismo relata que ele bica o manto de tridacnas; observe com atenção se tiver uma. Pode saltar, então use tampa.",
       "feeding": "Onívoro que aceita quase tudo. Ofereça congelados pequenos, como mysis, artêmia enriquecida e misturas, além de ração marinha em grânulos ou flocos, duas ou três vezes ao dia, e complete com nori ou macroalga. Ele raspa a película de algas das rochas, mas na maioria dos aquários isso não basta para sustentá-lo, então não conte com ele para controlar algas.",
       "behaviour": "Pacífico com peixes de outro formato e tamanho, mas escolhe um buraco ou uma saliência como casa e defende o lugar de peixes parecidos com ele. Machos não se toleram. Fica pousado na rocha observando o aquário e se esconde rápido quando assustado."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "enchelyurus-flavipes-hero-01",
+      "role": "hero",
+      "file": "media/enchelyurus-flavipes/hero-01-0e12c0b2.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Flametail blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio cauda-de-fogo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
