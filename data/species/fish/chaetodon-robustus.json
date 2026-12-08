@@ -1,0 +1,114 @@
+{
+  "id": "chaetodon-robustus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon robustus",
+  "authority": "Günther, 1860",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Three-banded Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ghana Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Feiticeira",
+      "lang": "pt",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-borboleta",
+      "lang": "pt",
+      "kind": "common"
+    },
+    {
+      "name": "Vitória",
+      "lang": "pt",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 126837,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Three-banded Butterflyfish"
+      ],
+      "summary": "West African butterflyfish of rocky bottoms at 30 to 70 m, from Mauritania to the Gulf of Guinea and Cape Verde; rarely seen in the trade.",
+      "description": "The three-banded butterflyfish is one of the few Chaetodon of the eastern Atlantic. It lives over rocky bottoms off West Africa, from Mauritania to the Gulf of Guinea and around the Cape Verde Islands, mostly at 40 to 50 m, and it is rarely seen in the trade. Little is published about its life in the wild beyond its habitat and that, like other butterflyfishes, it forms pairs to breed. In Cape Verde it is known by Portuguese names such as feiticeira and vitória. It is easily confused with the other West African butterflyfish, Chaetodon hoefleri.",
+      "care": "Suits a keeper with some experience and a peaceful fish-only tank of at least 400 litres, with mature live rock to graze. As a deep-water fish it settles best with moderate light and shaded areas in the rockwork. Every specimen sold is wild-collected and few are imported, so quarantine it carefully for white spot, velvet and Brooklynella. The usual failure is a new fish that does not start eating: offer small, varied portions often. Keep one, or a pair added together.",
+      "feeding": "Offer small meaty portions three or four times a day: frozen mysis and brine shrimp, finely chopped clam and shrimp, and mixed frozen blends with algae; nori adds plant matter. A fish that hesitates can be started on an opened clam or mussel.",
+      "behaviour": "Peaceful with other fish, though it can chase butterflyfishes of similar look. It forms pairs to breed; two unpaired adults may fight in a small tank. Like most butterflyfishes it may pick at coral polyps, zoanthids, featherduster worms and clam mantles, so it is not trusted in a reef tank. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-três-faixas"
+      ],
+      "summary": "Peixe-borboleta da África Ocidental que vive em fundos rochosos de 30 a 70 m, da Mauritânia ao golfo da Guiné e Cabo Verde; raro no comércio.",
+      "description": "O peixe-borboleta-de-três-faixas é um dos poucos Chaetodon do Atlântico oriental. Vive sobre fundos rochosos da costa oeste da África, da Mauritânia ao golfo da Guiné e em volta do arquipélago de Cabo Verde, principalmente entre 40 e 50 m, e aparece pouco no comércio. Há pouca informação publicada sobre a vida dele na natureza além do habitat e de que, como outros peixes-borboleta, forma casais para reproduzir. Em Cabo Verde é conhecido por nomes como feiticeira e vitória. Confunde-se facilmente com o outro peixe-borboleta da África Ocidental, Chaetodon hoefleri.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário tranquilo só de peixes, de pelo menos 400 litros, com rocha viva madura para beliscar. Como vem de águas profundas, se adapta melhor com luz moderada e áreas sombreadas na rocha. Todos os exemplares à venda são selvagens e poucos são importados, então faça uma quarentena cuidadosa contra ictio, velvet e Brooklynella. O problema mais comum é o peixe novo que não começa a comer: ofereça porções pequenas e variadas com frequência. Mantenha um só, ou um casal colocado junto.",
+      "feeding": "Ofereça porções pequenas de alimento cárneo três ou quatro vezes por dia: mysis e artêmia congeladas, marisco e camarão bem picados e misturas congeladas com algas; nori completa a parte vegetal. Um peixe que hesita pode começar com um marisco ou mexilhão aberto.",
+      "behaviour": "Pacífico com outros peixes, mas pode perseguir peixes-borboleta parecidos. Forma casais para reproduzir; dois adultos sem par podem brigar num aquário pequeno. Como a maioria dos peixes-borboleta, pode beliscar pólipos de coral, zoantídeos, vermes-espanadores e o manto de tridacnas, por isso não é confiável em aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

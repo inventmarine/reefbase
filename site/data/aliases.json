@@ -585,6 +585,86 @@
       "replaced_by": "pholidichthys-leucotaenia",
       "since": "2026-12-09",
       "reason": "Family-level duplicate of the Engineer Goby, Pholidichthys leucotaenia; merged into it."
+    },
+    "chromis-cyaneus": {
+      "replaced_by": "chromis-cyanea",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Azurina cyanea (Chromis cyaneus is a misspelled form of Chromis cyanea); merged into it."
+    },
+    "chaetodon-kleini": {
+      "replaced_by": "chaetodon-kleinii",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chaetodon kleinii; merged into it."
+    },
+    "chaetodontoplus-meredithii": {
+      "replaced_by": "chaetodontoplus-meredithi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chaetodontoplus meredithi; merged into it."
+    },
+    "centropyge-loriculus": {
+      "replaced_by": "centropyge-loricula",
+      "since": "2026-12-09",
+      "reason": "Duplicate of the flame angelfish; merged into its record (WoRMS accepts Centropyge loriculus)."
+    },
+    "centropyge-tibicin": {
+      "replaced_by": "centropyge-tibicen",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Centropyge tibicen; merged into it."
+    },
+    "centropyge-vroliki": {
+      "replaced_by": "centropyge-vrolikii",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Centropyge vrolikii; merged into it."
+    },
+    "paracentropyge-colini": {
+      "replaced_by": "centropyge-colini",
+      "since": "2026-12-09",
+      "reason": "WoRMS places the species in Centropyge; duplicate merged into Centropyge colini."
+    },
+    "paracentropyge-multifasciata": {
+      "replaced_by": "centropyge-multifasciata",
+      "since": "2026-12-09",
+      "reason": "WoRMS places the species in Centropyge; duplicate merged into Centropyge multifasciata."
+    },
+    "paracentropyge-venusta": {
+      "replaced_by": "centropyge-venustus",
+      "since": "2026-12-09",
+      "reason": "WoRMS places the species in Centropyge (Centropyge venusta); duplicate merged into it."
+    },
+    "chrysiptera-starck": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chrysiptera starcki; merged into it."
+    },
+    "abudefduf-parasema": {
+      "replaced_by": "chrysiptera-parasema",
+      "since": "2026-12-09",
+      "reason": "Former name Abudefduf parasema; WoRMS now accepts Chrysiptera parasema."
+    },
+    "abudefduf-starcki": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Former name Abudefduf starcki; WoRMS now accepts Chrysiptera starcki."
+    },
+    "glyphidodontops-starcki": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops starcki; WoRMS now accepts Chrysiptera starcki."
+    },
+    "glyphidodontops-talboti": {
+      "replaced_by": "chrysiptera-talboti",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops talboti; WoRMS now accepts Chrysiptera talboti."
+    },
+    "pomacentrus-traceyi": {
+      "replaced_by": "chrysiptera-traceyi",
+      "since": "2026-12-09",
+      "reason": "Former name Pomacentrus traceyi; WoRMS now accepts Chrysiptera traceyi."
+    },
+    "glyphidodontops-tricinctus": {
+      "replaced_by": "chrysiptera-tricincta",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops tricinctus; WoRMS now accepts Amblypomacentrus tricinctus."
     }
   }
 }

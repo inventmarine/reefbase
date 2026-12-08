@@ -1,0 +1,141 @@
+{
+  "id": "chaetodon-ocellatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon ocellatus",
+  "authority": "Bloch, 1787",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Two-spotted Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Borboleta-amarelo",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Bicudo",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Bicudinha",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Beija-moça",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Caco-de-prato",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Jandaia",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Parum-amarelo",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Saberé",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Viuvinha",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 159662,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "live_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotfin Butterflyfish"
+      ],
+      "summary": "Western Atlantic butterflyfish from Florida to Brazil; it takes frozen food after a slow start but eats tubeworms and polyps, so it suits fish-only tanks.",
+      "description": "The spotfin butterflyfish changes its pattern at night: dusky bands appear across the body while it shelters in the reef until morning. It lives on shallow, clear-water coral reefs from Florida and the Gulf of Mexico through the Caribbean to Brazil, mostly within 30 metres of the surface, alone or in pairs. Its larvae ride the Gulf Stream north, so young fish turn up in summer as far as Long Island and Massachusetts, and one has been recorded in Nova Scotia. For aquarists it is a butterflyfish from the Atlantic side, larger than most and a steady eater once it has settled. It is often confused with the foureye butterflyfish (Chaetodon capistratus) and the banded butterflyfish (Chaetodon striatus), which share its reefs.",
+      "care": "Suits a keeper with a fish-only tank, or a reef without stony corals, featherdusters and anemones, of at least 600 litres for an adult. Every specimen sold is wild-collected. The usual failure is a new fish that will not eat: start it on live or frozen enriched brine shrimp, clam on the half shell and chopped squid, then move it on to frozen foods. Quarantine against white spot, velvet and Brooklynella. Keep one, or a pair added together. It grows larger than most aquarium butterflyfishes, to about 15 cm in a tank and up to 20 cm in the wild.",
+      "feeding": "Feed meaty foods three or four times a day once it is eating: frozen mysis and brine shrimp, chopped clam, mussel and squid, mixed frozen foods and, later, quality pellets. In the wild it picks at tubeworm crowns, anemones and coral polyps, so a reef tank offers it food the keeper may not want it to eat.",
+      "behaviour": "Peaceful with other fish of similar size. It is active by day and rests at night in its banded night colours. Two adults that are not a pair often fight, while a pair settles well. It is not reef safe: it eats featherduster and Christmas tree worm crowns, small anemones and coral polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Parum-bicudo"
+      ],
+      "summary": "Peixe-borboleta do Atlântico ocidental, da Flórida ao Brasil; aceita congelados depois de um começo lento, mas come vermes tubícolas e pólipos.",
+      "description": "O parum-bicudo muda de padrão à noite: faixas escuras aparecem no corpo enquanto ele se abriga no recife até de manhã. Vive em recifes de coral rasos e de água clara, da Flórida e do golfo do México, pelo Caribe, até o Brasil, quase sempre a menos de 30 metros, sozinho ou em casal. As larvas são levadas pela corrente do Golfo para o norte, e por isso jovens aparecem no verão até Long Island e Massachusetts, e um foi registrado na Nova Escócia. Para o aquarista é um peixe-borboleta do lado atlântico, maior que a maioria e que come bem depois de ambientado. Costuma ser confundido com o peixe-borboleta-de-quatro-olhos (Chaetodon capistratus) e com o peixe-borboleta-listrado (Chaetodon striatus), que dividem os mesmos recifes.",
+      "care": "Indicado para quem tem um aquário só de peixes, ou um recife sem corais duros, vermes-espanador e anêmonas, de pelo menos 600 litros para um adulto. Todos os exemplares à venda são selvagens. O fracasso mais comum é o peixe novo que não come: comece com artêmia viva ou congelada enriquecida, marisco na concha e lula picada, e depois passe para os congelados. Faça quarentena contra ictio, oodinium e Brooklynella. Mantenha um, ou um casal introduzido junto. Cresce mais que a maioria dos peixes-borboleta de aquário, cerca de 15 cm no aquário e até 20 cm na natureza.",
+      "feeding": "Depois que estiver comendo, ofereça alimento cárneo três ou quatro vezes por dia: mysis e artêmia congelados, marisco, mexilhão e lula picados, alimentos congelados variados e, mais tarde, ração em grânulos de boa qualidade. Na natureza ele belisca as coroas de vermes tubícolas, anêmonas e pólipos de coral, então num aquário de recife ele encontra comida que o aquarista talvez não queira oferecer.",
+      "behaviour": "Pacífico com peixes de tamanho parecido. É ativo de dia e descansa à noite com o padrão de faixas noturno. Dois adultos que não formam casal costumam brigar, enquanto um casal se acomoda bem. Não é seguro para recife: come coroas de vermes-espanador e de vermes árvore-de-natal, anêmonas pequenas e pólipos de coral."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

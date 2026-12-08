@@ -1,0 +1,123 @@
+{
+  "id": "chaetodon-semilarvatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon semilarvatus",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Golden Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bluecheek Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Semilarvatus Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Addis Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Redlined Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Semilarvatus",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218742,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Semilarvatus Butterflyfish"
+      ],
+      "summary": "Large Red Sea butterflyfish that lives in pairs or small groups and takes frozen and prepared food; it needs a big tank and eats corals.",
+      "description": "The semilarvatus butterflyfish is sometimes seen hovering almost motionless for long periods in the shade beneath the ledges of table Acropora corals, and it is one of the butterflyfishes recorded keeping long-term mates. It is a common fish of coral-rich reefs in the Red Sea and the Gulf of Aden, east to the coast of Oman, at about 1 to 20 m, usually in pairs or small groups, and one of the larger members of its genus. In the wild it eats hard coral polyps as well as small bottom invertebrates, but unlike the strict coral feeders it switches readily to aquarium food, which makes it a hardy Chaetodon for a large fish-only system. Within the subgenus Rabdophorus its closest relatives are the blackback (Chaetodon melannotus), spot-naped (C. oxycephalus) and black-wedged (C. falcula) butterflyfishes.",
+      "care": "Suits a keeper with a large fish-only tank: at least 750 litres for an adult or a pair, with open swimming space and shaded overhangs to hover under. It is a hardy generalist that eats frozen and prepared food, but it grows to about 20 cm in aquariums (23 cm in the wild) and eats corals, so it is not for a reef tank. Every specimen sold is wild-collected; quarantine it for white spot, velvet and Brooklynella. The usual mistake is a tank too small for the adult. Keep one, a pair, or a small group added together in a very large system.",
+      "feeding": "Offer varied meaty and plant foods three or four times a day: frozen mysis and brine shrimp, chopped clam, mussel and shrimp, mixed frozen blends with algae, pellets and flakes, and nori. A new fish usually starts on an opened clam or live food and then takes frozen food within days.",
+      "behaviour": "Peaceful with other fish, and it can be kept in a small group when all are added together to a large tank. In the wild it forms long-term pairs. It eats stony and soft coral polyps, zoanthids, featherduster worms and clam mantles. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-dourado"
+      ],
+      "summary": "Peixe-borboleta grande do Mar Vermelho que vive em casal ou pequenos grupos e aceita congelados e ração; precisa de aquário grande e come corais.",
+      "description": "O peixe-borboleta-dourado às vezes é visto pairando quase parado por muito tempo à sombra, sob as bordas de corais Acropora em forma de mesa, e é um dos peixes-borboleta que mantêm parceiros por muito tempo. É comum em recifes ricos em coral do Mar Vermelho e do golfo de Áden, até a costa de Omã, entre uns 1 e 20 m, em geral em casais ou pequenos grupos, e é um dos maiores do gênero. Na natureza come pólipos de corais duros e também pequenos invertebrados de fundo, mas, ao contrário dos comedores estritos de coral, passa fácil para a comida de aquário, o que o torna um Chaetodon resistente para um sistema grande só de peixes. Dentro do subgênero Rabdophorus, os parentes mais próximos são Chaetodon melannotus, C. oxycephalus e C. falcula.",
+      "care": "Indicado para quem tem um aquário grande só de peixes: pelo menos 750 litros para um adulto ou um casal, com espaço livre para nadar e tocas sombreadas para pairar embaixo. É um generalista resistente que come congelados e ração, mas chega a uns 20 cm no aquário (23 cm na natureza) e come corais, então não serve para aquário de corais. Todos os exemplares à venda são selvagens; faça quarentena contra ictio, velvet e Brooklynella. O erro mais comum é um aquário pequeno demais para o adulto. Mantenha um só, um casal ou um pequeno grupo colocado junto num sistema bem grande.",
+      "feeding": "Ofereça alimento cárneo e vegetal variado três ou quatro vezes por dia: mysis e artêmia congeladas, marisco, mexilhão e camarão picados, misturas congeladas com algas, ração em grânulos e flocos, e nori. Um peixe novo costuma começar com um marisco aberto ou alimento vivo e aceita congelados em poucos dias.",
+      "behaviour": "Pacífico com outros peixes, e pode ficar em pequeno grupo quando todos são colocados juntos num aquário grande. Na natureza forma casais duradouros. Come pólipos de corais duros e moles, zoantídeos, vermes-espanadores e o manto de tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

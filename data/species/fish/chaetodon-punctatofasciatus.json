@@ -1,0 +1,114 @@
+{
+  "id": "chaetodon-punctatofasciatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon punctatofasciatus",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Spot-banded Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dot-and-dash Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Punctato Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sevenband Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273355,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotband Butterflyfish"
+      ],
+      "summary": "Small pair-forming butterflyfish of the western Pacific that eats algae, coral polyps and small invertebrates; it often adapts to frozen food.",
+      "description": "The spotband butterflyfish is the type species of the subgenus Exornator, a close-knit group with the peppered (Chaetodon guttatissimus), pebbled (C. multicinctus) and sunset (C. pelewensis) butterflyfishes that are thought to produce fertile hybrids with each other; in the south of its range it occasionally crosses with the sunset butterflyfish. Adults live in pairs, which field studies describe as monogamous, on coral-rich lagoon and seaward reefs in clear water down to about 45 m, while juveniles keep hidden. It ranges from Christmas Island in the eastern Indian Ocean to the Line Islands, north to the Ryukyu Islands and south to the northern Great Barrier Reef; further west the peppered butterflyfish takes its place. In the wild it grazes filamentous algae as well as coral polyps and small bottom invertebrates, so it is not a strict coral eater, and many aquarium specimens can be brought onto prepared food.",
+      "care": "Suits a keeper with some experience and a peaceful fish-only tank of at least 400 litres, with plenty of mature live rock to graze. It is a facultative corallivore: coral is part of its wild diet, but it also eats algae and invertebrates and usually learns to take frozen food. Every specimen sold is wild-collected, so quarantine it and watch for white spot, velvet and Brooklynella. The usual failure is a new fish that never starts eating or is pushed off the food by faster tankmates. Keep one, or a pair added together.",
+      "feeding": "Offer small portions three or four times a day: frozen mysis and brine shrimp, finely chopped seafood, mixed frozen blends with algae and, once it feeds well, flakes. Nori and the film algae on mature rock cover the plant part of its diet. A newly imported fish may need live or fresh food such as an opened clam before it accepts frozen food.",
+      "behaviour": "Peaceful with other fish and shy at first. In the wild it forms lasting pairs; two unrelated adults in a small tank tend to quarrel, so keep a single fish or a pair. It picks at coral polyps, zoanthids, featherduster worms and clam mantles, so it does not belong in a reef tank. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-faixas-pintadas"
+      ],
+      "summary": "Pequeno peixe-borboleta do Pacífico ocidental que vive em casal e come algas, pólipos de coral e pequenos invertebrados; costuma aceitar congelados.",
+      "description": "O peixe-borboleta-de-faixas-pintadas é a espécie-tipo do subgênero Exornator, um grupo próximo que inclui Chaetodon guttatissimus, C. multicinctus e C. pelewensis; acredita-se que essas espécies produzam híbridos férteis entre si, e no sul da distribuição ele às vezes cruza com C. pelewensis. Os adultos vivem em casais, descritos como monogâmicos em estudos de campo, em recifes de laguna e de mar aberto ricos em coral e de água clara, até uns 45 m, enquanto os jovens ficam escondidos. Ocorre da Ilha Christmas, no leste do Índico, até as Ilhas Line, ao norte até as Ryukyu e ao sul até o norte da Grande Barreira de Corais; mais a oeste, C. guttatissimus ocupa o seu lugar. Na natureza ele pasta algas filamentosas além de pólipos de coral e pequenos invertebrados de fundo, então não é um comedor estrito de coral, e muitos exemplares de aquário passam a aceitar comida preparada.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário tranquilo só de peixes, de pelo menos 400 litros, com bastante rocha viva madura para beliscar. É um coralívoro facultativo: coral faz parte da dieta natural, mas ele também come algas e invertebrados e costuma aprender a aceitar congelados. Todos os exemplares à venda são selvagens, então faça quarentena e fique de olho em ictio, velvet e Brooklynella. O problema mais comum é o peixe novo que nunca começa a comer ou que perde a comida para colegas mais rápidos. Mantenha um só, ou um casal colocado junto.",
+      "feeding": "Ofereça porções pequenas três ou quatro vezes por dia: mysis e artêmia congeladas, frutos do mar bem picados, misturas congeladas com algas e, quando já estiver comendo bem, ração em flocos. Nori e a película de algas da rocha madura completam a parte vegetal. Um peixe recém-importado pode precisar de alimento vivo ou fresco, como um marisco aberto, antes de aceitar congelados.",
+      "behaviour": "Pacífico com outros peixes e tímido no começo. Na natureza forma casais duradouros; dois adultos sem vínculo num aquário pequeno costumam brigar, então mantenha um só ou um casal. Belisca pólipos de coral, zoantídeos, vermes-espanadores e o manto de tridacnas, por isso não é peixe para aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

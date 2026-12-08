@@ -1,0 +1,116 @@
+{
+  "id": "chaetodon-auriga",
+  "profile": "curated",
+  "scientific_name": "Chaetodon auriga",
+  "authority": "Forsskål, 1775",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Auriga Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cross-stripe Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Threadfin Coralfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218730,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Threadfin Butterflyfish"
+      ],
+      "summary": "Hardy, wide-ranging butterflyfish from the Red Sea to Hawaii that takes prepared food well, eats Aiptasia and also picks at corals and anemones.",
+      "description": "The threadfin butterflyfish has a huge range, from the Red Sea and East Africa to Hawaii, the Marquesas and Ducie Island, and from southern Japan to Lord Howe Island. It is a generalist that tears pieces from polychaete worms, sea anemones, coral polyps and algae, and it lives in very different habitats, from rich coral reefs to weedy rubble flats, down to about 60 m. Fish from the Red Sea usually lack the dark spot on the soft dorsal fin that fish from elsewhere carry. Adults live alone, in pairs or in roaming groups. For aquarists it is a hardy butterflyfish that feeds readily, and its appetite for glass anemones (Aiptasia) has made it a pest-control fish in fish-only tanks. It is often confused with the vagabond butterflyfish (Chaetodon vagabundus).",
+      "care": "Suits a keeper with a mature fish-only tank or a reef without corals at risk: at least 600 litres for an adult, with live rock to graze and open swimming room. Every specimen sold is wild-collected. It is hardy, but still prone to white spot, velvet and Brooklynella, so quarantine it first. The usual mistake is adding it to a reef: it nips stony and soft corals, zoanthids, anemones, featherdusters and clam mantles. Keep one, or a pair added together; two adults that are not a pair fight in a small tank.",
+      "feeding": "Feed small meals three or four times a day: frozen mysis, brine shrimp and marine mixes, chopped clam and mussel, flake, pellets and some nori. Most specimens eat from the first days. It also grazes live rock and eats glass anemones, which helps in a fish-only tank but does not replace regular feeding.",
+      "behaviour": "Peaceful with other fish, but adults of its own kind quarrel unless they are a mated pair. It is shy for the first days and becomes bold once settled. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-auriga"
+      ],
+      "summary": "Peixe-borboleta resistente do mar Vermelho ao Havaí que aceita bem alimento preparado, come Aiptasia e também belisca corais e anêmonas.",
+      "description": "O peixe-borboleta-auriga tem uma distribuição enorme: vai do mar Vermelho e da África Oriental ao Havaí, às Marquesas e à ilha Ducie, e do sul do Japão à ilha Lord Howe. É um generalista que arranca pedaços de poliquetas, anêmonas, pólipos de coral e algas, e vive em ambientes bem diferentes, de recifes ricos em coral a fundos de cascalho com algas, até uns 60 m. Os peixes do mar Vermelho em geral não têm a mancha escura na nadadeira dorsal mole que os de outras regiões exibem. Os adultos andam sozinhos, em casais ou em grupos que percorrem grandes áreas. No aquário é um peixe-borboleta resistente que come bem, e o gosto por Aiptasia o tornou um peixe de controle de pragas em aquários só de peixes. É muito confundido com o peixe-borboleta-vagabundo (Chaetodon vagabundus).",
+      "care": "Indicado para quem tem um aquário maduro só de peixes ou um reef sem corais em risco: pelo menos 600 litros para um adulto, com rocha viva para pastar e espaço livre para nadar. Todos os exemplares à venda são selvagens. É resistente, mas pega ictio, velvet e Brooklynella com facilidade, então faça quarentena antes. O erro comum é colocá-lo num reef: belisca corais duros e moles, zoantídeos, anêmonas, espirógrafos e o manto de tridacnas. Mantenha um, ou um casal introduzido junto; dois adultos que não formam casal brigam em aquário pequeno.",
+      "feeding": "Dê refeições pequenas três ou quatro vezes por dia: mysis, artêmia e misturas marinhas congeladas, marisco e mexilhão picados, ração em flocos e em grânulos e um pouco de nori. A maioria come desde os primeiros dias. Também pasta a rocha viva e come Aiptasia, o que ajuda num aquário só de peixes, mas não substitui a alimentação regular.",
+      "behaviour": "Pacífico com outros peixes, mas adultos da mesma espécie brigam se não forem um casal. Fica tímido nos primeiros dias e ganha confiança depois de adaptado. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
