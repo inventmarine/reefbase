@@ -1,0 +1,143 @@
+{
+  "id": "bodianus-rufus",
+  "profile": "curated",
+  "scientific_name": "Bodianus rufus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Budião-papagaio",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Bodião",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Budião",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Gudião",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Bigodeiro",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Pretucano",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273541,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Bodianus"
+  },
+  "group": "fish",
+  "subgroup": "hogfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "cleaner"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spanish Hogfish"
+      ],
+      "summary": "Hardy hogfish from the Caribbean and the Brazilian coast that grows to about 28 cm. Young fish clean others; adults hunt the clean-up crew.",
+      "description": "The Spanish hogfish lives in permanent harems of one male and several smaller females, and when a group loses its male a female takes over and completes the change to male in 7 to 10 days, usually at about 17 cm. Spawning takes place at dusk. Juveniles work as cleaners, picking parasites off much larger fish, while adults turn to brittle stars, crabs, molluscs and sea urchins. It lives on rocky and coral reefs from Bermuda and southern Florida through the Gulf of Mexico and the Caribbean to southern Brazil. For aquarists it is a bold, hardy fish that feeds without fuss, but it needs a large tank and grows into a predator of shrimp, crabs and snails. It can hybridise with the Cuban hogfish (Bodianus pulchellus), which shares its reefs.",
+      "care": "Best for a keeper with a large fish-only or robust community tank: at least 750 litres, a long footprint, caves in stable rockwork for the night and open water to patrol. It is hardy and eats readily; the usual mistake is buying a small juvenile for a tank it will outgrow. Every specimen sold is wild-collected. Hogfish jump, so the tank needs a tight lid. Keep one per tank, with fish of similar size and temperament; small fish, shrimp, crabs and snails are at risk.",
+      "feeding": "Offer meaty foods two or three times a day: frozen mysis and krill, chopped shrimp, squid and mussel, and sinking pellets. Adults also crack snails and hermit crabs they find in the rockwork, so a clean-up crew does not last with it.",
+      "behaviour": "Semi-aggressive, and bolder as it grows: it chases newcomers and smaller fish, and two males fight, so keep a single fish or one male with females in a very large system. Small specimens often clean their tankmates. Corals are left alone, but crustaceans, snails, urchins and worms are eaten. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-papagaio"
+      ],
+      "summary": "Bodião resistente do Caribe e da costa brasileira que chega a uns 28 cm. Os jovens limpam outros peixes; os adultos caçam a equipe de limpeza.",
+      "description": "O bodião-papagaio vive em haréns permanentes de um macho e várias fêmeas menores, e quando o grupo perde o macho uma fêmea assume e completa a mudança para macho em 7 a 10 dias, em geral com cerca de 17 cm. A desova acontece ao entardecer. Os jovens trabalham como limpadores e tiram parasitas de peixes bem maiores, enquanto os adultos passam a comer ofiúros, caranguejos, moluscos e ouriços. Vive em recifes de rocha e de coral das Bermudas e do sul da Flórida, pelo golfo do México e o Caribe, até o sul do Brasil. No aquário é um peixe ousado e resistente que come sem dificuldade, mas precisa de muito espaço e vira predador de camarões, caranguejos e caramujos. Pode hibridizar com o bodião-cubano (Bodianus pulchellus), que divide os mesmos recifes.",
+      "care": "Melhor para quem tem um aquário grande só de peixes ou com peixes robustos: pelo menos 750 litros, comprimento generoso, tocas em rocha firme para a noite e água livre para patrulhar. É resistente e come bem; o erro comum é comprar um jovem pequeno para um aquário que ele vai superar. Todos os exemplares à venda são selvagens. Bodiões pulam, por isso o aquário precisa de tampa bem fechada. Mantenha um por aquário, com peixes de tamanho e temperamento parecidos; peixes pequenos, camarões, caranguejos e caramujos correm risco.",
+      "feeding": "Ofereça alimento cárneo duas ou três vezes por dia: mysis e krill congelados, camarão, lula e mexilhão picados e ração afundante em grânulos. Os adultos também quebram caramujos e ermitões que encontram na rocha, então a equipe de limpeza não dura com ele.",
+      "behaviour": "Semiagressivo, e mais ousado à medida que cresce: persegue recém-chegados e peixes menores, e dois machos brigam, então mantenha um só peixe ou um macho com fêmeas num sistema bem grande. Exemplares pequenos costumam limpar os colegas de aquário. Não mexe em corais, mas come crustáceos, caramujos, ouriços e vermes. Não é reproduzido em cativeiro."
+    }
+  },
+  "media": [
+    {
+      "id": "bodianus-rufus-hero-01",
+      "role": "hero",
+      "file": "media/bodianus-rufus/hero-01-2a9cecb1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Spanish hogfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-papagaio nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

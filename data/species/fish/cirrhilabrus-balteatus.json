@@ -1,0 +1,116 @@
+{
+  "id": "cirrhilabrus-balteatus",
+  "profile": "curated",
+  "scientific_name": "Cirrhilabrus balteatus",
+  "authority": "Randall, 1988",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Girdled Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Balteatus Fairy Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 277838,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhilabrus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Girdled Fairy Wrasse"
+      ],
+      "summary": "Reef-safe fairy wrasse from the Marshall Islands that swims in open water and eats well. Needs 250 litres, a tight lid and several meals a day.",
+      "description": "This fairy wrasse is known only from the Marshall Islands in the central Pacific, so every specimen in the trade comes from those atolls. Its scientific name means belted, like its common name. It lives on lagoon and seaward reefs between about 7 and 22 metres, hovering above coral, rubble and algae to feed on zooplankton. Too little is known about its wild numbers for a conservation assessment, so it is listed as data deficient. For reef keepers it behaves like the hardier members of its genus: it swims in the open, leaves corals and invertebrates alone and accepts prepared foods. Its females look almost identical to those of Cirrhilabrus luteovittatus.",
+      "care": "Suits a keeper with a stable reef tank of at least 250 litres, with open swimming room above rockwork full of caves and crevices. It sleeps in those crevices inside a mucus cocoon. Every specimen sold is wild-collected. Jumping is the loss to guard against: fairy wrasses leap when frightened, so the tank needs a tight lid or mesh cover. Keep one male per tank; females should go in before him or at the same time.",
+      "feeding": "Eats zooplankton in the wild and does best on three to five small meals a day. Offer thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, together with small pellets and flake. Watch that new arrivals get their share until they are eating with confidence.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. Males keep a small harem and chase rival fairy wrasses; two males in one tank fight. All fish begin as females, and the dominant one can change into a male. Courting males flare their fins and intensify their colours. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-fada cinturado"
+      ],
+      "summary": "Bodião-fada seguro para recife, das ilhas Marshall, que nada em águas abertas e come bem. Precisa de 250 litros, tampa bem fechada e várias refeições por dia.",
+      "description": "Esse bodião-fada só é conhecido das ilhas Marshall, no Pacífico central, então todo exemplar do comércio vem desses atóis. O nome científico quer dizer cintado, como o nome popular. Vive em recifes de laguna e de mar aberto entre uns 7 e 22 metros, pairando sobre coral, cascalho e algas para comer zooplâncton. Sabe-se pouco sobre suas populações na natureza, e por isso ele aparece como dados insuficientes na lista de conservação. No aquário se comporta como os bodiões-fada mais resistentes: nada à vista, não mexe em corais nem invertebrados e aceita alimento preparado. As fêmeas são quase idênticas às do Cirrhilabrus luteovittatus.",
+      "care": "Indicado para quem tem um aquário de recife estável com pelo menos 250 litros, com espaço livre para nadar acima de rochas cheias de tocas e frestas. Ele dorme nessas frestas dentro de um casulo de muco. Todos os exemplares à venda são selvagens. O cuidado principal é com o salto: bodiões-fada pulam quando se assustam, então o aquário precisa de tampa ou tela bem fechada. Mantenha um macho por aquário; as fêmeas devem entrar antes dele ou junto.",
+      "feeding": "Come zooplâncton na natureza e vai melhor com três a cinco refeições pequenas por dia. Ofereça mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, junto com ração pequena em grânulos e flocos. Observe se os recém-chegados conseguem sua parte até estarem comendo com confiança.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. O macho mantém um pequeno harém e persegue bodiões-fada rivais; dois machos no mesmo aquário brigam. Todos começam a vida como fêmeas, e a dominante pode virar macho. Na corte, o macho abre as nadadeiras e intensifica as cores. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "media": [
+    {
+      "id": "cirrhilabrus-balteatus-hero-01",
+      "role": "hero",
+      "file": "media/cirrhilabrus-balteatus/hero-01-a88f5832.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female girdled fairy wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de bodião-fada cinturado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}

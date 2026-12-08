@@ -1,0 +1,111 @@
+{
+  "id": "cirrhilabrus-nahackyi",
+  "profile": "curated",
+  "scientific_name": "Cirrhilabrus nahackyi",
+  "authority": "Walsh & Tanaka, 2012",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Nahacky's Wrasse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 712759,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhilabrus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Nahacky's Fairy Wrasse"
+      ],
+      "summary": "Small, rare fairy wrasse from Fiji and Tonga, peaceful and reef-safe. Needs 250 litres, a tight lid and three to five small meals a day.",
+      "description": "One of the more recently named fairy wrasses: Fenton Walsh and Hiroyuki Tanaka described it in 2012 and named it after Tony Nahacky, the Fiji-based collector who brought the first specimens to light. It is known only from Fiji and Tonga, where it has been collected over gently sloping rubble bottoms down to about 35 metres. Little else is recorded about its life in the wild. For reef keepers it is a small, peaceful fairy wrasse that leaves corals and invertebrates alone, and it is seen in the trade only now and then. It is easily confused with the deep-water Cirrhilabrus bathyphilus.",
+      "care": "Suits a keeper with a mature, stable reef tank of at least 250 litres, with open water above the rockwork and caves and crevices where it sleeps in a mucus cocoon. Every specimen sold is wild-collected. The loss that happens most often is a jump: the tank needs a tight lid or mesh cover with no gaps. Keep one male per tank, alone or with two or more females, and keep it with calm fish rather than large, boisterous wrasses.",
+      "feeding": "A plankton picker that needs three to five small meals a day. Begin with thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, then move it on to small pellets. Feed new fish often until they fill out.",
+      "behaviour": "Peaceful with other fish and safe with corals and invertebrates. A male keeps a group of females and chases other males of its species. All fish start as females, and the dominant female can turn into a male. Males court with raised fins and quick dashes, and the fish spawn in pairs. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-fada de Nahacky"
+      ],
+      "summary": "Bodião-fada pequeno e raro de Fiji e Tonga, pacífico e seguro para recife. Precisa de 250 litros, tampa bem fechada e três a cinco refeições por dia.",
+      "description": "Um dos bodiões-fada descritos mais recentemente: Fenton Walsh e Hiroyuki Tanaka o descreveram em 2012 e deram a ele o nome de Tony Nahacky, o coletor de Fiji que trouxe os primeiros exemplares. Só é conhecido de Fiji e Tonga, onde foi coletado sobre fundos de cascalho de declive suave até uns 35 metros. Pouco mais se sabe de sua vida na natureza. No aquário marinho é um bodião-fada pequeno e pacífico, que não mexe em corais nem invertebrados, e aparece no comércio só de vez em quando. É fácil confundi-lo com o Cirrhilabrus bathyphilus, de águas profundas.",
+      "care": "Indicado para quem tem um aquário de recife maduro e estável com pelo menos 250 litros, água livre acima da rocha e tocas e frestas onde ele dorme num casulo de muco. Todos os exemplares à venda são selvagens. A perda mais comum é o salto: o aquário precisa de tampa ou tela bem fechada, sem frestas. Mantenha um macho por aquário, sozinho ou com duas ou mais fêmeas, junto de peixes calmos e não de bodiões grandes e agitados.",
+      "feeding": "Cata plâncton e precisa de três a cinco refeições pequenas por dia. Comece com mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, e depois passe para ração em grânulos pequenos. Alimente os recém-chegados com frequência até ganharem corpo.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. O macho mantém um grupo de fêmeas e persegue outros machos da espécie. Todos nascem fêmeas, e a fêmea dominante pode virar macho. O macho corteja com as nadadeiras abertas e arrancadas rápidas, e a desova é feita em casais. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cirrhilabrus-nahackyi-hero-01",
+      "role": "hero",
+      "file": "media/cirrhilabrus-nahackyi/hero-01-f2c8f6fe.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Nahacky's Fairy Wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-fada de Nahacky nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}
