@@ -5554,6 +5554,118 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "lythrypnus-dalli",
+   "base": "Lythrypnus dalli goby",
+   "colour_term": "dalli goby",
+   "match": [
+    "dalli",
+    "catalina goby",
+    "bluebanded goby",
+    "blue-banded goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "istigobius-decoratus",
+   "base": "Istigobius decoratus goby",
+   "colour_term": "decoratus goby",
+   "match": [
+    "decoratus",
+    "decorated goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "koumansetta-hectori",
+   "base": "Koumansetta hectori goby",
+   "colour_term": "hectori goby",
+   "match": [
+    "hectori",
+    "hector's goby",
+    "hectors goby",
+    "hector goby",
+    "amblygobius hectori"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gobiopsis-quinquecincta",
+   "base": "Gobiopsis quinquecincta goby",
+   "colour_term": "quinquecincta goby",
+   "match": [
+    "quinquecincta",
+    "jaguar goby",
+    "five-banded barbelgoby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblygobius-decussatus",
+   "base": "Amblygobius decussatus goby",
+   "colour_term": "decussatus goby",
+   "match": [
+    "decussatus",
+    "orangemarked goby",
+    "orange-striped goby",
+    "crosshatch goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "koumansetta-rainfordi",
+   "base": "Koumansetta rainfordi goby",
+   "colour_term": "rainfordi goby",
+   "match": [
+    "rainfordi",
+    "rainford's goby",
+    "rainfords goby",
+    "rainford goby",
+    "amblygobius rainfordi",
+    "old glory"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblygobius-phalaena",
+   "base": "Amblygobius phalaena goby",
+   "colour_term": "phalaena goby",
+   "match": [
+    "phalaena",
+    "sleeper banded goby",
+    "banded goby",
+    "whitebarred goby",
+    "brown barred goby",
+    "chocolate goby",
+    "amblygobius palaena"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "signigobius-biocellatus",
+   "base": "Signigobius biocellatus goby",
+   "colour_term": "biocellatus goby",
+   "match": [
+    "biocellatus",
+    "two spot goby",
+    "twinspot goby",
+    "two-spot goby",
+    "crab-eye goby",
+    "signal goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lythrypnus-zebra",
+   "base": "Lythrypnus zebra goby",
+   "colour_term": "zebra goby",
+   "match": [
+    "zebra",
+    "zebra goby",
+    "catalina zebra"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
