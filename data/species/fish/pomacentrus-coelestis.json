@@ -1,0 +1,98 @@
+{
+  "id": "pomacentrus-coelestis",
+  "profile": "curated",
+  "scientific_name": "Pomacentrus coelestis",
+  "authority": "Jordan & Starks, 1901",
+  "rank": "species",
+  "worms_aphia_id": 277145,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Neon Damsel",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacentrus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Neon Damselfish"
+      ],
+      "summary": "A tough, inexpensive blue damsel that gathers in large numbers over reef rubble in the wild but defends its own patch in a tank.",
+      "description": "On the reef this damsel is a crowd fish: adults gather in small groups or in large numbers over favoured stretches of rubble, and juveniles school among soft corals. Its range is wide, from Sri Lanka across the Indo-Pacific to the Line and Tuamotu islands, north to southern Japan and south to the Rowley Shoals and Lord Howe Island, in lagoons and on seaward reefs at 1 to 20 metres. There it feeds mainly on zooplankton and, to a lesser extent, on algae growing on the bottom. In the aquarium it is cheap and hardy, which makes it a frequent first fish, but the group behaviour does not carry over: in a tank each fish claims a patch of rock, and it becomes confrontational as it grows. It is often confused with Allen's damselfish and the goldbelly damselfish, and trade names such as blue and gold damsel are used for more than one of them.",
+      "care": "Suits beginners with a cycled tank of 120 litres or more and plenty of rock with caves. Every specimen sold is wild-collected. Keep one in most tanks; a group needs a large tank and should go in all at once. Do not use it to cycle a new tank, and do not buy it as a placeholder: the commonest regret is a settled adult that harasses every fish added later. Add it after the more peaceful fish, with tankmates of similar size or larger.",
+      "feeding": "A plankton feeder that eats prepared food eagerly. Give small portions three or four times a day: marine flake, small pellets, thawed frozen mysis, brine shrimp and mixed meaty foods, plus some nori or an algae-based food.",
+      "behaviour": "Territorial and increasingly aggressive with age, especially towards other damsels and fish of similar shape and colour. It leaves corals and ornamental invertebrates alone. Pairs spawn on a hard surface that the male has cleaned, and he guards and fans the eggs until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela neon"
+      ],
+      "summary": "Donzela azul, resistente e barata, que na natureza se junta em grandes grupos sobre o cascalho, mas no aquário defende seu próprio canto.",
+      "description": "No recife esta donzela vive em turma: os adultos se juntam em pequenos grupos ou em grande número sobre trechos de cascalho preferidos, e os jovens formam cardumes entre corais moles. A distribuição é ampla, do Sri Lanka, atravessando o Indo-Pacífico, até as ilhas Line e Tuamotu, ao norte até o sul do Japão e ao sul até os recifes Rowley Shoals e a ilha Lord Howe, em lagunas e encostas externas, de 1 a 20 metros. Lá come principalmente zooplâncton e, em menor quantidade, algas do fundo. No aquário é barata e resistente, por isso costuma ser um dos primeiros peixes, mas o comportamento de grupo não se repete: no aquário cada peixe toma um pedaço da rocha, e ela fica briguenta conforme cresce. É muito confundida com a donzela alleni e a donzela goldbelly, e nomes comerciais como \"blue and gold\" são usados para mais de uma delas.",
+      "care": "Serve para iniciantes com aquário marinho ciclado a partir de 120 litros e bastante rocha com tocas. Todos os exemplares à venda são selvagens. Mantenha uma na maioria dos aquários; um grupo precisa de aquário grande e deve entrar todo de uma vez. Não use para ciclar aquário novo nem compre como peixe provisório: o arrependimento mais comum é uma adulta já instalada perseguindo todo peixe que chega depois. Coloque-a depois dos peixes mais pacíficos, com companheiros do mesmo porte ou maiores.",
+      "feeding": "Come plâncton na natureza e aceita ração com vontade. Dê porções pequenas três ou quatro vezes ao dia: ração em flocos, grânulos pequenos, mysis, artêmia e mix carnívoro congelados e descongelados, além de um pouco de nori ou ração à base de algas.",
+      "behaviour": "Territorial e cada vez mais agressiva com a idade, sobretudo com outras donzelas e peixes de formato e cor parecidos. Não mexe com corais nem invertebrados ornamentais. O casal desova numa superfície dura que o macho limpou, e ele guarda e ventila os ovos até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

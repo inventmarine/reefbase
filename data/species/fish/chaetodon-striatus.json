@@ -1,0 +1,163 @@
+{
+  "id": "chaetodon-striatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon striatus",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Banded Butterfly",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Butterbun",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Portuguese Butterfly",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "School Mistress",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Borboleta-listrado",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-borboleta",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Paru",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Beijo-de-moça",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Boca-de-moça",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Quebra-prato",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Castanhola",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Paru-mulato",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Carapiaçaba",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Freire",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 159663,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids",
+      "eats_small_crustaceans",
+      "eats_clams"
+    ],
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Banded Butterflyfish"
+      ],
+      "summary": "Western Atlantic butterflyfish from Massachusetts to southern Brazil that eats worms, small crustaceans, plankton and coral polyps; no reef fish.",
+      "description": "The banded butterflyfish sometimes works as a cleaner: on Atlantic reefs adults gather in plankton-feeding groups of up to about 20, and grunts, parrotfishes and surgeonfishes that join them get their parasites picked off. It is one of the butterflyfishes of the Brazilian coast, ranging from Massachusetts through the Gulf of Mexico and the Caribbean to Santa Catarina, and out to the Saint Peter and Saint Paul Archipelago, mostly at 5 to 20 m and down to about 70 m. Brazilians know it by many local names, among them paru, borboleta, beijo-de-moça and quebra-prato. Adults usually live alone or in pairs, which field studies describe as monogamous, and they eat polychaete worms, small crustaceans, mollusc eggs and coral polyps. It is a common fish, and the IUCN lists it as Least Concern.",
+      "care": "Suits a keeper with some experience and a fish-only tank of at least 450 litres with mature live rock to pick at. It is a generalist: coral is only a small part of its diet, and it learns to eat frozen and prepared food, but it still nips corals, zoanthids and featherduster worms, so it is not for a reef tank. Every specimen sold is wild-collected; quarantine it for white spot, velvet and Brooklynella. The usual failure is a stressed new fish that stops eating among aggressive tankmates. Keep one, or a pair added together.",
+      "feeding": "Offer small meaty portions three or four times a day: frozen mysis and brine shrimp, finely chopped clam, mussel and shrimp, mixed frozen blends, and pellets or flakes once it feeds well. It also picks worms and small crustaceans from mature live rock.",
+      "behaviour": "Peaceful with other fish, but adults of its own kind fight in a small tank unless they are a pair. In the wild it lives singly, in pairs or in small plankton-feeding groups, and adults occasionally clean other fish. It eats coral polyps, zoanthids, featherduster worms, small crustaceans and clam mantles. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-listrado"
+      ],
+      "summary": "Peixe-borboleta do Atlântico ocidental, de Massachusetts ao sul do Brasil, que come vermes, pequenos crustáceos, plâncton e pólipos de coral.",
+      "description": "O peixe-borboleta-listrado às vezes trabalha como limpador: nos recifes do Atlântico os adultos se juntam em grupos de até uns 20 para comer plâncton, e roncadores, budiões e cirurgiões que entram no grupo têm os parasitas retirados. É um dos peixes-borboleta da costa brasileira, ocorrendo de Massachusetts, pelo golfo do México e o Caribe, até Santa Catarina, e também no arquipélago de São Pedro e São Paulo, principalmente entre 5 e 20 m e até uns 70 m. No Brasil tem muitos nomes populares, entre eles paru, borboleta, beijo-de-moça e quebra-prato. Os adultos costumam viver sozinhos ou em casais, descritos como monogâmicos em estudos de campo, e comem vermes poliquetas, pequenos crustáceos, ovos de moluscos e pólipos de coral. É uma espécie comum, classificada pela IUCN como Pouco Preocupante.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário só de peixes de pelo menos 450 litros, com rocha viva madura para beliscar. É um generalista: coral é só uma pequena parte da dieta, e ele aprende a comer congelados e ração, mas ainda belisca corais, zoantídeos e vermes-espanadores, então não serve para aquário de corais. Todos os exemplares à venda são selvagens; faça quarentena contra ictio, velvet e Brooklynella. O problema mais comum é o peixe novo estressado que para de comer no meio de colegas agressivos. Mantenha um só, ou um casal colocado junto.",
+      "feeding": "Ofereça porções pequenas de alimento cárneo três ou quatro vezes por dia: mysis e artêmia congeladas, marisco, mexilhão e camarão bem picados, misturas congeladas e, quando já estiver comendo bem, ração em grânulos ou flocos. Ele também cata vermes e pequenos crustáceos na rocha viva madura.",
+      "behaviour": "Pacífico com outros peixes, mas adultos da mesma espécie brigam num aquário pequeno, a não ser que sejam um casal. Na natureza vive sozinho, em casal ou em pequenos grupos que comem plâncton, e os adultos às vezes limpam outros peixes. Come pólipos de coral, zoantídeos, vermes-espanadores, pequenos crustáceos e o manto de tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

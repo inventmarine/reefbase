@@ -1,0 +1,130 @@
+{
+  "id": "pomacanthus-arcuatus",
+  "profile": "curated",
+  "scientific_name": "Pomacanthus arcuatus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 159287,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Grey Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pot Cover",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Frade",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1100,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 45,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Gray Angelfish"
+      ],
+      "summary": "A very large Western Atlantic angelfish for huge fish-only systems. Hardy and personable, but it eats sponges, corals and clam mantles.",
+      "description": "Young gray angelfish work as part-time cleaners: they set up a cleaning station on the reef, and larger fish come by to have their parasites picked off. Adults live in a different way, as monogamous pairs that roam a home range together without defending it as an exclusive territory, and divers know them as curious fish that often approach. It was described by Linnaeus in 1758 and is the type species of the genus Pomacanthus. It ranges from New England to Rio de Janeiro, including the Gulf of Mexico and the whole Caribbean, from about 2 to 60 metres; juveniles live in shallow patch reefs and seagrass beds. Sponges make up most of its diet, alongside tunicates, algae, zoanthids, gorgonians, hydroids and bryozoans. It is a very large angelfish, reaching 60 cm in the wild, and the juvenile and adult look like two different fish. It was reared in captivity as early as the 1970s. It is most often confused with the French angelfish, especially as a juvenile.",
+      "care": "Only for a keeper who can house a very large fish for many years: plan for at least 1100 litres and a long, wide tank, because adults grow far beyond the size at which they are usually sold. Fish on sale are normally wild-collected, often from Florida or Brazil. Once it is eating, it is a robust fish; the usual mistake is buying a juvenile for a tank it will outgrow. It is not reef safe and will eat sponges, soft and stony corals, zoanthids and clam mantles, so keep it in a fish-only aquarium with live rock. Keep one per tank as the only large angelfish, with robust tankmates of similar size. Use a container rather than a net when moving it, because the gill-cover spine catches in the mesh.",
+      "feeding": "An omnivore whose natural diet is mostly sponges. Feed two or three times a day with an angelfish pellet or frozen formula that contains sponge, mysis and other marine frozen foods, and plenty of nori or other marine algae. It has a large appetite, so filtration has to keep up with heavy feeding.",
+      "behaviour": "Bold and inquisitive, it soon comes to the front glass at feeding time. It usually leaves unrelated fish of similar size alone but is aggressive toward other angelfish, particularly other large Pomacanthus. Wild adults live in pairs, but two fish in an aquarium will often fight unless the tank is very large."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-frade"
+      ],
+      "summary": "Peixe-anjo muito grande do Atlântico ocidental, também da costa brasileira, para aquários enormes só de peixes. Come esponjas, corais e tridacnas.",
+      "description": "Os jovens do peixe-frade trabalham como limpadores em meio período: montam uma estação de limpeza no recife, e peixes maiores passam por lá para ter os parasitas retirados. Os adultos vivem de outro jeito, em casais monogâmicos que percorrem juntos uma área de vida sem defendê-la como território exclusivo, e mergulhadores os conhecem como peixes curiosos que costumam se aproximar. Foi descrito por Lineu em 1758 e é a espécie-tipo do gênero Pomacanthus. Ocorre da Nova Inglaterra até o Rio de Janeiro, incluindo o Golfo do México e todo o Caribe, de uns 2 a 60 metros; os jovens vivem em recifes rasos e bancos de capim marinho. Esponjas são a maior parte da dieta, junto com tunicados, algas, zoantídeos, gorgônias, hidroides e briozoários. É um peixe-anjo muito grande, que chega a 60 cm na natureza, e jovem e adulto parecem dois peixes diferentes. Foi criado em cativeiro já nos anos 1970. É confundido principalmente com o anjo francês (Pomacanthus paru), sobretudo quando jovem.",
+      "care": "Só para quem pode abrigar um peixe muito grande por muitos anos: planeje pelo menos 1100 litros e um aquário longo e largo, porque os adultos crescem muito além do tamanho em que costumam ser vendidos. Os peixes à venda normalmente são coletados na natureza, muitas vezes na Flórida ou no Brasil. Depois que começa a comer, é um peixe resistente; o erro comum é comprar um jovem para um aquário que ele vai superar. Não é reef safe e come esponjas, corais moles e duros, zoantídeos e o manto de tridacnas, então mantenha-o num aquário só de peixes com rocha viva. Mantenha um por aquário, como único peixe-anjo grande, com companheiros robustos de tamanho parecido. Use um pote em vez de rede para transferi-lo, porque o espinho do opérculo prende na malha.",
+      "feeding": "Onívoro cuja dieta natural é feita principalmente de esponjas. Alimente duas ou três vezes ao dia com ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, e bastante nori ou outras algas marinhas. Come muito, então a filtragem precisa dar conta da alimentação pesada.",
+      "behaviour": "Ousado e curioso, logo vem ao vidro da frente na hora da comida. Costuma deixar em paz peixes de outras famílias e tamanho parecido, mas é agressivo com outros peixes-anjo, principalmente outros Pomacanthus grandes. Na natureza os adultos vivem em casais, mas dois peixes no aquário costumam brigar, a não ser num aquário muito grande."
+    }
+  },
+  "media": [
+    {
+      "id": "pomacanthus-arcuatus-hero-01",
+      "role": "hero",
+      "file": "media/pomacanthus-arcuatus/hero-01-b07cff29.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Gray Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-frade nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}

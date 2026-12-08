@@ -1,0 +1,117 @@
+{
+  "id": "centropyge-heraldi",
+  "profile": "curated",
+  "scientific_name": "Centropyge heraldi",
+  "authority": "Woods & Schultz, 1953",
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Yellow Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Herald's Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "False Lemonpeel Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278837,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Heraldi Angelfish"
+      ],
+      "summary": "A dwarf angelfish of steep outer reef slopes, now also captive-bred. Fairly hardy, but it may nip LPS corals, zoanthids and clam mantles.",
+      "description": "In 2024 a hatchery in Palau raised the heraldi angelfish from eggs, the first reported captive breeding of the species. It is named after Earl Herald, an American ichthyologist and public aquarium director who helped collect the type specimens at Bikini Atoll in the Marshall Islands, and it was described in 1953. It lives mainly on steep outer reef slopes, now and then on lagoon reefs, between about 8 and 45 metres, where a male and one to three females graze filamentous algae. What the name covers has changed recently: a genetic study published in 2017 found that the yellow angelfish of the southern Pacific belong to a separate species, now called Centropyge woodheadi, leaving C. heraldi for the populations of the northern tropical Indo-West Pacific. It is most often confused with the lemonpeel angelfish and Woodhead's angelfish.",
+      "care": "Suits a keeper with a mature tank; once it is eating it is one of the sturdier dwarf angels. Give it at least 250 litres with plenty of rock to graze and caves. Most fish are still wild-collected, and a captive-bred one is the better start when available because it already knows aquarium food. Coral nipping is the usual problem: LPS corals, zoanthids, the polyps of certain soft corals and clam mantles are at risk. It should be the only dwarf angel in the tank, and a male-female pair works only in a large tank with both added together.",
+      "feeding": "In the wild it lives on filamentous algae. Offer nori or other marine algae, an angelfish pellet or flake, and thawed mysis or mixed marine frozen food, two or three times a day. Established live rock gives it grazing between meals.",
+      "behaviour": "Bold and busy, it moves back and forth between the rock and open water. It turns on other dwarf angels, and on yellow or similar-shaped fish it treats as rivals, and two males will fight. In the wild it lives in small harems; if the male disappears, a female changes sex and takes his place."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo heraldi"
+      ],
+      "summary": "Peixe-anjo-anão de encostas externas íngremes, hoje também criado em cativeiro. Bem resistente, mas pode beliscar LPS, zoantídeos e tridacnas.",
+      "description": "Em 2024 um criadouro em Palau criou o anjo heraldi a partir de ovos, a primeira reprodução em cativeiro registrada para a espécie. O nome homenageia Earl Herald, ictiólogo e diretor de aquário público americano que ajudou a coletar os exemplares-tipo no Atol de Bikini, nas Ilhas Marshall, e a espécie foi descrita em 1953. Vive principalmente em encostas externas íngremes, às vezes em recifes de laguna, entre uns 8 e 45 metros, onde um macho e uma a três fêmeas pastam algas filamentosas. O alcance do nome mudou há pouco tempo: um estudo genético publicado em 2017 mostrou que os anjos amarelos do Pacífico Sul pertencem a outra espécie, hoje chamada Centropyge woodheadi, e C. heraldi ficou para as populações da faixa tropical norte do Indo-Pacífico Ocidental. É confundido principalmente com o anjo lemonpeel e com o anjo woodheadi.",
+      "care": "Indicado para quem tem um aquário maduro; depois que começa a comer, é um dos anjos anões mais resistentes. Ofereça pelo menos 250 litros, com bastante rocha para pastar e tocas. A maioria ainda é selvagem, e um exemplar criado em cativeiro é o melhor começo quando disponível, porque já conhece a comida de aquário. O problema mais comum é beliscar corais: LPS, zoantídeos, pólipos de alguns corais moles e o manto de tridacnas correm risco. Mantenha um anjo anão por aquário; um macho com uma fêmea só dá certo em aquário grande, com os dois colocados juntos.",
+      "feeding": "Na natureza se alimenta de algas filamentosas. Ofereça nori ou outras algas marinhas, ração em grânulos ou flocos para peixe-anjo, e mysis ou congelados marinhos variados, duas ou três vezes ao dia. Rocha viva bem estabelecida dá a ele o que pastar entre as refeições.",
+      "behaviour": "Ousado e agitado, vai e volta entre as rochas e a água aberta. É agressivo com outros anjos anões e com peixes amarelos ou de formato parecido que vê como rivais, e dois machos brigam. Na natureza vive em pequenos haréns; se o macho some, uma fêmea muda de sexo e assume o lugar dele."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

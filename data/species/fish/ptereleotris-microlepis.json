@@ -1,0 +1,102 @@
+{
+  "id": "ptereleotris-microlepis",
+  "profile": "curated",
+  "scientific_name": "Ptereleotris microlepis",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "worms_aphia_id": 219616,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Blue Gudgeon",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Gudgeon Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ptereleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Silk Gudgeon Dartfish"
+      ],
+      "summary": "Peaceful dartfish of sandy lagoons that lives in pairs around a shared burrow and feeds on plankton. Easy to keep with a tight lid.",
+      "description": "Few dartfish come from such a mix of habitats. This one lives over rubble and sand from shallow, silty estuaries and inlets out to clear lagoons, mostly in less than ten metres of water, though it also turns up on coastal slopes down to about 25 metres. Adults are monogamous and share a single burrow, while young fish often crowd several to one refuge. It feeds on zooplankton in the water above its hole. For reef keepers it is a quiet, open-water fish that leaves corals and invertebrates alone and adds gentle movement to a peaceful tank. It ranges from the Red Sea across the Indo-Pacific to the Line Islands and the Tuamotus, north to the Ryukyus and south to the southern Great Barrier Reef. Names cause confusion: its standard common name is blue gudgeon, while the dartfish sold as blue gudgeon dartfish is usually Ptereleotris heteroptera.",
+      "care": "Easy for a beginner with a peaceful reef of 150 litres or more. All fish on sale are wild-caught. Provide a sand bed with rubble and low rock where it can take over a burrow, open water above it, and a lid without gaps, because a frightened fish jumps and that is how most are lost. Keep one, a pair bought together, or a small group introduced on the same day in a roomy tank. Steer clear of aggressive tankmates that keep it in hiding.",
+      "feeding": "A planktivore. Offer thawed mysis, brine shrimp and mixed frozen meaty foods, and small pellets once it feeds confidently, three to five times a day in small portions. Target the current near its shelter so the food drifts past it before faster fish take it.",
+      "behaviour": "Peaceful and reef safe. Pairs stay close to each other and to their burrow and bolt into it when threatened. Unpaired adults of its kind may quarrel, and new arrivals tend to hide for the first days."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Green silk gudgeon dartfish"
+      ],
+      "summary": "Peixe-dardo pacífico de lagunas arenosas que vive em casal ao redor de uma toca comum e come plâncton. Fácil de manter com tampa bem fechada.",
+      "description": "Poucos peixes-dardo vêm de ambientes tão variados. Este vive sobre cascalho e areia desde estuários e enseadas rasos e lodosos até lagunas de água clara, quase sempre a menos de dez metros, mas também aparece em encostas costeiras até uns 25 metros. Os adultos são monogâmicos e dividem uma só toca, enquanto os jovens muitas vezes se amontoam vários num mesmo abrigo. Come zooplâncton na água acima do buraco. Para o aquarista, é um peixe tranquilo de água aberta que deixa corais e invertebrados em paz e dá movimento suave a um aquário pacífico. Ocorre do Mar Vermelho, atravessando o Indo-Pacífico, até as Ilhas Line e Tuamotu, ao norte até as Ryukyu e ao sul até o sul da Grande Barreira de Corais. Os nomes confundem: o nome comum padrão dele é blue gudgeon, enquanto o peixe vendido como blue gudgeon dartfish costuma ser o Ptereleotris heteroptera.",
+      "care": "Fácil para iniciantes com um reef pacífico a partir de 150 litros. Todos os peixes à venda são selvagens. Ofereça areia com cascalho e rochas baixas onde ele possa ocupar uma toca, água aberta acima dela e uma tampa sem frestas, porque o peixe assustado salta e é assim que a maioria se perde. Mantenha um, um casal comprado junto ou um pequeno grupo colocado no mesmo dia num aquário espaçoso. Evite companheiros agressivos que o mantêm escondido.",
+      "feeding": "Planctívoro. Ofereça mysis, artêmia e misturas carnívoras congeladas, descongeladas, e ração em grânulos pequenos quando ele já comer com confiança, de três a cinco vezes ao dia em porções pequenas. Direcione a comida para a correnteza perto do abrigo, para que passe por ele antes que os peixes mais rápidos peguem tudo.",
+      "behaviour": "Pacífico e seguro para reef. O casal fica perto um do outro e da toca, onde se enfia quando ameaçado. Adultos da mesma espécie sem par podem brigar, e os recém-chegados tendem a se esconder nos primeiros dias."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

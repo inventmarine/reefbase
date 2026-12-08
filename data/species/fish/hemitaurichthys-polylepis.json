@@ -103,5 +103,25 @@
       "behaviour": "Pacífico e sempre em movimento no meio da coluna d’água. Na natureza vive em grandes cardumes, e num aquário grande um grupo pequeno colocado junto costuma se entender; não incomoda outros peixes. Como tira a comida da água e não da rocha, normalmente deixa corais, tridacnas e outros invertebrados em paz, e por isso é considerado seguro para recife."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "hemitaurichthys-polylepis-hero-01",
+      "role": "hero",
+      "file": "media/hemitaurichthys-polylepis/hero-01-e1f72aaf.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Pyramid butterflyfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-borboleta-pirâmide nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

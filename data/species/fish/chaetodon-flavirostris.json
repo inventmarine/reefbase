@@ -1,0 +1,111 @@
+{
+  "id": "chaetodon-flavirostris",
+  "profile": "curated",
+  "scientific_name": "Chaetodon flavirostris",
+  "authority": "Günther, 1874",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Black Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow-faced Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowsnout Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273337,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_sps",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore",
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dusky Butterflyfish"
+      ],
+      "summary": "Southwest Pacific butterflyfish that eats algae, coral and small invertebrates; it is hard to keep and is not a reef fish.",
+      "description": "The dusky butterflyfish is a southwest Pacific species, found from Australia east across the islands to Pitcairn, where it lives on lagoon and seaward reefs and also enters estuarine areas. It is usually seen in pairs, in places ranging from coral-rich reefs to rocky areas covered in algae. Its diet is mixed: algae, coral and small bottom-living invertebrates. Despite that broad menu it is known as a hard fish to keep in captivity.",
+      "care": "Only for an experienced keeper with a large, mature fish-only system of at least 500 litres and plenty of live rock covered in algae and small invertebrates to graze. Every specimen sold is wild-collected. Quarantine it carefully against white spot, velvet and Brooklynella. The usual failure is slow decline: the fish picks at food but never eats enough, so keep it in a quiet tank, feed several times a day and watch its body condition. Keep one, or a true pair.",
+      "feeding": "Offer a varied mix three or four times a day: frozen mysis and brine shrimp, mixed frozen foods with marine algae, nori, and later flakes and pellets. Fresh live rock to browse helps it through the first weeks. Some specimens never accept prepared food well.",
+      "behaviour": "Peaceful with other fish but intolerant of its own species unless kept as a pair. It eats coral polyps, zoanthids and other sessile invertebrates, so it is not reef safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-escuro"
+      ],
+      "summary": "Peixe-borboleta do sudoeste do Pacífico que come algas, coral e pequenos invertebrados; é difícil de manter e não serve para aquário de corais.",
+      "description": "O peixe-borboleta-escuro é uma espécie do sudoeste do Pacífico, encontrada da Austrália, passando pelas ilhas, até Pitcairn, onde vive em lagunas e recifes externos e também entra em áreas de estuário. Costuma ser visto em casais, em lugares que vão de recifes ricos em corais a áreas rochosas cobertas de algas. A dieta é mista: algas, coral e pequenos invertebrados do fundo. Apesar desse cardápio amplo, é conhecido como um peixe difícil de manter em cativeiro.",
+      "care": "Só para quem já tem experiência e um sistema grande e maduro só de peixes, com pelo menos 500 litros e bastante rocha viva coberta de algas e pequenos invertebrados para beliscar. Todos os exemplares à venda são selvagens. Faça uma quarentena cuidadosa contra ictio, oodinium e Brooklynella. O problema comum é o declínio lento: o peixe belisca a comida mas nunca come o suficiente, então mantenha-o em um aquário calmo, alimente várias vezes por dia e acompanhe a condição do corpo. Mantenha um, ou um casal formado.",
+      "feeding": "Ofereça uma mistura variada três ou quatro vezes por dia: mysis e artêmia congeladas, misturas congeladas com algas marinhas, nori e, depois, flocos e ração em grânulos. Rocha viva nova para beliscar ajuda nas primeiras semanas. Alguns exemplares nunca aceitam bem alimento preparado.",
+      "behaviour": "Pacífico com outros peixes, mas não tolera a própria espécie, a não ser em casal. Come pólipos de coral, zoantídeos e outros invertebrados fixos, então não é seguro para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

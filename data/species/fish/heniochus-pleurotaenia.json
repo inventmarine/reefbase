@@ -104,5 +104,25 @@
       "behaviour": "Pacífico, tímido no começo e mais ousado depois de adaptado. Pode ser territorial com outros peixes-bandeira colocados depois, então introduza os peixes-bandeira juntos. Em reef, use com cautela: pode beliscar corais, vermes tubícolas e o manto de tridacnas. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "heniochus-pleurotaenia-hero-01",
+      "role": "hero",
+      "file": "media/heniochus-pleurotaenia/hero-01-f1f5af82.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Phantom bannerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-bandeira-fantasma nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

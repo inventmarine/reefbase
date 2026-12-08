@@ -374,7 +374,7 @@
   const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
   const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
   // The species whose photo stands for its genus: the type species or the one the hobby knows best.
-  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea', Anacropora: 'anacropora-sp', Bodianus: 'bodianus-rufus', Cirrhilabrus: 'cirrhilabrus-cyanopleura', Macropharyngodon: 'macropharyngodon-meleagris' };
+  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea', Anacropora: 'anacropora-sp', Bodianus: 'bodianus-rufus', Cirrhilabrus: 'cirrhilabrus-cyanopleura', Macropharyngodon: 'macropharyngodon-meleagris', Chromis: 'chromis-viridis', Chrysiptera: 'chrysiptera-cyanea', Gobiodon: 'gobiodon-okinawae', Elacatinus: 'elacatinus-oceanops', Pseudochromis: 'pseudochromis-fridmani' };
   const genusOfAll = (all, g) => {
     const members = all.filter((x) => genusOf(x) === g);
     const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);
@@ -852,6 +852,10 @@
     const first = members[0];
     const cat = INDEX.categories.find((x) => x.id === first.group);
     const fams = [...new Set(members.map((x) => x.family).filter((f) => f && f !== 'Unknown'))];
+    // Every variant and named strain in the genus (the genus record's strains first), so the genus page lists all
+    // the animals the genus record and its species pages show.
+    const VMAX = 24;
+    const vars = [...(rec ? [rec] : []), ...species].flatMap((x) => (x.variants || []).map((v) => ({ s: x, v })));
     setTitle(g); setActiveNav(first.group);
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/${first.group}">${esc(cat?.label || first.group)}</a> / <a href="#/c/${first.group}?by=genus">By genus</a> / <i>${esc(g)}</i></div>
@@ -860,7 +864,16 @@
       <div class="wrap dc">
         ${rec ? collectionPromo(`#/s/${rec.id}`, heroOf(rec) || cover && heroOf(cover), `Sold as ${rec.scientific_name}?`, `${rec.name}: care for animals sold under the genus name only`) : ''}
         <div class="grid" style="margin-top:20px">${species.map(card).join('')}</div>
+        ${vars.length ? `<section class="vhits"><h2>Variants and strains <small>${vars.length}</small></h2>
+          <div class="vgrid">${vars.map(({ s, v }) => vcard(s, v, true)).join('')}</div>
+          ${vars.length > VMAX ? `<button type="button" class="btn ghost" id="gvMore" style="margin-top:12px">Show all ${vars.length}</button>` : ''}</section>` : ''}
       </div>`;
+    // Long variant lists (designer clownfish) start collapsed.
+    const vg = app.querySelector('.vhits .vgrid');
+    if (vg && vars.length > VMAX) {
+      [...vg.children].slice(VMAX).forEach((c) => { c.hidden = true; });
+      $('#gvMore').onclick = (e) => { [...vg.children].forEach((c) => { c.hidden = false; }); e.target.remove(); fillVcardThumbs(vg); };
+    }
     fillVcardThumbs(app);
   }
 
@@ -895,6 +908,7 @@
       <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
       <h2>Open data</h2><p>The catalog is plain JSON, and those files are a public API: this website reads the same files apps do. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the <a href="schema/species.schema.json">ReefBase species schema</a>. Data, texts and ReefBase's own images are licensed CC BY 4.0, the code MIT. See <a href="#/developers">Developers</a> for how to use them in an app.</p>
       <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. Curated profiles have full texts in English and Portuguese and their own photo; the other records are basic fact records, with a short summary generated from the facts and a placeholder illustration.</p>
+      <h2>Visitor statistics</h2><p>The published site uses Google Analytics to count visits and see which pages people read. It sets Google's analytics cookies and collects no account or contact details; ReefBase has no sign-in.</p>
       <h2>Photos from the web</h2><p>Some species pages have a <b>Variants</b> carousel with real photos found through Google Images, to show how much one species varies in colour and named strains. Those photos are not ReefBase's: they belong to their owners, are shown from the search engine's thumbnails and link back to the page they appear on. To have a photo removed, see <a href="#/about" data-jump="contact">Contact and takedowns</a>.</p>
       <h2 id="contact">Contact and takedowns</h2><p>Questions, corrections and removal requests go through GitHub issues. If a photo or text on ReefBase is yours and was published without your permission, <a href="https://github.com/inventmarine/reefbase/issues/new?template=takedown.yml" target="_blank" rel="noopener">open a takedown request</a>. Name the page and the item, and say why it should come down. The item is hidden while the request is checked.</p><p>Contributed photos are licensed under CC BY 4.0 by their photographers, who keep the copyright. A contributor can ask for their photo to be removed from ReefBase at any time.</p>
       <h2>Status</h2><p>This is a beta version. Most records are basic fact records drawn from reference data and are being replaced by curated profiles one by one; their facts may be incomplete or wrong. Corrections are welcome: see <a href="#/contribute">how to contribute</a>.</p>

@@ -1,0 +1,116 @@
+{
+  "id": "holacanthus-tricolor",
+  "profile": "curated",
+  "scientific_name": "Holacanthus tricolor",
+  "authority": "(Bloch, 1795)",
+  "rank": "species",
+  "worms_aphia_id": 276017,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Rock Beauty",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Soldado",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Paru-soldado",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Vigário",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Holacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 700,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rock Beauty Angelfish"
+      ],
+      "summary": "Western Atlantic angelfish native to Brazil, a sponge specialist that many keepers fail to wean onto aquarium food. For experienced keepers.",
+      "description": "Its young often shelter among fire corals, a stinging hydrozoan most reef fish keep away from. The species ranges from Georgia and Bermuda through the Gulf of Mexico and the Caribbean to Santa Catarina in southern Brazil, on rock jetties, rocky reefs and rich coral areas. Its wild food is tunicates, sponges, zoanthids and algae, and that diet is what makes it hard to keep: many imported fish never take to prepared food. Field studies describe males whose territories take in those of several females, and it is thought to change sex from female to male. In Brazil, where hobbyists call it tricolor and fishermen soldado, it is collected for the aquarium trade.",
+      "care": "Suits an experienced keeper with a large, mature fish-only system. Plan for at least 700 litres, with plenty of live rock to graze, caves and open swimming room for a fish that reaches about 25 cm in aquariums and more in the wild. Every fish sold is wild-collected. What most often goes wrong is a fish that never eats prepared food and slowly wastes away, so buy only one you have seen eating, avoid thin specimens, and quarantine it in a calm tank. It is not reef safe: it eats zoanthids and sponges and picks at large-polyp stony corals, soft corals and clam mantles. Keep one per tank, and add it before other angelfish rather than after.",
+      "feeding": "An omnivore that lives mainly on sponges and tunicates in the wild. Offer angelfish frozen foods and pellets that contain sponge, spirulina-enriched frozen foods, mysis, and nori or other marine algae two or three times a day. Weaning is the hard part: try a range of foods, and keep live rock with sponge growth for it to graze.",
+      "behaviour": "Active and often in view once settled, but territorial, especially toward other angelfish and fish of similar colour. Two rock beauties in one tank will fight unless the tank is very large. In the wild a male holds a large territory shared with several females. It has not been bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo tricolor"
+      ],
+      "summary": "Peixe-anjo do Atlântico ocidental, nativo do Brasil, especialista em esponjas que muitos aquaristas não conseguem fazer aceitar ração. Para experientes.",
+      "description": "Os jovens costumam se abrigar entre corais-de-fogo, um hidrozoário urticante do qual a maioria dos peixes de recife se afasta. A espécie ocorre da Geórgia e das Bermudas, pelo golfo do México e pelo Caribe, até Santa Catarina, no sul do Brasil, em molhes de pedra, costões rochosos e áreas ricas em coral. Na natureza come tunicados, esponjas, zoantídeos e algas, e é essa dieta que a torna difícil de manter: muitos peixes importados nunca aceitam ração. Estudos de campo descrevem machos cujo território engloba o de várias fêmeas, e acredita-se que mude de sexo de fêmea para macho. No Brasil, onde os aquaristas o chamam de tricolor e os pescadores de soldado, é coletado para o aquarismo.",
+      "care": "Indicado para aquaristas experientes, com um sistema só de peixes grande e maduro. Planeje pelo menos 700 litros, com bastante rocha viva para pastar, tocas e espaço livre para um peixe que chega a uns 25 cm no aquário e a mais na natureza. Todos os exemplares vendidos são selvagens. O que mais dá errado é um peixe que nunca aceita ração e definha aos poucos, então compre só um que você viu comendo, evite exemplares magros e faça quarentena num aquário tranquilo. Não é reef safe: come zoantídeos e esponjas e belisca corais LPS, corais moles e o manto de tridacnas. Mantenha um por aquário e coloque-o antes de outros peixes-anjo, não depois.",
+      "feeding": "Onívoro que na natureza vive principalmente de esponjas e tunicados. Ofereça congelados e rações para peixe-anjo com esponja, congelados enriquecidos com spirulina, mysis e nori ou outras algas marinhas, duas ou três vezes ao dia. A parte difícil é a adaptação à comida de aquário: varie os alimentos e mantenha rocha viva com esponjas para ele pastar.",
+      "behaviour": "Ativo e quase sempre à vista depois de adaptado, mas territorial, principalmente com outros peixes-anjo e peixes de cor parecida. Dois tricolores no mesmo aquário brigam, a não ser num aquário muito grande. Na natureza, um macho mantém um território grande dividido com várias fêmeas. Não foi reproduzido em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

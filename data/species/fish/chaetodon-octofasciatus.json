@@ -1,0 +1,101 @@
+{
+  "id": "chaetodon-octofasciatus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon octofasciatus",
+  "authority": "Bloch, 1787",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Eight-banded Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Eight-striped Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218746,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Eightband Butterflyfish"
+      ],
+      "summary": "Small Indo-West Pacific butterflyfish that eats only coral polyps; it seldom accepts other food and usually starves in captivity.",
+      "description": "The eightband butterflyfish is a strict coral-eater. Adults feed only on coral polyps and swim in pairs through the coral-rich parts of sheltered lagoons and inshore reefs between 3 and 20 metres, while juveniles gather in small groups among Acropora branches. It ranges from the Maldives, India and Sri Lanka through the East Indies and the Philippines to the Solomon Islands and Palau, north to southern Japan and China and south to the Great Barrier Reef. Pairs are monogamous. It is one of the smaller butterflyfishes and turns up in the aquarium trade from time to time, but as an obligate corallivore it rarely adapts and often starves. Its closest relatives are the golden butterflyfish (Chaetodon aureofasciatus) and Rainford's butterflyfish (Chaetodon rainfordi).",
+      "care": "Not for the home aquarium. It is rated expert because most specimens refuse prepared food and starve; the only realistic set-up is a mature tank of at least 400 litres where the keeper can supply live stony coral, Acropora above all, for it to graze every day. Every specimen sold is wild-collected. Quarantine against white spot, velvet and Brooklynella with coral on hand from the start, since a fish that is not eating cannot afford a long wait. Keep one fish or a pair.",
+      "feeding": "In the wild it eats nothing but coral polyps. Give it live small-polyp stony coral fragments every day and replace them as they are grazed. Offer frozen mysis, mixed frozen foods and finely chopped clam three or four times a day as well, in case it learns to take them, but expect most fish to ignore anything that is not coral.",
+      "behaviour": "Peaceful towards other fish. Adults live in pairs and juveniles in small groups; unrelated adults in one tank usually quarrel, so keep one or a pair. It feeds on stony coral and is not compatible with a reef aquarium."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-oito-faixas"
+      ],
+      "summary": "Pequeno peixe-borboleta do Indo-Pacífico ocidental que come apenas pólipos de coral; raramente aceita outro alimento e costuma morrer de fome no aquário.",
+      "description": "O peixe-borboleta-de-oito-faixas é um comedor estrito de coral. Os adultos se alimentam só de pólipos de coral e nadam em casais pelas áreas ricas em coral de lagunas abrigadas e recifes costeiros, entre 3 e 20 metros, enquanto os jovens se juntam em pequenos grupos entre os ramos de Acropora. Ocorre das Maldivas, Índia e Sri Lanka, pelas Índias Orientais e Filipinas, até as ilhas Salomão e Palau, ao norte até o sul do Japão e a China e ao sul até a Grande Barreira de Corais. Os casais são monogâmicos. É um dos peixes-borboleta menores e aparece no comércio de vez em quando, mas, como coralívoro obrigatório, raramente se adapta e muitas vezes morre de fome. Seus parentes mais próximos são o peixe-borboleta-dourado (Chaetodon aureofasciatus) e o Chaetodon rainfordi.",
+      "care": "Não é peixe para aquário doméstico. É classificado como para especialistas porque a maioria dos exemplares recusa ração e morre de fome; a única montagem realista é um aquário maduro de pelo menos 400 litros em que o aquarista consiga fornecer coral duro vivo, sobretudo Acropora, para ele raspar todo dia. Todos os exemplares à venda são selvagens. Faça a quarentena contra ictio, oodinium e Brooklynella já com coral à mão, porque um peixe que não come não pode esperar muito. Mantenha um peixe ou um casal.",
+      "feeding": "Na natureza come apenas pólipos de coral. Dê fragmentos de coral duro de pólipo pequeno vivo todos os dias e troque-os quando estiverem raspados. Ofereça também mysis congelado, alimentos congelados variados e marisco bem picado três ou quatro vezes por dia, caso ele aprenda a aceitar, mas espere que a maioria ignore tudo que não seja coral.",
+      "behaviour": "Pacífico com outros peixes. Os adultos vivem em casais e os jovens em pequenos grupos; adultos que não formam casal costumam brigar no mesmo aquário, então mantenha um ou um casal. Come coral duro e não é compatível com aquário de recife."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

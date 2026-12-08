@@ -1,0 +1,112 @@
+{
+  "id": "chrysiptera-tricincta",
+  "profile": "curated",
+  "scientific_name": "Amblypomacentrus tricinctus",
+  "authority": "(Allen & Randall, 1974)",
+  "rank": "species",
+  "worms_aphia_id": 1908926,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Threeband Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Threeband Demoiselle",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chrysiptera tricincta",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Glyphidodontops tricinctus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "synonyms": [
+    "Chrysiptera tricincta",
+    "Glyphidodontops tricinctus"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amblypomacentrus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tuxedo Damselfish"
+      ],
+      "summary": "A banded damsel still sold as Chrysiptera tricincta; easy to feed and keep, but it turns pushy as an adult.",
+      "description": "Shops still list this fish as Chrysiptera tricincta, but WoRMS now places it in the genus Amblypomacentrus, following a recent revision of damselfish relationships. The trade name stays the same, so the old name is the one most keepers will meet. It lives in the western Pacific, from Indonesia east to Samoa, north to the Ryukyu Islands and south to Sydney and New Caledonia, around coral heads and rock outcrops that stand in sandy areas of lagoons and inshore reefs, from about 10 metres down to 90. It is usually seen on its own, staying close to its outcrop. In the aquarium it is a robust, small damsel that eats anything and leaves invertebrates alone. Its trade names should not be confused with the humbug damselfish, which is also sold under three-stripe names.",
+      "care": "Fine for beginners with a cycled tank of 100 litres or more and enough rock to give it a home base. Every specimen sold is wild-collected. Keep one per tank: adults are aggressive towards their own kind and grow more aggressive towards other fish with age. The typical problem is pairing it with timid, peaceful species; it does best with moderately aggressive fish that can stand their ground, such as other robust damsels in a large tank, dottybacks or hawkfish.",
+      "feeding": "An omnivore that is easy to feed. Give small portions two or three times a day: marine flake, pellets, thawed frozen mysis, brine shrimp and mixed meaty foods, and some nori or an algae-based food.",
+      "behaviour": "Solitary and territorial. It claims a rock or cave near the bottom and chases fish that come too close, increasingly so as it matures. It does not harm corals or ornamental invertebrates and does not disturb the rockwork. As in other damsels, a male guards and fans the eggs that a female lays on a hard surface in his territory."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela tuxedo"
+      ],
+      "summary": "Donzela listrada ainda vendida como Chrysiptera tricincta; fácil de alimentar e manter, mas fica folgada quando adulta.",
+      "description": "As lojas ainda chamam este peixe de Chrysiptera tricincta, mas o WoRMS agora o coloca no gênero Amblypomacentrus, seguindo uma revisão recente do parentesco das donzelas. O nome comercial continua o mesmo, então é o nome antigo que a maioria dos aquaristas vai encontrar. Vive no Pacífico Ocidental, da Indonésia a Samoa, ao norte até as ilhas Ryukyu e ao sul até Sydney e a Nova Caledônia, em volta de cabeças de coral e afloramentos de rocha em áreas de areia de lagunas e recifes costeiros, de uns 10 até 90 metros. Costuma ser vista sozinha, perto do seu afloramento. No aquário é uma donzela pequena e robusta, que come de tudo e não mexe com invertebrados. Seus nomes comerciais não devem ser confundidos com os da donzela humbug, que também é vendida com nomes de \"três listras\".",
+      "care": "Serve para iniciantes com aquário marinho ciclado a partir de 100 litros e rocha suficiente para ela ter uma base. Todos os exemplares à venda são selvagens. Mantenha só uma por aquário: os adultos são agressivos com outras da mesma espécie e ficam mais agressivos com os demais peixes com a idade. O problema típico é juntá-la a espécies tímidas e pacíficas; ela se dá melhor com peixes moderadamente agressivos que sabem se defender, como outras donzelas robustas num aquário grande, pseudocromídeos ou peixes-gavião.",
+      "feeding": "Onívora e fácil de alimentar. Dê porções pequenas duas ou três vezes ao dia: ração em flocos, grânulos, mysis, artêmia e mix carnívoro congelados e descongelados, e um pouco de nori ou ração à base de algas.",
+      "behaviour": "Solitária e territorial. Toma uma rocha ou toca perto do fundo e persegue os peixes que chegam perto, cada vez mais à medida que amadurece. Não faz mal a corais nem a invertebrados ornamentais e não mexe na rocha. Como nas outras donzelas, o macho guarda e ventila os ovos que a fêmea deposita numa superfície dura dentro do território dele."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
