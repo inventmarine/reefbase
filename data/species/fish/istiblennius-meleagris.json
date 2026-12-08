@@ -99,5 +99,25 @@
       "behaviour": "Pacífico com peixes de outro formato, mas defende o poleiro e o abrigo contra outros blênios-saltadores e blênios. Na natureza, os casais põem ovos adesivos em superfícies duras, e as larvas vivem no plâncton antes de se fixar no costão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "istiblennius-meleagris-hero-01",
+      "role": "hero",
+      "file": "media/istiblennius-meleagris/hero-01-e22dfe41.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blue spot blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio-de-pintas-azuis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,103 @@
+{
+  "id": "manonichthys-splendens",
+  "profile": "curated",
+  "scientific_name": "Manonichthys splendens",
+  "authority": "(Fowler, 1931)",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 475083,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Manonichthys"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "synonyms": [
+    "Pseudochromis splendens"
+  ],
+  "other_names": [
+    {
+      "name": "Splendid Pseudochromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pseudochromis splendens",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Splendid Dottyback"
+      ],
+      "summary": "A large, bold dottyback from Indonesia and the Philippines, also sold captive-bred, that stands up to fish twice its size.",
+      "description": "Its genus is named after sponges: Manonichthys combines the Greek manon, a kind of sponge, with ichthys, fish, because its members live among sponges. In the wild this species keeps to drop-offs on lagoon and outer reefs, close to corals and sponges, usually at 20 to 40 metres, from the Philippines and eastern Indonesia to Australia, and is mostly seen alone. It was described as Pseudochromis splendens in 1931 and moved in 2004 to Manonichthys, which now holds seven species. For reef keepers it combines the hardiness of the larger dottybacks with captive-bred availability. It is fast and not easily intimidated.",
+      "care": "Captive-bred fish are hardy, eat prepared food at once and suit a beginner, as long as the tank mates can hold their own. Give it at least 150 litres with plenty of live rock, caves and crevices, in an established tank. Choose captive-bred fish where they are offered; wild fish can be reluctant feeders once the natural prey in the rock is gone, and live brine shrimp help get them started. Keep one per tank and add it after the other fish, which should be of similar size or larger. The usual mistake is expecting it to leave small shrimp alone. It is very quick and hard to catch once it is in the rockwork, so plan before adding it. Cover the tank, as dottybacks jump.",
+      "feeding": "A carnivore. Feed once or twice a day with a varied meaty diet: thawed mysis, brine shrimp and mixed frozen food, plus carnivore pellets. Wild-caught fish may first need live brine shrimp.",
+      "behaviour": "Territorial and confident: it defends its patch even against fish two or three times its size. Usually solitary, sometimes in pairs. It is bred in captivity; as in other dottybacks, the male guards the eggs in a cave."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Splendid Dottyback"
+      ],
+      "summary": "Dottyback grande e ousado da Indonésia e das Filipinas, também vendido criado em cativeiro, que enfrenta peixes com o dobro do seu tamanho.",
+      "description": "O nome do gênero vem das esponjas: Manonichthys junta o grego manon, um tipo de esponja, com ichthys, peixe, porque suas espécies vivem entre esponjas. Na natureza esta espécie fica em paredões de recifes de laguna e de mar aberto, perto de corais e esponjas, em geral entre 20 e 40 metros, das Filipinas e do leste da Indonésia até a Austrália, e costuma ser vista sozinha. Foi descrita como Pseudochromis splendens em 1931 e passou em 2004 para Manonichthys, que hoje tem sete espécies. Para o aquarista marinho junta a resistência dos dottybacks maiores com a oferta de peixes criados em cativeiro. É rápido e não se intimida com facilidade.",
+      "care": "Os criados em cativeiro são resistentes, aceitam ração na hora e servem para iniciantes, desde que os companheiros saibam se defender. Dê pelo menos 150 litros com bastante rocha viva, tocas e frestas, num aquário já maduro. Prefira os criados em cativeiro quando houver; os selvagens podem recusar comida depois que acabam as presas naturais da rocha, e artêmia viva ajuda no começo. Mantenha um por aquário e coloque-o depois dos outros peixes, que devem ser do mesmo porte ou maiores. O erro comum é achar que ele vai deixar camarões pequenos em paz. É muito rápido e difícil de pegar no meio da rocha, então planeje antes de colocá-lo. Tampe o aquário, porque dottybacks pulam.",
+      "feeding": "Carnívoro. Alimente uma ou duas vezes ao dia com uma dieta carnosa variada: mysis, artêmia e mix congelado descongelados, além de ração para carnívoros. Peixes selvagens podem precisar de artêmia viva no início.",
+      "behaviour": "Territorial e confiante: defende seu espaço até contra peixes duas ou três vezes maiores. Geralmente solitário, às vezes em casal. É criado em cativeiro; como nos outros dottybacks, o macho guarda os ovos numa toca."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
