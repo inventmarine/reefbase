@@ -852,6 +852,10 @@
     const first = members[0];
     const cat = INDEX.categories.find((x) => x.id === first.group);
     const fams = [...new Set(members.map((x) => x.family).filter((f) => f && f !== 'Unknown'))];
+    // Every variant and named strain in the genus (the genus record's strains first), so the genus page lists all
+    // the animals the genus record and its species pages show.
+    const VMAX = 24;
+    const vars = [...(rec ? [rec] : []), ...species].flatMap((x) => (x.variants || []).map((v) => ({ s: x, v })));
     setTitle(g); setActiveNav(first.group);
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / <a href="#/c/${first.group}">${esc(cat?.label || first.group)}</a> / <a href="#/c/${first.group}?by=genus">By genus</a> / <i>${esc(g)}</i></div>
@@ -860,7 +864,16 @@
       <div class="wrap dc">
         ${rec ? collectionPromo(`#/s/${rec.id}`, heroOf(rec) || cover && heroOf(cover), `Sold as ${rec.scientific_name}?`, `${rec.name}: care for animals sold under the genus name only`) : ''}
         <div class="grid" style="margin-top:20px">${species.map(card).join('')}</div>
+        ${vars.length ? `<section class="vhits"><h2>Variants and strains <small>${vars.length}</small></h2>
+          <div class="vgrid">${vars.map(({ s, v }) => vcard(s, v, true)).join('')}</div>
+          ${vars.length > VMAX ? `<button type="button" class="btn ghost" id="gvMore" style="margin-top:12px">Show all ${vars.length}</button>` : ''}</section>` : ''}
       </div>`;
+    // Long variant lists (designer clownfish) start collapsed.
+    const vg = app.querySelector('.vhits .vgrid');
+    if (vg && vars.length > VMAX) {
+      [...vg.children].slice(VMAX).forEach((c) => { c.hidden = true; });
+      $('#gvMore').onclick = (e) => { [...vg.children].forEach((c) => { c.hidden = false; }); e.target.remove(); fillVcardThumbs(vg); };
+    }
     fillVcardThumbs(app);
   }
 
