@@ -670,6 +670,11 @@
       "replaced_by": "amphiprion-polymnus",
       "since": "2026-12-09",
       "reason": "Duplicate of Amphiprion polymnus with a misspelled genus; merged into it."
+    },
+    "gobiodon-strangulatus": {
+      "replaced_by": "gobiodon-sp",
+      "since": "2026-12-09",
+      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby is seldom identified to species, so the record folds into the Gobiodon genus page."
     }
   }
 }
