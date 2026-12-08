@@ -1,0 +1,99 @@
+{
+  "id": "chaetodon-mitratus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon mitratus",
+  "authority": "Günther, 1860",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Indian Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Headband Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218723,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mitratus Butterflyfish"
+      ],
+      "summary": "Deep-reef butterflyfish from Indian Ocean islands, found mostly at 50 to 68 metres; rarely collected and costly, it eats plankton rather than coral.",
+      "description": "The mitratus butterflyfish is a deep-reef species. It lives between 22 and 80 metres, most often at 50 to 68 metres, on steep outer drop-offs with rubble, black coral and sea fans, where divers have seen it in small groups of up to five fish. That depth keeps it out of reach of most collectors, so it is seldom exported and commands a high price. It is known from scattered islands in the Indian Ocean: Mauritius, Réunion, the Seychelles, the Maldives, the Chagos Archipelago and the Christmas and Cocos (Keeling) Islands. Pairs form to spawn. It feeds on zooplankton and small bottom invertebrates rather than coral, which makes it a far better aquarium fish than the coral-eating butterflyfishes.",
+      "care": "For a keeper with a mature tank of at least 400 litres, with live rock and shaded overhangs to retreat to. New fish can be shy for the first weeks; the usual problems are a slow start on food and disease brought in with it, so quarantine against white spot, velvet and Brooklynella and keep the tankmates calm. Every specimen sold is wild-collected. Keep one per tank, or a pair.",
+      "feeding": "Offer small meaty foods three or four times a day: frozen mysis and brine shrimp, mixed frozen foods, bloodworm and small pellets, with some algae-based food. It usually starts on frozen foods without trouble once it has settled.",
+      "behaviour": "Peaceful and a little shy, best with calm tankmates. In the wild it occurs in small groups and pairs. Because it eats plankton and small invertebrates rather than coral, it is less of a risk in a reef than most butterflyfishes, but it may still nip at soft corals, zoanthids and tubeworms, so add it with caution."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-indiano"
+      ],
+      "summary": "Peixe-borboleta de recife profundo de ilhas do Índico, encontrado sobretudo entre 50 e 68 metros; raro e caro, come plâncton em vez de coral.",
+      "description": "O peixe-borboleta-indiano é uma espécie de recife profundo. Vive entre 22 e 80 metros, quase sempre entre 50 e 68 metros, em paredões externos íngremes com cascalho, corais-negros e gorgônias, onde mergulhadores o viram em pequenos grupos de até cinco peixes. Essa profundidade o deixa fora do alcance da maioria dos coletores, por isso raramente é exportado e custa caro. É conhecido de ilhas espalhadas pelo oceano Índico: Maurício, Reunião, Seychelles, Maldivas, arquipélago de Chagos e ilhas Christmas e Cocos (Keeling). Forma casais para desovar. Come zooplâncton e pequenos invertebrados de fundo em vez de coral, o que faz dele um peixe de aquário muito melhor que os peixes-borboleta comedores de coral.",
+      "care": "Para quem tem um aquário maduro de pelo menos 400 litros, com rocha viva e tocas sombreadas para se abrigar. Os peixes novos podem ficar tímidos nas primeiras semanas; os problemas comuns são demorar a comer e doenças trazidas com ele, então faça quarentena contra ictio, oodinium e Brooklynella e escolha colegas calmos. Todos os exemplares à venda são selvagens. Mantenha um por aquário, ou um casal.",
+      "feeding": "Ofereça alimentos cárneos pequenos três ou quatro vezes por dia: mysis e artêmia congelados, alimentos congelados variados, bloodworm e ração em grânulos pequenos, com algum alimento à base de algas. Depois de ambientado, costuma aceitar congelados sem dificuldade.",
+      "behaviour": "Pacífico e um pouco tímido, melhor com colegas tranquilos. Na natureza aparece em pequenos grupos e casais. Como come plâncton e pequenos invertebrados em vez de coral, oferece menos risco num recife que a maioria dos peixes-borboleta, mas ainda pode beliscar corais moles, zoantídeos e vermes tubícolas; coloque-o com cautela."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
