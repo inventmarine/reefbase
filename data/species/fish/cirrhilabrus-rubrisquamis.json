@@ -1,0 +1,84 @@
+{
+  "id": "cirrhilabrus-rubrisquamis",
+  "profile": "curated",
+  "scientific_name": "Cirrhilabrus rubrisquamis",
+  "authority": "Randall & Emery, 1983",
+  "rank": "species",
+  "family": "Labridae",
+  "worms_aphia_id": 218952,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhilabrus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rosy-scales Fairy Wrasse"
+      ],
+      "summary": "Little-known fairy wrasse from the Chagos Archipelago. Fish sold under this name are usually the rose-veiled fairy wrasse from the Maldives.",
+      "description": "This name has a tangled history: John Randall and Alan Emery described this wrasse in 1983 from a single juvenile collected in the Chagos Archipelago, and for years fairy wrasses from the Maldives were sold and photographed under its name. In 2022 Yi-Kai Tea and colleagues compared the Maldives fish with the Chagos holotype, found that they differ, and described them as a new species, Cirrhilabrus finifenmaa, the rose-veiled fairy wrasse. They also noted that the true rosy-scales fairy wrasse is very close to Cirrhilabrus wakanda from Tanzania, and that the two may prove to be one species once more fish from Chagos are studied. The reefs of Chagos have been a no-take marine protected area since 2010, so the true species is practically unknown in the aquarium trade, and fish and photos labelled rubrisquamis in the trade are usually Cirrhilabrus finifenmaa.",
+      "care": "If a genuine specimen ever turns up, it needs the care of any small fairy wrasse: a mature, stable reef tank of about 250 litres or more, open swimming room and crevices where it can sleep in a mucus cocoon. Any specimen would be wild-collected. Jumping is the usual cause of loss, so the tank needs a tight lid or mesh cover with no gaps. Keep one male per tank, alone or with two or more females.",
+      "feeding": "A plankton picker that needs three to five small meals a day: thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, then small pellets and flake once it feeds well.",
+      "behaviour": "Like other fairy wrasses it should be peaceful with other fish and safe with corals and invertebrates, with a male keeping a group of females and chasing other males of its kind. All fairy wrasses start as females, and the dominant female can change into a male."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-fada de escamas rosadas"
+      ],
+      "summary": "Bodião-fada pouco conhecido do arquipélago de Chagos. Os peixes vendidos com esse nome em geral são o Cirrhilabrus finifenmaa, das Maldivas.",
+      "description": "Esse nome tem uma história confusa: John Randall e Alan Emery descreveram esse bodião em 1983 a partir de um único jovem coletado no arquipélago de Chagos, e por anos bodiões-fada das Maldivas foram vendidos e fotografados com esse nome. Em 2022, Yi-Kai Tea e colegas compararam os peixes das Maldivas com o holótipo de Chagos, viram que são diferentes e os descreveram como espécie nova, o Cirrhilabrus finifenmaa. Eles também observaram que o verdadeiro rubrisquamis é muito próximo do Cirrhilabrus wakanda, da Tanzânia, e que os dois podem se revelar uma só espécie quando houver mais exemplares de Chagos para estudar. Os recifes de Chagos são uma área marinha protegida sem pesca desde 2010, então a espécie verdadeira praticamente não existe no comércio de aquário, e os peixes e fotos identificados como rubrisquamis no comércio em geral são o Cirrhilabrus finifenmaa.",
+      "care": "Se um exemplar verdadeiro aparecer, precisa dos cuidados de qualquer bodião-fada pequeno: aquário de recife maduro e estável com uns 250 litros ou mais, espaço livre para nadar e frestas onde dormir num casulo de muco. Qualquer exemplar seria selvagem. O salto é a causa de perda mais comum, então o aquário precisa de tampa ou tela bem fechada, sem frestas. Mantenha um macho por aquário, sozinho ou com duas ou mais fêmeas.",
+      "feeding": "Come plâncton e precisa de três a cinco refeições pequenas por dia: mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, e depois ração pequena em grânulos e flocos quando já estiver comendo bem.",
+      "behaviour": "Como outros bodiões-fada, deve ser pacífico com outros peixes e seguro com corais e invertebrados, com um macho mantendo um grupo de fêmeas e perseguindo outros machos da espécie. Todos os bodiões-fada nascem fêmeas, e a fêmea dominante pode virar macho."
+    }
+  },
+  "updated_at": "2026-12-08"
+}

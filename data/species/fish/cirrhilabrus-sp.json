@@ -1,0 +1,93 @@
+{
+  "id": "cirrhilabrus-sp",
+  "profile": "curated",
+  "scientific_name": "Cirrhilabrus sp.",
+  "authority": "Temminck & Schlegel, 1845",
+  "rank": "genus",
+  "family": "Labridae",
+  "worms_aphia_id": 204972,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhilabrus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "south_china_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fairy Wrasses"
+      ],
+      "summary": "The fairy wrasses: small, reef-safe planktivores that swim in open water. About 66 species; they all need a tight lid and several meals a day.",
+      "description": "Cirrhilabrus is one of the largest wrasse genera, with about 66 accepted species in WoRMS, and new ones are still described every few years, many from deeper reefs that divers have only recently reached. The genus ranges from the Red Sea and East Africa across the Indian Ocean and the Indo-Pacific to Hawaii and the central Pacific. Fairy wrasses live in loose groups above rubble and reef slopes, where they pick zooplankton out of the water. For reef keepers they are among the most popular wrasses: they leave corals and invertebrates alone, accept aquarium foods, and males put on courtship displays with raised fins. Several species form complexes of very similar fish that differ mainly by locality, so names in the trade are often mixed up. The flasher wrasses (Paracheilinus) are their closest look-alikes in the hobby.",
+      "care": "Most species suit a keeper with a stable reef tank of 300 litres or more, with open swimming room above rockwork that has caves and crevices to sleep in. At night they sleep in the rockwork inside a mucus cocoon. Nearly every specimen sold is wild-collected. The most common loss is a jump: fairy wrasses leap when startled or chased, so the tank needs a tight lid or mesh cover with no gaps. Keep one male per tank; a male with two or more females, or males of different species in a large tank, can work. Add them before more aggressive fish.",
+      "feeding": "Plankton pickers that do best on three to five small meals a day: thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, plus small pellets and flake, which most learn to accept. Newly imported fish are often thin and need frequent feeding to recover.",
+      "behaviour": "Peaceful towards unrelated fish and safe with corals and invertebrates. All fairy wrasses start life as females, and the dominant female of a group can change into a male. Males defend a group of females, display to them with spread fins, and chase other males of their own or similar species. Captive breeding is not established."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodiões-fada"
+      ],
+      "summary": "Os bodiões-fada: planctívoros pequenos e seguros para recife que nadam em águas abertas. Cerca de 66 espécies; todos pedem tampa e várias refeições por dia.",
+      "description": "Cirrhilabrus é um dos maiores gêneros de bodiões, com cerca de 66 espécies aceitas no WoRMS, e novas espécies continuam sendo descritas a cada poucos anos, muitas de recifes mais profundos que só há pouco tempo os mergulhadores alcançam. O gênero vai do mar Vermelho e da África Oriental, pelo oceano Índico e o Indo-Pacífico, até o Havaí e o Pacífico central. Os bodiões-fada vivem em grupos soltos acima de cascalho e taludes de recife, onde catam zooplâncton na água. No aquário marinho estão entre os bodiões mais procurados: não mexem em corais nem invertebrados, aceitam alimento de aquário, e os machos fazem exibições de corte com as nadadeiras abertas. Várias espécies formam complexos de peixes muito parecidos que diferem sobretudo pela localidade, por isso os nomes no comércio se confundem com frequência. Os bodiões flasher (Paracheilinus) são os mais parecidos com eles no hobby.",
+      "care": "A maioria das espécies é indicada para quem tem um aquário de recife estável com 300 litros ou mais, espaço livre para nadar acima da rocha e tocas e frestas onde dormir. À noite dormem na rocha dentro de um casulo de muco. Quase todos os exemplares à venda são selvagens. A perda mais comum é o salto: bodiões-fada pulam quando se assustam ou são perseguidos, por isso o aquário precisa de tampa ou tela bem fechada, sem frestas. Mantenha um macho por aquário; um macho com duas ou mais fêmeas, ou machos de espécies diferentes num aquário grande, pode dar certo. Coloque-os antes de peixes mais agressivos.",
+      "feeding": "Catadores de plâncton que vão melhor com três a cinco refeições pequenas por dia: mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, além de ração pequena em grânulos e flocos, que a maioria aprende a aceitar. Peixes recém-importados costumam chegar magros e precisam de alimentação frequente para se recuperar.",
+      "behaviour": "Pacíficos com peixes de outros grupos e seguros com corais e invertebrados. Todos os bodiões-fada nascem fêmeas, e a fêmea dominante do grupo pode virar macho. O macho defende um grupo de fêmeas, se exibe para elas com as nadadeiras abertas e persegue outros machos da mesma espécie ou de espécies parecidas. A reprodução em cativeiro não está estabelecida."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-08"
+}
