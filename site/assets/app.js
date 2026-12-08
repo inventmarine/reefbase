@@ -315,7 +315,8 @@
   const collectionPromo = (href, cover, title, text) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
   const strainsPromo = (st, col = STRAIN_COLS[0]) => collectionPromo(`#/${col.route}`, st.cover, col.title, col.by === 'genus'
     ? `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`
-    : `${st.count} named strains of ${st.groups.length} ${col.of} ${st.groups.length === 1 ? 'species' : 'species and the genus'}, with real photos of each`);
+    : (() => { const n = st.groups.filter((g) => g.s.rank !== 'genus').length, g = st.groups.length > n;
+        return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })());
   // Genus grouping: every record whose scientific name starts with the same genus, across categories. A genus record
   // ("Stenopus sp.") is the profile for animals sold under the genus name only; the genus page lists the species.
   const genusOf = (s) => (s.scientific_name || '').split(/\s+/)[0];
@@ -605,9 +606,10 @@
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
     const topPromo = colOf(s) ? strainsPromo(strainsOf(all, colOf(s)), colOf(s))
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
-    // A variant without its own photo is never shown as a text-only row (strain grids keep theirs).
+    // A variant without its own photo is never shown as a text-only row; named strains always get the card grid,
+    // whose cards take their thumbnail from the strain's web photos.
     const vrows = vs.filter(heroOf);
-    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length) ? '' : vs.length >= GRID_MIN
+    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length && !colOf(s)) ? '' : vs.length >= GRID_MIN || colOf(s)
       ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${colOf(s) && toCollection ? `<a class="panel-link" href="#/${colOf(s).route}">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vrows.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
     const G = genusOfAll(all, genusOf(s));
