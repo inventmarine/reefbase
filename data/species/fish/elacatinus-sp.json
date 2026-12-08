@@ -1,0 +1,88 @@
+{
+  "id": "elacatinus-sp",
+  "profile": "curated",
+  "scientific_name": "Elacatinus sp.",
+  "authority": "Jordan, 1904",
+  "rank": "genus",
+  "family": "Gobiidae",
+  "worms_aphia_id": 269045,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Elacatinus"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "cleaner",
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Neon Gobies"
+      ],
+      "summary": "The neon gobies: 23 small gobies of the western Atlantic and eastern Pacific, many of them cleaners, several bred in captivity for the hobby.",
+      "description": "Elacatinus has 23 accepted species in WoRMS. All but one live in the warm western Atlantic, from Florida and Bermuda through the Bahamas, the Gulf of Mexico and the Caribbean to Brazil; Elacatinus puncticulatus lives in the eastern Pacific. The genus is best known for its cleaners, which hold small stations on coral heads where larger fish, predators included, come to have parasites removed from their skin, fins, mouth and gills. Other species are not cleaners and live in or on sponges. Most are only 2.5 to 5 cm long, form pairs, and lay their eggs in small cavities that the male guards. In the hobby, several species are bred in captivity and are the usual neon gobies on sale, among them the neon goby, Elacatinus oceanops, and the yellowline goby, Elacatinus figaro. Fish sold as golden or yellow neon gobies can belong to several species, so the trade name alone does not identify them. The greenbanded goby, Tigrigobius multifasciatus, used to be placed in this genus.",
+      "care": "Neon gobies suit peaceful reef and nano tanks of 75 litres or more, with rockwork that offers perches and small holes. Captive-bred fish are hardy and eat prepared food at once, so choose them over wild-caught ones; for the Brazilian yellowline goby, captive-bred fish are the only legal option. Keep one per tank or a pair bought together. The usual losses are fish large enough to swallow them and unguarded overflows and pump intakes; a lid is a sensible precaution. They are short-lived compared with most reef fish.",
+      "feeding": "Carnivores. Give two or three small meals a day of frozen mysis, brine shrimp, copepods or fine mixed frozen food, plus small pellets. Cleaning tankmates does not feed them enough in an aquarium.",
+      "behaviour": "Peaceful with other fish and harmless to corals and invertebrates. Cleaner species perch in the open and offer to clean tankmates. Adults tolerate their partner but chase others of their kind. Pairs often spawn in aquariums, laying eggs in a crevice, shell or tube that the male guards."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Neon gobies"
+      ],
+      "summary": "Os neon gobies: 23 góbios pequenos do Atlântico ocidental e do Pacífico oriental, muitos deles limpadores, vários criados em cativeiro.",
+      "description": "Elacatinus tem 23 espécies aceitas no WoRMS. Todas menos uma vivem no Atlântico ocidental quente, da Flórida e das Bermudas, passando pelas Bahamas, golfo do México e Caribe, até o Brasil; o Elacatinus puncticulatus vive no Pacífico oriental. O gênero é mais conhecido pelos limpadores, que mantêm pequenas estações em cabeças de coral, onde peixes maiores, inclusive predadores, vêm tirar parasitas da pele, das nadadeiras, da boca e das brânquias. Outras espécies não fazem limpeza e vivem dentro ou sobre esponjas. A maioria tem só de 2,5 a 5 cm, forma casais e põe os ovos em pequenas cavidades que o macho protege. No aquarismo, várias espécies são criadas em cativeiro e são os neon gobies comuns à venda, entre elas o neon goby, Elacatinus oceanops, e o neon goby amarelo, Elacatinus figaro. Os peixes vendidos como neon goby dourado ou amarelo podem pertencer a várias espécies, por isso o nome comercial sozinho não os identifica. O greenbanded goby, Tigrigobius multifasciatus, já foi colocado neste gênero.",
+      "care": "Os neon gobies servem para reefs tranquilos e nanos a partir de 75 litros, com rochas que ofereçam poleiros e buracos pequenos. Peixes criados em cativeiro são resistentes e comem ração logo, então prefira-os aos selvagens; para o neon goby amarelo, brasileiro, os criados em cativeiro são a única opção legal. Mantenha um por aquário ou um casal comprado junto. As perdas mais comuns vêm de peixes grandes o bastante para engoli-los e de overflows e entradas de bomba sem proteção; tampa é uma precaução sensata. Vivem pouco em comparação com a maioria dos peixes de recife.",
+      "feeding": "Carnívoros. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia, copépodes ou mix congelado fino, além de ração em grânulos pequenos. No aquário, a limpeza dos companheiros não basta para alimentá-los.",
+      "behaviour": "Pacíficos com outros peixes e inofensivos para corais e invertebrados. As espécies limpadoras ficam pousadas à vista e oferecem limpeza aos companheiros. Os adultos aceitam o parceiro, mas perseguem outros da mesma espécie. Casais costumam desovar no aquário, numa fenda, concha ou tubo, e o macho cuida dos ovos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

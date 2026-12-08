@@ -5554,6 +5554,52 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "elacatinus-prochilos",
+   "base": "Elacatinus prochilos goby",
+   "colour_term": "prochilos goby",
+   "match": [
+    "prochilos",
+    "broadstripe goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tigrigobius-multifasciatus",
+   "base": "Tigrigobius multifasciatus goby",
+   "colour_term": "multifasciatus goby",
+   "match": [
+    "multifasciatus",
+    "greenbanded goby",
+    "green banded goby",
+    "elacatinus multifasciatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "elacatinus-oceanops",
+   "base": "Elacatinus oceanops goby",
+   "colour_term": "oceanops goby",
+   "match": [
+    "oceanops",
+    "neon goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "elacatinus-figaro",
+   "base": "Elacatinus figaro goby",
+   "colour_term": "figaro goby",
+   "match": [
+    "figaro",
+    "yellowline goby",
+    "yellow line goby",
+    "neon goby brazil",
+    "neon brasileiro",
+    "gobi-neon"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
