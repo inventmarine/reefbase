@@ -5554,6 +5554,75 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyeleotris-yanoi",
+   "base": "Amblyeleotris yanoi goby",
+   "colour_term": "yanoi goby",
+   "match": [
+    "yanoi",
+    "flagtail shrimp goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyeleotris-guttata",
+   "base": "Amblyeleotris guttata goby",
+   "colour_term": "guttata goby",
+   "match": [
+    "guttata",
+    "orange spot",
+    "orange-spotted shrimp goby",
+    "spotted prawn goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyeleotris-randalli",
+   "base": "Amblyeleotris randalli goby",
+   "colour_term": "randalli goby",
+   "match": [
+    "randalli",
+    "randall's goby",
+    "randall’s goby",
+    "randalls goby",
+    "orange stripe prawn",
+    "randall prawn goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyeleotris-aurora",
+   "base": "Amblyeleotris aurora goby",
+   "colour_term": "aurora goby",
+   "match": [
+    "aurora",
+    "aurora goby",
+    "pink bar",
+    "polunin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyeleotris-steinitzi",
+   "base": "Amblyeleotris steinitzi goby",
+   "colour_term": "steinitzi goby",
+   "match": [
+    "steinitzi",
+    "steinitz"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyeleotris-wheeleri",
+   "base": "Amblyeleotris wheeleri goby",
+   "colour_term": "wheeleri goby",
+   "match": [
+    "wheeleri",
+    "wheeler",
+    "gorgeous prawn goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
