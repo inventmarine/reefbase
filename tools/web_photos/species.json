@@ -2727,10 +2727,9 @@
     "acro",
     "sps"
    ],
-   "filters": "standard:Standard,pink_floyd:Pink Floyd,garf_bonsai:Garf Bonsai,tyree_pink_lemonade:Tyree Pink Lemonade,fruity_pebbles:Fruity Pebbles,voodoo_majick:Voodoo Majick,maleficent:Maleficent,fox_flame:Fox Flame,fireworks:Fireworks,dallas:Dallas,pearlberry:Pearlberry,pineapple_juice:Pineapple Juice,banana_hammock:Banana Hammock,grape_ape:Grape Ape,green_dragon:Green Dragon,black_sabbath_dragon:Black Sabbath Dragon,purple_people_eater:Purple People Eater,hells_bells:Hells Bells,rainbow_sherbet:Rainbow Sherbet,orange_creamsicle:Orange Creamsicle,bill_murray:Bill Murray",
+   "filters": "standard:Standard,pink_floyd:Pink Floyd,tyree_pink_lemonade:Tyree Pink Lemonade,fruity_pebbles:Fruity Pebbles,voodoo_majick:Voodoo Majick,maleficent:Maleficent,fox_flame:Fox Flame,fireworks:Fireworks,dallas:Dallas,pearlberry:Pearlberry,pineapple_juice:Pineapple Juice,banana_hammock:Banana Hammock,grape_ape:Grape Ape,green_dragon:Green Dragon,black_sabbath_dragon:Black Sabbath Dragon,purple_people_eater:Purple People Eater,hells_bells:Hells Bells,rainbow_sherbet:Rainbow Sherbet,orange_creamsicle:Orange Creamsicle,bill_murray:Bill Murray",
    "queries": {
     "pink_floyd": "Pink Floyd acropora",
-    "garf_bonsai": "Garf Bonsai acropora",
     "tyree_pink_lemonade": "Tyree Pink Lemonade acropora",
     "fruity_pebbles": "Fruity Pebbles acropora",
     "voodoo_majick": "Voodoo Majick acropora",
@@ -2798,9 +2797,10 @@
     "sps",
     "valida"
    ],
-   "filters": "standard:Standard,tricolor_valida:Tricolor Valida",
+   "filters": "standard:Standard,tricolor_valida:Tricolor Valida,garf_bonsai:Garf Bonsai",
    "queries": {
-    "tricolor_valida": "Tricolor Valida acropora"
+    "tricolor_valida": "Tricolor Valida acropora",
+    "garf_bonsai": "Garf Bonsai acropora"
    }
   },
   {
