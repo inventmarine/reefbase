@@ -106,5 +106,25 @@
       "colour": "Galhos acastanhados, muitas vezes com pontas brancas."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "anacropora-spinosa-hero-01",
+      "role": "hero",
+      "file": "media/anacropora-spinosa/hero-01-06d69cbd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A dense pale tan Anacropora spinosa thicket of thin, spiny branches on a shallow reef.",
+        "pt-BR": "Uma moita densa de Anacropora spinosa bege-clara, com galhos finos e espinhosos, em um recife raso."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
