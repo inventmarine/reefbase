@@ -1,0 +1,108 @@
+{
+  "id": "chaetodon-vagabundus",
+  "profile": "curated",
+  "scientific_name": "Chaetodon vagabundus",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Crisscross Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Vagabond Coralfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218754,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake",
+        "nori"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Vagabond Butterflyfish"
+      ],
+      "summary": "Tough, widespread Indo-Pacific butterflyfish that eats almost anything offered. A good first butterflyfish for a fish-only tank.",
+      "description": "The vagabond butterflyfish copes with conditions most butterflyfishes avoid, including turbid water and freshwater plumes near stream mouths. In the wild it is an omnivore that feeds on algae, coral polyps, crustaceans and worms, and by the standards of its genus it is easily maintained in tanks. Adults form stable monogamous pairs, and the two fish defend a shared feeding territory against other pairs, yet they often swim with other species without aggression. It is found from Socotra and East Africa across the Indian Ocean to the Line and Gambier Islands, north to southern Japan and south to New South Wales, on reef flats, lagoons and outer reef slopes. It is a close relative of the threadfin butterflyfish (Chaetodon auriga) and of the Indian vagabond butterflyfish (Chaetodon decussatus), the two species it is confused with.",
+      "care": "A sound choice for a keeper with a mature fish-only or fish-with-live-rock tank of at least 500 litres. It grows to about 18 cm in aquariums (23 cm in the wild), so it needs swimming room. Every specimen sold is wild-collected; quarantine it for white spot, velvet and Brooklynella. It feeds readily, so the usual mistakes are adding it to a reef tank, where it eats corals, zoanthids and clam mantles, or keeping two unpaired adults together in a small tank. Keep one fish or a true pair.",
+      "feeding": "Feed three or four small meals a day: frozen mysis and brine shrimp, chopped shrimp and mussel, mixed frozen blends with algae, flakes and pellets, and nori or other marine algae. It picks at live rock between meals and most specimens take frozen food readily.",
+      "behaviour": "Peaceful towards most tankmates and able to hold its own with livelier fish. Pairs defend a feeding area against other vagabonds and close relatives, so one fish or one pair per tank. It eats coral polyps, anemones, featherdusters and clam mantles, so it is not reef safe. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-vagabundo"
+      ],
+      "summary": "Peixe-borboleta resistente e muito espalhado pelo Indo-Pacífico que come quase tudo. Boa primeira escolha para aquário só de peixes.",
+      "description": "O peixe-borboleta-vagabundo aguenta condições que a maioria dos peixes-borboleta evita, como água turva e plumas de água doce perto da foz de riachos. Na natureza é onívoro e come algas, pólipos de coral, crustáceos e vermes, e para o padrão do gênero é fácil de manter em aquário. Os adultos formam casais monogâmicos estáveis, e os dois defendem juntos um território de alimentação contra outros casais, mas muitas vezes nadam com outras espécies sem agressividade. Ocorre de Socotra e da África Oriental, pelo oceano Índico, até as ilhas Line e Gambier, ao norte até o sul do Japão e ao sul até Nova Gales do Sul, em platôs recifais, lagunas e encostas externas. É parente próximo do Chaetodon auriga e de Chaetodon decussatus, as duas espécies com que é confundido.",
+      "care": "Boa escolha para quem tem um aquário maduro só de peixes ou de peixes com rocha viva de pelo menos 500 litros. Chega a uns 18 cm no aquário (23 cm na natureza), então precisa de espaço para nadar. Todos os exemplares à venda são selvagens; faça quarentena para ictio, velvet e Brooklynella. Ele come bem, então os erros comuns são colocá-lo em aquário de corais, onde come corais, zoantídeos e o manto de tridacnas, ou manter dois adultos sem vínculo juntos num aquário pequeno. Mantenha um peixe ou um casal formado.",
+      "feeding": "Dê três ou quatro refeições pequenas por dia: mysis e artêmia congeladas, camarão e mexilhão picados, misturas congeladas com algas, flocos e grânulos e nori ou outras algas marinhas. Belisca a rocha viva entre as refeições e a maioria aceita congelados com facilidade.",
+      "behaviour": "Pacífico com a maioria dos colegas de aquário e capaz de se defender de peixes mais agitados. Os casais defendem uma área de alimentação contra outros vagabundos e parentes próximos, por isso um peixe ou um casal por aquário. Come pólipos de coral, anêmonas, vermes-espanadores e o manto de tridacnas, por isso não é seguro para aquário de corais. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

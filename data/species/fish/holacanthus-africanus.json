@@ -1,0 +1,101 @@
+{
+  "id": "holacanthus-africanus",
+  "profile": "curated",
+  "scientific_name": "Holacanthus africanus",
+  "authority": "Cadenat, 1951",
+  "rank": "species",
+  "worms_aphia_id": 276011,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Guinean Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Holacanthus"
+  },
+  "group": "fish",
+  "subgroup": "angelfish",
+  "native_range": [
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "West African Angelfish"
+      ],
+      "summary": "The only Holacanthus angelfish of West Africa, rarely offered and now also hatchery-raised. A large coral picker for very big fish-only tanks.",
+      "description": "It is the only angelfish of its genus on the African side of the Atlantic; its six relatives live in the western Atlantic and the eastern Pacific. It ranges along the West African coast from Senegal to the Democratic Republic of the Congo and is common off Ghana, where it lives among rocks. Local fisheries also take it for food. For a long time it reached the aquarium trade only a few times a year, at high prices. In 2021 a hatchery in the United States presented the first captive-bred juveniles, the first Holacanthus of any species raised in captivity. Little has been published about its diet in the wild, so keepers feed it like its sponge-eating relatives. Like most large angelfish, it changes completely in pattern and colour between the juvenile and the adult stage, and buyers of a small fish watch that change happen in their own tank.",
+      "care": "Suits an experienced keeper with a very large, mature fish-only system. Plan for at least 1000 litres, with rockwork that leaves caves and grazing surfaces as well as a long open swimming lane. Most fish in the trade are wild-collected in West Africa and travel a long way, so quarantine them; a few hatchery-raised juveniles are also sold, and these already know prepared food. The usual mistake is buying a small juvenile for a tank it will outgrow, since it can pass 40 cm. It is not reef safe: it picks at large-polyp stony corals, soft corals, zoanthids, sponges and clam mantles. Keep one per tank as the only large angelfish. Its cheek spine catches in nets, so move it with a container.",
+      "feeding": "An omnivore. Feed two or three times a day with an angelfish pellet or frozen food that contains sponge, thawed mysis and other marine frozen foods, and nori or other marine algae. Live rock gives it something to graze between meals. Wild fish may need a few days and a range of foods before they eat well.",
+      "behaviour": "Bold once settled and a constant presence in the open water of the tank. It usually ignores unrelated fish of similar size but defends its space against other angelfish, and two of the same species will fight. Add it after calmer tankmates have settled, and choose semi-aggressive companions that can hold their own. Captive breeding has so far been done only by a commercial hatchery."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo africano"
+      ],
+      "summary": "Único peixe-anjo Holacanthus da África Ocidental, raro no comércio e hoje também criado em cativeiro. Belisca corais e pede aquário enorme só de peixes.",
+      "description": "É o único anjo do seu gênero do lado africano do Atlântico; os seis parentes vivem no Atlântico ocidental e no Pacífico oriental. Ocorre na costa da África Ocidental, do Senegal à República Democrática do Congo, e é comum ao largo de Gana, onde vive entre rochas. A pesca local também o captura para consumo. Durante muito tempo chegava ao comércio de aquarismo só algumas vezes por ano, a preços altos. Em 2021 um criadouro dos Estados Unidos apresentou os primeiros jovens nascidos em cativeiro, o primeiro Holacanthus de qualquer espécie criado assim. Pouco se publicou sobre a dieta na natureza, então os aquaristas o alimentam como os parentes comedores de esponja. Como a maioria dos anjos grandes, muda totalmente de padrão e de cor entre a fase jovem e a adulta, e quem compra um exemplar pequeno acompanha essa mudança no próprio aquário.",
+      "care": "Indicado para aquaristas experientes, com um sistema só de peixes muito grande e maduro. Planeje pelo menos 1000 litros, com rochas que deixem tocas e superfícies para pastar, além de um corredor longo e livre para nadar. A maioria dos exemplares é coletada na África Ocidental e faz uma viagem longa, então faça quarentena; alguns jovens de criadouro também são vendidos e já conhecem a ração. O erro mais comum é comprar um filhote para um aquário que ele vai ultrapassar, já que pode passar de 40 cm. Não é reef safe: belisca corais LPS, corais moles, zoantídeos, esponjas e o manto de tridacnas. Mantenha um por aquário, como único peixe-anjo grande. O espinho da bochecha prende na rede, então transfira-o com um pote.",
+      "feeding": "Onívoro. Alimente duas ou três vezes ao dia com ração em grânulos ou congelado para peixe-anjo com esponja, mysis e outros congelados marinhos, e nori ou outras algas marinhas. A rocha viva dá o que pastar entre as refeições. Peixes selvagens podem precisar de alguns dias e de variedade de alimentos até comerem bem.",
+      "behaviour": "Ousado depois de adaptado e sempre à vista na parte aberta do aquário. Costuma ignorar peixes de outras famílias e de tamanho parecido, mas defende seu espaço contra outros peixes-anjo, e dois da mesma espécie brigam. Coloque-o depois que os companheiros mais calmos já estiverem adaptados, e escolha peixes semiagressivos que saibam se defender. Até agora a reprodução em cativeiro só foi feita por um criadouro comercial."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
