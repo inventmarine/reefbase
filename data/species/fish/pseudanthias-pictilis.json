@@ -1,0 +1,125 @@
+{
+  "id": "pseudanthias-pictilis",
+  "profile": "curated",
+  "scientific_name": "Pseudanthias pictilis",
+  "authority": "(Randall & Allen, 1978)",
+  "rank": "species",
+  "family": "Anthiadidae",
+  "other_names": [
+    {
+      "name": "Painted Anthias",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Painted Goldie",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pictilus Anthias",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 277472,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "great_barrier_reef",
+    "coral_sea",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pictilis Anthias"
+      ],
+      "summary": "Large anthias from the subtropical southwest Pacific. A harem group needs a big tank with long open water and three or more meals a day.",
+      "description": "This anthias has a small, subtropical home. It is known from New Caledonia, Lord Howe Island and the southern Great Barrier Reef, with records from Norfolk Island and Tonga, and lives in groups above steep outer reef slopes, usually between 20 and 30 metres. John Randall and Gerald Allen described it in 1978. It is one of the larger anthias and a strong swimmer, so it needs more room than most of its relatives. For keepers with a big reef tank, a male with a few females gives the open water a lot of movement.",
+      "care": "For keepers with a stable, mature tank of at least 500 litres and time to feed several times a day. Adults reach about 13 cm and swim constantly, so a harem group needs a long tank with wide open water, plus caves to retreat to. All specimens are wild-caught. Keep one male with three or more females, or a single fish, and add the females first or the group together. It comes from moderate depths, so new fish may prefer dimmer light at first. Too few meals and too small a tank are what most often go wrong. Cover the tank, because anthias jump.",
+      "feeding": "A planktivore that needs three to five small meals a day of thawed mysis, enriched brine shrimp, copepods and finely chopped seafood. Most fish learn to take small pellets and flakes. Larger fish like this one also take chopped krill.",
+      "behaviour": "Peaceful with other fish and with corals and invertebrates. The male displays to his females and keeps the group together, and the females keep their own ranking. All fish start as females, and the dominant female can change into a male. Keep only one male unless the tank is very large. It has not been bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias pictilis"
+      ],
+      "summary": "Anthias grande do Pacífico sudoeste subtropical. Um harém precisa de aquário amplo, muita água livre e três ou mais refeições por dia.",
+      "description": "Este anthias tem uma área de ocorrência pequena e subtropical. É conhecido da Nova Caledônia, da ilha Lord Howe e do sul da Grande Barreira de Corais, com registros na ilha Norfolk e em Tonga, e vive em grupos sobre encostas externas íngremes, em geral entre 20 e 30 metros. John Randall e Gerald Allen o descreveram em 1978. É um dos anthias maiores e nada com força, então precisa de mais espaço que a maioria dos parentes. Para quem tem um aquário de recife grande, um macho com algumas fêmeas enche a água livre de movimento.",
+      "care": "Para quem tem um aquário maduro e estável de pelo menos 500 litros e tempo para alimentar várias vezes ao dia. Os adultos chegam a uns 13 cm e nadam sem parar, então um harém precisa de um aquário comprido, com bastante água livre e tocas para se abrigar. Todos os exemplares são selvagens. Mantenha um macho com três ou mais fêmeas, ou um peixe sozinho, e coloque as fêmeas primeiro ou o grupo junto. Vem de profundidade média, então peixes novos podem preferir luz mais fraca no começo. Poucas refeições e aquário pequeno demais são os erros mais comuns. Tampe o aquário, porque anthias pulam.",
+      "feeding": "Planctívoro que precisa de três a cinco refeições pequenas por dia de mysis, artêmia enriquecida, copépodes e frutos do mar bem picados. A maioria aprende a aceitar ração pequena em grânulos e flocos. Peixes maiores como este também aceitam krill picado.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O macho se exibe para as fêmeas e mantém o grupo unido, e as fêmeas têm sua própria hierarquia. Todos começam como fêmeas, e a fêmea dominante pode virar macho. Mantenha só um macho, a não ser em aquários muito grandes. Não foi reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "pseudanthias-pictilis-hero-01",
+      "role": "hero",
+      "file": "media/pseudanthias-pictilis/hero-01-739f8e8a.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female pictilis anthias swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anthias pictilis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
+}

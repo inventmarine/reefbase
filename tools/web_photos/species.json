@@ -2305,6 +2305,252 @@
     "two-spot"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-cooperi",
+   "base": "Pseudanthias cooperi red bar anthias",
+   "colour_term": "red bar anthias",
+   "match": [
+    "cooperi",
+    "red bar",
+    "redbar",
+    "kashiwae",
+    "red-bar"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-hypselosoma",
+   "base": "Pseudanthias hypselosoma stocky anthias",
+   "colour_term": "stocky anthias",
+   "match": [
+    "hypselosoma",
+    "stocky",
+    "tailspot",
+    "pink"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-parvirostris",
+   "base": "Pseudanthias parvirostris sunset anthias",
+   "colour_term": "sunset anthias",
+   "match": [
+    "parvirostris",
+    "sunset",
+    "diadem",
+    "thinspine"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-pictilis",
+   "base": "Pseudanthias pictilis painted anthias",
+   "colour_term": "painted anthias",
+   "match": [
+    "pictilis",
+    "pictilus",
+    "painted",
+    "princess"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-pulcherrimus",
+   "base": "Pseudanthias pulcherrimus resplendent anthias",
+   "colour_term": "resplendent anthias",
+   "match": [
+    "pulcherrimus",
+    "resplendent",
+    "tierra"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-randalli",
+   "base": "Pseudanthias randalli randall anthias",
+   "colour_term": "randall anthias",
+   "match": [
+    "randall"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-rubrizonatus",
+   "base": "Pseudanthias rubrizonatus red belted anthias",
+   "colour_term": "red belted anthias",
+   "match": [
+    "rubrizonatus",
+    "red belt",
+    "red-belt",
+    "redbelt",
+    "tricolor",
+    "redband"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-ventralis",
+   "base": "Pseudanthias ventralis longfin anthias",
+   "colour_term": "longfin anthias",
+   "match": [
+    "ventralis",
+    "longfin",
+    "long fin",
+    "hawaiian"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-luzonensis",
+   "base": "Pseudanthias luzonensis luzon anthias",
+   "colour_term": "luzon anthias",
+   "match": [
+    "luzonensis",
+    "luzon",
+    "yellowlined",
+    "blood spot"
+   ],
+   "filters": "standard:Standard,male:Male"
+  },
+  {
+   "id": "pseudanthias-smithvanizi",
+   "base": "Pseudanthias smithvanizi princess anthias",
+   "colour_term": "princess anthias",
+   "match": [
+    "smithvanizi",
+    "princess"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-lori",
+   "base": "Pseudanthias lori lori anthias",
+   "colour_term": "lori anthias",
+   "match": [
+    "lori",
+    "tiger queen"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pyronotanthias-aurulentus",
+   "base": "Pseudanthias aurulentus aurulentus anthias",
+   "colour_term": "aurulentus anthias",
+   "match": [
+    "aurulentus",
+    "golden"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-flavoguttatus",
+   "base": "Pseudanthias flavoguttatus yellow spotted anthias",
+   "colour_term": "yellow spotted anthias",
+   "match": [
+    "flavoguttatus",
+    "yellow spot",
+    "yellow-spot",
+    "yellowspot",
+    "red saddle"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudanthias-bicolor",
+   "base": "Pseudanthias bicolor bicolor anthias",
+   "colour_term": "bicolor anthias",
+   "match": [
+    "bicolor",
+    "bicolour",
+    "two-colo",
+    "yellowback"
+   ],
+   "filters": "standard:Standard,male:Male"
+  },
+  {
+   "id": "odontanthias-borbonius",
+   "base": "Odontanthias borbonius borbonius anthias",
+   "colour_term": "borbonius anthias",
+   "match": [
+    "borbonius",
+    "checkered",
+    "blotched",
+    "reunion"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "luzonichthys-waitei",
+   "base": "Luzonichthys waitei magenta slender anthias",
+   "colour_term": "magenta slender anthias",
+   "match": [
+    "waitei",
+    "magenta",
+    "slender",
+    "luzonichthys"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "luzonichthys-whitleyi",
+   "base": "Luzonichthys whitleyi whitleyi anthias",
+   "colour_term": "whitleyi anthias",
+   "match": [
+    "whitley",
+    "slender",
+    "luzonichthys"
+   ],
+   "filters": "standard:Standard",
+   "queries": {
+    "standard": "Whitley's splitfin anthias Luzonichthys whitleyi"
+   }
+  },
+  {
+   "id": "nemanthias-ignitus",
+   "base": "Pseudanthias ignitus flame anthias",
+   "colour_term": "flame anthias",
+   "match": [
+    "ignitus",
+    "flame anthias",
+    "flame"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "nemanthias-carberryi",
+   "base": "Nemanthias carberryi carberryi anthias",
+   "colour_term": "carberryi anthias",
+   "match": [
+    "carberry",
+    "threadfin",
+    "filament"
+   ],
+   "filters": "standard:Standard,female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-dispar",
+   "base": "Pseudanthias dispar dispar anthias",
+   "colour_term": "dispar anthias",
+   "match": [
+    "dispar",
+    "redfin",
+    "red fin",
+    "peach anthias",
+    "madder"
+   ],
+   "filters": "female:Female,male:Male"
+  },
+  {
+   "id": "pseudanthias-sp",
+   "base": "Bali lunate anthias Pseudanthias sp",
+   "colour_term": "bali lunate anthias",
+   "match": [
+    "bali lunate",
+    "lunate anthias",
+    "lunate"
+   ],
+   "filters": "standard:Standard,female:Female,male:Male"
   }
  ]
 }
