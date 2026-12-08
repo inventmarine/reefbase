@@ -7647,6 +7647,51 @@
     "chinese zebra goby"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "nemateleotris-decora",
+   "base": "Nemateleotris decora firefish",
+   "colour_term": "decora firefish",
+   "match": [
+    "decora",
+    "purple firefish",
+    "decorated firefish",
+    "decora goby",
+    "decorated dartfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nemateleotris-exquisita",
+   "base": "Nemateleotris exquisita firefish",
+   "colour_term": "exquisita firefish",
+   "match": [
+    "exquisita",
+    "exquisite firefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nemateleotris-helfrichi",
+   "base": "Nemateleotris helfrichi firefish",
+   "colour_term": "helfrichi firefish",
+   "match": [
+    "helfrichi",
+    "helfrich"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nemateleotris-lavandula",
+   "base": "Nemateleotris lavandula firefish",
+   "colour_term": "lavandula firefish",
+   "match": [
+    "lavandula",
+    "helfrichi",
+    "helfrich",
+    "lavender firefish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
