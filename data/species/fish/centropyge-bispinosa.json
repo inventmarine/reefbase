@@ -1,0 +1,114 @@
+{
+  "id": "centropyge-bispinosa",
+  "profile": "curated",
+  "scientific_name": "Centropyge bispinosa",
+  "authority": "(Günther, 1860)",
+  "worms_aphia_id": 278830,
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Coral Beauty",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Twospined Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Coral Beauty Angelfish"
+      ],
+      "summary": "A widely kept dwarf angelfish from across the Indo-Pacific. Robust once settled, but it may pick at LPS corals, zoanthids and clam mantles.",
+      "description": "Secretive on the reef, it is nonetheless exported in large numbers for the aquarium trade, collected across a range that runs from East Africa to the Tuamotus, north to the Izu Islands of Japan and south to Lord Howe Island, but it is absent from the Red Sea and Hawaii. It lives in lagoons and on seaward reef slopes with rich coral growth, from the shallows to about 60 metres, where harems of three to seven fish graze algae among the coral. The name bispinosa, two-spined, gives it its other English name, twospined angelfish. A hatchery in Palau raised a batch from eggs in 2016, and captive-bred fish have since been sold, though wild fish still make up most of the supply. It is most often confused with Shepard's angelfish, which lives alongside it in Guam.",
+      "care": "Suits a keeper with a mature tank and some marine experience; it is tougher than many angels but not a fish for a new tank. Plan for at least 270 litres with plenty of grazing rock and caves. Most fish are wild-caught, so choose one that is eating and quarantine it. In a reef, coral picking is the main risk: many leave corals alone, but some nibble large-polyp stony corals, zoanthids and clam mantles, and there is no telling in advance. Keep one per tank, or a harem only in a large tank with all fish added at once. Use a container rather than a net because of the cheek spine.",
+      "feeding": "An omnivore that grazes algae and small invertebrates through the day. Feed two or three times a day with angelfish pellets or flakes containing algae and sponge, thawed mysis and other frozen foods, and nori. It usually starts eating prepared food quickly, and steady feeding seems to reduce interest in corals.",
+      "behaviour": "Busy and visible, working the rockwork all day and slipping into caves when disturbed. It is territorial toward other dwarf angels and similar-shaped fish, and males fight. A protogynous hermaphrodite: every fish starts as a female, and the dominant female of a harem becomes male if the male is lost."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo coral beauty"
+      ],
+      "summary": "Peixe-anjo anão muito mantido, de todo o Indo-Pacífico. Resistente depois de adaptado, mas pode beliscar corais LPS, zoantídeos e o manto de tridacnas.",
+      "description": "Discreto no recife, ainda assim é exportado em grande quantidade para o aquarismo, coletado numa área que vai da África Oriental até as ilhas Tuamotu, ao norte até as ilhas Izu, no Japão, e ao sul até a ilha Lord Howe, mas ele não ocorre no Mar Vermelho nem no Havaí. Vive em lagunas e encostas externas com muitos corais, da superfície até uns 60 metros, onde haréns de três a sete peixes pastam algas entre os corais. O nome bispinosa, de dois espinhos, deu origem a outro nome em inglês, twospined angelfish. Um criadouro em Palau criou um lote a partir de ovos em 2016, e desde então peixes criados em cativeiro são vendidos, embora os selvagens ainda sejam a maior parte da oferta. É confundido principalmente com o anjo shepardi, que vive junto com ele em Guam.",
+      "care": "Indicado para quem tem um aquário maduro e alguma experiência com marinhos; é mais resistente que muitos anjos, mas não é peixe para aquário novo. Planeje pelo menos 270 litros, com bastante rocha para pastar e tocas. A maioria é selvagem, então escolha um que esteja comendo e faça quarentena. No reef, o risco principal é beliscar corais: muitos deixam os corais em paz, mas alguns mordiscam corais LPS, zoantídeos e o manto de tridacnas, e não dá para prever. Mantenha um por aquário, ou um harém só em aquário grande e com todos colocados ao mesmo tempo. Use um pote em vez de rede por causa do espinho da bochecha.",
+      "feeding": "Onívoro que pasta algas e pequenos invertebrados ao longo do dia. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixe-anjo, com algas e esponja, mysis e outros congelados, e nori. Costuma aceitar ração rápido, e alimentação regular parece diminuir o interesse pelos corais.",
+      "behaviour": "Ativo e sempre à vista, percorrendo as rochas o dia todo e entrando nas tocas quando se assusta. É territorial com outros anjos anões e peixes de formato parecido, e machos brigam. É hermafrodita protogínico: todo peixe nasce fêmea, e a fêmea dominante do harém vira macho se o macho desaparece."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

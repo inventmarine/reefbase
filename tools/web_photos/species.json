@@ -5732,6 +5732,306 @@
     "black-axil"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-acanthops",
+   "base": "Centropyge acanthops flameback angelfish",
+   "colour_term": "flameback angelfish",
+   "match": [
+    "acanthops",
+    "flameback",
+    "flame back",
+    "african pygmy",
+    "african flameback"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-argi",
+   "base": "Centropyge argi cherub angelfish",
+   "colour_term": "cherub angelfish",
+   "match": [
+    "argi",
+    "cherub"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-aurantia",
+   "base": "Centropyge aurantia golden angelfish",
+   "colour_term": "golden angelfish",
+   "match": [
+    "aurantia",
+    "golden angel",
+    "golden pygmy"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-bicolor",
+   "base": "Centropyge bicolor bicolor angelfish",
+   "colour_term": "bicolor angelfish",
+   "match": [
+    "bicolor angel",
+    "centropyge bicolor",
+    "bicolour angel",
+    "two-colored angel",
+    "oriole angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-bispinosa",
+   "base": "Centropyge bispinosa coral beauty angelfish",
+   "colour_term": "coral beauty angelfish",
+   "match": [
+    "bispinosa",
+    "coral beauty",
+    "twospined",
+    "two-spined",
+    "dusky angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-colini",
+   "base": "Centropyge colini colin angelfish",
+   "colour_term": "colin angelfish",
+   "match": [
+    "colini",
+    "colin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-eibli",
+   "base": "Centropyge eibli eibli angelfish",
+   "colour_term": "eibli angelfish",
+   "match": [
+    "eibli",
+    "blacktail angel",
+    "red stripe"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-eibli-x-flavissima",
+   "base": "Tigerpyge angelfish",
+   "colour_term": "angelfish",
+   "match": [
+    "tigerpyge",
+    "tiger pyge",
+    "tiger pygmy"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-ferrugata",
+   "base": "Centropyge ferrugata rusty angelfish",
+   "colour_term": "rusty angelfish",
+   "match": [
+    "ferrugata",
+    "rusty angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavicauda",
+   "base": "Centropyge fisheri whitetail pygmy angelfish",
+   "colour_term": "whitetail pygmy angelfish",
+   "match": [
+    "fisheri",
+    "flavicauda",
+    "whitetail",
+    "white tail",
+    "fisher's angel",
+    "fishers angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavipectoralis",
+   "base": "Centropyge flavipectoralis yellowfin angelfish",
+   "colour_term": "yellowfin angelfish",
+   "match": [
+    "flavipectoralis",
+    "yellowfin angel",
+    "yellow fin angel",
+    "moonbeam"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavissima",
+   "base": "Centropyge flavissima lemonpeel angelfish",
+   "colour_term": "lemonpeel angelfish",
+   "match": [
+    "flavissima",
+    "lemonpeel",
+    "lemon peel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-flavissima-x-vroliki",
+   "base": "Centropyge flavissima x vrolikii hybrid angelfish",
+   "colour_term": "hybrid angelfish",
+   "match": [
+    "flavissima x",
+    "x vrolik",
+    "vrolikii x",
+    "vroliki x",
+    "hybrid lemonpeel",
+    "lemonpeel hybrid",
+    "hybrid angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-heraldi",
+   "base": "Centropyge heraldi herald angelfish",
+   "colour_term": "herald angelfish",
+   "match": [
+    "heraldi",
+    "herald"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-interruptus",
+   "base": "Centropyge interrupta japanese pygmy angelfish",
+   "colour_term": "japanese pygmy angelfish",
+   "match": [
+    "interrupt",
+    "japanese pygmy",
+    "japanese angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-joculator",
+   "base": "Centropyge joculator joculator angelfish",
+   "colour_term": "joculator angelfish",
+   "match": [
+    "joculator",
+    "yellowhead angel",
+    "cocos"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-multicolor",
+   "base": "Centropyge multicolor multicolor angelfish",
+   "colour_term": "multicolor angelfish",
+   "match": [
+    "multicolor",
+    "multicolour",
+    "many-colored"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-multifasciata",
+   "base": "Centropyge multifasciata multibarred angelfish",
+   "colour_term": "multibarred angelfish",
+   "match": [
+    "multifasciat",
+    "multibar",
+    "multi-bar",
+    "multi bar",
+    "barred angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-multispinis",
+   "base": "Centropyge multispinis dusky angelfish",
+   "colour_term": "dusky angelfish",
+   "match": [
+    "multispinis",
+    "dusky angel",
+    "many-spined",
+    "manyspined",
+    "bluefin angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-nox",
+   "base": "Centropyge nox midnight angelfish",
+   "colour_term": "midnight angelfish",
+   "match": [
+    "nox",
+    "midnight angel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-potteri",
+   "base": "Centropyge potteri potter's angelfish",
+   "colour_term": "potter's angelfish",
+   "match": [
+    "potteri",
+    "potter"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-shepardi",
+   "base": "Centropyge shepardi shepard's angelfish",
+   "colour_term": "shepard's angelfish",
+   "match": [
+    "shepardi",
+    "shepard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-tibicen",
+   "base": "Centropyge tibicen keyhole angelfish",
+   "colour_term": "keyhole angelfish",
+   "match": [
+    "tibicen",
+    "keyhole"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-venustus",
+   "base": "Centropyge venusta purplemask angelfish",
+   "colour_term": "purplemask angelfish",
+   "match": [
+    "venust",
+    "purple mask",
+    "purplemask",
+    "purple-mask"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-vrolikii",
+   "base": "Centropyge vrolikii pearlscale angelfish",
+   "colour_term": "pearlscale angelfish",
+   "match": [
+    "vrolik",
+    "pearlscale",
+    "pearl scale",
+    "pearl-scale",
+    "half black",
+    "halfblack",
+    "half-black"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "centropyge-woodheadi",
+   "base": "Centropyge woodheadi woodhead's angelfish",
+   "colour_term": "woodhead's angelfish",
+   "match": [
+    "woodheadi",
+    "woodhead"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
