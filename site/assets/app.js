@@ -20,7 +20,7 @@
     soft: 'Soft corals', zoanthid_palythoa: 'Zoanthids', mushroom: 'Mushrooms', ricordea: 'Ricordea', non_photosynthetic: 'Non-photosynthetic',
     host_anemone: 'Host anemones', refugium: 'Refugium', display: 'Display algae', rock_anemone: 'Rock anemones', nudibranch_slug: 'Sea slugs', other: 'Other',
     shrimp: 'Shrimp', mantis_shrimp: 'Mantis shrimp', lobster: 'Lobsters', crab: 'Crabs', hermit_crab: 'Hermit crabs', snail: 'Snails',
-    starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Clams', scallop: 'Scallops',
+    starfish: 'Starfish', brittle_star: 'Brittle stars', urchin: 'Urchins', cucumber: 'Sea cucumbers', clam: 'Tridacna clams', scallop: 'Scallops',
     cephalopod: 'Octopus & squid', worm: 'Tube worms', jellyfish: 'Jellyfish', sponge: 'Sponges', tunicate: 'Sea squirts',
   };
   // categories whose listing is shown in sections, one per subgroup, in this order (unlisted subgroups follow, 'other' last)
