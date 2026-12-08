@@ -211,9 +211,13 @@ a. **Strains, not colours.** The genus record (`zoanthus-sp`, `protopalythoa-sp`
    (Utter Chaos, Rasta, Red People Eater...) as a `morph` variant with its own page, listed on `#/zoanthid-strains`.
    Find strains in the scraped catalogs (names used by 2+ stores) and in the owner's shop; get the strain list
    approved by the user before searching. A new strain is a new variant on the genus record, never a new species.
-c0. **Strain texts describe what the photos show.** Base a strain's look on its photos (the owner's photo first,
-   then the screened web photos), compare it only with strains whose records or photos you checked, and make no claim
-   about a strain's fame, age, origin or relation to another strain unless a source says so.
+c0. **Strain texts are profiles, not photo captions.** Build each strain's about from the scraped store listings that
+   sell it (species label, colour wording, grafted or not, other names it is sold under, how many sellers list it) and
+   from the page titles of its web photos; use the photos only to confirm colours. Open with what the strain is (a
+   trade name for a <colour> <species>, or a graft of ...), then its look as a fact about the coral, then other names
+   and label disagreements, then a short caveat. Never write "the photos show", "in the photos" or any photo/picture
+   wording. Compare it only with strains whose records you read, and make no claim about a strain's fame, age, origin
+   or relation to another strain unless a source says so.
 b. **Every strain gets a Google Images search.** Each strain is a filter in `species.json` with its own query
    in `queries` ("<strain> zoanthids", or "<strain> palythoa"), so one search per strain, screened and built into the
    genus web-photo file under the morph id (variant slug with `_` for `-`). The strain page shows those photos
@@ -235,7 +239,8 @@ Acropora and Montipora strains follow the zoanthid rules above (c0, b, c), with 
   is a shortlist of hobby-wide names drafted from the dumps and trimmed by the user.
 - Search queries are "<strain> <epithet> acropora" ("<strain> acropora" for genus-level strains and names that already
   carry the nickname, such as "Oregon Blue Tort"); "<strain> montipora" for Montipora. Grafted pieces (several
-  strains joined on one frag) are not strains.
+  strains joined on one frag) are not strains, unless the trade sells the graft under one established name
+  (Contraband Digitata); then its text says it is a graft and names the corals joined.
 
 ## 7. Videos
 
