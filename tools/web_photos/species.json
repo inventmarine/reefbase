@@ -6215,6 +6215,113 @@
     "whiteface butterflyfish"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacanthus-annularis",
+   "base": "Pomacanthus annularis blue ring angelfish",
+   "colour_term": "blue ring angelfish",
+   "match": [
+    "annularis",
+    "blue ring",
+    "bluering"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-arcuatus",
+   "base": "Pomacanthus arcuatus gray angelfish",
+   "colour_term": "gray angelfish",
+   "match": [
+    "arcuatus",
+    "gray angel",
+    "grey angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-asfur",
+   "base": "Pomacanthus asfur asfur angelfish",
+   "colour_term": "asfur angelfish",
+   "match": [
+    "asfur",
+    "arabian angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-chrysurus",
+   "base": "Pomacanthus chrysurus goldtail angelfish",
+   "colour_term": "goldtail angelfish",
+   "match": [
+    "chrysurus",
+    "goldtail",
+    "gold tail",
+    "ear-spot",
+    "earspot"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-maculosus",
+   "base": "Pomacanthus maculosus yellowbar angelfish",
+   "colour_term": "yellowbar angelfish",
+   "match": [
+    "maculosus",
+    "yellowbar",
+    "yellow bar",
+    "half moon",
+    "halfmoon"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-paru",
+   "base": "Pomacanthus paru french angelfish",
+   "colour_term": "french angelfish",
+   "match": [
+    "paru",
+    "french angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-sexstriatus",
+   "base": "Pomacanthus sexstriatus six bar angelfish",
+   "colour_term": "six bar angelfish",
+   "match": [
+    "sexstriatus",
+    "six bar",
+    "sixbar",
+    "six-bar",
+    "six banded",
+    "sixbanded",
+    "six-banded"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-xanthometopon",
+   "base": "Pomacanthus xanthometopon blueface angelfish",
+   "colour_term": "blueface angelfish",
+   "match": [
+    "xanthometopon",
+    "blueface",
+    "blue face",
+    "yellowface",
+    "yellow face",
+    "blue-face"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
+  },
+  {
+   "id": "pomacanthus-zonipectus",
+   "base": "Pomacanthus zonipectus cortez angelfish",
+   "colour_term": "cortez angelfish",
+   "match": [
+    "zonipectus",
+    "cortez angel"
+   ],
+   "filters": "standard:Adult,juvenile:Juvenile"
   }
  ]
 }
