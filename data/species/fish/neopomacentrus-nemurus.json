@@ -1,0 +1,93 @@
+{
+  "id": "neopomacentrus-nemurus",
+  "profile": "curated",
+  "scientific_name": "Neopomacentrus nemurus",
+  "authority": "(Bleeker, 1857)",
+  "rank": "species",
+  "worms_aphia_id": 278914,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Yellow-tipped Damsel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Glyphisodon nemurus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Neopomacentrus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "flake",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Coral Demoiselle"
+      ],
+      "summary": "A plankton-eating damsel that gathers in loose groups over coral outcrops in silty inshore reefs; reef safe and best kept as a small group.",
+      "description": "The coral demoiselle belongs to the demoiselles, damselfish that spend their day in open water picking zooplankton instead of grazing rock. It gathers in loose aggregations over coral outcrops on lagoon and inshore reefs, usually where silt clouds the water, at about 1 to 10 metres. For a reef tank that means a damsel that swims in the open and stays active in midwater, and that can live in a group rather than as a lone defender of one cave. It is found in the western central Pacific: Indonesia, the Philippines, Palau, Papua New Guinea, the Solomon Islands and Vanuatu. Public aquariums keep it more often than home aquarists.",
+      "care": "Easy for a beginner who can feed several times a day. A small group needs a cycled tank of about 200 litres with open swimming space above the rockwork and caves to retreat into. All fish sold are wild-collected. Introduce the group at the same time so no fish arrives into another's territory. The usual problem is too few meals: planktivores lose condition when fed once a day, and the weakest fish in a group goes hungry first.",
+      "feeding": "A planktivore that takes small frozen and dry foods eagerly. Feed three or four small portions a day of thawed mysis, brine shrimp and mixed frozen plankton, plus fine flake and small pellets. Spread the food so that every fish in the group gets some.",
+      "behaviour": "Lives in groups and is milder than the rock-dwelling damsels, but each fish keeps some personal space and males become territorial around a nest. Spawning pairs lay their eggs on hard ground and the male tends and fans them until they hatch. It does not harm corals or invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela nemurus"
+      ],
+      "summary": "Donzela que come plâncton e se reúne em grupos soltos sobre o coral de recifes costeiros turvos; reef safe, melhor em grupo pequeno.",
+      "description": "A donzela nemurus pertence às demoiselles, donzelas que passam o dia na água aberta catando zooplâncton em vez de pastar na rocha. Ela se reúne em agregações soltas sobre blocos de coral em recifes de lagoa e costeiros, geralmente onde o sedimento turva a água, de 1 a 10 metros. No aquário reef isso quer dizer uma donzela que nada à vista, ativa na meia-água, e que pode viver em grupo em vez de defender sozinha uma toca. Ocorre no oeste e centro do Pacífico: Indonésia, Filipinas, Palau, Papua-Nova Guiné, ilhas Salomão e Vanuatu. É mantida mais em aquários públicos do que por aquaristas.",
+      "care": "Fácil para o iniciante que consegue alimentar várias vezes ao dia. Um grupo pequeno precisa de um aquário marinho ciclado de uns 200 litros, com espaço livre para nadar acima da rocha e tocas para se esconder. Todos os exemplares à venda são selvagens. Coloque o grupo todo de uma vez, para que nenhum peixe chegue no território de outro. O problema mais comum é dar poucas refeições: peixes planctívoros perdem peso quando comem uma vez por dia, e o mais fraco do grupo é o primeiro a passar fome.",
+      "feeding": "Planctívora, pega com vontade comida congelada e seca pequena. Ofereça três ou quatro porções pequenas por dia de mysis, artêmia e mix de plâncton congelados e descongelados, além de ração em flocos finos e grânulos pequenos. Espalhe a comida para que todos os peixes do grupo comam.",
+      "behaviour": "Vive em grupo e é mais calma que as donzelas de rocha, mas cada peixe mantém seu espaço e os machos ficam territoriais em volta do ninho. Os casais desovam em fundo duro, e o macho cuida e ventila os ovos até a eclosão. Não mexe com corais nem invertebrados."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

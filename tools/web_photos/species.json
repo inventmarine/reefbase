@@ -7926,6 +7926,209 @@
     "signal goby"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "abudefduf-vaigiensis",
+   "base": "Abudefduf vaigiensis sergeant major damselfish",
+   "colour_term": "abudefduf vaigiensis",
+   "match": [
+    "vaigiensis",
+    "sergeant major",
+    "indo-pacific sergeant",
+    "sergeant"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthochromis-polyacanthus",
+   "base": "Acanthochromis polyacanthus spiny chromis",
+   "colour_term": "acanthochromis polyacanthus",
+   "match": [
+    "polyacanthus",
+    "spiny chromis",
+    "acanthochromis",
+    "spiny damsel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyglyphidodon-aureus",
+   "base": "Amblyglyphidodon aureus golden damselfish",
+   "colour_term": "amblyglyphidodon aureus",
+   "match": [
+    "aureus",
+    "golden damsel",
+    "yellow damsel",
+    "amblyglyphidodon"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyglyphidodon-ternatensis",
+   "base": "Amblyglyphidodon ternatensis damselfish",
+   "colour_term": "amblyglyphidodon ternatensis",
+   "match": [
+    "ternatensis",
+    "ternate"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hypsypops-rubicunda",
+   "base": "Hypsypops rubicundus garibaldi",
+   "colour_term": "hypsypops rubicundus",
+   "match": [
+    "rubicund",
+    "garibaldi"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile",
+   "queries": {
+    "juvenile": "Hypsypops rubicundus juvenile garibaldi"
+   }
+  },
+  {
+   "id": "microspathodon-chrysurus",
+   "base": "Microspathodon chrysurus yellowtail damselfish",
+   "colour_term": "microspathodon chrysurus",
+   "match": [
+    "chrysurus",
+    "jewel damsel",
+    "yellowtail damsel",
+    "yellow tail damsel",
+    "yellowtail damselfish",
+    "microspathodon"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile",
+   "queries": {
+    "juvenile": "Microspathodon chrysurus juvenile jewel damselfish"
+   }
+  },
+  {
+   "id": "neoglyphidodon-melas",
+   "base": "Neoglyphidodon melas damselfish",
+   "colour_term": "neoglyphidodon melas",
+   "match": [
+    "melas",
+    "bowtie",
+    "bow tie",
+    "black damsel",
+    "royal damsel"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile",
+   "queries": {
+    "juvenile": "Neoglyphidodon melas juvenile"
+   }
+  },
+  {
+   "id": "neoglyphidodon-nigroris",
+   "base": "Neoglyphidodon nigroris damselfish",
+   "colour_term": "neoglyphidodon nigroris",
+   "match": [
+    "nigroris",
+    "behn",
+    "black and gold",
+    "black & gold"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile",
+   "queries": {
+    "juvenile": "Neoglyphidodon nigroris juvenile"
+   }
+  },
+  {
+   "id": "neopomacentrus-cyanomos",
+   "base": "Neopomacentrus cyanomos regal demoiselle",
+   "colour_term": "neopomacentrus cyanomos",
+   "match": [
+    "cyanomos",
+    "regal demoiselle",
+    "scissortail damsel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "neopomacentrus-nemurus",
+   "base": "Neopomacentrus nemurus coral demoiselle",
+   "colour_term": "neopomacentrus nemurus",
+   "match": [
+    "nemurus",
+    "coral demoiselle"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paraglyphidodon-oxyodon",
+   "base": "Neoglyphidodon oxyodon blue velvet damselfish",
+   "colour_term": "neoglyphidodon oxyodon",
+   "match": [
+    "oxyodon",
+    "blue velvet",
+    "javanese damsel",
+    "blue-streak",
+    "bluestreak"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacentrus-alleni",
+   "base": "Pomacentrus alleni damselfish",
+   "colour_term": "pomacentrus alleni",
+   "match": [
+    "alleni",
+    "allen"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacentrus-bankanensis",
+   "base": "Pomacentrus bankanensis speckled damselfish",
+   "colour_term": "pomacentrus bankanensis",
+   "match": [
+    "bankanensis",
+    "speckled damsel",
+    "bankan"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacentrus-coelestis",
+   "base": "Pomacentrus coelestis neon damselfish",
+   "colour_term": "pomacentrus coelestis",
+   "match": [
+    "coelestis",
+    "neon damsel",
+    "electric blue damsel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacentrus-similis",
+   "base": "Pomacentrus similis damselfish",
+   "colour_term": "pomacentrus similis",
+   "match": [
+    "similis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacentrus-smithi",
+   "base": "Pomacentrus smithi damselfish",
+   "colour_term": "pomacentrus smithi",
+   "match": [
+    "smithi",
+    "smith"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pomacentrus-vaiuli",
+   "base": "Pomacentrus vaiuli princess damselfish",
+   "colour_term": "pomacentrus vaiuli",
+   "match": [
+    "vaiuli",
+    "princess damsel",
+    "ocellate damsel"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
