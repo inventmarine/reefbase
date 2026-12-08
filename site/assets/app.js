@@ -374,7 +374,7 @@
   const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
   const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
   // The species whose photo stands for its genus: the type species or the one the hobby knows best.
-  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea', Anacropora: 'anacropora-sp', Bodianus: 'bodianus-rufus', Cirrhilabrus: 'cirrhilabrus-cyanopleura', Macropharyngodon: 'macropharyngodon-meleagris' };
+  const GENUS_COVER = { Scolymia: 'scolymia-wellsii', Stenopus: 'stenopus-hispidus', Lysmata: 'lysmata-amboinensis', Zebrasoma: 'zebrasoma-flavescens', Ancylomenes: 'ancylomenes-pedersoni', Odontodactylus: 'odontodactylus-scyllarus', Stenorhynchus: 'stenorhynchus-seticornis', Tubastraea: 'tubastraea-aurea', Anacropora: 'anacropora-sp', Bodianus: 'bodianus-rufus', Cirrhilabrus: 'cirrhilabrus-cyanopleura', Macropharyngodon: 'macropharyngodon-meleagris', Chromis: 'chromis-viridis' };
   const genusOfAll = (all, g) => {
     const members = all.filter((x) => genusOf(x) === g);
     const species = members.filter((x) => !isGenusRec(x)).sort(SORTS.name);

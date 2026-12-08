@@ -1,0 +1,101 @@
+{
+  "id": "chaetodon-declivis",
+  "profile": "curated",
+  "scientific_name": "Chaetodon declivis",
+  "authority": "Randall, 1975",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Marquesan Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Marquesas Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273332,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Declivis Butterflyfish"
+      ],
+      "summary": "Small butterflyfish known only from the Marquesas and the Line Islands; it learns to take frozen food but picks at polyps and fanworms.",
+      "description": "Few reef fish have a range as small as this butterflyfish's: it is known only from the Marquesas Islands and from Kiritimati in the Line Islands, and each of the two archipelagos has its own subspecies, Chaetodon declivis declivis and C. d. wilderi. Because it comes from such remote islands it is seldom offered. In the wild it lives over rocky and sandy bottoms and pairs up to breed, feeding on small crustaceans, algae and coral polyps. In the aquarium it behaves as a generalist that can be weaned onto frozen food, which makes it a realistic choice for a fish-only tank rather than a curiosity that starves. It is often confused with Tinker's butterflyfish (Chaetodon tinkeri).",
+      "care": "Suits an experienced keeper with a mature fish-only system of at least 450 litres, plenty of live rock to graze and caves to retreat into. Every specimen sold is wild-collected, often after a long journey, so quarantine it and watch for white spot, velvet and Brooklynella. The usual failure is a newly imported fish that hides and never starts eating: offer live or frozen mysis and brine shrimp several times a day in a calm tank until it feeds well. Keep one, or a pair that arrives together; two unrelated fish of this species fight in a small tank.",
+      "feeding": "Feed small portions three or four times a day: frozen mysis, enriched brine shrimp, mixed frozen foods with marine algae, and later flakes and small pellets. New fish may need live food or a piece of live rock with fanworms to start them feeding.",
+      "behaviour": "Peaceful towards other fish and shy at first, so it needs calm tankmates and hiding places. It pairs with its own species but chases single conspecifics. It picks at coral polyps, zoanthids, fanworms and small anemones, so it is not a reef fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-das-Marquesas"
+      ],
+      "summary": "Peixe-borboleta pequeno, conhecido só das ilhas Marquesas e Line; aprende a comer congelados, mas belisca pólipos e vermes-espanador.",
+      "description": "Poucos peixes de recife têm uma distribuição tão pequena: este peixe-borboleta só é conhecido das ilhas Marquesas e de Kiritimati, nas ilhas Line, e cada arquipélago tem sua própria subespécie, Chaetodon declivis declivis e C. d. wilderi. Como vem de ilhas tão remotas, aparece pouco à venda. Na natureza vive sobre fundos de rocha e areia e forma casais para a reprodução, comendo pequenos crustáceos, algas e pólipos de coral. No aquário se comporta como generalista e pode ser acostumado a alimento congelado, o que o torna uma escolha possível para um aquário só de peixes, e não uma raridade que morre de fome. É confundido com o peixe-borboleta-de-Tinker (Chaetodon tinkeri).",
+      "care": "Para quem já tem experiência e um aquário maduro só de peixes, com pelo menos 450 litros, bastante rocha viva para beliscar e tocas para se esconder. Todos os exemplares à venda são selvagens e costumam passar por uma viagem longa, então faça quarentena e fique de olho em ictio, oodinium e Brooklynella. O problema mais comum é o peixe recém-importado que se esconde e não começa a comer: ofereça mysis e artêmia vivas ou congeladas várias vezes por dia, em um aquário tranquilo, até ele comer bem. Mantenha um só, ou um casal que já chegue junto; dois exemplares sem vínculo brigam em aquário pequeno.",
+      "feeding": "Dê porções pequenas três ou quatro vezes por dia: mysis congelada, artêmia enriquecida, misturas congeladas com algas marinhas e, depois, ração em flocos e grânulos pequenos. Um peixe recém-chegado pode precisar de alimento vivo ou de uma pedra viva com vermes-espanador para começar a comer.",
+      "behaviour": "Pacífico com outros peixes e tímido no começo, por isso precisa de companheiros calmos e esconderijos. Forma casal com a própria espécie, mas persegue exemplares avulsos. Belisca pólipos de coral, zoantídeos, vermes-espanador e anêmonas pequenas, então não é peixe para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
