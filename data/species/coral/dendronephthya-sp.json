@@ -1,0 +1,156 @@
+{
+  "id": "dendronephthya-sp",
+  "profile": "curated",
+  "scientific_name": "Dendronephthya sp.",
+  "authority": "Kükenthal, 1905",
+  "rank": "genus",
+  "family": "Nephtheidae",
+  "worms_aphia_id": 206503,
+  "other_names": [
+    {
+      "name": "Carnation Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cauliflower Soft Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Strawberry Soft Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Carnation Tree",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Dendro",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Dendronephthya"
+  },
+  "group": "coral",
+  "subgroup": "non_photosynthetic",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "red",
+    "pink",
+    "purple",
+    "orange",
+    "white",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 0,
+      "max": 150
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Carnation Tree Coral",
+        "Dendronephthya"
+      ],
+      "summary": "Colourful soft coral with no symbiotic algae that lives on phytoplankton and fine plankton. Most specimens starve in aquariums; for specialists only.",
+      "description": "A soft coral that lives without light and, unusually for a coral, largely on plants. It has no symbiotic algae, and a study of a Red Sea species showed that most of what it eats is phytoplankton filtered from the current, rather than the small animals most corals catch (Fabricius, Benayahu & Genin, Science, 1995). Its body is mostly water held in place by needle-like sclerites: in a current the colony swells into a stiff tree of polyp clusters, and when the water slows it deflates to a fraction of that size. The genus has about 250 species in WoRMS, and they can only be told apart under a microscope, so colonies are sold under the genus name. On Indo-Pacific reefs it grows on walls, overhangs and channel slopes with strong currents, often deeper than light-dependent corals. In the aquarium it has a long record of failure: imported colonies usually shrink and die within weeks to months because they cannot be fed enough of the right food. It is commonly confused with Scleronephthya, Neospongodes, Litophyton and the Kenya tree coral, Capnella.",
+      "care": "For specialists only, in a mature system of 200 litres or more set up around its feeding, ideally a dedicated non-photosynthetic tank. Every specimen sold is wild-collected. Light plays no part in its nutrition; a shaded spot keeps algae off its base. It needs strong, turbulent flow that changes direction, because it only inflates and feeds in moving water, but not a jet aimed straight at it. Many keepers mount it on the underside of a ledge or at an angle, as it grows in the wild. It does not sting neighbours; give it about 10 cm of open water so it can expand. Its water needs are those of a normal reef tank, but heavy feeding means strong skimming and frequent water changes. The usual failure is slow starvation: the colony stays deflated more and more of the day, shrinks and eventually rots. A colony that inflates every day and holds its size after several months is a success.",
+      "feeding": "Feed live or preserved phytoplankton, rotifers, copepod nauplii and very fine particulate coral foods several times a day, or continuously with a dosing pump, and keep the pumps running so the food stays in suspension. Particles must be tiny: mysis, brine shrimp and pellets are too large for its polyps. Underfeeding is what kills most colonies, so the feeding has to continue every day for the life of the colony.",
+      "behaviour": "Peaceful and without sweeper tentacles. The colony inflates and deflates with the current and over the day, which is normal; a colony that stays deflated for days is in trouble. In the wild it spreads by shedding small branchlets that settle and grow into new colonies (Dahan & Benayahu, Coral Reefs, 1997). In the aquarium it rarely grows, and propagation is uncommon.",
+      "colour": "Translucent stalk and branches with white sclerites, crowned by red, pink, purple, orange, yellow or white polyp clusters, often in two contrasting colours."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dendronephthya",
+        "Coral-cravo"
+      ],
+      "summary": "Coral mole colorido sem algas simbiontes, que vive de fitoplâncton e plâncton fino. A maioria morre de fome no aquário; só para especialistas.",
+      "description": "Um coral mole que vive sem luz e, algo raro entre corais, em grande parte de alimento vegetal. Não tem algas simbiontes, e um estudo com uma espécie do Mar Vermelho mostrou que a maior parte do que come é fitoplâncton filtrado da correnteza, e não os pequenos animais que a maioria dos corais captura (Fabricius, Benayahu & Genin, Science, 1995). O corpo é quase todo água, sustentada por escleritos em forma de agulha: na correnteza a colônia incha e vira uma árvore firme de cachos de pólipos e, quando a água para, murcha para uma fração desse tamanho. O gênero tem cerca de 250 espécies no WoRMS, que só se diferenciam ao microscópio, por isso as colônias são vendidas pelo nome do gênero. Nos recifes do Indo-Pacífico, cresce em paredões, marquises e encostas de canais com correnteza forte, muitas vezes mais fundo que os corais que dependem de luz. No aquário tem um longo histórico de fracassos: as colônias importadas costumam encolher e morrer em semanas ou meses porque não recebem comida suficiente do tipo certo. É confundido com Scleronephthya, Neospongodes, Litophyton e o coral Kenya tree, Capnella.",
+      "care": "Só para especialistas, em um sistema maduro a partir de 200 litros montado em função da alimentação, de preferência um aquário dedicado a corais não fotossintéticos. Todos os exemplares à venda são coletados na natureza. A luz não participa da nutrição; um local sombreado evita alga na base. Precisa de fluxo forte e turbulento, que mude de direção, porque só se infla e se alimenta com água em movimento, mas não de um jato direto. Muitos aquaristas o fixam embaixo de uma laje ou inclinado, como cresce na natureza. Não queima os vizinhos; deixe uns 10 cm de água livre para que se expanda. A água é a de um aquário de recife comum, mas a alimentação pesada exige skimmer forte e trocas parciais frequentes. O problema mais comum é a fome lenta: a colônia passa cada vez mais tempo murcha, encolhe e acaba apodrecendo. Uma colônia que infla todo dia e mantém o tamanho depois de vários meses é um sucesso.",
+      "feeding": "Ofereça fitoplâncton vivo ou conservado, rotíferos, náuplios de copépodes e alimentos finos para corais várias vezes ao dia, ou continuamente com uma bomba dosadora, e mantenha as bombas ligadas para que a comida fique em suspensão. As partículas precisam ser minúsculas: mysis, artêmia e ração são grandes demais para os pólipos. A falta de comida é o que mata a maioria das colônias, então a alimentação precisa continuar todos os dias, por toda a vida da colônia.",
+      "behaviour": "Pacífico e sem tentáculos varredores. A colônia infla e murcha com a correnteza e ao longo do dia, o que é normal; uma colônia que fica murcha por dias está com problemas. Na natureza se espalha soltando pequenos ramos que se fixam e viram novas colônias (Dahan & Benayahu, Coral Reefs, 1997). No aquário raramente cresce, e a propagação é incomum.",
+      "colour": "Tronco e ramos translúcidos com escleritos brancos e cachos de pólipos vermelhos, rosa, roxos, laranja, amarelos ou brancos, muitas vezes em duas cores."
+    }
+  },
+  "media": [
+    {
+      "id": "dendronephthya-sp-hero-01",
+      "role": "hero",
+      "file": "media/dendronephthya-sp/hero-01-8632d4b7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Fan-shaped carnation tree coral colony with translucent lilac-white branches frosted with white sclerites, crimson polyp tufts and amber tips, on live rock in a reef aquarium.",
+        "pt-BR": "Colônia de Dendronephthya em forma de leque, com ramos translúcidos lilás-esbranquiçados cobertos de escleritos brancos, tufos de pólipos carmim e pontas âmbar, sobre rocha viva em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-08"
+}
