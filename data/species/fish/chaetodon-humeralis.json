@@ -1,0 +1,101 @@
+{
+  "id": "chaetodon-humeralis",
+  "profile": "curated",
+  "scientific_name": "Chaetodon humeralis",
+  "authority": "Günther, 1860",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Three-banded Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Threeband Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273343,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Threebanded Butterflyfish"
+      ],
+      "summary": "Eastern Pacific butterflyfish from rocky coasts between California and Peru; an algae and invertebrate eater that adapts to aquarium food.",
+      "description": "On the rocky coasts of the eastern Pacific, from San Diego to Peru and the Galápagos, this butterflyfish has been recorded swimming in schools with the Pacific spadefish (Chaetodipterus zonatus). It is one of the few butterflyfishes of the tropical eastern Pacific, a region with far fewer reef fish species than the Indo-Pacific. Pairs and small groups live in rocky areas close to shore, where adults feed on algae and small bottom-living invertebrates. That mixed diet makes it one of the easier butterflyfishes to feed in captivity, although it is seldom exported. Wild fish can reach 25 cm, though most are about half that.",
+      "care": "Suits a keeper with a mature fish-only tank of at least 450 litres, live rock to graze and open swimming room. Every specimen sold is wild-collected. Quarantine it against white spot, velvet and Brooklynella before it joins the display. The usual mistake is adding it to a reef tank, where it picks at corals and small invertebrates. Keep one, a pair, or a small group in a very large tank, with other peaceful fish.",
+      "feeding": "Feed three or four times a day: frozen mysis, brine shrimp and mixed frozen foods with algae, nori, flakes and pellets. It grazes algae and small animals from live rock between meals.",
+      "behaviour": "Peaceful and sociable: it lives in pairs or small groups in the wild and usually tolerates other fish. It nips at coral polyps, zoanthids, fanworms and small crustaceans, so it is not reef safe."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-três-faixas"
+      ],
+      "summary": "Peixe-borboleta do Pacífico oriental, de costões rochosos entre a Califórnia e o Peru; come algas e invertebrados e se adapta à comida de aquário.",
+      "description": "Nos costões rochosos do Pacífico oriental, de San Diego ao Peru e às Galápagos, este peixe-borboleta já foi registrado nadando em cardumes com o enxada-do-Pacífico (Chaetodipterus zonatus). É um dos poucos peixes-borboleta do Pacífico oriental tropical, uma região com bem menos espécies de peixes recifais que o Indo-Pacífico. Casais e pequenos grupos vivem em áreas rochosas perto da costa, onde os adultos comem algas e pequenos invertebrados do fundo. Essa dieta mista faz dele um dos peixes-borboleta mais fáceis de alimentar em cativeiro, embora seja pouco exportado. Exemplares selvagens podem chegar a 25 cm, mas a maioria tem cerca da metade disso.",
+      "care": "Para quem tem um aquário maduro só de peixes, com pelo menos 450 litros, rocha viva para beliscar e espaço livre para nadar. Todos os exemplares à venda são selvagens. Faça quarentena contra ictio, oodinium e Brooklynella antes de colocá-lo no aquário principal. O erro comum é colocá-lo em aquário de corais, onde belisca corais e pequenos invertebrados. Mantenha um, um casal ou um pequeno grupo em aquário bem grande, com outros peixes pacíficos.",
+      "feeding": "Alimente três ou quatro vezes por dia: mysis, artêmia e misturas congeladas com algas, nori, flocos e ração em grânulos. Entre as refeições belisca algas e pequenos animais da rocha viva.",
+      "behaviour": "Pacífico e sociável: vive em casais ou pequenos grupos na natureza e costuma tolerar outros peixes. Belisca pólipos de coral, zoantídeos, vermes-espanador e pequenos crustáceos, então não é seguro para aquário de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

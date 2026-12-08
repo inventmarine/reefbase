@@ -1,0 +1,94 @@
+{
+  "id": "chromis-nitida",
+  "profile": "curated",
+  "scientific_name": "Chromis nitida",
+  "authority": "(Whitley, 1928)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 273744,
+  "other_names": [
+    {
+      "name": "Yellowback Puller",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Shining Puller",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chromis"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Barrier Reef Chromis"
+      ],
+      "summary": "Schooling chromis found only off eastern Australia; peaceful, reef-safe and hardy, for a group in a tank with open midwater.",
+      "description": "Most chromis in the trade range across half an ocean, but this one lives along a single coastline: eastern Australia, from the Great Barrier Reef south to Lord Howe Island, well into subtropical water. Australian divers know it as the yellowback puller. Adults gather in small to large aggregations in midwater along the outer edges of coral-rich reefs, mostly between 8 and 25 m, while juveniles, and now and then adults, turn up in lagoons. That habit of hanging in open water and feeding on passing plankton is what makes it worth keeping: a small group adds steady movement to the space above the rockwork, and it ignores corals and invertebrates.",
+      "care": "Suits a beginner with a mature reef or fish-only tank of 150 litres or more and a long, open swimming area. Every fish sold is wild-collected; quarantine new arrivals, which can carry white spot or marine velvet. Keep five or more, ideally an odd number, introduced together, or a single fish. In small groups the strongest fish tend to wear the others down over the months until only one or two remain, so give the group space and plenty of rockwork to retreat into. Moderate to strong flow suits a fish that feeds on plankton carried by the current.",
+      "feeding": "Planktivore that takes prepared foods readily. Feed small amounts three to five times a day: small pellets, flake, and thawed frozen mysis, brine shrimp and mixed meaty foods. Food carried through the middle of the tank by the flow reaches it best.",
+      "behaviour": "Peaceful with tankmates, corals and invertebrates. Group members keep a rank order, and dominant fish chase subordinates, more so in a small group or a crowded tank. Breeding follows the usual chromis pattern: pairs form, the eggs are laid on the bottom and stick there, and the male guards and fans them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chromis barrier reef"
+      ],
+      "summary": "Chromis de cardume que só existe no leste da Austrália; pacífico, seguro para reef e resistente, para um grupo com espaço livre na coluna d'água.",
+      "description": "A maioria dos chromis do comércio se espalha por meio oceano, mas este vive ao longo de um único litoral: o leste da Austrália, da Grande Barreira de Corais ao sul até a ilha Lord Howe, já em águas subtropicais. Os mergulhadores australianos o chamam de yellowback puller. Os adultos se reúnem em grupos pequenos ou grandes na meia-água, junto às bordas externas de recifes ricos em corais, quase sempre entre 8 e 25 m, enquanto os jovens, e às vezes adultos, aparecem em lagoas. É esse hábito de ficar na água aberta pegando plâncton que passa que faz valer a pena mantê-lo: um pequeno grupo dá movimento constante ao espaço acima das rochas, e ele ignora corais e invertebrados.",
+      "care": "Indicado para iniciantes com um aquário marinho maduro, reef ou só de peixes, a partir de 150 litros, com uma área longa e livre para nadar. Todos os exemplares à venda são selvagens; faça quarentena dos recém-chegados, que podem trazer ictio ou oodínio. Mantenha cinco ou mais, de preferência em número ímpar, colocados juntos, ou um peixe só. Em grupos pequenos os mais fortes costumam desgastar os outros ao longo dos meses até sobrarem um ou dois, então dê espaço ao grupo e bastante rocha para se esconder. Correnteza de moderada a forte combina com um peixe que se alimenta do plâncton trazido pela água.",
+      "feeding": "Planctívoro que aceita ração com facilidade. Alimente com pouca quantidade de três a cinco vezes ao dia: grânulos pequenos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. A comida levada pela correnteza pelo meio do aquário é a que chega melhor até ele.",
+      "behaviour": "Pacífico com os colegas de aquário, corais e invertebrados. Os membros do grupo mantêm uma ordem de dominância, e os dominantes perseguem os subordinados, mais ainda em grupo pequeno ou aquário lotado. A reprodução segue o padrão dos chromis: formam-se casais, os ovos são postos no fundo e ficam grudados, e o macho os vigia e abana."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
