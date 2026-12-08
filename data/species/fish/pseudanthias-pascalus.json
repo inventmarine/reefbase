@@ -93,5 +93,25 @@
       "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Os grupos formam um harém com um macho e várias fêmeas e, como nos outros anthias, todos começam como fêmeas, e a dominante vira macho quando falta um. Machos brigam entre si em aquários de tamanho doméstico. Peixes lentos e tímidos não são problema, mas companheiros afobados na hora da comida podem deixá-lo com fome. Não é reproduzido em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "pseudanthias-pascalus-hero-01",
+      "role": "hero",
+      "file": "media/pseudanthias-pascalus/hero-01-ed7558fd.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Male amethyst anthias swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Macho de anthias pascalus nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

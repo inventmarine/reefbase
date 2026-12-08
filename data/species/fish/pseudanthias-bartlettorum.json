@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. Os grupos são haréns com um macho; todos começam como fêmeas e, quando o macho some, a fêmea dominante assume o lugar dele em poucas semanas. Machos brigam entre si em aquários de tamanho doméstico. Não é reproduzido em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "pseudanthias-bartlettorum-hero-01",
+      "role": "hero",
+      "file": "media/pseudanthias-bartlettorum/hero-01-a6dcccd2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Male Bartlett's anthias swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Macho de anthias bartlettorum nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }

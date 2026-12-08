@@ -108,5 +108,25 @@
       "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. Os grupos são haréns de um macho e várias fêmeas; todos começam como fêmeas, e a fêmea dominante muda de sexo quando o grupo fica sem macho. Machos são agressivos entre si em aquários domésticos. Peixes rápidos na comida e companheiros briguentos o deixam escondido e com fome. Não é reproduzido em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-08",
+  "media": [
+    {
+      "id": "mirolabrichthys-tuka-hero-01",
+      "role": "hero",
+      "file": "media/mirolabrichthys-tuka/hero-01-d729d815.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Male purple queen anthias swimming in open water in front of live rock covered in purple coralline algae in a reef aquarium.",
+        "pt-BR": "Macho de anthias purple queen nadando em água aberta diante de rochas vivas cobertas de alga coralina roxa em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "catalog-hero-v2",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ]
 }
