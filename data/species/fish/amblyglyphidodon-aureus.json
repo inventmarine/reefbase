@@ -1,0 +1,102 @@
+{
+  "id": "amblyglyphidodon-aureus",
+  "profile": "curated",
+  "scientific_name": "Amblyglyphidodon aureus",
+  "authority": "(Cuvier, 1830)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 277595,
+  "other_names": [
+    {
+      "name": "Yellow Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Sergeant",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amblyglyphidodon"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Damselfish"
+      ],
+      "summary": "Hardy plankton-picking damsel of steep outer reefs; calm when small, more territorial as it grows to about 13 cm.",
+      "description": "The golden damselfish is a fish of gorgonian forests: it lays its eggs on the dead branches of gorgonians and sea whips and guards them there. It lives on steep outer reef slopes and channel walls, usually in current-swept places rich in gorgonians and black corals, from the surface to about 60 metres, and the juveniles shelter in small groups among large sea fans. It feeds on zooplankton in the water column, alone or in small groups. Its range runs from the Andaman Sea and Christmas Island to Fiji and Tonga, north to the Ryukyu Islands and south to the Rowley Shoals and New Caledonia. For keepers it is a robust damsel that spends its time in open water. It can be confused with the Ternate damselfish.",
+      "care": "An easy, hardy fish for a tank of 200 litres or more with good water movement and open swimming space above the rockwork. All fish sold are wild-collected. The usual surprise is its size: shop fish are small, but it grows to about 13 centimetres and becomes more territorial with age. Keep one per tank unless the tank is large enough for separate territories, and add it after smaller, more peaceful fish. It does not harm corals or invertebrates.",
+      "feeding": "A plankton feeder that accepts prepared food readily. Give small portions three or four times a day: thawed frozen mysis, brine shrimp and mixed meaty foods, small pellets and flake, plus some nori or an algae-based food.",
+      "behaviour": "Fairly peaceful as a juvenile and increasingly assertive as an adult, mainly toward other damsels and fish of similar shape. In the wild it is solitary or lives in small groups. Pairs spawn on gorgonian branches, and the male guards and fans the eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela aureus"
+      ],
+      "summary": "Donzela resistente, que cata plâncton em paredões externos do recife; calma quando pequena, mais territorial ao crescer até uns 13 cm.",
+      "description": "A donzela aureus é um peixe de florestas de gorgônias: põe os ovos nos galhos mortos de gorgônias e chicotes-do-mar e os guarda ali. Vive em paredões externos do recife e paredes de canais, geralmente em lugares com correnteza e muitas gorgônias e corais negros, da superfície até uns 60 metros, e os filhotes se abrigam em pequenos grupos entre grandes leques-do-mar. Come zooplâncton na coluna d'água, sozinha ou em pequenos grupos. Ocorre do mar de Andamão e da Ilha Christmas até Fiji e Tonga, ao norte até as Ilhas Ryukyu e ao sul até os recifes Rowley Shoals e a Nova Caledônia. Para o aquarista é uma donzela robusta, que passa o tempo na meia-água. Pode ser confundida com a donzela ternatensis.",
+      "care": "Peixe fácil e resistente para aquários a partir de 200 litros, com boa circulação e espaço livre para nadar acima da rocha. Todos os exemplares à venda são selvagens. A surpresa mais comum é o tamanho: na loja é pequena, mas chega a uns 13 centímetros e fica mais territorial com a idade. Mantenha uma por aquário, a não ser que haja espaço para territórios separados, e coloque-a depois dos peixes menores e mais pacíficos. Não mexe com corais nem invertebrados.",
+      "feeding": "Come plâncton e aceita ração com facilidade. Ofereça porções pequenas três ou quatro vezes ao dia: mysis, artêmia e mix carnívoro congelados e descongelados, grânulos pequenos e flocos, e um pouco de nori ou ração com algas.",
+      "behaviour": "Bastante pacífica quando jovem e cada vez mais assertiva quando adulta, sobretudo com outras donzelas e peixes de formato parecido. Na natureza vive sozinha ou em pequenos grupos. Os casais desovam em galhos de gorgônia, e o macho guarda e ventila os ovos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

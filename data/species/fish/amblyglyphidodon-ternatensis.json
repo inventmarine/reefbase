@@ -1,0 +1,102 @@
+{
+  "id": "amblyglyphidodon-ternatensis",
+  "profile": "curated",
+  "scientific_name": "Amblyglyphidodon ternatensis",
+  "authority": "(Bleeker, 1853)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 277601,
+  "other_names": [
+    {
+      "name": "Ternate Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ternate Chromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lemon Chromis",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amblyglyphidodon"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ternate Damselfish"
+      ],
+      "summary": "Hardy, mid-water damsel from sheltered coral reefs that lives in groups; breeding pairs claim a patch of reef and may clear coral to nest.",
+      "description": "The IUCN lists the Ternate damselfish as Vulnerable, based on a decline in its numbers and in the quality of its coral-rich habitat. It lives on sheltered coastal reefs, over thickets of staghorn coral and algae down to about 15 metres, from Indonesia to the Solomon Islands, north to the Ryukyu Islands and east to Palau, where it mixes with the staghorn damselfish around the rock islands. It spawns in groups: each pair claims a small section of reef, uses dead coral branches as a nest, lays its eggs on a patch it has cleared and guards them. For keepers it is a hardy, active fish that spends its time in open water above the rockwork, and it seldom turns on unrelated tankmates while young. It can be confused with the golden damselfish.",
+      "care": "An easy fish for a tank of 200 litres or more with branching rockwork and open water. All fish sold are wild-collected and it is seen only occasionally. The thing that most often goes wrong is underestimating its adult size: it reaches about 12 centimetres and becomes more territorial with age. Keep one, or a group in a large tank, so that aggression is spread out. A breeding pair may clear a patch of living coral tissue to lay eggs, so provide rubble or dead coral skeleton they can use instead.",
+      "feeding": "A plankton feeder that also takes algae. Feed small portions three or four times a day: thawed frozen mysis, brine shrimp and mixed meaty foods, fine pellets and flake, with some nori or algae-based food.",
+      "behaviour": "Peaceful with most fish while young, more assertive toward its own kind and similar damselfish as it matures. In the wild it lives in groups, and pairs defend only the small patch of reef around their nest. Males guard and fan the eggs until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela ternatensis"
+      ],
+      "summary": "Donzela resistente de meia-água, de recifes de coral abrigados, que vive em grupos; casais em desova tomam um trecho de recife e podem limpar coral.",
+      "description": "A IUCN classifica a donzela ternatensis como Vulnerável, com base no declínio da população e da qualidade do seu habitat rico em coral. Vive em recifes costeiros abrigados, sobre moitas de coral chifre-de-veado e algas até uns 15 metros, da Indonésia às Ilhas Salomão, ao norte até as Ilhas Ryukyu e a leste até Palau, onde se mistura com a donzela staghorn em volta das ilhas de rocha. A desova é em grupo: cada casal toma um pequeno trecho do recife, usa galhos de coral morto como ninho, põe os ovos numa área que limpou e os guarda. Para o aquarista é um peixe resistente e ativo, que passa o tempo na meia-água acima da rocha e, quando jovem, raramente implica com outros peixes. Pode ser confundida com a donzela aureus.",
+      "care": "Peixe fácil para aquários a partir de 200 litros, com rochas ramificadas e água livre. Todos os exemplares à venda são selvagens, e ela aparece só de vez em quando. O erro mais comum é subestimar o tamanho adulto: chega a uns 12 centímetros e fica mais territorial com a idade. Mantenha uma só, ou um grupo em aquário grande, para dividir a agressividade. Um casal em desova pode limpar um trecho de tecido de coral vivo para pôr os ovos, então ofereça cascalho ou esqueleto de coral morto que eles possam usar no lugar.",
+      "feeding": "Come plâncton e também algas. Ofereça porções pequenas três ou quatro vezes ao dia: mysis, artêmia e mix carnívoro congelados e descongelados, ração fina em grânulos e flocos, e um pouco de nori ou ração com algas.",
+      "behaviour": "Pacífica com a maioria dos peixes quando jovem, mais assertiva com a própria espécie e com donzelas parecidas depois de adulta. Na natureza vive em grupos, e os casais defendem só o pequeno trecho em volta do ninho. Os machos guardam e ventilam os ovos até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

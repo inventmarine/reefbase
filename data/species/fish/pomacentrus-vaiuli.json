@@ -1,0 +1,100 @@
+{
+  "id": "pomacentrus-vaiuli",
+  "profile": "curated",
+  "scientific_name": "Pomacentrus vaiuli",
+  "authority": "Jordan & Seale, 1906",
+  "rank": "species",
+  "worms_aphia_id": 277176,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Ocellate Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Princess Damsel",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacentrus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Princess Damselfish"
+      ],
+      "summary": "A solitary Pacific damsel that claims its own patch of coral and rubble; hardy and reef safe, but it turns pushy as it matures.",
+      "description": "Where many damselfish crowd together over a coral head, the princess damsel is a loner: each adult keeps to its own stretch of mixed coral and rubble, from the lower surge zone of lagoons and seaward reefs down to about 40 metres. That independent streak is what a reef keeper buys along with a sturdy, inexpensive fish that eats almost anything and leaves corals alone. It ranges across the western and central Pacific, from the Moluccas to Samoa, north to the Izu Islands of Japan and south to New Caledonia, and reaches the eastern Indian Ocean at the Rowley Shoals and Ningaloo Reef. In the wild it grazes filamentous algae and picks off small invertebrates. Several colour forms are known from different parts of its range. It is often confused with the speckled damselfish and other small Pomacentrus species.",
+      "care": "A good fish for beginners who plan the stocking around it. One adult needs a cycled tank of at least 120 litres with plenty of rockwork and several caves, so that other fish can get out of its sight. All fish sold are wild-collected. Keep a single princess damsel unless the tank is large enough for separate territories, and add it after the more peaceful fish have settled. The usual mistake is to buy a small, mild juvenile as a first fish: it grows bolder, and fish added later may be chased away from food and shelter. Choose tankmates of similar size or larger that can hold their own.",
+      "feeding": "An omnivore that takes prepared food from the start. Feed small portions two or three times a day: marine flake or small pellets with spirulina, thawed mysis, brine shrimp and mixed frozen foods, plus some nori. It also grazes the film algae on the rockwork.",
+      "behaviour": "Territorial and increasingly aggressive with age. It defends a home cave and the rock around it, and other damselfish and fish of similar shape suffer most. It does not harm corals and ignores ornamental shrimp and snails of reasonable size. Pairs form only to breed: the eggs are laid on hard ground, and the male guards and fans them until they hatch, becoming even more defensive meanwhile."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela vaiuli"
+      ],
+      "summary": "Donzela do Pacífico que vive sozinha num pedaço de coral e cascalho; resistente e reef safe, mas fica briguenta quando adulta.",
+      "description": "Enquanto muitas donzelas vivem em grupo sobre uma cabeça de coral, a donzela vaiuli é solitária: cada adulto ocupa seu próprio trecho de coral misturado com cascalho, da zona de arrebentação das lagoas e recifes externos até uns 40 metros. É esse jeito independente que vem junto com um peixe robusto, barato, que come de quase tudo e não mexe com corais. Ocorre no oeste e centro do Pacífico, das Molucas a Samoa, ao norte até as ilhas Izu, no Japão, e ao sul até a Nova Caledônia, e chega ao leste do oceano Índico nos recifes de Rowley Shoals e Ningaloo. Na natureza pasta algas filamentosas e caça pequenos invertebrados. Há várias formas de cor em diferentes partes da sua distribuição. É muito confundida com a donzela bankanensis (speckled damsel) e outras Pomacentrus pequenas.",
+      "care": "Boa para iniciantes que planejam a lista de peixes em torno dela. Um adulto precisa de um aquário marinho ciclado de pelo menos 120 litros, com bastante rocha e várias tocas, para que os outros peixes possam sair do campo de visão dela. Todos os exemplares à venda são selvagens. Mantenha só uma, a não ser que o aquário seja grande o bastante para territórios separados, e coloque-a depois que os peixes mais pacíficos estiverem adaptados. O erro comum é comprar um filhote pequeno e manso como primeiro peixe: ele fica mais ousado, e os peixes que chegam depois podem ser afastados da comida e das tocas. Escolha companheiros do mesmo tamanho ou maiores, que saibam se defender.",
+      "feeding": "Onívora, aceita ração desde o início. Ofereça porções pequenas duas ou três vezes ao dia: ração em flocos ou grânulos pequenos com spirulina, mysis, artêmia e mix congelado descongelados, e um pouco de nori. Também cata as algas que crescem na rocha.",
+      "behaviour": "Territorial e mais agressiva com a idade. Defende uma toca e a rocha em volta, e outras donzelas e peixes de formato parecido são os que mais sofrem. Não faz mal a corais e ignora camarões ornamentais e caramujos de bom tamanho. Os casais se formam só para a desova: os ovos ficam presos em fundo duro, e o macho os guarda e ventila até a eclosão, ficando ainda mais defensivo nesse período."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

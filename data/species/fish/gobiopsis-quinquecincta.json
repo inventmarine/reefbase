@@ -1,0 +1,91 @@
+{
+  "id": "gobiopsis-quinquecincta",
+  "profile": "curated",
+  "scientific_name": "Gobiopsis quinquecincta",
+  "authority": "(Smith, 1931)",
+  "rank": "species",
+  "worms_aphia_id": 277790,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Fiveband Barbelgoby",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gobiopsis"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Jaguar Goby"
+      ],
+      "summary": "Tiny goby of shallow sand and rubble flats near reefs, suited to a calm nano reef with live rock, small tankmates and fine meaty foods.",
+      "description": "At around 3 cm when fully grown, this is a goby for close viewing, and it turns up in the trade only now and then. It belongs to the barbelgobies, the genus Gobiopsis, and its scientific name means five-banded. In the wild it lives on sand and rubble next to reefs in shallow water, from the surface down to about 10 metres, and it has been recorded from India and Sri Lanka through Thailand and Malaysia to the Philippines, Taiwan and southern Japan. Little else is published about its life in the wild. In the aquarium it stays near the bottom among rubble and crevices, so it shows best in a small tank where it is not lost among larger fish.",
+      "care": "Suits a peaceful nano or small reef of 75 litres or more with live rock, rubble and a sand bed. Every fish sold is wild-collected. Its size is the main risk: larger fish can eat it or take all the food, so keep it only with small, calm tankmates and make sure fine food reaches the bottom. Keep one, or several only in a tank with enough rubble for each fish to claim its own spot, as it can be territorial with its own kind. A lid is recommended.",
+      "feeding": "A small carnivore. Offer fine frozen foods such as mysis, brine shrimp and mixed meaty foods, and copepods, at least twice a day, letting them sink near its shelter. A tank with a healthy population of copepods and other small crustaceans gives it something to hunt between meals.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. It keeps to the bottom close to cover and darts into a crevice when disturbed. It may be territorial with its own kind, especially in a small tank or when crowded."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Jaguar Goby"
+      ],
+      "summary": "Góbio minúsculo de fundos rasos de areia e cascalho junto aos recifes, para um nano reef calmo com rocha viva, companheiros pequenos e comida fina.",
+      "description": "Com cerca de 3 cm quando adulto, é um góbio para ser observado de perto, e só aparece no comércio de vez em quando. Pertence ao gênero Gobiopsis, dos chamados barbelgobies, e o nome científico significa cinco faixas. Na natureza vive em areia e cascalho ao lado de recifes, em água rasa, da superfície até uns 10 metros, e há registros da Índia e do Sri Lanka, passando pela Tailândia e a Malásia, até as Filipinas, Taiwan e o sul do Japão. Pouco mais se publicou sobre sua vida na natureza. No aquário fica perto do fundo, entre o cascalho e as frestas, então se mostra melhor num aquário pequeno, onde não some entre peixes maiores.",
+      "care": "Indicado para um nano ou reef pequeno e pacífico, de 75 litros ou mais, com rocha viva, cascalho e areia. Todos os exemplares à venda são selvagens. O maior risco é o tamanho: peixes maiores podem comê-lo ou pegar toda a comida, então mantenha-o só com companheiros pequenos e calmos e garanta que comida fina chegue ao fundo. Mantenha um, ou vários só num aquário com cascalho suficiente para cada peixe ter o seu canto, pois pode ser territorial com os da mesma espécie. Recomenda-se tampa.",
+      "feeding": "Pequeno carnívoro. Ofereça congelados finos, como mysis, artêmia e mix carnívoro, e copépodes, pelo menos duas vezes ao dia, deixando a comida afundar perto do abrigo. Um aquário com boa população de copépodes e outros microcrustáceos dá a ele o que caçar entre as refeições.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. Fica no fundo, perto de abrigo, e se enfia numa fresta quando é incomodado. Pode ser territorial com os da mesma espécie, principalmente num aquário pequeno ou cheio."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

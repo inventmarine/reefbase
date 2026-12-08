@@ -1,0 +1,109 @@
+{
+  "id": "microspathodon-chrysurus",
+  "profile": "curated",
+  "scientific_name": "Microspathodon chrysurus",
+  "authority": "(Cuvier, 1830)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 281571,
+  "other_names": [
+    {
+      "name": "Yellowtail Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Jewelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowtail Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Donzela jewel",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Microspathodon"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Jewel Damselfish"
+      ],
+      "summary": "Tough Atlantic damsel that grows to about 15 cm and becomes a bully; juveniles live among fire coral and adults graze algae.",
+      "description": "Juveniles of this damselfish shelter among the branches of fire coral and now and then pick parasites off other fish; the adults leave that life behind and become territorial algae grazers. Young and adult fish differ so much that they were once thought to be different species. It is a western Atlantic fish, from southern Florida and Bermuda through the Caribbean to Brazil, found mostly in very shallow water near the top of the outer reef, where there are caves, holes and plenty of fire coral. Adults feed mainly on algae, with some fire coral polyps and small invertebrates; males prepare nests on dead coral, spawn around sunrise and guard the eggs until they hatch about six days later. For keepers it is a hardy, active fish for a large, robust community.",
+      "care": "An easy fish to keep alive, but not an easy fish to live with: it needs a tank of 300 litres or more with plenty of caves, and robust tankmates. All fish sold are wild-collected. The common mistake is buying a small juvenile for a community of small fish; it reaches about 15 centimetres (up to 21 in the wild) and takes over the rockwork. Keep only one per tank and add it last. It may nip at coral polyps, so it suits a fish-only tank or a reef with tough corals better than a mixed reef.",
+      "feeding": "A grazer that needs plant matter every day. Feed two or three times a day: nori or other marine algae, algae-based pellets and flake, plus some thawed frozen mysis and mixed meaty foods. It also grazes algae growing on the rock.",
+      "behaviour": "Aggressive, and more so with age. Adults defend a feeding territory and drive off other grazers, using their size to win, and they do not tolerate another of their kind. Males clean a nest on dead coral and guard the eggs; they sometimes eat a whole clutch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela jewel"
+      ],
+      "summary": "Donzela atlântica dura na queda, que chega a uns 15 cm e vira valentona; os jovens vivem no coral-de-fogo e os adultos pastam algas.",
+      "description": "Os jovens desta donzela se abrigam entre os galhos do coral-de-fogo e de vez em quando catam parasitas de outros peixes; os adultos deixam essa vida para trás e viram pastadores de algas territoriais. Jovens e adultos são tão diferentes que já foram considerados espécies distintas. É um peixe do Atlântico ocidental, do sul da Flórida e das Bermudas, pelo Caribe, até o Brasil, encontrado principalmente em água muito rasa perto do topo do recife externo, onde há tocas, buracos e muito coral-de-fogo. Os adultos comem sobretudo algas, com alguns pólipos de coral-de-fogo e pequenos invertebrados; os machos preparam ninhos em coral morto, desovam ao nascer do sol e guardam os ovos até a eclosão, uns seis dias depois. Para o aquarista é um peixe resistente e ativo para uma comunidade grande e robusta.",
+      "care": "Fácil de manter viva, mas não fácil de conviver: precisa de um aquário de 300 litros ou mais, com muitas tocas, e de companheiros robustos. Todos os exemplares à venda são selvagens. O erro comum é comprar um filhote pequeno para uma comunidade de peixes pequenos; ela chega a uns 15 centímetros (até 21 na natureza) e toma conta da rocha. Mantenha só uma por aquário e coloque-a por último. Pode beliscar pólipos de coral, então combina mais com um aquário só de peixes ou um reef com corais resistentes do que com um reef misto.",
+      "feeding": "Pastadora que precisa de vegetal todo dia. Alimente duas ou três vezes ao dia: nori ou outras algas marinhas, ração em grânulos e flocos com algas, e um pouco de mysis e mix carnívoro congelados e descongelados. Também pasta as algas que crescem na rocha.",
+      "behaviour": "Agressiva, e mais ainda com a idade. Os adultos defendem um território de alimentação e expulsam outros pastadores usando o tamanho, e não toleram outro da mesma espécie. Os machos limpam um ninho em coral morto e guardam os ovos; às vezes comem a postura inteira."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pomacentrus-alleni",
+  "profile": "curated",
+  "scientific_name": "Pomacentrus alleni",
+  "authority": "Burgess, 1981",
+  "rank": "species",
+  "worms_aphia_id": 277131,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Andaman Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Allen's Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Donzela Neon Blue Alleni",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacentrus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Allen's Damselfish"
+      ],
+      "summary": "A slender blue damsel from the Andaman Sea, named after the damselfish expert Gerald Allen; hardy, but territorial as it matures.",
+      "description": "The species carries the name of Gerald R. Allen, the ichthyologist of the Western Australian Museum known for his work on damselfishes, including the book Damselfishes of the World. Its own range is small: it is known from the Similan Islands of Thailand in the Andaman Sea, with reports from Indonesia. There it lives over rubble and dead reef on outer slopes and inshore areas at about 3 to 15 metres, usually in small groups along the edge where reef meets sand. It reaches the aquarium trade only occasionally. For reef keepers it is a small, lively damsel that eats prepared food from the start and leaves corals and invertebrates alone. It is easily confused with the neon damselfish, which shares the same trade names.",
+      "care": "Suits beginners with a cycled reef or fish-only tank of 100 litres or more and rock with hiding places. Every specimen sold is wild-collected. Keep one, or a small group added at the same time to a larger tank; fish added one by one later are attacked. The usual mistake is stocking it with small, peaceful fish that arrive after it has claimed its patch. Its tankmates should be of similar size and able to hold their own.",
+      "feeding": "Takes prepared food readily. Give small portions two or three times a day: marine flake, small pellets, thawed frozen mysis, brine shrimp and mixed meaty foods, with some nori or an algae-based food.",
+      "behaviour": "Active in open water near the rock, retreating into crevices when threatened. It is territorial towards its own species and similar blue damsels and grows more assertive with age. It does not harm corals or ornamental invertebrates. Pairs spawn on a hard surface and the male guards and fans the eggs until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela alleni"
+      ],
+      "summary": "Donzela azul e esguia do mar de Andamão, batizada em homenagem a Gerald Allen, especialista em donzelas; resistente, mas territorial ao amadurecer.",
+      "description": "A espécie leva o nome de Gerald R. Allen, ictiólogo do Museu da Austrália Ocidental conhecido pelo trabalho sobre donzelas, incluindo o livro Damselfishes of the World. A distribuição dela é pequena: é conhecida das ilhas Similan, na Tailândia, no mar de Andamão, com registros na Indonésia. Lá vive sobre cascalho e recife morto em encostas externas e áreas costeiras, entre uns 3 e 15 metros, geralmente em pequenos grupos na borda onde o recife encontra a areia. Aparece só de vez em quando no comércio de aquário. Para o aquarista é uma donzela pequena e viva, que come ração desde o começo e não mexe com corais nem invertebrados. É fácil confundi-la com a donzela neon, vendida com os mesmos nomes comerciais.",
+      "care": "Serve para iniciantes com aquário marinho ciclado, reef ou só de peixes, a partir de 100 litros, com rochas e esconderijos. Todos os exemplares à venda são selvagens. Mantenha uma, ou um pequeno grupo colocado de uma vez num aquário maior; peixes colocados um a um depois são atacados. O erro mais comum é colocar peixes pequenos e pacíficos depois que ela já tomou seu canto. Os companheiros devem ser do mesmo porte e capazes de se defender.",
+      "feeding": "Aceita ração com facilidade. Dê porções pequenas duas ou três vezes ao dia: ração em flocos, grânulos pequenos, mysis, artêmia e mix carnívoro congelados e descongelados, com um pouco de nori ou ração à base de algas.",
+      "behaviour": "Nada ativa na água aberta perto da rocha e se esconde nas fendas quando ameaçada. É territorial com outras da mesma espécie e com donzelas azuis parecidas, e fica mais firme com a idade. Não faz mal a corais nem a invertebrados ornamentais. O casal desova numa superfície dura e o macho guarda e ventila os ovos até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

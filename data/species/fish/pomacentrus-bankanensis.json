@@ -1,0 +1,100 @@
+{
+  "id": "pomacentrus-bankanensis",
+  "profile": "curated",
+  "scientific_name": "Pomacentrus bankanensis",
+  "authority": "Bleeker, 1854",
+  "rank": "species",
+  "worms_aphia_id": 212966,
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Speckled Damsel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fire Damsel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pomacentrus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Speckled Damselfish"
+      ],
+      "summary": "A hardy western Pacific damsel of rubble and rock that snaps plankton from the water; reef safe, territorial and best kept singly or as a pair.",
+      "description": "The speckled damselfish lives on coarse rubble and rock rather than among live coral, and much of its food drifts past: in the wild it eats copepods, isopods and pelagic tunicates, and only picks at algae when the chance arises. It is usually sold small, and it changes a good deal as it grows, so the adult it becomes is worth knowing before purchase. It lives across the western Pacific, from Christmas Island in the eastern Indian Ocean to Fiji and Tonga, north to southern Japan and south to the Great Barrier Reef and New Caledonia, on lagoons, reef flats, passages and outer slopes from the surface to about 30 metres. Adults live alone or in small groups. It is often confused with the princess damselfish.",
+      "care": "Easy and hardy, suited to a first reef. One adult needs a cycled tank of 120 litres or more with rubble, rock and caves. All fish sold are wild-collected. Keep one, or a pair introduced at the same time; two adults added at different times are likely to fight. Add it after the more peaceful fish. The common mistake is to judge it by the small juvenile: it becomes more territorial as it matures and can push later arrivals away from shelter.",
+      "feeding": "Feeds readily on prepared food. Give small meals two or three times a day, with an emphasis on meaty plankton-sized food: thawed mysis, brine shrimp and mixed frozen foods, plus flake or small pellets and some algae-based food or nori.",
+      "behaviour": "Semi-aggressive and territorial around its chosen rock, more so with age. Its own kind and other small damsels are its main targets. It is safe with corals and with ornamental shrimp and snails. As in other Pomacentrus, a pair spawns on hard ground and the male guards and aerates the eggs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela bankanensis"
+      ],
+      "summary": "Donzela resistente do oeste do Pacífico, de cascalho e rocha, que caça plâncton na água; reef safe, territorial, melhor sozinha ou em casal.",
+      "description": "A donzela bankanensis vive sobre cascalho grosso e rocha, e não entre coral vivo, e boa parte da sua comida vem com a corrente: na natureza come copépodes, isópodes e tunicados pelágicos, e só belisca algas quando aparece a oportunidade. Costuma ser vendida pequena, e muda bastante ao crescer, então vale conhecer o adulto antes de comprar. Ocorre em todo o oeste do Pacífico, da ilha Christmas, no leste do oceano Índico, até Fiji e Tonga, ao norte até o sul do Japão e ao sul até a Grande Barreira de Corais e a Nova Caledônia, em lagoas, platôs de recife, canais e encostas externas, da superfície até uns 30 metros. Os adultos vivem sozinhos ou em grupos pequenos. É muito confundida com a donzela vaiuli (princess damsel).",
+      "care": "Fácil e resistente, serve para um primeiro aquário reef. Um adulto precisa de um aquário marinho ciclado a partir de 120 litros, com cascalho, rocha e tocas. Todos os exemplares à venda são selvagens. Mantenha uma só, ou um casal colocado ao mesmo tempo; dois adultos colocados em momentos diferentes tendem a brigar. Coloque-a depois dos peixes mais pacíficos. O erro comum é julgá-la pelo filhote pequeno: ela fica mais territorial ao amadurecer e pode afastar os peixes que chegam depois das tocas.",
+      "feeding": "Aceita ração com facilidade. Dê refeições pequenas duas ou três vezes ao dia, com ênfase em alimentos carnívoros do tamanho de plâncton: mysis, artêmia e mix congelado descongelados, além de ração em flocos ou grânulos pequenos e um pouco de ração com algas ou nori.",
+      "behaviour": "Semiagressiva e territorial em volta da rocha que escolhe, mais ainda com a idade. Outras da mesma espécie e donzelas pequenas são os alvos principais. É segura com corais e com camarões e caramujos ornamentais. Como em outras Pomacentrus, o casal desova em fundo duro e o macho guarda e ventila os ovos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "lythrypnus-zebra",
+  "profile": "curated",
+  "scientific_name": "Lythrypnus zebra",
+  "authority": "(Gilbert, 1890)",
+  "rank": "species",
+  "worms_aphia_id": 281472,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Zebra Catalina Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Manybanded Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lythrypnus"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "water": {
+      "temp_c": {
+        "min": 20,
+        "max": 24
+      }
+    },
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Zebra Goby"
+      ],
+      "summary": "Small, short-lived goby from cool rocky reefs of California and Mexico; it needs a cooled aquarium and spends much of its time in crevices.",
+      "description": "This goby lives fast: the oldest one on record was a year old, so even a well-kept fish has a short life in the aquarium. It comes from the rocky reefs of the eastern Pacific, from Carmel Bay in central California south to Clarión Island off Mexico, where it lives in caves and crevices from the intertidal zone down to almost 100 metres, often alongside its relative the Catalina goby, Lythrypnus dalli. Like the Catalina goby, each fish carries both male and female tissue, and the male guards the eggs, which are laid on the roof of a shelter. It is the more secretive of the two, keeping to crevices or the spines of sea urchins, and it reaches the trade less often. For the aquarium it is a subtropical fish, not a tropical one.",
+      "care": "For keepers willing to run a cooled tank of 75 litres or more at about 20–24 °C, with plenty of rock, small caves and crevices. Every fish sold is wild-collected. Warm tropical water shortens its already short life, so plan the cooling before buying. It can be kept singly or as a small group in a tank with enough hiding places; crowded fish quarrel. Keep tankmates small and peaceful, and use a lid.",
+      "feeding": "A small carnivore. Offer fine meaty foods such as mysis, enriched brine shrimp, mixed frozen foods and copepods twice a day, close to its shelter. It takes most small frozen foods readily.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates. Shy at first, it spends much of its time in crevices and darts out to feed. Members of its own kind quarrel when kept crowded in a small tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Zebra Goby"
+      ],
+      "summary": "Góbio pequeno e de vida curta, de recifes rochosos frios da Califórnia e do México; precisa de aquário resfriado e passa muito tempo nas frestas.",
+      "description": "Este góbio vive depressa: o mais velho já registrado tinha um ano, então mesmo um peixe bem cuidado tem vida curta no aquário. Vem dos recifes rochosos do Pacífico oriental, da baía de Carmel, no centro da Califórnia, até a ilha Clarión, no México, onde vive em tocas e frestas da zona entremarés até quase 100 metros, muitas vezes ao lado do parente Catalina goby, Lythrypnus dalli. Como o Catalina goby, cada peixe tem tecido masculino e feminino, e o macho vigia os ovos, que ficam grudados no teto de um abrigo. É o mais discreto dos dois, escondido em frestas ou entre os espinhos de ouriços, e aparece menos no comércio. Para o aquário é um peixe subtropical, não tropical.",
+      "care": "Para quem se dispõe a manter um aquário resfriado de 75 litros ou mais, a cerca de 20–24 °C, com bastante rocha, tocas pequenas e frestas. Todos os exemplares à venda são selvagens. Água tropical quente encurta uma vida que já é curta, então planeje o resfriamento antes de comprar. Pode ficar sozinho ou em pequeno grupo num aquário com esconderijos suficientes; peixes apertados brigam. Escolha companheiros pequenos e pacíficos e use tampa.",
+      "feeding": "Pequeno carnívoro. Ofereça alimentos carnívoros finos, como mysis, artêmia enriquecida, mix congelado e copépodes, duas vezes ao dia, perto do abrigo. Aceita bem a maioria dos congelados pequenos.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. Tímido no início, passa boa parte do tempo nas frestas e sai rápido para comer. Os da mesma espécie brigam quando ficam apertados num aquário pequeno."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
