@@ -1,0 +1,98 @@
+{
+  "id": "eviota-nigriventris",
+  "profile": "curated",
+  "scientific_name": "Eviota nigriventris",
+  "authority": "Giltay, 1933",
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Redbelly Dwarfgoby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Neon Eviota",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red Neon Eviota Goby",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 219457,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Eviota"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "copepods",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Neon Eviota Goby"
+      ],
+      "summary": "A tiny, peaceful dwarf goby that lives in groups among branching corals; it suits a mature nano reef with small, calm tankmates and frequent small meals.",
+      "description": "In the wild this dwarf goby lives in small groups tucked among the branches of Acropora and other branching or encrusting corals, on lagoon reefs from about 10 metres down. Its identity has only recently been sorted out. In 2014 David Greenfield and Luke Tornabene redescribed the species and described a similar new species from Papua New Guinea, Eviota brahmi. FishBase now treats it as certainly known only from Indonesia, and older records from Australia, the Philippines, Palau and Japan still need genetic confirmation. For reef keepers it is small enough to live inside a coral colony, which makes it a good match for a peaceful nano reef. Like its relatives it is probably short-lived; a related dwarf goby, Eviota sigillata, lives no more than about eight weeks.",
+      "care": "For a keeper with an established, peaceful nano or reef tank of 75 litres or more. Every fish sold is collected from the wild. A reef with branching stony corals or similar fine shelter gives it the cover it uses in nature. The most common problems are predation and starvation: any fish large enough will eat it, and fast feeders leave it nothing, so keep it with small, calm species and feed in a way that reaches it. Guard pump and overflow intakes. A small group added on the same day can live together. A lid is a sensible precaution.",
+      "feeding": "Eats tiny crustaceans and other zooplankton picked from the water and the coral around its perch. Offer small foods such as baby brine shrimp, cyclops, copepods and finely chopped mysis two or three times a day. A good copepod population in the rock helps between meals. It rarely leaves its perch to chase food, so let the food drift past it.",
+      "behaviour": "Peaceful toward fish, corals and invertebrates. It spends most of its time perched in coral branches or on rock, moving in short hops and ducking back into cover when disturbed. It naturally lives in groups, so several can share a tank when introduced together. Breeding in aquariums has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-anão-neon-vermelho"
+      ],
+      "summary": "Góbio-anão pacífico e minúsculo que vive em grupos entre corais ramificados; combina com um nano reef maduro, companheiros pequenos e refeições frequentes.",
+      "description": "Na natureza, este góbio-anão vive em pequenos grupos escondidos entre os ramos de Acropora e de outros corais ramificados ou incrustantes, em recifes de laguna a partir de uns 10 metros de profundidade. A identidade dele só foi esclarecida há pouco tempo. Em 2014, David Greenfield e Luke Tornabene redescreveram a espécie e descreveram uma espécie nova parecida de Papua-Nova Guiné, Eviota brahmi. O FishBase hoje considera a espécie confirmada apenas na Indonésia, e os registros antigos da Austrália, Filipinas, Palau e Japão ainda precisam de confirmação genética. Para o aquarista, é pequeno o bastante para morar dentro de uma colônia de coral, o que o torna uma boa escolha para um nano reef tranquilo. Como os parentes, provavelmente vive pouco; um góbio-anão aparentado, Eviota sigillata, não passa de umas oito semanas de vida.",
+      "care": "Para quem tem um nano ou reef já estabelecido e tranquilo, a partir de 75 litros. Todo exemplar à venda é coletado na natureza. Um reef com corais duros ramificados ou abrigos finos parecidos dá a ele a proteção que usa na natureza. Os problemas mais comuns são predação e fome: qualquer peixe grande o bastante o come, e peixes rápidos não deixam nada para ele, então mantenha-o com espécies pequenas e calmas e alimente de um jeito que a comida chegue até ele. Proteja as entradas da bomba e do overflow. Um grupinho colocado no mesmo dia pode conviver. Tampa é uma precaução sensata.",
+      "feeding": "Come crustáceos minúsculos e outros organismos do plâncton que cata na água e no coral em volta do poleiro. Ofereça alimentos miúdos, como náuplios de artêmia, cyclops, copépodes e mysis bem picado, duas ou três vezes ao dia. Uma boa população de copépodes na rocha ajuda entre as refeições. Ele quase não sai do poleiro para correr atrás da comida, então deixe a comida passar perto dele.",
+      "behaviour": "Pacífico com peixes, corais e invertebrados. Passa a maior parte do tempo pousado nos ramos dos corais ou na rocha, se movendo em pequenos saltos e voltando ao abrigo quando é incomodado. Na natureza vive em grupos, então vários podem dividir o aquário se forem introduzidos juntos. Não há relato de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

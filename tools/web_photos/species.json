@@ -7738,6 +7738,82 @@
     "elacatinus multifasciatus"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "eviota-nigriventris",
+   "base": "Eviota nigriventris goby",
+   "colour_term": "nigriventris goby",
+   "match": [
+    "nigriventris",
+    "red neon eviota",
+    "red-striped eviota",
+    "pygmy goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "eviota-pellucida",
+   "base": "Eviota pellucida goby",
+   "colour_term": "pellucida goby",
+   "match": [
+    "pellucida",
+    "neon pygmy goby",
+    "gold neon eviota"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "eviota-queenslandica",
+   "base": "Eviota queenslandica goby",
+   "colour_term": "queenslandica goby",
+   "match": [
+    "queenslandica",
+    "queensland dwarf goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "priolepis-aureoviridis",
+   "base": "Priolepis aureoviridis goby",
+   "colour_term": "aureoviridis goby",
+   "match": [
+    "aureoviridis",
+    "yellow priolepis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "priolepis-nocturna",
+   "base": "Priolepis nocturna goby",
+   "colour_term": "nocturna goby",
+   "match": [
+    "nocturna",
+    "convict goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "trimma-cana",
+   "base": "Trimma cana goby",
+   "colour_term": "cana goby",
+   "match": [
+    "cana",
+    "red striped goby",
+    "red-striped pygmy goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "trimma-rubromaculatus",
+   "base": "Trimma rubromaculatum goby",
+   "colour_term": "rubromaculatum goby",
+   "match": [
+    "rubromaculatum",
+    "trimma rubromaculatus",
+    "red spotted goby",
+    "red-spotted pygmy goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

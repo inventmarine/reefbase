@@ -1,0 +1,99 @@
+{
+  "id": "priolepis-aureoviridis",
+  "profile": "curated",
+  "scientific_name": "Priolepis aureoviridis",
+  "authority": "(Gosline, 1959)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Yellow-green Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Green Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Priolepis Goby",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 276762,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Priolepis"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Priolepis Goby"
+      ],
+      "summary": "A small, secretive reef goby from Hawaii and Micronesia that lives in crevices; peaceful, easy to feed and best kept with small, calm tankmates.",
+      "description": "Its known range is split in two. According to FishBase it is known from the Hawaiian Islands and Johnston Atoll, and far to the west from Pohnpei and Ant Atoll in Micronesia, with a wide stretch of ocean in between. It was described by William Gosline in 1959. On the reef it is a secretive species of shallow seaward slopes, usually between about 6 and 20 metres, living on the bottom among rock and coral and rarely far from a crevice. That habit carries over into the aquarium: it is a hardy, undemanding little goby that spends much of its time in the rockwork, appearing at the mouth of its shelter to feed. It is a relative of the convict gobies of the genus Priolepis, such as Priolepis nocturna and Priolepis cincta.",
+      "care": "A good choice for a peaceful reef or nano tank of 75 litres or more, and suitable for beginners. Every fish sold is collected from the wild. Give it rockwork with caves, ledges and gaps near the bottom; with a secure retreat it comes out more often. The main risk is predatory or pushy tankmates, which eat it or keep it hidden, so choose small, calm fish. Keep one per tank, or a pair; two of the same kind may compete for the best shelter. A lid is a sensible precaution.",
+      "feeding": "A small carnivore that eats tiny crustaceans and worms. It accepts frozen mysis, brine shrimp, mixed meaty foods and small sinking pellets once or twice a day. Let some food sink near its shelter, because it seldom swims out far to compete for food.",
+      "behaviour": "Peaceful with other fish and harmless to corals and invertebrates. Secretive by nature, it spends the day in or near caves and crevices and darts out briefly to feed. It may chase other small gobies away from its favourite shelter. Breeding in aquariums has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-amarelo-esverdeado"
+      ],
+      "summary": "Góbio de recife pequeno e reservado, do Havaí e da Micronésia, que vive em frestas; pacífico, fácil de alimentar e melhor com companheiros pequenos e calmos.",
+      "description": "A distribuição conhecida dele é dividida em duas. Segundo o FishBase, ele é conhecido das Ilhas Havaianas e do Atol Johnston e, muito a oeste, de Pohnpei e do Atol Ant, na Micronésia, com uma grande extensão de oceano no meio. Foi descrito por William Gosline em 1959. No recife é uma espécie discreta das encostas rasas voltadas para o mar aberto, em geral entre uns 6 e 20 metros, vivendo no fundo entre rochas e corais e quase nunca longe de uma fresta. Esse hábito continua no aquário: é um gobiozinho resistente e pouco exigente, que passa boa parte do tempo na rocha e aparece na entrada do abrigo para comer. É parente dos convict gobies do gênero Priolepis, como Priolepis nocturna e Priolepis cincta.",
+      "care": "Boa escolha para um reef ou nano tranquilo a partir de 75 litros, e serve para iniciantes. Todo exemplar à venda é coletado na natureza. Ofereça rocha com tocas, saliências e vãos perto do fundo; com um refúgio seguro, ele aparece mais. O maior risco são companheiros predadores ou abusados, que o comem ou o mantêm escondido, então escolha peixes pequenos e calmos. Mantenha um por aquário, ou um casal; dois da mesma espécie podem disputar o melhor abrigo. Tampa é uma precaução sensata.",
+      "feeding": "Pequeno carnívoro que come crustáceos minúsculos e vermes. Aceita mysis, artêmia, mix carnívoro congelado e ração afundante em grânulos pequenos, uma ou duas vezes ao dia. Deixe parte da comida descer perto do abrigo, porque ele raramente se afasta para disputar alimento.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Reservado por natureza, passa o dia dentro ou perto de tocas e frestas e sai rápido para comer. Pode expulsar outros góbios pequenos do abrigo preferido. Não há relato de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

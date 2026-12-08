@@ -1,0 +1,108 @@
+{
+  "id": "trimma-rubromaculatus",
+  "profile": "curated",
+  "scientific_name": "Trimma rubromaculatum",
+  "authority": "Allen & Munday, 1995",
+  "rank": "species",
+  "family": "Gobiidae",
+  "synonyms": [
+    "Trimma rubromaculatus"
+  ],
+  "other_names": [
+    {
+      "name": "Trimma rubromaculatus",
+      "kind": "former"
+    },
+    {
+      "name": "Red-spotted Pygmy Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Firecracker Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red Spotted Goby",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 312025,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Trimma"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "caves",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Spotted Goby"
+      ],
+      "summary": "A tiny, peaceful pygmy goby that hovers by the rock in shaded spots; it needs a calm nano reef, small tankmates and several small meals a day.",
+      "description": "Unlike most gobies, which rest on the bottom, this one hangs in the water a few centimetres above it, often head-up or at a slant, like a small ornament fixed in front of the rock. Gerald Allen and Philip Munday described it in 1995 from the western Pacific, where it lives on rubble slopes at the foot of vertical drop-offs, usually between about 22 and 50 metres. It belongs to Trimma, a large genus of pygmy gobies; in one of them, Trimma okinawae, individuals can change sex in both directions, from female to male and back again, as Sunobe and Nakazono reported in 1993. For reef keepers it is a small, steady presence that stays visible near its chosen ledge and has been seen spawning in home aquariums. It is sold alongside its relative Trimma cana.",
+      "care": "For a keeper with an established, peaceful nano or reef tank of 75 litres or more. Every fish sold is collected from the wild. In nature it lives deeper than most reef corals, close to cliffs, so give it caves and shaded overhangs where it can hover out of the brightest light. The most common way to lose it is predation or starvation: any fish large enough will eat it, and boisterous feeders keep it from food, so keep it only with small, calm species. Guard pump and overflow intakes. A pair or a small group can live together when added at the same time. A lid is a sensible precaution.",
+      "feeding": "A plankton picker that snaps tiny crustaceans out of the water in front of its ledge. Offer small foods such as baby brine shrimp, cyclops, copepods and finely chopped mysis three to five times a day, in small portions that drift past its spot. A tank with plenty of copepods helps it between meals. If it is fed only once a day it slowly wastes away.",
+      "behaviour": "Peaceful with other fish and harmless to corals and invertebrates. It keeps to a small area near cover and retreats into a crevice when frightened. Several can share a tank, and pairs form. Hobbyists have filmed pairs laying eggs on rock in their aquariums, with one fish tending the clutch; raising the larvae has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-pigmeu-de-pintas-vermelhas"
+      ],
+      "summary": "Góbio-pigmeu pacífico e minúsculo que paira junto à rocha em pontos sombreados; precisa de um nano reef calmo, companheiros pequenos e várias refeições por dia.",
+      "description": "Ao contrário da maioria dos góbios, que descansam no fundo, este fica parado na água a poucos centímetros acima dele, muitas vezes de cabeça para cima ou inclinado, como um enfeite pendurado diante da rocha. Gerald Allen e Philip Munday o descreveram em 1995 no Pacífico ocidental, onde vive em encostas de cascalho ao pé de paredões verticais, em geral entre uns 22 e 50 metros. Pertence a Trimma, um gênero grande de góbios-pigmeus; num deles, Trimma okinawae, os indivíduos podem mudar de sexo nos dois sentidos, de fêmea para macho e de volta, como relataram Sunobe e Nakazono em 1993. Para o aquarista, é uma presença pequena e constante, que fica visível perto da sua saliência preferida e já foi visto desovando em aquários domésticos. É vendido ao lado do parente Trimma cana.",
+      "care": "Para quem tem um nano ou reef já estabelecido e tranquilo, a partir de 75 litros. Todo exemplar à venda é coletado na natureza. Na natureza vive mais fundo que a maioria dos corais de recife, junto a paredões, então ofereça tocas e saliências sombreadas onde ele possa pairar longe da luz mais forte. A forma mais comum de perdê-lo é predação ou fome: qualquer peixe grande o bastante o come, e peixes agitados na hora da comida o deixam sem nada, então mantenha-o só com espécies pequenas e calmas. Proteja as entradas da bomba e do overflow. Um casal ou um grupinho pode conviver se for colocado ao mesmo tempo. Tampa é uma precaução sensata.",
+      "feeding": "Catador de plâncton que abocanha crustáceos minúsculos na água diante da sua saliência. Ofereça alimentos miúdos, como náuplios de artêmia, cyclops, copépodes e mysis bem picado, de três a cinco vezes ao dia, em porções pequenas que passem perto do lugar dele. Um aquário com muitos copépodes ajuda entre as refeições. Alimentado só uma vez por dia, ele definha aos poucos.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Fica numa área pequena perto de abrigo e se esconde numa fresta quando se assusta. Vários podem dividir o aquário, e formam casais. Aquaristas já filmaram casais pondo ovos na rocha dos seus aquários, com um dos peixes cuidando da postura; não há relato de criação das larvas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
