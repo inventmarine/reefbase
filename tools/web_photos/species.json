@@ -5554,6 +5554,106 @@
     "red lip"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "valencienna-bella",
+   "base": "Valenciennea bella goby",
+   "colour_term": "bella goby",
+   "match": [
+    "bella",
+    "bella goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-puellaris",
+   "base": "Valenciennea puellaris goby",
+   "colour_term": "puellaris goby",
+   "match": [
+    "puellaris",
+    "diamond watchman",
+    "orange-spotted sleeper",
+    "maiden goby",
+    "orange spotted goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-strigata",
+   "base": "Valenciennea strigata goby",
+   "colour_term": "strigata goby",
+   "match": [
+    "strigata",
+    "gold head sleeper",
+    "golden head sleeper",
+    "goldhead sleeper",
+    "blueband goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-longipinnis",
+   "base": "Valenciennea longipinnis goby",
+   "colour_term": "longipinnis goby",
+   "match": [
+    "longipinnis",
+    "pink spot",
+    "longfinned goby",
+    "long-finned goby",
+    "ocellated sleeper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-sexguttata",
+   "base": "Valenciennea sexguttata goby",
+   "colour_term": "sexguttata goby",
+   "match": [
+    "sexguttata",
+    "blue dot",
+    "sixspot goby",
+    "six-spot goby",
+    "blue cheek goby",
+    "sixspot sleeper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-randalli",
+   "base": "Valenciennea randalli goby",
+   "colour_term": "randalli goby",
+   "match": [
+    "randalli",
+    "green banded goby",
+    "green-banded sleeper",
+    "sleeper green banded"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-helsdingenii",
+   "base": "Valenciennea helsdingenii goby",
+   "colour_term": "helsdingenii goby",
+   "match": [
+    "helsdingenii",
+    "railway glider",
+    "twostripe goby",
+    "two-stripe goby",
+    "black-lined sleeper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "valenciennea-wardii",
+   "base": "Valenciennea wardii goby",
+   "colour_term": "wardii goby",
+   "match": [
+    "wardii",
+    "tiger watchman",
+    "ward's sleeper",
+    "tiger goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
