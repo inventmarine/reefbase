@@ -1,0 +1,116 @@
+{
+  "id": "pteragogus-cryptus",
+  "profile": "curated",
+  "scientific_name": "Pteragogus cryptus",
+  "authority": "Randall, 1981",
+  "rank": "species",
+  "family": "Labridae",
+  "other_names": [
+    {
+      "name": "Indian Sneaky Wrasse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Cryptic Wrasse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 219054,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pteragogus"
+  },
+  "group": "fish",
+  "subgroup": "wrasse",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cryptic Wrasse"
+      ],
+      "summary": "Secretive rubble and algae wrasse that lives in pairs and hides among cover. Needs 200 litres, dense rockwork and a lid; may eat tiny shrimp.",
+      "description": "True to its name, this small wrasse is hard to spot: it hides among soft corals, algae and small coral heads on outer reef slopes and in seagrass beds, from 2 to 43 metres. It lives in monogamous pairs that share a home range without defending it as an exclusive territory. WoRMS records it from the Red Sea and FishBase from the Western Indian Ocean; fish photographed under this name in the Pacific may turn out to be a different species once genetic studies are done. For aquarists it is an uncommon, rarely offered fish that suits a reef or rubble-and-algae tank with plenty of cover. It is easily mixed up with other Pteragogus species, such as the cocktail wrasse (Pteragogus flagellifer).",
+      "care": "For a keeper with a mature tank of at least 200 litres, dense rockwork, rubble and macroalgae where it can move under cover. Every specimen sold is wild-collected. The usual problem is a fish that stays hidden and misses food, so feed where it can reach and avoid fast, bullying tankmates. It feeds on small bottom-living invertebrates, so tiny ornamental shrimp are at risk. Wrasses jump, so keep a tight lid. Keep one, or a pair if one is offered.",
+      "feeding": "Eats small bottom-living invertebrates. Offer meaty foods two or three times a day: mysis, enriched brine shrimp, copepods, frozen mixes and small pellets once it learns to take them. A tank with pods and small life in the rubble keeps it busy between meals.",
+      "behaviour": "Shy and usually close to cover. In the wild it lives in pairs that roam a shared home range. It ignores corals but may hunt very small shrimp and other tiny crustaceans. Small, timid fish may be chased. It is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bodião-críptico"
+      ],
+      "summary": "Bodião reservado de cascalho e algas, que vive em casais e se esconde. Precisa de 200 litros, muita rocha e tampa; pode comer camarões minúsculos.",
+      "description": "Fiel ao nome, este bodião pequeno é difícil de achar: esconde-se entre corais moles, algas e pequenas cabeças de coral em taludes externos e bancos de capim marinho, de 2 a 43 metros. Vive em casais monogâmicos que compartilham uma área de vida sem defendê-la como território exclusivo. O WoRMS o registra no mar Vermelho e o FishBase no oeste do oceano Índico; peixes fotografados com este nome no Pacífico podem se revelar outra espécie quando houver estudos genéticos. Para o aquarista, é um peixe pouco comum, raramente oferecido, que combina com um recife ou um aquário de cascalho e algas com bastante abrigo. É facilmente confundido com outras espécies de Pteragogus, como o Pteragogus flagellifer.",
+      "care": "Para quem tem um aquário maduro de pelo menos 200 litros, com rocha densa, cascalho e macroalgas onde ele possa circular abrigado. Todos os exemplares à venda são selvagens. O problema mais comum é o peixe que fica escondido e perde a comida; alimente onde ele alcança e evite vizinhos rápidos e briguentos. Come pequenos invertebrados do fundo, então camarões ornamentais minúsculos correm risco. Bodiões pulam, então mantenha uma tampa bem fechada. Mantenha um só, ou um casal se aparecer.",
+      "feeding": "Come pequenos invertebrados do fundo. Ofereça alimento carnívoro duas ou três vezes por dia: mysis, artêmia enriquecida, copépodes, misturas congeladas e ração pequena quando aprender a aceitar. Um aquário com copépodes e vida miúda no cascalho o mantém ocupado entre as refeições.",
+      "behaviour": "Tímido e quase sempre perto do abrigo. Na natureza vive em casais que percorrem uma área compartilhada. Não mexe em corais, mas pode caçar camarões muito pequenos e outros crustáceos miúdos. Peixes pequenos e tímidos podem ser perseguidos. Não é reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pteragogus-cryptus-hero-01",
+      "role": "hero",
+      "file": "media/pteragogus-cryptus/hero-01-728f409f.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Cryptic Wrasse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Bodião-críptico nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

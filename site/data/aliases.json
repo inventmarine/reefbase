@@ -521,6 +521,21 @@
       "since": "2026-12-08",
       "reason": "Halichoeres annularis is not an accepted name in WoRMS; the fish sold under it (Dusky wrasse) is H. marginatus. Merged into it."
     },
+    "thalassoma-klunzingeri": {
+      "replaced_by": "thalassoma-rueppellii",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Thalassoma rueppellii (WoRMS)."
+    },
+    "anampses-twisti": {
+      "replaced_by": "anampses-twistii",
+      "since": "2026-12-08",
+      "reason": "Misspelled duplicate of Anampses twistii; merged into it."
+    },
+    "cheilinus-bimaculatus": {
+      "replaced_by": "oxycheilinus-bimaculatus",
+      "since": "2026-12-08",
+      "reason": "Former combination of Oxycheilinus bimaculatus (WoRMS synonym); merged into it."
+    },
     "amblyeleotris-decora": {
       "replaced_by": "nemateleotris-decora",
       "since": "2026-12-09",
