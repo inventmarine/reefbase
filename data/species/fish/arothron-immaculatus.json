@@ -1,0 +1,96 @@
+{
+  "id": "arothron-immaculatus",
+  "profile": "curated",
+  "scientific_name": "Arothron immaculatus",
+  "authority": "(Bloch & Schneider, 1801)",
+  "rank": "species",
+  "worms_aphia_id": 219931,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Immaculatus Puffer",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow-eyed Puffer",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Immaculate Puffer"
+      ],
+      "summary": "A puffer of seagrass, mangroves and estuaries from the Red Sea to Japan. Grows to about 30 cm, crushes crabs and snails, needs 600 litres.",
+      "description": "The immaculate puffer is a fish of seagrass beds, weedy shallows, mangroves and estuaries rather than coral reefs, and it also enters brackish water. It hunts over sand, rubble patches and seagrass for crustaceans and molluscs, and it has also been recorded eating seagrass and mangrove plant material. Its range runs from the Red Sea and East Africa, including the south coast of South Africa, through the Indian Ocean to Indonesia, northern Australia and southern Japan, usually in shallow water but down to about 30 metres. The largest recorded fish measured 37.5 cm. It is a solitary fish. In the aquarium it is a smaller choice than the large reef puffers, still with the tame character of the group. It is often confused with the narrow-lined puffer.",
+      "care": "For a fish-only aquarium of at least 600 litres with a sandy area to forage over, some rockwork and strong filtration; like all Arothron it produces a lot of waste. It does well in full-strength sea water, and it also tolerates brackish water. Fish sold are wild-collected. What goes wrong most often is a beak that overgrows on a soft-food diet. Keep one per tank with robust, non-nipping tankmates and no ornamental shrimp, crabs, snails or clams. Move it in a container, never in a net out of the water.",
+      "feeding": "A carnivore that eats meaty foods readily: clams and mussels in the shell, snails, whole shrimp, krill, crab legs, squid and frozen mixes, plus sinking pellets. Offer hard-shelled foods several times a week for the beak. Feed juveniles once or twice a day, adults once a day or every other day.",
+      "behaviour": "Solitary and calm, often resting on the sand. It leaves fish too large to swallow mostly alone but may bite resting or slow fish, and eats any crustacean, snail or clam. Keep only one. There are no reports of captive breeding."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu immaculatus"
+      ],
+      "summary": "Um baiacu de pradarias marinhas, mangues e estuários, do mar Vermelho ao Japão. Chega a uns 30 cm, quebra caranguejos e caramujos e pede 600 litros.",
+      "description": "O baiacu immaculatus é um peixe de pradarias de capim-marinho, águas rasas com algas, mangues e estuários mais do que de recifes de coral, e entra também em água salobra. Caça crustáceos e moluscos sobre areia, cascalho e capim-marinho, e já foi registrado comendo também capim-marinho e partes de plantas de mangue. Ocorre do mar Vermelho e da África Oriental, incluindo a costa sul da África do Sul, pelo oceano Índico até a Indonésia, o norte da Austrália e o sul do Japão, em geral em águas rasas, mas até uns 30 metros. O maior exemplar registrado media 37,5 cm. É um peixe solitário. No aquário é uma opção menor que os grandes baiacus de recife, com a mesma mansidão do grupo. É muito confundido com o baiacu manilensis.",
+      "care": "Para aquário só de peixes de pelo menos 600 litros, com uma área de areia para forragear, um pouco de rocha e filtragem forte; como todo Arothron, produz muita sujeira. Vai bem em água salgada normal e também tolera água salobra. Os exemplares à venda são selvagens. O que mais dá errado é o bico crescer demais com dieta de comida mole. Mantenha um por aquário, com companheiros robustos que não beliscam e sem camarões, caranguejos, caramujos ou mariscos ornamentais. Transfira-o num pote, nunca numa rede fora da água.",
+      "feeding": "Carnívoro que aceita bem alimentos carnosos: mariscos e mexilhões na concha, caramujos, camarão inteiro, krill, patas de caranguejo, lula e mix congelado, além de ração afundante. Ofereça alimentos de casca dura algumas vezes por semana por causa do bico. Alimente jovens uma ou duas vezes por dia e adultos uma vez por dia ou em dias alternados.",
+      "behaviour": "Solitário e calmo, muitas vezes descansa sobre a areia. Em geral deixa em paz peixes grandes demais para engolir, mas pode morder peixes parados ou lentos, e come qualquer crustáceo, caramujo ou marisco. Mantenha só um. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
