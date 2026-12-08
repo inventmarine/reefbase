@@ -1,0 +1,112 @@
+{
+  "id": "neoglyphidodon-melas",
+  "profile": "curated",
+  "scientific_name": "Neoglyphidodon melas",
+  "authority": "(Cuvier, 1830)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 218833,
+  "other_names": [
+    {
+      "name": "Black Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bowtie Damselfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Royal Damsel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow-back Damsel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Neoglyphidodon"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_ornamental_shrimp"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluefin Damselfish"
+      ],
+      "summary": "Hardy damsel sold as a small, bright juvenile that grows to about 18 cm, turns aggressive and may eat soft corals and shrimps.",
+      "description": "Adults of this damselfish often settle next to a giant clam and feed on its faeces, and their main natural food is soft coral. The juveniles live among staghorn Acropora, then move on to the coral-rich lagoons and seaward reefs, down to about 12 metres, where adults live alone or in pairs. Its range runs from the Red Sea and East Africa through the Indo-Malayan Archipelago to the Philippines, Taiwan, the Ryukyu Islands, Palau, New Guinea, the Solomon Islands, Vanuatu and northern Australia. For keepers the striking juvenile is the attraction, but the fish changes completely as it grows, and the adult is a large, dark and aggressive damsel. It can be confused with the surge damselfish.",
+      "care": "A hardy fish for a tank of 300 litres or more with plenty of rockwork, and for keepers who plan for the adult. All fish sold are wild-collected. The usual mistake is buying the small juvenile for a peaceful reef: it reaches about 18 centimetres, becomes aggressive, and may nip soft corals and attack shrimps. Keep only one per tank, with large, robust tankmates, and avoid it in tanks built around soft corals.",
+      "feeding": "An omnivore that accepts most foods. Feed two or three times a day: marine pellets and flake, thawed frozen mysis, brine shrimp and mixed meaty foods, plus nori or an algae-based food.",
+      "behaviour": "Fairly peaceful as a small juvenile, aggressive as an adult toward most fish, especially its own kind and other damsels. In the wild it lives alone or in pairs. Females lay their eggs on a ledge, rock or shell and leave; the male stays to guard and fan them until they hatch a few days later."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela melas"
+      ],
+      "summary": "Donzela resistente, vendida como filhote pequeno e colorido, que chega a uns 18 cm, fica agressiva e pode comer corais moles e camarões.",
+      "description": "Os adultos desta donzela costumam se instalar ao lado de um marisco gigante e comer as fezes dele, e seu principal alimento natural é coral mole. Os filhotes vivem entre Acropora ramificadas e depois passam para as lagunas ricas em coral e os recifes externos, até uns 12 metros, onde os adultos vivem sozinhos ou em casais. Ocorre do Mar Vermelho e da África Oriental, pelo arquipélago indo-malaio, até as Filipinas, Taiwan, as Ilhas Ryukyu, Palau, Nova Guiné, as Ilhas Salomão, Vanuatu e o norte da Austrália. Para o aquarista, o atrativo é o filhote vistoso, mas o peixe muda completamente ao crescer, e o adulto é uma donzela grande, escura e agressiva. Pode ser confundida com a donzela surge.",
+      "care": "Peixe resistente para aquários a partir de 300 litros, com bastante rocha, e para quem planeja o aquário pensando no adulto. Todos os exemplares à venda são selvagens. O erro comum é comprar o filhote pequeno para um reef pacífico: ele chega a uns 18 centímetros, fica agressivo e pode beliscar corais moles e atacar camarões. Mantenha só um por aquário, com companheiros grandes e robustos, e evite-o em aquários montados com corais moles.",
+      "feeding": "Onívora que aceita quase tudo. Alimente duas ou três vezes ao dia: ração marinha em grânulos e flocos, mysis, artêmia e mix carnívoro congelados e descongelados, e nori ou ração com algas.",
+      "behaviour": "Bastante pacífica quando filhote, agressiva quando adulta com a maioria dos peixes, sobretudo com a própria espécie e outras donzelas. Na natureza vive sozinha ou em casais. As fêmeas põem os ovos numa saliência, rocha ou concha e vão embora; o macho fica para guardá-los e ventilá-los até a eclosão, alguns dias depois."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

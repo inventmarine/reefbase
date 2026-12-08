@@ -1,0 +1,105 @@
+{
+  "id": "centropyge-ferrugata",
+  "profile": "curated",
+  "scientific_name": "Centropyge ferrugata",
+  "authority": "Randall & Burgess, 1972",
+  "worms_aphia_id": 278834,
+  "rank": "species",
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Rusty Angel",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rusty Angelfish"
+      ],
+      "summary": "A dwarf angelfish from southern Japan to the Philippines. A keen algae grazer that may still nip LPS corals, zoanthids and clams.",
+      "description": "Its spawning and larvae were studied in Japan as early as 1990, when researchers described its floating eggs and newly hatched young, and later work there used eggs from a private hatchery to test first foods for the larvae. It has also been confirmed to change sex in both directions. Its range is narrow: from Tanabe Bay in southern Japan to the southwestern tip of Taiwan and the Philippines. It lives on seaward rocky reefs and rubble areas from about 6 to 30 metres, especially where algae grow thickly, alone or in small groups. Filamentous algae make up much of its diet, with detritus, sponge, small snails and some coral polyps as well. That taste for algae makes it a useful grazer in an aquarium, while the polyps are a reminder that it is not fully coral safe.",
+      "care": "Suits a keeper with a mature tank and some experience with dwarf angels. Plan for at least 270 litres with lots of algae-covered rock and caves. Captive rearing has succeeded in Japan, but fish in the trade are normally wild-collected, so pick one that is eating and quarantine it. In a reef, watch large-polyp stony corals, zoanthids and clam mantles; its wild diet includes coral polyps. Keep one per tank as the only dwarf angel unless the tank is large and the angels are added together. Move it with a container, as the cheek spine catches in nets.",
+      "feeding": "An omnivore with a strong leaning toward algae. Feed two or three times a day with an angelfish pellet or flake rich in algae and sponge, nori, thawed mysis and other frozen foods. Mature rock with filamentous algae gives it natural grazing between meals.",
+      "behaviour": "Bold for a dwarf angel once it knows its territory, patrolling the rockwork and diving into caves when alarmed. It is aggressive toward other dwarf angels and fish of similar shape. Each fish begins as a female, and the dominant female becomes male when no male is present."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo rusty"
+      ],
+      "summary": "Peixe-anjo anão do sul do Japão às Filipinas. Ótimo pastador de algas, mas ainda pode beliscar corais LPS, zoantídeos e tridacnas.",
+      "description": "Sua desova e suas larvas foram estudadas no Japão já em 1990, quando pesquisadores descreveram os ovos flutuantes e os filhotes recém-eclodidos, e trabalhos posteriores no país usaram ovos de um criadouro particular para testar as primeiras comidas das larvas. Também foi confirmado que ele troca de sexo nos dois sentidos. Sua distribuição é estreita: da baía de Tanabe, no sul do Japão, até a ponta sudoeste de Taiwan e as Filipinas. Vive em recifes rochosos externos e áreas de cascalho, entre uns 6 e 30 metros, principalmente onde as algas crescem densas, sozinho ou em pequenos grupos. Algas filamentosas são boa parte da dieta, junto com detritos, esponjas, pequenos caramujos e alguns pólipos de coral. Esse gosto por algas o torna um pastador útil no aquário, enquanto os pólipos lembram que ele não é totalmente seguro para corais.",
+      "care": "Indicado para quem tem um aquário maduro e alguma experiência com anjos anões. Planeje pelo menos 270 litros, com muita rocha coberta de algas e tocas. A criação em cativeiro deu certo no Japão, mas os peixes do comércio normalmente são coletados na natureza, então escolha um que esteja comendo e faça quarentena. No reef, fique de olho em corais LPS, zoantídeos e no manto de tridacnas; a dieta natural inclui pólipos de coral. Mantenha um por aquário, como único anjo anão, a não ser que o aquário seja grande e os anjos entrem juntos. Transfira-o com um pote, porque o espinho da bochecha prende na rede.",
+      "feeding": "Onívoro com forte preferência por algas. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixe-anjo rica em algas e esponja, nori, mysis e outros congelados. Rocha madura com algas filamentosas dá a ele o que pastar entre as refeições.",
+      "behaviour": "Ousado para um anjo anão depois que conhece seu território, patrulhando as rochas e mergulhando nas tocas quando se assusta. É agressivo com outros anjos anões e peixes de formato parecido. Todo peixe começa como fêmea, e a fêmea dominante vira macho quando não há macho no grupo."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

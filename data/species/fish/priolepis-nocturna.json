@@ -1,0 +1,105 @@
+{
+  "id": "priolepis-nocturna",
+  "profile": "curated",
+  "scientific_name": "Priolepis nocturna",
+  "authority": "(Smith, 1957)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Circus Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blackbarred Reefgoby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Barred Circus Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Black Barred Convict Goby",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 219551,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Priolepis"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Barred Convict Goby"
+      ],
+      "summary": "A small, hardy cave goby that lives in rock crevices and may rest upside down on cave ceilings; peaceful and easy to feed, but rarely in the open.",
+      "description": "J. L. B. Smith named it nocturna in 1957 because he believed it lived a sheltered life deep in the coral, where the light is always dim. The sheltered life is real: it spends its days in crevices and under ledges, and it may rest upside down on the roof of a cave. In the wild it lives on coral reefs from about 8 to 30 metres, from the Seychelles and the Maldives across the Indian Ocean and the Pacific to the Marquesas. For reef keepers it is a hardy, easy-feeding little goby that adds life to the rockwork without bothering anything, as long as the keeper accepts a fish that is more often glimpsed than watched. It is confused with its relative, the convict goby Priolepis cincta.",
+      "care": "A good choice for any peaceful reef or nano tank of 75 litres or more, and it suits beginners. Every fish sold is collected from the wild. Build the rockwork with caves, overhangs and gaps close to the bottom, since it lives in them and comes out only briefly; a fish with no shelter stays stressed. The main risk is tankmates: large or aggressive fish will eat it or keep it in hiding, so pick small, calm species. Keep one, or a pair; two of the same kind may squabble over the best cave. A lid is a sensible precaution.",
+      "feeding": "A small carnivore that eats tiny crustaceans and worms. It takes frozen mysis, brine shrimp, mixed meaty foods and small pellets readily, once or twice a day. Because it lives inside the rock, aim some food at the entrance of its cave or let it sink nearby, so it does not miss out to faster fish.",
+      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates. It spends most of the day inside caves and crevices, sometimes resting upside down on the ceiling, and darts out for food before retreating again. It may defend its favourite cave against other small bottom-dwelling gobies. Breeding in aquariums has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-de-barras-pretas"
+      ],
+      "summary": "Góbio pequeno e resistente que vive em frestas e tocas e pode ficar de cabeça para baixo no teto delas; pacífico e fácil de alimentar, mas pouco exposto.",
+      "description": "J. L. B. Smith o batizou de nocturna em 1957 porque achava que ele vivia escondido no fundo do coral, onde a luz é sempre fraca. A vida escondida é real: ele passa os dias em frestas e sob saliências, e pode ficar de cabeça para baixo no teto de uma toca. Na natureza vive em recifes de coral de uns 8 a 30 metros, das Seychelles e Maldivas, cruzando o Índico e o Pacífico, até as Ilhas Marquesas. Para o aquarista, é um gobiozinho resistente e fácil de alimentar, que dá vida à rocha sem incomodar ninguém, desde que o dono aceite um peixe mais visto de relance do que observado. É confundido com o parente convict goby, Priolepis cincta.",
+      "care": "Boa escolha para qualquer reef ou nano tranquilo a partir de 75 litros, e serve para iniciantes. Todo exemplar à venda é coletado na natureza. Monte a rocha com tocas, saliências e vãos perto do fundo, porque ele vive neles e sai só por instantes; sem abrigo, fica estressado. O maior risco são os companheiros: peixes grandes ou agressivos o comem ou o mantêm escondido, então escolha espécies pequenas e calmas. Mantenha um, ou um casal; dois da mesma espécie podem disputar a melhor toca. Tampa é uma precaução sensata.",
+      "feeding": "Pequeno carnívoro que come crustáceos minúsculos e vermes. Aceita bem mysis, artêmia, mix carnívoro congelado e ração em grânulos pequenos, uma ou duas vezes ao dia. Como vive dentro da rocha, mire parte da comida na entrada da toca ou deixe-a descer perto dela, para que os peixes mais rápidos não levem tudo.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Passa a maior parte do dia dentro de tocas e frestas, às vezes de cabeça para baixo no teto, e sai rápido para pegar comida antes de voltar. Pode defender a toca preferida contra outros góbios pequenos de fundo. Não há relato de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

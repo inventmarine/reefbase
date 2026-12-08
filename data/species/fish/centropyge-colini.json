@@ -1,0 +1,117 @@
+{
+  "id": "centropyge-colini",
+  "profile": "curated",
+  "scientific_name": "Centropyge colini",
+  "authority": "Smith-Vaniz & Randall, 1974",
+  "synonyms": [
+    "Paracentropyge colini"
+  ],
+  "rank": "species",
+  "worms_aphia_id": 278832,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Cocos-Keeling Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Colin's Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Colini Angelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Paracentropyge colini",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Colin's Angelfish"
+      ],
+      "summary": "A shy deep-reef dwarf angelfish from caves on outer drop-offs. Rare in the trade and slow to settle; captive-bred fish are now offered.",
+      "description": "A fish of the deep reef that most divers never see. It lives in crevices and clefts inside caves on outer reef drop-offs, from about 20 metres down to more than 100, at scattered sites from Cocos-Keeling in the eastern Indian Ocean through Indonesia to Palau, Guam, the Marshall Islands and Fiji. There it forms small harems of three to seven fish; what it eats in nature is still unknown. Its depth makes it hard to collect, and for a long time it was almost never exported. In 2020 an Indonesian hatchery reported rearing it, and captive-bred juveniles have since been sold alongside the occasional wild fish. It has also been placed in Paracentropyge, a name still seen in the trade.",
+      "care": "For an experienced keeper who can give it a quiet, mature tank of at least 250 litres with deep caves, overhangs and shaded corners. Wild fish come up from deep water and are often slow to accept food after import, so pick one that is already eating; captive-bred fish usually adapt more easily. What most often goes wrong is a newly added fish hiding and losing weight because faster tankmates take the food. Keep one per tank, away from boisterous fish and other dwarf angels.",
+      "feeding": "Offer small portions two or three times a day: thawed mysis and other meaty frozen foods, a fine angelfish pellet once it accepts it, and algae such as nori. Feed close to its cave at first so it does not have to compete.",
+      "behaviour": "Retiring and rarely far from cover, especially in bright light. It is mild with most tankmates but does not tolerate others of its kind or similar dwarf angels in a normal-sized tank. In the wild a male keeps a small group of females in a cave territory."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo colini"
+      ],
+      "summary": "Um anjo anão tímido do recife profundo, que vive em tocas de paredões. Raro no comércio e lento para se adaptar; já há exemplares de cativeiro.",
+      "description": "Um peixe do recife profundo que a maioria dos mergulhadores nunca vê. Vive em fendas e rachaduras dentro de cavernas nos paredões externos, de uns 20 metros até mais de 100, em pontos espalhados das Ilhas Cocos (Keeling), no leste do Oceano Índico, passando pela Indonésia, até Palau, Guam, as Ilhas Marshall e Fiji. Lá forma pequenos haréns de três a sete peixes; o que ele come na natureza ainda não se sabe. A profundidade dificulta a coleta, e por muito tempo ele quase não era exportado. Em 2020 um criadouro indonésio anunciou a criação da espécie, e desde então juvenis de cativeiro aparecem à venda ao lado de um ou outro selvagem. Também já foi colocado no gênero Paracentropyge, nome que ainda aparece no comércio.",
+      "care": "Para aquaristas experientes, com um aquário tranquilo e maduro de pelo menos 250 litros, com tocas profundas, saliências e cantos sombreados. Os selvagens vêm de águas fundas e muitas vezes demoram a aceitar comida depois da importação, então escolha um que já esteja comendo; os de cativeiro costumam se adaptar com mais facilidade. O que mais dá errado é o peixe recém-chegado ficar escondido e emagrecer porque os companheiros mais rápidos pegam a comida. Mantenha um por aquário, longe de peixes agitados e de outros anjos anões.",
+      "feeding": "Ofereça porções pequenas duas ou três vezes ao dia: mysis e outros congelados de origem animal, uma ração fina para peixes-anjo quando ele aceitar, e algas como nori. No começo, alimente perto da toca para ele não precisar disputar.",
+      "behaviour": "Reservado e quase sempre perto de um abrigo, ainda mais sob luz forte. É tranquilo com a maioria dos companheiros, mas não tolera outro da mesma espécie nem anjos anões parecidos num aquário de tamanho comum. Na natureza um macho mantém um pequeno grupo de fêmeas num território de caverna."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

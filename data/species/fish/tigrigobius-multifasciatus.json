@@ -1,0 +1,98 @@
+{
+  "id": "tigrigobius-multifasciatus",
+  "profile": "curated",
+  "scientific_name": "Tigrigobius multifasciatus",
+  "authority": "(Steindachner, 1876)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Green Banded Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gobiosoma multifasciatum",
+      "kind": "former"
+    },
+    {
+      "name": "Elacatinus multifasciatus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 993102,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Tigrigobius"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "territorial"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Greenbanded Goby"
+      ],
+      "summary": "Tiny Caribbean goby that shelters among sea-urchin spines in surge-swept rock. Peaceful and reef safe, but shy and easy to lose among big fish.",
+      "description": "A goby that lives where few fish would: among the spines of rock-boring sea urchins, in pitted limestone and tide pools of the surf zone, in clear water. The urchin's spines give it shelter in water too rough for most predators. It is found from the Bahamas and Central America to northern South America. Like several small gobies, it starts life as a female and can change into a male, a switch that takes three to five weeks at about 2 cm long. It was placed in Gobiosoma and then Elacatinus, the genus of the neon gobies, before being moved to Tigrigobius. It has been reared in captivity, but nearly all fish sold are wild-collected.",
+      "care": "Suits a calm reef or nano tank of 75 litres or more with plenty of small holes and crevices in the rock; a sea urchin is not needed. Nearly all fish on sale are wild-collected. It is easy to keep once feeding, but it is tiny and spends much time hidden, so the common mistake is housing it with fish that outcompete it at feeding time or can eat it. Keep one, or a small group only in a tank with many separate crevices, and watch for chasing. Guard overflows and pump intakes, and use a lid.",
+      "feeding": "A carnivore of tiny invertebrates. Offer two or three small meals a day of fine frozen foods, such as copepods, small mysis and baby brine shrimp, delivered close to the rocks where it lives. Some fish accept fine pellets in time. Check that it actually swallows food, as larger tankmates often get there first.",
+      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates. It stays close to its crevice and darts out to feed. Individuals may squabble over the best holes, though this is rarely serious when there are enough of them. It is not a cleaner like its neon goby relatives. Pairs have spawned in home aquariums, using a small cavity in the rock or an empty shell as the nest."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Greenbanded goby"
+      ],
+      "summary": "Góbio minúsculo do Caribe que se abriga entre os espinhos de ouriços na rocha batida pelas ondas. Pacífico e reef safe, mas tímido.",
+      "description": "Um góbio que vive onde poucos peixes vivem: entre os espinhos de ouriços que perfuram a rocha, em calcário cheio de buracos e poças de maré na zona de arrebentação, em água clara. Os espinhos do ouriço servem de abrigo numa água agitada demais para a maioria dos predadores. Ocorre das Bahamas e da América Central até o norte da América do Sul. Como vários góbios pequenos, nasce fêmea e pode virar macho, uma mudança que leva de três a cinco semanas, com cerca de 2 cm de comprimento. Já foi colocado em Gobiosoma e depois em Elacatinus, o gênero dos neon gobies, antes de ir para Tigrigobius. Já foi criado em cativeiro, mas quase todos os exemplares vendidos são selvagens.",
+      "care": "Serve para um reef calmo ou nano a partir de 75 litros com muitos buracos e fendas pequenas na rocha; não precisa de ouriço. Quase todos os peixes à venda são selvagens. Depois que come bem, é fácil de manter, mas é minúsculo e passa muito tempo escondido, então o erro comum é colocá-lo com peixes que o vencem na hora da comida ou podem comê-lo. Mantenha um só, ou um pequeno grupo apenas num aquário com muitas fendas separadas, e observe se há perseguição. Proteja overflow e entradas de bomba e use tampa.",
+      "feeding": "Carnívoro de invertebrados minúsculos. Ofereça duas ou três refeições pequenas por dia de congelados finos, como copépodes, mysis pequeno e náuplios de artêmia, soltos perto das rochas onde ele vive. Alguns passam a aceitar ração fina com o tempo. Confira se ele realmente engole a comida, porque companheiros maiores costumam chegar antes.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Fica perto da sua fenda e sai rápido para comer. Os indivíduos podem disputar os melhores buracos, mas isso raramente é grave quando há buracos suficientes. Não é limpador como os parentes neon gobies. Põe os ovos numa fenda ou concha vazia e já desovou em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

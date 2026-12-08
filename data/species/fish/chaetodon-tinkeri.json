@@ -1,0 +1,100 @@
+{
+  "id": "chaetodon-tinkeri",
+  "profile": "curated",
+  "scientific_name": "Chaetodon tinkeri",
+  "authority": "Schultz, 1951",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Hawaiian Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tinkeri Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 273363,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "hawaii",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_zoanthids"
+    ],
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tinker's Butterflyfish"
+      ],
+      "summary": "Deep-water butterflyfish of Hawaii, Johnston Atoll and the Marshall Islands that feeds on plankton and small invertebrates; pricey and adaptable.",
+      "description": "Tinker's butterflyfish is a deep-reef fish: it lives on steep reef slopes from about 27 m down to 180 m, where it is often found near black coral, although the nature of that link is not known. Long thought to be endemic to Hawaii, it has since been found at Johnston Atoll and in the Marshall Islands; in the Line and Marquesas Islands the closely related Chaetodon declivis takes its place. Because it has to be collected by divers at depth, it is a high-priced aquarium fish. It lives alone, in pairs that often stay together for life, or in small groups, and feeds on both plankton and small bottom animals. That mixed diet makes it easier to feed than the coral specialists. It is confused with its deep-water relatives Chaetodon declivis, C. flavocoronatus and C. burgessi.",
+      "care": "Suits a keeper with some experience and a mature tank of at least 450 litres, with moderate light and shaded overhangs that recall its deep habitat. It eats frozen and prepared food readily. As a partly planktivorous fish it is less of a coral eater than most of its family, but it can still nip soft corals, zoanthids, LPS and featherduster worms. Every specimen sold is wild-collected; quarantine it for white spot, velvet and Brooklynella. Keep one, or a pair added together.",
+      "feeding": "Offer small meaty, plankton-sized foods three or four times a day: frozen mysis and brine shrimp, mixed frozen blends, finely chopped seafood, and pellets or flakes. It usually feeds well from the start.",
+      "behaviour": "Peaceful with other fish, but it can attack a closely related butterflyfish added to its tank later. In the wild it lives alone, in lasting pairs or in small groups. Watch it with soft corals, zoanthids, large-polyp stony corals and featherduster worms. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-havaiano"
+      ],
+      "summary": "Peixe-borboleta de águas profundas do Havaí, do atol Johnston e das Ilhas Marshall que come plâncton e pequenos invertebrados; caro e adaptável.",
+      "description": "O peixe-borboleta-havaiano é um peixe de recife profundo: vive em encostas íngremes a partir de uns 27 m até 180 m, muitas vezes perto de coral-negro, embora a natureza dessa ligação não seja conhecida. Por muito tempo foi considerado exclusivo do Havaí, mas depois foi encontrado no atol Johnston e nas Ilhas Marshall; nas Ilhas Line e Marquesas o parente próximo Chaetodon declivis ocupa o seu lugar. Como precisa ser coletado por mergulhadores em profundidade, é um peixe de aquário caro. Vive sozinho, em casais que muitas vezes ficam juntos a vida toda ou em pequenos grupos, e come tanto plâncton quanto pequenos animais de fundo. Essa dieta mista o torna mais fácil de alimentar do que os especialistas em coral. Confunde-se com os parentes de águas profundas Chaetodon declivis, C. flavocoronatus e C. burgessi.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário maduro de pelo menos 450 litros, com luz moderada e tocas sombreadas que lembrem o habitat profundo. Aceita congelados e ração com facilidade. Por comer bastante plâncton, ataca menos os corais do que a maioria da família, mas ainda pode beliscar corais moles, zoantídeos, LPS e vermes-espanadores. Todos os exemplares à venda são selvagens; faça quarentena contra ictio, velvet e Brooklynella. Mantenha um só, ou um casal colocado junto.",
+      "feeding": "Ofereça alimento cárneo miúdo, do tamanho de plâncton, três ou quatro vezes por dia: mysis e artêmia congeladas, misturas congeladas, frutos do mar bem picados e ração em grânulos ou flocos. Costuma comer bem desde o começo.",
+      "behaviour": "Pacífico com outros peixes, mas pode atacar um peixe-borboleta aparentado colocado depois no aquário. Na natureza vive sozinho, em casais duradouros ou em pequenos grupos. Fique de olho nele com corais moles, zoantídeos, corais LPS e vermes-espanadores. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

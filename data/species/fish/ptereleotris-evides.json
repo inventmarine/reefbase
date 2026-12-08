@@ -1,0 +1,101 @@
+{
+  "id": "ptereleotris-evides",
+  "profile": "curated",
+  "scientific_name": "Ptereleotris evides",
+  "authority": "(Jordan & Hubbs, 1925)",
+  "rank": "species",
+  "worms_aphia_id": 219622,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Blackfin Dartfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Scissortail Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ptereleotris"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 190,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Scissortail Dartfish"
+      ],
+      "summary": "Hardy, active dartfish that hovers in open water and lives in pairs as an adult. Peaceful and reef safe, but a jumper that needs a closed lid.",
+      "description": "Most dartfish dive into a burrow when danger comes. This one usually does not: it simply swims away through open water. Adults hover in pairs one or two metres above the bottom, picking zooplankton from the current, while juveniles gather in small groups. It lives on outer reef slopes as well as in lagoons and bays, from the surface down to about 30 metres, and ranges from the Red Sea and East Africa across the Indo-Pacific to the Line and Society Islands. Because it spends more time in open water than its burrow-bound relatives, it tends to stay in view in a reef tank more than they do. It is peaceful toward other species and ignores corals and invertebrates.",
+      "care": "A hardy fish that suits beginners with a peaceful reef of 190 litres or more and a long open swimming area. Every fish sold is wild-collected. Cover the tank completely: it is a fast, nervous swimmer and jumping is the main cause of losses. Give it rockwork with caves and a sand area below the open water. Keep one, a mated pair, or juveniles added together; two unrelated adults usually fight. Avoid aggressive tankmates, though it copes better with lively company than shyer dartfish do.",
+      "feeding": "A planktivore that feeds well on prepared foods. Offer thawed mysis, brine shrimp and mixed frozen foods, plus small pellets, three to five times a day in small amounts. It feeds in midwater, so spread the food in the current.",
+      "behaviour": "Peaceful toward other species and reef safe. Adults form pairs that stay close together, and adults of its own kind that are not a pair chase each other. It flees into open water or the rockwork when frightened rather than into a burrow, which is why a closed lid matters so much."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Scissortail dartfish"
+      ],
+      "summary": "Peixe-dardo resistente e ativo que paira na água aberta e vive em casal quando adulto. Pacífico e seguro para reef, mas salta e exige tampa.",
+      "description": "A maioria dos peixes-dardo mergulha numa toca quando sente perigo. Este quase nunca faz isso: simplesmente foge nadando pela água aberta. Os adultos pairam em casal a um ou dois metros do fundo, pegando zooplâncton na correnteza, enquanto os jovens formam pequenos grupos. Vive em encostas externas de recife e também em lagunas e baías, da superfície até uns 30 metros, e ocorre do Mar Vermelho e da África Oriental, atravessando o Indo-Pacífico, até as Ilhas Line e da Sociedade. Como passa mais tempo na água aberta do que os parentes presos à toca, costuma ficar mais à vista no aquário do que eles. É pacífico com outras espécies e ignora corais e invertebrados.",
+      "care": "Peixe resistente, bom para iniciantes com um reef pacífico a partir de 190 litros e uma área longa para nadar. Todos os exemplares à venda são selvagens. Tampe o aquário por completo: ele nada rápido, se assusta fácil, e o salto é a principal causa de perdas. Ofereça rochas com tocas e uma área de areia abaixo da água aberta. Mantenha um exemplar, um casal formado ou jovens colocados juntos; dois adultos sem vínculo costumam brigar. Evite companheiros agressivos, embora ele aguente uma turma agitada melhor que peixes-dardo mais tímidos.",
+      "feeding": "Planctívoro que aceita bem alimentos preparados. Ofereça mysis, artêmia e misturas congeladas, descongeladas, e ração em grânulos pequenos, de três a cinco vezes ao dia em pouca quantidade. Ele come no meio da água, então espalhe a comida na correnteza.",
+      "behaviour": "Pacífico com outras espécies e seguro para reef. Os adultos formam casais que ficam sempre perto, e adultos da mesma espécie que não são um casal se perseguem. Quando se assusta, foge para a água aberta ou para as rochas em vez de entrar numa toca, e por isso a tampa fechada é tão importante."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

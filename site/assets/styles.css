@@ -203,7 +203,7 @@ body { overflow-x: hidden; }
 }
 @media (max-width: 640px) {
   .wrap { padding: 0 16px; }
-  .masthead-row { flex-wrap: wrap; gap: 10px; }
+  .masthead-row { flex-wrap: wrap; gap: 10px; padding-top: 10px; padding-bottom: 12px; } /* .wrap above resets the vertical padding */
   .search { order: 3; max-width: none; flex-basis: 100%; }
   .search button span { display: none; }
   .tools { gap: 12px; }

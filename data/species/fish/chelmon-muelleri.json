@@ -98,5 +98,25 @@
       "behaviour": "Pacífico com outros peixes, mas não aceita outros Chelmon nem peixes-borboleta parecidos. Os casais ficam juntos. Pode beliscar espirógrafos, o manto de tridacnas e pólipos carnudos de corais, então um reef com esses animais pede atenção."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chelmon-muelleri-hero-01",
+      "role": "hero",
+      "file": "media/chelmon-muelleri/hero-01-546801ac.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blackfin coralfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-borboleta-de-nadadeira-preta nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

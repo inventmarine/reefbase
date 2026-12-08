@@ -1,0 +1,98 @@
+{
+  "id": "dascyllus-reticulatus",
+  "profile": "curated",
+  "scientific_name": "Dascyllus reticulatus",
+  "authority": "(Richardson, 1846)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "other_names": [
+    {
+      "name": "Reticulate Dascyllus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Reticulated Damselfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dascyllus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Two Stripe Damselfish"
+      ],
+      "summary": "A hardy damsel of branching coral heads from the eastern Indian Ocean to the central Pacific: easy to feed and keep, harder to live with.",
+      "description": "Its name hides a taxonomic puzzle. Mitochondrial DNA shows that the fish called Dascyllus reticulatus are not one lineage: northern populations group with the yellowtail dascyllus, D. flavicaudus, and southern ones with the cloudy damselfish, D. carneus, the species that replaces it in the Indian Ocean. It lives on outer lagoon and seaward reefs from the Cocos-Keeling Islands to Samoa and the Line Islands, north to southern Japan and south to Lord Howe Island, from 1 to about 50 metres. Schools shelter in branching coral heads, especially Pocillopora eydouxi, often in silty water. Its hardiness means it is often recommended to new marine keepers, but it has the same temper as the rest of the genus. It is often confused with the cloudy damselfish.",
+      "care": "An easy fish for a first marine tank, as long as it goes in last. One adult needs at least 120 litres with rockwork or branching coral. Fish in the trade are wild-collected. The usual mistake is adding it early or in a group: juveniles that get along at first fight as they grow, and fish added to the tank later are harassed. Keep one per tank, with tankmates of similar size or larger.",
+      "feeding": "Takes zooplankton in the wild and any prepared food in the aquarium. Feed small portions three or more times a day: small pellets, flake, thawed mysis, brine shrimp and mixed frozen foods.",
+      "behaviour": "Territorial with its own kind and with new arrivals, and it harasses fish of similar size. Before spawning the male cleans a patch of rock or coral with its mouth; the female attaches the eggs there, and the male guards and fans them. It does not harm corals or invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela two stripe"
+      ],
+      "summary": "Donzela resistente das cabeças de coral ramificado, do leste do Índico ao Pacífico central: fácil de alimentar e manter, difícil de conviver.",
+      "description": "O nome esconde um quebra-cabeça taxonômico. O DNA mitocondrial mostra que os peixes chamados de Dascyllus reticulatus não formam uma única linhagem: as populações do norte se agrupam com a D. flavicaudus, e as do sul com a donzela cloudy, D. carneus, a espécie que a substitui no oceano Índico. Vive em recifes de lagoa externa e de mar aberto, das ilhas Cocos-Keeling até Samoa e as ilhas Line, ao norte até o sul do Japão e ao sul até a ilha Lord Howe, de 1 a uns 50 metros. Os cardumes se abrigam em cabeças de coral ramificado, principalmente Pocillopora eydouxi, muitas vezes em água com sedimento. Por ser resistente, costuma ser indicada a quem está começando no aquário marinho, mas tem o mesmo temperamento do resto do gênero. É muito confundida com a donzela cloudy.",
+      "care": "Peixe fácil para um primeiro aquário marinho, desde que entre por último. Um adulto precisa de pelo menos 120 litros, com rocha ou coral ramificado. Os exemplares à venda são selvagens. O erro comum é colocá-la cedo ou em grupo: filhotes que se dão bem no início brigam ao crescer, e os peixes colocados depois são perseguidos. Mantenha uma por aquário, com companheiros do mesmo tamanho ou maiores.",
+      "feeding": "Na natureza come zooplâncton, e no aquário aceita qualquer ração. Ofereça porções pequenas três ou mais vezes ao dia: grânulos pequenos, flocos, mysis, artêmia e mix congelados e descongelados.",
+      "behaviour": "Territorial com a própria espécie e com peixes recém-chegados, e persegue peixes de tamanho parecido. Antes da desova o macho limpa com a boca um trecho de rocha ou coral; a fêmea prende os ovos ali, e o macho os guarda e ventila. Não faz mal a corais nem a invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

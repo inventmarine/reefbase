@@ -1,0 +1,107 @@
+{
+  "id": "chaetodon-speculum",
+  "profile": "curated",
+  "scientific_name": "Chaetodon speculum",
+  "authority": "Cuvier, 1831",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Ovalspot Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Oval-spot Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Onespot Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218740,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodon"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_clams"
+    ],
+    "diet": [
+      "corallivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mirror Butterflyfish"
+      ],
+      "summary": "Indo-Pacific butterflyfish that feeds on coral polyps and small invertebrates; some specimens wean onto frozen food, many do not.",
+      "description": "The mirror butterflyfish belongs to the subgenus Tetrachaetodon, a small group of coral-feeding butterflyfishes, and is most closely related to the Zanzibar butterflyfish (Chaetodon zanzibarensis), with which it is easily confused. It lives on coastal reef slopes rich in hydroids and anemones at about 3 to 30 m, from Indonesia north to Japan and south to the Great Barrier Reef and Papua New Guinea, with records from Madagascar, Mauritius and Réunion. Adults are usually seen alone and are relatively uncommon, while small juveniles hide among coral thickets. It feeds on coral polyps and other invertebrates, which places it between the strict coral feeders and the generalists of its family: some aquarium specimens learn to take frozen food and many never do.",
+      "care": "For experienced keepers only, in a mature fish-only tank of at least 450 litres with plenty of live rock. It is a facultative corallivore with a strong taste for coral: buy only a fish seen eating frozen food at the shop, and be ready to offer live coral frags while it adapts. Every specimen sold is wild-collected; quarantine it for white spot, velvet and Brooklynella. The usual failure is slow starvation of a fish that never accepts prepared food. Keep one, or a pair added together.",
+      "feeding": "Offer small portions three or four times a day: finely chopped clam and mussel, frozen mysis and brine shrimp, and mixed frozen blends. An opened clam or food pressed onto a rock often gets a reluctant fish started; then move it onto frozen food at the same spot. Watch that it actually swallows food and keeps its body weight.",
+      "behaviour": "Peaceful with other fish but quarrelsome with its own kind and with similar butterflyfishes. In the wild it is mostly solitary, and pairs form for breeding. It eats stony coral polyps and may eat clam mantles, so it cannot share a tank with corals or clams. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-espelho"
+      ],
+      "summary": "Peixe-borboleta do Indo-Pacífico que come pólipos de coral e pequenos invertebrados; alguns aceitam congelados, muitos não.",
+      "description": "O peixe-borboleta-espelho pertence ao subgênero Tetrachaetodon, um pequeno grupo de peixes-borboleta comedores de coral, e o parente mais próximo é Chaetodon zanzibarensis, com quem se confunde facilmente. Vive em encostas de recifes costeiros ricas em hidroides e anêmonas, entre uns 3 e 30 m, da Indonésia ao Japão e ao sul até a Grande Barreira de Corais e Papua-Nova Guiné, com registros em Madagascar, Maurício e Reunião. Os adultos costumam ser vistos sozinhos e são relativamente incomuns, enquanto os jovens pequenos se escondem entre moitas de coral. Come pólipos de coral e outros invertebrados, o que o coloca entre os comedores estritos de coral e os generalistas da família: alguns exemplares de aquário aprendem a aceitar congelados e muitos nunca aprendem.",
+      "care": "Só para aquaristas experientes, num aquário maduro só de peixes de pelo menos 450 litros e com bastante rocha viva. É um coralívoro facultativo com forte preferência por coral: compre só um peixe que você viu comendo congelado na loja e esteja pronto para oferecer frags de coral vivo durante a adaptação. Todos os exemplares à venda são selvagens; faça quarentena contra ictio, velvet e Brooklynella. O problema mais comum é o peixe que nunca aceita comida preparada e morre de fome aos poucos. Mantenha um só, ou um casal colocado junto.",
+      "feeding": "Ofereça porções pequenas três ou quatro vezes por dia: marisco e mexilhão bem picados, mysis e artêmia congeladas e misturas congeladas. Um marisco aberto ou comida prensada numa rocha costuma fazer o peixe relutante começar; depois passe para congelados no mesmo lugar. Confira se ele realmente engole a comida e mantém o peso.",
+      "behaviour": "Pacífico com outros peixes, mas briguento com a própria espécie e com peixes-borboleta parecidos. Na natureza é quase sempre solitário, e os casais se formam para a reprodução. Come pólipos de corais duros e pode comer o manto de tridacnas, então não pode dividir o aquário com corais ou tridacnas. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

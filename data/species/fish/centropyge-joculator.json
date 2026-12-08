@@ -1,0 +1,111 @@
+{
+  "id": "centropyge-joculator",
+  "profile": "curated",
+  "scientific_name": "Centropyge joculator",
+  "authority": "Smith-Vaniz & Randall, 1974",
+  "rank": "species",
+  "worms_aphia_id": 278840,
+  "family": "Pomacanthidae",
+  "other_names": [
+    {
+      "name": "Cocos Pygmy Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellowhead Angelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cocos Angelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Centropyge"
+  },
+  "group": "fish",
+  "subgroup": "dwarf_angelfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "live_rock_grazing",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "nori",
+        "algae"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides",
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Joculator Angelfish"
+      ],
+      "summary": "A dwarf angelfish found only at Christmas and Cocos-Keeling islands. Hardy, but rare and costly; now also captive-bred.",
+      "description": "Its whole world is two small islands in the eastern Indian Ocean, Christmas Island and the Cocos-Keeling atoll, which makes it one of the most localised angelfish in the trade. There it lives among coral and rubble on steep outer reef slopes, from about 8 to 70 metres, alone or in small groups of four or five. Because collection is limited to those islands, wild fish are rare and expensive. Pairs have spawned in aquariums, and in 2019 an Indonesian hatchery announced captive-bred juveniles. It is most often confused with the bicolor angelfish.",
+      "care": "Suits a keeper with a mature reef or fish tank of at least 250 litres, with live rock for grazing, caves and open swimming room. Wild fish usually adapt well once they eat; captive-bred fish are already used to prepared foods. What most often goes wrong is nipping: like most dwarf angels it may sample corals or clam mantles. Keep one per tank, or a pair added together in a larger system, and do not mix it with other dwarf angels of a similar shape, the bicolor angelfish in particular.",
+      "feeding": "An omnivore that grazes between meals. Feed two or three times a day with an angelfish pellet or flake with algae and sponge, enriched brine shrimp, mysis and other frozen foods, and nori. Regular meals may reduce the urge to pick at corals.",
+      "behaviour": "Active and fairly bold, patrolling a territory in the rockwork. It does not tolerate others of its kind or look-alike angelfish. Pairs have courted and spawned in aquariums, and like other Centropyge every fish starts as a female."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anjo joculator"
+      ],
+      "summary": "Um anjo anão que só existe nas ilhas Christmas e Cocos (Keeling). Resistente, mas raro e caro; já há exemplares de cativeiro.",
+      "description": "Seu mundo inteiro são duas pequenas ilhas no leste do Oceano Índico, a Ilha Christmas e o atol de Cocos (Keeling), o que faz dele um dos peixes-anjo de distribuição mais restrita no comércio. Lá vive entre corais e cascalho em encostas íngremes do recife externo, de uns 8 a 70 metros, sozinho ou em grupos pequenos de quatro ou cinco. Como a coleta se limita a essas ilhas, os selvagens são raros e caros. Casais já desovaram em aquário, e em 2019 um criadouro indonésio anunciou juvenis nascidos em cativeiro. É confundido principalmente com o anjo bicolor.",
+      "care": "Indicado para quem tem um aquário reef ou de peixes maduro, com pelo menos 250 litros, rocha viva para pastar, tocas e espaço aberto para nadar. Os selvagens costumam se adaptar bem depois que começam a comer; os de cativeiro já estão acostumados à ração. O que mais dá errado é ele beliscar: como a maioria dos anjos anões, pode provar corais ou o manto de tridacnas. Mantenha um por aquário, ou um casal colocado junto num sistema maior, e não misture com outros anjos anões de formato parecido, principalmente o anjo bicolor.",
+      "feeding": "Onívoro que pasta entre as refeições. Alimente duas ou três vezes ao dia com ração em grânulos ou flocos para peixes-anjo, com algas e esponja, artêmia enriquecida, mysis e outros congelados, e nori. Refeições regulares podem diminuir a vontade de beliscar corais.",
+      "behaviour": "Ativo e razoavelmente ousado, patrulha um território nas rochas. Não tolera outro da mesma espécie nem anjos parecidos. Casais já fizeram a corte e desovaram em aquário e, como nos outros Centropyge, todos nascem fêmeas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

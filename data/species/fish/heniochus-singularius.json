@@ -109,5 +109,25 @@
       "behaviour": "Pacífico com outros peixes, mas tímido e lento para se adaptar, principalmente num aquário agitado. Não é reef safe: come pólipos de corais duros e moles, zoantídeos e o manto de tridacnas. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "heniochus-singularius-hero-01",
+      "role": "hero",
+      "file": "media/heniochus-singularius/hero-01-77afea35.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Singular bannerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-bandeira-singular nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
