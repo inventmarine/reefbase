@@ -40,8 +40,8 @@
       "count": 862,
       "variants": 28,
       "profiles": {
-        "basic": 720,
-        "curated": 142
+        "basic": 708,
+        "curated": 154
       },
       "subgroups": {
         "wrasse": 135,
@@ -179,14 +179,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 298,
+      "count": 309,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 88,
+      "count": 89,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
