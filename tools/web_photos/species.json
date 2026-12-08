@@ -7028,6 +7028,94 @@
     "three-band"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-aruanus",
+   "base": "Dascyllus aruanus humbug damselfish",
+   "colour_term": "dascyllus aruanus",
+   "match": [
+    "aruanus",
+    "humbug",
+    "three stripe",
+    "three-stripe",
+    "threestripe",
+    "whitetail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-auripinnis",
+   "base": "Dascyllus auripinnis damselfish",
+   "colour_term": "dascyllus auripinnis",
+   "match": [
+    "auripinnis",
+    "golden domino",
+    "yellow domino",
+    "goldfin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-carneus",
+   "base": "Dascyllus carneus cloudy damselfish",
+   "colour_term": "dascyllus carneus",
+   "match": [
+    "carneus",
+    "cloudy"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-marginatus",
+   "base": "Dascyllus marginatus damselfish",
+   "colour_term": "dascyllus marginatus",
+   "match": [
+    "marginatus",
+    "marginate",
+    "red sea dascyllus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-melanurus",
+   "base": "Dascyllus melanurus damselfish",
+   "colour_term": "dascyllus melanurus",
+   "match": [
+    "melanurus",
+    "four stripe",
+    "four-stripe",
+    "fourstripe",
+    "blacktail",
+    "black tail",
+    "black-tail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-reticulatus",
+   "base": "Dascyllus reticulatus damselfish",
+   "colour_term": "dascyllus reticulatus",
+   "match": [
+    "reticulatus",
+    "reticulated",
+    "two stripe",
+    "two-stripe",
+    "twostripe",
+    "headband"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dascyllus-trimaculatus",
+   "base": "Dascyllus trimaculatus domino damselfish",
+   "colour_term": "dascyllus trimaculatus",
+   "match": [
+    "trimaculatus",
+    "domino",
+    "threespot",
+    "three spot"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
