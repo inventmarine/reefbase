@@ -1,0 +1,96 @@
+{
+  "id": "istigobius-decoratus",
+  "profile": "curated",
+  "scientific_name": "Istigobius decoratus",
+  "authority": "(Herre, 1927)",
+  "rank": "species",
+  "worms_aphia_id": 219504,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Decorated Sand Goby",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Istigobius"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Decorated Goby"
+      ],
+      "summary": "Active, hardy sand goby that roams the bottom sifting mouthfuls of sand; peaceful with other fish but it fights its own kind.",
+      "description": "Unlike the many gobies that sit at a burrow and wait, this one patrols. It roams open sand at the base of the reef, takes in mouthfuls of sand to sort out small animals, and will rise off the bottom to snap up passing food. Its range covers most of the Indo-West Pacific, from the Persian Gulf and the Red Sea east to Samoa, north to Taiwan and south to Lord Howe Island, where it lives on coralline sand in clear lagoons and on seaward reefs between about 1 and 25 metres, usually alone. For reef keepers it is an active bottom fish that stays in view, keeps the sand surface turned over and is easy to feed. It is easily confused with other Istigobius species, such as the ornate goby, Istigobius ornatus.",
+      "care": "A hardy choice for a reef or fish-only tank of 100 litres or more with an open area of sand and some rubble. Every fish sold is wild-collected. It takes frozen food readily once settled, but it does best in an established tank whose sand holds small life to pick through. Keep one, or a pair bought together, and avoid other bottom gobies of similar size, which it chases. It jumps, so the tank needs a tight lid.",
+      "feeding": "A carnivore that sifts the sand for small crustaceans and worms. Feed two or three times a day with frozen mysis, brine shrimp and mixed meaty foods and sinking pellets. It also rises into the water to take food, so it seldom misses out at feeding time.",
+      "behaviour": "Peaceful with other fish and safe with corals and ornamental invertebrates. It is territorial and fights other members of its species unless they are a mated pair. It spends the day moving over the sand rather than staying by one hole."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Decorated Goby"
+      ],
+      "summary": "Góbio de areia ativo e resistente que percorre o fundo peneirando areia; pacífico com outros peixes, mas briga com os da mesma espécie.",
+      "description": "Diferente dos muitos góbios que ficam parados na entrada de uma toca, este patrulha. Percorre a areia aberta na base do recife, abocanha areia para separar pequenos animais e sobe do fundo para pegar comida que passa. Sua distribuição cobre quase todo o Indo-Pacífico ocidental, do golfo Pérsico e do mar Vermelho até Samoa, ao norte até Taiwan e ao sul até a ilha Lord Howe, onde vive em areia coralina de lagunas de água clara e recifes externos, entre cerca de 1 e 25 metros, em geral sozinho. Para o aquarista é um peixe de fundo ativo, que fica à vista, mantém a superfície da areia revirada e é fácil de alimentar. É facilmente confundido com outras espécies de Istigobius, como o Istigobius ornatus.",
+      "care": "Uma escolha resistente para aquário reef ou só de peixes de 100 litros ou mais, com uma área aberta de areia e um pouco de cascalho. Todos os exemplares à venda são selvagens. Aceita congelados com facilidade depois de adaptado, mas vai melhor em aquário estabelecido, com areia cheia de pequenos organismos para catar. Mantenha um, ou um casal comprado junto, e evite outros góbios de fundo do mesmo porte, que ele persegue. Ele salta, então o aquário precisa de tampa bem fechada.",
+      "feeding": "Carnívoro que peneira a areia atrás de pequenos crustáceos e vermes. Alimente duas ou três vezes ao dia com mysis, artêmia e mix carnívoro congelados e ração afundante. Ele também sobe na coluna d'água para pegar comida, então raramente fica sem a sua parte.",
+      "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados ornamentais. É territorial e briga com outros da mesma espécie, a não ser que formem um casal. Passa o dia andando pela areia em vez de ficar parado junto a um buraco."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

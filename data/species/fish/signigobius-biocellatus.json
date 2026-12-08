@@ -1,0 +1,105 @@
+{
+  "id": "signigobius-biocellatus",
+  "profile": "curated",
+  "scientific_name": "Signigobius biocellatus",
+  "authority": "Hoese & Allen, 1977",
+  "rank": "species",
+  "worms_aphia_id": 282790,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Signal Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crab-eye Goby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two Spot Goby",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Signigobius"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "recommended",
+    "features": [
+      "deep_sand_bed",
+      "mature_tank",
+      "refugium",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "pair_forming",
+      "burrower",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Twinspot Goby"
+      ],
+      "summary": "Pair-living sand sifter that hops over the sand like a small crab; it starves in most reef tanks and needs a large, mature sand bed full of life.",
+      "description": "Watched in a lagoon, a pair of these gobies looks less like two fish than like two small crabs. They hop over the sand in short jerks with their dorsal fins raised, each fin carrying a large eyespot, and the resemblance is widely thought to put off predators; the names crab-eye goby and signal goby come from it. Pairs are monogamous and share a sandy burrow. They live in the western Pacific, from the Philippines and Palau to the Solomon Islands, Vanuatu and the southern Great Barrier Reef, on sandy to silty bottoms of lagoons and coastal bays near coral, rubble or leaf litter, between about 1 and 30 metres. All day they take in mouthfuls of sand and strain out the tiny worms and crustaceans living between the grains. That diet is the catch in aquariums: reef keepers want it for its behaviour, but it soon uses up the food in an ordinary sand bed and then slowly starves, which has earned it a name as a goby that few keepers manage to keep alive for long.",
+      "care": "For experienced keepers only. It needs a tank of 150 litres or more that has run for many months, with a wide, deep bed of fine sand and ideally a refugium that keeps feeding copepods and amphipods into the display. Every fish sold is wild-collected. The usual end is slow starvation: even fish that take frozen food may not get enough from it alone, so check its belly every day and buy only a fish that is seen eating. Keep a single fish or, better, a pair; never two unrelated fish, and no other sand-sifting gobies that compete for the same food. A lid is recommended.",
+      "feeding": "Lives on tiny animals strained from the sand, such as copepods, amphipods and worms. Offer small foods three or four times a day: frozen mysis, mixed meaty foods, live or frozen copepods and fine sinking pellets, placed where it sifts. Many fish refuse prepared food at first and need live food and patience to start. For this species the natural food in a mature sand bed and refugium is not optional.",
+      "behaviour": "Peaceful and harmless to other fish, corals and invertebrates. Partners stay close together, feeding and resting side by side, and share a burrow in the sand. It is territorial towards other members of its species and other sand sifters, which also compete for its food. Pairs have spawned in aquariums, but raising the young has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Twinspot Goby"
+      ],
+      "summary": "Peneirador que vive em casal e salta pela areia como um caranguejo; morre de fome na maioria dos aquários e precisa de areia madura e cheia de vida.",
+      "description": "Observado numa laguna, um casal destes góbios parece menos dois peixes do que dois pequenos caranguejos. Eles avançam pela areia aos saltinhos, com as nadadeiras dorsais erguidas, cada uma com um grande ocelo, e acredita-se que essa semelhança afaste predadores; daí vêm os nomes crab-eye goby e signal goby. Os casais são monogâmicos e dividem uma toca na areia. Vivem no Pacífico ocidental, das Filipinas e Palau às ilhas Salomão, Vanuatu e o sul da Grande Barreira de Corais, em fundos de areia a lodo de lagunas e baías costeiras perto de corais, cascalho ou folhas caídas, entre cerca de 1 e 30 metros. Passam o dia abocanhando areia e filtrando os vermes e microcrustáceos que vivem entre os grãos. Essa dieta é o problema no aquário: o aquarista o quer pelo comportamento, mas ele logo esgota a comida de um leito de areia comum e depois morre de fome aos poucos, e por isso tem fama de ser um dos góbios mais difíceis de manter.",
+      "care": "Só para aquaristas experientes. Precisa de um aquário de 150 litros ou mais, montado há muitos meses, com um leito largo e profundo de areia fina e, de preferência, um refúgio que solte copépodes e anfípodes no display o tempo todo. Todos os exemplares à venda são selvagens. O fim mais comum é a inanição lenta: mesmo o peixe que aceita congelado pode não conseguir o suficiente só com isso, então olhe a barriga dele todos os dias e só compre um exemplar que você viu comendo. Mantenha um só ou, melhor, um casal; nunca dois sem par, e nenhum outro góbio peneirador que dispute a mesma comida. Recomenda-se tampa.",
+      "feeding": "Vive de animais minúsculos filtrados da areia, como copépodes, anfípodes e vermes. Ofereça comida pequena três ou quatro vezes ao dia: mysis e mix carnívoro congelados, copépodes vivos ou congelados e ração afundante fina, colocados onde ele peneira. Muitos exemplares recusam alimento preparado no início e precisam de comida viva e paciência para começar. Para esta espécie, a comida natural de um leito de areia maduro e de um refúgio não é opcional.",
+      "behaviour": "Pacífico e inofensivo para outros peixes, corais e invertebrados. Os parceiros ficam sempre juntos, comendo e descansando lado a lado, e dividem uma toca na areia. É territorial com outros da mesma espécie e com outros peneiradores, que também disputam sua comida. Casais já desovaram em aquário, mas a criação dos filhotes não foi relatada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "koumansetta-hectori",
+  "profile": "curated",
+  "scientific_name": "Koumansetta hectori",
+  "authority": "(Smith, 1957)",
+  "rank": "species",
+  "worms_aphia_id": 344662,
+  "family": "Gobiidae",
+  "other_names": [
+    {
+      "name": "Hector's Hover Goby",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Amblygobius hectori",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Seychellea hectori",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "synonyms": [
+    "Amblygobius hectori"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Koumansetta"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hector's Goby"
+      ],
+      "summary": "Small, shy algae-grazing goby for calm nano and reef tanks; it needs a mature tank and patience before it takes prepared food.",
+      "description": "A tiny grazer that hovers just above the sand at the foot of the reef, picking at films of algae and the small animals living in them. The stomach of one wild fish that was examined held exactly that mix: filamentous algae with copepods, ostracods, amphipods and nematode worms. Reef keepers like it for nano reefs because it is small, peaceful, harmless to corals and invertebrates, and stays in view grazing rock and sand. It is found across the Indo-West Pacific, from the Seychelles to Fiji, north to Japan and south to New Caledonia, in sheltered bays and inner reefs on fine rubble shaded by large living corals, between about 3 and 30 metres, usually alone. J. L. B. Smith named it in 1957 after Gordon Hector, Chief Secretary of the Seychelles government, who had helped his work there. Its closest relative in the trade is the court jester goby, Koumansetta rainfordi.",
+      "care": "Suits a peaceful reef or nano tank of 75 litres or more that has run for some months, with live rock carrying algae films and a population of copepods and amphipods. Every fish on sale is wild-collected. The main risk is slow starvation: new fish are shy, may hide for days, and often take time to accept frozen food, so feed small amounts often and keep it away from damsels, angelfish and other pushy fish that bully it or eat first. It is normally kept alone. A lid is recommended.",
+      "feeding": "Grazes filamentous algae and microalgae and picks copepods and other tiny crustaceans from rock and sand. Offer small frozen foods such as mysis, brine shrimp and mixed meaty foods, fine pellets and copepods two or three times a day, ideally with the pumps turned down so the food settles near it. A tank with healthy algae films and pods gives it something to graze between meals.",
+      "behaviour": "Very peaceful and shy. It leaves other fish, corals and invertebrates alone and does best with small, calm tankmates such as other small gobies, assessors and small wrasses. Territorial fish such as damsels and angelfish can stress it and keep it from food."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Hector's Goby"
+      ],
+      "summary": "Góbio pequeno e tímido que pasta algas, para nanos e reefs tranquilos; precisa de aquário maduro e paciência até aceitar ração.",
+      "description": "Um pastador minúsculo que paira logo acima da areia, ao pé do recife, beliscando películas de algas e os pequenos animais que vivem nelas. O estômago de um exemplar selvagem examinado continha exatamente essa mistura: algas filamentosas com copépodes, ostrácodes, anfípodes e nematoides. Os aquaristas gostam dele em nano reefs porque é pequeno, pacífico, inofensivo para corais e invertebrados e fica à vista pastando rocha e areia. Ocorre em todo o Indo-Pacífico ocidental, das Seychelles a Fiji, ao norte até o Japão e ao sul até a Nova Caledônia, em baías abrigadas e recifes internos, sobre cascalho fino à sombra de grandes corais vivos, entre cerca de 3 e 30 metros, em geral sozinho. J. L. B. Smith o descreveu em 1957 e o batizou em homenagem a Gordon Hector, secretário-chefe do governo das Seychelles, que apoiou seu trabalho no arquipélago. O parente mais próximo no comércio é o court jester goby, Koumansetta rainfordi.",
+      "care": "Indicado para reef ou nano pacífico de 75 litros ou mais, montado há alguns meses, com rochas vivas cobertas de película de algas e uma boa população de copépodes e anfípodes. Todos os exemplares à venda são selvagens. O maior risco é a inanição lenta: o peixe novo é tímido, pode ficar escondido por dias e muitas vezes demora a aceitar congelados. Ofereça pouca comida, várias vezes, e mantenha-o longe de donzelas, peixes-anjo e outros peixes folgados que o intimidam ou comem antes. Normalmente é mantido sozinho. Recomenda-se tampa.",
+      "feeding": "Pasta algas filamentosas e microalgas e cata copépodes e outros microcrustáceos na rocha e na areia. Ofereça congelados pequenos, como mysis, artêmia e mix carnívoro, ração fina e copépodes duas ou três vezes ao dia, de preferência com as bombas desligadas ou reduzidas para a comida assentar perto dele. Um aquário com boas películas de algas e muitos copépodes dá a ele o que pastar entre as refeições.",
+      "behaviour": "Muito pacífico e tímido. Não mexe com outros peixes, corais ou invertebrados e se dá melhor com companheiros pequenos e calmos, como outros góbios pequenos, Assessor e bodiões pequenos. Peixes territoriais, como donzelas e peixes-anjo, podem estressá-lo e afastá-lo da comida."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
