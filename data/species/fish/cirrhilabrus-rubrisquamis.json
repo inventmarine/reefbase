@@ -80,5 +80,25 @@
       "behaviour": "Como outros bodiões-fada, deve ser pacífico com outros peixes e seguro com corais e invertebrados, com um macho mantendo um grupo de fêmeas e perseguindo outros machos da espécie. Todos os bodiões-fada nascem fêmeas, e a fêmea dominante pode virar macho."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cirrhilabrus-rubrisquamis-hero-01",
+      "role": "hero",
+      "file": "media/cirrhilabrus-rubrisquamis/hero-01-d7c89aa0.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Rosy-scales Fairy Wrasse (Cirrhilabrus rubrisquamis) juvenile swimming over a reef aquarium",
+        "pt-BR": "Bodião-fada de escamas rosadas (Cirrhilabrus rubrisquamis) juvenil nadando em um aquário de recife"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
