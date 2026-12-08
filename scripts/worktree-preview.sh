@@ -5,10 +5,15 @@
 # creates or removes a worktree; it can also be run by hand.
 #
 # Usage:
-#   scripts/worktree-preview.sh up       start (or keep) this checkout's preview
-#                                        and open it in an Orca browser tab
-#   scripts/worktree-preview.sh down     stop this checkout's preview
-#   scripts/worktree-preview.sh status   port, launch agent and HTTP probe
+#   scripts/worktree-preview.sh up [dir]      start (or keep) the preview of this checkout
+#                                             (or of checkout dir) and open it in an Orca tab
+#   scripts/worktree-preview.sh restart [dir] restart it with the current server
+#   scripts/worktree-preview.sh down [dir]    stop it
+#   scripts/worktree-preview.sh status [dir]  port, launch agent and HTTP probe
+#
+# The server is scripts/serve.py (page paths survive a reload), installed to
+# ~/Library/Application Support/reefbase/serve.py so every checkout's preview
+# runs the newest copy, even checkouts made before it existed.
 #
 # Each checkout gets a port in 8740-8799, kept in .dev/preview-port, and a
 # launch agent (KeepAlive) so the server survives closed terminals and logins.
@@ -20,7 +25,9 @@
 #
 set -u
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ROOT="$(cd "${2:-$HERE}" && pwd)"
+SERVER="$HOME/Library/Application Support/reefbase/serve.py"
 PORT_FILE="$ROOT/.dev/preview-port"
 PORT_MIN=8740
 PORT_MAX=8799
@@ -69,10 +76,10 @@ write_plist() {
   <key>Label</key><string>$LABEL</string>
   <key>ProgramArguments</key>
   <array>
-    <string>$python</string><string>-m</string><string>http.server</string>
-    <string>$PORT</string>
+    <string>$python</string><string>$SERVER</string>
+    <string>--port</string><string>$PORT</string>
     <string>--bind</string><string>127.0.0.1</string>
-    <string>--directory</string><string>$ROOT/site</string>
+    <string>--dir</string><string>$ROOT/site</string>
   </array>
   <key>WorkingDirectory</key><string>$ROOT</string>
   <key>RunAtLoad</key><true/>
@@ -100,13 +107,22 @@ open_browser() {
     fi
 }
 
+install_server() {
+    mkdir -p "$(dirname "$SERVER")"
+    [ -f "$HERE/scripts/serve.py" ] && cp "$HERE/scripts/serve.py" "$SERVER"
+    [ -f "$SERVER" ] || die "no scripts/serve.py to install"
+}
+
 cmd_up() {
     [ -d "$ROOT/site" ] || die "no site/ directory in $ROOT"
-    # Page copies at every path (s/<id>/, c/fish/...), so reloading a page works; no preview images.
-    [ -f "$ROOT/scripts/build_share_pages.py" ] && python3 "$ROOT/scripts/build_share_pages.py" --site "$ROOT/site" --fast >/dev/null
+    install_server
     pick_port
-    if ! loaded || [ "$(http_code "http://127.0.0.1:$PORT/")" != 200 ]; then
-        loaded && launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null
+    if [ "${RESTART:-0}" = 1 ] || ! loaded || [ "$(http_code "http://127.0.0.1:$PORT/")" != 200 ] ||
+        ! grep -qF "$SERVER" "$PLIST" 2>/dev/null; then
+        if loaded; then
+            launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null
+            local n=0; while loaded && [ "$n" -lt 20 ]; do sleep 0.5; n=$((n + 1)); done
+        fi
         write_plist
         launchctl bootstrap "$DOMAIN" "$PLIST" || die "launchctl bootstrap failed"
         local waited=0
@@ -135,7 +151,8 @@ cmd_status() {
 
 case "${1:-up}" in
     up)     cmd_up ;;
+    restart) RESTART=1 cmd_up ;;
     down)   cmd_down ;;
     status) cmd_status ;;
-    *)      die "usage: $0 [up|down|status]" ;;
+    *)      die "usage: $0 [up|restart|down|status] [checkout-dir]" ;;
 esac

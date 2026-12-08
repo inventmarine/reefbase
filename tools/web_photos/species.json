@@ -2604,6 +2604,18 @@
    "filters": "female:Female,male:Male"
   },
   {
+   "id": "micromussa-lordhowensis",
+   "base": "Micromussa lordhowensis acan coral",
+   "colour_term": "acan lord coral",
+   "match": [
+    "acan",
+    "lordhowensis",
+    "micromussa",
+    "lord"
+   ],
+   "filters": "standard:Standard,rainbow:Rainbow,red:Red,green:Green,purple:Purple,orange:Orange"
+  },
+  {
    "id": "acropora-caroliniana",
    "base": "Acropora caroliniana coral",
    "colour_term": "acropora",
