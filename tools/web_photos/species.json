@@ -189,7 +189,12 @@
     "capricornis",
     "cap"
    ],
-   "filters": "standard:Standard,red:Red,green:Green,purple:Purple,orange:Orange"
+   "filters": "standard:Standard,red:Red,green:Green,purple:Purple,orange:Orange,pink_rim:Pink Rim,sweet_tooth:Sweet Tooth,apple_jacks:Apple Jacks",
+   "queries": {
+    "pink_rim": "Pink Rim montipora capricornis",
+    "sweet_tooth": "Sweet Tooth montipora",
+    "apple_jacks": "Apple Jacks montipora"
+   }
   },
   {
    "id": "zoanthus-sp",
@@ -3199,6 +3204,177 @@
     "alveo"
    ],
    "filters": "standard:Standard,green:Green,pink:Pink,rainbow:Rainbow"
+  },
+  {
+   "id": "caulastrea-echinulata",
+   "base": "Caulastrea echinulata coral",
+   "colour_term": "caulastrea echinulata",
+   "match": [
+    "echinulata",
+    "big pipe",
+    "caulastrea",
+    "caulastraea"
+   ],
+   "filters": "standard:Standard,green:Green",
+   "queries": {
+    "standard": "big pipe trumpet coral"
+   }
+  },
+  {
+   "id": "scolymia-wellsii",
+   "base": "Scolymia wellsi coral",
+   "colour_term": "scolymia wellsi",
+   "match": [
+    "scolymia",
+    "wellsi",
+    "esmeralda"
+   ],
+   "filters": "standard:Standard,purple:Purple",
+   "queries": {
+    "purple": "Scolymia wellsi roxa coral esmeralda"
+   }
+  },
+  {
+   "id": "homophyllia-bowerbanki",
+   "base": "Homophyllia bowerbanki coral",
+   "colour_term": "bowerbanki",
+   "match": [
+    "bowerbank",
+    "homophyllia",
+    "acanthastrea bowerbanki"
+   ],
+   "filters": "standard:Standard,red:Red,green:Green",
+   "queries": {
+    "red": "red bowerbanki acan coral",
+    "green": "green bowerbanki acan coral"
+   }
+  },
+  {
+   "id": "montipora-aequituberculata",
+   "base": "Montipora aequituberculata coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "aequituberculata"
+   ],
+   "filters": "standard:Standard,tyree_toxic:Tyree Toxic",
+   "queries": {
+    "tyree_toxic": "Tyree Toxic montipora"
+   }
+  },
+  {
+   "id": "montipora-danae",
+   "base": "Montipora danae coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "danae"
+   ],
+   "filters": "standard:Standard,phoenix:Phoenix",
+   "queries": {
+    "phoenix": "Phoenix montipora"
+   }
+  },
+  {
+   "id": "montipora-digitata",
+   "base": "Montipora digitata coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "digitata",
+    "digi"
+   ],
+   "filters": "standard:Standard,forest_fire:Forest Fire,contraband:Contraband,nuclear_green:Nuclear Green,bubblegum:Bubblegum",
+   "queries": {
+    "forest_fire": "Forest Fire montipora",
+    "contraband": "Contraband montipora",
+    "nuclear_green": "Nuclear Green montipora",
+    "bubblegum": "Bubblegum montipora"
+   }
+  },
+  {
+   "id": "montipora-setosa",
+   "base": "Montipora setosa coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "setosa"
+   ],
+   "filters": "standard:Standard,orange_peel:Orange Peel",
+   "queries": {
+    "orange_peel": "Orange Peel montipora"
+   }
+  },
+  {
+   "id": "montipora-sp",
+   "base": "Montipora coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti"
+   ],
+   "filters": "standard:Standard,mystic_sunset:Mystic Sunset,aquaman:Aquaman,beach_bum:Beach Bum,fruity_pebbles:Fruity Pebbles,superman:Superman,sunset:Sunset,jedi_mind_trick:Jedi Mind Trick,mr_freeze:Mr. Freeze,emerald_city:Emerald City,sour_patch:Sour Patch,seasons_greetings:Seasons Greetings,idaho_grape:Idaho Grape,vino:Vino",
+   "queries": {
+    "mystic_sunset": "Mystic Sunset montipora",
+    "aquaman": "Aquaman montipora",
+    "beach_bum": "Beach Bum montipora",
+    "fruity_pebbles": "Fruity Pebbles montipora",
+    "superman": "Superman montipora",
+    "sunset": "Sunset montipora",
+    "jedi_mind_trick": "Jedi Mind Trick montipora",
+    "mr_freeze": "Mr. Freeze montipora",
+    "emerald_city": "Emerald City montipora",
+    "sour_patch": "Sour Patch montipora",
+    "seasons_greetings": "Seasons Greetings montipora",
+    "idaho_grape": "Idaho Grape montipora",
+    "vino": "Vino montipora"
+   }
+  },
+  {
+   "id": "montipora-spongodes",
+   "base": "Montipora spongodes coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "spongodes"
+   ],
+   "filters": "standard:Standard,slimeball:Slimeball",
+   "queries": {
+    "slimeball": "Slimeball montipora"
+   }
+  },
+  {
+   "id": "montipora-stellata",
+   "base": "Montipora stellata coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "stellata"
+   ],
+   "filters": "standard:Standard,tubbs_stellata:Tubbs Stellata",
+   "queries": {
+    "tubbs_stellata": "Tubbs Stellata montipora"
+   }
+  },
+  {
+   "id": "montipora-undata",
+   "base": "Montipora undata coral",
+   "colour_term": "montipora",
+   "match": [
+    "montipora",
+    "monti",
+    "undata"
+   ],
+   "filters": "standard:Standard,cookies_n_cream:Cookies n Cream",
+   "queries": {
+    "cookies_n_cream": "Cookies n Cream montipora"
+   }
   },
   {
    "id": "tubastraea-aurea",
