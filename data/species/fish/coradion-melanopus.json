@@ -1,0 +1,100 @@
+{
+  "id": "coradion-melanopus",
+  "profile": "curated",
+  "scientific_name": "Coradion melanopus",
+  "authority": "(Cuvier, 1831)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Two-eyed Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Two Spot Coralfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 280392,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Coradion"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Twospot Coralfish"
+      ],
+      "summary": "Wary, sponge-eating coralfish from Indonesia to Papua New Guinea and the Philippines; difficult to wean onto aquarium food.",
+      "description": "FishBase describes the twospot coralfish as an extremely wary fish, most common along drop-offs near the sponges it feeds on. It lives from Indonesia to Papua New Guinea and the Bismarck Archipelago, and in the Philippines, in sheltered lagoons and on exposed outer reefs, mostly at 10 to 30 m and deeper. Adults pair up to spawn. Its dependence on sponges makes it one of the harder butterflyfishes to feed in captivity. It is confused with the highfin coralfish (Coradion altivelis) and the orange-banded coralfish (Coradion chrysozonus).",
+      "care": "For an experienced keeper with a mature, quiet tank of at least 450 litres, plenty of live rock and caves to retreat to. Every specimen sold is wild-collected. Most losses come from fish that never take prepared food, so buy only one seen eating, and quarantine it against white spot, velvet and Brooklynella. Keep one, or a pair, with calm tankmates.",
+      "feeding": "Small meals three or four times a day: frozen mysis, enriched brine shrimp, marine mixes and frozen angelfish foods that contain sponge, then small pellets if accepted. Food pressed into rock crevices helps a nervous fish start feeding.",
+      "behaviour": "Peaceful but very shy; it hides from active tankmates and loses food to them. Two of its kind quarrel unless they are a pair. It may pick at sponges, featherdusters, clam mantles and coral polyps in a reef."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-duas-manchas"
+      ],
+      "summary": "Coradion arisco que come esponjas, da Indonésia à Papua-Nova Guiné e às Filipinas; difícil de acostumar à comida de aquário.",
+      "description": "O FishBase descreve o Coradion melanopus como um peixe extremamente arisco, mais comum ao longo de paredões perto das esponjas de que se alimenta. Vive da Indonésia à Papua-Nova Guiné e ao arquipélago de Bismarck, e nas Filipinas, em lagunas abrigadas e em recifes externos expostos, principalmente entre 10 e 30 m ou mais fundo. Os adultos formam casais para desovar. A dependência de esponjas faz dele um dos peixes-borboleta mais difíceis de alimentar em cativeiro. É confundido com Coradion altivelis e Coradion chrysozonus.",
+      "care": "Para aquaristas experientes, com aquário maduro e tranquilo de pelo menos 450 litros, bastante rocha viva e tocas para se esconder. Todos os exemplares à venda são selvagens. A maioria das perdas vem de peixes que nunca aceitam alimento preparado, então compre só um que você viu comendo e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal, com colegas calmos.",
+      "feeding": "Pequenas porções três ou quatro vezes por dia: mysis congelado, artêmia enriquecida, misturas marinhas e congelados para peixes-anjo que contêm esponja, depois ração em grânulos pequenos se ele aceitar. Comida apertada nas frestas da rocha ajuda um peixe nervoso a começar a comer.",
+      "behaviour": "Pacífico, mas muito tímido; se esconde de colegas agitados e perde a comida para eles. Dois da mesma espécie brigam, a não ser que sejam um casal. No reef pode beliscar esponjas, espirógrafos, o manto de tridacnas e pólipos de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
