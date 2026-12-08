@@ -92,5 +92,25 @@
       "behaviour": "Pacífico com peixes de outros grupos, mas não tolera outros Chelmon nem peixes-borboleta de focinho longo parecidos. É tímido no começo e precisa de colegas calmos que não roubem toda a comida. Como os parentes, pode beliscar espirógrafos, o manto de tridacnas e pólipos carnudos de corais."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chelmon-marginalis-hero-01",
+      "role": "hero",
+      "file": "media/chelmon-marginalis/hero-01-638a2ce5.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Margined coralfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-borboleta-marginado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
