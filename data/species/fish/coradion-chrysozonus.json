@@ -1,0 +1,101 @@
+{
+  "id": "coradion-chrysozonus",
+  "profile": "curated",
+  "scientific_name": "Coradion chrysozonus",
+  "authority": "(Cuvier, 1831)",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Goldengirdled Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange Banded Coralfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 280391,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Coradion"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orange-banded Coralfish"
+      ],
+      "summary": "Sponge-eating coralfish of coastal and outer reefs from Australia to the Philippines; it needs patient feeding to adapt to aquarium food.",
+      "description": "The orange-banded coralfish grazes sponges and the small invertebrates living on them, a diet that is hard to replace in an aquarium. It occurs in scattered colonies along the coast of Queensland and Western Australia, in New Guinea, Indonesia and the Philippines, rarely along the Chinese coast, and has been reported from Tonga. It lives alone or in pairs on coastal to outer reefs and drop-offs with rich invertebrate growth, from 3 to 60 m, and may prefer deeper, cooler water. It is confused with the highfin coralfish (Coradion altivelis) and the twospot coralfish (Coradion melanopus).",
+      "care": "For an experienced keeper with a mature, calm tank of at least 450 litres and plenty of live rock. Every specimen sold is wild-collected. The usual failure is a fish that never accepts prepared food and starves, so buy one that is already eating, and quarantine it against white spot, velvet and Brooklynella. Keep one, or a pair.",
+      "feeding": "Small meals three or four times a day: frozen mysis, enriched brine shrimp, marine mixes and frozen angelfish foods that contain sponge, then small pellets if it accepts them. Food pressed into rock crevices or onto a shell can start a reluctant fish.",
+      "behaviour": "Peaceful and shy, easily outcompeted at feeding. Two of its kind fight unless they are a pair. It may pick at sponges, featherdusters, clam mantles and coral polyps in a reef."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-faixa-laranja"
+      ],
+      "summary": "Coradion que come esponjas em recifes costeiros e externos, da Austrália às Filipinas; precisa de paciência para aceitar comida de aquário.",
+      "description": "O Coradion chrysozonus pasta esponjas e os pequenos invertebrados que vivem nelas, uma dieta difícil de substituir no aquário. Aparece em colônias espalhadas pela costa de Queensland e da Austrália Ocidental, na Nova Guiné, na Indonésia e nas Filipinas, raramente na costa da China, e já foi registrado em Tonga. Vive sozinho ou em casais em recifes costeiros e externos e paredões com muitos invertebrados, de 3 a 60 m, e talvez prefira águas mais fundas e frias. É confundido com Coradion altivelis e Coradion melanopus.",
+      "care": "Para aquaristas experientes, com aquário maduro e calmo de pelo menos 450 litros e bastante rocha viva. Todos os exemplares à venda são selvagens. O fracasso comum é o peixe que nunca aceita alimento preparado e morre de fome, então compre um que já esteja comendo e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal.",
+      "feeding": "Pequenas porções três ou quatro vezes por dia: mysis congelado, artêmia enriquecida, misturas marinhas e congelados para peixes-anjo que contêm esponja, depois ração em grânulos pequenos se ele aceitar. Comida apertada nas frestas da rocha ou numa concha ajuda um peixe relutante a começar.",
+      "behaviour": "Pacífico e tímido, perde fácil a comida para outros peixes. Dois da mesma espécie brigam, a não ser que sejam um casal. No reef pode beliscar esponjas, espirógrafos, o manto de tridacnas e pólipos de corais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

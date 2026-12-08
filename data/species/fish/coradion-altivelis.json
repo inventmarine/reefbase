@@ -1,0 +1,106 @@
+{
+  "id": "coradion-altivelis",
+  "profile": "curated",
+  "scientific_name": "Coradion altivelis",
+  "authority": "McCulloch, 1916",
+  "rank": "species",
+  "family": "Chaetodontidae",
+  "other_names": [
+    {
+      "name": "Highfin Butterflyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "High-finned Coralfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hi Fin Butterflyfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 280390,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Coradion"
+  },
+  "group": "fish",
+  "subgroup": "butterflyfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 450,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Highfin Coralfish"
+      ],
+      "summary": "Uncommon coralfish from the Andaman Sea to Australia that feeds mostly on sponges in the wild, which makes it hard to wean onto aquarium food.",
+      "description": "Sponges make up most of the highfin coralfish's wild diet, and that is what makes it hard to keep: few aquariums can offer it anything similar. FishBase calls it a poorly known and uncommon species. It lives from the Andaman Sea and Sumatra to Papua New Guinea, north to southern Japan and south to north-western Australia and the Great Barrier Reef, on inshore reefs with mixed algae and coral, coastal drop-offs and shallow silty areas, at 3 to 30 m. Adults pair up to spawn. It is confused with the orange-banded coralfish (Coradion chrysozonus) and the twospot coralfish (Coradion melanopus).",
+      "care": "Only for an experienced keeper with a mature, peaceful tank of at least 450 litres and plenty of live rock carrying sponges and other growth to graze. Every specimen sold is wild-collected. Most losses come from fish that never take prepared food; buy only one seen eating, and quarantine it against white spot, velvet and Brooklynella. Keep one, or a pair.",
+      "feeding": "Offer small meals three or four times a day: frozen mysis, enriched brine shrimp, marine mixes and frozen angelfish foods that contain sponge, and try small pellets once it feeds. Food pressed into rock crevices helps a reluctant fish start. Sponge growth on live rock gives it something natural to graze between meals.",
+      "behaviour": "Peaceful and timid; boisterous tankmates scare it off the food. Two of its kind quarrel unless they are a pair. It may pick at sponges, featherdusters, clam mantles and coral polyps, so it is a risk in a mixed reef."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-borboleta-de-nadadeira-alta"
+      ],
+      "summary": "Peixe-borboleta pouco comum, do mar de Andamão à Austrália, que na natureza come sobretudo esponjas e por isso custa a aceitar comida de aquário.",
+      "description": "Esponjas formam a maior parte da dieta deste Coradion na natureza, e é isso que o torna difícil de manter: poucos aquários oferecem algo parecido. O FishBase o descreve como espécie pouco conhecida e incomum. Vive do mar de Andamão e de Sumatra até a Papua-Nova Guiné, ao norte até o sul do Japão e ao sul até o noroeste da Austrália e a Grande Barreira de Corais, em recifes costeiros com algas e corais, paredões perto da costa e áreas rasas com sedimento, entre 3 e 30 m. Os adultos formam casais para desovar. É confundido com Coradion chrysozonus e Coradion melanopus.",
+      "care": "Só para aquaristas experientes, com aquário maduro e tranquilo de pelo menos 450 litros e bastante rocha viva com esponjas e outros organismos para pastar. Todos os exemplares à venda são selvagens. A maioria das perdas vem de peixes que nunca aceitam alimento preparado; compre só um que você viu comendo e faça quarentena contra ictio, velvet e Brooklynella. Mantenha um, ou um casal.",
+      "feeding": "Ofereça pequenas porções três ou quatro vezes por dia: mysis congelado, artêmia enriquecida, misturas marinhas e congelados para peixes-anjo que contêm esponja, e tente ração em grânulos pequenos quando ele estiver comendo. Comida apertada nas frestas da rocha ajuda um peixe relutante a começar. Esponjas na rocha viva dão a ele algo natural para beliscar entre as refeições.",
+      "behaviour": "Pacífico e tímido; colegas agitados o afastam da comida. Dois da mesma espécie brigam, a não ser que sejam um casal. Pode beliscar esponjas, espirógrafos, o manto de tridacnas e pólipos de corais, por isso é um risco num reef misto."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

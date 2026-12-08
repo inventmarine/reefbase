@@ -4911,6 +4911,76 @@
     "possum"
    ],
    "filters": "standard:Standard,male:Male,female:Female,juvenile:Juvenile"
+  },
+  {
+   "id": "chelmon-marginalis",
+   "base": "Chelmon marginalis butterflyfish",
+   "colour_term": "chelmon marginalis",
+   "match": [
+    "marginalis",
+    "margined coralfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chelmon-muelleri",
+   "base": "Chelmon muelleri butterflyfish",
+   "colour_term": "chelmon muelleri",
+   "match": [
+    "muelleri",
+    "mulleri butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chelmon-rostratus",
+   "base": "Chelmon rostratus butterflyfish",
+   "colour_term": "chelmon rostratus",
+   "match": [
+    "rostratus",
+    "copperband butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "coradion-altivelis",
+   "base": "Coradion altivelis coralfish",
+   "colour_term": "coradion altivelis",
+   "match": [
+    "altivelis",
+    "hi fin butterflyfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "coradion-chrysozonus",
+   "base": "Coradion chrysozonus coralfish",
+   "colour_term": "coradion chrysozonus",
+   "match": [
+    "chrysozonus",
+    "orange banded coralfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "coradion-melanopus",
+   "base": "Coradion melanopus coralfish",
+   "colour_term": "coradion melanopus",
+   "match": [
+    "melanopus",
+    "two spot coralfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parachaetodon-ocellatus",
+   "base": "Parachaetodon ocellatus butterflyfish",
+   "colour_term": "parachaetodon ocellatus",
+   "match": [
+    "ocellatus",
+    "occulate butterflyfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
