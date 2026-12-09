@@ -1,0 +1,104 @@
+{
+  "id": "zoramia-leptacantha",
+  "profile": "curated",
+  "scientific_name": "Zoramia leptacanthus",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "synonyms": [
+    "Zoramia leptacantha"
+  ],
+  "other_names": [
+    {
+      "name": "Longspine Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bluestreak Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Zoramia leptacantha",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 713323,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Zoramia"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Threadfin Cardinalfish"
+      ],
+      "summary": "Small schooling cardinalfish that lives in faithful pairs; peaceful, reef-safe and best kept in a group with calm tankmates.",
+      "description": "A fish that pairs for keeps. Field studies of this species found strict monogamy: each fish keeps one partner whether food and shelter are scarce or plentiful, and pairs share a home range without defending it as an exclusive territory. Those pairs live inside dense schools, often mixed with other cardinalfish, that hang above mounds of branching Porites coral in sheltered and often murky bays and lagoons. The range runs from the Red Sea and Mozambique east to Samoa and Tonga, north to the Ryukyu Islands and south to New Caledonia. It is active at night, when it feeds on small plankton. In a reef tank a small group makes a quiet school that leaves corals and invertebrates alone. As in other cardinalfish, the male broods the eggs in his mouth. It is often confused with the other Zoramia species, especially Zoramia viridiventer and Zoramia fragilis.",
+      "care": "Best for a keeper with a calm, mature reef tank of 100 litres or more, with branching corals or rockwork to hover over. Every specimen sold is wild-collected, and new fish often arrive weakened by shipping and can be delicate for the first weeks: settle them in a quiet, established tank, and expect them to be hardy once they feed well. Keep a group of five or more; it is a schooling fish and does poorly alone. What goes wrong most often is the choice of tankmates: this small, slow fish is easy prey for large-mouthed fish and loses every race for food against fast ones.",
+      "feeding": "Eats small zooplankton. Offer two or three small meals a day of thawed frozen mysis, brine shrimp and finely chopped mixed meaty foods, in pieces that fit its small mouth. Feed slowly so the food drifts through the school.",
+      "behaviour": "Peaceful and sociable. It lives in schools in which fish form lasting pairs, and partners stay close to each other within the group. The male carries the eggs in his mouth until they hatch. Pairs share space rather than claiming fixed territories, so a group usually lives together without serious fights."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-filamentoso"
+      ],
+      "summary": "Peixe-cardeal pequeno e de cardume, que vive em casais fiéis; pacífico, seguro para o reef e melhor em grupo com peixes calmos.",
+      "description": "Um peixe que forma casais para sempre. Estudos de campo com esta espécie encontraram monogamia estrita: cada peixe mantém um só parceiro, haja pouca ou muita comida e abrigo, e os casais dividem uma área de vida sem defendê-la como território exclusivo. Esses casais vivem dentro de cardumes densos, muitas vezes misturados a outros peixes-cardeais, que pairam sobre montes de coral ramificado Porites em baías e lagoas abrigadas e de água muitas vezes turva. A distribuição vai do Mar Vermelho e Moçambique até Samoa e Tonga, ao norte até as Ilhas Ryukyu e ao sul até a Nova Caledônia. É ativo à noite, quando come pequeno plâncton. Num aquário reef, um pequeno grupo forma um cardume tranquilo que não mexe com corais nem com invertebrados. Como os outros peixes-cardeais, o macho incuba os ovos na boca. Costuma ser confundido com outras espécies de Zoramia, sobretudo Zoramia viridiventer e Zoramia fragilis.",
+      "care": "Melhor para quem já tem alguma experiência, num aquário reef calmo e maduro a partir de 100 litros, com corais ramificados ou rochas sobre os quais ele possa pairar. Todos os exemplares à venda são coletados na natureza, e os peixes novos muitas vezes chegam enfraquecidos pelo transporte e ficam sensíveis nas primeiras semanas: deixe-os se adaptar num aquário calmo e estabelecido; depois que comem bem, ficam resistentes. Mantenha um grupo de cinco ou mais; é um peixe de cardume e não vai bem sozinho. O erro mais comum é a escolha dos companheiros: este peixe pequeno e lento é presa fácil para peixes de boca grande e perde toda corrida pela comida para os rápidos.",
+      "feeding": "Come zooplâncton miúdo. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados, bem picados e descongelados, em pedaços que caibam na boca pequena. Alimente devagar, para a comida passar pelo meio do cardume.",
+      "behaviour": "Pacífico e sociável. Vive em cardumes nos quais os peixes formam casais duradouros, e os parceiros ficam perto um do outro dentro do grupo. O macho carrega os ovos na boca até a eclosão. Os casais dividem o espaço em vez de defender territórios fixos, então o grupo costuma conviver sem brigas sérias."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

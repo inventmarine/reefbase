@@ -1,0 +1,109 @@
+{
+  "id": "doryrhamphus-dactyliophorus",
+  "profile": "curated",
+  "scientific_name": "Dunckerocampus dactyliophorus",
+  "authority": "(Bleeker, 1853)",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "worms_aphia_id": 218005,
+  "synonyms": [
+    "Doryrhamphus dactyliophorus"
+  ],
+  "other_names": [
+    {
+      "name": "Ringed Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Zebra Pipefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Doryrhamphus dactyliophorus",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dunckerocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Banded Pipefish"
+      ],
+      "summary": "Flagtail pipefish of reef caves and ledges across the Indo-Pacific. Peaceful, but needs a calm, mature reef and patient feeding.",
+      "description": "Unlike the slow, rock-hugging pipefish of the sand flats, this one swims freely in the open water of reef caves and under ledges. It belongs to the flagtail pipefishes of the genus Dunckerocampus; it was long placed in Doryrhamphus, and older books and shop lists still use that name. It ranges from the Red Sea and East Africa to Samoa, north to Japan and south to Australia, in tide pools, lagoons and outer reef slopes down to about 56 metres, alone, in pairs or in small groups. As in all pipefish, the male carries the eggs in a brood pouch under his tail, and FishBase notes that the species has been reared in captivity. FishBase lists it as a public-aquarium fish, and it is regularly offered to reef keepers. It is easily confused with the other banded flagtails, Dunckerocampus multiannulatus, Dunckerocampus pessuliferus and Dunckerocampus boylei.",
+      "care": "For keepers with some experience and a mature, peaceful reef of at least 150 litres with caves and overhangs it can hover in, and a healthy pod population. Most specimens sold are wild-collected. The thing that most often goes wrong is feeding: new arrivals may refuse frozen food, and fast eaters take everything before this slow, careful hunter gets a bite. Keep one fish or a pair. Avoid aggressive fish, crabs and large shrimp, and keep it away from anemones and other strongly stinging animals.",
+      "feeding": "A carnivore that picks small crustaceans and plankton from the water. Start with live, enriched adult brine shrimp and live copepods, then wean it onto thawed frozen mysis and brine shrimp. Feed small portions three or four times a day, close to its cave, and check that it actually eats.",
+      "behaviour": "Peaceful toward fish and invertebrates it cannot swallow, and harmless to corals. It is found alone, in pairs or in small groups; a pair is the usual choice for an aquarium. The male carries the eggs under his tail until they hatch, and pairs have spawned in home aquariums, but rearing the tiny young is hard."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cachimbo-anelado"
+      ],
+      "summary": "Peixe-cachimbo de cauda em leque das tocas e saliências dos recifes do Indo-Pacífico. Pacífico, mas pede aquário calmo, maduro e paciência na alimentação.",
+      "description": "Ao contrário dos peixes-cachimbo lentos que vivem colados às rochas e à areia, este nada livre na água das tocas e sob as saliências do recife. Pertence aos peixes-cachimbo de cauda em leque do gênero Dunckerocampus; por muito tempo esteve em Doryrhamphus, nome que livros antigos e listas de lojas ainda usam. Vai do mar Vermelho e da África Oriental até Samoa, ao norte até o Japão e ao sul até a Austrália, em poças de maré, lagoas e encostas externas do recife até cerca de 56 metros, sozinho, em casal ou em pequenos grupos. Como em todos os peixes-cachimbo, o macho carrega os ovos numa bolsa incubadora sob a cauda, e o FishBase registra que a espécie já foi criada em cativeiro. O FishBase o cita como peixe de aquários públicos, e ele é oferecido com regularidade a quem tem aquário reef. É fácil de confundir com os outros peixes-cachimbo anelados, Dunckerocampus multiannulatus, Dunckerocampus pessuliferus e Dunckerocampus boylei.",
+      "care": "Para aquaristas com alguma experiência e um aquário reef maduro e tranquilo, a partir de 150 litros, com tocas e saliências onde ele possa pairar e uma boa população de copépodes. A maioria dos exemplares à venda é capturada na natureza. O que mais dá errado é a alimentação: recém-chegados podem recusar congelados, e peixes rápidos comem tudo antes que esse caçador lento e cuidadoso consiga pegar algo. Mantenha um exemplar ou um casal. Evite peixes agressivos, caranguejos e camarões grandes, e mantenha-o longe de anêmonas e outros animais que queimam forte.",
+      "feeding": "Carnívoro que cata pequenos crustáceos e plâncton na água. Comece com artêmia adulta viva e enriquecida e copépodes vivos, depois acostume aos poucos com mysis e artêmia congeladas e descongeladas. Ofereça porções pequenas três ou quatro vezes por dia, perto da toca, e confira se ele está mesmo comendo.",
+      "behaviour": "Pacífico com peixes e invertebrados que não consegue engolir, e inofensivo para os corais. Vive sozinho, em casal ou em pequenos grupos; no aquário, o mais comum é manter um casal. O macho leva os ovos sob a cauda até a eclosão, e casais já desovaram em aquários domésticos, mas criar os filhotes minúsculos é difícil."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

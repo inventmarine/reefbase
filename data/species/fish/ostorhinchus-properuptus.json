@@ -1,0 +1,89 @@
+{
+  "id": "ostorhinchus-properuptus",
+  "profile": "curated",
+  "scientific_name": "Ostorhinchus properuptus",
+  "authority": "(Whitley, 1964)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Coral Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 712684,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ostorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Southern Orange-lined Cardinalfish"
+      ],
+      "summary": "Small, peaceful subtropical cardinalfish of the western Pacific; hardy, easy on frozen food and pellets, and best kept in a small group.",
+      "description": "A cardinalfish of subtropical waters rather than the warm tropics, as its common name hints. It lives on clear coastal and outer reefs to about 30 metres, usually in small groups, and its young also turn up in harbours and among boulders. In an aquarium it stays small, ignores corals and other invertebrates, and hovers in view near the rockwork. Like all cardinalfish it is a mouthbrooder: a pair forms for courtship and spawning, and the male holds the eggs in his mouth until they hatch. It is often confused with the yellowstriped cardinalfish, Ostorhinchus cyanosoma.",
+      "care": "A good fish for beginners in a peaceful reef or fish-only tank of 100 litres or more, with some caves or overhangs. Every specimen sold is wild-collected. Keep a small group of three to five, or a pair. What goes wrong most often is a slow decline among fast, greedy tankmates, so pick calm company and check at each feeding that it gets food.",
+      "feeding": "A carnivore that eats small planktonic animals. Offer two or three small meals a day of thawed frozen mysis, brine shrimp and mixed meaty foods, and small pellets once it accepts them. Let the food drift past the group rather than dropping it all in one spot.",
+      "behaviour": "Peaceful with other fish and invertebrates and calm within its own group. Pairs separate from the group to court and spawn, and the male then broods the eggs in his mouth and may chase other members away from the pair's spot. By day the group hovers in loose formation close to cover."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-de-listras-laranja-do-sul"
+      ],
+      "summary": "Peixe-cardeal subtropical pequeno e pacífico do Pacífico ocidental; resistente, aceita congelados e ração e fica melhor em pequeno grupo.",
+      "description": "Um peixe-cardeal de águas subtropicais, e não dos trópicos mais quentes, como o nome comum sugere. Vive em recifes costeiros e externos de água clara até uns 30 metros, geralmente em pequenos grupos, e os jovens aparecem também em portos e entre pedras grandes. No aquário continua pequeno, ignora corais e outros invertebrados e fica parado à vista perto das rochas. Como todos os peixes-cardeais, incuba os ovos na boca: o casal se forma para o cortejo e a desova, e o macho guarda os ovos na boca até a eclosão. Costuma ser confundido com o cardeal-de-listras-amarelas, Ostorhinchus cyanosoma.",
+      "care": "Um bom peixe para iniciantes, num aquário tranquilo, reef ou só de peixes, a partir de 100 litros, com algumas tocas ou saliências. Todos os exemplares à venda são coletados na natureza. Mantenha um pequeno grupo de três a cinco, ou um casal. O erro mais comum é o peixe ir definhando no meio de companheiros rápidos e gulosos, por isso escolha uma companhia calma e confira a cada refeição se ele está comendo.",
+      "feeding": "Carnívoro que come pequenos animais do plâncton. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados e descongelados, e ração em grânulos pequenos quando ele aceitar. Deixe a comida passar pelo grupo em vez de jogar tudo num só ponto.",
+      "behaviour": "Pacífico com outros peixes e invertebrados e calmo dentro do próprio grupo. Os casais se afastam do grupo para cortejar e desovar; o macho então incuba os ovos na boca e pode afastar os outros do canto do casal. De dia o grupo fica parado em formação solta perto de um abrigo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
