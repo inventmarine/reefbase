@@ -20,6 +20,11 @@ Every profile task (new record, refresh, carousel, videos or hero for a species,
   Re-read it after every `git merge origin/main` that changes it. Do not work from a brief's summary of it.
 - Run the steps in its order for each record: 0 preconditions, 1 `context.py`, 2 facts, 3 text, 4 text checks,
   6 web photos, 5 hero (fish: the `reefbase-fish-hero` skill), 7 videos, 8 site and 9 report.
+- Hero-only work on a record that is already curated (a hero backlog list, a regeneration) runs step 5 (and step 6
+  when the record has no clean web photos) and steps 8-9; it does not need steps 1-4. Build the hero inputs from the
+  record itself. Records written by hand (no entry in the private baseline, so `context.py` stops with "unknown
+  species id") never need `context.py` for a hero; if their facts or text need a fix, use WoRMS and nameable
+  sources and say so in the step 9 report.
 - Screening (step 6) follows `tools/web_photos/screen-brief.md`; Claude ran it in a subagent, you may run it yourself.
 - Put each record's step 9 report in the PR body: facts decided against the baseline with the reason, originality and
   schema results, hero (rounds, sheet path) or why there is none, web photos per variant, videos or why none,
