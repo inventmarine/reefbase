@@ -1,0 +1,95 @@
+{
+  "id": "hippocampus-zosterae",
+  "profile": "curated",
+  "scientific_name": "Hippocampus zosterae",
+  "authority": "Jordan & Gilbert, 1882",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Sea Pony",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 275213,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 26
+      }
+    },
+    "features": [
+      "low_flow",
+      "species_only"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "live_brine",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dwarf Seahorse"
+      ],
+      "summary": "One of the smallest seahorses, from seagrass flats of Florida, the Bahamas and the Gulf of Mexico. Needs a species nano tank and live food.",
+      "description": "One of the smallest seahorses in the world, it is named after the eelgrass Zostera, the seagrass it is most often found in. It lives on shallow grass flats, rarely deeper than 10 metres, in Bermuda, southern Florida, the Bahamas and throughout the Gulf of Mexico, and is sometimes found in floating weed. It is active by day. Pairs are monogamous and share a home range without defending it; males keep to one spot more faithfully than females. Its whole life lasts only about a year, so a colony turns over quickly, and its readiness to breed lets keepers follow several generations in a small tank. It is listed as Least Concern, though seagrass loss is a threat where it lives.",
+      "care": "For dedicated keepers only, in a small tank of its own of about 40 litres: a small volume keeps live food dense enough for these tiny fish to catch. Give it very gentle flow, a fine sponge-covered intake and plenty of fine hitching posts such as macroalgae or artificial grass. Captive-bred fish are offered as well as wild-collected ones; choose them where possible. A frequent problem is hydroids, small stinging polyps that thrive on leftover brine shrimp and can kill them, so feed carefully and treat outbreaks early. Keep a small group of its own kind only; any other fish, and most shrimp and corals, are a danger to them. All seahorses are listed in CITES Appendix II.",
+      "feeding": "Lives on live food. Feed newly hatched brine shrimp nauplii, enriched where possible, three or four times a day, and supplement with live copepods. Frozen food is almost never accepted. Hatching brine shrimp every day is part of keeping this species, and uneaten nauplii should be removed or used up before they die and foul the water.",
+      "behaviour": "Peaceful, active by day and best kept as a small colony. Pairs form and stay together; the female passes her eggs to the male's pouch, and after about ten days he releases a small brood of fully formed young. The young can be raised in the same tank on the same live food, so breeding it at home is within reach of a careful keeper. It harms nothing, but almost every other tank inhabitant, including corals, anemones and hydroids, can harm it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-anão"
+      ],
+      "summary": "Um dos menores cavalos-marinhos, dos prados de capim marinho da Flórida, Bahamas e Golfo do México. Pede nano exclusivo e alimento vivo.",
+      "description": "Um dos menores cavalos-marinhos do mundo, ele tem o nome da Zostera, o capim marinho onde mais é encontrado. Vive em prados rasos, raramente abaixo de 10 metros, nas Bermudas, no sul da Flórida, nas Bahamas e em todo o Golfo do México, e às vezes aparece em vegetação flutuante. É ativo de dia. Os casais são monogâmicos e dividem uma área de vida sem defendê-la; os machos ficam mais presos a um ponto do que as fêmeas. A vida inteira dura só cerca de um ano, então a colônia se renova depressa, e a facilidade com que se reproduz permite acompanhar várias gerações num aquário pequeno. É classificado como Pouco Preocupante, embora a perda de capim marinho seja uma ameaça onde vive.",
+      "care": "Só para aquaristas dedicados, num aquário pequeno exclusivo de cerca de 40 litros: o volume reduzido mantém o alimento vivo concentrado o bastante para esses peixes minúsculos conseguirem caçar. Dê correnteza bem suave, entrada de filtro protegida com esponja fina e muitos pontos de apoio finos, como macroalgas ou capim artificial. Há exemplares de cativeiro à venda, além dos coletados na natureza; prefira os de cativeiro quando puder. Um problema frequente são os hidroides, pequenos pólipos urticantes que se multiplicam com sobras de artêmia e podem matá-los, então alimente com cuidado e trate os surtos cedo. Mantenha apenas um pequeno grupo da própria espécie; qualquer outro peixe, e a maioria dos camarões e corais, é um perigo para eles. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Vive de alimento vivo. Ofereça náuplios de artêmia recém-eclodidos, enriquecidos quando possível, três ou quatro vezes por dia, e complemente com copépodes vivos. Quase nunca aceita congelados. Eclodir artêmia todos os dias faz parte da manutenção desta espécie, e os náuplios que sobrarem devem ser retirados ou consumidos antes de morrer e sujar a água.",
+      "behaviour": "Pacífico, ativo de dia e melhor mantido em pequena colônia. Forma casais que ficam juntos; a fêmea passa os ovos para a bolsa do macho, que cerca de dez dias depois solta uma pequena ninhada de filhotes já formados. Os filhotes podem ser criados no mesmo aquário com o mesmo alimento vivo, o que deixa a reprodução em casa ao alcance de um aquarista cuidadoso. Não faz mal a nada, mas quase todos os outros habitantes do aquário, inclusive corais, anêmonas e hidroides, podem feri-lo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
