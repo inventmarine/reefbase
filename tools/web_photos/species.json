@@ -11363,6 +11363,26 @@
     "horn shark"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "holothuria-edulis",
+   "base": "Holothuria edulis Burnt Sausage Sea Cucumber",
+   "colour_term": "Holothuria edulis Burnt Sausage Sea Cucumber",
+   "match": [
+    "holothuria",
+    "edulis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "holothuria-hilla",
+   "base": "Holothuria hilla Tiger Tail Sea Cucumber",
+   "colour_term": "Holothuria hilla Tiger Tail Sea Cucumber",
+   "match": [
+    "holothuria",
+    "hilla"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
