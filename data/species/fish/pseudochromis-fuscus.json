@@ -102,5 +102,25 @@
       "behaviour": "Solitário e territorial. Toma posse de uma toca ou fresta e expulsa os intrusos, inclusive peixes bem maiores, e caça peixinhos e camarões. A cor pode mudar com o tempo conforme o ambiente, então um peixe amarelo pode escurecer. Já foi reproduzido em cativeiro; o macho guarda os ovos dentro da toca."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pseudochromis-fuscus-hero-01",
+      "role": "hero",
+      "file": "media/pseudochromis-fuscus/hero-01-f8297fd7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow Dottyback swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Dottyback amarelo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,121 @@
+{
+  "id": "rhodactis-inchoata",
+  "profile": "curated",
+  "scientific_name": "Rhodactis inchoata",
+  "authority": "Carlgren, 1943",
+  "rank": "species",
+  "family": "Discosomidae",
+  "worms_aphia_id": 290980,
+  "other_names": [
+    {
+      "name": "Bullseye Rhodactis Mushroom",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Bullseye Rhodactis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Rhodactis bullseye",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Corallimorpharia",
+    "genus": "Rhodactis"
+  },
+  "group": "coral",
+  "subgroup": "mushroom",
+  "native_range": [
+    "western_pacific",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "colors": [
+    "green",
+    "red",
+    "orange",
+    "purple",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "frozen_brine",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 25,
+      "max": 100
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bullseye Mushroom"
+      ],
+      "summary": "Textured Rhodactis mushroom sold in many colour forms. Easy under low light and low flow, and it multiplies into a dense carpet.",
+      "description": "The bullseye mushroom of the trade, a Rhodactis described by Carlgren in 1943 and recorded by WoRMS from the western Pacific. Reef keepers buy it for the texture of its disc and the range of colour forms on offer, and because it asks little: low light, gentle flow and no special feeding. Like all corallimorphs it builds no skeleton, although its internal anatomy is that of a stony coral. Symbiotic algae (zooxanthellae) in its tissue supply most of its food. It is commonly confused with the hairy mushroom Rhodactis indosinensis, with other Rhodactis sold under colour names, and with Ricordea.",
+      "care": "Easy, and a good choice for a newer reef tank of 40 litres or more with stable water. Most specimens sold are wild-collected, and hobbyists also propagate them. It prefers low light, about 25 to 100 PAR, and low flow, so the bottom of the tank or a shaded spot under a ledge suits it. Give it about 10 cm from other corals, because a group spreads over time. Strong light and flow are the usual mistakes: the discs stay small and closed. It tolerates small swings in water quality better than most corals.",
+      "feeding": "Its symbiotic algae supply most of its food. Occasional small meaty foods, such as mysis, brine shrimp or a fine coral food placed on each disc, help it grow.",
+      "behaviour": "Semi-aggressive towards corals: its tissue stings on contact, and a growing group can creep onto neighbours. It is harmless to fish and mobile invertebrates. It reproduces by splitting lengthwise, and hobbyists propagate it by cutting.",
+      "colour": "Textured disc in green, red, orange, purple or blue, often with a contrasting centre or ring; many forms fluoresce."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cogumelo bullseye"
+      ],
+      "summary": "Cogumelo Rhodactis de disco texturizado, vendido em muitas cores. Fácil com pouca luz e pouco fluxo, e se multiplica formando um tapete.",
+      "description": "O cogumelo bullseye do comércio, um Rhodactis descrito por Carlgren em 1943 e registrado pelo WoRMS no Pacífico ocidental. Os aquaristas o compram pela textura do disco e pela variedade de cores à venda, e porque pede pouco: pouca luz, fluxo suave e nenhuma alimentação especial. Como todo corallimorpharia, não forma esqueleto, embora a anatomia interna seja a de um coral duro. Algas simbiontes (zooxantelas) nos tecidos fornecem a maior parte do alimento. É confundido com o cogumelo hairy Rhodactis indosinensis, com outros Rhodactis vendidos por nomes de cor e com a Ricordea.",
+      "care": "Fácil, e uma boa escolha para um aquário marinho mais novo, a partir de 40 litros e com água estável. A maioria dos exemplares à venda é coletada na natureza, e os aquaristas também o propagam. Prefere pouca luz, cerca de 25 a 100 de PAR, e fluxo fraco, então o fundo do aquário ou um canto sombreado sob uma saliência da rocha são bons lugares. Deixe uns 10 cm até outros corais, porque o grupo se espalha com o tempo. Luz e fluxo fortes são os erros mais comuns: os discos ficam pequenos e fechados. Tolera pequenas oscilações na qualidade da água melhor que a maioria dos corais.",
+      "feeding": "As algas simbiontes fornecem a maior parte do alimento. De vez em quando, pequenos alimentos carnosos, como mysis, artêmia ou um alimento fino para corais sobre cada disco, ajudam no crescimento.",
+      "behaviour": "Semiagressivo com corais: o tecido queima no contato, e um grupo em crescimento pode avançar sobre os vizinhos. É inofensivo para peixes e invertebrados móveis. Reproduz-se dividindo-se ao comprido, e os aquaristas o propagam por corte.",
+      "colour": "Disco texturizado verde, vermelho, laranja, roxo ou azul, muitas vezes com centro ou anel de outra cor; muitas formas têm fluorescência."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -96,6 +96,25 @@
       "behaviour": "Reservado no início, passa mais tempo à vista depois de adaptado. Costuma ser pacífico com peixes de outras famílias, mas é territorial com outros peixes-anjo, principalmente Apolemichthys e anjos de tamanho parecido, e dois no mesmo aquário brigam. A criação em cativeiro já foi feita por um criadouro comercial."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "apolemichthys-kingi-hero-01",
+      "role": "hero",
+      "file": "media/apolemichthys-kingi/hero-01-49e7c715.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Tiger Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo tigre nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

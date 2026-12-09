@@ -1,0 +1,129 @@
+{
+  "id": "melichthys-vidua",
+  "profile": "curated",
+  "scientific_name": "Melichthys vidua",
+  "authority": "(Richardson, 1845)",
+  "rank": "species",
+  "family": "Balistidae",
+  "worms_aphia_id": 219879,
+  "other_names": [
+    {
+      "name": "Pinktail Trigger",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pinktail Durgon",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pink Tail Triggerfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Melichthys"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish",
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "pellet",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pinktail Triggerfish"
+      ],
+      "summary": "Indo-Pacific triggerfish that eats mostly algae and detritus. One of the milder large triggers, for a big tank without small invertebrates.",
+      "description": "A triggerfish that lives more like a grazer than a hunter. In the wild it feeds mainly on algae and detritus, taking crustaceans, octopus, sponges and small fish on the side, and that broad diet carries over into the aquarium, where it eats almost anything offered. It ranges from East Africa across the Indian Ocean and the tropical Pacific to Hawaii and the Tuamotus, and north to southern Japan. On seaward reefs it is most common in coral-rich areas swept by currents, in small loose groups at moderate depths, and it has been recorded below 60 m. Among large triggerfish it has a reputation as one of the more even-tempered. It can be confused with the other Melichthys species, the black durgon (Melichthys niger) and the Indian triggerfish (Melichthys indicus).",
+      "care": "A fish for keepers with a large, mature tank of at least 680 litres and plenty of open swimming room around solid rockwork. Every fish sold is wild-collected. Most problems come from too small a tank or from adding it to a reef stocked with shrimp, crabs and snails, which it will eat. Keep one per tank with robust, similar-sized fish, and introduce it after the more peaceful ones. Fix rocks and coral frags in place. A lid is recommended, and keep fingers away at feeding time.",
+      "feeding": "An omnivore with a large appetite. Give two or three meals a day that combine marine algae or nori with marine pellets, frozen mysis and chopped seafood. Plant matter should be a regular part of the diet, not an occasional extra. It usually takes food on the first day.",
+      "behaviour": "Calmer than most large triggerfish, but adults can become pushy at feeding time and may chase fish that are smaller or similar in shape. Keep only one of its kind. It eats small crustaceans, snails and small fish, and may nip at sponges or loose frags. In the wild it spawns in pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pinktail trigger"
+      ],
+      "summary": "Baliste do Indo-Pacífico que come sobretudo algas e detritos. Um dos balistes grandes mais calmos, para aquário amplo sem invertebrados pequenos.",
+      "description": "Um baliste que vive mais como pastador do que como caçador. Na natureza come principalmente algas e detritos, com crustáceos, polvos, esponjas e peixes pequenos como complemento, e essa dieta variada se repete no aquário, onde ele come quase tudo o que é oferecido. Ocorre da África Oriental, pelo oceano Índico e o Pacífico tropical, até o Havaí e as Tuamotu, e ao norte até o sul do Japão. Nos recifes externos é mais comum em áreas ricas em corais e varridas por correntes, em grupos pequenos e soltos a profundidades médias, e já foi registrado abaixo de 60 m. Entre os balistes grandes tem fama de ser um dos mais equilibrados. Pode ser confundido com as outras espécies de Melichthys, o cangulo-preto (Melichthys niger) e o Melichthys indicus.",
+      "care": "Peixe para quem tem um aquário grande e maduro de pelo menos 680 litros, com bastante espaço livre para nadar em volta de rochas firmes. Todos os exemplares vendidos são selvagens. A maioria dos problemas vem de aquário pequeno demais ou de colocá-lo num reef com camarões, caranguejos e caramujos, que ele come. Mantenha um por aquário com peixes robustos de porte parecido e coloque-o depois dos mais pacíficos. Fixe rochas e frags. Recomenda-se tampa, e mantenha os dedos longe na hora de alimentar.",
+      "feeding": "Onívoro de bom apetite. Dê duas ou três refeições por dia combinando alga marinha ou nori com ração marinha em grânulos, mysis congelado e frutos do mar picados. A parte vegetal deve fazer parte da dieta todo dia, não ser um extra ocasional. Costuma comer já no primeiro dia.",
+      "behaviour": "Mais calmo que a maioria dos balistes grandes, mas os adultos podem ficar insistentes na hora da comida e perseguir peixes menores ou de formato parecido. Mantenha só um da espécie. Come crustáceos pequenos, caramujos e peixes pequenos, e pode beliscar esponjas ou frags soltos. Na natureza desova em casais."
+    }
+  },
+  "media": [
+    {
+      "id": "melichthys-vidua-hero-01",
+      "role": "hero",
+      "file": "media/melichthys-vidua/hero-01-37e1773c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Pinktail Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Pinktail trigger nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
