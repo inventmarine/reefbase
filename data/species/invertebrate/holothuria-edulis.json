@@ -1,0 +1,101 @@
+{
+  "id": "holothuria-edulis",
+  "profile": "curated",
+  "scientific_name": "Holothuria edulis",
+  "authority": "Lesson, 1830",
+  "rank": "species",
+  "family": "Holothuriidae",
+  "other_names": [
+    {
+      "name": "Pink and Black Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Edible Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pepino-do-mar-rosa",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 1672771,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Holothuriida",
+    "genus": "Holothuria"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Burnt Sausage Sea Cucumber"
+      ],
+      "summary": "Pink and black Indo-Pacific sand-eater that turns over the sand bed at night. Peaceful, but guard pump intakes: an injured cucumber can poison the tank.",
+      "description": "As its scientific name says, this is an edible species: it is dried and sold as bêche-de-mer or trepang in China and Indonesia. In the reef hobby it is valued for the opposite reason, as a living sand cleaner. It lives from the Red Sea and East Africa to Japan, northern Australia and the Pacific islands, on sand, mud, rubble and seagrass in lagoons and on reef flats. By night it swallows sand and sediment, digests the organic film on the grains and leaves a trail of clean sand, churning the top few centimetres of the bottom as it goes; by day it usually hides under rock. It moves very slowly, can stiffen or soften its body at will, and can right itself with its feeding tentacles if it is turned over. It can also split in two, each half regrowing the missing organs. Besides burnt sausage, it is sold as the pink and black sea cucumber.",
+      "care": "Suits keepers with a mature reef of 200 litres or more and a sand bed with enough detritus to feed it; adults reach about 20 cm in tanks and 30 cm in the wild. Every specimen is wild-collected. The thing that most often goes wrong is starvation in a young or very clean tank. Like all sea cucumbers it carries saponin toxins: it rarely releases them, but a cucumber caught in a pump or overflow can poison the tank, so cover all intakes and keep activated carbon at hand. Drip-acclimate slowly and avoid copper. One per tank unless the sand bed is large.",
+      "feeding": "Sifts the sand for detritus, bacteria and microalgae and needs no regular feeding in a mature tank. If it shrinks, push a sinking pellet into the sand near it a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. Mostly active at night and often hidden under rock during the day. It can divide in two on its own but is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar-rosa"
+      ],
+      "summary": "Pepino rosa e preto do Indo-Pacífico que revira a areia à noite. Pacífico, mas proteja as entradas das bombas: um pepino ferido pode envenenar o aquário.",
+      "description": "Como diz o nome científico, é uma espécie comestível: é seca e vendida como bêche-de-mer ou trepang na China e na Indonésia. No aquarismo é valorizado por outro motivo, como limpador vivo da areia. Vive do Mar Vermelho e da costa da África até o Japão, o norte da Austrália e as ilhas do Pacífico, em areia, lama, cascalho e prados marinhos de lagunas e platôs de recife. À noite engole areia e sedimento, digere a película orgânica dos grãos e deixa um rastro de areia limpa, revirando os primeiros centímetros do fundo; de dia costuma ficar escondido sob as rochas. Anda muito devagar, consegue endurecer ou amolecer o corpo quando quer e se desvira com os tentáculos se ficar de barriga para cima. Também pode se dividir em dois, e cada metade regenera os órgãos que faltam. No comércio também aparece como pepino rosa e preto.",
+      "care": "Indicado para quem tem aquário de recife maduro de 200 litros ou mais, com areia e detritos suficientes para alimentá-lo; adultos chegam a uns 20 cm no aquário e 30 cm na natureza. Todos os exemplares são coletados na natureza. O problema mais comum é a fome em aquário novo ou limpo demais. Como todo pepino-do-mar, tem toxinas do tipo saponina: raramente as libera, mas um pepino preso numa bomba ou num ralo pode envenenar o aquário, então proteja todas as entradas e tenha carvão ativado à mão. Aclimate por gotejamento lento e evite cobre. Um por aquário, a não ser que a área de areia seja grande.",
+      "feeding": "Peneira a areia atrás de detritos, bactérias e microalgas e não precisa de alimentação regular num aquário maduro. Se encolher, enterre uma ração afundante perto dele algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Mais ativo à noite e muitas vezes escondido sob as rochas durante o dia. Pode se dividir em dois sozinho, mas não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

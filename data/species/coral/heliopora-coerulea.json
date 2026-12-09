@@ -1,0 +1,111 @@
+{
+  "id": "heliopora-coerulea",
+  "profile": "curated",
+  "scientific_name": "Heliopora coerulea",
+  "authority": "(Pallas, 1766)",
+  "rank": "species",
+  "family": "Helioporidae",
+  "worms_aphia_id": 210725,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Scleralcyonacea",
+    "genus": "Heliopora"
+  },
+  "group": "coral",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching",
+      "plating"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Ridge Coral",
+        "Blue Coral"
+      ],
+      "summary": "The only living octocoral with a massive stony skeleton, which is blue inside. Grows like a stony coral and needs stable calcium and alkalinity.",
+      "description": "A soft coral that builds reefs. It is the only living octocoral with a massive skeleton, made of aragonite like the skeletons of stony corals, and that skeleton is blue throughout, a colour that makes even its fossils easy to recognise. Its polyps live in tubes within the skeleton, connected by a thin sheet of tissue. The species is listed as Vulnerable by the IUCN and under CITES Appendix II. It lives from the Red Sea and East Africa across the Indian Ocean to Japan, the Philippines, the Great Barrier Reef and the central Pacific, on shallow reef flats and wave-exposed reefs; the largest known stands are off Ishigaki Island in southern Japan. Because it grows and is cared for like a small-polyp stony coral, it is often mistaken for one. It is confused with Montipora, Porites and fire coral (Millepora).",
+      "care": "Suits keepers who already keep stony corals, in a mature tank of 100 litres or more. Aquacultured frags are available, and wild colonies also come into the trade. Give it moderate to high light, about 150 to 300 PAR, and moderate to strong flow. It needs stable calcium, alkalinity and magnesium, like any stony coral. It is peaceful and needs only about 10 cm from neighbours, but it can be stung by more aggressive corals. The most common problem is unstable alkalinity, which slows growth or makes tissue recede from the branch tips.",
+      "feeding": "Most of its energy comes from light. Fine particulate coral foods or zooplankton now and then are optional.",
+      "behaviour": "Peaceful and without sweeper tentacles. The polyps usually extend during the day, giving the surface a fuzzy look, and retract when disturbed. It is propagated by cutting branches or plates with a bone cutter or saw.",
+      "colour": "Brown, tan or grey-blue tissue and polyps over a skeleton that is blue inside; the blue shows at broken tips and in pale colonies."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral azul",
+        "Blue ridge"
+      ],
+      "summary": "O único octocoral vivo com esqueleto maciço de pedra, azul por dentro. Cresce como um coral duro e precisa de cálcio e alcalinidade estáveis.",
+      "description": "Um coral mole que constrói recifes. É o único octocoral vivo com esqueleto maciço, feito de aragonita como o dos corais duros, e esse esqueleto é azul por inteiro, uma cor que torna até os fósseis fáceis de reconhecer. Os pólipos vivem em tubos dentro do esqueleto, ligados por uma fina camada de tecido. A espécie é classificada como Vulnerável pela IUCN e está no Anexo II da CITES. Vive do Mar Vermelho e da África Oriental, passando pelo Oceano Índico, até o Japão, as Filipinas, a Grande Barreira de Corais e o Pacífico central, em platôs recifais rasos e recifes expostos às ondas; os maiores bancos conhecidos ficam na ilha de Ishigaki, no sul do Japão. Como cresce e é mantido como um SPS, muitas vezes é tomado por um. É confundido com Montipora, Porites e o coral de fogo (Millepora).",
+      "care": "Para quem já mantém corais duros, num aquário maduro a partir de 100 litros. Há frags de aquicultura, e colônias selvagens também chegam ao comércio. Ofereça luz moderada a forte, entre 150 e 300 de PAR, e fluxo moderado a forte. Precisa de cálcio, alcalinidade e magnésio estáveis, como qualquer coral duro. É pacífico e só precisa de uns 10 cm dos vizinhos, mas pode ser queimado por corais mais agressivos. O problema mais comum é alcalinidade instável, que freia o crescimento ou faz o tecido recuar das pontas.",
+      "feeding": "A maior parte da energia vem da luz. Rações finas para corais ou zooplâncton de vez em quando são opcionais.",
+      "behaviour": "Pacífico e sem tentáculos varredores. Os pólipos costumam ficar abertos durante o dia, deixando a superfície com aspecto felpudo, e se recolhem quando incomodados. É propagado cortando ramos ou placas com alicate de corte ou serra.",
+      "colour": "Tecido e pólipos marrons, bege ou cinza-azulados sobre um esqueleto azul por dentro; o azul aparece nas pontas quebradas e em colônias claras."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

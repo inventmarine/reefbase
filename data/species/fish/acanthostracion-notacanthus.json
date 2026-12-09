@@ -1,0 +1,88 @@
+{
+  "id": "acanthostracion-notacanthus",
+  "profile": "curated",
+  "scientific_name": "Acanthostracion notacanthus",
+  "authority": "(Bleeker, 1863)",
+  "rank": "species",
+  "worms_aphia_id": 127410,
+  "family": "Ostraciidae",
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Acanthostracion"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 950,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Island Cowfish"
+      ],
+      "summary": "Rarely seen cowfish of East Atlantic islands that can reach 50 cm. Toxic when stressed: only for a very large, calm fish-only tank.",
+      "description": "Most cowfish in the hobby come from the Indo-Pacific or the Caribbean; this one belongs to the other side of the Atlantic. Its name fits: it lives mainly around islands, from the Azores to St Helena and Ascension, and along the West African coast from Ghana to Angola, including São Tomé. It keeps to rocky ground, rubble and sand in shallow water, mostly above 10 metres and rarely below 25. Very little is known about its life in the wild, and the IUCN lists it as data deficient. It is closely related to the cowfish of the western Atlantic, the honeycomb cowfish (Acanthostracion polygonius) and the scrawled cowfish (Acanthostracion quadricornis), and is easily mistaken for them. Like every member of its family it can release a skin toxin, pahutoxin (ostracitoxin), when stressed or dying. It is only occasionally exported, so few aquarists have kept one.",
+      "care": "Only for experienced keepers with a mature fish-only aquarium of about 950 litres or more, since adults can reach 50 cm. Every specimen sold is wild-collected. The greatest risk is the toxin: a fish that is badly stressed, injured or dying can kill its tankmates. Provide open swimming space and rockwork with shelter, acclimate it gently, move it in a container rather than in a net, and keep activated carbon ready. Keep one per tank with calm fish that do not nip. It is not suited to reef tanks with tubeworms, small shrimp or other ornamental invertebrates.",
+      "feeding": "An omnivore. Offer a varied mix of thawed mysis, chopped clam, mussel and shrimp, frozen mixes, sinking pellets and some nori or other marine algae, in small meals two or three times a day. It eats slowly, so make sure faster fish leave it enough.",
+      "behaviour": "A slow, peaceful fish that leaves other fish alone but should be the only cowfish or boxfish in the tank. It picks at small invertebrates on rock and sand and may nibble soft corals. Its breeding in captivity is not documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Island cowfish"
+      ],
+      "summary": "Cowfish raro de ilhas do Atlântico oriental, que pode chegar a 50 cm. Tóxico quando estressado: só para um aquário enorme e calmo, só de peixes.",
+      "description": "A maioria dos cowfish do aquarismo vem do Indo-Pacífico ou do Caribe; este pertence ao outro lado do Atlântico. O nome faz sentido: vive principalmente em volta de ilhas, dos Açores a Santa Helena e Ascensão, e na costa oeste da África, de Gana a Angola, incluindo São Tomé. Fica em fundos de rocha, cascalho e areia em águas rasas, quase sempre acima dos 10 metros e raramente abaixo dos 25. Sabe-se muito pouco sobre a sua vida na natureza, e a IUCN o classifica como dados insuficientes. É parente próximo dos cowfish do Atlântico ocidental, o Acanthostracion polygonius e o Acanthostracion quadricornis, este também encontrado no litoral brasileiro, e é fácil confundi-lo com eles. Como todo membro da família, pode liberar pela pele uma toxina, a pahutoxina (ostracitoxina), quando estressado ou morrendo. É exportado só de vez em quando, por isso poucos aquaristas já o mantiveram.",
+      "care": "Só para aquaristas experientes com um aquário maduro, só de peixes, de uns 950 litros ou mais, já que o adulto pode chegar a 50 cm. Todos os exemplares à venda são selvagens. O maior risco é a toxina: um peixe muito estressado, machucado ou morrendo pode matar os companheiros. Ofereça espaço livre para nadar e rochas com abrigos, aclimate com calma, transfira o peixe num pote e não com a rede e deixe carvão ativado pronto. Mantenha um por aquário, com peixes calmos que não beliscam. Não combina com reefs com vermes tubícolas, camarões pequenos ou outros invertebrados ornamentais.",
+      "feeding": "Onívoro. Ofereça uma mistura variada de mysis descongelado, marisco, mexilhão e camarão picados, congelados variados, ração que afunda e um pouco de nori ou outra alga marinha, em pequenas refeições duas ou três vezes ao dia. Come devagar, então garanta que os peixes mais rápidos deixem comida para ele.",
+      "behaviour": "Peixe lento e pacífico, que deixa os outros peixes em paz, mas deve ser o único cowfish ou peixe-cofre do aquário. Belisca pequenos invertebrados na rocha e na areia e pode mordiscar corais moles. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

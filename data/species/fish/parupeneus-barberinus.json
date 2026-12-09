@@ -1,0 +1,120 @@
+{
+  "id": "parupeneus-barberinus",
+  "profile": "curated",
+  "scientific_name": "Parupeneus barberinus",
+  "authority": "(Lacepède, 1801)",
+  "rank": "species",
+  "family": "Mullidae",
+  "worms_aphia_id": 218660,
+  "other_names": [
+    {
+      "name": "Dotdash Goatfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Back Goatfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Striped Goatfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Swarthy-headed Goatfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saramunete",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Parupeneus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dash-and-dot Goatfish"
+      ],
+      "summary": "Large Indo-Pacific goatfish that digs through sand for crabs and worms. It grows past 40 cm and needs a very large fish-only tank with open sand.",
+      "description": "Among the most abundant goatfish of the Indo-Pacific, found from the Gulf of Aden and East Africa to Micronesia, the Marquesas and the Tuamotus, and from southern Japan to Australia and New Caledonia. Adults patrol large sand patches and sand-and-rubble areas of reef flats, lagoons and outer reefs to about 100 m, alone or in small groups, pushing their barbels and snout into the sand. A study of their stomach contents found mostly crabs, followed by worms, small bivalves, brachiopods, shrimps and small snails. Young fish gather in small groups in sparse seagrass, often mixed with other species. In an aquarium that same constant digging makes it a striking fish for a big sand-bottomed display, but it is one of the larger goatfish, reaching 60 cm in the wild, and it outgrows ordinary tanks. It is often mixed up with Parupeneus barberinoides, the bicolor goatfish, which stays smaller.",
+      "care": "Only for experienced keepers with a fish-only system of about 1000 litres or more, with a long and wide floor of soft sand. All specimens sold are wild-collected, usually as juveniles of a few centimetres that grow quickly. What usually goes wrong is space and food: a fish bought small for an ordinary tank soon has no room, and too few meals leave it thin. Keep one per tank. A cover is recommended.",
+      "feeding": "A carnivore with a fast metabolism. Feed three to five times a day: thawed mysis, chopped shrimp, clam and squid, mixed frozen meaty foods and large sinking pellets. Live brine shrimp or small live shrimp can start a fish that refuses frozen food.",
+      "behaviour": "Peaceful with fish it cannot swallow and leaves corals alone, but it eats crabs, shrimp, snails, small clams and worms and keeps digging through the substrate. Adults are solitary or in small groups. It spawns in open water and is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Saramunete traço-e-ponto"
+      ],
+      "summary": "Saramunete grande do Indo-Pacífico que cava a areia atrás de caranguejos e vermes. Passa de 40 cm e pede um aquário muito grande com areia livre.",
+      "description": "Um dos saramunetes mais abundantes do Indo-Pacífico, do golfo de Áden e da África Oriental até a Micronésia, as Marquesas e as Tuamotu, e do sul do Japão até a Austrália e a Nova Caledônia. Os adultos percorrem grandes manchas de areia e áreas de areia e cascalho em platôs recifais, lagunas e recifes externos até uns 100 m, sozinhos ou em grupos pequenos, enfiando os barbilhões e o focinho na areia. Um estudo do conteúdo estomacal encontrou sobretudo caranguejos, seguidos de vermes, pequenos bivalves, braquiópodes, camarões e caramujos pequenos. Os jovens se reúnem em grupos pequenos em pradarias ralas de capim marinho, muitas vezes com outras espécies. No aquário essa escavação constante faz dele um peixe marcante para um grande display com fundo de areia, mas ele é um dos maiores saramunetes, chega a 60 cm na natureza e não cabe em aquários comuns. É muito confundido com o saramunete-bicolor, Parupeneus barberinoides, que é menor.",
+      "care": "Só para aquaristas experientes com um aquário só de peixes de uns 1000 litros ou mais, com um fundo longo e largo de areia fina. Todos os exemplares à venda são selvagens, em geral juvenis de poucos centímetros que crescem rápido. O que costuma dar errado é espaço e comida: um peixe comprado pequeno para um aquário comum logo fica sem lugar, e poucas refeições o deixam magro. Mantenha um por aquário. Tampa é recomendada.",
+      "feeding": "Carnívoro de metabolismo rápido. Alimente de três a cinco vezes ao dia: mysis descongelado, camarão, marisco e lula picados, mix carnívoro congelado e ração granulada grande que afunde. Artêmia viva ou camarões vivos pequenos podem fazer comer um peixe que recusa congelados.",
+      "behaviour": "Pacífico com peixes que não consegue engolir e não mexe em corais, mas come caranguejos, camarões, caramujos, pequenos bivalves e vermes e vive cavando o substrato. Os adultos vivem sozinhos ou em grupos pequenos. Desova em água aberta e não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

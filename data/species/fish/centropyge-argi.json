@@ -111,5 +111,25 @@
       "behaviour": "Ousado para o tamanho e rápido em expulsar outros anjos pequenos e peixes de formato parecido do seu canto. Na natureza vive em pequenos grupos com um macho e algumas fêmeas; todos nascem fêmeas e o dominante vira macho. Casais fazem a corte ao entardecer em aquários domésticos e soltam ovos que flutuam."
     }
   },
+  "media": [
+    {
+      "id": "centropyge-argi-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-argi/hero-01-db8d2b7c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Cherub Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo cherub nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

@@ -98,6 +98,25 @@
       "behaviour": "Ativo de dia, paira sobre a rocha e a areia e bica as superfícies o tempo todo. Costuma ignorar peixes do mesmo tamanho ou maiores, mas peixes lentos de nadadeiras longas podem ter as nadadeiras mordidas. Outros baiacus de nariz pontudo são tratados como rivais. Na natureza, os adultos vivem sozinhos, em pequenos grupos ou em casais monogâmicos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "canthigaster-bennetti-hero-01",
+      "role": "hero",
+      "file": "media/canthigaster-bennetti/hero-01-37e2878c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bennett's Sharpnose Puffer swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu bennetti nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

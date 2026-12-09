@@ -1,0 +1,99 @@
+{
+  "id": "cypraea-tigris",
+  "profile": "curated",
+  "scientific_name": "Cypraea tigris",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Cypraeidae",
+  "other_names": [
+    {
+      "name": "Tiger Cowry",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 216843,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Littorinimorpha",
+    "genus": "Cypraea"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tiger Cowrie"
+      ],
+      "summary": "Big Indo-Pacific cowrie that grazes algae when young but may eat soft corals, sponges and anemones as an adult. Needs a large, sturdy tank.",
+      "description": "A snail that changes its menu as it grows. Young tiger cowries mostly graze algae and scavenge, but adults in aquariums often turn to soft corals, sponges, anemones and other sessile animals, which is why reef keepers are split on it. It is the type species of Cypraea, the genus that once held every cowrie and now holds only this species and the panther cowrie. In the wild it ranges from the Red Sea and East Africa to Hawaii, resting under ledges or on soft corals by day and foraging at night. Its mantle normally covers the whole shell and pulls back only when the animal is disturbed. It is most often confused with the panther cowrie, Cypraea pantherina.",
+      "care": "For a keeper with a sturdy tank of 150 litres or more, ideally a fish-and-invertebrate system or a reef of stony corals with no prized soft corals, sponges or anemones. Every specimen sold is wild-collected. Adults usually reach about 10 cm in aquariums and up to 15 cm in the wild, and a snail this heavy topples frags and loose rock at night, so build stable rockwork. The thing that most often goes wrong is an adult running out of food and turning on soft corals. Acclimate by slow drip, keep nitrate low and copper out of the tank. One per tank is the safe choice in small systems.",
+      "feeding": "An omnivore: it grazes algae and film and takes meaty food. Feed nori or algae pellets and small pieces of fish, mussel or frozen seafood several times a week, placed near its shelter at night. A well-fed adult is less likely to eat corals.",
+      "behaviour": "Peaceful towards fish and crustaceans. It hides by day and roams at night. Adults may eat soft corals, sponges, anemones and tube-dwelling animals, and can knock over frags. Captive breeding is not documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cypraea tigris"
+      ],
+      "summary": "Cypraea grande do Indo-Pacífico que raspa algas quando jovem, mas adulta pode comer corais moles, esponjas e anêmonas. Precisa de aquário grande.",
+      "description": "Um caramujo que muda de cardápio ao crescer. Jovens raspam algas e comem restos, mas os adultos no aquário muitas vezes passam a comer corais moles, esponjas, anêmonas e outros animais fixos, por isso os aquaristas de recife se dividem sobre ela. É a espécie-tipo de Cypraea, gênero que já reuniu todas as cipreias e hoje tem só esta espécie e a Cypraea pantherina. Na natureza vai do mar Vermelho e da África Oriental até o Havaí, descansando sob saliências ou sobre corais moles de dia e saindo para comer à noite. O manto normalmente cobre a concha inteira e só se recolhe quando o animal é incomodado. É confundida principalmente com a Cypraea pantherina.",
+      "care": "Para quem tem um aquário robusto de 150 litros ou mais, de preferência só com peixes e invertebrados ou um recife de corais duros sem corais moles, esponjas ou anêmonas de estimação. Todos os exemplares vendidos são coletados na natureza. Adultos costumam chegar a uns 10 cm no aquário e a 15 cm na natureza, e um caramujo tão pesado derruba frags e pedras soltas à noite, então monte a rocha firme. O problema mais comum é o adulto ficar sem comida e atacar os corais moles. Aclimate por gotejamento, mantenha o nitrato baixo e nunca use cobre. Em sistemas pequenos, o seguro é uma por aquário.",
+      "feeding": "Onívora: raspa algas e biofilme e aceita alimento carnoso. Ofereça nori ou ração de algas e pedaços pequenos de peixe, mexilhão ou frutos do mar congelados várias vezes por semana, perto do esconderijo à noite. Uma adulta bem alimentada tem menos chance de comer corais.",
+      "behaviour": "Pacífica com peixes e crustáceos. Esconde-se de dia e circula à noite. Adultas podem comer corais moles, esponjas, anêmonas e animais que vivem em tubos, e derrubar frags. Não há registro de reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

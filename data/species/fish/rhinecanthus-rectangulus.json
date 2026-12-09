@@ -1,0 +1,151 @@
+{
+  "id": "rhinecanthus-rectangulus",
+  "profile": "curated",
+  "scientific_name": "Rhinecanthus rectangulus",
+  "authority": "(Bloch & Schneider, 1801)",
+  "rank": "species",
+  "worms_aphia_id": 219886,
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Reef Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Rectangle Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Wedge-tail Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Humu Rectangle Triggerfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Humuhumunukunukuāpuaʻa",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-porco-retângulo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Rhinecanthus"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Wedgetail Triggerfish",
+        "Reef Triggerfish"
+      ],
+      "summary": "Hawaii's state fish: a hardy, bold triggerfish for large fish-only tanks. It eats shrimp, crabs, snails and small fish.",
+      "description": "This is the official state fish of Hawaii, the humuhumunukunukuāpuaʻa, a name that Hawaiians also give to its relative the Picasso triggerfish. Unlike the lagoon-dwelling Picasso, it lives on the shallow outer reef where waves surge over the bottom, over bare rock and the spur-and-groove zone of rock, rubble and coral, while juveniles keep to algae-covered reef. Its range spans the Indo-Pacific, from the Red Sea to Hawaii and the Pitcairn Islands. Its wild diet is broad: algae, worms, molluscs, crustaceans, urchins, sponges, fish and eggs. In the aquarium it is a tough, inquisitive fish that soon recognises its keeper. It is confused with the Picasso triggerfish (Rhinecanthus aculeatus) and the Arabian Picasso (Rhinecanthus assasi).",
+      "care": "For a fish-only tank of at least 500 litres with strong water movement, sand, caves and rockwork secured against digging. All specimens sold are wild-collected. It is hardy and eats well; problems come from its appetite and temper, as it hunts shrimp, crabs, snails, clams and small fish and may bite corals. Keep one per tank, add it after the other fish, and choose robust tankmates of a similar size. Feed with tongs and keep a lid on.",
+      "feeding": "A carnivore with omnivore habits. One or two meals a day of frozen mysis, krill, squid, prawn and mussel, with carnivore pellets and some algae-based food now and then. Shell-on foods help wear down its teeth.",
+      "behaviour": "Territorial and aggressive towards other triggerfish, newcomers and fish that compete for food. It may also nip at keepers' hands. At night it wedges into a hole with its locking dorsal spine. In the wild it spawns in a bottom nest; it is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Trigger rectangulus",
+        "Peixe-porco-retângulo"
+      ],
+      "summary": "O peixe símbolo do Havaí: um trigger resistente e ousado para aquários grandes só de peixes. Come camarões, caranguejos, caramujos e peixes pequenos.",
+      "description": "É o peixe oficial do estado do Havaí, o humuhumunukunukuāpuaʻa, nome que os havaianos também dão ao seu parente, o trigger picasso. Ao contrário do picasso, que vive em lagunas, ele fica no recife externo raso, onde as ondas varrem o fundo, sobre rocha nua e na zona de esporões e canais de rocha, cascalho e coral, enquanto os jovens ficam em áreas cobertas de algas. Ocorre do Mar Vermelho e da África Oriental até o Havaí e as Ilhas Pitcairn. Na natureza come de tudo: algas, vermes, moluscos, crustáceos, ouriços, esponjas, peixes e ovos. No aquário é um peixe resistente e curioso, que logo reconhece o dono. É confundido com o trigger picasso (Rhinecanthus aculeatus) e com o trigger assasi (Rhinecanthus assasi).",
+      "care": "Para aquário só de peixes de pelo menos 500 litros, com boa circulação, areia, tocas e rochas presas contra escavação. Todos os exemplares vendidos são capturados na natureza. É resistente e come bem; os problemas vêm do apetite e do gênio, já que ele caça camarões, caranguejos, caramujos, mariscos e peixes pequenos e pode morder corais. Mantenha um por aquário, coloque-o depois dos outros peixes e escolha companheiros robustos e do mesmo porte. Alimente com pinça e mantenha o aquário tampado.",
+      "feeding": "Carnívoro com hábitos de onívoro. Uma ou duas refeições por dia de mysis congelado, krill, lula, camarão e mexilhão, com ração para carnívoros e, de vez em quando, algum alimento à base de algas. Alimentos com casca ajudam a gastar os dentes.",
+      "behaviour": "Territorial e agressivo com outros triggers, recém-chegados e peixes que disputam comida. Pode beliscar a mão do aquarista. À noite se encaixa num buraco, travado com o espinho dorsal. Na natureza desova num ninho no fundo; não se reproduz em aquário."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "rhinecanthus-rectangulus-hero-01",
+      "role": "hero",
+      "file": "media/rhinecanthus-rectangulus/hero-01-f0fa03f8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Wedgetail Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Trigger rectangulus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

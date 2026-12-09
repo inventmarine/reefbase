@@ -1,0 +1,137 @@
+{
+  "id": "sinularia-flexibilis",
+  "profile": "curated",
+  "scientific_name": "Sclerophytum flexibile",
+  "authority": "(Quoy & Gaimard, 1833)",
+  "rank": "species",
+  "synonyms": [
+    "Sinularia flexibilis"
+  ],
+  "family": "Sarcophytidae",
+  "worms_aphia_id": 1608860,
+  "other_names": [
+    {
+      "name": "Finger Leather",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Flexible Leather Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Slimy Leather Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Soft Finger Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sinularia flexibilis",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sclerophytum"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "green",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 50,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "leather",
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 20
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spaghetti Finger Leather",
+        "Sinularia flexibilis"
+      ],
+      "summary": "Soft leather coral with long, thin branches that sway in the current. Hardy once settled; it releases compounds that harm stony corals nearby.",
+      "description": "Known for decades to reef keepers and chemists as Sinularia flexibilis, this species is now placed in the genus Sclerophytum by WoRMS, while the trade still uses the old name. It is a strong chemical competitor: like other leather corals it releases diterpenes that protect it from predators, fouling and neighbouring corals, and compounds from this species have shown antimicrobial, anti-inflammatory and cytotoxic activity in laboratory studies, which has made it a subject of drug research. Quoy and Gaimard described it in 1833. It lives on shallow Indo-Pacific reefs from Southeast Asia to the Great Barrier Reef, down to about 30 m, where it can form dense stands, and it reproduces both by mass spawning and by splitting into new colonies. Unlike most leather corals it is slimy rather than rough to the touch. It is confused with other finger leathers of the genus Sinularia and with Cladiella.",
+      "care": "A hardy soft coral for a reef tank of 150 litres or more, since a healthy colony grows large. Aquacultured colonies are available alongside wild ones. Moderate to high light, around 100 to 250 PAR, and moderate to strong flow keep the branches moving and clean. Its compounds can stunt or kill stony corals, so give it 20 cm of space, run activated carbon and change water regularly. The usual mistake is underestimating its size and chemistry in a small mixed reef.",
+      "feeding": "It gets most of its energy from light and needs no target feeding. Fine particulate coral foods are optional.",
+      "behaviour": "Semi-aggressive through chemistry; it has no sweeper tentacles. The colony droops and closes now and then, especially after a move or a change in light, and reopens within a day or two. It is propagated by cutting off a branch and attaching it to rubble.",
+      "colour": "Tan, brown, yellowish or green branches with paler polyps; iridescent green and gold forms are sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sinularia flexibilis",
+        "Couro dedo espaguete"
+      ],
+      "summary": "Coral couro macio, de ramos longos e finos que balançam na correnteza. Resistente depois de adaptado; libera compostos que ferem corais duros.",
+      "description": "Conhecida por décadas por aquaristas e químicos como Sinularia flexibilis, esta espécie hoje fica no gênero Sclerophytum no WoRMS, enquanto o comércio continua usando o nome antigo. É uma competidora química forte: como outros corais couro, libera diterpenos que a protegem de predadores, incrustações e corais vizinhos, e compostos desta espécie mostraram ação antimicrobiana, anti-inflamatória e citotóxica em laboratório, o que a tornou alvo de pesquisa de medicamentos. Foi descrita por Quoy e Gaimard em 1833. Vive em recifes rasos do Indo-Pacífico, do Sudeste Asiático à Grande Barreira de Corais, até uns 30 m, onde pode formar grandes aglomerados, e se reproduz tanto por desova em massa quanto por divisão em novas colônias. Ao contrário da maioria dos corais couro, é viscosa e não áspera ao toque. É confundida com outros couros dedo do gênero Sinularia e com Cladiella.",
+      "care": "Um coral mole resistente para aquários de recife a partir de 150 litros, já que uma colônia saudável fica grande. Há colônias de aquicultura, além das selvagens. Iluminação de moderada a forte, entre 100 e 250 de PAR, e fluxo de moderado a forte mantêm os ramos em movimento e limpos. Os compostos que libera podem atrasar ou matar corais duros, então deixe 20 cm de espaço, use carvão ativado e faça trocas parciais regulares. O erro mais comum é subestimar o tamanho e a química dela num aquário misto pequeno.",
+      "feeding": "A maior parte da energia vem da luz e não precisa de alimentação alvo. Rações finas para corais são opcionais.",
+      "behaviour": "Semiagressiva pela química; não tem tentáculos varredores. De vez em quando a colônia murcha e fecha, principalmente depois de uma mudança de lugar ou de luz, e volta a abrir em um ou dois dias. É propagada cortando um ramo e prendendo-o num cascalho.",
+      "colour": "Ramos bege, marrons, amarelados ou verdes com pólipos mais claros; há formas verdes e douradas iridescentes à venda."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

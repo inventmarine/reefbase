@@ -1,0 +1,102 @@
+{
+  "id": "monetaria-annulus",
+  "profile": "curated",
+  "scientific_name": "Monetaria annulus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Cypraeidae",
+  "other_names": [
+    {
+      "name": "Ring Cowrie",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ring Cowry",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cypraea annulus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 216875,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Littorinimorpha",
+    "genus": "Monetaria"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "reef_safe_risks": [],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Gold Ring Cowrie"
+      ],
+      "summary": "Small Indo-Pacific cowrie that grazes film and soft algae. Reef safe and hardy; a few make a useful part of a cleanup crew.",
+      "description": "Like its close relative the money cowrie, this little snail has long been collected for its shell, which also served as money and ornament around the Indian Ocean. Reef keepers want it for a humbler reason: it is a small, harmless grazer that works over rock and glass at night and leaves corals alone, and keepers report it eating soft green algae that many other snails ignore. It lives in shallow water on reef flats, rocky shores and rubble from the Red Sea and East Africa to the western and central Pacific, sheltering under stones by day. It was described as Cypraea annulus and is still sold under that name. It is often confused with the money cowrie, Monetaria moneta.",
+      "care": "A good choice for any stable reef of 40 litres or more with some algae growth. Every specimen sold is wild-collected. The thing that most often goes wrong is starvation in a young or very clean tank, so add food when there is little left to graze. Acclimate by slow drip, because snails take sudden salinity changes badly, and never use copper with them. A snail that ends up on its back may need help turning over. Several can be kept together; the number depends on how much algae the tank grows.",
+      "feeding": "Grazes the film of microalgae and soft algae on rock and glass. When the tank is clean, give a small piece of nori or a sinking algae pellet every few days.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. Mostly active at night, hiding under rock by day. Several live together without trouble."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Monetaria annulus"
+      ],
+      "summary": "Cypraea pequena do Indo-Pacífico que raspa biofilme e algas moles. Segura para recife e resistente; algumas ajudam na equipe de limpeza.",
+      "description": "Como a parente próxima Monetaria moneta, este pequeno caramujo é coletado há muito tempo pela concha, que também serviu como dinheiro e enfeite ao redor do oceano Índico. O aquarista a quer por um motivo mais simples: é uma raspadora pequena e inofensiva, que percorre rochas e vidro à noite sem tocar nos corais, e há relatos de que come algas verdes moles que muitos caramujos ignoram. Vive em águas rasas, em platôs recifais, costões e cascalho, do mar Vermelho e da África Oriental até o Pacífico ocidental e central, escondida sob pedras durante o dia. Foi descrita como Cypraea annulus e ainda é vendida com esse nome. É confundida com frequência com a Monetaria moneta.",
+      "care": "Boa escolha para qualquer aquário de recife estável de 40 litros ou mais com algum crescimento de algas. Todos os exemplares vendidos são coletados na natureza. O problema mais comum é a fome em aquário novo ou muito limpo, então complemente quando houver pouco para raspar. Aclimate por gotejamento, porque caramujos sofrem com mudanças bruscas de salinidade, e nunca use cobre. Um caramujo que cai de costas pode precisar de ajuda para se virar. Várias podem ficar juntas; o número depende de quanta alga o aquário produz.",
+      "feeding": "Raspa o biofilme de microalgas e algas moles das rochas e do vidro. Quando o aquário estiver limpo, dê um pedacinho de nori ou uma ração de algas de fundo a cada poucos dias.",
+      "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Mais ativa à noite, fica sob as rochas de dia. Várias convivem sem problema."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

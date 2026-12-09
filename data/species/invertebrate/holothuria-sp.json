@@ -1,0 +1,99 @@
+{
+  "id": "holothuria-sp",
+  "profile": "curated",
+  "scientific_name": "Holothuria sp.",
+  "authority": "Linnaeus, 1767",
+  "rank": "genus",
+  "family": "Holothuriidae",
+  "other_names": [
+    {
+      "name": "Sea Cucumber",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pepino-do-mar",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 123456,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Holothuriida",
+    "genus": "Holothuria"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "great_barrier_reef",
+    "hawaii",
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Holothuria Sea Cucumber"
+      ],
+      "summary": "Sand-eating sea cucumbers sold under the genus name. They clean the sand bed but need a mature tank and guarded pumps: a dying one can poison the water.",
+      "description": "This record covers sea cucumbers sold only as Holothuria sp. Holothuria is the type genus of the sea cucumbers, with more than 160 species in shallow tropical and temperate seas around the world, several of them harvested and dried as food. Almost all are deposit feeders: they rake sand and sediment into the mouth with a ring of tentacles, digest the organic film on the grains and leave clean sand behind, which is why reef keepers buy them as a living sand cleaner. Many can split in two and regrow the missing half, and some throw out sticky threads or their internal organs when attacked. Animals sold under the genus name are most often the tiger tail cucumber, Holothuria hilla, the pink and black Holothuria edulis or the black Holothuria atra.",
+      "care": "Suits keepers with a mature reef of 200 litres or more and a sand bed rich in detritus; larger species need much more room. Every specimen is wild-collected. The thing that most often goes wrong is a cucumber caught in a pump, powerhead or overflow, or starving in a clean young tank; an injured or dying cucumber releases saponin toxins that can poison the tank. Cover every intake, keep activated carbon at hand, drip-acclimate slowly and avoid copper. Usually one per tank.",
+      "feeding": "Sifts detritus, bacteria and microalgae from the sand and needs no regular feeding in a mature tank. If it shrinks, push a sinking pellet into the sand near it a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. Slow-moving; many species hide by day and feed at night."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar Holothuria"
+      ],
+      "summary": "Pepinos comedores de areia vendidos pelo nome do gênero. Limpam o substrato, mas pedem aquário maduro e bombas protegidas: um pepino morrendo envenena a água.",
+      "description": "Este registro cobre os pepinos-do-mar vendidos apenas como Holothuria sp. Holothuria é o gênero-tipo dos pepinos-do-mar, com mais de 160 espécies em mares rasos tropicais e temperados do mundo todo, várias delas pescadas e secas para consumo. Quase todas se alimentam de sedimento: puxam areia para a boca com um anel de tentáculos, digerem a película orgânica dos grãos e deixam areia limpa para trás, e por isso os aquaristas as compram como limpadoras vivas do substrato. Muitas conseguem se dividir em duas e regenerar a metade que falta, e algumas expelem filamentos pegajosos ou os próprios órgãos quando atacadas. Os animais vendidos com o nome do gênero costumam ser o tiger tail, Holothuria hilla, o pepino rosa e preto Holothuria edulis ou o pepino-do-mar-negro Holothuria atra.",
+      "care": "Indicados para quem tem aquário de recife maduro de 200 litros ou mais, com areia rica em detritos; as espécies maiores pedem bem mais espaço. Todos os exemplares são coletados na natureza. O problema mais comum é o pepino ser preso numa bomba, circulador ou ralo, ou passar fome num aquário novo e limpo; um pepino ferido ou morrendo libera toxinas do tipo saponina que podem envenenar o aquário. Proteja todas as entradas, tenha carvão ativado à mão, aclimate por gotejamento lento e evite cobre. Normalmente um por aquário.",
+      "feeding": "Peneira detritos, bactérias e microalgas da areia e não precisa de alimentação regular num aquário maduro. Se encolher, enterre uma ração afundante perto dele algumas vezes por semana.",
+      "behaviour": "Pacíficos e inofensivos para corais, peixes e crustáceos. Lentos; muitas espécies se escondem de dia e comem à noite."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -114,5 +114,25 @@
       "behaviour": "Pacífico com outras espécies, mas defende a toca contra outros góbios-yasha, a não ser que formem casal. O casal paira junto sobre a entrada e divide a toca com o camarão. Já foi reproduzido e criado em cativeiro, e peixes criados assim já foram vendidos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "stonogobiops-yasha-hero-01",
+      "role": "hero",
+      "file": "media/stonogobiops-yasha/hero-01-e4d32b2d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yasha Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Góbio-yasha nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -95,6 +95,25 @@
       "behaviour": "Curioso e ativo de dia, explora rocha e areia. Costuma tolerar peixes de outras famílias, embora peixes lentos de nadadeiras longas possam ser beliscados, e é agressivo com outros baiacus de nariz pontudo. Na natureza os adultos aparecem muitas vezes em casal, às vezes sozinhos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "canthigaster-papuan-hero-01",
+      "role": "hero",
+      "file": "media/canthigaster-papuan/hero-01-6dfa371d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Papuan Toby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu papua nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

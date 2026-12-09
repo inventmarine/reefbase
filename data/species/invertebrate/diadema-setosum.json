@@ -1,0 +1,103 @@
+{
+  "id": "diadema-setosum",
+  "profile": "curated",
+  "scientific_name": "Diadema setosum",
+  "authority": "(Leske, 1778)",
+  "rank": "species",
+  "family": "Diadematidae",
+  "other_names": [
+    {
+      "name": "Long Spine Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Long-spined Sea Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ouriço Long Spine",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 213372,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Diadematoida",
+    "genus": "Diadema"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Longspine Urchin"
+      ],
+      "summary": "Long-spined algae grazer with hollow, mildly venomous spines that break off in skin. Hides by day; needs room, algae and careful hands.",
+      "description": "This urchin's defence is a crown of extremely long, hollow spines that carry a mild venom. A jab causes swelling and pain that can spread for hours, and the brittle tips snap off in the skin and are hard to remove, which keepers learn about during water changes. It can also swing its spines toward a shadow or an approaching hand, and it can walk on their tips. On Indo-Pacific reefs, sand flats and seagrass beds from the Red Sea to Japan and Australia it is a heavy grazer of turf algae. In 2006 it turned up off southern Turkey, the first invasive sea urchin from the Red Sea recorded in the Mediterranean, and it has since been recorded across the eastern Mediterranean. Reef keepers value it as an algae eater that predatory fish leave alone. It is commonly confused with Diadema savignyi and the Caribbean Diadema antillarum.",
+      "care": "For a keeper with a reef of 300 litres or more, open rockwork and a clear plan for working in the tank. Every specimen sold is wild-collected. Animals sold small grow quickly, and the spine span soon outgrows small tanks. The main problem is decline from poor water or hunger: it needs low nitrate, stable salinity and no copper, and shedding spines are a warning sign. Glue frags down and build rock that it cannot topple. Always look before reaching into the tank. One per tank is usually enough to keep the algae down.",
+      "feeding": "Grazes turf and film algae on rock at night. When the tank runs short of algae, clip nori near its hiding place every day or two. A hungry urchin may turn to soft, grass-like corals such as green star polyps and encrusting gorgonians.",
+      "behaviour": "Peaceful but defensive: it points its spines at fish and hands that come close. It hides in caves by day and roams at night. Triggerfish and large wrasses and puffers eat urchins."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ouriço Long Spine"
+      ],
+      "summary": "Ouriço de espinhos longos que pasta alga; os espinhos ocos têm veneno fraco e quebram na pele. Esconde-se de dia e precisa de espaço e cuidado.",
+      "description": "A defesa deste ouriço é uma coroa de espinhos muito longos e ocos, com um veneno fraco. Uma espetada causa inchaço e dor que pode se espalhar por horas, e as pontas quebradiças partem dentro da pele e são difíceis de tirar, coisa que o aquarista descobre na hora da troca parcial de água. Ele também vira os espinhos na direção de uma sombra ou de uma mão que se aproxima, e consegue andar sobre as pontas. Nos recifes, areais e prados de capim marinho do Indo-Pacífico, do Mar Vermelho ao Japão e à Austrália, é um grande pastador de alga. Em 2006 apareceu no sul da Turquia, o primeiro ouriço invasor vindo do Mar Vermelho registrado no Mediterrâneo, e desde então foi registrado em todo o Mediterrâneo oriental. Os aquaristas o usam como comedor de alga que peixes predadores não atacam. É confundido com Diadema savignyi e com o Diadema antillarum do Caribe.",
+      "care": "Para aquarista com aquário de recife de 300 litros ou mais, rochas abertas e atenção ao mexer no aquário. Todos os exemplares vendidos são coletados na natureza. Os animais vendidos pequenos crescem rápido, e a envergadura dos espinhos logo fica grande demais para aquários pequenos. O problema mais comum é o declínio por água ruim ou fome: ele precisa de nitrato baixo, salinidade estável e nada de cobre, e espinhos caindo são sinal de alerta. Cole os frags e monte a rocha de forma que ele não derrube. Olhe sempre antes de pôr a mão no aquário. Um por aquário costuma bastar para segurar a alga.",
+      "feeding": "Pasta alga e biofilme nas rochas durante a noite. Quando faltar alga, prenda nori perto do esconderijo a cada um ou dois dias. Com fome, pode passar a comer corais moles rasteiros, como pólipo-estrela verde (GSP) e gorgônias incrustantes.",
+      "behaviour": "Pacífico, mas defensivo: aponta os espinhos para peixes e mãos que se aproximam. Fica em tocas de dia e sai à noite. Peixes-porco, bodiões grandes e baiacus comem ouriços."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

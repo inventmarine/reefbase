@@ -1,0 +1,103 @@
+{
+  "id": "cypraea-sp",
+  "profile": "curated",
+  "scientific_name": "Cypraea sp.",
+  "authority": "Linnaeus, 1758",
+  "rank": "genus",
+  "family": "Cypraeidae",
+  "other_names": [
+    {
+      "name": "Cowrie",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cypraea Cowrie",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 205978,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Littorinimorpha",
+    "genus": "Cypraea"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cowrie (Cypraea)"
+      ],
+      "summary": "Cowries sold without a species name. Most graze algae at night; some large ones eat soft corals, so ask which species it is.",
+      "description": "This record covers cowries sold only under the genus name Cypraea. For a long time almost every cowrie was placed in Cypraea, so the trade still uses the name for any of them, but zoologists now split the family into many genera and keep only two species in Cypraea itself: the tiger cowrie, Cypraea tigris, and the panther cowrie, Cypraea pantherina. Animals sold this way may be small algae grazers from Monetaria, larger species from Mauritia or Lyncina, or something else entirely; listings under this name have included the chestnut cowrie, Neobernaya spadicea, a cold-water snail from California that does not suit a tropical reef. All cowries share the habit of covering their glossy shell with the mantle and hiding by day.",
+      "care": "Ask for the species before buying, because care depends on it: small ring and money cowries are hardy algae grazers for any stable reef, while large cowries need a big tank and may eat soft corals, sponges and anemones. Animals sold under this name are wild-collected. Give them a mature tank of 100 litres or more with plenty of live rock and caves, acclimate by slow drip and keep copper out. The thing that most often goes wrong is starvation in a clean tank, so plan to add food.",
+      "feeding": "Most cowries graze algae and film at night, and the larger ones also take meaty food. Offer nori or a sinking algae pellet near their shelter a few times a week, and small pieces of seafood for large species.",
+      "behaviour": "Peaceful towards fish and crustaceans, nocturnal and shy. Large species can knock over frags and some eat soft corals and sponges."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cypraea"
+      ],
+      "summary": "Cipreias vendidas sem nome de espécie. A maioria raspa algas à noite; algumas grandes comem corais moles, então pergunte qual é a espécie.",
+      "description": "Este registro cobre as cipreias vendidas só com o nome do gênero, Cypraea. Durante muito tempo quase todas as cipreias foram colocadas em Cypraea, por isso o comércio ainda usa o nome para qualquer uma delas, mas os zoólogos hoje dividem a família em muitos gêneros e deixam só duas espécies em Cypraea: a Cypraea tigris e a Cypraea pantherina. Os animais vendidos assim podem ser pequenas raspadoras de algas do gênero Monetaria, espécies maiores de Mauritia ou Lyncina, ou outra coisa; já apareceu sob este nome a Neobernaya spadicea, um caramujo de água fria da Califórnia que não serve para aquário de recife tropical. Todas as cipreias cobrem a concha lisa com o manto e se escondem de dia.",
+      "care": "Pergunte a espécie antes de comprar, porque os cuidados dependem dela: as pequenas Monetaria são raspadoras de algas resistentes para qualquer aquário de recife estável, enquanto as grandes precisam de aquário maior e podem comer corais moles, esponjas e anêmonas. Os animais vendidos com este nome são coletados na natureza. Ofereça um aquário maduro de 100 litros ou mais, com bastante rocha viva e tocas, aclimate por gotejamento e nunca use cobre. O problema mais comum é a fome num aquário muito limpo, então planeje alimentar.",
+      "feeding": "A maioria raspa algas e biofilme à noite, e as maiores também aceitam alimento carnoso. Ofereça nori ou ração de algas de fundo perto do esconderijo algumas vezes por semana, e pedacinhos de frutos do mar para as espécies grandes.",
+      "behaviour": "Pacíficas com peixes e crustáceos, noturnas e tímidas. As espécies grandes podem derrubar frags e algumas comem corais moles e esponjas."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
