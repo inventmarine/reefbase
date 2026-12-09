@@ -10670,6 +10670,36 @@
     "sabella"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "lutjanus-kasmira",
+   "base": "lutjanus kasmira bluestripe snapper",
+   "colour_term": "lutjanus kasmira",
+   "match": [
+    "lutjanus kasmira",
+    "bluestripe snapper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lutjanus-sebae",
+   "base": "lutjanus sebae emperor snapper",
+   "colour_term": "lutjanus sebae",
+   "match": [
+    "lutjanus sebae",
+    "emperor snapper"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "lutjanus-argentimaculatus",
+   "base": "lutjanus argentimaculatus mangrove jack",
+   "colour_term": "lutjanus argentimaculatus",
+   "match": [
+    "lutjanus argentimaculatus",
+    "mangrove jack"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
