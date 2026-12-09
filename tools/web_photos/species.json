@@ -8628,6 +8628,81 @@
     "garden eel"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "epinephelus-lanceolatus",
+   "base": "Epinephelus lanceolatus grouper",
+   "colour_term": "lanceolatus grouper",
+   "match": [
+    "lanceolatus",
+    "giant grouper",
+    "queensland grouper",
+    "bumblebee grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "epinephelus-coioides",
+   "base": "Epinephelus coioides grouper",
+   "colour_term": "coioides grouper",
+   "match": [
+    "coioides",
+    "orange-spotted grouper",
+    "orange spotted grouper",
+    "estuary cod"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "epinephelus-ongus",
+   "base": "Epinephelus ongus grouper",
+   "colour_term": "ongus grouper",
+   "match": [
+    "ongus",
+    "white-streaked grouper",
+    "speckled grouper",
+    "specklefin grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cromileptes-altivelis",
+   "base": "Cromileptes altivelis grouper",
+   "colour_term": "altivelis grouper",
+   "match": [
+    "altivelis",
+    "panther grouper",
+    "barramundi cod",
+    "humpback grouper",
+    "polka dot grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "plectropomus-laevis",
+   "base": "Plectropomus laevis grouper",
+   "colour_term": "laevis grouper",
+   "match": [
+    "laevis",
+    "black saddle",
+    "blacksaddled coral grouper",
+    "footballer",
+    "saddled coral trout"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "variola-louti",
+   "base": "Variola louti grouper",
+   "colour_term": "louti grouper",
+   "match": [
+    "louti",
+    "lyretail grouper",
+    "yellow-edged lyretail",
+    "louti",
+    "coronation trout"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
