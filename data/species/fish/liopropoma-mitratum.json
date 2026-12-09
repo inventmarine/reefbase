@@ -1,0 +1,92 @@
+{
+  "id": "liopropoma-mitratum",
+  "profile": "curated",
+  "scientific_name": "Liopropoma mitratum",
+  "authority": "Lubbock & Randall, 1978",
+  "rank": "species",
+  "worms_aphia_id": 275950,
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Yellowtail Reef Basslet",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Liopropoma"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pinstriped Basslet"
+      ],
+      "summary": "Shy Indo-Pacific basslet that lives in caves and under ledges. Peaceful with other fish, safe with corals, one per tank.",
+      "description": "Found across a huge stretch of ocean, from the Red Sea to American Samoa and the Tuamotu Archipelago and south to Australia, yet seldom seen, because it spends its life in caves, crevices and under ledges, usually between about 15 and 46 metres. For reef keepers it is a quiet, reef-safe predator of small crustaceans that slowly learns to show itself at the mouth of its cave. It is often confused with the many-lined basslet (Liopropoma multilineatum).",
+      "care": "For a keeper with a mature reef or fish-only tank of 110 litres or more, built with ledges and caves, and peaceful tankmates. Every fish sold is wild-collected. Keep one per tank. Stable, clean water and a quiet start matter most: a new fish often hides for days, and the usual loss is one that never starts eating, so choose one that already feeds. Cover the tank, as basslets can jump.",
+      "feeding": "A carnivore that takes small crustaceans. Feed once or twice a day with thawed frozen mysis, brine shrimp or a mixed meaty food, offered near its ledge until it comes out to feed. Small ornamental shrimp are at risk.",
+      "behaviour": "Solitary and secretive. It is peaceful toward other fish but defends its cave from its own kind and other basslets. It often hovers at a cave entrance or under a ledge and retreats at the first disturbance. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pinstriped basslet"
+      ],
+      "summary": "Basslet tímido do Indo-Pacífico que vive em grutas e sob saliências. Pacífico com outros peixes, seguro com corais, um por aquário.",
+      "description": "Ocorre numa faixa enorme de oceano, do Mar Vermelho até a Samoa Americana e o arquipélago de Tuamotu, e ao sul até a Austrália, mas raramente é visto, porque passa a vida em grutas, fendas e sob saliências, em geral entre 15 e 46 metros. Para o aquarista, é um predador discreto de pequenos crustáceos, seguro para reef, que aos poucos aprende a se mostrar na entrada da toca. É muito confundido com o many-lined basslet (Liopropoma multilineatum).",
+      "care": "Para quem tem um aquário marinho maduro, reef ou só de peixes, a partir de 110 litros, montado com saliências e tocas e com companheiros pacíficos. Todo exemplar vendido é selvagem. Mantenha um por aquário. Água estável e limpa e um começo tranquilo são o mais importante: o peixe novo costuma se esconder por dias, e a perda mais comum é a do peixe que nunca começa a comer, então escolha um que já se alimente. Tampe o aquário, pois basslets podem saltar.",
+      "feeding": "Carnívoro que come pequenos crustáceos. Alimente uma ou duas vezes ao dia com mysis, artêmia ou mix carnívoro congelados e descongelados, oferecidos perto da saliência até que ele saia para comer. Camarões ornamentais pequenos correm risco.",
+      "behaviour": "Solitário e discreto. É pacífico com outros peixes, mas defende a toca contra outros da mesma espécie e outros basslets. Muitas vezes fica parado na entrada de uma gruta ou sob uma saliência e recua ao menor sinal de perturbação. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

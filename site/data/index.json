@@ -37,34 +37,34 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 834,
+      "count": 833,
       "variants": 28,
       "profiles": {
-        "basic": 254,
-        "curated": 580
+        "basic": 217,
+        "curated": 616
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
-        "other": 68,
         "goby": 65,
+        "other": 61,
         "damselfish": 56,
         "tang": 48,
         "blenny": 44,
         "angelfish": 37,
-        "anthias": 30,
+        "anthias": 31,
         "puffer": 29,
         "dwarf_angelfish": 27,
         "eel": 21,
         "triggerfish": 20,
         "dottyback": 19,
+        "basslet": 18,
         "clownfish": 17,
         "rabbitfish": 17,
         "cardinalfish": 16,
         "grouper": 16,
         "lionfish": 15,
         "seahorse_pipefish": 15,
-        "basslet": 13,
         "hogfish": 12,
         "hawkfish": 11,
         "filefish": 10,
@@ -163,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1231,
+      "count": 1230,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 154,
+      "count": 156,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -179,14 +179,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 671,
+      "count": 697,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 212,
+      "count": 225,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

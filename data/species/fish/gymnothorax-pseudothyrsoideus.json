@@ -1,0 +1,99 @@
+{
+  "id": "gymnothorax-pseudothyrsoideus",
+  "profile": "curated",
+  "scientific_name": "Gymnothorax pseudothyrsoideus",
+  "authority": "(Bleeker, 1853)",
+  "rank": "species",
+  "worms_aphia_id": 271878,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "False Spotted Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mottled Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Moreia pseudothyrsoideus",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gymnothorax"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 80,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Highfin Moray"
+      ],
+      "summary": "A little-known moray of shallow, often murky coastal reefs that grows to about 80 cm; a predator for robust, large tankmates only.",
+      "description": "Little is known about this moray: it is neither commonly seen nor widespread in the wild. It lives in shallow water, on reefs and in tide pools, and also in turbid places with muddy bottoms, from Oman and India east to the Philippines, north to Japan and south to Australia, from the surface to about 20 metres. Its scientific name means \"false thyrsoideus\", pointing to its likeness to the white-eyed moray, Gymnothorax thyrsoideus. Adults reach about 80 cm. For aquarists it is a medium-sized moray whose care follows that of related Gymnothorax species.",
+      "care": "Suits a keeper with some experience who wants a predator tank. Plan on about 500 litres or more for an adult, with stable rockwork that forms caves and tunnels. All specimens sold are wild-collected. Fit a tight lid and seal every gap: morays escape through openings that look too small. The thing that most often goes wrong is a small tankmate being eaten. Strong filtration and skimming handle the waste from meaty meals. Keep one per tank.",
+      "feeding": "A carnivore. Offer thawed frozen marine foods such as silversides, squid, krill and shrimp from feeding tongs. Adults need only two or three meals a week. Like other morays it sees poorly and finds food by smell, so feed with tongs, never by hand; a bite is not venomous but infects easily.",
+      "behaviour": "Little is recorded about its behaviour. Like related morays it hides in caves by day and is more active at night. It leaves corals alone but will eat fish and crustaceans that fit in its mouth. Breeding in aquariums is not known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia pseudothyrsoideus"
+      ],
+      "summary": "Moreia pouco conhecida de recifes costeiros rasos, muitas vezes turvos, que chega a uns 80 cm; predadora só para companheiros grandes e robustos.",
+      "description": "Pouco se sabe sobre esta moreia: não é vista com frequência nem tem distribuição ampla na natureza. Vive em águas rasas, em recifes e poças de maré, e também em lugares turvos com fundo de lama, de Omã e da Índia a leste até as Filipinas, ao norte até o Japão e ao sul até a Austrália, da superfície até uns 20 metros. O nome científico quer dizer \"falsa thyrsoideus\", apontando a semelhança com a Gymnothorax thyrsoideus, a moreia de olho branco. Adultos chegam a uns 80 cm. Para o aquarista é uma moreia de porte médio, com manutenção igual à de outras Gymnothorax parecidas.",
+      "care": "Serve para quem já tem alguma experiência e quer um aquário de predadores. Conte com uns 500 litros ou mais para um adulto, com rocha estável formando tocas e túneis. Todos os exemplares à venda são selvagens. Use tampa bem fechada e vede todas as frestas: moreias fogem por aberturas que parecem pequenas demais. O que mais dá errado é um companheiro pequeno ser comido. Filtragem e skimmer fortes dão conta da sujeira das refeições carnudas. Mantenha só uma por aquário.",
+      "feeding": "Carnívora. Ofereça alimentos marinhos congelados e descongelados, como peixinhos inteiros (silversides), lula, krill e camarão, com uma pinça. Adultos precisam de só duas ou três refeições por semana. Como outras moreias, enxerga mal e acha a comida pelo cheiro, então use pinça, nunca a mão; a mordida não tem veneno, mas infecciona fácil.",
+      "behaviour": "Há pouco registrado sobre seu comportamento. Como as moreias aparentadas, fica escondida nas tocas de dia e é mais ativa à noite. Não mexe com corais, mas come peixes e crustáceos que caibam na boca. Não há registro de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
