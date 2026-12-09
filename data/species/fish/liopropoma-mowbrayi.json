@@ -1,0 +1,94 @@
+{
+  "id": "liopropoma-mowbrayi",
+  "profile": "curated",
+  "scientific_name": "Liopropoma mowbrayi",
+  "authority": "Woods & Kanazawa, 1951",
+  "rank": "species",
+  "worms_aphia_id": 275951,
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Cave Bass",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Caribbean Deepwater Cave Basslet",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Liopropoma"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cave Basslet"
+      ],
+      "summary": "Deep-water Caribbean basslet that lives alone in caves below most divers' reach. Shy, peaceful and seldom offered.",
+      "description": "A basslet of the twilight reef. It lives alone on rocky and coral reefs from Bermuda, southern Florida and the Bahamas to northern South America, usually at 30 to 60 metres, deeper than most recreational divers go, and it spends its time in caves and crevices. Collecting it means deep dives and a slow ascent, so it reaches the trade only now and then. Keepers who find one get a peaceful, reef-safe cave dweller that slowly becomes a confident resident of the rockwork. It is related to the Swissguard basslet (Liopropoma rubre) and the candy basslet (Liopropoma carmabi), which share its Caribbean range.",
+      "care": "For a keeper with a mature reef or fish-only tank of 110 litres or more, a rock structure with deep caves, and calm tankmates. Every fish sold is wild-collected from deep water. Keep one per tank. Like other deep reef fish it settles best with subdued light or shaded areas, and the most common problem is a fish that hides and does not eat after the stress of collection, so pick one that is already feeding. Cover the tank, since basslets can jump.",
+      "feeding": "A carnivore that feeds on small crustaceans and other small animals. Feed once or twice a day with thawed frozen mysis, brine shrimp or a mixed meaty food, near its cave at first. Very small ornamental shrimp may be eaten.",
+      "behaviour": "Solitary. It gets along with other fish, including larger ones, but quarrels with its own kind and other basslets over caves. It keeps close to cover and becomes bolder over time. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cave basslet"
+      ],
+      "summary": "Basslet do Caribe de águas profundas, que vive sozinho em grutas abaixo do alcance da maioria dos mergulhadores. Tímido, pacífico e raro.",
+      "description": "Um basslet do recife na penumbra. Vive sozinho em recifes rochosos e de coral das Bermudas, sul da Flórida e Bahamas até o norte da América do Sul, em geral entre 30 e 60 metros, mais fundo do que a maioria dos mergulhadores recreativos vai, e passa o tempo em grutas e fendas. A coleta exige mergulhos profundos e subida lenta, por isso só aparece no comércio de vez em quando. Quem consegue um ganha um morador de tocas pacífico e seguro para reef, que aos poucos se torna um residente confiante das rochas. É parente do Swissguard basslet (Liopropoma rubre) e do candy basslet (Liopropoma carmabi), que vivem na mesma região do Caribe.",
+      "care": "Para quem tem um aquário marinho maduro, reef ou só de peixes, a partir de 110 litros, com rochas de tocas profundas e companheiros calmos. Todo exemplar vendido é selvagem, coletado em águas profundas. Mantenha um por aquário. Como outros peixes de recife profundo, se adapta melhor com luz mais suave ou áreas sombreadas, e o problema mais comum é o peixe que se esconde e não come depois do estresse da coleta, então escolha um que já esteja comendo. Tampe o aquário, pois basslets podem saltar.",
+      "feeding": "Carnívoro que come pequenos crustáceos e outros animais pequenos. Alimente uma ou duas vezes ao dia com mysis, artêmia ou mix carnívoro congelados e descongelados, de início perto da toca. Camarões ornamentais muito pequenos podem ser comidos.",
+      "behaviour": "Solitário. Convive bem com outros peixes, inclusive maiores, mas briga por tocas com outros da mesma espécie e outros basslets. Fica perto dos abrigos e ganha coragem com o tempo. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

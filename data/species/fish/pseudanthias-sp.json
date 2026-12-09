@@ -1,0 +1,114 @@
+{
+  "id": "pseudanthias-sp",
+  "profile": "curated",
+  "scientific_name": "Pseudanthias sp.",
+  "authority": "Bleeker, 1871",
+  "rank": "genus",
+  "family": "Anthiadidae",
+  "worms_aphia_id": 204513,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudanthias"
+  },
+  "group": "fish",
+  "subgroup": "anthias",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "south_china_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "harem",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pseudanthias Anthias"
+      ],
+      "summary": "The Pseudanthias anthias: shoaling, reef-safe planktivores that live in harems. About 50 species, all needing room and several meals a day.",
+      "description": "Pseudanthias holds about 50 accepted species in WoRMS, but the genus is smaller than many hobby lists suggest. Several anthias long sold under Pseudanthias names have been moved to other genera: the dispar, bartlett's, bicolor and flame anthias now sit in Nemanthias, the evansi, amethyst and purple queen anthias in Mirolabrichthys, the lori's, yellow-spotted and princess anthias in Pyronotanthias, and the longfin anthias in Compsanthias. Those that remain include the lyretail anthias (P. squamipinnis), the squareback anthias (P. pleurotaenia) and the bimaculatus anthias (P. bimaculatus). The genus ranges from the Red Sea and East Africa across the Indian Ocean and the Pacific to Hawaii. Most species hover in shoals above reef edges and slopes, picking zooplankton from the current and diving into the coral when threatened; some live deeper and are seldom seen by divers. Like other anthias they are protogynous hermaphrodites: all start adult life as females, and a dominant female can turn into a male when the group lacks one. For reef keepers they offer what few fish do, a colourful group swimming in open water, at the price of a large tank and frequent feeding.",
+      "care": "Most species suit a keeper with a stable, mature reef tank of 400 litres or more, with open water in the middle and caves in the rockwork to retreat into; the larger species need more. Almost every specimen sold is wild-collected. The usual group is one male with several females, added together or females first; two males in a small tank fight. Deep-water species are more delicate on arrival and settle better under dimmer light at first. Underfeeding is what most often goes wrong: anthias fed once a day slowly waste away. Cover the tank, because they jump when chased or startled.",
+      "feeding": "Planktivores that do best on three to five small meals a day: thawed mysis, enriched brine shrimp, copepods and fine frozen mixes, plus small pellets and flake once they accept them. An automatic feeder or a refugium with copepods helps between meals. New imports are often thin and may at first take only live or frozen copepods.",
+      "behaviour": "Peaceful towards other fish and safe with corals and invertebrates. Groups keep a pecking order, with the male displaying to the females and chasing rival males. They spawn at dusk in open water, but captive breeding is not established in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Anthias Pseudanthias"
+      ],
+      "summary": "Os anthias do gênero Pseudanthias: planctívoros de cardume, seguros para recife, que vivem em haréns. Cerca de 50 espécies, todas exigentes na alimentação.",
+      "description": "Pseudanthias tem cerca de 50 espécies aceitas no WoRMS, mas o gênero é menor do que muitas listas do hobby sugerem. Vários anthias vendidos por muito tempo com nomes de Pseudanthias foram transferidos para outros gêneros: os anthias dispar, bartlett's, bicolor e flame agora estão em Nemanthias, os anthias evansi, amethyst e purple queen em Mirolabrichthys, os lori's, yellow-spotted e princess em Pyronotanthias, e o longfin anthias em Compsanthias. Entre os que continuam no gênero estão o lyretail anthias (P. squamipinnis), o squareback anthias (P. pleurotaenia) e o bimaculatus anthias (P. bimaculatus). O gênero vai do mar Vermelho e da África Oriental, pelo oceano Índico e o Pacífico, até o Havaí. A maioria das espécies paira em cardumes sobre bordas e encostas de recife, catando zooplâncton na correnteza e mergulhando no coral diante de qualquer ameaça; algumas vivem mais fundo e quase não são vistas por mergulhadores. Como os outros anthias, são hermafroditas protogínicos: todos começam a vida adulta como fêmeas, e uma fêmea dominante pode virar macho quando o grupo fica sem um. Para o aquarista oferecem algo que poucos peixes dão, um grupo colorido nadando em água aberta, ao custo de um aquário grande e de alimentação frequente.",
+      "care": "A maioria das espécies é indicada para quem tem um aquário de recife estável e maduro a partir de 400 litros, com água livre no meio e tocas nas rochas para se abrigar; as espécies maiores pedem mais. Quase todos os exemplares à venda são selvagens. O grupo habitual é um macho com várias fêmeas, colocados juntos ou as fêmeas primeiro; dois machos num aquário pequeno brigam. As espécies de águas profundas chegam mais frágeis e se adaptam melhor com luz mais fraca no início. Alimentação insuficiente é o que mais dá errado: anthias alimentados uma vez por dia definham aos poucos. Tampe o aquário, porque eles pulam quando são perseguidos ou se assustam.",
+      "feeding": "Planctívoros que vão melhor com três a cinco refeições pequenas por dia: mysis descongelado, artêmia enriquecida, copépodes e misturas congeladas finas, além de ração pequena em grânulos e flocos quando passam a aceitar. Um alimentador automático ou um refúgio com copépodes ajuda entre as refeições. Peixes recém-importados costumam chegar magros e no início podem aceitar só copépodes vivos ou congelados.",
+      "behaviour": "Pacíficos com outros peixes e seguros com corais e invertebrados. Os grupos mantêm uma hierarquia, com o macho se exibindo para as fêmeas e perseguindo machos rivais. Desovam ao entardecer em água aberta, mas a reprodução em aquários domésticos não está estabelecida."
+    }
+  },
+  "media": [
+    {
+      "id": "pseudanthias-sp-hero-01",
+      "role": "hero",
+      "file": "media/pseudanthias-sp/hero-01-06b3d886.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Four Pseudanthias species in reef aquariums: lyretail, huchtii, squareback and red-belted anthias.",
+        "pt-BR": "Quatro espécies de Pseudanthias em aquários marinhos: anthias squamipinnis, huchtii, pleurotaenia e rubrizonatus."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "mosaic-of-heroes-v1",
+        "generated_at": "2026-12-08",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
