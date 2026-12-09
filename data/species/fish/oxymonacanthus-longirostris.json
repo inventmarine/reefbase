@@ -1,0 +1,110 @@
+{
+  "id": "oxymonacanthus-longirostris",
+  "profile": "curated",
+  "scientific_name": "Oxymonacanthus longirostris",
+  "authority": "(Bloch & Schneider, 1801)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Harlequin Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Longnose Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Beaked Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orangespotted Filefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 220063,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Oxymonacanthus"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_sps",
+      "nips_corals"
+    ],
+    "diet": [
+      "corallivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orange Spotted Filefish"
+      ],
+      "summary": "Coral-eating specialist that feeds on Acropora polyps; most die in captivity, and it destroys the corals of an SPS tank.",
+      "description": "This filefish eats almost nothing but the polyps of Acropora corals, nipping them one by one throughout the day. It is so tied to its food that it even smells like it: a 2015 study in Proceedings of the Royal Society B found that fish fed Acropora take on the coral's chemical scent, which helps them hide from predators that hunt by smell. In the wild it lives in clear lagoons and on seaward reefs from East Africa to Samoa, north to the Ryukyu Islands and south to the Great Barrier Reef, New Caledonia and Tonga, down to about 30 metres. Pairs stay together, and they lay their eggs near the base of dead coral, often on clumps of algae. Because it depends on live Acropora, it suffers when corals bleach and die, and the IUCN lists it as Vulnerable. In the Red Sea it is replaced by its close relative Oxymonacanthus halli, with which it is easily confused.",
+      "care": "Only for specialists. Most specimens starve in captivity even with good care, because many never accept anything but live coral. It is not reef-safe: in an SPS tank it eats the Acropora it depends on. A suitable setup is a mature species tank of 200 litres or more, calm and with gentle flow, where Acropora fragments are provided as food and replaced as they are grazed, while the fish is trained onto frozen foods. Every specimen sold is wild-collected. Keep one fish or a pair, with only calm tank mates that do not compete for food. Only buy a fish already seen eating frozen food, and check its body condition every week.",
+      "feeding": "In nature it feeds on Acropora polyps all day. In the aquarium, offer several small meals a day of thawed mysis, enriched brine shrimp and finely chopped seafood, and live brine shrimp if it ignores frozen food. Smearing frozen food onto a piece of Acropora skeleton can help. Keep live Acropora available until it feeds well on prepared food, and watch for a pinched belly, which means it is not eating enough.",
+      "behaviour": "Peaceful and timid. In the wild it lives in pairs or small groups, and pairs are monogamous. It may chase other filefish. Captive breeding has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Filefish de pintas laranja"
+      ],
+      "summary": "Especialista em comer corais, vive dos pólipos de Acropora; a maioria morre em cativeiro, e ele destrói os corais de um reef de SPS.",
+      "description": "Esse filefish come quase só os pólipos de corais Acropora, beliscando um a um ao longo do dia. É tão ligado ao seu alimento que fica até com o cheiro dele: um estudo de 2015 na Proceedings of the Royal Society B mostrou que peixes alimentados com Acropora passam a ter o odor químico do coral, o que os ajuda a se esconder de predadores que caçam pelo olfato. Na natureza vive em lagoas de água clara e em recifes externos, da África Oriental a Samoa, chegando às ilhas Ryukyu, à Grande Barreira de Corais, à Nova Caledônia e a Tonga, até uns 30 metros. Os casais ficam juntos e põem os ovos perto da base de corais mortos, muitas vezes sobre tufos de algas. Como depende de Acropora viva, sofre quando os corais branqueiam e morrem, e a IUCN o classifica como Vulnerável. No mar Vermelho é substituído pelo parente próximo Oxymonacanthus halli, com quem é facilmente confundido.",
+      "care": "Só para especialistas. A maioria dos exemplares morre de fome em cativeiro mesmo com bons cuidados, porque muitos nunca aceitam nada além de coral vivo. Não é seguro para reef: num aquário de SPS ele come as Acropora de que depende. O mais adequado é um aquário maduro só para a espécie, de 200 litros ou mais, calmo e com correnteza suave, onde frags de Acropora são oferecidos como alimento e repostos conforme são comidos, enquanto o peixe é treinado a aceitar congelados. Todos os exemplares à venda são selvagens. Mantenha um peixe ou um casal, só com companheiros calmos que não disputem comida. Só compre um peixe que você já viu comendo congelado e confira a condição do corpo toda semana.",
+      "feeding": "Na natureza come pólipos de Acropora o dia inteiro. No aquário, ofereça várias refeições pequenas por dia de mysis, artêmia enriquecida e frutos do mar bem picados, e artêmia viva se ele recusar congelados. Espalhar o alimento congelado num pedaço de esqueleto de Acropora pode ajudar. Mantenha Acropora viva à disposição até que ele coma bem a comida preparada e fique atento à barriga funda, sinal de que não está comendo o suficiente.",
+      "behaviour": "Pacífico e tímido. Na natureza vive em casais ou pequenos grupos, e os casais são monogâmicos. Pode perseguir outros filefish. A reprodução em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

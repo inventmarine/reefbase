@@ -1,0 +1,109 @@
+{
+  "id": "dendrochirus-brachypterus",
+  "profile": "curated",
+  "scientific_name": "Neochirus brachyptera",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Scorpaenidae",
+  "synonyms": [
+    "Dendrochirus brachypterus"
+  ],
+  "other_names": [
+    {
+      "name": "Dwarf Lionfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Shortfin Lionfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-leão-anão",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Dendrochirus brachypterus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 1871495,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Neochirus"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fuzzy Dwarf Lionfish"
+      ],
+      "summary": "Small venomous lionfish that perches on rock and sponges. Suits a modest predator tank, but eats small fish and shrimp.",
+      "description": "A small lionfish of shallow reef flats and lagoons, where it sits among weed-covered rocks on sand and often perches on sponges. Young fish sometimes gather in groups of around ten on isolated coral heads, and adults form distinct pairs. It lives from India and Sri Lanka east to Tonga and north to Japan, from 2 m down to about 80 m, and hunts small crustaceans at night. For keepers its size is the main appeal: it is a lionfish that fits a tank of modest size, and it tends to become tame and comes to the glass when its keeper approaches. Recent revisions of the lionfish group moved it from Dendrochirus to the genus Neochirus, but it is still sold as Dendrochirus brachypterus. Its spines are venomous. It is often confused with the zebra lionfish.",
+      "care": "Suits a keeper with some experience who wants a small predator. One fish needs at least 150 litres with rockwork to perch on and caves to hide in. Every specimen sold is wild-collected. Shrimp, small crabs and small fish are prey, and fin-nipping fish are poor tankmates. The step that most often fails is getting a new fish to eat dead food. Always know where it sits before reaching into the tank. A sting is treated by soaking the area in water as hot as can be tolerated without scalding and then seeing a doctor. A male and female can be kept as a pair in a larger tank.",
+      "feeding": "Feed live marine shrimp at first, then thawed frozen mysis, krill and chopped shrimp on a feeding stick, close to where it rests. Juveniles eat once a day; adults every second or third day, since overfeeding leads to fatty liver disease. Do not use live freshwater feeder fish.",
+      "behaviour": "Calm and slow, and active mostly at dusk and at night. It lies in wait on rock rather than chasing prey. Adults form pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-leão-anão fuzzy"
+      ],
+      "summary": "Peixe-leão pequeno e venenoso que fica pousado em rochas e esponjas. Cabe num aquário modesto, mas come peixinhos e camarões.",
+      "description": "Um peixe-leão pequeno de platôs recifais e lagunas rasas, onde fica entre rochas cobertas de algas sobre areia e muitas vezes pousado em esponjas. Os jovens às vezes se juntam em grupos de uns dez sobre cabeços de coral isolados, e os adultos formam casais bem definidos. Vive da Índia e do Sri Lanka até Tonga e, ao norte, até o Japão, de 2 m a cerca de 80 m de profundidade, e caça pequenos crustáceos à noite. Para o aquarista o tamanho é o grande atrativo: é um peixe-leão que cabe num aquário de porte modesto, e costuma ficar manso e vir até o vidro quando o dono se aproxima. Revisões recentes do grupo dos peixes-leão o passaram de Dendrochirus para o gênero Neochirus, mas ele continua sendo vendido como Dendrochirus brachypterus. Os espinhos são venenosos. É frequentemente confundido com o peixe-leão-zebra.",
+      "care": "Indicado para quem já tem alguma experiência e quer um predador pequeno. Um peixe precisa de pelo menos 150 litros, com rochas para pousar e tocas para se esconder. Todos os exemplares à venda são coletados na natureza. Camarões, caranguejos pequenos e peixinhos são presas, e peixes que mordiscam nadadeiras não são bons companheiros. A etapa que mais falha é fazer o peixe novo aceitar alimento morto. Saiba sempre onde ele está antes de pôr a mão no aquário. Em caso de ferroada, mergulhe o local em água tão quente quanto se possa suportar, sem escaldar, e procure atendimento médico. Um macho e uma fêmea podem ser mantidos como casal num aquário maior.",
+      "feeding": "No início ofereça camarão marinho vivo; depois, mysis, krill e camarão picado congelados e descongelados, num palito de alimentação, perto de onde ele descansa. Jovens comem uma vez por dia; adultos, a cada dois ou três dias, porque o excesso de comida causa fígado gorduroso. Não use peixes vivos de água doce.",
+      "behaviour": "Calmo e lento, ativo sobretudo ao entardecer e à noite. Espera a presa pousado na rocha em vez de persegui-la. Os adultos formam casais."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

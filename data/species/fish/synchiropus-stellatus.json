@@ -1,0 +1,99 @@
+{
+  "id": "synchiropus-stellatus",
+  "profile": "curated",
+  "scientific_name": "Synchiropus stellatus",
+  "authority": "Smith, 1963",
+  "rank": "species",
+  "family": "Callionymidae",
+  "worms_aphia_id": 219787,
+  "other_names": [
+    {
+      "name": "Starry Dragonet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Stellate Dragonet",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Synchiropus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 7.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Scooter Dragonet"
+      ],
+      "summary": "Small, peaceful Indian Ocean dragonet that hops over rubble hunting copepods. Needs a mature tank; captive-bred fish take prepared food.",
+      "description": "An Indian Ocean dragonet: unlike the mandarins and scooters of the western Pacific, it ranges from East Africa and the islands of the western Indian Ocean, such as the Seychelles, Mauritius and Réunion, east to Sumatra. It lives on rubble and algae-covered rock on sheltered coastal reefs, mostly between 10 and 20 metres. Like other dragonets it is scaleless and spends the day hopping over the bottom, picking off copepods, amphipods and other tiny crustaceans. Hatcheries have bred it since 2016, and captive-bred juveniles are raised on prepared food. It is most often confused with the scooter blenny (Neosynchiropus ocellatus) and the ruby red dragonet (Synchiropus sycorax).",
+      "care": "Suits a keeper with a reef that has run for several months, with live rock, an open sand bed and a healthy copepod population, in 150 litres or more. Captive-bred fish that already take frozen food and pellets are the safer choice; wild fish often need live pods at first, and the usual failure is slow starvation that shows as a pinched belly. Keep one male, alone or with one or more females. Avoid other dragonets and fast pod-eating fish such as larger wrasses, except in a big system full of pods.",
+      "feeding": "Eats copepods and other tiny crustaceans through the day. Add live or enriched brine shrimp, frozen copepod blends, small mysis and fine frozen foods two to four times a day, offered near the bottom close to the fish. Captive-bred fish usually take small sinking pellets as well.",
+      "behaviour": "Peaceful towards other fish, corals and invertebrates. Males raise their first dorsal fin at rivals and fight other males, while a male lives peacefully with females. Pairs court near dusk and rise off the bottom together to spawn."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Red Scooter Dragonet"
+      ],
+      "summary": "Dragonet pequeno e pacífico do oceano Índico que anda aos pulinhos caçando copépodes. Pede aquário maduro; os de cativeiro aceitam ração.",
+      "description": "Um dragonet do oceano Índico: ao contrário dos mandarins e dos scooters do Pacífico ocidental, ele ocorre da África Oriental e das ilhas do oeste do Índico, como Seychelles, Maurício e Reunião, até Sumatra. Vive sobre cascalho e rochas cobertas de algas em recifes costeiros abrigados, em geral entre 10 e 20 metros. Como os outros dragonets, não tem escamas e passa o dia avançando aos pulinhos pelo fundo, catando copépodes, anfípodes e outros crustáceos minúsculos. É criado em laboratório desde 2016, e os juvenis de cativeiro já crescem comendo alimento pronto. É confundido principalmente com o scooter blenny (Neosynchiropus ocellatus) e com o ruby red dragonet (Synchiropus sycorax).",
+      "care": "Para quem tem um reef montado há alguns meses, com rocha viva, fundo de areia aberto e uma boa população de copépodes, a partir de 150 litros. Os criados em cativeiro que já comem congelados e ração são a escolha mais segura; os selvagens muitas vezes precisam de copépodes vivos no começo, e o erro mais comum é a morte lenta por fome, que aparece como barriga murcha. Mantenha um macho, sozinho ou com uma ou mais fêmeas. Evite outros dragonets e peixes rápidos que comem copépodes, como bodiões maiores, a não ser em aquários grandes e ricos em microfauna.",
+      "feeding": "Come copépodes e outros crustáceos minúsculos ao longo do dia. Ofereça também artêmia viva ou enriquecida, misturas congeladas de copépodes, mysis pequeno e congelados finos de duas a quatro vezes ao dia, perto do fundo e do peixe. Os de cativeiro costumam aceitar também ração pequena que afunda.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O macho ergue a primeira nadadeira dorsal diante de rivais e briga com outros machos, mas convive em paz com fêmeas. Ao entardecer o casal faz a corte e sobe junto do fundo para desovar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
