@@ -133,5 +133,25 @@
       "colour": "Cabeças grossas e carnudas cinza, marrons, verdes, vermelhas ou rosa, lisas ou com bordas contrastantes em volta das bocas ou ao longo dos vales."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lobophyllia-hemprichii-hero-01",
+      "role": "hero",
+      "file": "media/lobophyllia-hemprichii/hero-01-51542f3d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Lobophyllia hemprichii coral in a reef aquarium.",
+        "pt-BR": "Coral Lobophyllia hemprichii em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -78,5 +78,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Anda quase o tempo todo sobre areia e rocha, muitas vezes meio enterrada. É hermafrodita, e casais acasalam e desovam com frequência no aquário, mas a criação das larvas teve pouco sucesso."
     }
   },
+  "media": [
+    {
+      "id": "chelidonura-varians-hero-01",
+      "role": "hero",
+      "file": "media/chelidonura-varians/hero-01-c1e4cc5e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A black headshield slug with blue lines moves over sand.",
+        "pt-BR": "Uma lesma-do-mar preta com linhas azuis se desloca sobre a areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

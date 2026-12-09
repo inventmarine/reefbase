@@ -105,5 +105,25 @@
       "colour": "Troncos e pólipos de azul a roxo; azul-claro sob luz intensa, roxo e azul sob luz mais fraca."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cespitularia-sp-hero-01",
+      "role": "hero",
+      "file": "media/cespitularia-sp/hero-01-0a34c255.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Cespitularia coral in a reef aquarium.",
+        "pt-BR": "Coral Cespitularia em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

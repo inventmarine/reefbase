@@ -125,5 +125,25 @@
       "colour": "Pólipos grandes e redondos marrom-escuros, vermelho-ferrugem ou verdes; no comércio também laranja e vermelhos, muitas vezes com centro mais claro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "acanthastrea-rotundoflora-hero-01",
+      "role": "hero",
+      "file": "media/acanthastrea-rotundoflora/hero-01-78ff61f6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Acanthastrea rotundoflora coral in a reef aquarium.",
+        "pt-BR": "Coral Acanthastrea rotundoflora em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -122,5 +122,25 @@
       "colour": "Tecido creme a verde-opaco coberto de pequenos cones; no aquário muitas vezes verde, com pólipos verde-escuros ou verde mais vivo."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "hydnophora-exesa-hero-01",
+      "role": "hero",
+      "file": "media/hydnophora-exesa/hero-01-5a1129d1.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Encrusting Horn Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Hydnophora exesa em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

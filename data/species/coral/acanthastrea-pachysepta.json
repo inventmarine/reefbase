@@ -131,5 +131,25 @@
       "colour": "Pólipos grossos e carnudos, verde-escuros ou cinza na natureza; no comércio muitas vezes laranja, vermelhos ou roxos, com bordas contrastantes."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "acanthastrea-pachysepta-hero-01",
+      "role": "hero",
+      "file": "media/acanthastrea-pachysepta/hero-01-4fa7fd64.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Acanthastrea pachysepta coral in a reef aquarium.",
+        "pt-BR": "Coral Acanthastrea pachysepta em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

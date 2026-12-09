@@ -119,6 +119,25 @@
       "colour": "Coroas em espiral, aos pares, azuis, vermelhas, laranja, amarelas, brancas ou mescladas, numa cabeça de coral Porites marrom a creme."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "spirobranchus-giganteus-hero-01",
+      "role": "hero",
+      "file": "media/spirobranchus-giganteus/hero-01-b7d36657.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Christmas Tree Rock in a reef aquarium.",
+        "pt-BR": "Rocha árvore-de-natal em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

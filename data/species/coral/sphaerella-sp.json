@@ -100,5 +100,25 @@
       "colour": "Tronco e galhos caídos marrons, bege ou cinza, com pólipos da mesma cor."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sphaerella-sp-hero-01",
+      "role": "hero",
+      "file": "media/sphaerella-sp/hero-01-41cd9833.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Christmas Tree Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Coral árvore de Natal em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

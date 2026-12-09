@@ -120,5 +120,25 @@
       "colour": "Mantos carnudos e lisos verde-claros, creme ou cinza, às vezes com bordas mais claras."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nemanzophyllia-turbida-hero-01",
+      "role": "hero",
+      "file": "media/nemanzophyllia-turbida/hero-01-610a2bd5.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Fox Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Fox Coral em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -134,5 +134,25 @@
       "colour": "Tecido cinza, verde ou marrom com coralitos redondos de centro em cor contrastante; muitas vezes colônias verdes com centro vermelho ou marrom."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "favia-speciosa-hero-01",
+      "role": "hero",
+      "file": "media/favia-speciosa/hero-01-0dbd79ce.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dipsastraea speciosa coral in a reef aquarium.",
+        "pt-BR": "Coral Dipsastraea speciosa em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

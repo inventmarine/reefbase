@@ -105,5 +105,25 @@
       "colour": "Centro dos pólipos e troncos em azul intenso, com as pínulas dos tentáculos em verde-jade."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sympodium-sp-hero-01",
+      "role": "hero",
+      "file": "media/sympodium-sp/hero-01-0f98629b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Sympodium coral in a reef aquarium.",
+        "pt-BR": "Coral Sympodium em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

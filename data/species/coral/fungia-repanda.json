@@ -117,6 +117,25 @@
       "colour": "Em geral disco marrom pontilhado de tentáculos mais claros; no comércio há peças verdes, roxas ou laranja, muitas com pontas de outra cor."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "fungia-repanda-hero-01",
+      "role": "hero",
+      "file": "media/fungia-repanda/hero-01-ca70cf9b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Short Tentacle Plate Coral in a reef aquarium.",
+        "pt-BR": "Fungia de tentáculo curto em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

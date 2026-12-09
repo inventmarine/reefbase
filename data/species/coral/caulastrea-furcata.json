@@ -133,5 +133,25 @@
       "colour": "Tubos marrons ou verdes com pólipos carnudos verdes, azul-esverdeados ou amarelos, muitas vezes de centro claro ou contrastante; há formas verde-neon."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "caulastrea-furcata-hero-01",
+      "role": "hero",
+      "file": "media/caulastrea-furcata/hero-01-29bd855f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Candy Cane Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Candy Cane em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

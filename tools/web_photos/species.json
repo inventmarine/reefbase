@@ -10524,6 +10524,134 @@
     "melanocephalu"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "octopus-joubini",
+   "base": "Octopus joubini Atlantic Pygmy Octopus",
+   "colour_term": "atlantic pygmy octopus",
+   "match": [
+    "atlantic pygmy octopus",
+    "octopus",
+    "octopus joubini"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "euprymna-tasmanica",
+   "base": "Euprymna tasmanica Bobtail Squid",
+   "colour_term": "bobtail squid",
+   "match": [
+    "bobtail squid",
+    "euprymna",
+    "euprymna tasmanica"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "octopus-cyanea",
+   "base": "Octopus cyanea Day Octopus",
+   "colour_term": "day octopus",
+   "match": [
+    "day octopus",
+    "octopus",
+    "octopus cyanea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dolabella-auricularia",
+   "base": "Dolabella auricularia Dolabella Sea Hare",
+   "colour_term": "dolabella sea hare",
+   "match": [
+    "dolabella",
+    "dolabella auricularia",
+    "dolabella sea hare"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "elysia-sp",
+   "base": "Elysia Lettuce Sea Slug",
+   "colour_term": "lettuce sea slug",
+   "match": [
+    "elysia",
+    "lettuce sea slug"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "octopus-sp",
+   "base": "Octopus Octopus",
+   "colour_term": "octopus",
+   "match": [
+    "octopus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sepioloidea-lineolata",
+   "base": "Sepioloidea lineolata Striped Pyjama Squid",
+   "colour_term": "striped pyjama squid",
+   "match": [
+    "sepioloidea",
+    "sepioloidea lineolata",
+    "striped pyjama squid"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "aplysia-parvula",
+   "base": "Aplysia parvula Pygmy Sea Hare",
+   "colour_term": "pygmy sea hare",
+   "match": [
+    "aplysia",
+    "aplysia parvula",
+    "pygmy sea hare"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "aplysia-sp",
+   "base": "Aplysia Sea Hare",
+   "colour_term": "sea hare",
+   "match": [
+    "aplysia",
+    "sea hare"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hexabranchus-sanguineus",
+   "base": "Hexabranchus sanguineus Spanish Dancer",
+   "colour_term": "spanish dancer",
+   "match": [
+    "hexabranchus",
+    "hexabranchus sanguineus",
+    "spanish dancer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "phyllidia-varicosa",
+   "base": "Phyllidia varicosa Warty Nudibranch",
+   "colour_term": "warty nudibranch",
+   "match": [
+    "phyllidia",
+    "phyllidia varicosa",
+    "warty nudibranch"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "aplysia-dactylomela",
+   "base": "Aplysia dactylomela Spotted Sea Hare",
+   "colour_term": "spotted sea hare",
+   "match": [
+    "aplysia",
+    "aplysia dactylomela",
+    "spotted sea hare"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

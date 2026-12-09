@@ -125,5 +125,25 @@
       "colour": "Cinza ou marrom na natureza; peças de aquário muitas vezes verdes, com pólipos bege a verde-acinzentados e borda de crescimento mais clara."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "turbinaria-peltata-hero-01",
+      "role": "hero",
+      "file": "media/turbinaria-peltata/hero-01-916d0c24.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pagoda Cup Coral in a reef aquarium.",
+        "pt-BR": "Turbinaria peltata em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -130,5 +130,25 @@
       "colour": "Paredes e vales em cores contrastantes: paredes verdes, marrons, cinza ou roxas com vales verdes, azuis ou creme; muitas formas de cor."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "platygyra-sp-hero-01",
+      "role": "hero",
+      "file": "media/platygyra-sp/hero-01-79674fad.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Platygyra coral in a reef aquarium.",
+        "pt-BR": "Coral Platygyra em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

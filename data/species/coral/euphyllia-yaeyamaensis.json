@@ -108,5 +108,25 @@
       "colour": "Tentáculos curtos e carnudos cinza-arroxeados ou cinza-esverdeados, às vezes translúcidos, com pontas arredondadas claras."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "euphyllia-yaeyamaensis-hero-01",
+      "role": "hero",
+      "file": "media/euphyllia-yaeyamaensis/hero-01-f83a9fad.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Thick Branched Frogspawn coral in a reef aquarium.",
+        "pt-BR": "Coral Frogspawn de galho grosso em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

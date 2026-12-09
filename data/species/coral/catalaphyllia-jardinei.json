@@ -125,5 +125,25 @@
       "colour": "Tentáculos longos cinza-esverdeados a marrons com pontas rosa, roxas ou brancas, em volta de um disco oral verde listrado; há formas douradas e laranja."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "catalaphyllia-jardinei-hero-01",
+      "role": "hero",
+      "file": "media/catalaphyllia-jardinei/hero-01-58ce7f51.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Elegance Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Elegance em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
