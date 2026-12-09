@@ -111,6 +111,25 @@
       "behaviour": "Anda em arrancadas curtas de um esconderijo a outro e passa o dia perto das rochas. Persegue outros anjos anões e peixes de formato parecido, e dois machos não se toleram. Na natureza, um macho mantém várias fêmeas organizadas por tamanho; no aquário, um casal só dá certo quando os peixes têm tamanhos bem diferentes e entram juntos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "centropyge-bicolor-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-bicolor/hero-01-54ed6433.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bicolor Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo bicolor nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

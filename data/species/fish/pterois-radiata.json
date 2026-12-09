@@ -1,0 +1,132 @@
+{
+  "id": "pterois-radiata",
+  "profile": "curated",
+  "scientific_name": "Pteropterus radiatus",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Scorpaenidae",
+  "synonyms": [
+    "Pterois radiata"
+  ],
+  "other_names": [
+    {
+      "name": "Clearfin Lionfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tailbar Lionfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Radial Firefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pterois radiata",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 401019,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pteropterus"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 22,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Radiata Lionfish"
+      ],
+      "summary": "Venomous lionfish that feeds almost only on shrimp and crabs. For a predator tank; it eats any small crustacean it finds.",
+      "description": "Unlike most lionfish, this one is a crustacean specialist: in the wild it feeds on small crabs and shrimp rather than fish. It is an uncommon fish of rocky reefs and seems to avoid areas of stony coral. By day it shelters under ledges, in narrow crevices in the surge zone or in small caves along rock walls, and it hunts at night. It ranges from the Red Sea and South Africa to the Society Islands, north to the Ryukyu Islands and south to New Caledonia, in water from 1 to 30 m deep. For keepers this diet is both the appeal and the difficulty: it is a medium-sized lionfish whose natural prey is crustaceans rather than fish, but it can be hard to get feeding. Recent revisions of the lionfish group moved it from Pterois to the genus Pteropterus, but it is still sold as Pterois radiata. Its spines are venomous. It is often confused with the antennata lionfish.",
+      "care": "Suits a keeper with some experience who can put time into feeding. An adult needs at least 250 litres with caves, ledges and crevices. Every specimen sold is wild-collected. Shrimp, crabs and other small crustaceans in the tank will be eaten, and small fish are not safe either. Choose calm tankmates that cannot be swallowed and do not nip fins. The thing that most often goes wrong is a fish that never accepts non-living food and slowly starves. Work carefully around its hiding places. A sting is treated by soaking the area in water as hot as can be tolerated without scalding and then seeing a doctor. Keep one per tank.",
+      "feeding": "Offer crustacean foods: live marine shrimp at first, then thawed frozen mysis, krill and chopped shrimp from a feeding stick, in dim light. It often ignores fish flesh. Feed juveniles daily and adults every second day, and check that it is really eating. Do not use live freshwater feeder fish.",
+      "behaviour": "Shy by day and active at night. It ignores fish it cannot swallow and is usually peaceful toward other fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-leão radiata"
+      ],
+      "summary": "Peixe-leão venenoso que come quase só camarões e caranguejos. Para aquário de predadores; come todo crustáceo pequeno que encontrar.",
+      "description": "Ao contrário da maioria dos peixes-leão, este é especialista em crustáceos: na natureza come pequenos caranguejos e camarões, não peixes. É pouco comum, vive em recifes rochosos e parece evitar as áreas de corais duros. De dia se abriga sob saliências, em fendas estreitas na zona de arrebentação ou em pequenas tocas nos paredões, e caça à noite. Vai do Mar Vermelho e da África do Sul às ilhas da Sociedade, ao norte até as ilhas Ryukyu e ao sul até a Nova Caledônia, entre 1 e 30 m de profundidade. Para o aquarista essa dieta é ao mesmo tempo o atrativo e a dificuldade: é um peixe-leão de porte médio cuja presa natural são crustáceos, não peixes, mas pode ser difícil de fazer comer. Revisões recentes do grupo dos peixes-leão o passaram de Pterois para o gênero Pteropterus, mas ele continua sendo vendido como Pterois radiata. Os espinhos são venenosos. É frequentemente confundido com o peixe-leão antennata.",
+      "care": "Para quem já tem alguma experiência e tem tempo para cuidar da alimentação. Um adulto precisa de pelo menos 250 litros, com tocas, saliências e fendas. Todos os exemplares à venda são coletados na natureza. Camarões, caranguejos e outros crustáceos pequenos do aquário serão comidos, e peixes pequenos também não estão seguros. Escolha companheiros calmos, que não caibam na boca e não mordisquem nadadeiras. O problema mais comum é um peixe que nunca aceita alimento morto e definha aos poucos. Tenha cuidado perto dos esconderijos. Em caso de ferroada, mergulhe o local em água tão quente quanto se possa suportar, sem escaldar, e procure atendimento médico. Mantenha um por aquário.",
+      "feeding": "Ofereça alimentos de crustáceos: camarão marinho vivo no início e depois mysis, krill e camarão picado congelados e descongelados, num palito de alimentação e com pouca luz. Muitas vezes ignora carne de peixe. Jovens comem todo dia; adultos, a cada dois dias. Confira se ele está mesmo comendo. Não use peixes vivos de água doce.",
+      "behaviour": "Tímido de dia e ativo à noite. Ignora os peixes que não consegue engolir e costuma ser tranquilo com os outros peixes."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pterois-radiata-hero-01",
+      "role": "hero",
+      "file": "media/pterois-radiata/hero-01-db9d4ffb.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Radiata Lionfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-leão radiata nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

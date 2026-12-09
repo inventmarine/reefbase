@@ -108,5 +108,25 @@
       "behaviour": "Solitária e territorial. Toma uma rocha ou toca perto do fundo e persegue os peixes que chegam perto, cada vez mais à medida que amadurece. Não faz mal a corais nem a invertebrados ornamentais e não mexe na rocha. Como nas outras donzelas, o macho guarda e ventila os ovos que a fêmea deposita numa superfície dura dentro do território dele."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chrysiptera-tricincta-hero-01",
+      "role": "hero",
+      "file": "media/chrysiptera-tricincta/hero-01-f53882f3.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Tuxedo Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela tuxedo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

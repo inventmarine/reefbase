@@ -1,0 +1,103 @@
+{
+  "id": "sepioloidea-lineolata",
+  "profile": "curated",
+  "scientific_name": "Sepioloidea lineolata",
+  "authority": "(Quoy & Gaimard, 1832)",
+  "rank": "species",
+  "family": "Sepiadariidae",
+  "other_names": [
+    {
+      "name": "Pajama Squid",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Striped Dumpling Squid",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 342394,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Sepiolida",
+    "genus": "Sepioloidea"
+  },
+  "group": "invertebrate",
+  "subgroup": "cephalopod",
+  "native_range": [
+    "western_pacific",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 18,
+        "max": 24
+      }
+    },
+    "features": [
+      "species_only",
+      "sand_bed",
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "burrower"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Striped Pyjama Squid"
+      ],
+      "summary": "Small striped squid from southern Australia that spends the day buried in sand. Bred in public aquariums; needs cool water, live food and a species tank.",
+      "description": "For most of the day this squid sits buried in sand with only the top of its head and its eyes showing, flicking grains over its body to stay hidden, then comes out to ambush shrimp and small fish. When attacked it can release ink and also ooze a toxic slime from glands on its underside. It is neither a true squid nor a cuttlefish but a bottletail squid, endemic to Australia, where it lives on sand and silt from the southwest around the south coast and up part of the east coast. A public aquarium in California closed its life cycle and reared several generations, finding it calmer in groups and more tolerant of temperature than most cephalopods. Its relatives include the bobtail squids, such as the southern dumpling squid, Euprymna tasmanica.",
+      "care": "Suits an experienced cephalopod keeper with a cool species tank. Around 75 litres with a bed of fine sand is enough for one or a few, kept at 18 to 24 °C, which in most homes means a chiller. Animals in the hobby are wild-collected in Australia; captive-bred ones are mostly shared between public aquariums. Feeding is what most often goes wrong, since it hunts moving prey and needs a steady supply of live shrimp or mysis unless it learns to take thawed food. It does not tolerate copper. Several can share a tank, as they are not aggressive toward each other even when crowded, but any shrimp or small fish will be eaten. It lives about a year, rarely longer than 15 months.",
+      "feeding": "An ambush predator of shrimp, other small crustaceans and small fish. Offer live mysis, amphipods or small shrimp every day, ideally in the evening. Some individuals learn to take thawed mysis from a feeding stick, which makes them much easier to keep.",
+      "behaviour": "Spends the day buried and becomes active after dark. It is peaceful toward its own kind, so a small group works, but it eats any shrimp or tiny fish. Like other cephalopods it has a venomous bite for subduing prey. In captivity it mates and lays eggs throughout adult life, and the young have been raised to adulthood in public aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sepioloidea lineolata"
+      ],
+      "summary": "Lula pequena e listrada do sul da Austrália que passa o dia na areia. Criada em aquários públicos; precisa de água fria, alimento vivo e aquário próprio.",
+      "description": "Durante a maior parte do dia esta lula fica enterrada na areia, só com o alto da cabeça e os olhos de fora, jogando grãos sobre o corpo para continuar escondida, e depois sai para emboscar camarões e peixes pequenos. Quando atacada pode soltar tinta e também liberar um muco tóxico por glândulas na parte de baixo do corpo. Não é uma lula verdadeira nem uma sépia, e sim uma lula da família Sepiadariidae, endêmica da Austrália, onde vive em fundos de areia e lodo do sudoeste, ao longo da costa sul e em parte da costa leste. Um aquário público da Califórnia fechou o ciclo de vida da espécie e criou várias gerações, e descobriu que ela é mais tranquila em grupo e mais tolerante à temperatura que a maioria dos cefalópodes. Entre as parentes estão as lulas-bobtail, como Euprymna tasmanica.",
+      "care": "Indicada para quem já tem experiência com cefalópodes e um aquário exclusivo de água fria. Cerca de 75 litros com uma camada de areia fina bastam para um ou poucos animais, mantidos entre 18 e 24 °C, o que na maioria das casas exige chiller. Os animais do hobby são coletados na natureza, na Austrália; os criados em cativeiro circulam sobretudo entre aquários públicos. A alimentação é o que mais dá errado, porque ela caça presas em movimento e precisa de um suprimento constante de camarões ou misidáceos vivos, a não ser que aprenda a aceitar comida descongelada. Não tolera cobre. Vários podem dividir o aquário, pois não são agressivos entre si nem quando apertados, mas qualquer camarão ou peixinho será comido. Vive cerca de um ano, raramente mais de 15 meses.",
+      "feeding": "Predadora de emboscada de camarões, outros pequenos crustáceos e peixes pequenos. Ofereça misidáceos, anfípodes ou camarõezinhos vivos todos os dias, de preferência à noitinha. Alguns exemplares aprendem a pegar misidáceos descongelados numa vareta, o que facilita muito a manutenção.",
+      "behaviour": "Passa o dia enterrada e fica ativa depois que escurece. É pacífica com a própria espécie, então um pequeno grupo funciona, mas come qualquer camarão ou peixinho. Como outros cefalópodes, tem mordida venenosa para dominar as presas. Em cativeiro acasala e desova durante toda a vida adulta, e os filhotes já foram criados até a idade adulta em aquários públicos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

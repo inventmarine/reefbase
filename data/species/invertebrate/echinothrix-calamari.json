@@ -1,0 +1,111 @@
+{
+  "id": "echinothrix-calamari",
+  "profile": "curated",
+  "scientific_name": "Echinothrix calamaris",
+  "authority": "(Pallas, 1774)",
+  "rank": "species",
+  "family": "Diadematidae",
+  "synonyms": [
+    "Echinothrix calamari"
+  ],
+  "other_names": [
+    {
+      "name": "Banded Sea Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Double-spined Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hatpin Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Echinothrix calamari",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 213377,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Diadematoida",
+    "genus": "Echinothrix"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Banded Longspine Urchin"
+      ],
+      "summary": "Night-grazing long-spined urchin whose short secondary spines carry a painful venom. For a large reef with sturdy rock and an algae supply.",
+      "description": "This urchin carries two kinds of armour: long, hollow, often banded primary spines, and clusters of short, fine secondary spines between them that are venomous and slip easily into skin, causing a burning pain. It is the long-spined urchin divers meet most often on Hawaiian reefs, and it ranges across the Indo-Pacific from the Red Sea and East Africa to French Polynesia, wedged into crevices by day and scraping algae from the reef at night. Juvenile cardinalfish hide among its spines, commensal shrimps cling to them, and in Hawaii a small crab, Echinoecus pentagonus, often lives on it. Reef keepers buy it as a large grazer that fish leave alone. The trade name Echinothrix calamari is a misspelling of the species name. It is commonly confused with Echinothrix diadema and the Diadema urchins.",
+      "care": "For an experienced keeper with a reef of 300 litres or more, stable rockwork and enough algae. Every specimen sold is wild-collected. The spines are fragile and venomous, so move it only with a container and work in the tank with care. It does not tolerate copper, high nitrate or swings in salinity; dropping spines mean the water or the food supply is failing. Glue frags down, since it wedges itself into gaps at night. One per tank.",
+      "feeding": "Grazes algae from rock at night. When natural algae run low, give nori on a clip or wedged in the rock near its daytime hole.",
+      "behaviour": "Peaceful but turns its spines toward anything that approaches. It hides in a crevice by day and roams at night. Small fish such as cardinalfish may shelter in its spines. Triggerfish and large puffers prey on urchins."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Banded Longspine Urchin"
+      ],
+      "summary": "Ouriço de espinhos longos que pasta à noite; os espinhos secundários curtos têm veneno doloroso. Para aquário grande, com rocha firme e alga.",
+      "description": "Este ouriço tem duas armaduras: espinhos primários longos, ocos e muitas vezes listrados, e entre eles tufos de espinhos secundários curtos e finos, venenosos, que entram fácil na pele e causam uma dor de queimação. É o ouriço de espinhos longos que os mergulhadores mais encontram nos recifes do Havaí, e ocorre em todo o Indo-Pacífico, do Mar Vermelho e da África Oriental à Polinésia Francesa, encaixado em fendas de dia e raspando alga do recife à noite. Filhotes de peixes-cardinais se escondem entre os espinhos, camarões comensais se agarram a eles e, no Havaí, um pequeno caranguejo, Echinoecus pentagonus, costuma viver sobre ele. Os aquaristas o compram como um pastador grande que os peixes não atacam. O nome comercial Echinothrix calamari é um erro de grafia do nome da espécie. É confundido com Echinothrix diadema e com os ouriços Diadema.",
+      "care": "Para aquarista experiente, com aquário de recife de 300 litros ou mais, rochas firmes e alga suficiente. Todos os exemplares vendidos são coletados na natureza. Os espinhos são frágeis e venenosos, então transfira o animal só com um pote e trabalhe no aquário com cuidado. Não tolera cobre, nitrato alto ou variações de salinidade; espinhos caindo indicam que a água ou a comida estão falhando. Cole os frags, porque à noite ele se encaixa nos vãos. Um por aquário.",
+      "feeding": "Pasta alga nas rochas durante a noite. Quando a alga natural diminuir, dê nori num prendedor ou encaixado na rocha perto do esconderijo.",
+      "behaviour": "Pacífico, mas vira os espinhos para tudo o que se aproxima. Fica numa fenda de dia e sai à noite. Peixes pequenos como cardinais podem se abrigar nos espinhos. Peixes-porco e baiacus grandes comem ouriços."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

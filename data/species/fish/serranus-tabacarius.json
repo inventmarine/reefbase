@@ -1,0 +1,95 @@
+{
+  "id": "serranus-tabacarius",
+  "profile": "curated",
+  "scientific_name": "Serranus tabacarius",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Serranidae",
+  "worms_aphia_id": 273908,
+  "other_names": [
+    {
+      "name": "Tobaccofish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tobacco Bass",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Serranus"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tobacco Basslet"
+      ],
+      "summary": "Hardy, active western Atlantic sea bass that grows larger than its trade name suggests. Coral-safe, but eats small fish and shrimp.",
+      "description": "A sea bass that tags along with other hunters: divers have seen it follow goatfish as they dig through the sand, ready to snap up small animals the goatfish disturb. Despite the trade name it is not a true basslet but a small sea bass of the genus Serranus, and like its relatives it is a simultaneous hermaphrodite with both sexes in one body. It lives over shallow rocky and coral bottoms in clear water and gathers in groups on deeper reefs, down to about 70 metres. For reef keepers it is a hardy, active predator for a larger tank: it leaves corals alone but grows to around 16 cm, and published lengths reach 22 cm. Its range runs from Bermuda and southern Florida through the Bahamas and the Caribbean to northern Brazil. It is sometimes confused with the harlequin bass and the lantern bass.",
+      "care": "Suits a reef or fish-only tank of 300 litres or more with open swimming space along the bottom and solid rockwork with caves. Every tobacco basslet sold is wild-collected, often as a small juvenile, so plan for the adult size from the start. It is hardy and eats readily. The usual mistake is keeping it with small gobies, blennies, tiny damselfish or ornamental shrimp, which larger fish hunt. Keep one per tank; a small group needs a much larger system, and the fish should go in together because established fish dominate smaller newcomers of their own kind. A lid or mesh cover is a sensible precaution.",
+      "feeding": "A carnivore that takes small fish and crustaceans. Feed once or twice a day with thawed frozen mysis, a mixed meaty food, and chopped shrimp, squid or fish flesh. Brine shrimp alone is not enough.",
+      "behaviour": "Semi-aggressive toward small fish, which it treats as food, but usually calm with tankmates of its own size or larger. Several tobacco basslets in one tank sort out a pecking order, and the largest can harass smaller ones. Its eggs drift with the current, and captive rearing has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tobacco basslet"
+      ],
+      "summary": "Serranídeo resistente e ativo do Atlântico Ocidental, que cresce mais do que o nome sugere. Seguro com corais, mas come peixinhos e camarões.",
+      "description": "Um serranídeo que segue outros caçadores: mergulhadores já o viram acompanhar peixes-cabra que reviram a areia, pronto para abocanhar os bichinhos que eles levantam. Apesar do nome comercial, não é um basslet verdadeiro, e sim um pequeno serranídeo do gênero Serranus e, como seus parentes, é hermafrodita simultâneo, com os dois sexos no mesmo corpo. Vive sobre fundos rasos de rocha e coral em água clara e forma grupos em recifes mais profundos, até uns 70 metros. Para o aquarista é um predador resistente e ativo para aquários maiores: não mexe com corais, mas chega a uns 16 cm, e os comprimentos publicados chegam a 22 cm. Ocorre das Bermudas e do sul da Flórida pelas Bahamas e o Caribe até o norte do Brasil. Às vezes é confundido com o harlequin bass e o lantern bass.",
+      "care": "Indicado para aquário marinho, reef ou só de peixes, a partir de 300 litros, com espaço livre para nadar junto ao fundo e rochas firmes com tocas. Todo tobacco basslet vendido é coletado na natureza, muitas vezes ainda jovem e pequeno, então planeje para o tamanho adulto desde o início. É resistente e come bem. O erro mais comum é mantê-lo com gobies, blênios, donzelas pequenas ou camarões ornamentais, que os maiores caçam. Mantenha um por aquário; um pequeno grupo exige um sistema bem maior, e os peixes devem entrar juntos, porque os já instalados dominam os recém-chegados menores da mesma espécie. Uma tampa ou tela é uma precaução sensata.",
+      "feeding": "Carnívoro que come peixes pequenos e crustáceos. Alimente uma ou duas vezes ao dia com mysis ou mix carnívoro congelados e descongelados e pedaços de camarão, lula ou peixe. Só artêmia não basta.",
+      "behaviour": "Semiagressivo com peixes pequenos, que trata como comida, mas em geral tranquilo com companheiros do mesmo tamanho ou maiores. Vários no mesmo aquário formam uma hierarquia, e o maior pode perseguir os menores. Os ovos ficam à deriva na correnteza, e a criação em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

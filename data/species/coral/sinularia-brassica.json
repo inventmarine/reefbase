@@ -1,0 +1,133 @@
+{
+  "id": "sinularia-brassica",
+  "profile": "curated",
+  "scientific_name": "Sinularia brassica",
+  "authority": "May, 1898",
+  "rank": "species",
+  "synonyms": [
+    "Sinularia dura"
+  ],
+  "family": "Sinulariidae",
+  "worms_aphia_id": 209989,
+  "other_names": [
+    {
+      "name": "Flat Leather Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Flower Leather Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Carpet Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sinularia dura",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Couro repolho",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sinularia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "leather"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cabbage Leather"
+      ],
+      "summary": "Leather coral that grows as ruffled, cabbage-like lobes. Hardy and easy, but it releases compounds that harm stony corals, so run carbon.",
+      "description": "The cabbage leather is often sold as Sinularia dura, but WoRMS treats that name as a junior synonym of Sinularia brassica, which May described in 1898. Its flat, folded growth is unusual in a genus better known for finger-like branches. Like other leather corals it has algae in its tissue and a skeleton of tiny calcite sclerites instead of a stony one, and it defends its space with chemistry: soft corals of this kind can damage stony corals nearby without touching them (Sammarco et al., Coral Reefs, 1983). Some Sinularia also cement their sclerites into solid rock at the colony base and so add to the reef itself (Jeng et al., Coral Reefs, 2011). WoRMS records the species from the Red Sea and South Africa to Palau and Micronesia. It is confused with Lobophytum and with other flat Sinularia.",
+      "care": "A good soft coral for a first reef tank of 100 litres or more. Colonies are mostly wild-collected, with some aquacultured frags. Moderate to high light, around 100 to 250 PAR, and moderate to strong flow keep it open and its surface clean. Like all leather corals it releases compounds that can stunt or damage stony corals, so leave 15 cm of space, run activated carbon and change water regularly, above all in a mixed reef. The common mistake is adding a large leather to a small mixed tank: the more leather tissue in the water, the stronger the effect on the stony corals.",
+      "feeding": "It lives mainly from light and needs no target feeding. A fine particulate coral food now and then is optional.",
+      "behaviour": "Semi-aggressive through chemistry, not stings: it has no sweeper tentacles. Colonies sometimes stay closed for a day or two, especially after being moved, then reopen. It is propagated by cutting off a lobe and attaching it to rock or rubble.",
+      "colour": "Cream, tan or brown lobes with pale polyps; green-polyp forms on a darker body and pink forms are sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Couro repolho"
+      ],
+      "summary": "Coral couro que cresce em lóbulos ondulados, como folhas de repolho. Resistente e fácil, mas libera compostos que prejudicam os corais duros; use carvão.",
+      "description": "O couro repolho costuma ser vendido como Sinularia dura, mas o WoRMS considera esse nome um sinônimo júnior de Sinularia brassica, descrita por May em 1898. O crescimento achatado e dobrado é incomum num gênero mais conhecido pelos ramos em forma de dedo. Como outros corais couro, tem algas nos tecidos e um esqueleto de minúsculos escleritos de calcita em vez de um esqueleto duro, e defende seu espaço com química: corais moles desse tipo podem ferir corais duros próximos sem tocá-los (Sammarco et al., Coral Reefs, 1983). Algumas Sinularia também cimentam os escleritos em rocha sólida na base da colônia e assim ajudam a construir o próprio recife (Jeng et al., Coral Reefs, 2011). O WoRMS registra a espécie do Mar Vermelho e da África do Sul até Palau e a Micronésia. É confundido com Lobophytum e com outras Sinularia achatadas.",
+      "care": "Um bom coral mole para o primeiro aquário de recife a partir de 100 litros. As colônias são em geral coletadas na natureza, com alguns frags de aquicultura. Iluminação de moderada a forte, entre 100 e 250 de PAR, e fluxo de moderado a forte o mantêm aberto e com a superfície limpa. Como todo coral couro, libera compostos que podem atrasar ou ferir os corais duros, então deixe 15 cm de espaço, use carvão ativado e faça trocas parciais regulares, sobretudo num aquário misto. O erro comum é colocar um couro grande num aquário misto pequeno: quanto mais tecido de couro na água, mais forte o efeito sobre os corais duros.",
+      "feeding": "Vive principalmente da luz e não precisa de alimentação alvo. Uma ração fina para corais de vez em quando é opcional.",
+      "behaviour": "Semiagressivo pela química, não por queimaduras: não tem tentáculos varredores. Às vezes a colônia fica fechada por um ou dois dias, principalmente depois de mudar de lugar, e depois volta a abrir. É propagado cortando um lóbulo e prendendo-o numa rocha ou cascalho.",
+      "colour": "Lóbulos creme, bege ou marrons com pólipos claros; há formas de pólipos verdes sobre corpo escuro e formas rosa."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

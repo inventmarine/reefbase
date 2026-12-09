@@ -1,0 +1,116 @@
+{
+  "id": "hippocampus-kuda",
+  "profile": "curated",
+  "scientific_name": "Hippocampus kuda",
+  "authority": "Bleeker, 1852",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Spotted Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Common Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estuary Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cavalo-marinho-de-singapura",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 212237,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 25
+      }
+    },
+    "features": [
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Kuda Seahorse"
+      ],
+      "summary": "Widespread Indo-Pacific seahorse that is bred in captivity for the hobby. Captive-bred fish suit a calm, dedicated tank with low flow.",
+      "description": "Its name is simply the Malay word for horse. It has a huge range, from southern Africa and the Red Sea across the Indian Ocean and the western Pacific to Hawaii and French Polynesia, north to Japan and south to Australia. It lives in seagrass and algae beds in estuaries and on seaward reefs and on steep mud slopes, and it is also found clinging to drifting Sargassum up to 20 km from shore. Adults are usually seen in pairs. It is a very popular aquarium fish and is also farmed, so captive-bred fish are available. It is highly valued in traditional Chinese medicine too, and the wild population is listed as Vulnerable. It is often confused with other smooth seahorses, such as the longsnout seahorse and the lined seahorse.",
+      "care": "Suits a keeper with some saltwater experience and a tank set up for seahorses: at least 115 litres for a pair, tall, with gentle flow and several hitching posts. Buy captive-bred fish, which eat frozen food and adapt far better than wild ones; wild fish often need live food and can carry parasites. It is prone to bacterial infections such as Vibrio when the water is too warm, so keep it at about 22 to 25 °C with good water quality. Keep a pair or a small group, alone or with a few slow, peaceful fish; avoid anemones, stinging corals and fish that compete for food. All seahorses are listed in CITES Appendix II.",
+      "feeding": "Feeds on zooplankton and small crustaceans. Offer thawed frozen mysis two or three times a day, ideally at the same spot so the fish learn where to wait for it. Enriched live adult brine shrimp is a good extra and helps to restart a fish that has stopped eating. Siphon out uneaten food.",
+      "behaviour": "Peaceful and slow-moving. Wild adults are found in pairs, although laboratory studies have not shown that pairs stay faithful. The male carries the eggs in his brood pouch and releases the young when they hatch; it breeds in captivity, but raising the young takes live food and a separate tank. It does not harm corals or invertebrates; the reef is the hazard, through stinging corals, anemones and strong pumps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-kuda"
+      ],
+      "summary": "Cavalo-marinho do Indo-Pacífico, muito difundido e criado em cativeiro para o aquarismo. Pede aquário calmo, dedicado e de pouca correnteza.",
+      "description": "Seu nome é simplesmente a palavra malaia para cavalo. A distribuição é enorme: do sul da África e do Mar Vermelho, pelo Oceano Índico e o Pacífico ocidental, até o Havaí e a Polinésia Francesa, ao norte até o Japão e ao sul até a Austrália. Vive em prados de capim marinho e algas de estuários e recifes externos e em encostas de lama, e também aparece agarrado a sargaço à deriva até 20 km da costa. Os adultos costumam ser vistos aos pares. É um peixe de aquário muito procurado e também é criado em fazendas, por isso há exemplares de cativeiro à venda. Também é muito valorizado na medicina tradicional chinesa, e a população selvagem é classificada como Vulnerável. É frequentemente confundido com outros cavalos-marinhos lisos, como o cavalo-marinho-de-focinho-longo e o cavalo-marinho-raiado.",
+      "care": "Indicado para quem já tem alguma experiência com aquário marinho e um aquário montado para cavalos-marinhos: pelo menos 115 litros para um casal, alto, com correnteza suave e vários pontos de apoio. Compre exemplares de cativeiro, que comem congelados e se adaptam muito melhor; os selvagens muitas vezes precisam de alimento vivo e podem trazer parasitas. Ele é sujeito a infecções bacterianas como a Vibrio quando a água fica quente demais, então mantenha entre 22 e 25 °C e com boa qualidade. Mantenha um casal ou um pequeno grupo, sozinhos ou com poucos peixes lentos e pacíficos; evite anêmonas, corais urticantes e peixes que disputam a comida. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Come zooplâncton e pequenos crustáceos. Ofereça mysis congelado e descongelado duas ou três vezes por dia, de preferência no mesmo lugar, para que os peixes aprendam onde esperar. Artêmia adulta viva e enriquecida é um bom complemento e ajuda a fazer voltar a comer um peixe que parou. Sifone a comida que sobrar.",
+      "behaviour": "Pacífico e lento. Na natureza os adultos andam aos pares, embora estudos em laboratório não tenham mostrado que os casais sejam fiéis. O macho carrega os ovos na bolsa incubadora e solta os filhotes quando nascem; reproduz em cativeiro, mas criar os filhotes exige alimento vivo e um aquário separado. Não faz mal a corais nem invertebrados; o perigo está no próprio aquário reef, com corais urticantes, anêmonas e bombas fortes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

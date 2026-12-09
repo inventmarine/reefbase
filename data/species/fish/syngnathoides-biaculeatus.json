@@ -1,0 +1,97 @@
+{
+  "id": "syngnathoides-biaculeatus",
+  "profile": "curated",
+  "scientific_name": "Syngnathoides biaculeatus",
+  "authority": "(Bloch, 1785)",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "worms_aphia_id": 218035,
+  "other_names": [
+    {
+      "name": "Double-ended Pipehorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spiraltail Pipefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Syngnathoides"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "low_flow",
+      "species_only"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Alligator Pipefish"
+      ],
+      "summary": "Long, slow pipefish with a grasping tail that lives among seagrass and algae. Needs a calm, low-flow tank and live food at first.",
+      "description": "Half pipefish, half seahorse: it has no tail fin and instead wraps its tail around seagrass and weed the way a seahorse does, which is why it is also called the double-ended pipehorse. FishBase records it in protected coastal shallows over or among algae, seagrass and floating weed, down to about 10 metres, from the Red Sea and South Africa to Samoa, north to southern Japan and south to New South Wales, with juveniles sometimes found near the surface. It is an ambush hunter that drifts among the blades and snaps up small crustaceans. It is also one of the pipefish dried for traditional Chinese medicine. As in all pipefish, the male carries the eggs, and FishBase notes that the species has been reared in captivity.",
+      "care": "For experienced keepers with a calm tank of at least 200 litres, ideally kept for this fish alone or with a few slow, peaceful fish, with low flow and plenty of macroalgae, seagrass or similar places to hold on to. Every specimen sold is wild-collected. The usual cause of loss is starvation: many refuse dead food at first and lose out to faster fish. Keep it away from anemones, strongly stinging corals and strong pumps.",
+      "feeding": "An ambush predator of small crustaceans such as mysids, amphipods and small shrimp. Start with live, enriched adult brine shrimp and live mysis, then wean it onto thawed frozen mysis. Feed three or four times a day and make sure the food drifts slowly past it.",
+      "behaviour": "Peaceful toward other fish and harmless to corals, but it may eat very small shrimp. It spends most of the time holding on to plants with its tail or drifting slowly among them. The male carries the eggs until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cachimbo-jacaré"
+      ],
+      "summary": "Peixe-cachimbo comprido e lento, de cauda preênsil, que vive entre capim marinho e algas. Exige aquário calmo, pouca correnteza e comida viva no início.",
+      "description": "Meio peixe-cachimbo, meio cavalo-marinho: não tem nadadeira caudal e, em vez disso, enrola a cauda no capim marinho e nas algas como um cavalo-marinho, por isso também é chamado de double-ended pipehorse em inglês. O FishBase o registra em águas costeiras rasas e abrigadas, sobre ou entre algas, capim marinho e sargaço flutuante, até cerca de 10 metros, do mar Vermelho e da África do Sul até Samoa, ao norte até o sul do Japão e ao sul até Nova Gales do Sul, com jovens às vezes perto da superfície. É um caçador de emboscada que fica à deriva entre as folhas e abocanha pequenos crustáceos. É também um dos peixes-cachimbo secos para a medicina tradicional chinesa. Como em todos os peixes-cachimbo, o macho carrega os ovos, e o FishBase registra que a espécie já foi criada em cativeiro.",
+      "care": "Para aquaristas experientes com um aquário calmo de pelo menos 200 litros, de preferência só para ele ou com poucos peixes lentos e pacíficos, pouca correnteza e bastante macroalga, capim marinho ou outros apoios onde ele possa se segurar. Todos os exemplares à venda são capturados na natureza. A causa de perda mais comum é a fome: muitos recusam comida morta no início e perdem a vez para peixes mais rápidos. Mantenha-o longe de anêmonas, corais que queimam forte e bombas potentes.",
+      "feeding": "Predador de emboscada de pequenos crustáceos, como mysis, anfípodes e camarõezinhos. Comece com artêmia adulta viva e enriquecida e mysis viva, depois acostume aos poucos com mysis congelada e descongelada. Alimente três ou quatro vezes por dia e faça a comida passar devagar perto dele.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para os corais, mas pode comer camarões muito pequenos. Passa a maior parte do tempo agarrado às plantas pela cauda ou flutuando devagar entre elas. O macho carrega os ovos até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

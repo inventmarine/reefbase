@@ -104,6 +104,25 @@
       "behaviour": "Solitário e lento, deixa em paz quase todos os peixes grandes demais para engolir, mas morde peixes pequenos e nadadeiras compridas. Outros baiacus grandes não são boa companhia. Crustáceos, caramujos, bivalves, equinodermos, vermes tubícolas e corais são todos comida, por isso não vai em aquário reef. Quando se assusta, infla com água. Não há reprodução em aquário."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "arothron-reticularis-hero-01",
+      "role": "hero",
+      "file": "media/arothron-reticularis/hero-01-b8bcacda.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Reticulated Puffer swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu reticularis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

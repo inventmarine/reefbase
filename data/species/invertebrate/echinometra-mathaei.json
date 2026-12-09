@@ -1,0 +1,99 @@
+{
+  "id": "echinometra-mathaei",
+  "profile": "curated",
+  "scientific_name": "Echinometra mathaei",
+  "authority": "(Blainville, 1825)",
+  "rank": "species",
+  "family": "Echinometridae",
+  "other_names": [
+    {
+      "name": "Rock-boring Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Burrowing Urchin",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 213383,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "genus": "Echinometra"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "burrower",
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Short Spine Urchin"
+      ],
+      "summary": "Small Indo-Pacific urchin that bores its own hole into rock and grazes algae at night. Hardy grazer, but it slowly erodes rock and moves frags.",
+      "description": "This urchin digs its own home: with its spines and the teeth of its Aristotle's lantern it bores hollows into limestone and basalt, where it sits by day and emerges at night to graze algae. On reefs from the Red Sea and East Africa to Hawaii this burrowing is a real force of bioerosion, and where heavy fishing removes its fish predators, urchin numbers rise and reef damage increases. A small shrimp, Athanas areteformis, lives among its spines, and a mantis shrimp, Echinosquilla guerinii, mimics it by showing a spiny tail at the mouth of its hole. In aquariums it is bought as an algae grazer and sometimes arrives as a hitchhiker on live rock. It is commonly confused with other Echinometra species, such as Echinometra oblonga, and with Heterocentrotus.",
+      "care": "Suits a mature reef or fish-only tank of 100 litres or more with plenty of live rock. Every specimen sold is wild-collected. It is a small, steady grazer, but over time it scrapes and bores into rock and can push loose frags off, so glue frags and keep it out of tanks with valuable crust-forming corals on loose rubble. Copper is lethal to it at low concentrations, so never treat its tank with copper. Keep salinity stable and nitrate low; shedding spines are a warning sign.",
+      "feeding": "Grazes film and algae around its hole at night. In a tank short of algae, place a small piece of nori near its hole every day or two.",
+      "behaviour": "Peaceful and sedentary; it stays in or near its burrow and defends it from other urchins. Active at night. Triggerfish and large wrasses prey on it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Short Spine Urchin"
+      ],
+      "summary": "Ouriço pequeno do Indo-Pacífico que cava o próprio buraco na rocha e pasta alga à noite. Pastador resistente, mas desgasta a rocha e mexe frags.",
+      "description": "Este ouriço cava a própria casa: com os espinhos e os dentes da lanterna de Aristóteles ele abre buracos em calcário e basalto, onde fica de dia, saindo à noite para pastar alga. Nos recifes do Mar Vermelho e da África Oriental até o Havaí, essa escavação é uma força real de bioerosão, e onde a pesca intensa remove os peixes que o comem, o número de ouriços sobe e o dano ao recife aumenta. Um pequeno camarão, Athanas areteformis, vive entre seus espinhos, e um tamarutaca, Echinosquilla guerinii, o imita mostrando a cauda espinhosa na entrada da toca. No aquário ele é comprado como pastador de alga e às vezes chega como carona na rocha viva. É confundido com outras espécies de Echinometra, como Echinometra oblonga, e com Heterocentrotus.",
+      "care": "Para aquário de recife maduro ou só de peixes, de 100 litros ou mais e com bastante rocha viva. Todos os exemplares vendidos são coletados na natureza. É um pastador pequeno e constante, mas com o tempo raspa e cava a rocha e pode derrubar frags soltos, então cole os frags. O cobre é letal para ele em concentrações baixas, então nunca use cobre no aquário dele. Mantenha salinidade estável e nitrato baixo; espinhos caindo são sinal de alerta.",
+      "feeding": "Pasta biofilme e alga em volta da toca durante a noite. Em aquário com pouca alga, coloque um pedacinho de nori perto da toca a cada um ou dois dias.",
+      "behaviour": "Pacífico e sedentário; fica dentro da toca ou perto dela e a defende de outros ouriços. Ativo à noite. Peixes-porco e bodiões grandes o comem."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
