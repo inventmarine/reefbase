@@ -1,0 +1,111 @@
+{
+  "id": "canthigaster-coronata",
+  "profile": "curated",
+  "scientific_name": "Canthigaster coronata",
+  "authority": "(Vaillant & Sauvage, 1875)",
+  "rank": "species",
+  "worms_aphia_id": 219936,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Crowned Toby",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saddle Puffer",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Gold Crowned Pufferfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Four Bar Pufferfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Canthigaster"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Crowned Puffer"
+      ],
+      "summary": "A sharpnose puffer of deep sand and rubble found only in Hawaii; Indo-Pacific fish once included in it are now two other species.",
+      "description": "The crowned toby is a Hawaiian endemic that most divers never see: it lives mostly below 23 metres, on sand, rubble and algal flats near the reef, and has been recorded as deep as 165 metres. Hawaiians call it pu'u olai, \"cinder cone\". Until 2008 the name covered tobies from Hawaii and Tonga to East Africa and the Red Sea; that range was then split into three species, leaving Canthigaster coronata in Hawaii alone, with C. axiologus in the western Pacific and C. cyanospilota in the Indian Ocean and Red Sea. Crowned tobies collected outside Hawaii therefore belong to one of those two, and the hobby name is applied to all three. On the bottom it eats an unusually wide range of small animals: snails, clams, sponges, worms, tunicates, crabs and other small crustaceans, sea urchins, brittle stars and bryozoans, along with some algae. Wild fish can reach about 14 cm. It is confused with the Pacific crowned toby, the Indian Ocean crowned toby and the Valentini puffer.",
+      "care": "For a keeper with some experience and a fish-only tank, or one with live rock, of 200 litres or more, with open sand between the rockwork. Every fish sold is wild-collected. The usual mistake is trusting it in a reef: it hunts through the rock for snails, clams, crabs and shrimp and nips coral polyps and clam mantles, so only a tank with hardy corals and no clams or small shrimp is a fair risk. Keep one per tank. Move it in a cup or bag, never a net, so it does not inflate with air.",
+      "feeding": "Mostly a predator of bottom invertebrates that also takes some algae. Feed once or twice a day with thawed mysis, mixed frozen seafood and small pellets, with nori now and then. Its teeth grow continuously, so hard-shelled foods such as clams or mussels in the shell, small snails and shrimp or crab with the shell on should be on the menu every week. A beak that grows too long has to be trimmed.",
+      "behaviour": "It spends most of its time near the bottom, working over sand and rubble for food. It ignores most unrelated fish of similar size but does not tolerate another toby of its own kind. When threatened it can inflate its body to nearly twice its normal size."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu coronata"
+      ],
+      "summary": "Baiacu-de-bico de fundos de areia e cascalho profundos, só do Havaí; os peixes do Indo-Pacífico antes incluídos nele hoje são outras duas espécies.",
+      "description": "O baiacu coronata é endêmico do Havaí e a maioria dos mergulhadores nunca o vê: vive quase sempre abaixo de 23 metros, em fundos de areia, cascalho e algas perto do recife, e já foi registrado a 165 metros. Os havaianos o chamam de pu'u olai, \"cone de cinzas\". Até 2008 o nome valia para baiacus do Havaí e de Tonga até a África Oriental e o Mar Vermelho; essa distribuição foi então dividida em três espécies, ficando o Canthigaster coronata só no Havaí, o C. axiologus no Pacífico ocidental e o C. cyanospilota no Oceano Índico e no Mar Vermelho. Assim, os exemplares coletados fora do Havaí são de uma dessas duas, e no aquarismo o nome é usado para as três. No fundo come uma variedade incomum de pequenos animais: caramujos, bivalves, esponjas, vermes, tunicados, caranguejos e outros pequenos crustáceos, ouriços, ofiúros e briozoários, além de algumas algas. Na natureza chega a uns 14 cm. É confundido com o C. axiologus, o C. cyanospilota e o baiacu valentini.",
+      "care": "Para quem já tem alguma experiência e um aquário só de peixes, ou com rocha viva, a partir de 200 litros, com areia livre entre as rochas. Todos os exemplares à venda são selvagens. O erro de sempre é confiar nele num reef: ele vasculha a rocha atrás de caramujos, bivalves, caranguejos e camarões e belisca pólipos de corais e o manto de tridacnas, então só vale o risco num aquário com corais resistentes e sem tridacnas nem camarões pequenos. Mantenha um por aquário. Transporte-o num copo ou saco, nunca na rede, para ele não inflar com ar.",
+      "feeding": "Basicamente um predador de invertebrados de fundo, que também come algumas algas. Alimente uma ou duas vezes ao dia com mysis, mix de frutos do mar congelados e descongelados e ração em grânulos pequenos, com nori de vez em quando. Os dentes crescem sem parar, então alimentos com casca dura, como mariscos ou mexilhões na concha, caramujos pequenos e camarão ou siri com casca, devem estar no cardápio toda semana. Um bico que cresce demais precisa ser aparado.",
+      "behaviour": "Passa a maior parte do tempo perto do fundo, revirando areia e cascalho atrás de comida. Ignora a maioria dos peixes de outras espécies de tamanho parecido, mas não tolera outro da mesma espécie. Quando ameaçado, consegue inflar o corpo até quase o dobro do tamanho normal."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
