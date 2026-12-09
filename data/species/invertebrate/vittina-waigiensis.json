@@ -83,5 +83,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes, camarões e outros caramujos. As fêmeas põem lotes de cerca de 50 a 100 ovos em pequenas cápsulas sobre superfícies duras, mas os filhotes precisam de água salobra para crescer e não são criados em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "vittina-waigiensis-hero-01",
+      "role": "hero",
+      "file": "media/vittina-waigiensis/hero-01-aaba919a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A red racer nerite has orange bands and dark chevrons on its shell.",
+        "pt-BR": "Uma neritina red racer apresenta faixas laranjas e zigue-zagues escuros na concha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

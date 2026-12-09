@@ -82,6 +82,25 @@
       "behaviour": "Inofensiva para peixes, crustáceos e outros caramujos; os corais moles são o seu alimento. Fica sobre a colônia que está comendo ou perto dela. Não há registro de reprodução em aquário."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "ovula-ovum-hero-01",
+      "role": "hero",
+      "file": "media/ovula-ovum/hero-01-0fe83a6f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "An egg cowrie spreads a black speckled mantle over part of its white shell.",
+        "pt-BR": "Um búzio-ovo estende o manto preto salpicado sobre parte da concha branca."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
