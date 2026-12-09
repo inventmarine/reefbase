@@ -1,0 +1,71 @@
+{
+  "id": "urolophus-sp",
+  "profile": "curated",
+  "scientific_name": "Urolophus sp.",
+  "authority": "Müller & Henle, 1837",
+  "rank": "genus",
+  "family": "Urolophidae",
+  "worms_aphia_id": 271195,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "genus": "Urolophus"
+  },
+  "group": "fish",
+  "subgroup": "shark_ray",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Round Stingray",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "carnivore"
+    ],
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Stingarees"
+      ],
+      "summary": "Bottom-dwelling rays with venomous tail spines and species-specific space and temperature needs.",
+      "description": "Urolophus stingarees are rays found mainly around Australia and nearby waters. They live close to the seabed, often over soft bottoms, and use a venomous tail spine in defence. Different species inhabit different depths and temperatures.",
+      "care": "For specialist keepers or public aquariums. Identify the species before acquiring one: adult size, water temperature and the broad, unobstructed floor area needed depend on the species, so no single tank minimum is reliable here. Wild-caught rays need careful acclimation and a soft substrate. Plan maintenance to avoid contact with the venomous spine.",
+      "feeding": "Offer suitable marine meaty foods near the bottom, adjusted to the identified species and individual. Newly acquired rays may be reluctant to feed; confirm sustained feeding before acquisition.",
+      "behaviour": "Stingarees rest and forage on or near the bottom. They can eat small fish and invertebrates, so choose companions that cannot be swallowed and avoid fin-nipping fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Raias Urolophus"
+      ],
+      "summary": "Raias de fundo com ferrão venenoso e necessidades de espaço e temperatura que variam por espécie.",
+      "description": "As raias do gênero Urolophus ocorrem principalmente ao redor da Austrália e em águas próximas. Vivem junto ao fundo, muitas vezes sobre substratos macios, e usam um ferrão venenoso na cauda para defesa. Espécies diferentes habitam profundidades e temperaturas distintas.",
+      "care": "Para aquaristas especializados ou aquários públicos. Identifique a espécie antes da aquisição: tamanho adulto, temperatura e área de fundo livre necessária dependem da espécie, portanto não há um único volume mínimo confiável para o gênero. Raias coletadas na natureza precisam de aclimatação cuidadosa e substrato macio. Planeje a manutenção para evitar contato com o ferrão venenoso.",
+      "feeding": "Ofereça alimentos carnívoros marinhos adequados junto ao fundo, ajustando-os à espécie identificada e ao animal. Raias recém-chegadas podem demorar a comer; confirme alimentação consistente antes da aquisição.",
+      "behaviour": "Essas raias repousam e procuram alimento sobre o fundo ou perto dele. Podem comer pequenos peixes e invertebrados; escolha companheiros que não possam ser engolidos e evite peixes que mordisquem nadadeiras."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
