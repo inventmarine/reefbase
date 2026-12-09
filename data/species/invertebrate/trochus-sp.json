@@ -90,5 +90,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. A desova costuma ser disparada por mudanças de luz ou de água, e as larvas podem se fixar e crescer num aquário maduro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "trochus-sp-hero-01",
+      "role": "hero",
+      "file": "media/trochus-sp/hero-01-9debb96d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A topshell with burgundy bands crawls on pale gravel.",
+        "pt-BR": "Um caramujo-troco de faixas cor de vinho rasteja pelo cascalho claro."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
