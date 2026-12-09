@@ -1,0 +1,90 @@
+{
+  "id": "sebastapistes-cyanostigma",
+  "profile": "curated",
+  "scientific_name": "Sebastapistes cyanostigma",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Scorpaenidae",
+  "other_names": [
+    {
+      "name": "Yellow Spot Scorpionfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218111,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Sebastapistes"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowspotted Scorpionfish"
+      ],
+      "summary": "Small venomous scorpionfish that lives among the branches of stony corals. Safe with corals, but eats small shrimp and fish.",
+      "description": "This small scorpionfish lives inside living coral: on seaward reefs it sits deep among the branches of Pocillopora colonies in areas with surge, and it has also been seen between the branches of fire coral and Stylophora. It lives on reef crests with rich coral growth, usually at 2 to 15 metres, alone or in small groups, from the Red Sea south to South Africa and east to the Line Islands, north to the Ryukyu Islands and south to Samoa and Australia. For a reef keeper it is a small predator that leaves corals alone but treats small shrimp and fish as food. Its fin spines are venomous.",
+      "care": "A good small scorpionfish for a keeper with some experience. One fish needs at least 75 litres with branching corals or rockwork to shelter in. Every specimen sold is wild-collected. It does not harm corals, but cleaner shrimp, small crustaceans and small fish such as gobies are eaten, so choose tankmates too big to swallow. The thing that most often goes wrong is a sting during maintenance, because it hides in the coral and is easy to miss: check where it is before reaching in. If stung, soak the area in water as hot as can be tolerated without scalding and see a doctor.",
+      "feeding": "A carnivore that takes small crustaceans and fish. Offer thawed frozen mysis, krill and chopped shrimp near its hiding place. A new fish that refuses frozen food can be started on live marine shrimp.",
+      "behaviour": "Secretive and calm. It spends most of its time wedged between coral branches or in crevices and darts out to grab prey that comes close. It ignores fish too large to swallow."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-escorpião de pintas amarelas"
+      ],
+      "summary": "Pequeno peixe-escorpião venenoso que vive entre os galhos de corais duros. Não mexe nos corais, mas come camarões e peixes pequenos.",
+      "description": "Este pequeno peixe-escorpião vive dentro do coral vivo: em recifes expostos ao mar aberto ele fica entre os galhos de colônias de Pocillopora, em áreas com ondulação, e também já foi visto entre os galhos de coral-de-fogo e de Stylophora. Vive em cristas de recife com muito coral, em geral entre 2 e 15 metros, sozinho ou em pequenos grupos, do Mar Vermelho ao sul até a África do Sul e a leste até as Ilhas Line, ao norte até as Ilhas Ryukyu e ao sul até Samoa e a Austrália. Para o aquarista de reef, é um pequeno predador que não mexe nos corais, mas trata camarões e peixes pequenos como comida. Os espinhos das nadadeiras são venenosos.",
+      "care": "Uma boa opção de peixe-escorpião pequeno para quem já tem alguma experiência. Um exemplar precisa de pelo menos 75 litros, com corais ramificados ou rochas para se abrigar. Todos os exemplares à venda são selvagens. Não faz mal aos corais, mas camarões-limpadores, pequenos crustáceos e peixes pequenos, como góbios, são comidos; escolha companheiros grandes demais para serem engolidos. O problema mais comum é levar uma ferroada na manutenção, porque ele se esconde no coral e passa despercebido: veja onde ele está antes de pôr a mão na água. Em caso de ferroada, mergulhe o local em água tão quente quanto se possa suportar, sem queimar, e procure um médico.",
+      "feeding": "Carnívoro que come pequenos crustáceos e peixes. Ofereça mysis, krill e camarão picado, congelados e descongelados, perto do esconderijo. Um peixe novo que recusa congelados pode começar com camarões marinhos vivos.",
+      "behaviour": "Discreto e calmo. Passa a maior parte do tempo encaixado entre os galhos do coral ou em frestas e sai num bote para pegar a presa que chega perto. Ignora peixes grandes demais para engolir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

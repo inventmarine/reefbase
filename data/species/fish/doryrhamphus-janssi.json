@@ -1,0 +1,99 @@
+{
+  "id": "doryrhamphus-janssi",
+  "profile": "curated",
+  "scientific_name": "Doryrhamphus janssi",
+  "authority": "(Herald & Randall, 1972)",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "worms_aphia_id": 279103,
+  "other_names": [
+    {
+      "name": "Cleaner Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Janss's Pipefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Doryrhamphus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "cleaner",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Janss' Pipefish"
+      ],
+      "summary": "Flagtail pipefish that runs cleaning stations in the wild. Peaceful and reef-safe, but needs a mature reef and several small meals a day.",
+      "description": "A pipefish that works as a cleaner. FishBase describes it as a very active cleaner whose cleaning stations are visited by cardinalfish and damselfish, with adult pairs working together to pick parasites from their clients. It lives in the western Pacific, from the Gulf of Thailand to the Solomon Islands, north to the Philippines, south to Queensland and east to Palau and Chuuk in Micronesia. Its home is tide pools, reef crevices and sheltered inner reefs, usually in caves lined with sponges and under large plate corals, down to about 35 metres. For reef keepers it is an active, open-swimming pipefish that may also clean its tankmates. As in all pipefish, the male carries the eggs in a brood pouch under his tail.",
+      "care": "For keepers with some experience and a mature, peaceful reef of at least 120 litres with caves and overhangs and a steady copepod population. Every specimen sold is wild-collected. The usual problem is feeding: it needs several small meals a day and loses out to fast, greedy fish. Keep one fish or a pair, with calm tankmates only, and keep it away from anemones and other strongly stinging animals.",
+      "feeding": "Eats copepods, other small crustaceans and parasites picked from fish. Offer live copepods and enriched brine shrimp at first, then thawed frozen mysis and brine shrimp once it takes them, three or four times a day. Let food drift slowly past its cave.",
+      "behaviour": "Peaceful and harmless to corals and to invertebrates it cannot swallow. It lives alone or in pairs, and pairs court and spawn in aquariums. The male carries the eggs under his tail until they hatch. It may approach other fish to clean them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cachimbo-de-janss"
+      ],
+      "summary": "Peixe-cachimbo de cauda em leque que mantém estações de limpeza na natureza. Pacífico e reef safe, mas pede aquário maduro e várias refeições por dia.",
+      "description": "Um peixe-cachimbo que trabalha como limpador. O FishBase o descreve como um limpador muito ativo, com estações de limpeza visitadas por peixes-cardeal e donzelas, onde casais adultos trabalham juntos tirando parasitas dos clientes. Vive no Pacífico ocidental, do golfo da Tailândia às ilhas Salomão, ao norte até as Filipinas, ao sul até Queensland e a leste até Palau e Chuuk, na Micronésia. Fica em poças de maré, frestas do recife e recifes internos abrigados, em geral em tocas forradas de esponjas e sob grandes corais em placa, até cerca de 35 metros. Para quem tem aquário reef, é um peixe-cachimbo ativo, que nada em água aberta e pode até limpar os companheiros. Como em todos os peixes-cachimbo, o macho carrega os ovos numa bolsa incubadora sob a cauda.",
+      "care": "Para aquaristas com alguma experiência e um aquário reef maduro e tranquilo, a partir de 120 litros, com tocas, saliências e uma população constante de copépodes. Todos os exemplares à venda são capturados na natureza. O problema mais comum é a alimentação: ele precisa de várias refeições pequenas por dia e perde a vez para peixes rápidos e gulosos. Mantenha um exemplar ou um casal, só com companheiros calmos, e longe de anêmonas e outros animais que queimam forte.",
+      "feeding": "Come copépodes, outros crustáceos pequenos e parasitas que tira de outros peixes. No início, ofereça copépodes vivos e artêmia enriquecida, depois mysis e artêmia congeladas e descongeladas quando ele aceitar, três ou quatro vezes por dia. Deixe a comida passar devagar perto da toca.",
+      "behaviour": "Pacífico e inofensivo para corais e para invertebrados que não consegue engolir. Vive sozinho ou em casal, e casais fazem a corte e desovam em aquário. O macho leva os ovos sob a cauda até a eclosão. Pode se aproximar de outros peixes para limpá-los."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

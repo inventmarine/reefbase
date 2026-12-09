@@ -1,0 +1,117 @@
+{
+  "id": "cephalopholis-spiloparaea",
+  "profile": "curated",
+  "scientific_name": "Cephalopholis spiloparaea",
+  "authority": "(Valenciennes, 1828)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Strawberry Hind",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Strawberry Rockcod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange Rock Cod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Strawberry Cod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garoupa-marinheira",
+      "lang": "pt",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218180,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cephalopholis"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 1
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Strawberry Grouper"
+      ],
+      "summary": "Small deep-reef hind, about 25 cm, that feeds mostly on crabs and shrimp. Needs about 600 litres, dim caves and no small crustaceans.",
+      "description": "Below 40 metres on Indo-Pacific coral reefs this may be the most common grouper of all, yet it stays out of reach of most divers: it usually lives between 30 and 108 metres. It is known almost only from islands, from Mozambique to French Polynesia and the Pitcairn group, north to the Ryukyu Islands and south to Heron Island on the Great Barrier Reef. Unlike most of its relatives it feeds mainly on crabs and other crustaceans rather than fish. It lives alone in caves and under ledges. For aquarists it is a grouper that stays small, though it has to be collected from deep water. It is often misidentified as the orange hind (Cephalopholis aurantia).",
+      "care": "For keepers with a fish-only or predator aquarium of at least 600 litres. Every specimen sold is wild-collected from deep water, so give new fish a quiet, dimly lit tank with deep caves and time to settle before adding active tankmates. The most common mistake is keeping it with cleaner shrimp, hermit crabs or other crustaceans, which are its main prey, or with fish small enough to swallow. Corals are safe. Use good filtration and skimming, and a lid. Keep one per tank.",
+      "feeding": "Mainly a crustacean eater. Offer thawed mysis, krill, chopped shrimp and crab, plus fish and carnivore pellets once it feeds well. Juveniles eat once a day; adults need a meal only every second day.",
+      "behaviour": "Solitary and territorial around its cave, and shy until settled. It ignores fish too large to eat but hunts small fish and every crustacean it can catch. It is recorded as a protogynous hermaphrodite: individuals mature as females and can later change into males. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-marinheira"
+      ],
+      "summary": "Garoupa pequena de recife profundo, com cerca de 25 cm, que come sobretudo caranguejos e camarões. Precisa de uns 600 litros e tocas escuras.",
+      "description": "Abaixo de 40 metros, nos recifes de coral do Indo-Pacífico, esta talvez seja a garoupa mais comum de todas, mas fica fora do alcance da maioria dos mergulhadores: em geral vive entre 30 e 108 metros. É conhecida quase só em ilhas, de Moçambique à Polinésia Francesa e às ilhas Pitcairn, ao norte até as ilhas Ryukyu e ao sul até a Ilha Heron, na Grande Barreira de Corais. Ao contrário da maioria das parentes, come sobretudo caranguejos e outros crustáceos, e não peixes. Vive sozinha em grutas e sob lajes. Para o aquarista é uma garoupa que fica pequena, mas precisa ser coletada em águas profundas. Costuma ser identificada por engano como Cephalopholis aurantia.",
+      "care": "Para quem tem um aquário de peixes ou de predadores com pelo menos 600 litros. Todos os exemplares vendidos são coletados em águas profundas, então ofereça ao peixe novo um aquário calmo, com pouca luz, tocas fundas e tempo para se adaptar antes de colocar companheiros agitados. O erro mais comum é mantê-la com camarões-limpadores, ermitões ou outros crustáceos, que são sua presa principal, ou com peixes pequenos o bastante para engolir. Os corais estão seguros. Use boa filtragem, skimmer e tampa. Mantenha uma por aquário.",
+      "feeding": "Come principalmente crustáceos. Ofereça mysis, krill, camarão e caranguejo descongelados e picados, e também peixe e ração para carnívoros quando estiver comendo bem. Filhotes comem uma vez por dia; adultos só precisam de uma refeição a cada dois dias.",
+      "behaviour": "Solitária e territorial em volta da toca, e tímida até se adaptar. Ignora peixes grandes demais para comer, mas caça peixes pequenos e todo crustáceo que conseguir pegar. É registrada como hermafrodita protogínica: amadurece como fêmea e pode virar macho depois. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
