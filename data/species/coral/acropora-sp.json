@@ -209,7 +209,7 @@
             "Fruity Pebbles Acropora"
           ],
           "summary": "Pink to red branches with pastel tips in blue, lavender or peach, often on a green to teal encrusting base.",
-          "description": "Fruity Pebbles is a trade name for a many-coloured Acropora sold as aquacultured frags; most sellers call it Acropora sp., and one labels it A. divaricata. Sellers describe red polyps, a green base and yellow accents on the corallites, on pink to red branches tipped in pale blue, lavender or peach, with an encrusting base that can be green, teal or yellow-green. Smaller pieces tend toward pink and lavender, while larger colonies carry more red and green. Several sellers list it, sometimes with prefixes such as PR or RC, and a grafted version is sold separately as Fruity Splice. Care follows other aquacultured Acropora, and since the name is applied loosely and the colours swing with lighting, the coral matters more than the tag."
+          "description": "Fruity Pebbles is a trade name for a many-coloured Acropora sold as aquacultured frags; most sellers call it Acropora sp., and one labels it A. divaricata. Sellers describe red polyps, green tissue and corallites with touches of yellow, on pink to red branches tipped in pale blue, lavender or peach, with an encrusting base that can be green, teal or yellow-green. Smaller pieces tend toward pink and lavender, while larger colonies carry more red and green. Several sellers list it, sometimes with prefixes such as PR or RC, and a grafted version is sold separately as Fruity Splice. Care follows other aquacultured Acropora, and since the name is applied loosely and the colours swing with lighting, the coral matters more than the tag."
         },
         "pt-BR": {
           "common_names": [
@@ -522,6 +522,26 @@
       "colors": [
         "green",
         "purple"
+      ],
+      "media": [
+        {
+          "id": "acropora-sp--hells-bells-hero-01",
+          "role": "hero",
+          "file": "media/acropora-sp--hells-bells/hero-01-89c166ca.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "A green encrusting Hells Bells Acropora with raised reddish-purple corallites.",
+            "pt-BR": "Acropora Hells Bells incrustante verde com coralitos salientes vermelho-arroxeados."
+          },
+          "license": "CC-BY-4.0",
+          "generation": {
+            "model": "codex-image-gen",
+            "prompt_id": "coral-draft-assisted-v1",
+            "generated_at": "2026-12-09",
+            "status": "approved"
+          }
+        }
       ]
     },
     {
