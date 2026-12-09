@@ -137,5 +137,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-stellata-hero-01",
+      "role": "hero",
+      "file": "media/montipora-stellata/hero-01-56c4fa4b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Montipora stellata with clustered upright projections and a textured surface",
+        "pt-BR": "Montipora stellata com projeções eretas agrupadas e superfície texturizada"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
