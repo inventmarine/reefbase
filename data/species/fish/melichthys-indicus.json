@@ -1,0 +1,103 @@
+{
+  "id": "melichthys-indicus",
+  "profile": "curated",
+  "scientific_name": "Melichthys indicus",
+  "authority": "Randall & Klausewitz, 1973",
+  "rank": "species",
+  "family": "Balistidae",
+  "worms_aphia_id": 219882,
+  "other_names": [
+    {
+      "name": "Indian Black Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Indian Ocean Black Triggerfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Melichthys"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "nips_corals"
+    ],
+    "diet": [
+      "omnivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Indian Triggerfish"
+      ],
+      "summary": "The smallest Melichthys, from the Red Sea and Indian Ocean. A fairly mild triggerfish for a large tank, but small invertebrates are at risk.",
+      "description": "The Indian Ocean's own member of a genus whose other species roam much wider seas. It was described only in 1973 and its range runs from the Red Sea and the East African coast to western Thailand and Indonesia. At 25 cm it is also the smallest Melichthys, which makes it one of the more practical triggerfish for a home aquarium. On coral-rich seaward slopes it usually lives alone and digs its own shelter holes beneath the bases of coral heads, retreating there when threatened. Its diet is broad: sponges, algae, crustaceans and other small invertebrates. Aquarists value it for its moderate temper compared with the large, notorious triggerfish. It is easily confused with the black durgon (Melichthys niger), and the two are often sold under similar names.",
+      "care": "Suits keepers with a mature tank of at least 470 litres, long enough for real swimming and with stable rockwork that offers a cave or two of its size. Every fish sold is wild-collected. The thing that most often goes wrong is the clean-up crew: shrimp, crabs and snails disappear once it settles in. Keep a single specimen with sturdy fish of similar size, such as tangs, larger angelfish and rabbitfish, and avoid small, timid species. Secure rocks and frags, since it digs and moves loose pieces. A lid is recommended.",
+      "feeding": "An omnivore that eats well in captivity. Feed once or twice a day with a mix of frozen mysis, chopped seafood such as shrimp, clam and squid, marine pellets, and algae-based foods or nori. Hard, shell-on foods now and then help keep its teeth worn down.",
+      "behaviour": "One of the calmer triggerfish, but individuals differ, and adults defend a favourite cave and the feeding spot. It does not tolerate another of its kind in a home tank. It may nip at sponges and soft corals and will eat most small mobile invertebrates. In the wild it spawns in pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Indian trigger"
+      ],
+      "summary": "O menor Melichthys, do mar Vermelho e do oceano Índico. Baliste relativamente calmo para aquário grande, mas invertebrados pequenos correm risco.",
+      "description": "O representante do oceano Índico de um gênero cujas outras espécies ocupam mares muito mais amplos. Só foi descrito em 1973 e vive do mar Vermelho e da África Oriental até o oeste da Tailândia e a Indonésia. Com 25 cm, é também o menor Melichthys, o que faz dele um dos balistes mais práticos para aquário doméstico. Nas encostas externas ricas em corais costuma viver sozinho e cava os próprios abrigos sob a base das cabeças de coral, onde se esconde quando ameaçado. Come de tudo um pouco: esponjas, algas, crustáceos e outros invertebrados pequenos. Os aquaristas o valorizam pelo temperamento moderado em comparação com os balistes grandes e famosos pela agressividade. É facilmente confundido com o cangulo-preto (Melichthys niger), e os dois costumam ser vendidos com nomes parecidos.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 470 litros, comprido o bastante para ele nadar de verdade e com rochas estáveis que ofereçam uma ou duas tocas do tamanho dele. Todos os exemplares vendidos são selvagens. O que mais dá errado é a equipe de limpeza: camarões, caranguejos e caramujos somem depois que ele se adapta. Mantenha um exemplar só, com peixes robustos de porte parecido, como cirurgiões, peixes-anjo maiores e peixes-coelho, e evite espécies pequenas e tímidas. Prenda bem rochas e frags, porque ele cava e mexe em peças soltas. Recomenda-se tampa.",
+      "feeding": "Onívoro que come bem em aquário. Alimente uma ou duas vezes por dia com uma mistura de mysis congelado, frutos do mar picados, como camarão, marisco e lula, ração marinha em grânulos e alimentos à base de algas ou nori. De vez em quando, alimentos duros e com casca ajudam a desgastar os dentes.",
+      "behaviour": "Um dos balistes mais calmos, mas cada indivíduo é diferente, e os adultos defendem a toca preferida e o ponto de alimentação. Não tolera outro da mesma espécie num aquário doméstico. Pode beliscar esponjas e corais moles e come a maioria dos invertebrados móveis pequenos. Na natureza desova em casais."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "siganus-punctatus",
+  "profile": "curated",
+  "scientific_name": "Siganus punctatus",
+  "authority": "(Schneider & Forster, 1801)",
+  "rank": "species",
+  "worms_aphia_id": 273922,
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Gold Spot Rabbitfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Goldspotted Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spotted Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peppered Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "western_pacific",
+    "indo_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "pair_forming",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Goldspotted Rabbitfish"
+      ],
+      "summary": "Large, peaceful rabbitfish of western Pacific reefs with venomous fin spines. It grows past 30 cm and needs a very large tank of 800 litres or more.",
+      "description": "A big rabbitfish that can reach about 40 cm in the wild, it has a life history that follows a clear arc: juveniles grow up in shallow estuaries in schools of up to around fifty, start pairing off at about 15 cm, and as adults live as couples on clear lagoons, seaward reefs and deeper coastal reefs. Pairs spawn around the new or full moon. For keepers of very large systems it offers what tangs offer, a constant grazer of turf algae, without the tail scalpels and with less bickering towards other fish. It is a commercial food fish over much of its range, which runs from the Cocos (Keeling) Islands and Australia through Indonesia, the Philippines and southern Japan to Micronesia and Niue. In the Andaman Sea and further west it is replaced by its sibling species, Siganus stellatus. It is also confused with the orange-spotted rabbitfish, Siganus guttatus.",
+      "care": "Only for keepers with a very large aquarium, at least 800 litres and well over 200 cm long, because this is a fish that keeps growing for years. Every specimen sold is wild-collected. The usual mistake is buying a small juvenile for an average reef tank: it outgrows it. The fin spines are venomous, so move it with a container, never by hand or in a net that it can tangle in, and treat any sting with hot water and medical advice. Keep one, or a pair that arrived together; two unrelated adults often fight. It is hardy, but quarantine it before it joins the display, and keep it well fed with algae so it leaves corals alone.",
+      "feeding": "A grazer of benthic algae. Give nori or other marine seaweed every day and two or three meals of spirulina or seaweed-based pellets and flakes; frozen herbivore blends make a good extra. It has a large appetite and produces a lot of waste, so the filtration must match its size.",
+      "behaviour": "Peaceful with fish from other families, including larger, more assertive species. Adults pair and may defend their space against other rabbitfish. Its colours dull and mottle at night or under stress, which is normal. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-de-pintas-douradas"
+      ],
+      "summary": "Peixe-coelho grande e pacífico dos recifes do Pacífico ocidental, com espinhos venenosos. Passa dos 30 cm e pede aquário muito grande, de 800 litros ou mais.",
+      "description": "Peixe-coelho grande, que pode chegar a uns 40 cm na natureza, tem um ciclo de vida bem marcado: os jovens crescem em estuários rasos, em cardumes de até cerca de cinquenta, começam a formar casais por volta dos 15 cm e, adultos, vivem aos pares em lagunas de água clara, recifes externos e recifes costeiros mais fundos. Os casais desovam perto da lua nova ou da lua cheia. Para quem tem sistemas muito grandes, oferece o mesmo que um cirurgião, um pastador constante de algas rasteiras, sem o bisturi na cauda e com menos brigas com outros peixes. É pescado comercialmente para consumo em boa parte da sua área, que vai das Ilhas Cocos (Keeling) e Austrália, pela Indonésia, Filipinas e sul do Japão, até a Micronésia e Niue. No Mar de Andamão e mais a oeste é substituído pela espécie-irmã, Siganus stellatus. Também é confundido com o peixe-coelho-de-pintas-laranja, Siganus guttatus.",
+      "care": "Só para quem tem um aquário muito grande, de pelo menos 800 litros e bem mais de 200 cm de comprimento, porque é um peixe que continua crescendo por anos. Todos os exemplares vendidos são selvagens. O erro mais comum é comprar um filhote pequeno para um aquário reef comum: ele fica grande demais para o espaço. Os espinhos das nadadeiras são venenosos, então transfira-o com um pote, nunca com a mão ou num puçá em que ele possa se enroscar, e trate qualquer ferroada com água quente e atendimento médico. Mantenha um exemplar, ou um casal que chegou junto; dois adultos sem parentesco costumam brigar. É resistente, mas faça quarentena antes de colocá-lo no aquário principal e mantenha-o bem alimentado com algas para que deixe os corais em paz.",
+      "feeding": "Pastador de algas do fundo. Dê nori ou outra alga marinha todos os dias e duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas; congelados para herbívoros são um bom complemento. Come muito e produz muita sujeira, então a filtragem precisa acompanhar o seu tamanho.",
+      "behaviour": "Pacífico com peixes de outras famílias, inclusive espécies maiores e mais impositivas. Os adultos formam casais e podem defender o seu espaço contra outros peixes-coelho. As cores ficam apagadas e manchadas à noite ou sob estresse, o que é normal. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

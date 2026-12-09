@@ -1,0 +1,111 @@
+{
+  "id": "pterois-antennata",
+  "profile": "curated",
+  "scientific_name": "Pteropterus antennatus",
+  "authority": "(Bloch, 1787)",
+  "rank": "species",
+  "family": "Scorpaenidae",
+  "synonyms": [
+    "Pterois antennata"
+  ],
+  "other_names": [
+    {
+      "name": "Spotfin Lionfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ragged-finned Firefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Broadbarred Firefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pterois antennata",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 1877675,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pteropterus"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Antennata Lionfish"
+      ],
+      "summary": "Mid-sized venomous lionfish that hides by day and hunts shrimp and crabs at night. For a predator tank without small fish or shrimp.",
+      "description": "A night hunter of shrimp and crabs. On lagoon and outer reefs it spends the day wedged in crevices under rock and coral, usually with its head turned toward the back of its shelter, alone or in small groups under the same ledge, and comes out after dark to hunt. Its range is very wide, from East Africa across the Indian Ocean and the Pacific to the Marquesas, north to southern Japan and south to Queensland and the Kermadec Islands, from 2 m down to about 85 m. For reef keepers it is a lionfish that stays much smaller than the volitan, so it fits a medium-sized predator tank. Recent revisions of the lionfish group, based on DNA and anatomy, moved it from Pterois to the genus Pteropterus, but it is still sold as Pterois antennata. Its spines are venomous and give a painful sting. It is often confused with the Mombasa lionfish and the radiata lionfish.",
+      "care": "Suits a keeper with some experience. An adult needs at least 250 litres with caves and overhangs where it can hide during the day. Every specimen sold is wild-collected. Small fish, shrimp and crabs are prey, so keep it with fish too big to swallow and without fin-nippers. New fish hide for the first days and may refuse food; getting it to eat is the step that most often fails. Handle the tank with care: know where the fish is, use long tools and do not reach into caves by hand. A sting is treated by soaking the area in water as hot as can be tolerated without scalding and then seeing a doctor. One per tank is the safe choice.",
+      "feeding": "A crustacean specialist in the wild. Start with live marine shrimp and switch it to thawed frozen mysis, krill and chopped shrimp offered on a feeding stick near its cave, preferably in dim light or at dusk. Juveniles eat once a day, adults every second or third day. Do not use live freshwater feeder fish.",
+      "behaviour": "Shy and mostly nocturnal; it stays near its shelter by day and becomes active when the lights go down. It ignores fish it cannot swallow."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-leão antennata"
+      ],
+      "summary": "Peixe-leão venenoso de porte médio que se esconde de dia e caça camarões e caranguejos à noite. Para aquário de predadores.",
+      "description": "Um caçador noturno de camarões e caranguejos. Em lagunas e recifes externos passa o dia enfiado em fendas sob rochas e corais, quase sempre com a cabeça virada para o fundo do esconderijo, sozinho ou em pequenos grupos sob a mesma saliência, e sai depois que escurece para caçar. A distribuição é enorme: da África Oriental, passando pelo Índico e pelo Pacífico, até as Marquesas, ao norte até o sul do Japão e ao sul até Queensland e as ilhas Kermadec, de 2 m a cerca de 85 m de profundidade. Para o aquarista é um peixe-leão que fica bem menor que o volitans e cabe num aquário de predadores de tamanho médio. Revisões recentes do grupo dos peixes-leão, feitas com DNA e anatomia, o passaram de Pterois para o gênero Pteropterus, mas ele continua sendo vendido como Pterois antennata. Os espinhos são venenosos e a ferroada é dolorosa. É frequentemente confundido com o peixe-leão mombasa e o peixe-leão radiata.",
+      "care": "Indicado para quem já tem alguma experiência. Um adulto precisa de pelo menos 250 litros, com tocas e saliências para se esconder durante o dia. Todos os exemplares à venda são coletados na natureza. Peixes pequenos, camarões e caranguejos viram comida, então mantenha-o com peixes grandes demais para serem engolidos e sem peixes que mordiscam nadadeiras. Recém-chegados ficam escondidos nos primeiros dias e podem recusar comida; fazê-lo comer é a etapa que mais falha. Cuidado na manutenção: saiba onde o peixe está, use ferramentas longas e não enfie a mão nas tocas. Em caso de ferroada, mergulhe o local em água tão quente quanto se possa suportar, sem escaldar, e procure atendimento médico. O mais seguro é um por aquário.",
+      "feeding": "Na natureza come sobretudo crustáceos. Comece com camarão marinho vivo e passe para mysis, krill e camarão picado congelados e descongelados, oferecidos num palito de alimentação perto da toca, de preferência com pouca luz ou ao entardecer. Jovens comem uma vez por dia; adultos, a cada dois ou três dias. Não use peixes vivos de água doce.",
+      "behaviour": "Tímido e principalmente noturno; de dia fica perto do esconderijo e se torna ativo quando as luzes baixam. Ignora os peixes que não consegue engolir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
