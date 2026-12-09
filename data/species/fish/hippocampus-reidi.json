@@ -106,5 +106,25 @@
       "behaviour": "Pacífico. Os casais formados ficam juntos e se cumprimentam todo dia com uma exibição de cortejo. A fêmea passa os ovos para o macho, que os carrega na bolsa incubadora e depois dá à luz os filhotes; reproduz em cativeiro, mas criar os filhotes exige alimento vivo e um aquário separado. Não faz mal a corais nem invertebrados, mas corais urticantes, anêmonas, bombas fortes e peixes rápidos e agressivos são um risco para ele."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "hippocampus-reidi-hero-01",
+      "role": "hero",
+      "file": "media/hippocampus-reidi/hero-01-b7c78c0f.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Longsnout Seahorse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Cavalo-marinho-de-focinho-longo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
