@@ -121,5 +121,25 @@
       "colour": "Tentáculos verdes, creme ou marrons translúcidos com pontas claras ou contrastantes; há formas douradas, de pontas rosa e bicolores."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "fimbriaphyllia-divisa-hero-01",
+      "role": "hero",
+      "file": "media/fimbriaphyllia-divisa/hero-01-0c1871e5.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Frogspawn Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Frogspawn em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -111,5 +111,25 @@
       "colour": "Tentáculos cinza-claros a verdes em cachos apertados, com pontas mais vivas, muitas vezes verde-neon; há formas de pontas roxas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "euphyllia-cristata-hero-01",
+      "role": "hero",
+      "file": "media/euphyllia-cristata/hero-01-5f6957a4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Grape Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Grape Coral em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
