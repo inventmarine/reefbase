@@ -1,0 +1,121 @@
+{
+  "id": "distichopora-sp",
+  "profile": "curated",
+  "scientific_name": "Distichopora sp.",
+  "authority": "Lamarck, 1816",
+  "rank": "genus",
+  "family": "Stylasteridae",
+  "worms_aphia_id": 205513,
+  "other_names": [
+    {
+      "name": "Purple Stick Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Lace Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hydrozoa",
+    "order": "Anthoathecata",
+    "genus": "Distichopora"
+  },
+  "group": "coral",
+  "subgroup": "non_photosynthetic",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific",
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "purple",
+    "white"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "rotifers",
+        "copepods",
+        "live_brine",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 10,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 0,
+      "max": 50
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lace Stick Coral",
+        "Distichopora"
+      ],
+      "summary": "Purple hydrocoral, a relative of fire coral rather than a true coral, with no symbiotic algae. It needs daily fine food and rarely lasts.",
+      "description": "Not a true coral at all. Distichopora is a hydrocoral, a colonial hydrozoan that builds a stony skeleton, more closely related to fire coral and to hydroids than to the anthozoan corals it resembles. Its tiny polyps sit in rows of pores along the edges of the flattened branches, which gives the genus its name, Greek for 'in two rows'. It has no symbiotic algae, so on the reef it lives in shaded places such as caves, overhangs and the undersides of ledges, where currents bring it plankton. WoRMS lists 28 accepted species, many from deep water; the shallow purple and orange colonies seen in the trade come from Indo-Pacific reefs. All stylasterid hydrocorals are listed under CITES Appendix II. It is confused with Stylaster, small-polyp stony corals and fire coral (Millepora).",
+      "care": "For specialists only, in a mature tank of 200 litres or more, ideally one set up for non-photosynthetic animals. Every specimen sold is wild-collected. Mount it in shade, under a ledge or in a cave, with moderate to strong flow that carries food past it. It does not sting other corals; about 10 cm of space is enough. Its skeleton needs stable calcium, alkalinity and magnesium. The branches are brittle, so handle it carefully. The usual failure is slow starvation: the tissue recedes from the branch tips over weeks to months, leaving bare white skeleton.",
+      "feeding": "Feed small zooplankton every day, such as rotifers, copepods, newly hatched brine shrimp and fine particulate coral foods, released upstream so they drift past the branches. Skipping feedings is what kills most colonies.",
+      "behaviour": "Peaceful. Unlike fire coral, it does not sting neighbouring corals. The polyps are tiny and barely visible when extended. It grows very slowly in aquariums and is not propagated in the hobby.",
+      "colour": "Violet to purple branches with paler or white edges and tips; orange and pink forms exist."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Distichopora"
+      ],
+      "summary": "Hidrocoral roxo, parente do coral de fogo e não um coral verdadeiro, sem algas simbiontes. Precisa de alimento fino todo dia e raramente dura.",
+      "description": "Não é um coral verdadeiro. Distichopora é um hidrocoral, um hidrozoário colonial que constrói esqueleto de pedra, mais próximo do coral de fogo e dos hidroides do que dos corais antozoários com que se parece. Os pólipos minúsculos ficam em fileiras de poros nas bordas dos ramos achatados, o que dá nome ao gênero, do grego 'em duas fileiras'. Não tem algas simbiontes, então no recife vive em locais sombreados, como tocas, marquises e embaixo de lajes, onde a correnteza traz plâncton. O WoRMS lista 28 espécies aceitas, muitas de águas profundas; as colônias rasas roxas e laranja do comércio vêm dos recifes do Indo-Pacífico. Todos os hidrocorais estilasterídeos estão no Anexo II da CITES. É confundido com Stylaster, corais SPS e o coral de fogo (Millepora).",
+      "care": "Só para especialistas, num aquário maduro a partir de 200 litros, de preferência montado para animais não fotossintéticos. Todos os exemplares à venda são coletados na natureza. Fixe-o na sombra, embaixo de uma laje ou numa toca, com fluxo moderado a forte que leve a comida até ele. Não queima outros corais; uns 10 cm de espaço bastam. O esqueleto precisa de cálcio, alcalinidade e magnésio estáveis. Os ramos são quebradiços, então manuseie com cuidado. O problema mais comum é a fome lenta: o tecido recua das pontas ao longo de semanas ou meses e deixa o esqueleto branco exposto.",
+      "feeding": "Ofereça zooplâncton pequeno todos os dias, como rotíferos, copépodes, náuplios de artêmia e rações finas para corais, soltos antes da colônia para que passem pelos ramos com a correnteza. Pular alimentações é o que mata a maioria das colônias.",
+      "behaviour": "Pacífico. Ao contrário do coral de fogo, não queima os corais vizinhos. Os pólipos são minúsculos e mal aparecem quando abertos. Cresce muito devagar no aquário e não é propagado no hobby.",
+      "colour": "Ramos violeta a roxos com bordas e pontas mais claras ou brancas; há formas laranja e rosa."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "leptoseris-sp",
+  "profile": "curated",
+  "scientific_name": "Leptoseris sp.",
+  "authority": "Milne Edwards & Haime, 1849",
+  "rank": "genus",
+  "family": "Agariciidae",
+  "worms_aphia_id": 206048,
+  "other_names": [
+    {
+      "name": "Lepto",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Wrinkle Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Leptoseris"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "caribbean"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "orange",
+    "green",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "plating",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leptoseris"
+      ],
+      "summary": "Thin plating and encrusting stony corals with strong, often metallic colours. They do best in shaded spots with moderate, changing flow.",
+      "description": "Leptoseris is a genus of light-dependent corals that reaches unusual depths. Its species grow from shallow reefs down into the dim mesophotic zone, below 100 m in places, helped by symbiotic algae that adjust to very little light. WoRMS accepts 18 living species, nearly all from the Indo-Pacific, plus Leptoseris cailleti in the Caribbean. On shallow reefs they tend to grow under overhangs and on lower slopes, as thin plates or crusts. The hobby took notice of the genus when brightly fluorescent orange forms appeared. Forms in gold, green and pink, many with a metallic sheen, are now grown as frags and traded under many shop names, usually without a species name. The common name wrinkle coral exists but is hardly used. Leptoseris is confused with Pachyseris, with plating Pavona and with encrusting Montipora.",
+      "care": "For keepers with a mature, stable reef tank of 100 litres or more who already keep stony corals. Most pieces sold are aquacultured frags; wild colonies also appear. Place it low or in the middle of the rockwork in a shaded spot, around 50 to 150 PAR: colour and growth often look best under modest light. Give it moderate, changing flow that keeps detritus off the thin plates. Keep calcium, alkalinity and magnesium steady; it reacts to swings like other small-polyp stony corals. At night short tentacles can sting, so leave about 10 cm to its neighbours. The thing that most often goes wrong is too much light, which bleaches the colour and stalls growth.",
+      "feeding": "It lives mainly on the sugars from its symbiotic algae. A fine coral food or other small plankton-sized food, offered in the evening when the tentacles are out, can support growth but is not essential.",
+      "behaviour": "Semi-aggressive in a mild way: its short tentacles sting at close range, mostly at night. Colonies grow as thin plates or crusts that spread over the rock, and in aquariums they are propagated by breaking or cutting pieces from the edge of a plate.",
+      "colour": "Thin plates in orange, gold, green, brown or pink, often with a metallic sheen and mouths of a contrasting colour."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Leptoseris"
+      ],
+      "summary": "Corais duros finos, em placas ou incrustantes, de cores fortes e muitas vezes metálicas. Vão melhor em pontos sombreados, com fluxo moderado e variado.",
+      "description": "Leptoseris é um gênero de corais que dependem de luz e alcançam profundidades incomuns. As espécies crescem de recifes rasos até a zona mesofótica, com pouca luz, passando de 100 m em alguns lugares, com a ajuda de algas simbiontes que se ajustam a muito pouca luz. O WoRMS aceita 18 espécies vivas, quase todas do Indo-Pacífico, mais a Leptoseris cailleti, do Caribe. Em recifes rasos costumam crescer sob saliências e em encostas mais baixas, como placas finas ou crostas. O aquarismo passou a dar atenção ao gênero quando surgiram formas laranja de fluorescência intensa. Formas douradas, verdes e rosa, muitas com brilho metálico, hoje são cultivadas em frags e vendidas com muitos nomes de loja, quase sempre sem nome de espécie. O nome popular coral enrugado existe, mas quase não é usado. A Leptoseris é confundida com Pachyseris, com Pavona em placas e com Montipora incrustante.",
+      "care": "Para quem tem aquário marinho maduro e estável a partir de 100 litros e já mantém corais duros. A maioria das peças à venda são frags de aquicultura; colônias selvagens também aparecem. Coloque na parte baixa ou no meio da rocha, num ponto sombreado, entre 50 e 150 de PAR: cor e crescimento costumam ficar melhores com luz modesta. Dê fluxo moderado e variado, que mantenha as placas finas limpas de detritos. Mantenha cálcio, alcalinidade e magnésio estáveis; ela sente oscilações como outros SPS. À noite os tentáculos curtos podem queimar, então deixe cerca de 10 cm até os vizinhos. O erro mais comum é luz demais, que desbota a cor e trava o crescimento.",
+      "feeding": "Vive principalmente dos açúcares produzidos pelas algas simbiontes. Um alimento fino para corais ou outro alimento do tamanho de plâncton, oferecido ao entardecer quando os tentáculos estão para fora, pode ajudar no crescimento, mas não é essencial.",
+      "behaviour": "Semiagressiva de forma branda: os tentáculos curtos queimam a curta distância, principalmente à noite. As colônias crescem como placas finas ou crostas que se espalham pela rocha, e no aquário são propagadas quebrando ou cortando pedaços da borda da placa.",
+      "colour": "Placas finas laranja, douradas, verdes, marrons ou rosa, muitas vezes com brilho metálico e bocas de outra cor."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "fungia-sp",
+  "profile": "curated",
+  "scientific_name": "Fungia sp.",
+  "authority": "Lamarck, 1801",
+  "rank": "genus",
+  "family": "Fungiidae",
+  "worms_aphia_id": 206375,
+  "other_names": [
+    {
+      "name": "Fungia",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Short Tentacle Plate Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Disc Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Fungia"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "orange"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 75,
+      "max": 150
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "solitary"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Plate Coral"
+      ],
+      "summary": "Hobby name for the short-tentacle plate corals that live loose on the sand. Hardy, but keep them off the rock and give them room.",
+      "description": "In the reef hobby, Fungia is less a genus than a label. Short-tentacle plate corals are sold as Fungia whatever their true genus, but molecular studies of the mushroom-coral family Fungiidae split the old genus, which once held more than 30 species, and WoRMS now keeps a single species in it, Fungia fungites. Many plates in the trade belong to other genera of the same family, such as Lithophyllon, Cycloseris (which includes the small plates sold as Diaseris), Danafungia, Pleuractis and Lobactis, and most are sold without a species name. What they share is an unusual way of life for a stony coral: a young plate grows attached to rock, then breaks free and lives loose on the sand or rubble of lagoons, reef flats and slopes. A free plate can swell with water to shed sand and can shift its position slowly. Plate corals live from the Red Sea and East Africa to the central Pacific. They are confused with the long tentacle plate coral, Heliofungia actiniformis, with the tongue corals Herpolitha and Polyphyllia, and with mushroom anemones.",
+      "care": "Short-tentacle plate corals are hardy in a stable reef tank of 100 litres or more with an open sand bed. Most are wild-collected; some are aquacultured. Lay them on fine sand, never on the rockwork, where they slide off and tear. Give them moderate light, around 75 to 150 PAR, acclimating slowly to stronger lighting, and low to moderate flow. An open plate swells well beyond its skeleton and its tentacles sting on contact, so leave about 15 cm to other corals and to other plates of a different kind. The thing that most often goes wrong is placement: a plate wedged between rocks or blasted by a pump loses tissue at the edge. Check the species page when the species is known.",
+      "feeding": "Their symbiotic algae supply much of their energy, and the tentacles add small prey. In the evening, with the pumps turned down, place mysis, brine shrimp or a meaty coral food near the central mouth once or twice a week.",
+      "behaviour": "Semi-aggressive: the short tentacles sting corals they touch. Plates move slowly and can end up against a neighbour, so check their position now and then. They can grow new small plates from broken pieces or from a damaged skeleton. In the wild they reproduce by spawning.",
+      "colour": "Round or oval discs in brown, green, orange, purple or pink, often with contrasting radial bands, rims or tentacle tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Fungia"
+      ],
+      "summary": "Nome usado no aquarismo para os corais de disco de tentáculo curto, que vivem soltos na areia. Resistentes, mas longe da rocha e com espaço.",
+      "description": "No aquarismo, Fungia é mais uma etiqueta do que um gênero. Os corais de disco de tentáculo curto são vendidos como Fungia qualquer que seja o gênero verdadeiro, mas estudos moleculares da família Fungiidae dividiram o gênero antigo, que já teve mais de 30 espécies, e o WoRMS hoje mantém nele uma única espécie, Fungia fungites. Muitos discos do comércio são de outros gêneros da mesma família, como Lithophyllon, Cycloseris (que inclui os discos pequenos vendidos como Diaseris), Danafungia, Pleuractis e Lobactis, e a maioria é vendida sem nome de espécie. O que eles têm em comum é um modo de vida incomum para um coral duro: o disco jovem cresce preso à rocha, depois se solta e vive livre na areia ou no cascalho de lagoas, platôs e encostas. Um disco solto consegue se inflar de água para tirar a areia de cima e mudar de posição devagar. Vivem do Mar Vermelho e da África Oriental até o Pacífico central. São confundidas com a Heliofungia actiniformis, de tentáculos longos, com os corais língua Herpolitha e Polyphyllia, e com cogumelos.",
+      "care": "As fungias de tentáculo curto são resistentes em aquário marinho estável a partir de 100 litros, com área de areia livre. A maioria é coletada na natureza; algumas são de aquicultura. Deite-as sobre areia fina, nunca na rocha, de onde escorregam e se rasgam. Dê luz moderada, entre 75 e 150 de PAR, aclimatando devagar à luz mais forte, e fluxo baixo a moderado. Aberto, o disco incha bem além do esqueleto e os tentáculos queimam no contato, então deixe cerca de 15 cm até outros corais e até discos de outro tipo. O erro mais comum é o posicionamento: um disco preso entre rochas ou atingido em cheio por uma bomba perde tecido pela borda. Veja a página da espécie quando ela for conhecida.",
+      "feeding": "As algas simbiontes fornecem boa parte da energia, mas elas também capturam alimento com os tentáculos. Ao entardecer, com as bombas reduzidas, coloque mysis, artêmia ou alimento cárneo para corais perto da boca central uma ou duas vezes por semana.",
+      "behaviour": "Semiagressivas: os tentáculos curtos queimam os corais em que encostam. Os discos se movem devagar e podem acabar encostados num vizinho, então confira a posição de vez em quando. Podem formar discos novos e pequenos a partir de pedaços quebrados ou de um esqueleto danificado. Na natureza se reproduzem por desova.",
+      "colour": "Discos redondos ou ovais marrons, verdes, laranja, roxos ou rosa, muitas vezes com faixas radiais, bordas ou pontas de tentáculo de outra cor."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

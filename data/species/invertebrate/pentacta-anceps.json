@@ -1,0 +1,105 @@
+{
+  "id": "pentacta-anceps",
+  "profile": "curated",
+  "scientific_name": "Cercodemas anceps",
+  "authority": "Selenka, 1867",
+  "rank": "species",
+  "family": "Cucumariidae",
+  "synonyms": [
+    "Pentacta anceps"
+  ],
+  "other_names": [
+    {
+      "name": "Spiny Sea Cucumber",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pink and Green Sea Cucumber",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pentacta anceps",
+      "kind": "former"
+    },
+    {
+      "name": "Colochirus anceps",
+      "kind": "former"
+    },
+    {
+      "name": "Pepino-do-mar-espinhoso",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 241792,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Dendrochirotida",
+    "genus": "Cercodemas"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pink Warty Sea Cucumber"
+      ],
+      "summary": "Small, colourful Indo-Pacific cucumber that filters plankton with branched tentacles. It needs daily feeding and can poison the tank if it dies.",
+      "description": "The trade still sells this cucumber as Pentacta anceps, but scientists place it in Cercodemas; it was first described as Colochirus anceps. Unlike the sand-eating cucumbers it is a filter feeder: it settles in one spot in the current and spreads a crown of branched tentacles, wiping each one in turn into its mouth to eat the plankton and particles it has caught. In the wild it lives on the bottom in the tropical Indo-Pacific at 5 to 65 m, often clinging to sunken wood, and it can be abundant where the flow is good. Its bright colours make it a target for collectors in China, and compounds from it are being studied for anti-cancer effects. Little is known about how it breeds. It is often confused with the thorny sea cucumber, Colochirus quadrangularis.",
+      "care": "Only for keepers who can feed plankton every day, in a mature reef of 150 litres or more, ideally with a refugium. Every specimen is wild-collected. The thing that most often goes wrong is slow starvation: a cucumber that shrinks week by week is not getting enough food. Give it a spot with moderate flow and keep tentacle-picking fish and crabs away. Like other sea cucumbers it carries toxins; the risk is small unless a pump or overflow without a guard pulls it in, so fit guards and keep activated carbon at hand. Drip-acclimate slowly; it tolerates neither copper nor high nitrate. Several can share a tank if there is enough food.",
+      "feeding": "Catches fine particles from the water with its tentacles. Feed live or bottled phytoplankton and small zooplankton such as rotifers and copepods every day, released near it with the pumps turned down.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. Once it finds a spot with good flow it usually stays put, extending its tentacles to feed. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar-espinhoso"
+      ],
+      "summary": "Pepino pequeno e colorido do Indo-Pacífico que filtra plâncton com tentáculos ramificados. Precisa de comida diária e pode envenenar o aquário se morrer.",
+      "description": "O comércio ainda o vende como Pentacta anceps, mas os cientistas o colocam no gênero Cercodemas; foi descrito originalmente como Colochirus anceps. Ao contrário dos pepinos que comem areia, é um filtrador: se fixa num ponto com correnteza e abre uma coroa de tentáculos ramificados, levando um de cada vez à boca para comer o plâncton e as partículas que capturou. Na natureza vive no fundo, no Indo-Pacífico tropical, entre 5 e 65 m, muitas vezes agarrado a madeira submersa, e pode ser abundante onde a correnteza é boa. As cores vivas fazem dele um alvo de coletores na China, e compostos extraídos dele estão sendo estudados contra o câncer. Pouco se sabe sobre sua reprodução. É confundido com o pepino Colochirus quadrangularis.",
+      "care": "Só para quem pode alimentar com plâncton todos os dias, num aquário de recife maduro de 150 litros ou mais, de preferência com refúgio. Todos os exemplares são coletados na natureza. O problema mais comum é a fome lenta: um pepino que encolhe semana a semana não está comendo o suficiente. Dê a ele um lugar com fluxo moderado e mantenha longe peixes e caranguejos que beliscam tentáculos. Como os outros pepinos-do-mar, tem toxinas; o risco é pequeno, a não ser que seja sugado por uma entrada de bomba ou ralo sem proteção, então proteja-as e tenha carvão ativado à mão. Aclimate por gotejamento lento; não tolera cobre nem nitrato alto. Vários podem dividir o aquário se houver comida suficiente.",
+      "feeding": "Captura partículas finas da água com os tentáculos. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, liberado perto dele com as bombas desligadas.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Quando encontra um lugar com boa correnteza costuma ficar parado, com os tentáculos abertos para comer. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

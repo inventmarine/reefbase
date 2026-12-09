@@ -1,0 +1,95 @@
+{
+  "id": "ophiocoma-echinata",
+  "profile": "curated",
+  "scientific_name": "Ophiocoma echinata",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Ophiocomidae",
+  "other_names": [
+    {
+      "name": "Brittle Sea Star",
+      "kind": "trade",
+      "lang": "en"
+    },
+    {
+      "name": "Spiny Brittle Star",
+      "kind": "common",
+      "lang": "en"
+    }
+  ],
+  "worms_aphia_id": 243573,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Ophiuroidea",
+    "order": "Ophiacanthida",
+    "genus": "Ophiocoma"
+  },
+  "group": "invertebrate",
+  "subgroup": "brittle_star",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spiny Ophiocoma"
+      ],
+      "summary": "Large Caribbean brittle star that scavenges at night and filters food with raised arms. Hardy and harmless to corals.",
+      "description": "It has no brain, yet it walks in a coordinated way: one arm takes the lead and the others push in step, and when it turns it simply hands the lead to another arm instead of rotating its body. It is the type species of the genus Ophiocoma and lives across the Caribbean and the Gulf of Mexico down to about 30 metres, in seagrass, on reef flats, under coral heads and even inside sponges. Part of its food comes from the water: it holds some arms up in the current and passes trapped particles down to its mouth. Arm loss is part of its life; in one Florida Keys survey almost half of the animals had missing or damaged arms, and a star that lost three arms needed about two years to regrow them. Reef keepers value it as a large, hardy night scavenger. It is often confused with other Caribbean brittle stars such as Ophiomastix wendtii.",
+      "care": "Easy for a tank of 100 litres or more with plenty of rock to hide in and a few months of running time. Every specimen sold is wild-collected. Acclimate it by slow drip over two to three hours: like all echinoderms it copes badly with sudden changes in salinity, and it must not be lifted out of the water. It does not tolerate copper. The usual loss happens in the first days, after a rushed acclimation. Keep one per small tank; several can live together in a large one.",
+      "feeding": "Takes leftovers and detritus at night and filters some food from the water. Offer mysis, brine shrimp, chopped shrimp or a sinking pellet under an arm two or three times a week, more if the tank is very clean.",
+      "behaviour": "Hides in the rock by day with arm tips showing, and comes out at night or when it smells food. Peaceful with corals, fish and invertebrates; like other large brittle stars it may take a sick or sleeping small fish if it is underfed. Spawning in the wild is spread over a long season. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ofiúro-espinhoso"
+      ],
+      "summary": "Ofiúro grande do Caribe que limpa o fundo à noite e filtra alimento com os braços erguidos. Resistente e seguro para corais.",
+      "description": "Ele não tem cérebro, mas anda de forma coordenada: um braço vai na frente e os outros empurram em sincronia, e quando muda de direção ele não gira o corpo, só passa a liderança para outro braço. É a espécie-tipo do gênero Ophiocoma e vive em todo o Caribe e no Golfo do México, até uns 30 metros, em prados de capim marinho, platôs recifais, sob cabeças de coral e até dentro de esponjas. Parte do alimento vem da água: ele ergue alguns braços na correnteza e leva as partículas presas até a boca. Perder braços faz parte da vida dele; num levantamento em Florida Keys quase metade dos animais tinha braços faltando ou danificados, e uma estrela que perdeu três braços levou cerca de dois anos para regenerá-los. Os aquaristas o apreciam como faxineiro noturno grande e resistente. É confundido com outros ofiúros do Caribe, como Ophiomastix wendtii.",
+      "care": "Fácil para aquário de 100 litros ou mais, com bastante rocha para se esconder e alguns meses de montagem. Todos os exemplares são coletados na natureza. Faça a aclimatação por gotejamento lento durante duas a três horas: como todo equinodermo, ele tolera mal mudanças bruscas de salinidade, e não deve ser tirado da água. Não tolera cobre. As perdas costumam acontecer nos primeiros dias, depois de uma aclimatação apressada. Mantenha um por aquário pequeno; vários podem viver juntos num aquário grande.",
+      "feeding": "Come restos de comida e detritos à noite e filtra parte do alimento da água. Ofereça mysis, artêmia, camarão picado ou ração de fundo embaixo de um braço duas ou três vezes por semana, mais se o aquário for muito limpo.",
+      "behaviour": "Fica escondido nas rochas de dia, só com as pontas dos braços para fora, e sai à noite ou quando sente cheiro de comida. Pacífico com corais, peixes e invertebrados; como outros ofiúros grandes, pode pegar um peixe pequeno doente ou dormindo se estiver mal alimentado. Na natureza a desova se espalha por uma estação longa. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

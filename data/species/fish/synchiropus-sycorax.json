@@ -1,0 +1,94 @@
+{
+  "id": "synchiropus-sycorax",
+  "profile": "curated",
+  "scientific_name": "Synchiropus sycorax",
+  "authority": "Tea & Gill, 2016",
+  "rank": "species",
+  "family": "Callionymidae",
+  "worms_aphia_id": 1042751,
+  "other_names": [
+    {
+      "name": "Ruby Dragonet",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Synchiropus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ruby Red Dragonet"
+      ],
+      "summary": "Tiny Philippine dragonet, named only in 2016, that hunts copepods over coral rubble. Needs a mature, pod-rich reef and calm tankmates.",
+      "description": "A dragonet that reached aquariums before it had a scientific name: it was traded from the Philippines for a few years before Tea and Gill described it in 2016, naming it after the red-robed Sycorax of the television series Doctor Who. It is known from the Philippines, where it lives at about 20 to 38 metres over broken coral rubble between outcrops of soft and stony corals. It appears to be closely related to Synchiropus tudorjonesi from Indonesia. Like other dragonets it hops over the bottom picking copepods and other tiny crustaceans. It is often confused with the red scooter dragonet (Synchiropus stellatus).",
+      "care": "Suits an experienced keeper with a reef that has run for at least six months, with plenty of live rock, rubble and sand and a strong copepod population, ideally supported by a refugium; 150 litres is a sensible minimum. Fish in the trade are wild-collected. The usual failure is slow starvation: its small size makes it easy to outcompete, so keep it with calm fish only and away from other dragonets and pod-eating wrasses. Keep one fish or a male with a female.",
+      "feeding": "A micro-predator of copepods and other tiny crustaceans. Supplement the tank's own pods with live copepods, enriched newly hatched brine shrimp and fine frozen foods such as copepod blends and small mysis, two to four times a day near the bottom. Many specimens accept frozen food only slowly; watch for a hollow belly.",
+      "behaviour": "Peaceful towards other fish, corals and invertebrates. Males display their taller dorsal fin at rivals and fight other males, while a male and a female can be kept together. It has been spawned and raised in a hatchery in small numbers."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ruby Red Dragonet"
+      ],
+      "summary": "Dragonet minúsculo das Filipinas, descrito só em 2016, que caça copépodes sobre cascalho de coral. Pede reef maduro e companheiros calmos.",
+      "description": "Um dragonet que chegou aos aquários antes de ter nome científico: foi comercializado a partir das Filipinas por alguns anos antes de Tea e Gill o descreverem em 2016, com um nome inspirado nos Sycorax de mantos vermelhos da série de TV Doctor Who. É conhecido das Filipinas, onde vive entre cerca de 20 e 38 metros sobre cascalho de coral entre blocos de corais moles e duros. Parece ser parente próximo de Synchiropus tudorjonesi, da Indonésia. Como os outros dragonets, avança aos pulinhos pelo fundo catando copépodes e outros crustáceos minúsculos. É muito confundido com o red scooter dragonet (Synchiropus stellatus).",
+      "care": "Para aquarista experiente com um reef montado há pelo menos seis meses, com bastante rocha viva, cascalho e areia e uma população forte de copépodes, de preferência com um refúgio; 150 litros é um mínimo sensato. Os peixes do comércio são coletados na natureza. O erro mais comum é a morte lenta por fome: por ser tão pequeno, perde a comida com facilidade, então mantenha-o só com peixes calmos e longe de outros dragonets e de bodiões que comem copépodes. Mantenha um só ou um casal.",
+      "feeding": "Micropredador de copépodes e outros crustáceos minúsculos. Complemente os copépodes do aquário com copépodes vivos, náuplios de artêmia enriquecidos e congelados finos, como misturas de copépodes e mysis pequeno, de duas a quatro vezes ao dia perto do fundo. Muitos exemplares demoram a aceitar congelados; fique de olho na barriga murcha.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O macho exibe a nadadeira dorsal mais alta diante de rivais e briga com outros machos, mas macho e fêmea podem ficar juntos. Já foi desovado e criado em laboratório em pequeno número."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
