@@ -1,0 +1,87 @@
+{
+  "id": "colochirus-quadrangularis",
+  "profile": "curated",
+  "scientific_name": "Colochirus quadrangularis",
+  "authority": "Troschel, 1846",
+  "rank": "species",
+  "family": "Cucumariidae",
+  "other_names": [
+    {
+      "name": "Pepino-do-mar-espinhoso-rosa",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 213075,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Dendrochirotida",
+    "genus": "Colochirus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Thorny Sea Cucumber"
+      ],
+      "summary": "Square-bodied Indo-Pacific cucumber that filters plankton with feathery tentacles. It needs daily plankton feeding and covered pump intakes.",
+      "description": "Look closely at a wild one and you may find nearly invisible transparent shrimps living among its tentacles and on its skin. The thorny sea cucumber lives from East Africa and Madagascar to Malaysia and northern Australia, down to about 115 m, clinging with its tube feet to seagrass, worm tubes and other raised spots on the bottom. There it lifts its front end and spreads a ring of branched tentacles to catch phytoplankton and other particles, then pulls the tentacles one by one into its mouth to scrape them clean. Around Singapore its numbers swing from abundant to scarce for reasons nobody has explained. It is collected for the aquarium trade, but its feeding needs make it hard to keep. It is often confused with the pink warty sea cucumber, Cercodemas anceps.",
+      "care": "For keepers who can feed plankton every day, in a mature reef of 150 litres or more with moderate flow. Every specimen is wild-collected. The thing that most often goes wrong is slow starvation in a tank without enough suspended food. Like other sea cucumbers it can release toxins when it is injured or dies, so cover every pump intake and overflow and keep activated carbon at hand. Drip-acclimate slowly and avoid copper. Several can share a tank if there is enough food.",
+      "feeding": "Filters phytoplankton and fine organic particles from the water. Feed live or bottled phytoplankton and small zooplankton such as rotifers and copepods daily, released near it with the pumps turned down.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. It clings to one spot and rears up to feed. Fish and crabs that pick at tentacles will stress it. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar-espinhoso-rosa"
+      ],
+      "summary": "Pepino de corpo quadrado do Indo-Pacífico que filtra plâncton com tentáculos plumosos. Precisa de plâncton todos os dias e de entradas de bomba protegidas.",
+      "description": "Olhando de perto um exemplar na natureza, é possível achar camarões transparentes, quase invisíveis, vivendo entre os tentáculos e sobre a pele dele. Este pepino vive da costa leste da África e de Madagascar até a Malásia e o norte da Austrália, até uns 115 m de profundidade, agarrado com os pés ambulacrais a capim marinho, tubos de vermes e outros pontos elevados do fundo. Dali ergue a parte da frente e abre um anel de tentáculos ramificados para capturar fitoplâncton e outras partículas, depois leva os tentáculos um a um à boca para limpá-los. Em Singapura, sua população oscila entre abundante e escassa sem explicação conhecida. É coletado para o aquarismo, mas a alimentação especializada o torna difícil de manter. É confundido com o pepino Cercodemas anceps.",
+      "care": "Para quem pode alimentar com plâncton todos os dias, num aquário de recife maduro de 150 litros ou mais, com fluxo moderado. Todos os exemplares são coletados na natureza. O problema mais comum é a fome lenta num aquário sem alimento suficiente em suspensão. Como os outros pepinos-do-mar, pode liberar toxinas quando se fere ou morre, então proteja toda entrada de bomba e ralo e tenha carvão ativado à mão. Aclimate por gotejamento lento e evite cobre. Vários podem dividir o aquário se houver comida suficiente.",
+      "feeding": "Filtra fitoplâncton e partículas orgânicas finas da água. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, liberado perto dele com as bombas desligadas.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Fica preso num ponto e se ergue para comer. Peixes e caranguejos que beliscam tentáculos o estressam. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

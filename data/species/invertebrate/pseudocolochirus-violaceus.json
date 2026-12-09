@@ -1,0 +1,96 @@
+{
+  "id": "pseudocolochirus-violaceus",
+  "profile": "curated",
+  "scientific_name": "Pseudocolochirus violaceus",
+  "authority": "(Théel, 1886)",
+  "rank": "species",
+  "family": "Cucumariidae",
+  "other_names": [
+    {
+      "name": "Violet Sea Apple",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Indonesian Sea Apple",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Philippine Sea Apple",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 210930,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Dendrochirotida",
+    "genus": "Pseudocolochirus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sea Apple"
+      ],
+      "summary": "Colourful filter-feeding sea cucumber with a crown of feathery tentacles. It usually starves in tanks and can poison an aquarium if stressed or killed.",
+      "description": "The sea apple comes with a warning: when stressed or dying it can release holothurin, a saponin toxin strong enough to kill the fish in a tank. It is a round-bodied filter feeder that spreads a crown of feathery tentacles into the current and pulls them one at a time into its mouth to eat the plankton caught on them; in the wild it mostly feeds at night, when the tentacles are safer from predators. When a spot does not suit it, it can swallow seawater until it swells to nearly twice its size and let the current carry it away. It ranges from the Red Sea and East Africa across the Indo-West Pacific, and the trade calls it the violet, Indonesian or Philippine sea apple. It is often confused with the Australian sea apple, Pseudocolochirus axiologus.",
+      "care": "Only for experienced keepers with a large, mature reef of 400 litres or more and the time to feed plankton every day. Every specimen is wild-collected. Many die in aquariums, either by slow starvation, seen as steady shrinking, or after a toxin release that can wipe out the fish. Cover every pump intake, powerhead and overflow, run activated carbon all the time and replace it regularly, and keep it away from butterflyfish, large angelfish, hermit crabs and any fish that pick at feather dusters. Drip-acclimate slowly; sudden changes in salinity or pH stress it, and it does not tolerate copper. One per tank.",
+      "feeding": "Filters plankton from the water. Feed live or bottled phytoplankton and small zooplankton such as rotifers and copepods every day, aimed at the open tentacles with the pumps turned down. Feeding in the evening matches its natural rhythm.",
+      "behaviour": "Peaceful and harmless to corals and fish. It wanders until it finds a spot with good flow and then usually stays there. Harassment by fish or crabs that pick at its tentacles stresses it and can make it release its toxin or throw out its organs. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar Sea Apple"
+      ],
+      "summary": "Pepino-do-mar filtrador e colorido, com coroa de tentáculos plumosos. Costuma morrer de fome no aquário e pode envenená-lo se estressado ou morto.",
+      "description": "O sea apple vem com um alerta: estressado ou morrendo, ele pode liberar holoturina, uma toxina do tipo saponina forte o bastante para matar os peixes do aquário. É um filtrador de corpo arredondado que abre uma coroa de tentáculos plumosos na correnteza e os leva um a um à boca para comer o plâncton capturado; na natureza come sobretudo à noite, quando os tentáculos correm menos risco com predadores. Quando o lugar não o agrada, consegue engolir água até inchar quase o dobro e deixar a correnteza levá-lo embora. Vai do Mar Vermelho e da costa leste da África por todo o Indo-Pacífico ocidental, e o comércio o chama de sea apple violeta, indonésio ou filipino. É confundido com o sea apple australiano, Pseudocolochirus axiologus.",
+      "care": "Só para aquaristas experientes, com aquário de recife grande e maduro, de 400 litros ou mais, e tempo para alimentar com plâncton todos os dias. Todos os exemplares são coletados na natureza. Muitos morrem no aquário, de fome lenta, que aparece como encolhimento contínuo, ou depois de uma liberação de toxina que pode matar todos os peixes. Proteja toda entrada de bomba, circulador e ralo, use carvão ativado o tempo todo e troque-o com regularidade, e mantenha-o longe de peixes-borboleta, anjos grandes, ermitões e qualquer peixe que belisque espanadores. Aclimate por gotejamento lento; mudanças bruscas de salinidade ou pH o estressam, e ele não tolera cobre. Um por aquário.",
+      "feeding": "Filtra plâncton da água. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, direcionado aos tentáculos abertos com as bombas desligadas. Alimentar no começo da noite acompanha o ritmo natural dele.",
+      "behaviour": "Pacífico e inofensivo para corais e peixes. Anda até achar um ponto com boa correnteza e então costuma ficar ali. Ser perseguido por peixes ou caranguejos que beliscam os tentáculos o estressa e pode fazê-lo liberar a toxina ou expelir os órgãos. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
