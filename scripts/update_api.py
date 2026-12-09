@@ -24,7 +24,7 @@ Checks (both modes): schema validity of every API file, unique ids across all
 files (species and variants), variant ids prefixed by their species id, the
 `profile` field matches data/species, curated records equal their data/species
 file, aliases point to live ids (or null) and never equal a live id, synonyms
-resolve to their record, web-photo and video files belong to live species, and
+resolve to their record, web-photo, video and article files belong to live species, and
 (in --check) the derived files and dates are up to date.
 """
 import argparse, collections, datetime, glob, hashlib, json, os, re, subprocess, sys
@@ -39,9 +39,10 @@ CATEGORIES = {'fish': 'Fish', 'coral': 'Corals', 'invertebrate': 'Invertebrates'
               'macroalgae': 'Macroalgae', 'sponge': 'Sponges'}
 SCHEMAS = {'index': 'schema/index.schema.json', 'species': 'schema/species.schema.json',
            'aliases': 'schema/aliases.schema.json', 'changes': 'schema/changes.schema.json',
-           'web_photos': 'schema/web-photos.schema.json', 'videos': 'schema/videos.schema.json'}
-THIRD_PARTY = ('Not covered by the ReefBase licenses: data/web-photos/* and data/videos/* only link to photos and '
-               'videos owned by others (shown with their attribution), and a contributed photo (a media item with '
+           'web_photos': 'schema/web-photos.schema.json', 'videos': 'schema/videos.schema.json',
+           'articles': 'schema/articles.schema.json'}
+THIRD_PARTY = ('Not covered by the ReefBase licenses: data/web-photos/*, data/videos/* and data/articles/* link to photos, '
+               'videos and articles owned by others (shown with their attribution), and a contributed photo (a media item with '
                '"credit") is licensed by its photographer under the license in its "license" field and must be '
                'credited as given there.')
 slug = lambda n: re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')
@@ -217,6 +218,10 @@ def main():
     updated = max([r['updated_at'] for r in rows] + [a['since'] for a in aliases.values()])
     changes = {'api_version': API_VERSION, 'updated_at': updated, 'records': rows, 'removed': removed}
 
+    article_paths = sorted(p for p in glob.glob(os.path.join(DATA, 'articles', '*.json'))
+                           if os.path.basename(p) != 'index.json')
+    article_ids = [os.path.basename(p)[:-5] for p in article_paths]
+
     # ---- manifest
     def count_files(sub):
         idx = os.path.join(DATA, sub, 'index.json')
@@ -253,6 +258,9 @@ def main():
             'videos': {'path': 'data/videos/index.json', 'count': count_files('videos'), 'schema': SCHEMAS['videos'],
                        'third_party': True,
                        'description': 'Species with a video file at data/videos/<id>.json: YouTube ids and attribution only.'},
+            'articles': {'path': 'data/articles/index.json', 'count': len(article_ids), 'schema': SCHEMAS['articles'],
+                         'third_party': True,
+                         'description': 'Species with featured articles at data/articles/<id>.json: links, attribution and bilingual descriptions.'},
         },
     }
     for c in cats:
@@ -312,8 +320,23 @@ def main():
         for sid in sorted(listed - files):
             err(f'site/data/{sub}/index.json: lists {sid} but {sid}.json does not exist')
 
+    # ---- featured articles (species ids come from filenames)
+    for path, sid in zip(article_paths, article_ids):
+        articles = load(path)
+        if sid not in species_ids:
+            err(f'{rel(path)}: {sid} is not a live species id')
+        schema_errors = list(V['articles'].iter_errors(articles))
+        for e in schema_errors:
+            err(f'{rel(path)}: {"/".join(map(str, e.absolute_path))}: {e.message}')
+        if not schema_errors:
+            for article in articles:
+                variant = article.get('variant')
+                if variant and (variant not in variant_ids or not variant.startswith(f'{sid}--')):
+                    err(f'{rel(path)}: {variant} is not a variant of {sid}')
+
     # ---- write or compare derived files
     outputs = {os.path.join(DATA, f'{c}.json'): dump_category(data[c]) for c in cats}
+    outputs[os.path.join(DATA, 'articles', 'index.json')] = dump_pretty({'species': article_ids})
     outputs[changes_path] = dump_changes(changes)
     outputs[os.path.join(DATA, 'index.json')] = dump_pretty(manifest)
     html_path = os.path.join(SITE, 'index.html')
