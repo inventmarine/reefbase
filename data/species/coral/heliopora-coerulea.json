@@ -107,5 +107,25 @@
       "colour": "Tecido e pólipos marrons, bege ou cinza-azulados sobre um esqueleto azul por dentro; o azul aparece nas pontas quebradas e em colônias claras."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "heliopora-coerulea-hero-01",
+      "role": "hero",
+      "file": "media/heliopora-coerulea/hero-01-c23566c3.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blue Ridge Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Coral azul em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -100,5 +100,25 @@
       "colour": "Tronco e ramos vermelho-escuros a vermelho-alaranjados, com pólipos brancos a translúcidos quando abertos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nephthyigorgia-sp-hero-01",
+      "role": "hero",
+      "file": "media/nephthyigorgia-sp/hero-01-8dbaef54.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Chili Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Coral chili em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
