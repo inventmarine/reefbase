@@ -96,5 +96,25 @@
       "behaviour": "Semi-agressiva e territorial em volta da toca escolhida, mais ainda com a idade, e rivais da mesma espécie brigam feio. Não faz mal a corais, mas pode beliscar crustáceos muito pequenos. Os casais desovam em fundo duro, e o macho guarda e ventila os ovos até a eclosão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chrysiptera-springeri-hero-01",
+      "role": "hero",
+      "file": "media/chrysiptera-springeri/hero-01-2f9a63f6.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Springer's Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela springeri nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

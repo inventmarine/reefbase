@@ -101,6 +101,25 @@
       "behaviour": "Lento, curioso e confiante, acompanha o dono pelo vidro. É territorial com outros baiacus e pode morder peixes lentos ou dormindo, mas costuma tolerar companheiros maiores e ativos. Come caranguejos, camarões, caramujos, mariscos e corais. Na natureza, os adultos aparecem muitas vezes em casais. Não há registro de reprodução em cativeiro."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "arothron-nigropunctatus-hero-01",
+      "role": "hero",
+      "file": "media/arothron-nigropunctatus/hero-01-0725644c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Dogface Puffer swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu dogface nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

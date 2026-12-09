@@ -1,0 +1,112 @@
+{
+  "id": "rhinecanthus-verrucosus",
+  "profile": "curated",
+  "scientific_name": "Rhinecanthus verrucosus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 219888,
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Blackbelly Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Patch Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-porco-de-mancha-preta",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Rhinecanthus"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blackpatch Triggerfish",
+        "Blackbelly Triggerfish"
+      ],
+      "summary": "The smallest Picasso-type trigger in the trade, still aggressive and an eater of shrimp, crabs and snails. For a fish-only tank.",
+      "description": "Of the Rhinecanthus seen in the trade, this one stays smallest, and in the wild it is also among the shyest: divers usually see it swim off, and small ones dive straight into a hole. It lives on shallow reef flats and protected lagoons, mostly where rubble and algae cover the bottom, often in loose groups and sometimes in distinct pairs. In the trade it is often labelled Bursa Triggerfish, a name that belongs to a different fish, Sufflamen bursa. Its smaller size makes it a fair choice for keepers who want a Picasso-type trigger but cannot house a 30 cm fish; its manners, however, are those of the genus. It is confused with the Picasso triggerfish (Rhinecanthus aculeatus) and the Arabian Picasso (Rhinecanthus assasi).",
+      "care": "Best in a fish-only tank of at least 400 litres with caves, sand and secure rockwork. All specimens sold are wild-collected. It settles well and eats prepared foods, but it is not reef safe: shrimp, crabs, snails and clams are eaten, and it may bite corals and turn over rubble. The usual problem is aggression that grows as it settles in. Keep one per tank, add it last, and pick sturdy tankmates of similar size. Feed with tongs and cover the tank.",
+      "feeding": "A carnivore that takes frozen mysis, krill, chopped squid, prawn and mussel, plus carnivore pellets, once or twice a day. Hard, shell-on items now and then help keep its teeth worn down.",
+      "behaviour": "Shy at first, then bold and territorial. It chases newcomers and fish of similar shape, and two of them fight. At night it rests in a crevice, locked in with its first dorsal spine. In the wild it forms pairs and lays its eggs in a nest on the bottom; it is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Trigger verrucosus",
+        "Peixe-porco-de-mancha-preta"
+      ],
+      "summary": "O menor trigger do tipo picasso no comércio, ainda assim agressivo e comedor de camarões, caranguejos e caramujos. Para aquário só de peixes.",
+      "description": "Entre os Rhinecanthus do comércio, é o que fica menor, e na natureza também é um dos mais tímidos: os mergulhadores costumam vê-lo fugir, e os pequenos mergulham direto num buraco. Vive em platôs rasos de recife e lagunas protegidas, principalmente onde cascalho e algas cobrem o fundo, muitas vezes em grupos soltos e às vezes em casais bem definidos. No comércio é vendido com frequência como Bursa Triggerfish, nome que pertence a outro peixe, Sufflamen bursa. O tamanho menor faz dele uma opção razoável para quem quer um trigger do tipo picasso mas não tem espaço para um peixe de 30 cm; o comportamento, porém, é o do gênero. É confundido com o trigger picasso (Rhinecanthus aculeatus) e com o trigger assasi (Rhinecanthus assasi).",
+      "care": "Fica melhor num aquário só de peixes de pelo menos 400 litros, com tocas, areia e rochas bem firmes. Todos os exemplares vendidos são capturados na natureza. Adapta-se bem e come ração, mas não é reef safe: come camarões, caranguejos, caramujos e mariscos, pode morder corais e revira o cascalho. O problema comum é a agressividade, que aumenta conforme ele se sente em casa. Mantenha um por aquário, coloque-o por último e escolha companheiros robustos e do mesmo porte. Alimente com pinça e tampe o aquário.",
+      "feeding": "Carnívoro que aceita mysis congelado, krill, lula picada, camarão e mexilhão, além de ração para carnívoros, uma ou duas vezes por dia. Alimentos duros e com casca de vez em quando ajudam a gastar os dentes.",
+      "behaviour": "Tímido no começo, depois ousado e territorial. Persegue recém-chegados e peixes de formato parecido, e dois deles brigam. À noite descansa numa fenda, travado com o primeiro espinho dorsal. Na natureza forma casais e põe os ovos num ninho no fundo; não se reproduz em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

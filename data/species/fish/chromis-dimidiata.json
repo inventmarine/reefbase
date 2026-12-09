@@ -99,5 +99,25 @@
       "behaviour": "Pacífico com outras espécies, corais e invertebrados. Em grupo existe uma hierarquia, e o peixe do topo pode ficar insistente com os da mesma espécie. Formam pares para desovar; os ovos ficam presos numa superfície dura e o macho os vigia e ventila."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-dimidiata-hero-01",
+      "role": "hero",
+      "file": "media/chromis-dimidiata/hero-01-5cda57eb.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Chocolate-dip chromis (Pycnochromis dimidiatus), dark brown in front and white behind, in a reef aquarium",
+        "pt-BR": "Cromis-chocolate (Pycnochromis dimidiatus), marrom-escuro na frente e branco atrás, em um aquário marinho"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

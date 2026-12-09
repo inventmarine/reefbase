@@ -1,0 +1,117 @@
+{
+  "id": "cantherhines-pardalis",
+  "profile": "curated",
+  "scientific_name": "Cantherhines pardalis",
+  "authority": "(Rüppell, 1837)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Honeycomb Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Wire-net Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Wirenet Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Leopard Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Porco melado",
+      "lang": "pt",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 220058,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cantherhines"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_snails",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Honeycomb Filefish"
+      ],
+      "summary": "Secretive filefish of outer reef slopes that drifts with seaweed rafts when young; for a fish-only tank of 400 litres or more.",
+      "description": "Young honeycomb filefish travel with loose floating weed at the surface, and adults are often found under large Sargassum rafts in the wet season, a habit that helps explain its huge range. It lives from the Red Sea and South Africa across the Indian Ocean to southern Japan and the islands of the South Pacific, and also on the Atlantic side of Africa, from the Gulf of Guinea to the Cape. In the Hawaiian Islands it is replaced by a close relative, Cantherhines sandwichiensis, with which it is easily confused. On the reef it lives alone on outer slopes, often in silty areas, between 2 and about 20 metres, and stays near cover while it picks small animals and growth off the bottom.",
+      "care": "For keepers with a fish-only aquarium of 400 litres or more, with live rock to graze and caves to retreat into. It usually stays around 15 cm but can reach 25 cm. Every specimen sold is wild-collected. It is not reef-safe: it picks at corals, clams, snails and small crustaceans. Keep one per tank. The usual problem is a shy newcomer that is outcompeted at feeding time by faster fish, so choose calm tank mates and watch that it eats.",
+      "feeding": "Omnivore. Start with two or three small meals a day of thawed mysis, enriched brine shrimp, chopped clam or shrimp and mixed frozen foods, then add pellets and nori or other algae once it feeds well.",
+      "behaviour": "Peaceful and secretive, usually alone. It retreats quickly when disturbed and comes out more as it settles. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Filefish favo-de-mel"
+      ],
+      "summary": "Filefish discreto das encostas externas do recife que, jovem, viaja com algas à deriva; para aquário só de peixes de 400 litros ou mais.",
+      "description": "Os jovens do filefish favo-de-mel viajam com algas soltas na superfície, e os adultos costumam aparecer embaixo de grandes bancos de sargaço na época das chuvas, hábito que ajuda a explicar sua distribuição enorme. Vive do mar Vermelho e da África do Sul, atravessando o oceano Índico, até o sul do Japão e as ilhas do Pacífico Sul, e também no lado atlântico da África, do golfo da Guiné ao Cabo. Nas ilhas do Havaí é substituído por um parente próximo, Cantherhines sandwichiensis, com quem é facilmente confundido. No recife vive sozinho nas encostas externas, muitas vezes em áreas com sedimento, entre 2 e uns 20 metros, e fica perto de abrigo enquanto cata pequenos animais e o que cresce no fundo.",
+      "care": "Para quem tem um aquário só de peixes de 400 litros ou mais, com rocha viva para pastar e tocas para se esconder. Em geral fica em torno de 15 cm, mas pode chegar a 25 cm. Todos os exemplares à venda são selvagens. Não é seguro para reef: belisca corais, tridacnas, caramujos e pequenos crustáceos. Mantenha um por aquário. O problema típico é o recém-chegado tímido que perde a comida para peixes mais rápidos; escolha companheiros calmos e confira se ele está comendo.",
+      "feeding": "Onívoro. Comece com duas ou três porções pequenas ao dia de mysis, artêmia enriquecida, marisco ou camarão picado e mix congelado; depois acrescente ração e nori ou outras algas quando ele estiver comendo bem.",
+      "behaviour": "Pacífico e discreto, normalmente solitário. Foge rápido quando assustado e aparece mais à medida que se adapta. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

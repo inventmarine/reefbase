@@ -105,5 +105,25 @@
       "behaviour": "Agressiva, e mais ainda com a idade. Os adultos defendem um território de alimentação e expulsam outros pastadores usando o tamanho, e não toleram outro da mesma espécie. Os machos limpam um ninho em coral morto e guardam os ovos; às vezes comem a postura inteira."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "microspathodon-chrysurus-hero-01",
+      "role": "hero",
+      "file": "media/microspathodon-chrysurus/hero-01-c8f139b3.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Jewel Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela jewel nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

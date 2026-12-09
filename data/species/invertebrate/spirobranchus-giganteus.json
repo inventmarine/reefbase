@@ -1,0 +1,124 @@
+{
+  "id": "spirobranchus-giganteus",
+  "profile": "curated",
+  "scientific_name": "Spirobranchus giganteus",
+  "authority": "(Pallas, 1766)",
+  "rank": "species",
+  "family": "Serpulidae",
+  "worms_aphia_id": 209944,
+  "other_names": [
+    {
+      "name": "Christmas Tree Worm",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Christmas Tree Worm Rock",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Jewel Stone",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Verme árvore-de-natal",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Annelida",
+    "class": "Polychaeta",
+    "order": "Sabellida",
+    "genus": "Spirobranchus"
+  },
+  "group": "invertebrate",
+  "subgroup": "worm",
+  "native_range": [
+    "caribbean",
+    "western_atlantic",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "red",
+    "orange",
+    "yellow",
+    "white"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 300
+    },
+    "flow": "moderate",
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Christmas Tree Rock"
+      ],
+      "summary": "A live Porites coral head studded with Christmas tree worms. Both the filter-feeding worms and the host coral need care to last.",
+      "description": "What is sold as Christmas Tree Rock is a living colony of the stony coral Porites with Christmas tree worms embedded in it. Each worm's larva settles on living coral and builds a limy tube; the coral grows up around it, so the worm ends up sunk deep in the coral head with only its two spiral crowns showing. The crowns are made of feathery radioles that filter food from the water and also serve for breathing, and a spined lid, the operculum, seals the tube when the worm pulls back. Pallas described the species in 1766. Spirobranchus giganteus in the strict sense is a Caribbean worm; researchers now refer most Indo-Pacific Christmas tree worms, the ones on most Christmas Tree Rocks, to the Spirobranchus corniculatus species complex, although the trade sells them all under the older name. It is commonly confused with feather duster worms such as Sabellastarte and with the coco worm Protula.",
+      "care": "Suits an experienced reef keeper with a mature tank of 75 litres or more. Every rock sold is a wild-collected coral colony. The most common failure is the coral, not the worms: when the Porites tissue dies, algae cover the rock and the worms decline. Keep it as a stony coral, with moderate to strong light (about 150 to 300 PAR), moderate flow and stable calcium, alkalinity and magnesium, on the rockwork or the sand bed where fish will not pick at the crowns. The worms do not tolerate copper. Collecting wild coral is banned in Brazil.",
+      "feeding": "The worms are filter feeders that sieve fine particles and plankton from the water. In a clean tank they can starve, so dose phytoplankton or a fine liquid plankton food near the rock several times a week. The Porites gets much of its energy from its symbiotic algae under good light.",
+      "behaviour": "Peaceful and harmless to other animals. The worms withdraw into their tubes in an instant when a shadow passes or something touches them, and slowly unfurl their crowns again. The sexes are separate and spawn into the water; breeding in aquariums is very rare.",
+      "colour": "Paired spiral crowns in blue, red, orange, yellow, white or mixed colours, set in a brown to cream Porites coral head."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Rocha árvore-de-natal"
+      ],
+      "summary": "Uma cabeça viva de coral Porites cheia de vermes árvore-de-natal. Tanto os vermes filtradores quanto o coral precisam de cuidados.",
+      "description": "O que se vende como rocha árvore-de-natal é uma colônia viva do coral duro Porites com vermes árvore-de-natal embutidos nela. A larva de cada verme se fixa no coral vivo e constrói um tubo calcário; o coral cresce em volta, e o verme acaba enterrado fundo na cabeça de coral, só com as duas coroas em espiral à mostra. As coroas são formadas por radíolos plumosos que filtram alimento da água e também servem para respirar, e uma tampa com espinhos, o opérculo, fecha o tubo quando o verme se recolhe. Pallas descreveu a espécie em 1766. Spirobranchus giganteus em sentido estrito é um verme do Caribe; os pesquisadores hoje atribuem a maioria dos vermes árvore-de-natal do Indo-Pacífico, os da maioria dessas rochas, ao complexo de espécies Spirobranchus corniculatus, embora o comércio venda todos pelo nome antigo. É confundido com os vermes espanador, como Sabellastarte, e com o verme coco Protula.",
+      "care": "Indicada para aquaristas experientes, com aquário maduro a partir de 75 litros. Toda rocha vendida é uma colônia de coral coletada na natureza. O fracasso mais comum é do coral, não dos vermes: quando o tecido do Porites morre, as algas cobrem a rocha e os vermes definham. Mantenha-a como um coral duro, com luz de moderada a forte (cerca de 150 a 300 de PAR), fluxo moderado e cálcio, alcalinidade e magnésio estáveis, na rocha ou no substrato, onde os peixes não belisquem as coroas. Os vermes não toleram cobre. A coleta de corais na natureza é proibida no Brasil.",
+      "feeding": "Os vermes são filtradores que peneiram partículas finas e plâncton da água. Num aquário muito limpo podem passar fome, então aplique fitoplâncton ou um alimento líquido fino à base de plâncton perto da rocha várias vezes por semana. O Porites tira boa parte da energia das algas simbiontes sob boa iluminação.",
+      "behaviour": "Pacífica e inofensiva para os outros animais. Os vermes se recolhem no tubo num instante quando passa uma sombra ou algo os toca, e depois abrem as coroas de novo devagar. Os sexos são separados e liberam os gametas na água; a reprodução em aquário é muito rara.",
+      "colour": "Coroas em espiral, aos pares, azuis, vermelhas, laranja, amarelas, brancas ou mescladas, numa cabeça de coral Porites marrom a creme."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

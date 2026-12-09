@@ -1,0 +1,135 @@
+{
+  "id": "rhodactis-sp",
+  "profile": "curated",
+  "scientific_name": "Rhodactis sp.",
+  "authority": "Milne Edwards & Haime, 1851",
+  "rank": "genus",
+  "family": "Discosomidae",
+  "worms_aphia_id": 267806,
+  "other_names": [
+    {
+      "name": "Rhodactis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Fluffy Rhodactis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Bounce Mushroom",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Rhodactis",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Corallimorpharia",
+    "genus": "Rhodactis"
+  },
+  "group": "coral",
+  "subgroup": "mushroom",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "purple",
+    "blue",
+    "red",
+    "orange",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rhodactis Mushroom"
+      ],
+      "summary": "Mushroom coral genus with textured, tentacled discs, from fluffy hairy mushrooms to bounce mushrooms. Mostly hardy under low light and gentle flow.",
+      "description": "The genus behind the hairy, fluffy and bounce mushrooms of the hobby. Some large, fluffy forms are adopted by clownfish as hosts, which keepers value as an alternative to an anemone that will never walk into a pump. Rhodactis is a corallimorph: it builds no skeleton, though its internal anatomy is that of a stony coral. WoRMS accepts about seven species, from the Red Sea and the Indo-Pacific to the Caribbean, and trade polyps come from many Pacific locations, Tonga and Australia among them. Most are sold under colour or strain names without a species identification. Symbiotic algae (zooxanthellae) in their tissue supply part of their food, and they also catch plankton and larger prey. They are commonly confused with Discosoma and Ricordea mushrooms.",
+      "care": "Most forms are easy and suit a newer reef tank of 40 litres or more; many are aquacultured, and wild polyps are sold as well. Give them low to moderate light, about 50 to 150 PAR, and low to moderate flow, low on the rock or on the sand. Leave about 10 cm to other corals: in a tank that suits them they multiply until they crowd their neighbours. Bounce mushrooms are the exception: they are fussier than other Rhodactis and need stable water, subdued light and gentle flow to keep their vesicles full, so treat them as a moderate-level coral.",
+      "feeding": "Their symbiotic algae cover part of their needs. They also take food readily: small pieces of mysis or a fine coral food placed on the disc every week or two help growth.",
+      "behaviour": "Semi-aggressive towards corals: the tentacles sting on contact, and spreading groups can overgrow slower corals. Harmless to fish; clownfish may host in the larger fluffy forms. They multiply by splitting and by pieces of the foot or disc edge that grow into new polyps within a few months.",
+      "colour": "Discs covered in short tentacles or bubble-like vesicles; green, purple, blue, red, orange or brown, often with contrasting tips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cogumelo Rhodactis"
+      ],
+      "summary": "Gênero de cogumelos de disco texturizado e com tentáculos, do hairy ao bounce. Em geral resistentes, com pouca luz e fluxo suave.",
+      "description": "O gênero dos cogumelos hairy, fluffy e bounce do aquarismo. Algumas formas grandes e felpudas são adotadas por peixes-palhaço como hospedeiro, o que os aquaristas valorizam como alternativa a uma anêmona que nunca vai sair andando até a bomba. Rhodactis é um corallimorpharia: não forma esqueleto, embora a anatomia interna seja a de um coral duro. O WoRMS aceita cerca de sete espécies, do Mar Vermelho e do Indo-Pacífico até o Caribe, e os pólipos do comércio vêm de vários pontos do Pacífico, entre eles Tonga e Austrália. A maioria é vendida por nomes de cor ou de linhagem, sem identificação da espécie. Algas simbiontes (zooxantelas) nos tecidos fornecem parte do alimento, e eles também capturam plâncton e presas maiores. São confundidos com os cogumelos Discosoma e Ricordea.",
+      "care": "A maioria das formas é fácil e serve para um aquário mais novo, a partir de 40 litros; muitas são de aquicultura, e pólipos da natureza também são vendidos. Dê luz de baixa a moderada, cerca de 50 a 150 de PAR, e fluxo de fraco a moderado, na parte baixa da rocha ou na areia. Deixe uns 10 cm até outros corais: num aquário que lhes agrada, eles se multiplicam até apertar os vizinhos. Os cogumelos bounce são a exceção: são mais exigentes que os outros Rhodactis e precisam de água estável, luz suave e fluxo leve para manter as vesículas cheias, então trate-os como coral de nível moderado.",
+      "feeding": "As algas simbiontes cobrem parte do que precisam. Também aceitam alimento com facilidade: pedacinhos de mysis ou um alimento fino para corais sobre o disco a cada uma ou duas semanas ajudam no crescimento.",
+      "behaviour": "Semiagressivos com corais: os tentáculos queimam no contato, e grupos em expansão podem cobrir corais que crescem mais devagar. Inofensivos para peixes; palhaços podem se hospedar nas formas felpudas maiores. Multiplicam-se por divisão e por pedaços do pé ou da borda do disco, que viram novos pólipos em poucos meses.",
+      "colour": "Discos cobertos de tentáculos curtos ou de vesículas como bolhas; verde, roxo, azul, vermelho, laranja ou marrom, muitas vezes com pontas de outra cor."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

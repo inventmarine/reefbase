@@ -1,0 +1,125 @@
+{
+  "id": "chaetodermis-penicilligerus",
+  "profile": "curated",
+  "scientific_name": "Chaetodermis penicilligerus",
+  "authority": "(Cuvier, 1816)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Leafy Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tasseled Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Prickly Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tasselled Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Leafy Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tassle Filefish",
+      "lang": "en",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Tassled Filefish",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 280112,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chaetodermis"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_snails",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "live_brine",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tassel Filefish"
+      ],
+      "summary": "Slow, weed-like filefish of coastal reefs that grows to about 30 cm; a calm fish-only species that needs room and patient feeding.",
+      "description": "This is the only species in its genus: WoRMS lists no other accepted Chaetodermis, and the genus name itself means hair-skin. It survives by camouflage rather than speed, drifting among weed so that it looks like part of the plant growth. In nature it lives in weedy areas of coastal reefs and on soft bottoms that are trawled, from the Indo-Malayan region north to Japan and south to Australia, at 2 to 25 metres, and its flesh is eaten where it is caught. Its calm, deliberate swimming makes it a fascinating fish for a large display, but it grows far larger than most filefish sold and eats corals and other sessile invertebrates. It is sometimes confused with other leafy or weedy filefish and with juvenile leatherjackets that are offered under similar names.",
+      "care": "Needs a large aquarium of 600 litres or more without corals, either fish-only or planted mainly with macroalgae, with gentle flow, rockwork and leafy cover such as macroalgae. Adults can exceed 30 cm. Every specimen sold is wild-collected. It is not reef-safe: it picks at corals, sponges, clams, snails, crabs and urchins. Keep one per tank, with peaceful tank mates that will not steal its food. The usual problem is a fish that does not start feeding; quarantine it, offer a range of foods, and use live adult brine shrimp to get it eating if needed.",
+      "feeding": "Omnivore. Feed two or three times a day: thawed mysis, enriched brine shrimp, chopped shrimp, squid, clam or mussel, mixed frozen foods, and algae such as nori. Some fish are slow to accept frozen food at first; live brine shrimp can start them, after which frozen foods and pellets can follow.",
+      "behaviour": "Peaceful and slow, relying on hiding rather than fleeing. It may quarrel with other filefish but leaves unrelated fish alone. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Filefish franjado"
+      ],
+      "summary": "Filefish lento, parecido com uma alga, de recifes costeiros, que chega a uns 30 cm; espécie calma para aquário grande só de peixes.",
+      "description": "É a única espécie do gênero: o WoRMS não reconhece nenhuma outra Chaetodermis, e o próprio nome do gênero quer dizer pele com pelos. Sobrevive pela camuflagem, não pela velocidade, flutuando entre as algas como se fizesse parte delas. Na natureza vive em áreas com algas de recifes costeiros e em fundos moles onde se pesca de arrasto, da região indo-malaia até o Japão e a Austrália, entre 2 e 25 metros, e sua carne é consumida onde é pescado. O nado calmo e pausado faz dele um peixe fascinante para um aquário grande, mas ele cresce muito mais que a maioria dos filefish vendidos e come corais e outros invertebrados fixos. Às vezes é confundido com outros filefish folhosos e com leatherjackets jovens vendidos com nomes parecidos.",
+      "care": "Para quem tem um aquário só de peixes, ou dominado por macroalgas, de 600 litros ou mais, com correnteza suave, rochas e abrigo folhoso, como macroalgas. Os adultos passam de 30 cm. Todos os exemplares à venda são selvagens. Não é seguro para reef: belisca corais, esponjas, tridacnas, caramujos, caranguejos e ouriços. Mantenha um por aquário, com companheiros pacíficos que não roubem a comida. O problema típico é o peixe que não começa a comer; faça quarentena, ofereça vários alimentos e, se preciso, use artêmia adulta viva para iniciar.",
+      "feeding": "Onívoro. Alimente duas ou três vezes ao dia: mysis, artêmia enriquecida, camarão, lula, marisco ou mexilhão picados, mix congelado e algas como nori. Alguns demoram a aceitar congelados; a artêmia viva costuma destravar a alimentação, e depois entram os congelados e a ração.",
+      "behaviour": "Pacífico e lento, prefere se esconder a fugir. Pode brigar com outros filefish, mas deixa em paz peixes de outras famílias. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
