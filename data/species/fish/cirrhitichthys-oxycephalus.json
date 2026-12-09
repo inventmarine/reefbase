@@ -1,0 +1,102 @@
+{
+  "id": "cirrhitichthys-oxycephalus",
+  "profile": "curated",
+  "scientific_name": "Cirrhitichthys oxycephalus",
+  "authority": "(Bleeker, 1855)",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 218853,
+  "other_names": [
+    {
+      "name": "Coral Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pixie Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhitichthys"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "yes"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "harem",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pixy Hawkfish"
+      ],
+      "summary": "Hardy, bold hawkfish that perches on corals and rock. Leaves corals alone, but hunts small shrimp and very small fish.",
+      "description": "Its range reaches both sides of the Pacific. It lives from the Red Sea and South Africa across the Indian Ocean and the Pacific to the Marquesas, and it also lives on the other side of the Pacific, from the Gulf of California to Colombia and the Galápagos Islands. It favours clear water with rich coral growth in lagoons, channels and outer reefs, from below the surge zone to at least 40 metres, and rests on, inside or under hard and soft corals. Males are territorial and keep harems of females. In the aquarium it is a tough, active hawkfish with a lot of character that ignores corals. It is confused with the falco hawkfish and with Cirrhitichthys aprinus, the spotted hawkfish.",
+      "care": "Suits a beginner with a reef or fish-only tank of 150 litres or more. Give it perches and ledges at several levels. All fish on sale are wild-caught. Keep one per tank and add it last: once settled it can harass small, peaceful fish and newcomers, so its tankmates should be its own size or larger. The thing that most often goes wrong is a jump, so the tank needs a tight lid or mesh. Small ornamental shrimp, crabs and very small fish will be hunted.",
+      "feeding": "A carnivore that eats crustaceans and small fish in the wild. Offer thawed frozen mysis, brine shrimp and mixed seafood once or twice a day. It takes pellets readily and is an easy feeder.",
+      "behaviour": "More assertive than most small hawkfish: territorial around its perches, aggressive to other hawkfish and inclined to pick on smaller fish added after it. In the wild one male holds a harem of several females. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão pixy"
+      ],
+      "summary": "Peixe-falcão resistente e ousado que pousa em corais e rochas. Não mexe nos corais, mas caça camarões pequenos e peixes miúdos.",
+      "description": "A sua distribuição alcança os dois lados do Pacífico. Ocorre do Mar Vermelho e da África do Sul, atravessando o Índico e o Pacífico até as Marquesas, e também do outro lado do Pacífico, do Golfo da Califórnia à Colômbia e às Galápagos. Prefere água clara com muito coral, em lagunas, canais e recifes externos, de baixo da zona de arrebentação até pelo menos 40 metros, e descansa sobre, dentro ou embaixo de corais duros e moles. Os machos são territoriais e mantêm haréns de fêmeas. No aquário é um peixe-falcão resistente, ativo e cheio de personalidade, que ignora os corais. É confundido com o falco hawkfish e com Cirrhitichthys aprinus, o spotted hawkfish.",
+      "care": "Serve para iniciantes com aquário reef ou só de peixes a partir de 150 litros. Ofereça poleiros e saliências em vários níveis. Todos os exemplares à venda são selvagens. Mantenha um por aquário e coloque-o por último: depois de adaptado pode perseguir peixes pequenos e pacíficos e os recém-chegados, então os companheiros devem ser do seu tamanho ou maiores. O problema mais comum é o salto, então use tampa bem fechada ou tela. Camarões ornamentais pequenos, caranguejos e peixes muito pequenos serão caçados.",
+      "feeding": "Carnívoro que, na natureza, come crustáceos e peixes pequenos. Ofereça mysis, artêmia e mix de frutos do mar congelados e descongelados, uma ou duas vezes por dia. Aceita ração com facilidade e é fácil de alimentar.",
+      "behaviour": "Mais atrevido que a maioria dos peixes-falcão pequenos: territorial em volta dos poleiros, agressivo com outros peixes-falcão e propenso a implicar com peixes menores colocados depois dele. Na natureza um macho mantém um harém de várias fêmeas. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
