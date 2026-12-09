@@ -86,5 +86,25 @@
       "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados. Defende um pequeno território em volta do tubo, abrindo as nadadeiras e a boca, e não tolera outros blênios-de-tubo por perto. Como outros quenopsídeos, o macho guarda os ovos dentro do abrigo até eclodirem larvas que vivem no plâncton."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "ekemblemaria-myersi-hero-01",
+      "role": "hero",
+      "file": "media/ekemblemaria-myersi/hero-01-36b8c4c6.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Eyebrow Barnacle Blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio-sobrancelha nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

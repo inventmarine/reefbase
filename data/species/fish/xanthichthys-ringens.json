@@ -1,0 +1,101 @@
+{
+  "id": "xanthichthys-ringens",
+  "profile": "curated",
+  "scientific_name": "Xanthichthys ringens",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Red Tail Triggerfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Redtail Trigger",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 159486,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Xanthichthys"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 580,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sargassum Triggerfish"
+      ],
+      "summary": "Atlantic plankton-picking trigger that grows up in floating Sargassum. Fairly calm, but shrimp, crabs and snails are on its menu.",
+      "description": "Named for where it grows up: young fish drift among floating mats of Sargassum weed before settling on the reef. Adults live on seaward reef slopes, usually well below 30 m, where in some places they are among the most common fish, alone or in small groups. Its range runs from the Carolinas through the Gulf of Mexico and the Caribbean to the Lesser Antilles, with records off Brazil. Reef keepers like it because it spends its time swimming in open water and leaves corals alone, though FishBase notes that wild fish also eat crabs and sea urchins. It spawns in deep water. It is confused with its Pacific relatives, the crosshatch triggerfish (Xanthichthys mento) and the bluechin triggerfish (Xanthichthys auromarginatus).",
+      "care": "For keepers with some experience and a mature tank of at least 580 litres, with a long swimming lane and rock caves for the night. Every fish sold is wild-collected. Corals are generally safe, but crabs, shrimp, snails and urchins are likely prey. The most common problem is mixing it with small or timid fish in a crowded tank; give it tankmates of similar size and add it last. One per tank. A lid is recommended.",
+      "feeding": "Takes frozen mysis, krill and mixed frozen seafood readily, along with marine pellets and flakes. Feed small amounts three to five times a day, and give hard, shell-on foods now and then to keep its teeth worn down.",
+      "behaviour": "One of the more peaceful triggers, but it can turn on fish that move into its cave or compete for food, and it fights other triggers. It rearranges sand and small rocks around its den. At night it locks itself into a crevice with its dorsal spine. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sargassum trigger"
+      ],
+      "summary": "Peixe-porco planctívoro do Atlântico que cresce no sargaço flutuante. Bem calmo, mas come camarões, caranguejos e caramujos.",
+      "description": "O nome vem de onde ele cresce: os jovens vivem à deriva entre bancos flutuantes de sargaço antes de se fixar no recife. Os adultos ficam em encostas externas de recife, em geral bem abaixo de 30 m, onde em alguns lugares estão entre os peixes mais comuns, sozinhos ou em pequenos grupos. Vai das Carolinas pelo golfo do México e o Caribe até as Pequenas Antilhas, com registros na costa do Brasil. Os aquaristas gostam dele porque passa o tempo nadando em água aberta e não mexe nos corais, embora o FishBase registre que na natureza também come caranguejos e ouriços. Desova em águas profundas. É confundido com os parentes do Pacífico, o crosshatch trigger (Xanthichthys mento) e o blue throat trigger (Xanthichthys auromarginatus).",
+      "care": "Para aquaristas com alguma experiência e um aquário maduro de pelo menos 580 litros, com uma faixa longa de nado e tocas nas rochas para a noite. Todos os exemplares vendidos são selvagens. Os corais costumam ficar seguros, mas caranguejos, camarões, caramujos e ouriços são presas prováveis. O problema mais comum é colocá-lo com peixes pequenos ou tímidos num aquário lotado; escolha companheiros do mesmo porte e coloque-o por último. Um por aquário. Recomenda-se tampa.",
+      "feeding": "Aceita bem mysis congelado, krill e misturas congeladas de frutos do mar, além de ração marinha em grânulos e flocos. Dê pouca comida de três a cinco vezes ao dia e, de vez em quando, alimentos duros com casca para gastar os dentes.",
+      "behaviour": "Um dos triggers mais pacíficos, mas pode atacar peixes que entram na sua toca ou disputam comida, e briga com outros triggers. Remexe areia e pedras pequenas em volta da toca. À noite se trava numa fenda com o espinho dorsal. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

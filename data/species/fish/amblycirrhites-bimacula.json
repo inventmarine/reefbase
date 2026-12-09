@@ -1,0 +1,94 @@
+{
+  "id": "amblycirrhites-bimacula",
+  "profile": "curated",
+  "scientific_name": "Amblycirrhitus bimacula",
+  "authority": "(Jenkins, 1903)",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 218851,
+  "synonyms": [
+    "Amblycirrhites bimacula"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amblycirrhitus"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Two Spot Hawkfish"
+      ],
+      "summary": "Small, shy hawkfish that lives in crevices rather than on top of the rock. Ignores corals, but small shrimp are at risk.",
+      "description": "Most hawkfish sit in plain view on a high perch. This one does the opposite: on the reef it stays in or close to the gaps between rocks, coral and rubble, and it rarely shows itself. It lives on seaward reefs where the water moves with surge or current, usually between 2 and 15 metres, from East Africa across the Indo-Pacific to Hawaii and the Tuamotu Islands. In the wild it feeds on small crustaceans. For reef keepers it is a small, hardy predator that leaves corals alone and spends more time in the rockwork than most of its relatives. It is often still sold under the misspelt name \"Amblycirrhites\"; the genus is Amblycirrhitus.",
+      "care": "Suits a beginner with a reef or fish-only tank of 110 litres or more, with plenty of rockwork full of holes and ledges. All fish on sale are wild-caught. Keep one per tank: it does not share space with other hawkfish, and larger hawkfish will bully it. The thing that most often goes wrong is a jump, so the tank needs a tight lid or mesh cover. Cleaner, peppermint and other small shrimp are likely to be eaten, and very small fish such as gobies may be hunted too. Expect it to stay out of sight for the first days.",
+      "feeding": "A carnivore that hunts small crustaceans. Give thawed frozen mysis, brine shrimp and mixed seafood, chopped small, once or twice a day. Most fish move on to pellets once settled. Because it hides, make sure some food drifts down into the rockwork where it waits.",
+      "behaviour": "Shy rather than bold, but still territorial: it defends its crevice against other bottom-dwelling fish of similar size and does not tolerate other hawkfish. It ignores larger, mid-water fish. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão two spot"
+      ],
+      "summary": "Peixe-falcão pequeno e tímido que vive nas frestas da rocha, não em cima dela. Não mexe nos corais, mas come camarões pequenos.",
+      "description": "A maioria dos peixes-falcão fica à vista, pousada no alto. Este faz o contrário: no recife vive dentro ou bem perto das frestas entre rochas, corais e cascalho e raramente se mostra. Ocorre em recifes externos com ondulação ou correnteza, em geral entre 2 e 15 metros, da África Oriental, atravessando o Indo-Pacífico, até o Havaí e as ilhas Tuamotu. Na natureza come pequenos crustáceos. Para o aquarista é um predador pequeno e resistente, que ignora os corais e passa mais tempo dentro da rocha do que os outros da família. Ainda é vendido com o nome escrito errado, \"Amblycirrhites\"; o gênero correto é Amblycirrhitus.",
+      "care": "Serve para iniciantes com aquário reef ou só de peixes a partir de 110 litros, com bastante rocha cheia de buracos e saliências. Todos os exemplares à venda são selvagens. Mantenha um por aquário: não divide espaço com outros peixes-falcão, e os maiores da família vão persegui-lo. O problema mais comum é o salto, então o aquário precisa de tampa bem fechada ou tela. Camarões pequenos, como cleaner e peppermint, devem virar comida, e peixes muito pequenos, como gobies, também podem ser caçados. Nos primeiros dias é normal ele ficar escondido.",
+      "feeding": "Carnívoro que caça pequenos crustáceos. Ofereça mysis, artêmia e mix de frutos do mar congelados, descongelados e bem picados, uma ou duas vezes por dia. A maioria passa a aceitar ração depois de adaptada. Como ele fica escondido, deixe parte da comida descer até a rocha onde ele espera.",
+      "behaviour": "Mais tímido do que ousado, mas territorial: defende a sua fresta de outros peixes de fundo do mesmo tamanho e não tolera outros peixes-falcão. Ignora peixes maiores que nadam na meia-água. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

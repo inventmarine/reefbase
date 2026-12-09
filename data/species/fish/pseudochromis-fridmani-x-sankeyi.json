@@ -83,5 +83,25 @@
       "behaviour": "Mais calmo que a maioria dos dottybacks, mas ainda territorial: toma posse de uma toca e a defende de outros dottybacks e de peixes de forma parecida. As cores desbotam quando está estressado e voltam quando ele se acalma."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pseudochromis-fridmani-x-sankeyi-hero-01",
+      "role": "hero",
+      "file": "media/pseudochromis-fridmani-x-sankeyi/hero-01-8efd4286.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Electric Indigo Dottyback swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Dottyback electric indigo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,110 @@
+{
+  "id": "pseudobalistes-flavimarginatus",
+  "profile": "curated",
+  "scientific_name": "Pseudobalistes flavimarginatus",
+  "authority": "(Rüppell, 1829)",
+  "worms_aphia_id": 219884,
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Yellowface Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pineapple Trigger",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudobalistes"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 45,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowmargin Triggerfish"
+      ],
+      "summary": "Big, sand-digging triggerfish for a very large fish-only tank. It eats invertebrates and corals, and nesting females defend their nests fiercely.",
+      "description": "Its nesting is a feat of engineering: males gather on traditional spawning grounds in sand-bottomed channels and cuts through the reef, where each clears a crater that can be up to 2 metres across and 70 centimetres deep, blowing and carrying the sand away. Females arrive a few days later and choose a male, and the females that guard the nests are aggressive, divers included. Outside the breeding season it lives alone or in pairs on lagoon floors and slopes, coastal reefs and estuaries, often in silty water, and juveniles may gather in small groups where they are common. It feeds on the tips of branching corals, snails, crustaceans, sea urchins and sea squirts. For aquarists it is a large, hardy predator with plenty of personality but a long list of things it will eat. It is often confused with the titan triggerfish, Balistoides viridescens, and with the bluelined triggerfish, Pseudobalistes fuscus.",
+      "care": "Only for keepers with a very large fish-only tank, at least 1500 litres for an adult, with a broad sand area, caves and rock fixed so it cannot be toppled. Every fish sold is wild-collected. What most often goes wrong is underestimating its size: juveniles are small and peaceful-looking, but an adult is a heavy, strong fish that digs constantly and dominates the tank. Keep one per tank, with large and robust tankmates. Shrimp, crabs, snails, clams, urchins, small fish and corals are all at risk. It is messy and stirs up sand, so filtration must be strong. Beware of bites during maintenance.",
+      "feeding": "An easy feeder that takes most meaty foods. Give shell-on shrimp, clams and mussels in the shell, squid, krill and a marine pellet once or twice a day for adults and more often for juveniles. Hard-shelled foods help keep its teeth in shape.",
+      "behaviour": "Solitary and aggressive to other triggerfish and to fish that compete for the bottom. It moves sand and rubble all day, piling it up and blowing out hollows. It sleeps wedged in a crevice. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Yellowmargin trigger"
+      ],
+      "summary": "Peixe-porco grande que cava a areia, para aquário muito grande só de peixes. Come invertebrados e corais, e as fêmeas defendem o ninho com ferocidade.",
+      "description": "A forma como faz o ninho é uma obra de engenharia: os machos se reúnem em áreas tradicionais de desova em canais de fundo arenoso e passagens no recife, onde cada um abre uma cratera de até 2 metros de largura e 70 centímetros de profundidade, soprando e carregando a areia. As fêmeas chegam alguns dias depois e escolhem um macho, e as fêmeas que guardam os ninhos ficam agressivas, inclusive com mergulhadores. Fora da época de reprodução, vive sozinho ou em casais no fundo e nas encostas de lagunas, em recifes costeiros e estuários, muitas vezes em água turva, e os jovens podem formar pequenos grupos onde são comuns. Come pontas de corais ramificados, caramujos, crustáceos, ouriços e ascídias. Para o aquarista é um predador grande e resistente, com muita personalidade, mas uma longa lista de coisas que come. É muitas vezes confundido com o titan trigger, Balistoides viridescens, e com o blue line trigger, Pseudobalistes fuscus.",
+      "care": "Só para quem tem um aquário muito grande só de peixes, de pelo menos 1500 litros para um adulto, com uma área ampla de areia, tocas e rochas fixadas de forma que ele não as derrube. Todos os exemplares vendidos são selvagens. O erro mais comum é subestimar o tamanho: os jovens são pequenos e parecem tranquilos, mas o adulto é um peixe pesado e forte que cava o tempo todo e domina o aquário. Mantenha um por aquário, com companheiros grandes e robustos. Camarões, caranguejos, caramujos, tridacnas, ouriços, peixes pequenos e corais correm risco. Faz muita sujeira e levanta areia, então a filtragem precisa ser forte. Cuidado com mordidas durante a manutenção.",
+      "feeding": "Fácil de alimentar, aceita a maioria dos alimentos carnosos. Ofereça camarão com casca, mariscos e mexilhões na concha, lula, krill e ração marinha uma ou duas vezes ao dia para adultos e com mais frequência para jovens. Alimentos com casca dura ajudam a manter os dentes em forma.",
+      "behaviour": "Solitário e agressivo com outros peixes-porco e com peixes que disputam o fundo. Move areia e cascalho o dia todo, amontoando e abrindo buracos. Dorme encaixado numa fenda. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
