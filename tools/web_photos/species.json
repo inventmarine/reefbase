@@ -8628,6 +8628,80 @@
     "garden eel"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-argus",
+   "base": "Cephalopholis argus grouper",
+   "colour_term": "argus grouper",
+   "match": [
+    "argus",
+    "peacock grouper",
+    "blue dot grouper",
+    "bluespotted grouper",
+    "peacock hind"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-formosa",
+   "base": "Cephalopholis formosa grouper",
+   "colour_term": "formosa grouper",
+   "match": [
+    "formosa",
+    "blue line grouper",
+    "bluelined hind",
+    "blue lined grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-miniata",
+   "base": "Cephalopholis miniata grouper",
+   "colour_term": "miniata grouper",
+   "match": [
+    "miniata",
+    "miniatus",
+    "coral hind",
+    "coral grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-polleni",
+   "base": "Cephalopholis polleni grouper",
+   "colour_term": "polleni grouper",
+   "match": [
+    "polleni",
+    "harlequin hind",
+    "pollen",
+    "polleni"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-urodeta",
+   "base": "Cephalopholis urodeta grouper",
+   "colour_term": "urodeta grouper",
+   "match": [
+    "urodeta",
+    "flagtail grouper",
+    "darkfin hind",
+    "red flag grouper",
+    "urodeta"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-spiloparaea",
+   "base": "Cephalopholis spiloparaea grouper",
+   "colour_term": "spiloparaea grouper",
+   "match": [
+    "spiloparaea",
+    "strawberry grouper",
+    "strawberry hind",
+    "orange-red pygmy grouper"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
