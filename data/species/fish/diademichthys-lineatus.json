@@ -1,0 +1,72 @@
+{
+  "id": "diademichthys-lineatus",
+  "profile": "curated",
+  "scientific_name": "Diademichthys lineatus",
+  "authority": "(Sauvage, 1883)",
+  "rank": "species",
+  "family": "Gobiesocidae",
+  "worms_aphia_id": 219756,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Diademichthys"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Yellow Stripe Clingfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Urchin Clingfish"
+      ],
+      "summary": "A tiny reef fish closely associated with long-spined sea urchins and specialised prey.",
+      "description": "The urchin clingfish shelters among the spines of long-spined sea urchins and also occurs around branching corals. Its relationship with the urchin provides protection and, especially for juveniles, access to food. It lives on sheltered Indo-Pacific reefs.",
+      "care": "For experienced keepers with a mature aquarium of at least 40 litres, quiet companions and suitable shelter. Wild-collected juveniles use a long-spined urchin for food and protection; adults do not always require one. This fish may feed on an urchin’s tube feet and other small invertebrates, so its presence can affect its host and reef animals.",
+      "feeding": "Its natural diet includes tiny animals associated with urchins, parts of urchins and other invertebrates. Confirm reliable feeding before acquisition; an urchin alone does not guarantee sufficient food.",
+      "behaviour": "A small, peaceful fish that stays close to shelter and can be intimidated or eaten by larger tankmates. Keep one or an established pair in a quiet system."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-aderente-de-ouriço"
+      ],
+      "summary": "Pequeno peixe de recife associado a ouriços de espinhos longos e a presas especializadas.",
+      "description": "O peixe-aderente-de-ouriço se abriga entre os espinhos de ouriços de espinhos longos e também vive junto a corais ramificados. A associação oferece proteção e, principalmente aos jovens, acesso a alimento. Habita recifes protegidos do Indo-Pacífico.",
+      "care": "Para aquaristas experientes com aquário maduro de pelo menos 40 litros, companheiros tranquilos e abrigos adequados. Jovens coletados na natureza usam um ouriço de espinhos longos como abrigo e fonte de alimento; adultos nem sempre precisam dele. O peixe pode consumir pés ambulacrais do ouriço e outros pequenos invertebrados, afetando o hospedeiro e animais do recife.",
+      "feeding": "Na natureza come pequenos animais associados a ouriços, partes de ouriços e outros invertebrados. Confirme que se alimenta de forma consistente antes da aquisição; a presença de um ouriço não garante alimento suficiente.",
+      "behaviour": "Peixe pequeno e pacífico que permanece perto do abrigo e pode ser intimidado ou comido por companheiros maiores. Mantenha um exemplar ou um casal já formado em um sistema tranquilo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

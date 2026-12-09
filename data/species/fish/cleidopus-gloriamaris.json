@@ -1,0 +1,80 @@
+{
+  "id": "cleidopus-gloriamaris",
+  "profile": "curated",
+  "scientific_name": "Cleidopus gloriamaris",
+  "authority": "De Vis, 1882",
+  "rank": "species",
+  "family": "Monocentridae",
+  "worms_aphia_id": 280209,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cleidopus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Pinecone Fish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "recommended",
+    "water": {
+      "temp_c": {
+        "min": 20,
+        "max": 22
+      }
+    }
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 23,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Australian Pineapplefish"
+      ],
+      "summary": "An Australian reef fish whose light organs contain glowing symbiotic bacteria.",
+      "description": "The Australian pineapplefish has light organs powered by symbiotic bacteria, which help it locate prey at night. It shelters around coastal reefs in Australian waters and can be confused with the Japanese pineapplefish, Monocentris japonica.",
+      "care": "For experienced keepers with a mature aquarium of at least 270 litres, stable cooler water and shaded caves. Wild-collected fish may need time to settle and begin feeding. Keep one or a compatible small group in a larger system, with peaceful companions that do not outcompete it for food.",
+      "feeding": "Offer small marine shrimp and other appropriately sized meaty foods once daily, preferably near shelter or after the lights dim. Newly acquired fish may initially need live marine food.",
+      "behaviour": "It spends daylight hours in shelter and becomes more active at night. It is generally peaceful with fish too large to swallow but may eat small crustaceans."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-abacaxi-australiano"
+      ],
+      "summary": "Peixe de recife australiano cujos órgãos luminosos abrigam bactérias simbióticas.",
+      "description": "O peixe-abacaxi-australiano possui órgãos luminosos alimentados por bactérias simbióticas, que o ajudam a localizar presas à noite. Abriga-se junto a recifes costeiros da Austrália e pode ser confundido com o peixe-abacaxi-japonês, Monocentris japonica.",
+      "care": "Para aquaristas experientes com aquário maduro de pelo menos 270 litros, água mais fresca e estável e tocas sombreadas. Animais coletados na natureza podem precisar de tempo para se adaptar e começar a comer. Mantenha um exemplar ou um pequeno grupo compatível em um sistema maior, com companheiros pacíficos que não roubem sua comida.",
+      "feeding": "Ofereça pequenos camarões marinhos e outros alimentos carnívoros de tamanho adequado uma vez ao dia, de preferência perto do abrigo ou depois de diminuir a luz. Recém-chegados podem precisar inicialmente de alimento marinho vivo.",
+      "behaviour": "Passa as horas de luz em abrigos e fica mais ativo à noite. Em geral é pacífico com peixes grandes demais para serem engolidos, mas pode comer pequenos crustáceos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

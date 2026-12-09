@@ -109,5 +109,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Passa o dia com a maior parte do corpo enfiada na rocha e sai mais à noite para comer. Pode se dividir em dois sozinho, mas não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "holothuria-hilla-hero-01",
+      "role": "hero",
+      "file": "media/holothuria-hilla/hero-01-8c61b101.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A tigertail sea cucumber resting on pale sand.",
+        "pt-BR": "Um pepino-do-mar tigre sobre areia clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

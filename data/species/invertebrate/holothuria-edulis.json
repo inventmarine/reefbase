@@ -38,7 +38,8 @@
     "western_pacific",
     "central_pacific",
     "south_china_sea",
-    "great_barrier_reef"
+    "great_barrier_reef",
+    "hawaii"
   ],
   "origin_types": [
     "wild"
@@ -97,5 +98,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Mais ativo à noite e muitas vezes escondido sob as rochas durante o dia. Pode se dividir em dois sozinho, mas não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "holothuria-edulis-hero-01",
+      "role": "hero",
+      "file": "media/holothuria-edulis/hero-01-a8d30b3a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A pinkfish sea cucumber resting on pale sand.",
+        "pt-BR": "Um pepino-do-mar rosa sobre areia clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
