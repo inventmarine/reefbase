@@ -83,5 +83,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Fica preso num ponto e se ergue para comer. Peixes e caranguejos que beliscam tentáculos o estressam. Não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "colochirus-quadrangularis-hero-01",
+      "role": "hero",
+      "file": "media/colochirus-quadrangularis/hero-01-e8a8f492.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Thorny Sea Cucumber on reef rock with feeding tentacles extended.",
+        "pt-BR": "Pepino-do-mar-espinhoso-rosa sobre rocha marinha, com tentáculos de alimentação estendidos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
