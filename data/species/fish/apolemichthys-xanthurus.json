@@ -110,6 +110,25 @@
       "behaviour": "Um pouco tímido no início, depois ativo pelas rochas. Tolera companheiros de outras famílias e de tamanho parecido, mas é territorial com outros peixes-anjo, principalmente da mesma espécie. Nasce fêmea e pode virar macho mais tarde; machos e fêmeas são iguais na aparência."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "apolemichthys-xanthurus-hero-01",
+      "role": "hero",
+      "file": "media/apolemichthys-xanthurus/hero-01-34bc0056.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Cream Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo cream nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

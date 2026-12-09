@@ -1,0 +1,93 @@
+{
+  "id": "dolabella-auricularia",
+  "profile": "curated",
+  "scientific_name": "Dolabella auricularia",
+  "authority": "([Lightfoot], 1786)",
+  "rank": "species",
+  "family": "Aplysiidae",
+  "other_names": [
+    {
+      "name": "Wedge Sea Hare",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lebre-do-mar",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 208629,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Aplysiida",
+    "genus": "Dolabella"
+  },
+  "group": "invertebrate",
+  "subgroup": "nudibranch_slug",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dolabella Sea Hare"
+      ],
+      "summary": "Large Indo-Pacific sea hare bought to clear hair algae. Harmless to corals, but it inks when stressed and starves once the algae run out.",
+      "description": "A compound first found in this sea hare, dolastatin 10, led to monomethyl auristatin E, the drug carried by several antibody-based cancer treatments. Reef keepers value it for a more practical reason: it grazes filamentous hair algae, and keepers fighting a bad outbreak buy it as living algae control. In the wild it lives in sheltered, shallow water among seagrass, sand, mud and rubble, and in intertidal pools, from East Africa across the Indian Ocean to the western Pacific. Like all sea hares it releases purple ink when disturbed. Its closest relatives in the trade are the Aplysia sea hares, such as the spotted sea hare, Aplysia dactylomela.",
+      "care": "Suits a keeper with a large, established tank that has a real algae problem. Give it 300 litres or more, with open rock and sand to roam and some shaded areas. All specimens are wild-collected. Starvation after it has cleared the algae is what most often goes wrong: move it to a tank or refugium with more algae, or offer nori and other dried seaweed, which some accept. Screen pump intakes and overflows, because a sea hare drawn into a pump dies and fouls the water. If it inks, run fresh activated carbon and change water. Never use copper. One per tank is usually enough for the algae available.",
+      "feeding": "Grazes algae on rock, sand and glass and eats large amounts every day. Once the natural algae are gone, offer nori or other dried seaweed on a clip. Check its bulk regularly: a shrinking sea hare is not finding enough food.",
+      "behaviour": "Peaceful and slow; it ignores corals, fish and other invertebrates. Its ink and skin secretions deter most predators. Like other sea hares it is a hermaphrodite and can lay long, noodle-like strings of eggs in the tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lebre-do-mar Dolabella"
+      ],
+      "summary": "Lebre-do-mar grande do Indo-Pacífico comprada para limpar alga cabelo. Inofensiva para corais, mas solta tinta sob estresse e passa fome quando a alga acaba.",
+      "description": "Um composto descoberto nesta lebre-do-mar, a dolastatina 10, deu origem à monometil auristatina E, o fármaco levado por vários tratamentos contra o câncer baseados em anticorpos. Os aquaristas a valorizam por um motivo mais prático: ela pasta alga cabelo filamentosa, e quem enfrenta um surto forte a compra como controle vivo de algas. Na natureza vive em águas rasas e abrigadas, entre capim marinho, areia, lama e cascalho, e em poças de maré, da África Oriental, pelo oceano Índico, até o Pacífico ocidental. Como todas as lebres-do-mar, solta tinta roxa quando incomodada. As parentes mais próximas no comércio são as lebres-do-mar do gênero Aplysia, como Aplysia dactylomela.",
+      "care": "Indicada para quem tem um aquário grande e maduro com um problema real de algas. Ofereça 300 litros ou mais, com rocha e areia livres para circular e algumas áreas sombreadas. Todos os exemplares são coletados na natureza. O problema mais comum é a fome depois que ela limpa as algas: leve-a para outro aquário ou refúgio com mais algas, ou ofereça nori e outras algas secas, que algumas aceitam. Proteja as entradas das bombas e o overflow, porque uma lebre-do-mar puxada por uma bomba morre e suja a água. Se ela soltar tinta, coloque carvão ativado novo e faça TPA. Nunca use cobre. Uma por aquário costuma bastar para as algas disponíveis.",
+      "feeding": "Pasta algas na rocha, na areia e no vidro e come muito todos os dias. Quando as algas naturais acabarem, ofereça nori ou outra alga seca num prendedor. Observe o volume do corpo com frequência: uma lebre-do-mar que encolhe não está achando comida suficiente.",
+      "behaviour": "Pacífica e lenta; ignora corais, peixes e outros invertebrados. A tinta e as secreções da pele afastam a maioria dos predadores. Como outras lebres-do-mar, é hermafrodita e pode pôr no aquário longos cordões de ovos, parecidos com macarrão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

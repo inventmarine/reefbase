@@ -85,5 +85,25 @@
       "behaviour": "Tranquilo com tudo o que não consegue comer e, depois de adaptado, costuma ficar à vista. Quando se sente ameaçado, abaixa a cabeça e aponta os espinhos dorsais para o intruso em vez de fugir. Na natureza caça principalmente ao entardecer e à noite; no aquário se acostuma a comer de dia."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pterois-miles-hero-01",
+      "role": "hero",
+      "file": "media/pterois-miles/hero-01-d0c9f591.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Miles Lionfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-leão miles nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

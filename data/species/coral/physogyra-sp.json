@@ -1,0 +1,121 @@
+{
+  "id": "physogyra-sp",
+  "profile": "curated",
+  "scientific_name": "Physogyra sp.",
+  "authority": "Quelch, 1884",
+  "rank": "genus",
+  "family": "Plerogyridae",
+  "worms_aphia_id": 205439,
+  "other_names": [
+    {
+      "name": "Small Bubble Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Octobubble",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Physogyra"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "white",
+    "tan",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "low",
+    "growth_rate": "slow",
+    "growth_form": [
+      "massive"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pearl Bubble Coral"
+      ],
+      "summary": "Bubble coral with small, pearl-like vesicles by day and tentacles at night. Low flow, low to moderate light, and room for its sweepers.",
+      "description": "A genus with a single accepted species: WoRMS accepts only Physogyra lichtensteini, and treats the other described names as doubtful or as synonyms of it, so aquarium pieces sold as Physogyra are almost certainly that coral. John Quelch named the genus in 1884 from corals collected on the Challenger expedition. By day the colony is covered in small vesicles that retract quickly when touched, and at night tentacles take their place. Corals of the World describes it as common in protected spots such as crevices and overhangs, especially in turbid water with tidal currents, from the Red Sea and East Africa to the central Pacific. WoRMS places it in Plerogyridae with the bubble coral. For reef keepers it offers the bubble coral's habits in a smaller-bubbled, more compact form. It is confused with the bubble coral, Plerogyra sinuosa.",
+      "care": "A forgiving coral for a stable reef tank of 100 litres or more. Every specimen sold is wild-collected. Place it low or in the middle of the rockwork, or in a shaded spot, under low to moderate light, about 50 to 150 PAR, with low, indirect flow so the vesicles can inflate. Handle it only by the skeleton, as the soft tissue tears easily. Keep calcium, alkalinity and magnesium stable. Its night sweepers are long and its sting can be felt on bare skin when the tentacles are out, so leave at least 15 cm to other corals and do maintenance near it with care. The most common problem is torn tissue from strong flow or from handling.",
+      "feeding": "Its symbiotic algae provide much of its energy. After the lights go out, when the tentacles are extended, small meaty foods such as mysis, brine shrimp or a meaty coral food can be offered once a week.",
+      "behaviour": "Aggressive at night through sweeper tentacles that sting nearby corals. The vesicles shrink when disturbed and refill later. It grows slowly and is rarely propagated in aquariums.",
+      "colour": "Small white, tan or pale grey vesicles, sometimes dull green, packed over the colony by day."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral bolha pérola"
+      ],
+      "summary": "Coral bolha de vesículas pequenas como pérolas de dia e tentáculos à noite. Fluxo baixo, luz baixa a moderada e espaço para os varredores.",
+      "description": "Um gênero com uma única espécie aceita: o WoRMS aceita só Physogyra lichtensteini e trata os outros nomes descritos como duvidosos ou sinônimos dela, por isso as peças de aquário vendidas como Physogyra são quase certamente esse coral. John Quelch criou o gênero em 1884 a partir de corais coletados na expedição Challenger. De dia a colônia fica coberta de vesículas pequenas que se recolhem rápido ao toque, e à noite os tentáculos tomam o lugar delas. O Corals of the World o descreve como comum em lugares protegidos, como fendas e saliências, sobretudo em água turva com correntes de maré, do mar Vermelho e da África Oriental até o Pacífico central. O WoRMS o coloca em Plerogyridae, junto com o coral bolha. Para o aquarista, oferece os hábitos do coral bolha numa forma mais compacta e de bolhas menores. É confundido com o coral bolha, Plerogyra sinuosa.",
+      "care": "Um coral tolerante para um aquário marinho estável a partir de 100 litros. Todos os exemplares à venda são coletados na natureza. Coloque-o na parte baixa ou no meio da rocha, ou num lugar mais sombreado, com luz baixa a moderada, cerca de 50 a 150 de PAR, e fluxo baixo e indireto, para que as vesículas inflem. Segure-o só pelo esqueleto, porque o tecido mole rasga fácil. Mantenha cálcio, alcalinidade e magnésio estáveis. Os varredores noturnos são longos e a queimadura pode ser sentida na pele quando os tentáculos estão para fora, então deixe pelo menos 15 cm até outros corais e faça a manutenção perto dele com cuidado. O problema mais comum é tecido rasgado por fluxo forte ou manuseio.",
+      "feeding": "As algas simbiontes fornecem boa parte da energia. Depois que as luzes apagam e os tentáculos aparecem, dá para oferecer alimentos carnudos pequenos, como mysis, artêmia ou ração cárnea para corais, uma vez por semana.",
+      "behaviour": "Agressivo à noite, com tentáculos varredores que queimam os corais próximos. As vesículas murcham quando incomodadas e voltam a encher depois. Cresce devagar e quase nunca é propagado em aquário.",
+      "colour": "Vesículas pequenas brancas, bege ou cinza-claras, às vezes verde-opaco, cobrindo a colônia durante o dia."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

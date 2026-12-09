@@ -1,0 +1,116 @@
+{
+  "id": "collospongia-sp",
+  "profile": "curated",
+  "scientific_name": "Collospongia sp.",
+  "authority": "Bergquist, Cambie & Kernan, 1990",
+  "rank": "genus",
+  "synonyms": [
+    "Collopsongia sp."
+  ],
+  "family": "Thorectidae",
+  "worms_aphia_id": 165309,
+  "other_names": [
+    {
+      "name": "Photosynthetic Plating Sponge",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Plating Sponge",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Collopsongia",
+      "lang": "en",
+      "kind": "misspelling"
+    },
+    {
+      "name": "Esponja fotossintética",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Dictyoceratida",
+    "genus": "Collospongia"
+  },
+  "group": "invertebrate",
+  "subgroup": "sponge",
+  "native_range": [
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "red",
+    "blue",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 75,
+      "max": 200
+    },
+    "flow": "moderate"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Photosynthetic Plating Sponge"
+      ],
+      "summary": "Aquacultured plating sponge that lives partly on light through symbionts in its tissue. Needs moderate light, steady flow and no air exposure.",
+      "description": "A sponge that feeds partly on light. Photosynthetic symbionts in its tissue supply much of its food, which lets it live in a lit reef tank where most sponges, which depend on filtering food alone, slowly starve. Collospongia was named by Bergquist, Cambie and Kernan in 1990, and WoRMS accepts a single species, Collospongia auris, recorded from the Great Barrier Reef and the Coral Sea. The aquarium plating sponge is sold under this genus; whether all of it is Collospongia auris has not been confirmed. Like all sponges it pumps water through a network of internal channels and strains fine particles from it. It grows in thin plates, and in the aquarium it is propagated from cuttings mounted on plugs. It is commonly confused with plating Montipora corals.",
+      "care": "Suits a keeper with a mature reef tank of 75 litres or more, ideally with a refugium and plenty of live rock. The pieces sold are aquacultured. Never lift it out of the water: air trapped in its channels kills the tissue around it, and the damage spreads. Give it moderate light, about 75 to 200 PAR, and moderate, indirect flow that keeps detritus, algae and cyanobacteria from settling in its folds. Leave room around it: in good conditions it grows fast enough to shade or crowd nearby corals.",
+      "feeding": "Its photosynthetic symbionts supply much of its food. It also filters fine particles, so phytoplankton or a fine food for filter feeders dosed a few times a week helps, especially in a very clean tank.",
+      "behaviour": "Peaceful. It does not sting and does not move, but it can overgrow or shade corals placed too close. Hobbyists propagate it by cutting pieces that are glued to plugs or rock.",
+      "colour": "Thin plates in red, red and blue, or blue to purple, with an iridescent, metallic sheen."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Esponja fotossintética em placas"
+      ],
+      "summary": "Esponja de aquicultura em placas que vive em parte da luz, graças a simbiontes nos tecidos. Pede luz moderada, fluxo constante e nunca ar.",
+      "description": "Uma esponja que se alimenta em parte de luz. Simbiontes fotossintéticos nos tecidos fornecem boa parte do alimento, o que permite que ela viva num aquário iluminado, onde a maioria das esponjas, que dependem só de filtrar alimento, acaba passando fome. Collospongia foi nomeado por Bergquist, Cambie e Kernan em 1990, e o WoRMS aceita uma única espécie, Collospongia auris, registrada na Grande Barreira de Corais e no Mar de Coral. A esponja em placas do aquarismo é vendida com este gênero; ainda não foi confirmado se toda ela é Collospongia auris. Como toda esponja, bombeia água por uma rede de canais internos e retém partículas finas. Cresce em placas finas, e no aquário é propagada por mudas presas em plugues. É confundida com corais Montipora em placas.",
+      "care": "Indicada para quem tem um aquário marinho maduro, a partir de 75 litros, de preferência com refúgio e bastante rocha viva. As peças vendidas são de aquicultura. Nunca a tire da água: o ar preso nos canais mata o tecido em volta, e o dano se espalha. Dê luz moderada, cerca de 75 a 200 de PAR, e fluxo moderado e indireto que impeça detritos, algas e cianobactérias de se acumularem nas dobras. Deixe espaço em volta: em boas condições cresce rápido o bastante para sombrear ou apertar corais próximos.",
+      "feeding": "Os simbiontes fotossintéticos fornecem boa parte do alimento. Ela também filtra partículas finas, então fitoplâncton ou um alimento fino para filtradores algumas vezes por semana ajuda, principalmente em aquários muito limpos.",
+      "behaviour": "Pacífica. Não queima e não se move, mas pode cobrir ou sombrear corais colocados perto demais. Os aquaristas a propagam cortando pedaços, que são colados em plugues ou na rocha.",
+      "colour": "Placas finas vermelhas, vermelhas e azuis, ou azuis a roxas, com brilho iridescente e metálico."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
