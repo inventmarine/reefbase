@@ -103,6 +103,25 @@
       "behaviour": "Costuma ser calmo com companheiros de outras famílias e de tamanho parecido, mas é territorial com outros peixes-anjo de formato semelhante. Pouco se sabe sobre sua vida social na natureza, e a criação em cativeiro até agora só deu certo em pequena escala."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "chaetodontoplus-cephaloreticulatus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodontoplus-cephaloreticulatus/hero-01-17d07d4d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Maze Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo maze nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
