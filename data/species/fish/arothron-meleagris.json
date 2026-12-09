@@ -96,6 +96,25 @@
       "behaviour": "Peixe lento, curioso e em geral pacífico com companheiros grandes demais para serem comidos, mas pode morder peixes que durmam ou descansem ao seu alcance, e quebra caranguejos, camarões, caramujos e mariscos. Come corais. Na natureza vive sozinho. É ativo de dia e descansa numa toca ou sob uma laje à noite. Não há registro de reprodução em cativeiro."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "arothron-meleagris-hero-01",
+      "role": "hero",
+      "file": "media/arothron-meleagris/hero-01-caead6f1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Guineafowl Puffer swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu meleagris nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

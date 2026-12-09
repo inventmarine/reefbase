@@ -1,0 +1,100 @@
+{
+  "id": "astraea-phoebia",
+  "profile": "curated",
+  "scientific_name": "Lithopoma phoebium",
+  "authority": "(Röding, 1798)",
+  "rank": "species",
+  "family": "Turbinidae",
+  "synonyms": [
+    "Astraea phoebia"
+  ],
+  "other_names": [
+    {
+      "name": "Longspine Star Shell",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ninja Star Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Astraea phoebia",
+      "kind": "former"
+    },
+    {
+      "name": "Astralium phoebium",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 413409,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Lithopoma"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spiny Star Astraea Snail"
+      ],
+      "summary": "Spiny Caribbean turban snail that grazes film and hair algae. Reef safe, but like the plain Astraea it cannot turn over if it falls on its back.",
+      "description": "Sold as the spiny star or ninja star Astraea, this grazer belongs to Lithopoma, a turban-snail genus of the tropical western Atlantic; shops still use its older names Astraea phoebia and Astralium phoebium. It does the same work as the plain Astraea snail: it scrapes film algae, diatoms and soft hair algae from rock and glass and ignores corals. In the wild it ranges from the southern United States and the Gulf of Mexico through the Caribbean to Venezuela, from the shoreline down to about 90 metres. The shell can reach 7.6 cm in the wild, far larger than the animals usually sold. It is commonly confused with the Astraea snail, Lithopoma tectum, and with Turbo snails.",
+      "care": "Easy in a stable reef that already grows some algae; plan for at least 40 litres. All specimens sold are wild-collected. Acclimate slowly by drip, keep nitrate low and never treat the tank with copper. The thing that most often goes wrong is a snail stuck on its back on open sand: it cannot right itself, so turn over any you find upside down. Several can share a tank as long as there is enough algae for all of them.",
+      "feeding": "Eats algae film, diatoms and soft hair algae from rock and glass. If the algae runs out, add a little nori or an algae wafer close to the snail.",
+      "behaviour": "Peaceful toward corals, fish and other invertebrates. It grazes rock and glass, mostly at night. It is not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lithopoma phoebium"
+      ],
+      "summary": "Caramujo turbinídeo espinhoso do Caribe que pasta película de algas e alga cabelo. Seguro para recife, mas, como a Astraea comum, não se desvira sozinho.",
+      "description": "Vendido como Astraea estrela espinhosa ou \"ninja star\", este pastador pertence a Lithopoma, gênero de caramujos turbinídeos do Atlântico ocidental tropical; as lojas ainda usam os nomes antigos Astraea phoebia e Astralium phoebium. Faz o mesmo serviço da Astraea comum: raspa película de algas, diatomáceas e algas cabelo macias da rocha e do vidro e ignora os corais. Na natureza vai do sul dos Estados Unidos e do Golfo do México ao Caribe e à Venezuela, da linha d'água até uns 90 metros. A concha pode chegar a 7,6 cm na natureza, bem maior que os exemplares normalmente vendidos. É confundido com a Astraea comum, Lithopoma tectum, e com os caramujos Turbo.",
+      "care": "Fácil num aquário de recife estável que já cresça alguma alga; calcule pelo menos 40 litros. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento, mantenha o nitrato baixo e nunca trate o aquário com cobre. O problema mais comum é o caramujo preso de costas na areia aberta: ele não consegue se virar, então desvire os que encontrar assim. Vários podem dividir o aquário desde que haja alga para todos.",
+      "feeding": "Come película de algas, diatomáceas e algas cabelo macias da rocha e do vidro. Se a alga acabar, coloque um pouco de nori ou uma pastilha de alga perto dele.",
+      "behaviour": "Pacífico com corais, peixes e outros invertebrados. Pasta na rocha e no vidro, principalmente à noite. Não é criado em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

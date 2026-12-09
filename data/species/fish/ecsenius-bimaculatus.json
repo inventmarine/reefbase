@@ -110,5 +110,25 @@
       "behaviour": "Pacífico e seguro para recife. Mantém uma área pequena em volta do buraco e é descrito como mais tolerante com a própria espécie que os Ecsenius maiores; na natureza, já foram filmados casais dividindo uma toca. Os ovos ficam presos numa superfície dura e as larvas vivem no plâncton."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "ecsenius-bimaculatus-hero-01",
+      "role": "hero",
+      "file": "media/ecsenius-bimaculatus/hero-01-1c0676a7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Two Spot Blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio bimaculatus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,134 @@
+{
+  "id": "platygyra-sp",
+  "profile": "curated",
+  "scientific_name": "Platygyra sp.",
+  "authority": "Ehrenberg, 1834",
+  "rank": "genus",
+  "family": "Merulinidae",
+  "worms_aphia_id": 206621,
+  "other_names": [
+    {
+      "name": "Maze Brain Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brain Worm Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral cérebro labirinto",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Platygyra"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "grey",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75
+  },
+  "care": {
+    "care_level": {
+      "min": "easy",
+      "max": "moderate"
+    },
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "massive",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Platygyra",
+        "Maze Brain Coral"
+      ],
+      "summary": "Maze brain coral with long, winding valleys. Moderate light and gentle to moderate flow; feed it at night and keep it clear of its neighbours.",
+      "description": "Platygyra is the maze brain coral of Indo-Pacific reefs: its polyps fuse into long, winding valleys, and its name, from the Greek for broad and for a turn or ring, refers to that pattern. It is one of the massive corals that build reef frameworks from the Red Sea to the central Pacific, and its colonies take part in the mass coral spawning on the Great Barrier Reef, releasing bundles of eggs and sperm on a few nights after a spring full moon. The genus was long placed in the family Faviidae; the 2012 revision of the stony corals by Budd and colleagues moved it to Merulinidae, where WoRMS lists it with ten accepted species. The species look alike and can be hard to separate even on a whole colony, so aquarium pieces are sold as Platygyra sp. In the hobby it is kept mainly as aquacultured frags in contrasting colour forms. It is commonly confused with Oulophyllia, Leptoria and Goniastrea.",
+      "care": "Suits a keeper with a stable reef tank of 75 litres or more; it is hardy once settled but can lose tissue quickly when stressed. Aquacultured frags are the usual choice; wild colonies are sold too. Place it low or in the middle of the rockwork under moderate light, about 50 to 150 PAR, in gentle to moderate flow; strong flow aimed straight at it can strip its tissue. Its sweeper tentacles come out at night, so leave about 15 cm to other corals. Keep calcium, alkalinity and magnesium stable. The thing that most often goes wrong is stress after a move or a swing in water quality; erring on the side of less light and flow is safer than more.",
+      "feeding": "Its symbiotic algae supply most of its energy. It extends feeding tentacles at night, and then small meaty foods such as mysis, brine shrimp or a fine coral food can be placed on the valleys once or twice a week with the pumps turned down. It is not a fast feeder, so give it time before turning the flow back on.",
+      "behaviour": "Semi-aggressive. By day the polyps stay retracted; at night it extends feeding and sweeper tentacles that can sting corals within reach. It can produce a lot of mucus. It grows slowly. In the wild it spawns; in aquariums it is propagated by cutting frags.",
+      "colour": "Walls and valleys in contrasting colours: green, brown, grey or purple walls with green, blue or cream valleys; many colour forms."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Platygyra",
+        "Coral cérebro labirinto"
+      ],
+      "summary": "Coral cérebro labirinto, com vales longos e sinuosos. Luz moderada e fluxo suave a moderado; alimente à noite e mantenha longe dos vizinhos.",
+      "description": "Platygyra é o coral cérebro labirinto dos recifes do Indo-Pacífico: os pólipos se fundem em vales longos e sinuosos, e o nome, do grego para largo e para volta ou anel, faz referência a esse desenho. É um dos corais maciços que constroem a estrutura dos recifes, do Mar Vermelho ao Pacífico central, e suas colônias participam da desova em massa dos corais na Grande Barreira de Corais, liberando pacotes de óvulos e espermatozoides em poucas noites depois de uma lua cheia de primavera. O gênero ficou muito tempo na família Faviidae; a revisão dos corais duros de 2012, feita por Budd e colegas, o levou para Merulinidae, onde o WoRMS lista dez espécies aceitas. As espécies são parecidas e podem ser difíceis de separar mesmo numa colônia inteira, por isso os exemplares de aquário são vendidos como Platygyra sp. No hobby é mantido sobretudo como frags de cultivo em formas de cor contrastantes. É confundido com Oulophyllia, Leptoria e Goniastrea.",
+      "care": "Indicado para quem tem um aquário marinho estável a partir de 75 litros; é resistente depois de adaptado, mas pode perder tecido rápido quando estressado. Os frags de cultivo são a escolha mais comum; também há colônias da natureza à venda. Coloque-o na parte baixa ou no meio da rocha, com luz moderada, entre 50 e 150 de PAR, e fluxo suave a moderado; fluxo forte direto sobre ele pode arrancar o tecido. Os tentáculos varredores saem à noite, então deixe cerca de 15 cm até outros corais. Mantenha cálcio, alcalinidade e magnésio estáveis. O problema mais comum é o estresse depois de uma mudança de lugar ou de oscilações na água; é mais seguro errar para menos luz e fluxo do que para mais.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia. À noite ele estende tentáculos de alimentação, e então dá para colocar alimentos cárneos pequenos, como mysis, artêmia ou alimento fino para corais, sobre os vales uma ou duas vezes por semana, com as bombas reduzidas. Ele come devagar, então espere antes de religar o fluxo.",
+      "behaviour": "Semiagressivo. De dia os pólipos ficam recolhidos; à noite estende tentáculos de alimentação e varredores que podem queimar corais ao alcance. Pode produzir bastante muco. Cresce devagar. Na natureza se reproduz por desova; no aquário é propagado por frags.",
+      "colour": "Paredes e vales em cores contrastantes: paredes verdes, marrons, cinza ou roxas com vales verdes, azuis ou creme; muitas formas de cor."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -101,5 +101,25 @@
       "behaviour": "Predador de emboscada que passa a maior parte do tempo com o corpo dentro da toca e a cabeça para fora, atacando presas que se aproximam. Ignora corais e peixes claramente grandes demais para comer, mas trata qualquer peixe ou crustáceo pequeno como comida."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "congrogadus-subducens-hero-01",
+      "role": "hero",
+      "file": "media/congrogadus-subducens/hero-01-8cca048f.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Green Wolf Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Enguia-lobo-verde nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
