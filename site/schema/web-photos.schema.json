@@ -8,7 +8,7 @@
   "additionalProperties": false,
   "properties": {
     "species_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-    "source": { "enum": ["google_images", "wikimedia_commons"] },
+    "source": { "enum": ["google_images", "wikimedia_commons", "inaturalist"] },
     "query": { "type": "string", "minLength": 1 },
     "retrieved": { "type": "string", "format": "date" },
     "filters": {
