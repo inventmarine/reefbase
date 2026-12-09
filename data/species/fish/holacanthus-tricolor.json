@@ -111,6 +111,25 @@
       "behaviour": "Ativo e quase sempre à vista depois de adaptado, mas territorial, principalmente com outros peixes-anjo e peixes de cor parecida. Dois tricolores no mesmo aquário brigam, a não ser num aquário muito grande. Na natureza, um macho mantém um território grande dividido com várias fêmeas. Não foi reproduzido em cativeiro."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "holacanthus-tricolor-hero-01",
+      "role": "hero",
+      "file": "media/holacanthus-tricolor/hero-01-69680b50.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Rock beauty swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo tricolor nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
