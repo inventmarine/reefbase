@@ -9398,6 +9398,19 @@
     "glass cardinal"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "amblyapistus-taenionotus",
+   "base": "Ablabys taenianotus cockatoo waspfish",
+   "colour_term": "cockatoo waspfish",
+   "match": [
+    "taenianotus",
+    "taenionotus",
+    "cockatoo waspfish",
+    "waspfish",
+    "sailfin scorpion"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
