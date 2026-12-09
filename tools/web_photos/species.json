@@ -10652,6 +10652,25 @@
     "spotted sea hare"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "sabellastarte-sp",
+   "base": "Sabellastarte feather duster worm",
+   "colour_term": "Sabellastarte feather duster worm",
+   "match": [
+    "sabellastarte",
+    "feather duster"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sabella-sp",
+   "base": "Sabella feather duster worm",
+   "colour_term": "Sabella feather duster worm",
+   "match": [
+    "sabella"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

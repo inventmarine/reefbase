@@ -82,5 +82,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Recolhe o penacho para dentro do tubo quando passa uma sombra ou algo encosta nele, e volta a abri-lo depois de alguns minutos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sabella-sp-hero-01",
+      "role": "hero",
+      "file": "media/sabella-sp/hero-01-5b8d11d2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A pale feather duster worm extends its feathery crown from a tube on reef rock.",
+        "pt-BR": "Um verme-espanador claro abre o penacho plumoso de seu tubo sobre uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
