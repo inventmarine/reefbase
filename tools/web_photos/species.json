@@ -8863,6 +8863,57 @@
     "blackcap gramma"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "belonoperca-chabanaudi",
+   "base": "Belonoperca chabanaudi soapfish",
+   "colour_term": "chabanaudi soapfish",
+   "match": [
+    "chabanaudi",
+    "arrowhead soapfish",
+    "chabanaud"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "grammistes-sexlineatus",
+   "base": "Grammistes sexlineatus soapfish",
+   "colour_term": "sexlineatus soapfish",
+   "match": [
+    "sexlineatus",
+    "six-lined soapfish",
+    "sixline soapfish",
+    "golden striped soapfish",
+    "goldstripe soapfish",
+    "golden stripe"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "plectranthias-inermis",
+   "base": "Xenanthias inermis perchlet",
+   "colour_term": "inermis perchlet",
+   "match": [
+    "inermis",
+    "plectranthias inermis",
+    "geometric pygmy",
+    "geometric hawkfish",
+    "geometric perchlet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pogonoperca-punctata",
+   "base": "Pogonoperca punctata soapfish",
+   "colour_term": "punctata soapfish",
+   "match": [
+    "punctata",
+    "leaflip",
+    "snowflake soapfish",
+    "clown grouper",
+    "spotted soapfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
