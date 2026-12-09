@@ -1,0 +1,104 @@
+{
+  "id": "epinephelus-ongus",
+  "profile": "curated",
+  "scientific_name": "Epinephelus ongus",
+  "authority": "(Bloch, 1790)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "White-streaked Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Specklefin Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Wavy-lined Grouper",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218217,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Epinephelus"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Speckled Grouper"
+      ],
+      "summary": "Secretive Indo-Pacific grouper of ledges and caves, reaching about 40 cm. Safe with corals, but eats small fish and shrimp.",
+      "description": "A grouper that is more often hidden than seen. It is a cryptic, solitary fish of ledges and caves on inner coastal and lagoon reefs, and adults usually live deeper than 20 metres, so even divers rarely notice it. It also enters brackish water. It hunts crustaceans and small fish from cover, and it is of some interest to fisheries in Japan, but it is not common anywhere. For a reef keeper its appeal is its moderate size: it stays far smaller than the big groupers sold as juveniles, so a large aquarium can house it for life. It ranges from East Africa to the Ryukyu Islands, the Marshall Islands, Fiji, New Caledonia, Tonga and northern Australia. Its closest relative is Epinephelus summana, a grouper known only from the Red Sea.",
+      "care": "For a large fish-only or reef tank of at least 1000 litres with caves and overhangs big enough for the adult. Corals are safe, but shrimp, crabs and any fish small enough to swallow are not. All specimens on sale are wild-caught. Keep one per tank, and add it after the other fish so it does not claim the whole rockwork first. It is hardy once settled, but a new fish may hide for days and refuse food; dim light and a secure cave help it start eating. Plan filtration for a heavy eater.",
+      "feeding": "A carnivore that takes thawed fish, squid, prawns, krill and mysis, and usually learns to eat carnivore pellets. Feed juveniles once a day and adults every second day; a slow-moving grouper easily gets fat on daily feeding. Offer food near its cave if faster tankmates take it first.",
+      "behaviour": "Solitary and shy at first, it spends the day in a cave or under a ledge and dashes out to grab food. It ignores fish too large to swallow but defends its cave against other groupers and similar bottom-dwelling predators. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa floculada"
+      ],
+      "summary": "Garoupa discreta do Indo-Pacífico, de lajes e tocas, que chega a cerca de 40 cm. Segura com corais, mas come peixes pequenos e camarões.",
+      "description": "Uma garoupa que mais se esconde do que aparece. É um peixe solitário e discreto das lajes e tocas de recifes costeiros e de lagunas, e os adultos costumam viver abaixo dos 20 metros, então nem mergulhadores a notam com facilidade. Também entra em água salobra. Caça crustáceos e peixes pequenos a partir do esconderijo e tem algum interesse para a pesca no Japão, mas não é comum em lugar nenhum. Para o aquarista, o atrativo é o tamanho moderado: fica bem menor que as garoupas grandes vendidas como filhotes, então um aquário grande pode abrigá-la a vida toda. Ocorre da África Oriental às Ilhas Ryukyu, às Ilhas Marshall, Fiji, Nova Caledônia, Tonga e ao norte da Austrália. A parente mais próxima é a Epinephelus summana, uma garoupa conhecida só no Mar Vermelho.",
+      "care": "Para um aquário grande, só de peixes ou reef, de pelo menos 1000 litros, com tocas e saliências que comportem o adulto. Os corais ficam seguros, mas camarões, caranguejos e qualquer peixe que caiba na boca não. Todos os exemplares à venda são selvagens. Mantenha uma por aquário e coloque-a depois dos outros peixes, para que ela não tome conta de toda a rocha antes. É resistente depois de adaptada, mas um peixe recém-chegado pode se esconder por dias e recusar comida; luz baixa e uma toca segura ajudam a começar a comer. Planeje a filtragem para um peixe que come muito.",
+      "feeding": "Carnívora que aceita peixe, lula, camarão, krill e mysis descongelados e costuma aprender a comer ração carnívora em grânulos. Alimente os jovens uma vez por dia e os adultos a cada dois dias; uma garoupa parada engorda fácil com comida diária. Ofereça o alimento perto da toca se os companheiros mais rápidos comerem antes.",
+      "behaviour": "Solitária e tímida no início, passa o dia numa toca ou sob uma laje e sai rápido para pegar comida. Ignora peixes grandes demais para engolir, mas defende a toca contra outras garoupas e predadores de fundo parecidos. Não é reproduzida em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
