@@ -1,0 +1,50 @@
+{
+ "species_id": "leptoseris-foliosa",
+ "source": "google_images",
+ "query": "Leptoseris foliosa coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/270603529/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/270603529/large.jpg",
+   "width": 2048,
+   "height": 1365,
+   "page": "https://www.inaturalist.org/taxa/104349-Leptoseris-foliosa",
+   "site": "iNaturalist",
+   "title": "Leptoseris foliosa · Ingo Rogalla"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/582354967/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/582354967/large.jpg",
+   "width": 1024,
+   "height": 969,
+   "page": "https://www.inaturalist.org/observations/321966380",
+   "site": "iNaturalist",
+   "title": "Leptoseris foliosa · cory-pittman"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/258532599/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/258532599/large.jpg",
+   "width": 1024,
+   "height": 644,
+   "page": "https://www.inaturalist.org/observations/149981987",
+   "site": "iNaturalist",
+   "title": "Leptoseris foliosa · Hans Ditlev"
+  }
+ ]
+}

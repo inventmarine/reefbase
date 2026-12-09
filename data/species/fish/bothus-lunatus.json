@@ -1,0 +1,71 @@
+{
+  "id": "bothus-lunatus",
+  "profile": "curated",
+  "scientific_name": "Bothus lunatus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Bothidae",
+  "worms_aphia_id": 274187,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Bothus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 480,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 35,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Peacock Flounder"
+      ],
+      "summary": "A bottom-dwelling Atlantic flounder that buries in sand and ambushes small prey.",
+      "description": "The peacock flounder rests on the seabed and can partly bury itself while waiting for prey. It occupies sandy areas around Caribbean reefs, seagrass and mangroves, with a range on both sides of the Atlantic. This species can be confused with the Indo-Pacific Bothus mancus.",
+      "care": "For a keeper with a mature aquarium of at least 480 litres and a broad area of fine sand. Fish in the aquarium trade are wild-collected. Keep one unless a substantially larger bottom area is available. The main risk is predation on small fish and crustaceans, so select tankmates that cannot be swallowed and keep the sand free of unstable rockwork.",
+      "feeding": "Offer appropriately sized pieces of marine fish, shrimp and other meaty foods at the bottom once a day. A newly acquired fish may need live marine food at first; check that it feeds before faster tankmates take the food.",
+      "behaviour": "An ambush predator that spends much of its time resting or partly buried. It may eat small companions and needs enough open substrate to settle without being disturbed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Linguadinho-pavão"
+      ],
+      "summary": "Linguado do Atlântico que se enterra na areia e espreita pequenas presas.",
+      "description": "O linguadinho-pavão repousa no fundo e pode se enterrar parcialmente enquanto espera presas. Vive em áreas arenosas próximas a recifes, capins marinhos e manguezais, com distribuição nos dois lados do Atlântico. Pode ser confundido com o Bothus mancus do Indo-Pacífico.",
+      "care": "Para aquarista com aquário maduro de pelo menos 480 litros e ampla área de areia fina. Os exemplares do comércio são coletados na natureza. Mantenha um, a menos que exista uma área de fundo muito maior. O maior risco é a predação de peixes pequenos e crustáceos; escolha companheiros que não possam ser engolidos e mantenha rochas instáveis fora da área de areia.",
+      "feeding": "Ofereça pedaços adequados de peixe marinho, camarão e outros alimentos carnívoros junto ao fundo uma vez ao dia. Um recém-chegado pode precisar inicialmente de alimento marinho vivo; confira se ele come antes de peixes mais rápidos pegarem a comida.",
+      "behaviour": "Predador de emboscada que passa boa parte do tempo repousando ou parcialmente enterrado. Pode comer companheiros pequenos e precisa de substrato aberto suficiente para se acomodar sem perturbação."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

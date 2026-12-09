@@ -119,5 +119,25 @@
       "colour": "Tecido azul ou marrom, muitas vezes manchado, com a ponta dos calombos bege ou branca e pólipos verdes ou azuis."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-verrucosa-hero-01",
+      "role": "hero",
+      "file": "media/montipora-verrucosa/hero-01-88921958.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pale Montipora verrucosa with densely spaced, rounded surface knobs",
+        "pt-BR": "Montipora verrucosa clara com protuberâncias arredondadas próximas entre si"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

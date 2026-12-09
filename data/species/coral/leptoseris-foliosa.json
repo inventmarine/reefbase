@@ -110,6 +110,25 @@
       "colour": "Placas creme, bege ou marrons, às vezes esverdeadas; colônias do Mar Vermelho costumam ser claras."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "leptoseris-foliosa-hero-01",
+      "role": "hero",
+      "file": "media/leptoseris-foliosa/hero-01-d1a71728.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Golden-brown leaf coral with a thin folded plate and a pale rim",
+        "pt-BR": "Coral-folha marrom-dourado com uma placa fina e dobrada de borda clara"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
