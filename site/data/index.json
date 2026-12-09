@@ -40,8 +40,8 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 41,
-        "curated": 789
+        "basic": 39,
+        "curated": 791
       },
       "subgroups": {
         "wrasse": 132,
@@ -168,7 +168,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 191,
+      "count": 192,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -178,14 +178,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 973,
+      "count": 974,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 351,
+      "count": 352,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
