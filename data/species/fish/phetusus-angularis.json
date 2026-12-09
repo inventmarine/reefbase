@@ -1,0 +1,88 @@
+{
+  "id": "phetusus-angularis",
+  "profile": "curated",
+  "scientific_name": "Plotosus lineatus",
+  "authority": "(Thunberg, 1787)",
+  "rank": "species",
+  "family": "Plotosidae",
+  "worms_aphia_id": 217659,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Plotosus"
+  },
+  "synonyms": [
+    "Phetusus angularis"
+  ],
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Phetusus angularis",
+      "kind": "former"
+    },
+    {
+      "name": "Coral Catfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Striped Eel Catfish"
+      ],
+      "summary": "A venomous Indo-Pacific catfish whose juveniles gather in dense moving schools.",
+      "description": "Young striped eel catfish form tightly packed, ball-shaped schools that travel together over the seabed. Adults may live alone or in smaller groups and forage for benthic animals around reefs and other coastal habitats. The species has venomous spines used in defence.",
+      "care": "For experienced keepers with a mature aquarium of at least 400 litres, open sand and secure shelters. Wild-collected juveniles are social and a group needs a substantially larger system as it grows. Adults may be kept singly. Feeding, eventual size and venomous spines make planning more important than the small size at sale suggests; avoid handling the fish.",
+      "feeding": "Offer small portions of marine shrimp, shellfish and other meaty food on the bottom once or twice a day. Check that each fish feeds when kept in a group.",
+      "behaviour": "Juveniles move in close schools; adults may become solitary or gather in smaller groups. They can eat small fish and bottom-dwelling invertebrates and may disturb the substrate while foraging."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bagre-listrado"
+      ],
+      "summary": "Bagre venenoso do Indo-Pacífico cujos jovens se reúnem em cardumes compactos.",
+      "description": "Jovens bagres-listrados formam cardumes compactos, em forma de bola, que se deslocam juntos pelo fundo. Adultos podem viver sozinhos ou em grupos menores e procuram animais de fundo em recifes e outros ambientes costeiros. A espécie usa espinhos venenosos para defesa.",
+      "care": "Para aquaristas experientes com aquário maduro de pelo menos 400 litros, areia aberta e abrigos seguros. Jovens coletados na natureza são sociais e um grupo precisa de um sistema bem maior conforme cresce. Adultos podem ser mantidos sozinhos. Alimentação, tamanho final e espinhos venenosos exigem planejamento; evite manusear o peixe.",
+      "feeding": "Ofereça pequenas porções de camarão marinho, moluscos e outros alimentos carnívoros no fundo uma ou duas vezes ao dia. Em grupos, confira se cada peixe se alimenta.",
+      "behaviour": "Jovens nadam em cardumes muito próximos; adultos podem se tornar solitários ou se reunir em grupos menores. Podem comer peixes pequenos e invertebrados de fundo e remexer o substrato ao procurar alimento."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
