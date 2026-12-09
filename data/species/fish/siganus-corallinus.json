@@ -1,0 +1,128 @@
+{
+  "id": "siganus-corallinus",
+  "profile": "curated",
+  "scientific_name": "Siganus corallinus",
+  "authority": "(Valenciennes, 1835)",
+  "rank": "species",
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Blue Spotted Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue-spotted Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Amphacanthus corallinus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 219690,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue-spotted Rabbitfish",
+        "Coral Rabbitfish"
+      ],
+      "summary": "A large, peaceful rabbitfish with venomous spines that grazes algae all day. It needs a big tank, plenty of seaweed and careful handling.",
+      "description": "Its name comes from the Seychelles, where it was called cordonnier de corail, the coral cordwainer, cordonnier being the local name for rabbitfish. It is widespread in the Indo-West Pacific: in the Indian Ocean mainly around oceanic archipelagos such as the Seychelles and Maldives, and from the Andaman Sea and Indonesia to the Ryukyus, the Great Barrier Reef, New Caledonia and Vanuatu. Juveniles school in seagrass beds, sometimes with parrotfish and other rabbitfish, then move into branching Acropora and form pairs from about 6 cm; paired adults stay in one patch of coral and follow the rising tide onto the reef flat to feed. It is caught for food across its range. Its colour varies across the range, and some authors split it into more than one species. A wild fish has been shown to descend from a cross with the Masked Rabbitfish (Siganus puellus).",
+      "care": "For a keeper with some experience and a mature tank of at least 600 litres, about 180 cm long, with open water and rock to graze; it reaches about 28 cm in aquariums and up to about 35 cm in the wild. Every fish sold is wild-collected. The spines of the dorsal, pelvic and anal fins are grooved and carry venom: use a net and a container, never bare hands. The venom breaks down with heat, so soaking a sting in water as hot as can be tolerated eases the pain; get medical help for a strong reaction. Keep one, or a pair bought together, and no other rabbitfish unless the tank is very large. Keep it well fed so it leaves corals alone.",
+      "feeding": "An algae grazer: seaweed such as nori on a clip every day, plus two or three small meals of an algae-based pellet or flake. Thawed mysis or mixed frozen food a few times a week adds variety.",
+      "behaviour": "Peaceful with fish of other families; pairs stay close together, and it may fight with other rabbitfish. Hungry fish may nip soft corals and LPS. It turns mottled at night and when frightened. In the wild it spawns at dusk, timed by the moon and water temperature. It has not been bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-de-pintas-azuis",
+        "Blue-spotted rabbitfish"
+      ],
+      "summary": "Peixe-coelho grande e pacífico, com espinhos venenosos, que raspa algas o dia todo. Precisa de aquário grande, muita alga e manejo cuidadoso.",
+      "description": "O nome vem das Seychelles, onde era chamado de cordonnier de corail, o \"sapateiro do coral\", sendo cordonnier o nome local dos peixes-coelho. Tem ampla distribuição no Indo-Pacífico ocidental: no oceano Índico, sobretudo em arquipélagos oceânicos como Seychelles e Maldivas, e do mar de Andamão e da Indonésia até as Ryukyu, a Grande Barreira de Corais, a Nova Caledônia e Vanuatu. Os jovens andam em cardume em pradarias de capim-marinho, às vezes junto com peixes-papagaio e outros peixes-coelho, depois passam para Acropora ramificadas e formam casais a partir de uns 6 cm; os adultos ficam numa mesma área de coral e acompanham a maré subindo para se alimentar no platô do recife. É pescado para consumo em toda a sua área. A cor varia ao longo da distribuição, e alguns autores o dividem em mais de uma espécie. Já se mostrou que um peixe selvagem descendia de um cruzamento com o peixe-coelho-mascarado (Siganus puellus).",
+      "care": "Para quem já tem alguma experiência e um aquário maduro de pelo menos 600 litros e uns 180 cm de comprimento, com água livre e rocha para raspar; chega a uns 28 cm em aquário e a cerca de 35 cm na natureza. Todos os exemplares à venda são selvagens. Os espinhos das nadadeiras dorsal, pélvicas e anal têm sulcos com veneno: use rede e pote, nunca as mãos. O veneno se desfaz com o calor, então mergulhar o local em água o mais quente que se aguente alivia a dor; procure atendimento médico se a reação for forte. Mantenha um, ou um casal comprado junto, e nenhum outro peixe-coelho, a não ser em aquários muito grandes. Mantenha-o bem alimentado para que deixe os corais em paz.",
+      "feeding": "Pastador de algas: alga marinha, como nori num prendedor, todos os dias, mais duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas. Mysis ou mix congelado algumas vezes por semana variam a dieta.",
+      "behaviour": "Pacífico com peixes de outras famílias; os casais andam sempre juntos, e pode brigar com outros peixes-coelho. Com fome, pode beliscar corais moles e LPS. Fica manchado à noite e quando se assusta. Na natureza desova ao entardecer, em sincronia com a lua e a temperatura da água. Não foi reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

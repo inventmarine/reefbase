@@ -1,0 +1,100 @@
+{
+  "id": "synchiropus-sp",
+  "profile": "curated",
+  "scientific_name": "Synchiropus sp.",
+  "authority": "Gill, 1859",
+  "rank": "genus",
+  "family": "Callionymidae",
+  "worms_aphia_id": 125932,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Synchiropus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "eastern_pacific",
+    "hawaii",
+    "western_atlantic",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": {
+      "min": "moderate",
+      "max": "difficult"
+    },
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Synchiropus"
+      ],
+      "summary": "Synchiropus: small, slow dragonets that pick copepods off rock and sand. Peaceful and reef-safe, but they need a mature, pod-rich tank.",
+      "description": "Synchiropus is a genus of dragonets in the family Callionymidae, with 48 accepted species in WoRMS. Most live in the tropical Indo-Pacific, from the Red Sea and East Africa to Japan, Australia and Hawaii, but the genus also has members in the eastern Pacific, the western Atlantic, the eastern Atlantic and the Mediterranean. Two of its species, the mandarin (Synchiropus splendidus) and the spotted mandarin (Synchiropus picturatus), are the only vertebrates known to colour themselves blue with a true blue pigment held in special skin cells. The genus also includes the red scooter dragonet (Synchiropus stellatus) and the ruby red dragonet (Synchiropus sycorax), which was only named in 2016. Dragonets are scaleless bottom fish that hop slowly over sand, rubble and rock, picking up copepods and other tiny invertebrates through the day. In many species the males carry a larger first dorsal fin, which they raise at rivals and during courtship. The mandarin, the spotted mandarin and the red scooter dragonet are now bred in hatcheries. Some fish still sold under Synchiropus have been moved to other genera: the scooter blenny is placed in Neosynchiropus, and the orange and black dragonet in Dactylopus.",
+      "care": "Dragonets suit a keeper with a mature reef, ideally running for at least six months, with plenty of live rock, an open sand bed and a steady population of copepods; a refugium helps keep that supply going. A tank of 200 litres suits one fish or a pair of the mandarin-sized species. Wild-collected fish often eat only live prey, and the usual failure is slow starvation in a tank that cannot produce enough pods. Hatchery-bred fish that already take frozen food and pellets are a much safer choice. Keep one male per tank, alone or with a female, and avoid fast, greedy bottom feeders that eat the same small prey.",
+      "feeding": "Micro-predators of copepods, amphipods and other tiny crustaceans. Offer live copepods or enriched newly hatched brine shrimp, then frozen brine shrimp, small mysis and frozen copepod blends; captive-bred fish often eat small sinking pellets too. Feed small portions two to four times a day near the fish so faster tankmates do not take the food, and check that the belly stays rounded.",
+      "behaviour": "Peaceful towards other fish, corals and invertebrates. Males fight other males of their own kind, while a male and a female can live together. In the species bred in aquariums, pairs court at dusk and rise together off the bottom to release eggs and sperm into open water."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Synchiropus"
+      ],
+      "summary": "Synchiropus: dragonets pequenos e lentos que catam copépodes na rocha e na areia. Pacíficos e reef safe, mas exigem aquário maduro.",
+      "description": "Synchiropus é um gênero de dragonets da família Callionymidae, com 48 espécies aceitas no WoRMS. A maioria vive no Indo-Pacífico tropical, do mar Vermelho e da África Oriental até o Japão, a Austrália e o Havaí, mas o gênero também tem espécies no Pacífico oriental, no Atlântico ocidental, no Atlântico oriental e no Mediterrâneo. Duas espécies, o mandarim (Synchiropus splendidus) e o mandarim pintado (Synchiropus picturatus), são os únicos vertebrados conhecidos que produzem a cor azul com um pigmento azul de verdade, guardado em células especiais da pele. O gênero inclui ainda o red scooter dragonet (Synchiropus stellatus) e o ruby red dragonet (Synchiropus sycorax), descrito só em 2016. Os dragonets são peixes de fundo sem escamas que avançam aos pulinhos sobre areia, cascalho e rocha, catando copépodes e outros invertebrados minúsculos ao longo do dia. Em muitas espécies o macho tem a primeira nadadeira dorsal maior, que ele levanta diante de rivais e durante a corte. O mandarim, o mandarim pintado e o red scooter dragonet já são criados em laboratório. Alguns peixes ainda vendidos como Synchiropus foram transferidos para outros gêneros: o scooter blenny está em Neosynchiropus, e o orange and black dragonet em Dactylopus.",
+      "care": "Dragonets são para quem tem um reef maduro, de preferência montado há pelo menos seis meses, com bastante rocha viva, um fundo de areia aberto e uma população constante de copépodes; um refúgio ajuda a manter essa fonte. Um aquário de 200 litros atende um peixe ou um casal das espécies do porte do mandarim. Os selvagens muitas vezes só comem presas vivas, e o erro mais comum é a morte lenta por fome num aquário que não produz copépodes suficientes. Peixes criados em cativeiro que já aceitam congelados e ração são uma escolha bem mais segura. Mantenha um macho por aquário, sozinho ou com uma fêmea, e evite peixes de fundo rápidos e vorazes que disputam as mesmas presas.",
+      "feeding": "Micropredadores de copépodes, anfípodes e outros crustáceos minúsculos. Ofereça copépodes vivos ou náuplios de artêmia enriquecidos e depois artêmia congelada, mysis pequeno e misturas congeladas de copépodes; os de cativeiro muitas vezes comem também ração pequena que afunda. Dê pequenas porções de duas a quatro vezes ao dia perto do peixe, para que os companheiros mais rápidos não roubem a comida, e confira se a barriga continua arredondada.",
+      "behaviour": "Pacíficos com outros peixes, corais e invertebrados. Os machos brigam com outros machos da mesma espécie, mas macho e fêmea convivem bem. Nas espécies criadas em aquário, o casal faz a corte ao entardecer e sobe junto do fundo para soltar ovos e esperma na coluna d'água."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
