@@ -10818,6 +10818,24 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "megathura-crenulata",
+   "base": "Megathura crenulata giant keyhole limpet",
+   "match": [
+    "Megathura",
+    "crenulata"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "haliotis-sp",
+   "base": "Haliotis tropical abalone",
+   "match": [
+    "Haliotis",
+    "tropical"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "margarites-pupillus",
    "base": "Margarites pupillus puppet margarite",
    "match": [
