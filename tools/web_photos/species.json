@@ -10834,6 +10834,36 @@
     "tropical"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "platax-orbicularis",
+   "base": "platax orbicularis orbiculate batfish",
+   "colour_term": "platax orbicularis",
+   "match": [
+    "platax orbicularis",
+    "orbiculate batfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "platax-pinnatus",
+   "base": "platax pinnatus pinnatus batfish",
+   "colour_term": "platax pinnatus",
+   "match": [
+    "platax pinnatus",
+    "pinnatus batfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "platax-teira",
+   "base": "platax teira teira batfish",
+   "colour_term": "platax teira",
+   "match": [
+    "platax teira",
+    "teira batfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
