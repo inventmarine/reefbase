@@ -1,0 +1,108 @@
+{
+  "id": "epinephelus-lanceolatus",
+  "profile": "curated",
+  "scientific_name": "Epinephelus lanceolatus",
+  "authority": "(Bloch, 1790)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Queensland Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brindle Bass",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bumblebee Grouper",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218224,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Epinephelus"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 270,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Giant Grouper"
+      ],
+      "summary": "The largest bony fish of coral reefs. Sold as a small juvenile, it outgrows every home aquarium and belongs only in public exhibits.",
+      "description": "The record holder of the reef: no bony fish found on coral reefs grows larger, and fish more than a metre long have been caught from the shore and inside harbours. Small juveniles still turn up in the aquarium trade, often as \"bumblebee grouper\", and this is the main reason to know the species: it is easy to buy and impossible to keep, because no home tank can hold the adult. In the wild it lives in caves, around wrecks and in estuaries, and it eats almost anything it can catch: spiny lobsters and crabs, fish including small sharks and rays, and even young sea turtles. In South African estuaries its main prey is the mud crab. Juveniles hide deep in the reef and are rarely seen. Its range is one of the widest of any grouper, from the Red Sea and South Africa to Hawaii and the Pitcairn Islands. Heavy fishing has made it rare in many places, and it is now farmed for the live-fish markets of Asia. It is often confused with the Atlantic goliath grouper, Epinephelus itajara.",
+      "care": "Not suitable for any home aquarium. Adults grow to the size of a person and need the kind of tank only a public aquarium can provide, so a juvenile bought for a home system will outgrow it, however large it is. The species is farmed for food in Asia, so juveniles on sale may be farm-raised or wild-caught. If you already have one, plan for a much larger system early, give it a cave it can back into and keep only fish far too large to swallow with it. Shrimp, crabs and small fish are eaten. It produces a heavy waste load, so filtration and water changes must match a large predator. The thing that goes wrong is always the same: the fish outgrows its home. Never release one into the sea.",
+      "feeding": "A predator of fish, crabs and lobsters. In captivity it takes thawed seafood such as fish, squid, prawns and krill, and many accept large pellets. Juveniles eat once a day. Groupers have a slow metabolism, so larger fish are fed only every two or three days; overfeeding quickly fouls the water.",
+      "behaviour": "A solitary, slow-moving ambush hunter that spends much of its time in a cave or under a ledge and lunges at prey that comes close. It ignores fish too large to swallow, but anything smaller is food. Do not keep two large groupers together in a confined space. The species is spawned and raised in fish-farm hatcheries in Asia; it does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-gigante"
+      ],
+      "summary": "O maior peixe ósseo dos recifes de coral. Vendida ainda filhote, ultrapassa qualquer aquário doméstico e só cabe em aquários públicos.",
+      "description": "A recordista do recife: nenhum peixe ósseo dos recifes de coral fica maior, e exemplares com mais de um metro já foram pescados da costa e dentro de portos. Filhotes ainda aparecem no comércio de aquarismo, muitas vezes como \"bumblebee grouper\", e esse é o principal motivo para conhecer a espécie: é fácil de comprar e impossível de manter, porque nenhum aquário doméstico comporta o adulto. Na natureza vive em tocas, em naufrágios e em estuários, e come quase tudo o que consegue pegar: lagostas e caranguejos, peixes, inclusive pequenos tubarões e raias, e até filhotes de tartaruga marinha. Nos estuários da África do Sul a presa principal é o caranguejo-do-mangue. Os jovens se escondem no fundo do recife e raramente são vistos. Sua distribuição está entre as mais amplas das garoupas, do Mar Vermelho e da África do Sul até o Havaí e as Ilhas Pitcairn. A pesca intensa a tornou rara em muitos lugares, e hoje ela é criada em fazendas para os mercados de peixe vivo da Ásia. É muito confundida com o mero do Atlântico, Epinephelus itajara.",
+      "care": "Não serve para nenhum aquário doméstico. O adulto chega ao tamanho de uma pessoa e precisa de um tanque que só um aquário público pode oferecer, por isso um filhote comprado para casa vai ficar grande demais para o aquário, por maior que ele seja. A espécie é criada para consumo na Ásia, então os filhotes à venda podem ser de fazenda ou selvagens. Se você já tem um, planeje cedo um sistema muito maior, ofereça uma toca onde ele possa se recolher e mantenha com ele apenas peixes grandes demais para serem engolidos. Camarões, caranguejos e peixes pequenos são comidos. Ela produz muita carga orgânica, então a filtragem e as trocas de água precisam estar à altura de um predador grande. O problema é sempre o mesmo: o peixe fica grande demais para o aquário. Nunca solte um exemplar no mar.",
+      "feeding": "Predadora de peixes, caranguejos e lagostas. No aquário aceita frutos do mar descongelados, como peixe, lula, camarão e krill, e muitas aceitam ração em grânulos grandes. Os jovens comem uma vez por dia. As garoupas têm metabolismo lento, por isso exemplares maiores comem só a cada dois ou três dias; o excesso de comida suja a água rapidamente.",
+      "behaviour": "Caçadora de emboscada solitária e lenta, que passa boa parte do tempo numa toca ou sob uma laje e dá o bote quando a presa chega perto. Ignora peixes grandes demais para engolir, mas qualquer coisa menor é comida. Não mantenha duas garoupas grandes juntas num espaço limitado. A espécie é reproduzida e criada em laboratórios de fazendas de peixe na Ásia; não se reproduz em aquários domésticos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
