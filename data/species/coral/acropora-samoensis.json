@@ -123,7 +123,7 @@
       "colour": "Tecido azul, creme ou roxo em galhos curvos em forma de dedo, com pontas em domo."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-samoensis--grimace",
@@ -149,6 +149,26 @@
           "summary": "Galhos de azul a roxo salpicados de laranja-castanho entre os coralitos, com pontas verde vivo a água-marinha.",
           "description": "Grimace é um nome comercial para uma Acropora samoensis azul e roxa vendida como frags de aquacultura, anunciada por extenso como Grimace Fiji Samoensis (muitas vezes grafado Somoensis) e, em outros lugares, só como Grimace Acropora. A maioria das peças tem ramos azuis a roxos salpicados de laranja a castanho entre os coralitos, com pontas verde vivo a azul-água, mas algumas são bem diferentes, vermelho-rosadas com pontas creme sobre base verde. Um coral à parte, chamado Death Grimace, é vendido como A. tenuis e não é a mesma linhagem. Os anúncios não trazem cuidados além dos da espécie, então mantenha como outras A. samoensis. O nome é usado de forma solta, e o azul-arroxeado muda com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-samoensis-hero-01",
+      "role": "hero",
+      "file": "media/acropora-samoensis/hero-01-306aeca7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Compact tan Acropora samoensis colony with closely spaced pale-tipped branches",
+        "pt-BR": "Colônia bege e compacta de Acropora samoensis com ramos próximos de pontas claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]
