@@ -89,5 +89,25 @@
       "behaviour": "Pacífica e lenta; ignora corais, peixes e outros invertebrados. A tinta e as secreções da pele afastam a maioria dos predadores. Como outras lebres-do-mar, é hermafrodita e pode pôr no aquário longos cordões de ovos, parecidos com macarrão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dolabella-auricularia-hero-01",
+      "role": "hero",
+      "file": "media/dolabella-auricularia/hero-01-4029bc13.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dolabella Sea Hare resting on rock in a marine aquarium.",
+        "pt-BR": "Lebre-do-mar Dolabella sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
