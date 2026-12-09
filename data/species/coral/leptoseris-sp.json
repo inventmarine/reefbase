@@ -116,6 +116,25 @@
       "colour": "Placas finas laranja, douradas, verdes, marrons ou rosa, muitas vezes com brilho metálico e bocas de outra cor."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "leptoseris-sp-hero-01",
+      "role": "hero",
+      "file": "media/leptoseris-sp/hero-01-b0f6017a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Leptoseris colony with layered brown plates and fine radiating ridges",
+        "pt-BR": "Colônia de Leptoseris com placas marrons sobrepostas e cristas radiais finas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

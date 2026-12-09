@@ -137,5 +137,25 @@
       "colour": "Galhos rosa, verdes, creme ou marrom-claros, felpudos com os pólipos abertos; linhagens de aquário rosa vivo ou verde-neon, às vezes com pólipos mais escuros."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pocillopora-damicornis-hero-01",
+      "role": "hero",
+      "file": "media/pocillopora-damicornis/hero-01-ea4a476e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Compact brown Pocillopora damicornis colony with light, knobby branch tips",
+        "pt-BR": "Colônia marrom e compacta de Pocillopora damicornis com pontas claras e nodosas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

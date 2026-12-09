@@ -1,0 +1,106 @@
+{
+ "species_id": "stylophora-pistillata",
+ "source": "google_images",
+ "query": "Stylophora pistillata coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  },
+  {
+   "id": "pink",
+   "label": "Pink"
+  },
+  {
+   "id": "purple",
+   "label": "Purple"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/28588009/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/28588009/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/18674142",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  },
+  {
+   "morph": "pink",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/535800580/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/535800580/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/297507317",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  },
+  {
+   "morph": "purple",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/100215997/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/100215997/large.jpeg",
+   "width": 1024,
+   "height": 897,
+   "page": "https://www.inaturalist.org/observations/62537813",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/108577355/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/108577355/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/67234359",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  },
+  {
+   "morph": "pink",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/346888450/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/346888450/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/197015311",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/330284366/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/330284366/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/188668978",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  },
+  {
+   "morph": "pink",
+   "thumb": "https://static.inaturalist.org/photos/455972521/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://static.inaturalist.org/photos/455972521/large.jpeg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/254553210",
+   "site": "iNaturalist",
+   "title": "Stylophora pistillata"
+  }
+ ]
+}
