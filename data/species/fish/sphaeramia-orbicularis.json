@@ -1,0 +1,101 @@
+{
+  "id": "sphaeramia-orbicularis",
+  "profile": "curated",
+  "scientific_name": "Sphaeramia orbicularis",
+  "authority": "(Cuvier, 1828)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Polka-dot Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chubby Cardinal",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orbicular Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 209408,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Sphaeramia"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orbiculate Cardinalfish"
+      ],
+      "summary": "Hardy, peaceful cardinalfish of mangroves and sheltered shores that feeds at dusk and dawn; easy on frozen food, kept in a small group.",
+      "description": "Its breeding runs on a lunar clock. Courtship and spawning take place about every two weeks, shortly before each new moon and full moon, and the male then carries up to 12,000 eggs in his mouth for about eight days. The larvae drift in the open sea before the young settle and grow by a few millimetres a month. It keeps to the coast: small groups shelter among mangrove roots, rocks, debris and the piers of shallow, sheltered shorelines from East Africa across to Kiribati, north to the Ryukyu Islands and south to New Caledonia. It feeds mainly in the early evening and just before daybreak, on planktonic crustaceans. In the aquarium it is a calm, sturdy fish that leaves corals and invertebrates alone. It is often confused with the pajama cardinalfish, Sphaeramia nematoptera.",
+      "care": "Suits a beginner with a peaceful reef or fish-only tank of 150 litres or more, with rockwork or branching decor to shelter beside. Every specimen sold is wild-collected. Keep a small group of three or more, or a pair. What goes wrong most often is a fish that is outcompeted at feeding time, since it is slow and most eager to eat in dim light, so avoid fast, greedy tankmates.",
+      "feeding": "Eats mainly planktonic crustaceans, taken at dusk and dawn. Offer two or three small meals a day of thawed frozen mysis, brine shrimp and mixed meaty foods; it learns to take small pellets. Feed once shortly before the lights go out, when it is most active.",
+      "behaviour": "Peaceful with other fish and invertebrates. In the wild it lives in small, loose groups. Pairs form for courtship and spawning, after which the male broods the eggs in his mouth and may keep other members of the group away. By day it hovers almost still close to cover."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-orbicular"
+      ],
+      "summary": "Peixe-cardeal resistente e pacífico de manguezais e costas abrigadas, que come ao entardecer e ao amanhecer; aceita congelados, vive em grupo.",
+      "description": "A reprodução dele segue o relógio da lua. O cortejo e a desova acontecem mais ou menos a cada duas semanas, pouco antes de cada lua nova e lua cheia, e depois o macho carrega até 12.000 ovos na boca por cerca de oito dias. As larvas vagam no mar aberto até os jovens se fixarem e crescerem alguns milímetros por mês. Ele prefere o litoral: pequenos grupos se abrigam entre raízes de mangue, pedras, entulho e pilares de cais em costas rasas e abrigadas, da África Oriental até Kiribati, ao norte até as Ilhas Ryukyu e ao sul até a Nova Caledônia. Come principalmente no começo da noite e pouco antes do amanhecer, sobretudo crustáceos do plâncton. No aquário é um peixe calmo e resistente, que não mexe com corais nem com invertebrados. Costuma ser confundido com o cardinal pijama, Sphaeramia nematoptera.",
+      "care": "Bom para iniciantes, num aquário tranquilo, reef ou só de peixes, a partir de 150 litros, com rochas ou decoração ramificada para se abrigar. Todos os exemplares à venda são coletados na natureza. Mantenha um pequeno grupo de três ou mais, ou um casal. O erro mais comum é o peixe perder a comida para os outros, já que é lento e come com mais vontade com pouca luz, por isso evite companheiros rápidos e gulosos.",
+      "feeding": "Come principalmente crustáceos do plâncton, ao entardecer e ao amanhecer. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados e descongelados; ele aprende a aceitar ração em grânulos pequenos. Dê uma refeição pouco antes de apagar as luzes, quando ele está mais ativo.",
+      "behaviour": "Pacífico com outros peixes e invertebrados. Na natureza vive em grupos pequenos e soltos. Os casais se formam para o cortejo e a desova; depois o macho incuba os ovos na boca e pode afastar os outros membros do grupo. De dia fica quase parado perto de um abrigo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
