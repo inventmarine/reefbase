@@ -1,15 +1,43 @@
 {
  "species_id": "platax-pinnatus",
- "source": "inaturalist",
+ "source": "google_images",
  "query": "Platax pinnatus",
  "retrieved": "2026-12-09",
  "filters": [
   {
    "id": "standard",
    "label": "Standard"
+  },
+  {
+   "id": "juvenile",
+   "label": "Juvenile"
   }
  ],
  "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJeM7y1Ab3egwTbysrazy2ZlgBH7oAyDZbkJSLVZwQ1A",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/PlataxPinnatusBDupont.jpg",
+   "width": 1000,
+   "height": 665,
+   "page": "https://fishesofaustralia.net.au/home/species/2209",
+   "site": "Fishes of Australia",
+   "title": "Platax pinnatus"
+  },
+  {
+   "morph": "juvenile",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCeIDnxtlAYCg6NSc6fyRVQ9bburTylI9CNSiighywow",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "http://shop.thebiotagroup.com/cdn/shop/products/Pinnate-Batfish-2_c3466edf-793c-430d-8bfb-876167f60d86_600x.jpg?v=1611370961",
+   "width": 600,
+   "height": 600,
+   "page": "https://shop.thebiotagroup.com/products/pinnate-batfi",
+   "site": "The Biota Group",
+   "title": "Pinnate Batfish - The Biota Group"
+  },
   {
    "morph": "standard",
    "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/772193614/medium.jpg",
@@ -24,6 +52,18 @@
    "credit": "Adam Smith",
    "license": "CC BY-NC 4.0",
    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "morph": "juvenile",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy773DD6mEv-zDGlHlzyAUaCfqW85ICeHA2Z6wVV9U4Q",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.seadwelling.com/cdn/shop/products/FBFPI400TA_9a30b151-8645-43c8-a1ea-d39176e4aa46.png?v=1664079329",
+   "width": 678,
+   "height": 474,
+   "page": "https://www.seadwelling.com/products/fbfpi400ta",
+   "site": "Sea Dwelling Creatures",
+   "title": "Pinnatus Batfish: Tank Raised – Sea Dwelling Creatures"
   },
   {
    "morph": "standard",
