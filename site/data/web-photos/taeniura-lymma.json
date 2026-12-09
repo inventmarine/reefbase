@@ -1,6 +1,6 @@
 {
  "species_id": "taeniura-lymma",
- "source": "wikimedia_commons",
+ "source": "inaturalist",
  "query": "Taeniura lymma",
  "retrieved": "2026-12-09",
  "filters": [
@@ -10,6 +10,21 @@
   }
  ],
  "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/766726854/medium.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/766726854/large.jpg",
+   "width": 627,
+   "height": 577,
+   "page": "https://www.inaturalist.org/observations/416332609",
+   "site": "iNaturalist",
+   "title": "Taeniura lymma",
+   "credit": "ur6s77",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
   {
    "morph": "standard",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Raya_de_arrecife_%28Taeniura_lymma%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-14%2C_DD_64.jpg/640px-Raya_de_arrecife_%28Taeniura_lymma%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-14%2C_DD_64.jpg",
