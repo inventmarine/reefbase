@@ -90,7 +90,26 @@
       "behaviour": "Pacífico com outros peixes e inofensivo para corais e para invertebrados que não sejam muito pequenos. Passa o dia perto de abrigo e fica mais ativo ao entardecer. O macho incuba os ovos na boca, como em todos os peixes-cardeais."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "apogonichthyoides-melas-hero-01",
+      "role": "hero",
+      "file": "media/apogonichthyoides-melas/hero-01-fe660720.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Black Cardinalfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-cardeal-negro nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "synonyms": [
     "Apogon melas"
   ],
