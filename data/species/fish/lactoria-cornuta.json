@@ -110,5 +110,25 @@
       "behaviour": "Pacífico e sem pressa, ignora peixes de outras famílias, mas não tolera outro longhorn cowfish, e a toxina torna qualquer briga perigosa para o aquário todo. A maioria não mexe nos corais duros, mas belisca vermes tubícolas, esponjas, pequenos crustáceos e outros invertebrados, e alguns mordiscam corais moles. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lactoria-cornuta-hero-01",
+      "role": "hero",
+      "file": "media/lactoria-cornuta/hero-01-e0b20b04.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Longhorn Cowfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Longhorn cowfish nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
