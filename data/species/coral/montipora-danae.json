@@ -151,17 +151,17 @@
     {
       "id": "montipora-danae-hero-01",
       "role": "hero",
-      "file": "media/montipora-danae/hero-01-6a561a60.webp",
+      "file": "media/montipora-danae/hero-01-4784019e.webp",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Encrusting Montipora danae colony with a bumpy surface and contrasting polyps",
-        "pt-BR": "Colônia incrustante de Montipora danae com superfície granulada e pólipos contrastantes"
+        "en": "Orange Montipora danae encrusts reef rock in rounded lobes dotted with violet polyps.",
+        "pt-BR": "Montipora danae laranja incrusta a rocha em lobos arredondados pontilhados de pólipos violetas."
       },
       "license": "CC-BY-4.0",
       "generation": {
         "model": "codex-image-gen",
-        "prompt_id": "codex-coral-draft-v1",
+        "prompt_id": "codex-colour-form-v1",
         "generated_at": "2026-12-09",
         "status": "approved"
       }
