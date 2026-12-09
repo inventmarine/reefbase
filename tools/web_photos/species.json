@@ -10852,6 +10852,36 @@
     "marine"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "calloplesiops-altivelis",
+   "base": "calloplesiops altivelis marine betta",
+   "colour_term": "calloplesiops altivelis",
+   "match": [
+    "calloplesiops altivelis",
+    "marine betta"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "paraplesiops-meleagris",
+   "base": "paraplesiops meleagris southern blue devil",
+   "colour_term": "paraplesiops meleagris",
+   "match": [
+    "paraplesiops meleagris",
+    "southern blue devil"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paraplesiops-poweri",
+   "base": "paraplesiops poweri northern blue devil",
+   "colour_term": "paraplesiops poweri",
+   "match": [
+    "paraplesiops poweri",
+    "northern blue devil"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
