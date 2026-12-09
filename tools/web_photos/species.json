@@ -10816,6 +10816,15 @@
     "ring cowrie"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "megathura-crenulata",
+   "base": "Megathura crenulata giant keyhole limpet",
+   "match": [
+    "Megathura",
+    "crenulata"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
