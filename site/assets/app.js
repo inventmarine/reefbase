@@ -117,18 +117,21 @@
   });
   const vHref = (s, v) => `#/s/${s.id}/v/${vSlug(s, v)}`;
   const isMorph = (v) => v.kind === 'morph';
+  const webCardPhoto = (p) => `<div class="art photo web"><img src="${esc(p.thumb)}" alt="${esc(p.title || '')}" loading="lazy" referrerpolicy="no-referrer"></div>`;
   // One variant as a photo card linking to its own page.
-  const vcard = (s, v, showParent = false) => {
+  const vcard = (s, v, showParent = false, webPhoto = null) => {
     const m = heroOf(v);
-    return `<a class="vcard" href="${vHref(s, v)}" data-sp="${esc(s.id)}" data-slug="${esc(vSlug(s, v))}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : art(s.group)}
+    return `<a class="vcard" href="${vHref(s, v)}" data-sp="${esc(s.id)}" data-slug="${esc(vSlug(s, v))}">${m ? `<div class="art photo"><img src="${esc(m.file)}" alt="${esc(m.alt?.en || vName(v))}" loading="lazy" width="${m.width || 1200}" height="${m.height || 1200}"></div>` : webPhoto ? webCardPhoto(webPhoto) : art(s.group)}
       <span class="vc-b"><b>${esc(vName(v))}</b>${showParent ? `<small>${esc(s.name)}</small>` : ''}</span></a>`;
   };
   // A long variant grid in the left column is cut, at a whole row, so the column ends near the bottom of the
   // right-hand column; a link under it opens the full list. Refits when the photo panels load or the page resizes.
-  function fitVariants(root) {
+  function fitVariants(root, ownCount) {
     const sp = root.querySelector('.sp'), panel = root.querySelector('.sp-var #variants'), grid = panel?.querySelector('.vgrid');
     if (!sp || !grid) return;
-    const cards = [...grid.children], more = panel.querySelector('.var-more'), info = sp.querySelector('.sp-info');
+    // Keep the borrowed strain preview visible below the genus record's own cards.
+    const cards = [...grid.children].slice(0, ownCount);
+    const more = panel.querySelector('.var-more'), info = sp.querySelector('.sp-info');
     let all = false;
     const fit = () => {
       if (!panel.isConnected) { ro.disconnect(); return; }
@@ -150,7 +153,7 @@
         }
       }
       cards.forEach((c, i) => { c.hidden = i >= keep; });
-      more.hidden = keep >= cards.length;
+      more.hidden = keep >= cards.length && !more.hasAttribute('data-overflow');
     };
     const ro = new ResizeObserver(() => requestAnimationFrame(fit));
     more.querySelector('button')?.addEventListener('click', () => { all = true; fit(); });
@@ -174,7 +177,7 @@
       if (!t) continue;
       cards.filter((a) => a.dataset.sp === sp && pick(t, a)).forEach((a) => {
         const p = pick(t, a), ph = a.querySelector('.art');
-        if (ph) ph.outerHTML = `<div class="art photo web"><img src="${esc(p.thumb)}" alt="${esc(p.title || '')}" loading="lazy" referrerpolicy="no-referrer"></div>`;
+        if (ph) ph.outerHTML = webCardPhoto(p);
       });
     }
   };
@@ -368,9 +371,9 @@
     ? `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`
     : (() => { const n = st.groups.filter((g) => g.s.rank !== 'genus').length, g = st.groups.length > n;
         return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })(), st.webIds);
-  // Genus grouping: every record whose scientific name starts with the same genus, across categories. A genus record
+  // Genus grouping uses taxonomy first, with the scientific name as a fallback. A genus record
   // ("Stenopus sp.") is the profile for animals sold under the genus name only; the genus page lists the species.
-  const genusOf = (s) => (s.scientific_name || '').split(/\s+/)[0];
+  const genusOf = (s) => s.taxonomy?.genus || (s.scientific_name || '').split(/\s+/)[0];
   const gHref = (g) => `#/g/${encodeURIComponent(g.toLowerCase())}`;
   const isGenusRec = (s) => s.rank === 'genus' || /\ssp\.?$/.test(s.scientific_name || '');
   // The species whose photo stands for its genus: the type species or the one the hobby knows best.
@@ -382,6 +385,15 @@
     const cover = [all.find((x) => x.id === GENUS_COVER[g]), ...species].find((x) => x && heroOf(x));
     return { g, members, species, rec, cover };
   };
+  async function genusStrains(species) {
+    const groups = await Promise.all(species.filter((s) => s.variants?.some(isMorph)).map(async (s) => {
+      const morphs = s.variants.filter(isMorph);
+      const photos = morphs.some((v) => !heroOf(v)) ? await window.WebPhotos?.thumbs(s.id) : null;
+      return morphs.map((v) => ({ s, v, photo: photos?.[vSlug(s, v)] }))
+        .filter(({ v, photo }) => heroOf(v) || photo?.thumb);
+    }));
+    return groups.flat();
+  }
   const genusLink = (s, all) => {
     const g = genusOf(s), sci = esc(s.scientific_name);
     return g && all.filter((x) => genusOf(x) === g).length > 1 ? sci.replace(esc(g), `<a class="genus-link" href="${gHref(g)}" title="All ${esc(g)}">${esc(g)}</a>`) : sci;
@@ -643,9 +655,15 @@
   }
 
   async function species(id) {
+    const path = location.pathname;
     const all = await loadAll();
     const s = all.find((x) => x.id === id);
     if (!s) return (await followAlias([id])) || notFound();
+    const G = genusOfAll(all, genusOf(s));
+    const isRec = isGenusRec(s);
+    const kin = G.species.filter((x) => x.id !== s.id);
+    const borrowed = isRec && kin.length ? await genusStrains(kin) : [];
+    if (location.pathname !== path) return;
     const c = s.care || {}, t = s.tank_requirements || {}, en = s.content?.en || {};
     const isCoral = ['coral', 'anemone'].includes(s.group);
     setTitle(s.name); setActiveNav(s.group);
@@ -698,20 +716,22 @@
     const TEXTS = [['description', 'Overview'], ['care', 'Care'], ['feeding', 'Feeding'], ['behaviour', 'Behaviour']];
     const texts = TEXTS.filter(([k]) => en[k]).map(([k, h]) => `<div class="panel prose-panel"><h2>${h}</h2><p>${esc(en[k])}</p></div>`).join('');
     const vs = s.variants || [];
+    const borrowedPreview = borrowed.slice(0, 12);
+    const variantCount = vs.length + borrowed.length;
+    const col = colOf(s) || (borrowed.length ? STRAIN_COLS.find((c) => c.test(s)) : null);
     const toCollection = s.subgroup === 'clownfish' && vs.some(isMorph) ? '<a class="panel-link" href="#/designer-clownfish">All designer clownfish →</a>'
-      : colOf(s) ? `<a class="panel-link" href="#/${colOf(s).route}">All ${colOf(s).title.toLowerCase().replace(/acropora|montipora/, (g) => g[0].toUpperCase() + g.slice(1))} →</a>` : '';
+      : col ? `<a class="panel-link" href="#/${col.route}">All ${col.title.toLowerCase().replace(/acropora|montipora/, (g) => g[0].toUpperCase() + g.slice(1))} →</a>` : '';
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
-    const topPromo = colOf(s) ? strainsPromo(strainsOf(all, colOf(s)), colOf(s))
+    const topPromo = col ? strainsPromo(strainsOf(all, col), col)
       : s.subgroup === 'clownfish' && vs.some(isMorph) ? (() => { const d = designerOf(all); return collectionPromo('#/designer-clownfish', d.cover, 'Designer clownfish', `${d.count} captive-bred morphs of ${d.groups.length} clownfish, with a photo of each`); })() : '';
     // A variant without its own photo is never shown as a text-only row; named strains always get the card grid,
     // whose cards take their thumbnail from the strain's web photos.
     const vrows = vs.filter(heroOf);
-    const variants = !vs.length || (vs.length < GRID_MIN && !vrows.length && !colOf(s)) ? '' : vs.length >= GRID_MIN || colOf(s)
-      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${vs.length}</small></h2>${toCollection}</div><div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}</div><div class="var-more" hidden>${colOf(s) && toCollection ? `<a class="panel-link" href="#/${colOf(s).route}">See all ${vs.length} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${vs.length} variants</button>`}</div></div>`
+    const variants = !variantCount || (!borrowed.length && vs.length < GRID_MIN && !vrows.length && !col) ? '' : borrowed.length || vs.length >= GRID_MIN || col
+      ? `<div class="panel" id="variants"><div class="panel-head"><h2>Variants <small>${variantCount}</small></h2>${toCollection}</div>
+        <div class="vgrid">${vs.map((v) => vcard(s, v)).join('')}${borrowedPreview.map(({ s, v, photo }) => vcard(s, v, true, photo)).join('')}</div>
+        <div class="var-more" hidden ${col && borrowed.length > borrowedPreview.length ? 'data-overflow' : ''}>${col ? `<a class="panel-link" href="#/${col.route}">See all ${variantCount} ${esc(s.name)} strains →</a>` : `<button type="button" class="panel-link">See all ${borrowedPreview.length + vs.length} variants</button>`}</div></div>`
       : `<div class="panel" id="variants"><div class="panel-head"><h2>Variants</h2>${toCollection}</div><table class="var-table">${vrows.map((v) => { const m = heroOf(v); const name = vName(v); const link = v.content?.en?.description ? `<a href="${vHref(s, v)}">${esc(name)}</a>` : esc(name); return `<tr><td class="var-ph">${m ? thumb(s, { m, label: name }, false, 'var-t') : ''}</td><td>${link}</td><td>${esc(v.content?.en?.summary || '')}</td></tr>`; }).join('')}</table></div>`;
-    const G = genusOfAll(all, genusOf(s));
-    const isRec = isGenusRec(s);
-    const kin = G.species.filter((x) => x.id !== s.id);
     // A genus record opens with its species, so a reader who knows the animal's species goes straight to it.
     const genusPanel = isRec && kin.length ? `<div class="panel" id="genus"><div class="panel-head"><h2>Species of <i>${esc(G.g)}</i> <small>${kin.length}</small></h2><a class="panel-link" href="${gHref(G.g)}">Genus page →</a></div>
       <p class="note" style="margin:0 0 12px">This page covers animals sold only as <i>${esc(s.scientific_name)}</i>. If you know the species, its own page has the exact care.</p>
@@ -755,7 +775,7 @@
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
     if (!index) window.WebPhotos?.mount(s.id, $('#webPhotos'));
-    fitVariants(app);
+    fitVariants(app, vs.length);
     // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
     // A genus index tries its representative species' web photo first.
     if (!heroOf(s) && !stand) (async () => {
