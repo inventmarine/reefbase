@@ -82,5 +82,25 @@
       "behaviour": "Tranquilo com peixes grandes demais para engolir e com corais, mas camarões pequenos e outros crustáceos pequenos correm risco com um peixe desse tamanho. É territorial com outros peixes-mandíbula perto da toca. Espere que ele mova muita areia e cascalho."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "opistognathus-darwiniensis-hero-01",
+      "role": "hero",
+      "file": "media/opistognathus-darwiniensis/hero-01-9b5f5a86.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Darwin Jawfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-mandíbula de Darwin nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

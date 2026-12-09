@@ -113,5 +113,25 @@
       "behaviour": "Solitária e territorial em volta da toca, e tímida até se adaptar. Ignora peixes grandes demais para comer, mas caça peixes pequenos e todo crustáceo que conseguir pegar. É registrada como hermafrodita protogínica: amadurece como fêmea e pode virar macho depois. Não é reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cephalopholis-spiloparaea-hero-01",
+      "role": "hero",
+      "file": "media/cephalopholis-spiloparaea/hero-01-a9af5728.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Strawberry Grouper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Garoupa-marinheira nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
