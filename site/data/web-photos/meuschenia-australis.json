@@ -1,12 +1,16 @@
 {
  "species_id": "meuschenia-australis",
  "source": "google_images",
- "query": "Meuschenia australis brown striped filefish",
+ "query": "Meuschenia australis fish",
  "retrieved": "2026-12-09",
  "filters": [
   {
    "id": "standard",
    "label": "Standard"
+  },
+  {
+   "id": "male",
+   "label": "Male"
   }
  ],
  "photos": [
@@ -23,6 +27,18 @@
    "title": "Meuschenia australis - Brown-striped leatherjacket | Flickr"
   },
   {
+   "morph": "male",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNA5A3r8Gy0RTTh4rqpyON2qlR72vM7dK8XrSMkZUOdg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/MeuschAustralPrRK.jpg",
+   "width": 749,
+   "height": 498,
+   "page": "https://fishesofaustralia.net.au/home/species/804",
+   "site": "Fishes of Australia",
+   "title": "Meuschenia australis"
+  },
+  {
    "morph": "standard",
    "thumb": "https://tse1.mm.bing.net/th?id=OIP.Cvz_Zf_8R8PTQ6_0lI0KMAHaEN&pid=15.1",
    "thumb_width": null,
@@ -33,6 +49,18 @@
    "page": "https://www.flickr.com/photos/saspotato/5074846136",
    "site": "flickr.com",
    "title": "Brown striped LJ | Meuschenia australis Blairgowrie Pier | Saspotato ..."
+  },
+  {
+   "morph": "male",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQBLtMm8zFYPzOKRr3LKeBq-dTdm3XRU6VVJVcV5SgQQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/MeuschenAustIanShaw.jpg",
+   "width": 1700,
+   "height": 1131,
+   "page": "https://fishesofaustralia.net.au/home/species/804",
+   "site": "Fishes of Australia",
+   "title": "Meuschenia australis"
   },
   {
    "morph": "standard",
