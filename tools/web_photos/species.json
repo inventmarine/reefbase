@@ -8956,6 +8956,67 @@
     "chalk bass"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "apogon-kallopterus",
+   "base": "Pristiapogon kallopterus cardinalfish",
+   "colour_term": "pristiapogon kallopterus",
+   "match": [
+    "kallopterus",
+    "band tail black spot cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogon-townsendi",
+   "base": "Apogon townsendi cardinalfish",
+   "colour_term": "apogon townsendi",
+   "match": [
+    "townsendi",
+    "red belted cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogonichthyoides-melas",
+   "base": "Apogonichthyoides melas cardinalfish",
+   "colour_term": "apogonichthyoides melas",
+   "match": [
+    "melas",
+    "black cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogonichthys-hyalinus",
+   "base": "Foa hyalina cardinalfish",
+   "colour_term": "foa hyalina",
+   "match": [
+    "hyalinus",
+    "hyalina",
+    "red stop light cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cheilodipterus-quinquelineatus",
+   "base": "Cheilodipterus quinquelineatus cardinalfish",
+   "colour_term": "cheilodipterus quinquelineatus",
+   "match": [
+    "quinquelineatus",
+    "five lined cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "fowleria-isostigma",
+   "base": "Fowleria isostigma cardinalfish",
+   "colour_term": "fowleria isostigma",
+   "match": [
+    "isostigma",
+    "fowleria cardinalfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
