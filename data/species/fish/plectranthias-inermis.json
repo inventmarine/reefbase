@@ -109,5 +109,25 @@
       "behaviour": "Pacífico com a maioria dos peixes, mas defende seu poleiro preferido, se estufando e dando investidas curtas contra góbios, blênios e outros peixes de fundo que chegam perto. Dois deles, ou um hawkfish, brigam. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "plectranthias-inermis-hero-01",
+      "role": "hero",
+      "file": "media/plectranthias-inermis/hero-01-e88444c1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Geometric Pygmy Hawkfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Geometric Pygmy Hawkfish nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
