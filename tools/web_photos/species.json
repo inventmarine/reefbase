@@ -8818,6 +8818,51 @@
     "swissguard"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-flavissimus",
+   "base": "Assessor flavissimus assessor",
+   "colour_term": "flavissimus assessor",
+   "match": [
+    "flavissimus",
+    "yellow assessor",
+    "yellow devilfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-macneilli",
+   "base": "Assessor macneilli assessor",
+   "colour_term": "macneilli assessor",
+   "match": [
+    "macneilli",
+    "blue assessor",
+    "macneill"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-randalli",
+   "base": "Assessor randalli assessor",
+   "colour_term": "randalli assessor",
+   "match": [
+    "randalli",
+    "randall's assessor",
+    "randalls assessor"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gramma-melacara",
+   "base": "Gramma melacara basslet",
+   "colour_term": "melacara basslet",
+   "match": [
+    "melacara",
+    "blackcap basslet",
+    "black cap basslet",
+    "blackcap gramma"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
