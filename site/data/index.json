@@ -37,11 +37,11 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 833,
+      "count": 832,
       "variants": 28,
       "profiles": {
-        "basic": 209,
-        "curated": 624
+        "basic": 202,
+        "curated": 630
       },
       "subgroups": {
         "wrasse": 132,
@@ -62,7 +62,7 @@
         "cardinalfish": 18,
         "clownfish": 17,
         "rabbitfish": 17,
-        "grouper": 16,
+        "grouper": 15,
         "lionfish": 15,
         "seahorse_pipefish": 15,
         "hogfish": 12,
@@ -163,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1230,
+      "count": 1229,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 157,
+      "count": 158,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 226,
+      "count": 228,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
