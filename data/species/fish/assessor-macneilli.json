@@ -1,0 +1,103 @@
+{
+  "id": "assessor-macneilli",
+  "profile": "curated",
+  "scientific_name": "Assessor macneilli",
+  "authority": "Whitley, 1935",
+  "rank": "species",
+  "family": "Plesiopidae",
+  "other_names": [
+    {
+      "name": "MacNeill's Assessor",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Devilfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Scissortail",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Assessor"
+  },
+  "worms_aphia_id": 279762,
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Assessor"
+      ],
+      "summary": "Small, peaceful cave fish from the Great Barrier Reef that hangs upside down under ledges. The male carries the eggs in his mouth.",
+      "description": "The father does the babysitting, and he does it with his mouth. After spawning, the male takes the egg mass into his mouth and carries it for about two weeks; near hatching he keeps his jaws open and keeps turning the eggs over every few minutes. Although the trade sells it as a basslet, it belongs to the longfins (Plesiopidae), the family of the comet, not to the true basslets. On the reef it gathers in caves, crevices and under ledges, sometimes in groups of up to a hundred, and like many cave fish it orients its belly to the nearest surface, so much of its life is spent upside down. It picks copepods, amphipods and other tiny crustaceans from the water drifting past. For reef keepers it is a small, harmless fish that brings colour and movement to the shaded parts of the rockwork that other fish ignore. It lives from north-eastern Australia and New Guinea along the Great Barrier Reef and across the Coral Sea to New Caledonia, between about 2 and 20 metres. It is most often confused with Randall's assessor.",
+      "care": "A good fish for a peaceful reef or fish-only tank of 100 litres or more, with rockwork that forms caves and overhangs it can hang under. Every fish sold is wild-collected. One fish does well on its own; a small group is possible in a larger tank with several caves, but males may quarrel over the best spot, so watch new arrivals. The most common problem is a shy newcomer that never gets enough food among fast, pushy tankmates: choose calm companions and make sure food reaches its cave. New fish may hide for days before they settle. Cover the tank, since small cave fish can jump when startled.",
+      "feeding": "A plankton picker that eats small crustaceans. Feed two or three small portions a day of thawed frozen mysis, brine shrimp or a mixed meaty food, with small pellets once it is eating well. It takes food from the water near its shelter and rarely chases it into the open, so let food drift past the cave.",
+      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates, though it will defend its favourite crevice against similar cave fish and against its own kind. It hovers upside down or sideways under ledges and darts back inside when alarmed. Males mouthbrood: the eggs stay in the male's mouth until they hatch. Spawning in aquariums has been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blue assessor"
+      ],
+      "summary": "Peixe pequeno e pacífico de toca, da Grande Barreira de Corais, que fica de cabeça para baixo sob as lajes. O macho incuba os ovos na boca.",
+      "description": "Quem cuida dos filhotes é o pai, e ele faz isso com a boca. Depois da desova, o macho recolhe a massa de ovos na boca e a carrega por cerca de duas semanas; perto da eclosão, mantém a boca aberta e fica revirando os ovos a cada poucos minutos. Embora o comércio o venda como basslet, ele pertence à família Plesiopidae, a mesma do comet, e não aos basslets verdadeiros. No recife, reúne-se em tocas, fendas e sob lajes, às vezes em grupos de até cem peixes, e, como muitos peixes de toca, mantém a barriga voltada para a superfície mais próxima, por isso passa boa parte da vida de cabeça para baixo. Captura copépodes, anfípodes e outros crustáceos minúsculos que passam na água. Para o aquarista, é um peixe pequeno e inofensivo que leva cor e movimento às áreas sombreadas das rochas, que os outros peixes ignoram. Ocorre do nordeste da Austrália e da Nova Guiné, ao longo da Grande Barreira de Corais e pelo Mar de Coral até a Nova Caledônia, entre cerca de 2 e 20 metros. É mais confundido com o Randall's assessor.",
+      "care": "Boa escolha para um aquário marinho pacífico, reef ou só de peixes, a partir de 100 litros, com rochas que formem tocas e saliências onde ele possa se pendurar. Todos os exemplares vendidos são selvagens. Um peixe sozinho vai bem; um pequeno grupo é possível num aquário maior com várias tocas, mas os machos podem brigar pelo melhor lugar, então observe os recém-chegados. O problema mais comum é o peixe tímido que nunca come o suficiente no meio de companheiros rápidos e insistentes: escolha peixes calmos e garanta que a comida chegue até a toca. Peixes novos podem passar dias escondidos antes de se adaptar. Tampe o aquário, porque peixes pequenos de toca podem saltar quando assustados.",
+      "feeding": "Come plâncton, principalmente pequenos crustáceos. Ofereça duas ou três porções pequenas por dia de mysis, artêmia ou mix carnívoro congelados e descongelados, e ração em grânulos pequenos quando ele já estiver comendo bem. Pega o alimento na água perto do abrigo e raramente o persegue em áreas abertas, então deixe a comida passar diante da toca.",
+      "behaviour": "Pacífico com os outros peixes e inofensivo para corais e invertebrados, mas defende sua fenda preferida contra peixes de toca parecidos e contra outros da mesma espécie. Fica de cabeça para baixo ou de lado sob as lajes e volta para dentro ao menor susto. Os machos incubam os ovos na boca até a eclosão. Há registros de desova em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

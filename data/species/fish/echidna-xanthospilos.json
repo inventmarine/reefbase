@@ -1,0 +1,99 @@
+{
+  "id": "echidna-xanthospilos",
+  "profile": "curated",
+  "scientific_name": "Echidna xanthospilos",
+  "authority": "(Bleeker, 1859)",
+  "rank": "species",
+  "worms_aphia_id": 278681,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Yellow-spotted Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Skeletor Eel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Spotted Moray Eel",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Echidna"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Skeletor Moray"
+      ],
+      "summary": "A little-studied Indo-Pacific moray sold as the Skeletor eel; a night-time predator for a large, lidded tank with fish it cannot swallow.",
+      "description": "In the aquarium trade this moray goes by Skeletor, a nickname borrowed from a cartoon villain. Beyond the name, very little has been published about it. Pieter Bleeker described the species in 1859, and records place it around Taiwan, Sri Lanka, Indonesia, Papua New Guinea and Samoa, where it lives on the bottom near reefs. Its diet and habits in the wild are hardly documented, so its care follows what is known for other Echidna morays: a predator that hides in the rock by day, comes out at night and takes meaty foods. For keepers it belongs in a predator or fish-only tank rather than a community reef with small fish and shrimps.",
+      "care": "Suits a keeper with a large, established tank. An adult needs about 470 litres with plenty of caves, crevices and tunnels; PVC pipes make good extra dens. Heavy meaty meals produce a lot of waste, so strong filtration and an efficient skimmer are needed. Every specimen sold is wild-collected. Wild adults reach about 75 cm. Fit a tight lid and seal every opening: morays climb out of tanks through small gaps. The thing that most often goes wrong is a tankmate disappearing, as small fish and shrimps are at risk. Keep one per tank.",
+      "feeding": "Give two or three substantial meals a week of thawed frozen marine foods such as silversides, krill, shrimp and squid on a feeding stick or long tongs. Morays see poorly and strike at anything that smells of food, so never feed it by hand; the bite is not venomous but can become infected.",
+      "behaviour": "Solitary and most active at night; by day it stays in its den with the head out. It does not bother corals, but small fish, shrimps and crabs may be eaten. Breeding in aquariums is not known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia xanthospilos"
+      ],
+      "summary": "Moreia pouco estudada do Indo-Pacífico, vendida como Skeletor; predadora noturna para aquário grande, tampado e com peixes que ela não consegue engolir.",
+      "description": "No comércio de aquarismo essa moreia é chamada de Skeletor, apelido tirado de um vilão de desenho animado. Fora o nome, muito pouco foi publicado sobre ela. Pieter Bleeker descreveu a espécie em 1859, e os registros a colocam em torno de Taiwan, Sri Lanka, Indonésia, Papua-Nova Guiné e Samoa, onde vive no fundo perto de recifes. Sua dieta e seus hábitos na natureza quase não foram documentados, então os cuidados seguem o que se sabe das outras moreias Echidna: uma predadora que se esconde na rocha de dia, sai à noite e come alimentos carnudos. Para o aquarista, o lugar dela é um aquário de predadores ou só de peixes, não um reef comunitário com peixes pequenos e camarões.",
+      "care": "Serve para quem tem um aquário grande e maduro. Um adulto precisa de uns 470 litros, com muitas tocas, frestas e túneis; canos de PVC servem como tocas extras. Refeições carnudas geram muita sujeira, então são necessários filtragem forte e um skimmer eficiente. Todos os exemplares à venda são selvagens. Adultos selvagens chegam a uns 75 cm. Use tampa bem fechada e vede todas as aberturas: moreias saem do aquário por frestas pequenas. O que mais dá errado é um companheiro sumir, já que peixes pequenos e camarões correm risco. Mantenha uma por aquário.",
+      "feeding": "Ofereça duas ou três refeições generosas por semana de alimentos marinhos congelados e descongelados, como peixinhos inteiros (silversides), krill, camarão e lula, num palito de alimentação ou com pinça longa. Moreias enxergam mal e atacam tudo que cheira a comida, então nunca alimente com a mão; a mordida não tem veneno, mas pode infeccionar.",
+      "behaviour": "Solitária e mais ativa à noite; de dia fica na toca com a cabeça para fora. Não mexe com corais, mas peixes pequenos, camarões e caranguejos podem ser comidos. Não há registro de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
