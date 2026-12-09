@@ -11199,6 +11199,90 @@
     "psammocora"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-confusa",
+   "base": "Montipora confusa coral",
+   "match": [
+    "montipora",
+    "confusa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-hoffmeisteri",
+   "base": "Montipora hoffmeisteri coral",
+   "match": [
+    "montipora",
+    "hoffmeisteri"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-nodosa",
+   "base": "Montipora nodosa coral",
+   "match": [
+    "montipora",
+    "nodosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-orientalis",
+   "base": "Montipora orientalis coral",
+   "match": [
+    "montipora",
+    "orientalis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-verrucosa",
+   "base": "Montipora verrucosa coral",
+   "match": [
+    "montipora",
+    "verrucosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "leptoseris-foliosa",
+   "base": "Leptoseris foliosa coral",
+   "match": [
+    "leptoseris",
+    "foliosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "seriatopora-dendritica",
+   "base": "Seriatopora dendritica Ponape birdsnest coral",
+   "match": [
+    "seriatopora",
+    "dendritica",
+    "ponape",
+    "phonape"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "seriatopora-guttatus",
+   "base": "Seriatopora guttata coral",
+   "match": [
+    "seriatopora",
+    "guttata",
+    "guttatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "seriatopora-stellata",
+   "base": "Seriatopora stellata coral",
+   "match": [
+    "seriatopora",
+    "stellata"
+   ],
+   "filters": "standard:Standard,pink:Pink"
   }
  ]
 }

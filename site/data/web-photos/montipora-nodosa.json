@@ -1,0 +1,26 @@
+{
+ "species_id": "montipora-nodosa",
+ "source": "google_images",
+ "query": "Montipora nodosa coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://static.inaturalist.org/photos/320673561/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://static.inaturalist.org/photos/320673561/large.jpg",
+   "width": 1024,
+   "height": 760,
+   "page": "https://www.inaturalist.org/observations/183803889",
+   "site": "iNaturalist",
+   "title": "Montipora nodosa"
+  }
+ ]
+}
