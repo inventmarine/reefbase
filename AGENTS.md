@@ -9,3 +9,19 @@ The project's agent instructions live in the Claude Code layout; Codex reads the
   Codex does not load `.claude/settings.local.json`; read their values from its `env` block (the file is gitignored)
   and export them in your shell commands. Never commit that file.
 - Fish heroes use the user-level `reefbase-fish-hero` skill (`~/.agents/skills/reefbase-fish-hero`).
+
+## Profile work (create-profile)
+
+Every profile task (new record, refresh, carousel, videos or hero for a species, genus or variant) runs through the
+`create-profile` skill, exactly as Claude Code's `/create-profile` does:
+
+- Before your first record, read `.agents/skills/create-profile/SKILL.md` in full, including its Rules section and the
+  READMEs it points to (`tools/web_photos/README.md`, `tools/videos/README.md`, `tools/photo/generate.py` docstring).
+  Re-read it after every `git merge origin/main` that changes it. Do not work from a brief's summary of it.
+- Run the steps in its order for each record: 0 preconditions, 1 `context.py`, 2 facts, 3 text, 4 text checks,
+  6 web photos, 5 hero (fish: the `reefbase-fish-hero` skill), 7 videos, 8 site and 9 report.
+- Screening (step 6) follows `tools/web_photos/screen-brief.md`; Claude ran it in a subagent, you may run it yourself.
+- Put each record's step 9 report in the PR body: facts decided against the baseline with the reason, originality and
+  schema results, hero (rounds, sheet path) or why there is none, web photos per variant, videos or why none,
+  open questions.
+- Open every changed page in your worktree's preview (step 8) before you report the PR.
