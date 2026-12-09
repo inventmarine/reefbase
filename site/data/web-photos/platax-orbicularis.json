@@ -1,15 +1,91 @@
 {
  "species_id": "platax-orbicularis",
- "source": "wikimedia_commons",
- "query": "Platax orbicularis Wikimedia Commons",
+ "source": "google_images",
+ "query": "Platax orbicularis",
  "retrieved": "2026-12-09",
  "filters": [
   {
    "id": "standard",
    "label": "Standard"
+  },
+  {
+   "id": "juvenile",
+   "label": "Juvenile"
   }
  ],
  "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqTzdaa5tknB0y8dMarR8WI9BmIGiIMCnpoomE2B8t5A",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://mote.org/wp-content/uploads/2024/12/16ad951f-32cf-48e0-ae83-3b368bb3e7a6_lg.jpg",
+   "width": 1264,
+   "height": 948,
+   "page": "https://mote.org/animal-encyclopedia/orbiculate-batfish/",
+   "site": "Mote Marine Laboratory & Aquarium",
+   "title": "Orbiculate batfish | Mote Marine Laboratory & Aquarium"
+  },
+  {
+   "morph": "juvenile",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSydUepJJXcYSjxPxJAeeBL1mTZmBrWJWKS2C_mC5uTeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://coralandfishstore.com/26526-large_default/platax-orbicularis-s-size.jpg",
+   "width": 800,
+   "height": 800,
+   "page": "https://coralandfishstore.com/marine-aquarium-fish/batfish/platax-orbicularis-s-size.html",
+   "site": "Coral and Fish Store",
+   "title": "Platax orbicularis - Round batfish"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9tIkJu-rLemPP__HUNiHM2C8p5uSapv3r_A3PvDc3kg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.fishbase.se/images/species/Plorb_u0.jpg",
+   "width": 640,
+   "height": 436,
+   "page": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Platax&speciesname=orbicularis&c_code=242",
+   "site": "FishBase",
+   "title": "Platax orbicularis"
+  },
+  {
+   "morph": "juvenile",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc6o2FVibYG6ikT0_tk2_imewk5wUuFYl2HV1CdDnyNg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.petesaquariums.com/wp-content/uploads/Orbicular-Batfish-or-Circular-Batfish.png",
+   "width": 500,
+   "height": 500,
+   "page": "https://www.petesaquariums.com/orbicular-batfish-or-circular-batfish/",
+   "site": "Pete's Aquariums and Fish",
+   "title": "Orbicular Batfish Or Circular Batfish | Pete's Aquariums And Fish"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ygI4Cds0IfdWXrDkk9qN9Eoh8EwH9EBOuJNAps7BLA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://cdn2.reefapp.net/medium/platax-orbicularis-29fe4c98a3fa442fba948563da2ead32.jpg",
+   "width": 720,
+   "height": 480,
+   "page": "https://reefapp.net/en/encyclopedia/platax-orbicularis",
+   "site": "Reef App",
+   "title": "Platax orbicularis (Orbicular batfish)"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4055e97onulyxaXsa2wVM3_PcJI7FmglSFIlTQlrM8Q",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/PlataxOrbiculIanShaw.jpg",
+   "width": 1900,
+   "height": 1264,
+   "page": "https://fishesofaustralia.net.au/home/species/2208",
+   "site": "Fishes of Australia",
+   "title": "Platax orbicularis"
+  },
   {
    "morph": "standard",
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Pez_murci%C3%A9lago_orbicular_%28Platax_orbicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_01.jpg/640px-Pez_murci%C3%A9lago_orbicular_%28Platax_orbicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_01.jpg",
