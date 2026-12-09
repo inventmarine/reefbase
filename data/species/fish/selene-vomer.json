@@ -1,0 +1,67 @@
+{
+  "id": "selene-vomer",
+  "profile": "curated",
+  "scientific_name": "Selene vomer",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Carangidae",
+  "worms_aphia_id": 159649,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Selene"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1900,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 48,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lookdown"
+      ],
+      "summary": "A schooling western Atlantic jack that needs extensive open water as it grows.",
+      "description": "The lookdown lives in shallow coastal waters of the western Atlantic, where adults may gather in schools over sandy or hard bottoms. Juveniles also use estuaries. It is a member of the jack family and can be confused with Selene setapinnis.",
+      "care": "For experienced keepers with a deep aquarium of at least 1,900 litres and a long, unobstructed swimming area. Aquarium specimens are wild-collected. A group needs a considerably larger system; plan for adult size before purchase. Avoid fish that nip fins and watch for stress if the fish has inadequate swimming room. Small crustaceans and fish may be eaten.",
+      "feeding": "Offer a varied diet of chopped marine fish, shrimp and suitable frozen carnivore foods. Divide the daily ration into small meals and make sure slower individuals feed.",
+      "behaviour": "In nature it occurs in schools, small groups and pairs. Provide calm, compatible tankmates and ample open space; a display intended for a group needs substantially more room."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-galo"
+      ],
+      "summary": "Xaréu do Atlântico ocidental que forma cardumes e precisa de bastante espaço livre para nadar.",
+      "description": "O peixe-galo vive em águas costeiras rasas do Atlântico ocidental, onde adultos podem formar cardumes sobre fundos de areia ou duros. Os jovens também frequentam estuários. Pertence à família dos xaréus e pode ser confundido com Selene setapinnis.",
+      "care": "Para aquaristas experientes, em aquário fundo de pelo menos 1.900 litros e longa área livre para nado. Os exemplares de aquário são coletados na natureza. Um grupo precisa de um sistema bem maior; planeje o espaço adulto antes da compra. Evite peixes que mordisquem nadadeiras e observe sinais de estresse se faltar espaço. Pequenos crustáceos e peixes podem ser comidos.",
+      "feeding": "Ofereça dieta variada de peixe marinho picado, camarão e congelados adequados para carnívoros. Divida a ração diária em pequenas refeições e garanta que os indivíduos mais lentos comam.",
+      "behaviour": "Na natureza ocorre em cardumes, pequenos grupos e pares. Ofereça companheiros tranquilos e compatíveis e bastante espaço livre; um sistema para um grupo precisa ser bem maior."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

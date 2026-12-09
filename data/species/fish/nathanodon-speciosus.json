@@ -1,0 +1,103 @@
+{
+  "id": "nathanodon-speciosus",
+  "profile": "curated",
+  "scientific_name": "Gnathanodon speciosus",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Carangidae",
+  "worms_aphia_id": 218429,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gnathanodon"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "coral_sea",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 5000,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 75,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Trevally"
+      ],
+      "summary": "A powerful schooling jack that can follow larger animals when young and outgrows ordinary aquariums.",
+      "description": "Young golden trevally can follow larger fish and even shelter among jellyfish tentacles. Adults move through lagoons and seaward reefs and may form schools. This active species grows far beyond the size at which it is commonly sold, so it belongs in exceptionally large systems. It may be confused with Naucrates ductor.",
+      "care": "Only for specialists with a system of at least 5,000 litres, substantial swimming length and a plan for a large adult. Wild-collected fish are sold for aquariums. A school needs far more room; in smaller facilities keep only one if adequate housing is assured. The main problem is rapid growth beyond the juvenile tank. Smaller fish and crustaceans can be eaten, and filtration must handle a large active predator.",
+      "feeding": "Offer a varied diet of chopped marine fish, shrimp and appropriate carnivore preparations. Divide the daily ration into suitable portions and remove excess food.",
+      "behaviour": "A strong, active swimmer that forms schools in nature. Choose robust tankmates too large to swallow, avoid fin nippers and provide open space rather than crowding the display."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Xaréu-dourado"
+      ],
+      "summary": "Xaréu forte e ativo que pode seguir animais maiores quando jovem e cresce além de aquários comuns.",
+      "description": "Os jovens do xaréu-dourado podem acompanhar peixes maiores e até se abrigar entre tentáculos de águas-vivas. Adultos percorrem lagoas e recifes externos e podem formar cardumes. É uma espécie ativa que cresce muito além do tamanho em que costuma ser vendida e precisa de sistemas excepcionais. Pode ser confundida com Naucrates ductor.",
+      "care": "Somente para especialistas com sistema de pelo menos 5.000 litros, grande comprimento para nado e plano para um adulto de grande porte. Exemplares coletados na natureza são vendidos para aquário. Um cardume precisa de muito mais espaço; em instalações menores mantenha um apenas se houver alojamento adequado. O principal problema é crescer além do aquário de jovem. Peixes menores e crustáceos podem ser comidos, e a filtragem precisa suportar um predador grande e ativo.",
+      "feeding": "Ofereça dieta variada de peixe marinho picado, camarão e preparados para carnívoros. Divida a ração diária em porções adequadas e retire os excessos.",
+      "behaviour": "Nadador forte e ativo, forma cardumes na natureza. Escolha companheiros resistentes e grandes demais para serem engolidos, evite peixes que mordisquem nadadeiras e mantenha espaço livre."
+    }
+  },
+  "synonyms": [
+    "Nathanodon speciosus"
+  ],
+  "other_names": [
+    {
+      "name": "Nathanodon speciosus",
+      "kind": "former"
+    }
+  ],
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nathanodon-speciosus-hero-01",
+      "role": "hero",
+      "file": "media/nathanodon-speciosus/hero-01-94988334.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Golden trevally swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Xaréu-dourado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

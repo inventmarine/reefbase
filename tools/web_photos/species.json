@@ -11107,6 +11107,26 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "nathanodon-speciosus",
+   "base": "Gnathanodon speciosus golden trevally",
+   "colour_term": "Gnathanodon speciosus",
+   "match": [
+    "gnathanodon speciosus",
+    "golden trevally"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "selene-vomer",
+   "base": "Selene vomer lookdown fish",
+   "colour_term": "Selene vomer",
+   "match": [
+    "selene vomer",
+    "lookdown fish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "bothus-lunatus",
    "base": "bothus lunatus peacock flounder",
    "colour_term": "bothus lunatus",
