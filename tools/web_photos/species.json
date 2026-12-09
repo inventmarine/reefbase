@@ -11363,6 +11363,16 @@
     "horn shark"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "coryphopterus-personatus",
+   "base": "coryphopterus personatus masked goby",
+   "colour_term": "coryphopterus personatus",
+   "match": [
+    "coryphopterus personatus",
+    "masked goby"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
