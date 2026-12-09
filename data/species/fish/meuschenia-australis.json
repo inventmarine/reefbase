@@ -100,5 +100,25 @@
       "behaviour": "Há pouca informação publicada sobre o comportamento em aquário. Leatherjackets desse porte podem ser afobados na hora da comida e perseguir peixes parecidos, então escolha companheiros robustos de água fria. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "meuschenia-australis-hero-01",
+      "role": "hero",
+      "file": "media/meuschenia-australis/hero-01-253aa880.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male brownstriped leatherjacket swimming over a reef.",
+        "pt-BR": "Macho de peixe-lixa-listrado nadando sobre um recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
