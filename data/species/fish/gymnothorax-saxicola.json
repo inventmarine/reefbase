@@ -1,0 +1,101 @@
+{
+  "id": "gymnothorax-saxicola",
+  "profile": "curated",
+  "scientific_name": "Gymnothorax saxicola",
+  "authority": "Jordan & Davis, 1891",
+  "rank": "species",
+  "worms_aphia_id": 158585,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Ocellated Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Honeycomb Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Edge Moray Eel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Morena panal",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gymnothorax"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ocellated Moray Eel"
+      ],
+      "summary": "A seagrass-dwelling moray from the subtropical western Atlantic, only occasionally sold, that needs a sealed lid and a tank without small fish or shrimp.",
+      "description": "Most morays are reef animals, but this one is found mainly in seagrass beds and on offshore banks, and it is not recorded from coral reefs at all. Its range is the subtropical western Atlantic, from New Jersey and Bermuda south to Florida and the eastern Gulf of Mexico, with a few reports from Cuba and Belize, at about 10 to 20 metres. Little has been published about its natural history beyond that. It only occasionally reaches the aquarium trade, so a keeper who finds one has an uncommon Atlantic moray of moderate size for a predator or fish-only tank. Its English names cause confusion: honeycomb moray is also a trade name for the much larger laced moray of the Indo-Pacific, and it has been treated in the past as a form of the Caribbean ocellated moray.",
+      "care": "Suits an experienced keeper with a long tank of at least 470 litres, solid rockwork with several caves or pipes, and a lid without gaps, since morays get out through very small openings. Every specimen sold is wild-collected. Losses through escape and bites to the keeper at feeding time are the usual problems, so feed with tongs. Keep one moray per tank, with fish too large to be swallowed; shrimp, crabs and small fish are eaten, corals are left alone.",
+      "feeding": "A carnivore. Offer thawed marine foods such as pieces of fish, shrimp, squid and mussel from feeding tongs, moving the piece in front of its head. Two or three meals a week are enough for an adult; small specimens can eat more often. Remove what it leaves, because uneaten seafood fouls the water quickly.",
+      "behaviour": "Solitary and retiring, spending much of the time in a cave or under rock. Like other morays it ignores fish it cannot swallow and strikes at food, and at hands, near its shelter. Two morays in the same tank compete for caves. Breeding in captivity is not known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia saxicola"
+      ],
+      "summary": "Moreia de capim-marinho do Atlântico ocidental subtropical, pouco vista no comércio, que pede tampa vedada e aquário sem peixes pequenos ou camarões.",
+      "description": "A maioria das moreias vive em recifes, mas esta é encontrada principalmente em pradarias de capim-marinho e em bancos afastados da costa, e não há registro dela em recifes de coral. Sua distribuição é o Atlântico ocidental subtropical, de Nova Jersey e das Bermudas até a Flórida e o leste do Golfo do México, com alguns registros em Cuba e Belize, a uns 10 a 20 metros. Pouco se publicou sobre a sua biologia além disso. Só de vez em quando aparece no comércio de aquário, então quem encontra uma tem uma moreia atlântica pouco comum, de porte moderado, para um aquário de predadores ou só de peixes. Os nomes em inglês confundem: honeycomb moray também é nome comercial da moreia-favo do Indo-Pacífico, bem maior, e no passado ela já foi tratada como uma forma da moreia ocelada do Caribe.",
+      "care": "Para aquaristas experientes com um aquário comprido de pelo menos 470 litros, rocha firme com várias tocas ou canos e uma tampa sem frestas, porque moreias escapam por aberturas muito pequenas. Todos os exemplares à venda são selvagens. Fugas e mordidas no aquarista na hora de alimentar são os problemas mais comuns, então use pinça. Mantenha uma moreia por aquário, com peixes grandes demais para serem engolidos; camarões, caranguejos e peixes pequenos são comidos, corais ficam em paz.",
+      "feeding": "Carnívora. Ofereça alimentos marinhos descongelados, como pedaços de peixe, camarão, lula e mexilhão, na pinça, mexendo o pedaço na frente da cabeça. Duas ou três refeições por semana bastam para um adulto; exemplares pequenos podem comer mais vezes. Retire o que sobrar, porque frutos do mar não comidos sujam a água rápido.",
+      "behaviour": "Solitária e reservada, passa boa parte do tempo numa toca ou debaixo da rocha. Como outras moreias, ignora peixes que não consegue engolir e dá o bote na comida, e nas mãos, perto do abrigo. Duas moreias no mesmo aquário disputam as tocas. Não se conhece reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

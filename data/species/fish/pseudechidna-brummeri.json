@@ -1,0 +1,110 @@
+{
+  "id": "pseudechidna-brummeri",
+  "profile": "curated",
+  "scientific_name": "Pseudechidna brummeri",
+  "authority": "(Bleeker, 1858)",
+  "rank": "species",
+  "worms_aphia_id": 217528,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Ghost Eel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ghost Ribbon Eel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "White Ribbon Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Muraena brummeri",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudechidna"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 100,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "burrower",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "White Ribbon Eel"
+      ],
+      "summary": "A long, very slender moray that lives buried in sand and rubble, comes out at night and needs a sealed tank and a soft bottom.",
+      "description": "It is sold as a ribbon eel, but it is the only species of its own genus, Pseudechidna,. For keepers that difference matters: it usually learns to take dead food, which the ribbon eel often never does. Moving across the sand at night, it can even be taken for a flatworm. In the wild it lives on reef flats and in shallow lagoons, at 1 to 8 metres, from the western Indian Ocean to Samoa and north to the Ryukyu Islands, mostly buried in sand or rubble and sometimes crossing open ground between burrows. It is solitary and rarely seen by divers during the day. It is often confused with the ribbon eel.",
+      "care": "For a keeper with some experience of predators who can give it room: a mature aquarium of 400 litres or more, long rather than tall, with a sand or rubble area it can bury in, caves or tubes, and a lid without any gap. Every specimen sold is wild-collected. Its slim body slips through openings that would stop a thicker moray, so overflows, pipe holes and cable gaps must be covered; escape is the usual cause of loss. The other common problem is a new eel that does not eat: give it a quiet tank, dim light at first and patience. Keep one per tank. Small fish and shrimp are prey; corals are safe. Feed with tongs, not by hand.",
+      "feeding": "A carnivore. New specimens may refuse food at first; live ghost shrimp or a piece of food moved slowly in front of the burrow often starts them eating, and most then take thawed foods: chopped shrimp, fish, squid, mussel and mysis, from feeding tongs. Feed small portions every one to two days while it settles, then two or three times a week for an adult. Watch that faster tankmates do not take all the food.",
+      "behaviour": "Solitary, shy and mostly active at night, spending the day buried or tucked into rock with the head out. It does not chase fish, but it swallows any fish or shrimp small enough to fit in its mouth. Two in one tank compete for burrows. Captive breeding is not known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia brummeri"
+      ],
+      "summary": "Moreia longa e muito fina que vive enterrada na areia e no cascalho, sai à noite e precisa de aquário bem fechado e fundo macio.",
+      "description": "É vendida como white ribbon eel, como se fosse uma moreia-fita, mas é a única espécie do seu próprio gênero, Pseudechidna. Para o aquarista a diferença importa: ela costuma aprender a comer alimento morto, o que a moreia-fita muitas vezes nunca faz. Andando pela areia à noite, pode até ser confundida com uma planária. Na natureza vive em platôs recifais e lagoas rasas, de 1 a 8 metros, do oeste do oceano Índico até Samoa e ao norte até as ilhas Ryukyu, quase sempre enterrada na areia ou no cascalho, às vezes atravessando o fundo aberto entre tocas. É solitária e raramente vista por mergulhadores de dia. É muito confundida com a moreia-fita.",
+      "care": "Para quem já tem alguma experiência com predadores e pode dar espaço: aquário maduro a partir de 400 litros, mais comprido que alto, com uma área de areia ou cascalho para se enterrar, tocas ou canos, e tampa sem nenhuma fresta. Todos os exemplares à venda são selvagens. O corpo fino passa por aberturas que segurariam uma moreia mais grossa, então overflow, furos de cano e passagens de fios precisam ser fechados; a fuga é a causa mais comum de perda. O outro problema frequente é o animal novo que não come: aquário calmo, pouca luz no começo e paciência. Mantenha uma por aquário. Peixes pequenos e camarões viram presa; corais não correm risco. Alimente com pinça, nunca com a mão.",
+      "feeding": "Carnívora. Exemplares novos podem recusar comida no começo; camarão-fantasma vivo ou um pedaço de alimento movido devagar na frente da toca costuma fazer ela começar a comer, e a maioria depois aceita alimento descongelado: camarão picado, peixe, lula, mexilhão e mysis, oferecidos com pinça. Dê porções pequenas a cada um ou dois dias durante a adaptação e depois duas ou três vezes por semana para um adulto. Cuide para que peixes mais rápidos não roubem toda a comida.",
+      "behaviour": "Solitária, tímida e ativa principalmente à noite; passa o dia enterrada ou enfiada na rocha com a cabeça para fora. Não persegue peixes, mas engole qualquer peixe ou camarão que caiba na boca. Duas no mesmo aquário disputam tocas. Não há reprodução em cativeiro conhecida."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

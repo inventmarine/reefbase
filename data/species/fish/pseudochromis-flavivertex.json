@@ -1,0 +1,98 @@
+{
+  "id": "pseudochromis-flavivertex",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis flavivertex",
+  "authority": "Rüppell, 1835",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 218331,
+  "other_names": [
+    {
+      "name": "Sunrise Pseudochromis",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Flavivertex Dottyback",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 90,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sunrise Dottyback"
+      ],
+      "summary": "Red Sea dottyback that lives by small rocks on sand; hardy and a willing eater, but territorial and a threat to ornamental shrimp.",
+      "description": "The sunrise dottyback lives in the Red Sea and the Gulf of Aden, and unlike most of its relatives it does not hide in reef walls: it stays around the bases of small rocks and coral heads standing on sandy bottoms, from about 2 to 30 metres deep. It can change sex in both directions, female to male and back, as a 2008 review of sex change in fishes records for this species. Its spawning and larval rearing in aquariums were described in 1996, together with those of the orchid dottyback, but the fish offered for sale are normally wild-collected. In the aquarium it is a hardy, active hunter that also goes after bristleworms and small mantis shrimp.",
+      "care": "A manageable fish for a beginner who quarantines new arrivals. Give it at least 90 litres with rock piles or coral heads rising from an open sand bed, with crevices at their base. Fish on sale are normally wild-collected, so quarantine for a few weeks and watch that it starts eating. Keep one per tank. The usual mistake is keeping it with ornamental shrimp or small, similar-shaped fish; add it after the more peaceful fish are settled. Cover the tank, as it can jump.",
+      "feeding": "Carnivore. Start wild fish on thawed frozen brine shrimp, mysis and mixed meaty foods, then add marine pellets once it feeds well. Feed two or three times a day.",
+      "behaviour": "Territorial around its rock or coral head and quick to chase fish of similar size and shape, and two of them fight unless they are a pair. Pairs spawn in a cave with the male guarding the eggs, and the species has been bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sunrise Dottyback"
+      ],
+      "summary": "Dottyback do mar Vermelho que vive junto a pequenas rochas na areia; resistente e bom de boca, mas territorial e perigoso para camarões ornamentais.",
+      "description": "O sunrise dottyback vive no mar Vermelho e no golfo de Áden e, ao contrário da maioria dos parentes, não se esconde nos paredões do recife: fica em volta da base de pequenas rochas e cabeças de coral espalhadas em fundos de areia, de uns 2 a 30 metros de profundidade. Pode mudar de sexo nos dois sentidos, de fêmea para macho e de volta, segundo uma revisão de 2008 sobre mudança de sexo em peixes. A desova e a criação das larvas em aquário foram descritas em 1996, junto com as do orchid dottyback, mas os exemplares à venda normalmente são selvagens. No aquário é um caçador resistente e ativo, que também vai atrás de poliquetas (bristleworms) e pequenos tamarutacas.",
+      "care": "Peixe tranquilo de manter para o iniciante que faz quarentena. Dê pelo menos 90 litros, com montes de rocha ou cabeças de coral saindo de um leito de areia aberto, com frestas na base. Os exemplares à venda normalmente são selvagens, então faça algumas semanas de quarentena (ictio e oodínio) e confira se ele começa a comer. Mantenha um por aquário. O erro típico é mantê-lo com camarões ornamentais ou com peixes pequenos de formato parecido; coloque-o depois que os peixes mais pacíficos estiverem adaptados. Use tampa, porque ele pode pular.",
+      "feeding": "Carnívoro. Comece os selvagens com artêmia, mysis e mix carnívoro congelados e descongelados e depois inclua ração em grânulos, quando ele já estiver comendo bem. Alimente duas ou três vezes ao dia.",
+      "behaviour": "Territorial em volta da sua rocha ou cabeça de coral e rápido para perseguir peixes de tamanho e formato parecidos; dois deles brigam, a não ser que formem um casal. O casal desova numa toca, com o macho guardando os ovos, e a espécie já foi criada em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

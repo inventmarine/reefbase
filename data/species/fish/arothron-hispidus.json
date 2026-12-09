@@ -1,0 +1,114 @@
+{
+  "id": "arothron-hispidus",
+  "profile": "curated",
+  "scientific_name": "Arothron hispidus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 219925,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "White-spotted Puffer",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Stars & Stripes Puffer",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 950,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Stars and Stripes Puffer"
+      ],
+      "summary": "A hardy, interactive puffer that reaches 50 cm, eats almost anything on a reef and needs a very large fish-only aquarium.",
+      "description": "Its range is enormous: it reaches from the Red Sea and East Africa across the Indian and Pacific Oceans to southern Japan, Hawaii, Lord Howe and Rapa, and on to the Pacific coast of the Americas from the Gulf of California to Panama; a fish was even recorded off Cyprus in 2018. In aquariums it is valued for its personality, a fish that follows its keeper along the glass and feeds from the hand, and it is hardy once settled. In the wild it lives from inner reef flats, lagoons and coastal bays to outer slopes deeper than 50 metres, usually alone and territorial over sand and rubble; juveniles are common in weedy estuaries. Its diet is remarkably broad: algae, detritus, molluscs, tunicates, sponges, corals, zoanthids, crabs, tube worms and echinoderms. It is poisonous to eat. It is often confused with the reticulated puffer.",
+      "care": "Suits a keeper with a very large fish-only or fish-with-live-rock tank: 950 litres or more for an adult, with plenty of open water, sturdy rockwork with caves and strong filtration. All fish sold are wild-collected. It is hardy, but the usual mistake is buying a 5 cm juvenile for a tank it will outgrow, since it reaches 50 cm. Its teeth grow throughout life; without hard-shelled food the beak overgrows and must be trimmed. Move it in a container rather than a net so it cannot inflate with air. Keep a single specimen with robust fish of similar size.",
+      "feeding": "An omnivore that takes almost any meaty food. Feed clams and mussels in the shell, shell-on shrimp, crab, squid, krill and frozen meaty mixes, add pellets if accepted and some marine algae. Young fish eat once or twice a day; large adults do well on one meal a day. Remove uneaten pieces, including those carried into the rockwork, and use tongs: it bites fingers by accident.",
+      "behaviour": "Territorial and semi-aggressive. It usually tolerates fish too large to swallow but may nip fins, and individuals become pushier with age; small, slow or long-finned fish are at risk, and two large puffers rarely share a tank. Shrimp, crabs, snails, clams, starfish, urchins and worms are all eaten, and it bites corals and zoanthids, so it is not reef safe. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu hispidus"
+      ],
+      "summary": "Baiacu resistente e interativo que chega a 50 cm, come quase tudo de um recife e precisa de um aquário muito grande só de peixes.",
+      "description": "Sua distribuição é enorme: vai do mar Vermelho e da África Oriental, pelos oceanos Índico e Pacífico, até o sul do Japão, o Havaí, Lord Howe e Rapa, e segue até a costa pacífica das Américas, do golfo da Califórnia ao Panamá; um exemplar foi registrado até perto de Chipre em 2018. Em aquário é apreciado pela personalidade, um peixe que segue o dono pelo vidro e come na mão, e é resistente depois de ambientado. Na natureza vive de platôs internos, lagoas e baías costeiras até encostas externas abaixo de 50 metros, em geral sozinho e territorial sobre areia e cascalho; os jovens são comuns em estuários com algas. A dieta é muito ampla: algas, detritos, moluscos, tunicados, esponjas, corais, zoantídeos, caranguejos, vermes tubícolas e equinodermos. É venenoso se ingerido. É muito confundido com o baiacu reticularis.",
+      "care": "Indicado para quem tem um aquário muito grande só de peixes ou de peixes com rocha viva: 950 litros ou mais para um adulto, com bastante água livre, rocha firme com tocas e filtragem forte. Todos os exemplares à venda são selvagens. É resistente, mas o erro comum é comprar um filhote de 5 cm para um aquário que ele vai superar, já que chega a 50 cm. Os dentes crescem a vida toda; sem comida com casca o bico cresce demais e precisa ser aparado. Transfira-o num pote, não com puçá, para que não infle com ar. Mantenha um só exemplar, com peixes robustos de tamanho parecido.",
+      "feeding": "Onívoro que aceita quase qualquer alimento carnívoro. Dê mariscos e mexilhões com casca, camarão com casca, caranguejo, lula, krill e mix carnívoro congelado, ração em grânulos se aceitar e um pouco de alga marinha. Jovens comem uma ou duas vezes ao dia; adultos grandes vão bem com uma refeição por dia. Retire os pedaços não comidos, inclusive os levados para dentro da rocha, e use pinça: ele morde dedos sem querer.",
+      "behaviour": "Territorial e semiagressivo. Costuma tolerar peixes grandes demais para engolir, mas pode mordiscar nadadeiras, e alguns ficam mais folgados com a idade; peixes pequenos, lentos ou de nadadeiras longas correm risco, e dois baiacus grandes raramente dividem um aquário. Camarões, caranguejos, caramujos, mariscos, estrelas-do-mar, ouriços e vermes são todos comidos, e ele morde corais e zoantídeos, então não é reef safe. Não há reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
