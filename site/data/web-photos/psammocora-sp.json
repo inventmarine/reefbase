@@ -1,0 +1,74 @@
+{
+ "species_id": "psammocora-sp",
+ "source": "google_images",
+ "query": "Psammocora coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59156447/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/59156447/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/37328457",
+   "site": "iNaturalist",
+   "title": "Psammocora stellata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/591189948/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/591189948/large.jpg",
+   "width": 1024,
+   "height": 874,
+   "page": "https://www.inaturalist.org/observations/326423738",
+   "site": "iNaturalist",
+   "title": "Psammocora haimiana"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/469905479/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/469905479/large.jpg",
+   "width": 1024,
+   "height": 769,
+   "page": "https://www.inaturalist.org/observations/261548913",
+   "site": "iNaturalist",
+   "title": "Psammocora contigua"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/460161765/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/460161765/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/255181940",
+   "site": "iNaturalist",
+   "title": "Psammocora nierstraszi"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/250594902/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/250594902/large.jpeg",
+   "width": 1024,
+   "height": 614,
+   "page": "https://www.inaturalist.org/observations/145842089",
+   "site": "iNaturalist",
+   "title": "Psammocora profundacella"
+  }
+ ]
+}

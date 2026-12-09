@@ -1,0 +1,62 @@
+{
+ "species_id": "pavona-decussatus",
+ "source": "google_images",
+ "query": "Pavona decussata coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/7511573/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/7511573/large.jpg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/6004828",
+   "site": "iNaturalist",
+   "title": "Pavona decussata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/493719980/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/493719980/large.jpeg",
+   "width": 1024,
+   "height": 684,
+   "page": "https://www.inaturalist.org/observations/274666765",
+   "site": "iNaturalist",
+   "title": "Pavona decussata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/338661258/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/338661258/large.jpeg",
+   "width": 1024,
+   "height": 774,
+   "page": "https://www.inaturalist.org/observations/192860317",
+   "site": "iNaturalist",
+   "title": "Pavona decussata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/4846780/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/4846780/large.jpg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/4084700",
+   "site": "iNaturalist",
+   "title": "Pavona decussata"
+  }
+ ]
+}

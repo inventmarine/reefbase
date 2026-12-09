@@ -138,5 +138,25 @@
       "colour": "Selvagens creme, amarelo-amarronzadas ou verdes; linhagens de aquário amarelas, azul-céu, verdes ou roxas, com pólipos vermelhos, rosa ou amarelos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "porites-sp-hero-01",
+      "role": "hero",
+      "file": "media/porites-sp/hero-01-7e253a5e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Mustard-yellow domed Porites colony with a finely textured surface",
+        "pt-BR": "Colônia abaulada de Porites amarelo-mostarda com superfície finamente texturizada"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

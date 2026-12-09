@@ -139,5 +139,25 @@
       "colour": "Creme, rosa, azulada ou verde na natureza; linhagens de aquário rosa, roxas, verdes ou creme, muitas vezes com pólipos verdes ou azul-esverdeados contrastantes."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "stylophora-pistillata-hero-01",
+      "role": "hero",
+      "file": "media/stylophora-pistillata/hero-01-adf432f2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pink Stylophora pistillata colony with thick branches and rounded tips",
+        "pt-BR": "Colônia rosa de Stylophora pistillata com ramos grossos e pontas arredondadas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

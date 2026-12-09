@@ -1,0 +1,62 @@
+{
+ "species_id": "pavona-maldivensis",
+ "source": "google_images",
+ "query": "Pavona maldivensis coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://static.inaturalist.org/photos/608513165/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://static.inaturalist.org/photos/608513165/large.jpg",
+   "width": 1024,
+   "height": 806,
+   "page": "https://www.inaturalist.org/observations/335013739",
+   "site": "iNaturalist",
+   "title": "Pavona maldivensis"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/299019137/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/299019137/large.jpeg",
+   "width": 768,
+   "height": 1024,
+   "page": "https://www.inaturalist.org/observations/172304376",
+   "site": "iNaturalist",
+   "title": "Pavona maldivensis"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/520304164/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/520304164/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/289285104",
+   "site": "iNaturalist",
+   "title": "Pavona maldivensis"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/179509686/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/179509686/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/106808906",
+   "site": "iNaturalist",
+   "title": "Pavona maldivensis"
+  }
+ ]
+}

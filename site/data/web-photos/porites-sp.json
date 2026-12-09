@@ -1,0 +1,62 @@
+{
+ "species_id": "porites-sp",
+ "source": "google_images",
+ "query": "Porites coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://static.inaturalist.org/photos/11785164/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://static.inaturalist.org/photos/11785164/large.jpg",
+   "width": 1024,
+   "height": 983,
+   "page": "https://www.inaturalist.org/observations/8780604",
+   "site": "iNaturalist",
+   "title": "Porites astreoides"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/181137338/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/181137338/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/107671409",
+   "site": "iNaturalist",
+   "title": "Porites porites"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/716462619/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/716462619/large.jpg",
+   "width": 1024,
+   "height": 714,
+   "page": "https://www.inaturalist.org/observations/391038084",
+   "site": "iNaturalist",
+   "title": "Porites lobata"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/60818868/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/60818868/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/38282341",
+   "site": "iNaturalist",
+   "title": "Porites astreoides"
+  }
+ ]
+}

@@ -127,5 +127,25 @@
       "colour": "Base aveludada roxa, verde, marrom ou dourada, com centros dos pólipos laranja, verdes ou amarelos contrastantes, muitas vezes com borda de crescimento viva."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "psammocora-sp-hero-01",
+      "role": "hero",
+      "file": "media/psammocora-sp/hero-01-ae139b0b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Psammocora colony with tightly packed, pale-tipped lobes",
+        "pt-BR": "Colônia de Psammocora com lobos compactos de pontas claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -118,5 +118,25 @@
       "colour": "Cinza-amarronzada a verde na natureza, às vezes laranja vivo; frags de aquário são em geral verdes ou laranja, com bordas de crescimento mais claras."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pavona-maldivensis-hero-01",
+      "role": "hero",
+      "file": "media/pavona-maldivensis/hero-01-8e131e12.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pavona maldivensis colony with rounded golden lobes and fine corallites",
+        "pt-BR": "Colônia de Pavona maldivensis com lobos dourados arredondados e coralitos finos"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
