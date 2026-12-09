@@ -1,0 +1,94 @@
+{
+  "id": "trochus-sp",
+  "profile": "curated",
+  "scientific_name": "Trochus sp.",
+  "authority": "Linnaeus, 1758",
+  "rank": "genus",
+  "family": "Trochidae",
+  "other_names": [
+    {
+      "name": "Banded Trochus Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Top Shell Snail",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 138598,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Trochus"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Trochus Snail"
+      ],
+      "summary": "Trochus snails sold without a species name: grazers of film and hair algae that can right themselves and often breed in reef tanks.",
+      "description": "This record covers trochus snails sold without a species name, including the banded trochus. Trochus is a genus of top shells found from the Red Sea and the Indian Ocean across the Indo-Pacific, grazing algae on shallow reefs and rocky shores. Reef keepers value them for two reasons: they can usually turn themselves upright after a fall, and, unlike most algae-eating snails sold for reefs, they often spawn in home aquariums. Spawning snails release eggs and sperm that cloud the water for a while, and in mature tanks with few plankton-eating fish tiny young can turn up on the glass months later. Snails sold as trochus are sometimes other top shells, such as the false trochus, Tectus fenestratus. If you know the species, its own page has the exact care.",
+      "care": "Suits beginners with an established reef or marine tank of 40 litres or more and live rock to graze. Most are wild-collected. Acclimate slowly by drip, keep calcium and alkalinity stable and never use copper. A newly added snail may need help turning over in its first days. The thing that most often goes wrong is starvation once the algae run out. Several can be kept together.",
+      "feeding": "Grazes film algae, diatoms, short hair algae and some cyanobacteria from rock and glass; it seldom feeds on the sand. Give nori or an algae wafer when the natural growth runs low.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. Spawning is often set off by a change in light or water conditions, and the larvae can settle and grow up in a mature tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Trochus"
+      ],
+      "summary": "Trochus vendidos sem nome de espécie: raspadores de filme e algas filamentosas que se desviram sozinhos e muitas vezes se reproduzem no aquário.",
+      "description": "Este registro cobre os caramujos Trochus vendidos sem nome de espécie, incluindo o banded trochus. Trochus é um gênero de caramujos cônicos que vai do mar Vermelho e do oceano Índico a todo o Indo-Pacífico, raspando algas em recifes rasos e costões. Os aquaristas os valorizam por dois motivos: em geral conseguem se desvirar depois de uma queda e, ao contrário da maioria dos caramujos comedores de algas vendidos para recife, muitas vezes desovam no aquário. Na desova liberam óvulos e espermatozoides que turvam a água por um tempo e, em aquários maduros com poucos peixes que comem plâncton, filhotes minúsculos podem aparecer no vidro meses depois. Às vezes o que se vende como trochus é outro caramujo cônico, como o falso trochus, Tectus fenestratus. Se você sabe a espécie, a página dela tem os cuidados exatos.",
+      "care": "Serve para iniciantes com aquário marinho ou de recife estabelecido de 40 litros ou mais e rocha viva para raspar. A maioria é coletada na natureza. Aclimate devagar por gotejamento, mantenha cálcio e alcalinidade estáveis e nunca use cobre. Um caramujo recém-colocado pode precisar de ajuda para se desvirar nos primeiros dias. O problema mais comum é passar fome quando as algas acabam. Vários podem ficar juntos.",
+      "feeding": "Raspa filme de algas, diatomáceas, algas filamentosas curtas e algumas cianobactérias da rocha e do vidro; raramente se alimenta na areia. Ofereça nori ou uma pastilha de algas quando o crescimento natural diminuir.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. A desova costuma ser disparada por mudanças de luz ou de água, e as larvas podem se fixar e crescer num aquário maduro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

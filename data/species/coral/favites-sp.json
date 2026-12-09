@@ -1,0 +1,140 @@
+{
+  "id": "favites-sp",
+  "profile": "curated",
+  "scientific_name": "Favites sp.",
+  "authority": "Link, 1807",
+  "rank": "genus",
+  "family": "Merulinidae",
+  "worms_aphia_id": 206158,
+  "other_names": [
+    {
+      "name": "Moon Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Honeycomb Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Favites Brain Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral cérebro Favites",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Favites"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "red",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": {
+      "min": "slow",
+      "max": "moderate"
+    },
+    "growth_form": [
+      "massive",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 20
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Favites",
+        "Moon Coral"
+      ],
+      "summary": "Hardy honeycomb brain coral with a strong night sting. Low to moderate light, moderate flow and at least 20 cm of space around it.",
+      "description": "Favites is the honeycomb brain coral: neighbouring polyps share their walls, and the genus name comes from the Latin favus, honeycomb. Link named it in 1807. Its colonies are massive domes or crusts on reefs from the Red Sea through the Indian Ocean to Japan and the central Pacific, and WoRMS accepts 16 species. The genus was long placed in Faviidae next to Favia; the 2012 revision of the stony corals by Budd and colleagues moved it to Merulinidae, together with the Indo-Pacific corals once called Favia, now Dipsastraea. The trade still mixes the two names, and the species are hard to tell apart from a frag, so aquarium pieces are sold as Favites sp. In the hobby it is kept mostly as aquacultured frags in contrasting colours, and it has a reputation for long, powerful sweeper tentacles. It is commonly confused with Dipsastraea (Favia), Goniastrea and Platygyra.",
+      "care": "A good choice for a beginner with a stable reef tank of 75 litres or more, as long as it gets its own space. Aquacultured frags are widely sold, as well as wild colonies. Place it low or in the middle of the rockwork under low to moderate light, about 50 to 150 PAR, in moderate flow. Its sweeper tentacles reach far at night, so keep at least 20 cm to other corals and watch neighbours as the colony spreads. Keep calcium, alkalinity and magnesium stable. The thing that most often goes wrong is a neighbouring coral that slowly dies back on the side facing it, because the sweepers work after the lights go out and are rarely seen.",
+      "feeding": "Its symbiotic algae supply most of its energy, but it feeds readily. In the evening, when the tentacles are out, place mysis, brine shrimp, small pellets or a meaty coral food on the colony once or twice a week with the pumps turned down.",
+      "behaviour": "Aggressive. By day the polyps sit flat against the skeleton; at night it extends feeding tentacles and long sweeper tentacles that sting and digest the tissue of corals within reach. It grows slowly to moderately by adding new polyps. In the wild Favites species spawn; in aquariums they are propagated by cutting frags.",
+      "colour": "Angular corallites with contrasting walls and centres: green, brown, red or purple walls with green, yellow or red centres; many colour forms."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Favites",
+        "Coral cérebro Favites"
+      ],
+      "summary": "Coral cérebro em favo de mel, resistente e com queimadura noturna forte. Luz baixa a moderada, fluxo moderado e pelo menos 20 cm de espaço em volta.",
+      "description": "Favites é o coral cérebro em favo de mel: os pólipos vizinhos dividem as paredes, e o nome do gênero vem do latim favus, favo. Link o nomeou em 1807. As colônias formam domos maciços ou crostas em recifes do Mar Vermelho, pelo Oceano Índico, até o Japão e o Pacífico central, e o WoRMS aceita 16 espécies. O gênero ficou muito tempo em Faviidae, ao lado de Favia; a revisão dos corais duros de 2012, feita por Budd e colegas, o levou para Merulinidae, junto com os corais do Indo-Pacífico antes chamados de Favia, hoje Dipsastraea. O comércio ainda mistura os dois nomes, e é difícil distinguir as espécies num frag, por isso os exemplares de aquário são vendidos como Favites sp. No hobby é mantido sobretudo como frags de cultivo em cores contrastantes, e tem fama de tentáculos varredores longos e potentes. É confundido com Dipsastraea (Favia), Goniastrea e Platygyra.",
+      "care": "Boa escolha para iniciantes com um aquário marinho estável a partir de 75 litros, desde que tenha seu próprio espaço. Há muitos frags de cultivo à venda, além de colônias da natureza. Coloque-o na parte baixa ou no meio da rocha, com luz baixa a moderada, entre 50 e 150 de PAR, e fluxo moderado. Os tentáculos varredores vão longe à noite, então mantenha pelo menos 20 cm até outros corais e observe os vizinhos conforme a colônia cresce. Mantenha cálcio, alcalinidade e magnésio estáveis. O problema mais comum é um coral vizinho que vai morrendo aos poucos do lado voltado para ele, porque os varredores agem depois que as luzes apagam e quase nunca são vistos.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia, mas ele aceita comida com facilidade. Ao entardecer, com os tentáculos para fora, coloque mysis, artêmia, ração em grânulos pequenos ou alimento cárneo para corais sobre a colônia, uma ou duas vezes por semana, com as bombas reduzidas.",
+      "behaviour": "Agressivo. De dia os pólipos ficam rentes ao esqueleto; à noite estende tentáculos de alimentação e longos tentáculos varredores que queimam e digerem o tecido dos corais ao alcance. Cresce de forma lenta a moderada, formando pólipos novos. Na natureza as espécies de Favites se reproduzem por desova; no aquário são propagadas por frags.",
+      "colour": "Coralitos angulosos com paredes e centros contrastantes: paredes verdes, marrons, vermelhas ou roxas com centros verdes, amarelos ou vermelhos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

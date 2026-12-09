@@ -1,0 +1,94 @@
+{
+  "id": "megathura-crenulata",
+  "profile": "curated",
+  "scientific_name": "Megathura crenulata",
+  "authority": "(G. B. Sowerby I, 1825)",
+  "rank": "species",
+  "family": "Fissurellidae",
+  "other_names": [
+    {
+      "name": "Keyhole Limpet Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Great Keyhole Limpet",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 527885,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Lepetellida",
+    "genus": "Megathura"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 14,
+        "max": 21
+      }
+    },
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Giant Keyhole Limpet"
+      ],
+      "summary": "Large keyhole limpet from California and Baja California. A cool-water grazer that also eats sessile invertebrates, so a risky choice for a tropical reef.",
+      "description": "This limpet is better known in medicine than in aquariums: its blood carries keyhole limpet hemocyanin (KLH), a large copper-based oxygen-carrying protein that is used as a carrier protein in vaccines and in immunology research. It is the only species in its genus and one of the largest keyhole limpets, living on rocky coast from Southern California to the Baja California peninsula, from the intertidal down to about 33 metres. Unlike true limpets, keyhole limpets release their waste through the hole at the top of the shell. Its wild diet is mostly brown and red algae, but it also eats tunicates, hydroids, bryozoans, diatoms and filamentous cyanobacteria. It is commonly confused with smaller keyhole limpets of the genera Diodora and Fissurella, which arrive as hitchhikers on live rock.",
+      "care": "Difficult in a tropical reef: it comes from cool Pacific water, and a warm reef shortens its life, so it suits a temperate or chilled tank of at least 100 litres with plenty of algae. All specimens sold are wild-collected. Acclimate slowly, keep nitrate low and never use copper. Its varied wild diet is the second risk: it may graze sessile invertebrates such as tunicates and sponges, and some keepers report it picking at SPS corals such as Acropora and Montipora.",
+      "feeding": "Grazes algae film and soft algae; give dried seaweed (nori) when the rock is grazed clean. In the wild it also feeds on small sessile animals.",
+      "behaviour": "Peaceful toward fish and mobile invertebrates. It clings to rock and glass and moves slowly while grazing. It is not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Megathura crenulata"
+      ],
+      "summary": "Lapa gigante da Califórnia e da Baixa Califórnia. Pastadora de água fria que também come invertebrados sésseis: arriscada em recife tropical.",
+      "description": "Esta lapa é mais conhecida na medicina do que no aquarismo: seu sangue contém a hemocianina de lapa (KLH, sigla em inglês), uma grande proteína com cobre que transporta oxigênio e é usada como proteína carreadora em vacinas e na pesquisa em imunologia. É a única espécie do gênero e uma das maiores lapas de buraco, e vive em costões rochosos do sul da Califórnia à península da Baixa Califórnia, da zona entremarés até uns 33 metros. Diferente das lapas verdadeiras, as lapas de buraco eliminam os resíduos pelo furo no alto da concha. Na natureza come sobretudo algas pardas e vermelhas, mas também ascídias, hidrozoários, briozoários, diatomáceas e cianobactérias filamentosas. É confundida com lapas de buraco menores dos gêneros Diodora e Fissurella, que chegam de carona na rocha viva.",
+      "care": "Difícil num recife tropical: vem de águas frias do Pacífico, e um recife quente encurta sua vida, então combina com um aquário temperado ou com chiller de pelo menos 100 litros e bastante alga. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar, mantenha o nitrato baixo e nunca use cobre. A dieta variada é o segundo risco: pode pastar invertebrados sésseis, como ascídias e esponjas, e há relatos de aquaristas de que belisca corais SPS como Acropora e Montipora.",
+      "feeding": "Pasta película de algas e algas macias; ofereça alga seca (nori) quando a rocha estiver limpa. Na natureza também come pequenos animais sésseis.",
+      "behaviour": "Pacífica com peixes e invertebrados móveis. Agarra-se à rocha e ao vidro e anda devagar enquanto pasta. Não é criada em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

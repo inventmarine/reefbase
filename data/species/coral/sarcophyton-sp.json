@@ -1,0 +1,132 @@
+{
+  "id": "sarcophyton-sp",
+  "profile": "curated",
+  "scientific_name": "Sarcophyton sp.",
+  "authority": "Lesson, 1834",
+  "rank": "genus",
+  "family": "Sarcophytidae",
+  "worms_aphia_id": 205483,
+  "other_names": [
+    {
+      "name": "Toadstool Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mushroom Leather Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Trough Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Couro cogumelo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sarcophyton"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "cream",
+    "yellow",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 50,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 300
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "leather"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 20
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Toadstool Leather",
+        "Sarcophyton"
+      ],
+      "summary": "Leather coral shaped like a toadstool, with a stalk and a cap of long polyps. Hardy and long-lived; it grows large and its chemistry harms stony corals.",
+      "description": "A soft coral that fights with chemistry. Sarcophyton produces sarcophytoxide, a terpene that deters fish from eating it and, in experiments, reduced the photosynthesis of the algae living inside the stony coral Acropora formosa. One predator eats it anyway: the egg cowry, Ovula ovum, which is thought to break down the toxin in its gut. The genus is common on shallow reefs from the Red Sea across the Indo-Pacific, and WoRMS now places it with Lobophytum in the family Sarcophytidae. Its species are separated by their sclerites, so aquarium colonies are sold under the genus name and trade names. In reef tanks it is a hardy, long-lived coral, and clownfish without an anemone sometimes move into it. It is confused with Lobophytum and Sinularia.",
+      "care": "A good first coral for a reef tank of 150 litres or more, because a healthy colony keeps growing. Aquacultured frags are common. Moderate to high light, around 100 to 300 PAR, and moderate to strong flow suit it. Every few weeks it closes, shrinks and sheds a waxy skin; this is normal, and good flow helps it clear the film within a few days. Its terpenes can stunt stony corals, so give it 20 cm of space, run activated carbon and change water regularly. The common mistake is placing a small frag in the middle of a mixed reef and forgetting how large it will grow.",
+      "feeding": "Light covers nearly all its needs and it needs no target feeding. Fine particulate coral foods are optional.",
+      "behaviour": "Semi-aggressive through chemistry only: it has no sweeper tentacles. The polyps retract at night, while it sheds and when touched. Clownfish sometimes host in it, and the colony usually tolerates them. It is propagated by cutting a wedge from the cap or by removing the small buds that form around its base.",
+      "colour": "Tan, cream or yellowish cap and stalk with white, gold or green polyps; fluorescent green-polyp forms are sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Couro cogumelo",
+        "Sarcophyton"
+      ],
+      "summary": "Coral couro em forma de cogumelo, com tronco e chapéu de pólipos longos. Resistente e duradouro; fica grande e sua química fere corais duros.",
+      "description": "Um coral mole que luta com química. O Sarcophyton produz sarcofitóxido, um terpeno que afasta os peixes e que, em experimentos, reduziu a fotossíntese das algas que vivem dentro do coral duro Acropora formosa. Mesmo assim, um predador o come: o caramujo ovo, Ovula ovum, que provavelmente quebra a toxina no intestino. O gênero é comum em recifes rasos do Mar Vermelho a todo o Indo-Pacífico, e o WoRMS hoje o coloca junto com o Lobophytum na família Sarcophytidae. As espécies se distinguem pelos escleritos, por isso as colônias de aquário são vendidas pelo nome do gênero e por nomes comerciais. No aquário é um coral resistente e duradouro, e palhaços sem anêmona às vezes se mudam para ele. É confundido com Lobophytum e Sinularia.",
+      "care": "Um bom primeiro coral para um aquário de recife a partir de 150 litros, porque uma colônia saudável não para de crescer. Frags de aquicultura são comuns. Iluminação de moderada a forte, entre 100 e 300 de PAR, e fluxo de moderado a forte são o ideal. A cada poucas semanas ele fecha, encolhe e solta uma película cerosa; isso é normal, e um bom fluxo ajuda a remover a película em poucos dias. Os terpenos podem atrasar os corais duros, então deixe 20 cm de espaço, use carvão ativado e faça trocas parciais regulares. O erro comum é colocar um frag pequeno no meio de um aquário misto e esquecer o quanto ele vai crescer.",
+      "feeding": "A luz cobre quase tudo de que precisa, e não é preciso alimentação alvo. Rações finas para corais são opcionais.",
+      "behaviour": "Semiagressivo só pela química: não tem tentáculos varredores. Os pólipos se recolhem à noite, durante a troca de película e quando tocados. Palhaços às vezes se hospedam nele, e a colônia costuma tolerar. É propagado cortando uma fatia do chapéu ou retirando os pequenos brotos que se formam em volta da base.",
+      "colour": "Chapéu e tronco bege, creme ou amarelados com pólipos brancos, dourados ou verdes; há formas de pólipos verdes fluorescentes à venda."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
