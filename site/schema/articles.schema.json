@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inventmarine.github.io/reefbase/schema/articles.schema.json",
+  "title": "ReefBase featured articles",
+  "description": "Curated links to articles about one species, with publisher attribution and original descriptions.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["url", "title", "site", "published", "description"],
+    "additionalProperties": false,
+    "properties": {
+      "url": { "type": "string", "format": "uri", "pattern": "^https?://[^/]+" },
+      "title": { "type": "string", "minLength": 1 },
+      "site": { "type": "string", "minLength": 1 },
+      "published": { "type": "string", "format": "date" },
+      "description": {
+        "type": "object",
+        "required": ["en", "pt-BR"],
+        "additionalProperties": false,
+        "properties": {
+          "en": { "type": "string", "minLength": 1 },
+          "pt-BR": { "type": "string", "minLength": 1 }
+        }
+      },
+      "variant": { "type": "string", "pattern": "^[a-z0-9-]+--[a-z0-9-]+$", "description": "Full id of a variant of this species" }
+    }
+  }
+}

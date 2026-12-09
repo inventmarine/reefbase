@@ -266,13 +266,19 @@ loaded inline from the Keychain, see step 0), then choose the videos and write `
   in the report. Never pad the list with videos about the group or the hobby in general.
 - Keep the curation notes in `$REEFBASE_PRIVATE_DIR/videos/<id>/curation.md`.
 
+## 7a. Featured articles (optional)
+
+Add an article when the user names it or when a reputable publication has a clearly species-specific article.
+Verify the link, title, publisher and date, then write a short original description in English and Brazilian
+Portuguese in `site/data/articles/<id>.json`. Never invent an entry. The API updater generates the articles index.
+
 ## 8. Site
 
 - `python3 scripts/build_temp_data.py $REEFBASE_PRIVATE_DIR/dumps/_merged/species.json`. Curated records replace the generated ones.
   It ends by running `scripts/update_api.py`, which sets `updated_at`, rewrites `site/data/changes.json` and the manifest
   `site/data/index.json`, and copies `updated_at` back into the profile file. `python3 scripts/update_api.py --check` must print `API OK`.
-- Open `#/s/<id>` on the local site and check the photo, the texts, the tables, the Variants carousel (open one photo) and the Videos panel (press one card).
-- Run the source-name check before staging: `git diff --cached` (except the attribution files in `site/data/web-photos/` and `site/data/videos/`) must not contain any pattern from
+- Open `#/s/<id>` on the local site and check the photo, the texts, the tables, the Variants carousel (open one photo) and the Videos panel (press one card). Check the Featured articles panel when present.
+- Run the source-name check before staging: `git diff --cached` (except the attribution files in `site/data/web-photos/`, `site/data/videos/` and `site/data/articles/`) must not contain any pattern from
   `$REEFBASE_PRIVATE_DIR/.blocked-names`. The pre-commit hook enforces this.
 
 ## 9. Report
