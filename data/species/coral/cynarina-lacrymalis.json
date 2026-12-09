@@ -130,5 +130,25 @@
       "colour": "Pólipo translúcido e inflado, geralmente verde ou marrom, com linhas que irradiam como raios de roda; há exemplares rosa e vermelhos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cynarina-lacrymalis-hero-01",
+      "role": "hero",
+      "file": "media/cynarina-lacrymalis/hero-01-c66f23d1.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Cynarina coral in a reef aquarium.",
+        "pt-BR": "Coral Cynarina em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

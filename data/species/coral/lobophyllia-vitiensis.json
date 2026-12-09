@@ -139,5 +139,25 @@
       "colour": "Disco grande e carnudo, geralmente verde-escuro ou bege com sulcos em anéis; no comércio muitas vezes verde mesclado com vermelho, marrom ou laranja."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lobophyllia-vitiensis-hero-01",
+      "role": "hero",
+      "file": "media/lobophyllia-vitiensis/hero-01-4d90c4a4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Lobophyllia vitiensis coral in a reef aquarium.",
+        "pt-BR": "Coral Lobophyllia vitiensis em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
