@@ -108,6 +108,25 @@
       "behaviour": "Solitário e lento, anda pelo fundo apoiado nas nadadeiras e espera imóvel pela presa. Ignora companheiros grandes demais para engolir e come o resto, inclusive outros da mesma espécie. Desova uma jangada gelatinosa de ovos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "antennarius-striatus-hero-01",
+      "role": "hero",
+      "file": "media/antennarius-striatus/hero-01-d1e8368b.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Striated Frogfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-sapo listrado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
