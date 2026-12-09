@@ -79,5 +79,25 @@
       "behaviour": "Caçador de espera que fica enterrado por longos períodos, só com os olhos de fora. Anda sobre os raios soltos das peitorais em vez de nadar. Deixa em paz os peixes grandes demais para engolir."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "choridactylus-multibarbus-hero-01",
+      "role": "hero",
+      "file": "media/choridactylus-multibarbus/hero-01-43aed4e4.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Orangebanded Stingfish resting on sand in front of live rock in a reef aquarium.",
+        "pt-BR": "Peixe-pedra de faixas laranja pousado na areia diante de rochas vivas em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
