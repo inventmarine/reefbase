@@ -10882,6 +10882,33 @@
     "northern blue devil"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "nerita-polita",
+   "base": "Nerita polita polished nerite",
+   "match": [
+    "Nerita",
+    "polita"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nerita-sp",
+   "base": "Nerita saltwater snail",
+   "match": [
+    "Nerita",
+    "saltwater"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "vittina-waigiensis",
+   "base": "Vittina waigiensis red racer nerite",
+   "match": [
+    "Vittina",
+    "waigiensis"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
