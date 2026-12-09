@@ -136,5 +136,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-undata-hero-01",
+      "role": "hero",
+      "file": "media/montipora-undata/hero-01-14bf3f0d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Montipora undata colony with an encrusting base and rough, wavy edges",
+        "pt-BR": "Colônia de Montipora undata com base incrustante e bordas rugosas e onduladas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
