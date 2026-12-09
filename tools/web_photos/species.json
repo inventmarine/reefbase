@@ -7492,6 +7492,18 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "gobiodon-acicularis",
+   "base": "Gobiodon acicularis goby",
+   "colour_term": "needlespine coral goby",
+   "match": [
+    "acicularis",
+    "needlespine",
+    "black clown goby",
+    "black coral goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "gobiodon-atrangulatus",
    "base": "Gobiodon atrangulatus goby",
    "colour_term": "atrangulatus goby",
