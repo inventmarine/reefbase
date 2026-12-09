@@ -9307,6 +9307,17 @@
     "alligator pipefish"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "lepidozygus-tapeinosoma",
+   "base": "Lepidozygus tapeinosoma fusilier damselfish",
+   "colour_term": "lepidozygus tapeinosoma",
+   "match": [
+    "lepidozygus",
+    "tapeinosoma",
+    "fusilier damsel"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
