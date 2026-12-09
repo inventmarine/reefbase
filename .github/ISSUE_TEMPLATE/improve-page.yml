@@ -12,7 +12,7 @@ body:
     attributes:
       label: Page
       description: The ReefBase page address. Filled in when you use the button on the page.
-      placeholder: https://inventmarine.github.io/reefbase/#/s/amphiprion-ocellaris
+      placeholder: https://reefbase.inventmarine.com/s/amphiprion-ocellaris/
     validations:
       required: true
   - type: input

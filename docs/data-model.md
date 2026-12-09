@@ -52,7 +52,7 @@ one currency, plus an as-of date) with no per-store detail.
 - `updated_at` is maintained by `scripts/update_api.py` from a content hash: it
   changes exactly when the record (or one of its variants) changes.
 - `site/schema/species.schema.json` validates every record in CI. The schemas are
-  published with the site at `https://inventmarine.github.io/reefbase/schema/`.
+  published with the site at `https://reefbase.inventmarine.com/schema/`.
 
 ## Classification
 
@@ -165,7 +165,7 @@ Every text block records which model wrote it and its review status.
 ```
 
 Media `file` paths are relative to the site's base URL
-(`https://inventmarine.github.io/reefbase/`), which the API manifest repeats as `base_url`.
+(`https://reefbase.inventmarine.com/`), which the API manifest repeats as `base_url`.
 
 Prompts are versioned templates (`prompt_id`) kept in `prompts/`, so a style
 change can be re-run over the whole catalog.

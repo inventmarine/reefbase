@@ -1,17 +1,19 @@
 # ReefBase API
 
-The ReefBase catalog is published as static JSON files on GitHub Pages. **Those files are the
-API**: the website at <https://inventmarine.github.io/reefbase/> loads exactly the files an app or
-an AI agent loads. There is no second copy, no key and no sign-up. GitHub Pages serves every file
+The ReefBase catalog is published as static JSON files on Cloudflare Pages. **Those files are the
+API**: the website at <https://reefbase.inventmarine.com/> loads exactly the files an app or
+an AI agent loads. There is no second copy, no key and no sign-up. Cloudflare Pages serves every file
 with `Access-Control-Allow-Origin: *`, gzip and an `ETag`.
 
-The same content, shorter, is on the site at [`developers/`](https://inventmarine.github.io/reefbase/developers/),
-and for language models in [`llms.txt`](https://inventmarine.github.io/reefbase/llms.txt).
+API requests are counted anonymously.
+
+The same content, shorter, is on the site at [`developers/`](https://reefbase.inventmarine.com/developers/),
+and for language models in [`llms.txt`](https://reefbase.inventmarine.com/llms.txt).
 
 ## Base URL and paths
 
 ```
-https://inventmarine.github.io/reefbase/
+https://reefbase.inventmarine.com/
 ```
 
 The manifest repeats it as `base_url`. Every path in the API is relative to the base URL: the
@@ -32,7 +34,7 @@ replaced photo gets a new URL.
 | `data/web-photos/index.json`, `data/web-photos/<id>.json` | [`web-photos`](../site/schema/web-photos.schema.json) | **Third-party.** Links to photos of a species found through an image search |
 | `data/videos/index.json`, `data/videos/<id>.json` | [`videos`](../site/schema/videos.schema.json) | **Third-party.** YouTube video ids and channel attribution |
 | `data/articles/index.json`, `data/articles/<id>.json` | [`articles`](../site/schema/articles.schema.json) | Featured article links, publisher attribution and bilingual descriptions |
-| `schema/*.schema.json` | | JSON Schemas, Draft 2020-12, with `$id` at `https://inventmarine.github.io/reefbase/schema/<name>` |
+| `schema/*.schema.json` | | JSON Schemas, Draft 2020-12, with `$id` at `https://reefbase.inventmarine.com/schema/<name>` |
 | `openapi.json` | | OpenAPI 3.1 description of the endpoints above |
 | `llms.txt` | | Short index for language models |
 
@@ -58,12 +60,12 @@ learn its category, then fetch that category file.
   "name": "ReefBase",
   "api_version": 1,
   "updated_at": "2026-12-07",
-  "base_url": "https://inventmarine.github.io/reefbase/",
+  "base_url": "https://reefbase.inventmarine.com/",
   "docs": {"html": "…/developers/", "markdown": "…/docs/api.md", "llms_txt": "…/llms.txt", "openapi": "…/openapi.json"},
   "license": {
     "data": {"id": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "covers": "…"},
     "code": {"id": "MIT", "url": "…/LICENSE"},
-    "attribution": "Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/",
+    "attribution": "Data: ReefBase (CC BY 4.0), https://reefbase.inventmarine.com/",
     "third_party": "Not covered by the ReefBase licenses: …"
   },
   "schemas": {"species": "schema/species.schema.json", "index": "…", "changes": "…", "aliases": "…", "web_photos": "…", "videos": "…"},
@@ -148,7 +150,7 @@ A record is one species, a genus-level *sp.* entry, or a hybrid. The full field 
    is higher than the version your app understands.
 
 ```js
-const BASE = 'https://inventmarine.github.io/reefbase/';
+const BASE = 'https://reefbase.inventmarine.com/';
 async function sync(local) {            // local: {etag, hashes: {id: hash}, records: {id: record}}
   const r = await fetch(BASE + 'data/changes.json', {headers: local.etag ? {'If-None-Match': local.etag} : {}});
   if (r.status === 304) return local;
@@ -167,10 +169,10 @@ const resolve = (local, id) => (id in local.aliases ? local.aliases[id] : id);
 ```
 
 ```sh
-curl -s https://inventmarine.github.io/reefbase/data/index.json | jq '.categories[] | {id, path, count}'
-curl -s --compressed https://inventmarine.github.io/reefbase/data/changes.json \
+curl -s https://reefbase.inventmarine.com/data/index.json | jq '.categories[] | {id, path, count}'
+curl -s --compressed https://reefbase.inventmarine.com/data/changes.json \
   | jq -r '.records[] | select(.updated_at >= "2026-12-01") | .id'
-curl -s --compressed https://inventmarine.github.io/reefbase/data/fish.json \
+curl -s --compressed https://reefbase.inventmarine.com/data/fish.json \
   | jq '.[] | select(.id == "amphiprion-ocellaris") | {name: .content.en.common_names[0], care}'
 ```
 
@@ -179,9 +181,8 @@ it changes exactly when the record changes, and `updated_at` is set from it (see
 
 ## Caching and fair use
 
-The API is static files on GitHub Pages. There are no rate limits of our own, but GitHub's usage
-limits for Pages apply, and responses carry `Cache-Control: max-age=600` (about 10 minutes). Data
-changes a few times a week at most. Please:
+The API is served as static files on Cloudflare Pages and is subject to Cloudflare Pages usage
+limits. Data changes a few times a week at most. Please:
 
 - cache locally and sync at most once a day, not on every app start;
 - use `If-None-Match` so unchanged files cost a `304`;
@@ -191,7 +192,7 @@ changes a few times a week at most. Please:
 
 - **Data, texts and ReefBase's own images** (media items with `generation`): CC BY 4.0
   ([`LICENSE-DATA`](../LICENSE-DATA)). Credit ReefBase where you show the data, for example
-  `Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/`, and say if you changed it.
+  `Data: ReefBase (CC BY 4.0), https://reefbase.inventmarine.com/`, and say if you changed it.
 - **Code**: MIT ([`LICENSE`](../LICENSE)).
 - **Not covered, third-party material:**
   - `data/web-photos/*` only link to photos owned by others. ReefBase grants no rights to them;

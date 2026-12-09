@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://inventmarine.github.io/reefbase/schema/changes.schema.json",
+  "$id": "https://reefbase.inventmarine.com/schema/changes.schema.json",
   "title": "ReefBase changes listing",
   "description": "data/changes.json: every live species id with its category, updated_at and a content hash, plus every retired id. Lets an app sync without downloading the category files: fetch only the categories holding records whose hash or updated_at changed. Written by scripts/update_api.py.",
   "type": "object",

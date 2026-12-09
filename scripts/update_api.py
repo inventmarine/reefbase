@@ -33,7 +33,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = os.path.join(ROOT, 'site')
 DATA = os.path.join(SITE, 'data')
 API_VERSION = 1
-BASE_URL = 'https://inventmarine.github.io/reefbase/'
+BASE_URL = 'https://reefbase.inventmarine.com/'
 REPO = 'https://github.com/inventmarine/reefbase'
 CATEGORIES = {'fish': 'Fish', 'coral': 'Corals', 'invertebrate': 'Invertebrates', 'anemone': 'Anemones',
               'macroalgae': 'Macroalgae', 'sponge': 'Sponges'}

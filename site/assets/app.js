@@ -1058,7 +1058,7 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
       <p>Data, texts and ReefBase's own images (media items with <code>generation</code>) are licensed <a href="${esc(idx.license.data.url)}" target="_blank" rel="noopener">CC BY 4.0</a>; the code is <a href="${esc(idx.license.code.url)}" target="_blank" rel="noopener">MIT</a>. Credit ReefBase where you show the data, for example: <code>${esc(idx.license.attribution)}</code>.</p>
       <p><b>Third-party material is not covered.</b> ${esc(idx.license.third_party)}</p>
       <h2>Caching and fair use</h2>
-      <p>The API is a set of static files on GitHub Pages: there are no rate limits of our own, but GitHub's limits for Pages apply, and responses are cached for about 10 minutes. Data changes a few times a week at most. Please cache locally and sync at most daily instead of fetching on every app start, and do not hotlink large numbers of images from end-user devices without caching them.</p>
+      <p>The API is served as static files on Cloudflare Pages and is subject to Cloudflare Pages usage limits. Data changes a few times a week at most. Please cache locally and sync at most daily instead of fetching on every app start, and do not hotlink large numbers of images from end-user devices without caching them.</p>
       <h2>For AI agents</h2>
       <p>Read <a href="llms.txt"><code>llms.txt</code></a>, then the manifest. For a single species, look its id up in <code>changes.json</code> to find its category file.</p>
     </div></div>`;
