@@ -501,50 +501,6 @@
       }
     },
     {
-      "id": "acropora-sp--hells-bells",
-      "kind": "morph",
-      "content": {
-        "en": {
-          "common_names": [
-            "Hells Bells Acropora"
-          ],
-          "summary": "A green aquacultured Acropora frag with reddish-purple corallites, sold under the Hells Bells name.",
-          "description": "Hells Bells is a trade name for a green Acropora sold as an aquacultured frag. Its green encrusting tissue carries raised reddish-purple corallites. The one seller found labels it Acropora without a species name and reports propagating it since 2019. Its eventual colony form and species are uncertain, and colours can change with lighting and aquarium conditions."
-        },
-        "pt-BR": {
-          "common_names": [
-            "Acropora Hells Bells"
-          ],
-          "summary": "Frag de Acropora de cultivo, verde com coralitos vermelho-arroxeados, vendido como Hells Bells.",
-          "description": "Hells Bells é o nome comercial de uma Acropora verde vendida como frag de cultivo. Seu tecido verde incrustante tem coralitos salientes vermelho-arroxeados. O único vendedor encontrado a identifica como Acropora, sem indicar a espécie, e informa que a propaga desde 2019. A espécie e a forma da colônia adulta são incertas, e as cores podem mudar conforme a iluminação e as condições do aquário."
-        }
-      },
-      "colors": [
-        "green",
-        "purple"
-      ],
-      "media": [
-        {
-          "id": "acropora-sp--hells-bells-hero-01",
-          "role": "hero",
-          "file": "media/acropora-sp--hells-bells/hero-01-89c166ca.webp",
-          "width": 1200,
-          "height": 1200,
-          "alt": {
-            "en": "A green encrusting Hells Bells Acropora with raised reddish-purple corallites.",
-            "pt-BR": "Acropora Hells Bells incrustante verde com coralitos salientes vermelho-arroxeados."
-          },
-          "license": "CC-BY-4.0",
-          "generation": {
-            "model": "codex-image-gen",
-            "prompt_id": "coral-draft-assisted-v1",
-            "generated_at": "2026-12-09",
-            "status": "approved"
-          }
-        }
-      ]
-    },
-    {
       "id": "acropora-sp--rainbow-sherbet",
       "kind": "morph",
       "colors": [
