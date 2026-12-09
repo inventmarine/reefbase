@@ -1,0 +1,97 @@
+{
+  "id": "ostorhinchus-compressus",
+  "profile": "curated",
+  "scientific_name": "Ostorhinchus compressus",
+  "authority": "(Smith & Radcliffe, 1911)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Blue-eyed Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Split-banded Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 712653,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ostorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming",
+      "nocturnal"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Ochre-striped Cardinalfish"
+      ],
+      "summary": "Calm, night-active cardinalfish of branching-coral thickets in the western Pacific; hardy, eats frozen food, best in a small group.",
+      "description": "Its young survive by disguise. Small juveniles carry tail markings that copy those of the large-toothed Cheilodipterus cardinalfish, and the borrowed look lets them move about more freely. Adults live in small groups among and beside mounds of branching Porites coral, from Malaysia east to Palau and the Solomon Islands, north to the Ryukyu Islands and south to the Great Barrier Reef. It is a night feeder that rests in cover by day and leaves it after dark to hunt small prey. For a reef keeper it is a calm, hardy fish that leaves corals alone and adds life to the tank in the evening. It has been reared in captivity, though the fish on sale are caught on the reef. Pairs form for spawning, and the male broods the eggs in his mouth. It is often confused with the yellowstriped cardinalfish, Ostorhinchus cyanosoma.",
+      "care": "A good choice for a beginner with a peaceful tank of 150 litres or more and rockwork with caves and overhangs. Every specimen sold is wild-collected, although the species has been raised in captivity. Keep three or more together, or a single pair. What goes wrong most often is keeping it with fast, aggressive fish: it waits in cover and loses out when food is snatched up quickly. Dim lighting in the evening lets you watch it at its most active.",
+      "feeding": "Eats small planktonic crustaceans and other tiny prey. Offer thawed frozen mysis, brine shrimp and mixed meaty foods two or three times a day, and small pellets once it feeds well. Give one of the meals close to lights-out, when it comes out to feed, so that it gets its share.",
+      "behaviour": "Peaceful with other fish and with invertebrates. A group hovers together near shelter during the day and spreads out at night. Pairs split off to court and spawn, and the male then carries the eggs in his mouth until they hatch. A pair may push others of its kind away from its chosen spot."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-de-listras-ocre"
+      ],
+      "summary": "Peixe-cardeal calmo e noturno das moitas de coral ramificado do Pacífico ocidental; resistente, come congelados, melhor em pequeno grupo.",
+      "description": "Os filhotes sobrevivem graças a um disfarce. Os jovens pequenos têm na cauda marcas que imitam as dos cardeais de dentes grandes do gênero Cheilodipterus, e essa aparência emprestada permite que circulem com mais liberdade. Os adultos vivem em pequenos grupos entre e ao lado de montes de coral ramificado Porites, da Malásia a Palau e às Ilhas Salomão, ao norte até as Ilhas Ryukyu e ao sul até a Grande Barreira de Corais. Alimenta-se à noite: passa o dia abrigado e sai depois do anoitecer para caçar presas pequenas. No aquário marinho é um peixe calmo e resistente, que não mexe com corais e dá movimento ao aquário no fim do dia. Já foi criado em cativeiro, mas os peixes à venda vêm do recife. O casal se forma para a desova, e o macho incuba os ovos na boca. Costuma ser confundido com o cardeal-de-listras-amarelas, Ostorhinchus cyanosoma.",
+      "care": "Uma boa escolha para iniciantes, num aquário tranquilo a partir de 150 litros, com rochas cheias de tocas e saliências. Todos os exemplares à venda são coletados na natureza, embora a espécie já tenha sido criada em cativeiro. Mantenha três ou mais juntos, ou um casal. O erro mais comum é mantê-lo com peixes rápidos e agressivos: ele espera no abrigo e fica sem comida quando os outros a pegam depressa. Uma luz fraca ao entardecer deixa ver o peixe no seu momento mais ativo.",
+      "feeding": "Come pequenos crustáceos do plâncton e outras presas minúsculas. Ofereça mysis, artêmia e mix carnívoro congelados e descongelados duas ou três vezes por dia, e ração em grânulos pequenos quando ele já estiver comendo bem. Dê uma das refeições perto da hora de apagar as luzes, quando ele sai para comer, para que pegue a sua parte.",
+      "behaviour": "Pacífico com outros peixes e com invertebrados. Durante o dia o grupo fica parado junto perto do abrigo e à noite se espalha. Os casais se separam do grupo para cortejar e desovar, e o macho carrega os ovos na boca até a eclosão. Um casal pode afastar outros da mesma espécie do seu canto."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

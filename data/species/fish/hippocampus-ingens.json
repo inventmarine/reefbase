@@ -1,0 +1,95 @@
+{
+  "id": "hippocampus-ingens",
+  "profile": "curated",
+  "scientific_name": "Hippocampus ingens",
+  "authority": "Girard, 1858",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Giant Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ingen's Seahorse",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 275197,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 20,
+        "max": 24
+      }
+    },
+    "features": [
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pacific Seahorse"
+      ],
+      "summary": "The only seahorse of the Pacific coast of the Americas, and one of the largest. Rare in the hobby; needs a big, tall, cool tank.",
+      "description": "It is the only seahorse along the Pacific coast of the Americas, from southern California to Peru and the Galápagos Islands, and one of the largest seahorse species. Divers usually find it between 3 and 18 metres down, tail wrapped around the branches of gorgonians and black corals, where it blends in so well that it is easy to miss. Most are caught by dredging in offshore water, and it has turned up in the stomachs of yellowfin and bluefin tuna. In the aquarium it remains an unusual sight, offered now and then as captive-bred fish. In the wild it is listed as Vulnerable. As in other seahorses, the male carries the eggs in a brood pouch until the young are born.",
+      "care": "For experienced seahorse keepers with room for a large system: at least 300 litres for a pair, in a tall tank with gentle flow and thick, sturdy hitching posts. Only captive-bred fish should be bought; they take frozen food, while wild fish rarely adapt. It comes from cooler water than most tropical seahorses, so aim for about 20 to 24 °C, and keep the water very clean, because bacterial infections are the usual cause of losses in seahorses. Keep a pair or a small group of its own kind, without anemones, stinging corals or fast feeders. All seahorses are listed in CITES Appendix II.",
+      "feeding": "Hunts small crustaceans and zooplankton. Feed thawed frozen mysis two or three times a day; large adults eat the bigger mysis sizes. Enriched live adult brine shrimp can help with a fish that stops feeding. Take out what is not eaten before it decays.",
+      "behaviour": "Slow and peaceful, holding on to a branch for long periods and more active towards night in the wild. The male carries the eggs in his pouch and later releases the young, which need live food in a separate rearing tank. It harms nothing in a tank; stinging corals, anemones and boisterous fish are the threat to it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-do-pacífico"
+      ],
+      "summary": "O único cavalo-marinho da costa do Pacífico das Américas, e um dos maiores. Raro no aquarismo; pede aquário grande, alto e mais frio.",
+      "description": "É o único cavalo-marinho da costa do Pacífico das Américas, do sul da Califórnia ao Peru e às Ilhas Galápagos, e uma das maiores espécies de cavalo-marinho. Mergulhadores costumam encontrá-lo entre 3 e 18 metros, com a cauda enrolada nos galhos de gorgônias e corais-negros, onde se camufla tão bem que passa despercebido. A maioria é capturada por dragagem em águas afastadas da costa, e ele já foi encontrado no estômago de atuns-amarelos e atuns-rabilho. No aquarismo continua sendo uma raridade, oferecido de vez em quando como exemplar de cativeiro. Na natureza é classificado como Vulnerável. Como nos outros cavalos-marinhos, o macho carrega os ovos numa bolsa incubadora até o nascimento dos filhotes.",
+      "care": "Para quem já tem experiência com cavalos-marinhos e espaço para um sistema grande: pelo menos 300 litros para um casal, num aquário alto, com correnteza suave e pontos de apoio grossos e firmes. Compre apenas exemplares de cativeiro; aceitam congelados, enquanto os selvagens raramente se adaptam. Vem de águas mais frias do que a maioria dos cavalos-marinhos tropicais, então procure manter entre 20 e 24 °C e a água muito limpa, porque infecções bacterianas são a causa habitual de perdas nos cavalos-marinhos. Mantenha um casal ou um pequeno grupo da mesma espécie, sem anêmonas, corais urticantes ou peixes vorazes. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Caça pequenos crustáceos e zooplâncton. Dê mysis congelado e descongelado duas ou três vezes por dia; adultos grandes comem os tamanhos maiores de mysis. Artêmia adulta viva e enriquecida ajuda quando um peixe para de comer. Retire o que não for comido antes que se decomponha.",
+      "behaviour": "Lento e pacífico, fica muito tempo preso a um galho e, na natureza, é mais ativo ao anoitecer. O macho carrega os ovos na bolsa e depois solta os filhotes, que precisam de alimento vivo num aquário de criação separado. Não faz mal a nada no aquário; corais urticantes, anêmonas e peixes agitados é que são a ameaça para ele."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

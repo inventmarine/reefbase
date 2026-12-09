@@ -1,0 +1,106 @@
+{
+  "id": "dactylopus-kuiteri",
+  "profile": "curated",
+  "scientific_name": "Dactylopus kuiteri",
+  "authority": "(Fricke, 1992)",
+  "rank": "species",
+  "family": "Callionymidae",
+  "worms_aphia_id": 317624,
+  "synonyms": [
+    "Synchiropus kuiteri"
+  ],
+  "other_names": [
+    {
+      "name": "Orange-black Dragonet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Kuiter's Dragonet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Synchiropus kuiteri",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dactylopus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "burrower"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orange and Black Dragonet"
+      ],
+      "summary": "Walking dragonet from Indonesian and Philippine sand bottoms that steps on finger-like pelvic rays and buries itself at night.",
+      "description": "A dragonet that walks on \"fingers\": like the other member of its genus, it has a separate, finger-like front ray on each pelvic fin and uses the pair to step across sand. It was described in 1992 from Flores, Indonesia, as Synchiropus kuiteri and is now placed in Dactylopus; it is still sold under the old name. It lives on sandy and muddy bottoms in shallow, sheltered water from about 3 to 15 metres in Indonesia, Malaysia and the Philippines, alone or in pairs. At night it digs into the sand. It is regularly confused with the fingered dragonet (Dactylopus dactylopus).",
+      "care": "Suits an experienced keeper with a mature reef or sand-bottom tank of at least 200 litres: a wide area of fine, soft sand for walking and burrowing, mature live rock, and a steady population of copepods and amphipods, ideally backed by a refugium. Every specimen sold is wild-collected. The usual failure is starvation, because the fish feeds slowly and loses out to faster tankmates. Keep one, or a male with a female added at the same time, with calm fish only.",
+      "feeding": "Picks small crustaceans and worms from the sand. Supplement the tank's own pods with live or enriched brine shrimp, small mysis and finely chopped frozen meaty foods two to three times a day, offered close to the fish. Choose a specimen that is already seen eating frozen food where possible.",
+      "behaviour": "Peaceful towards other fish, corals and invertebrates; males fight each other. It spends the day walking slowly over the sand, raises its dorsal fin when it meets another dragonet (in the male its front spine is the longer one), and buries itself with only the eyes showing for the night."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Orange and Black Dragonet"
+      ],
+      "summary": "Dragonet caminhante dos fundos de areia da Indonésia e das Filipinas, que anda sobre raios pélvicos em forma de dedos e se enterra à noite.",
+      "description": "Um dragonet que anda sobre \"dedos\": como o outro membro do gênero, tem o primeiro raio de cada nadadeira pélvica separado, como um dedo, e usa esse par para caminhar pela areia. Foi descrito em 1992, a partir de Flores, na Indonésia, como Synchiropus kuiteri, e hoje está no gênero Dactylopus; ainda é vendido com o nome antigo. Vive em fundos de areia e lama em águas rasas e abrigadas, de 3 a 15 metros, na Indonésia, na Malásia e nas Filipinas, sozinho ou em casais. À noite ele se enterra na areia. É muito confundido com o fingered dragonet (Dactylopus dactylopus).",
+      "care": "Para aquarista experiente com um reef maduro ou um aquário de fundo de areia de pelo menos 200 litros: uma área ampla de areia fina e macia para caminhar e se enterrar, rocha viva madura e uma população constante de copépodes e anfípodes, de preferência com um refúgio. Todos os exemplares vendidos são selvagens. O erro mais comum é a morte por fome, porque ele come devagar e perde a comida para companheiros mais rápidos. Mantenha um só, ou um casal colocado ao mesmo tempo, e apenas com peixes calmos.",
+      "feeding": "Cata pequenos crustáceos e vermes na areia. Complemente os copépodes do aquário com artêmia viva ou enriquecida, mysis pequeno e alimentos carnívoros congelados bem picados duas a três vezes ao dia, perto do peixe. Se puder, escolha um exemplar que já esteja comendo congelados.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados; os machos brigam entre si. Passa o dia andando devagar pela areia, ergue a nadadeira dorsal quando encontra outro dragonet (no macho, o espinho dorsal da frente é mais longo) e à noite se enterra, deixando só os olhos para fora."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

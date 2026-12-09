@@ -9166,6 +9166,577 @@
     "coronation trout"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-abdominalis",
+   "base": "Hippocampus abdominalis seahorse",
+   "colour_term": "hippocampus abdominalis",
+   "match": [
+    "abdominalis",
+    "potbelly seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-barbouri",
+   "base": "Hippocampus barbouri seahorse",
+   "colour_term": "hippocampus barbouri",
+   "match": [
+    "barbouri",
+    "barbouri seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-erectus",
+   "base": "Hippocampus erectus seahorse",
+   "colour_term": "hippocampus erectus",
+   "match": [
+    "erectus",
+    "lined seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-ingens",
+   "base": "Hippocampus ingens seahorse",
+   "colour_term": "hippocampus ingens",
+   "match": [
+    "ingens",
+    "ingen's seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-kuda",
+   "base": "Hippocampus kuda seahorse",
+   "colour_term": "hippocampus kuda",
+   "match": [
+    "kuda",
+    "kuda seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-reidi",
+   "base": "Hippocampus reidi seahorse",
+   "colour_term": "hippocampus reidi",
+   "match": [
+    "reidi",
+    "reidi seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-semispinosus",
+   "base": "Hippocampus spinosissimus seahorse",
+   "colour_term": "hippocampus spinosissimus",
+   "match": [
+    "semispinosus",
+    "spinosissimus",
+    "half-spined seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-zosterae",
+   "base": "Hippocampus zosterae seahorse",
+   "colour_term": "hippocampus zosterae",
+   "match": [
+    "zosterae",
+    "dwarf seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "corythoichthys-sp",
+   "base": "Corythoichthys pipefish",
+   "colour_term": "corythoichthys sp.",
+   "match": [
+    "corythoichthys",
+    "dragonface pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-dactyliophorus",
+   "base": "Dunckerocampus dactyliophorus pipefish",
+   "colour_term": "dunckerocampus dactyliophorus",
+   "match": [
+    "dactyliophorus",
+    "zebra pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-excisus",
+   "base": "Doryrhamphus excisus pipefish",
+   "colour_term": "doryrhamphus excisus",
+   "match": [
+    "excisus",
+    "bluestripe pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-janssi",
+   "base": "Doryrhamphus janssi pipefish",
+   "colour_term": "doryrhamphus janssi",
+   "match": [
+    "janssi",
+    "janss' pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-pessuliferus",
+   "base": "Dunckerocampus pessuliferus pipefish",
+   "colour_term": "dunckerocampus pessuliferus",
+   "match": [
+    "pessuliferus",
+    "yellow multibanded pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "syngnathoides-biaculeatus",
+   "base": "Syngnathoides biaculeatus pipefish",
+   "colour_term": "syngnathoides biaculeatus",
+   "match": [
+    "biaculeatus",
+    "alligator pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-apogonoides",
+   "base": "Ostorhinchus apogonoides cardinalfish",
+   "colour_term": "ostorhinchus apogonoides",
+   "match": [
+    "apogonoides",
+    "goldbelly cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-compressus",
+   "base": "Ostorhinchus compressus cardinalfish",
+   "colour_term": "ostorhinchus compressus",
+   "match": [
+    "compressus",
+    "ochrestriped cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-cyanosoma",
+   "base": "Ostorhinchus cyanosoma cardinalfish",
+   "colour_term": "ostorhinchus cyanosoma",
+   "match": [
+    "cyanosoma",
+    "yellowstriped cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-luteus",
+   "base": "Ostorhinchus luteus cardinalfish",
+   "colour_term": "ostorhinchus luteus",
+   "match": [
+    "luteus",
+    "yellow cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-properuptus",
+   "base": "Ostorhinchus properuptus cardinalfish",
+   "colour_term": "ostorhinchus properuptus",
+   "match": [
+    "properuptus",
+    "gold stripe cardinal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sphaeramia-nematoptera",
+   "base": "Sphaeramia nematoptera cardinalfish",
+   "colour_term": "sphaeramia nematoptera",
+   "match": [
+    "nematoptera",
+    "pajama cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sphaeramia-orbicularis",
+   "base": "Sphaeramia orbicularis cardinalfish",
+   "colour_term": "sphaeramia orbicularis",
+   "match": [
+    "orbicularis",
+    "gold belly cardinal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zoramia-leptacantha",
+   "base": "Zoramia leptacanthus cardinalfish",
+   "colour_term": "zoramia leptacanthus",
+   "match": [
+    "leptacantha",
+    "leptacanthus",
+    "longspine cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zoramia-viridiventer",
+   "base": "Zoramia viridiventer cardinalfish",
+   "colour_term": "zoramia viridiventer",
+   "match": [
+    "viridiventer",
+    "glass cardinal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "abalistes-stellatus",
+   "base": "Abalistes stellatus starry triggerfish",
+   "colour_term": "abalistes stellatus",
+   "match": [
+    "abalistes",
+    "starry trigger"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "balistapus-undulatus",
+   "base": "Balistapus undulatus orange lined triggerfish",
+   "colour_term": "balistapus undulatus",
+   "match": [
+    "balistapus",
+    "undulatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "balistes-vetula",
+   "base": "Balistes vetula queen triggerfish",
+   "colour_term": "balistes vetula",
+   "match": [
+    "vetula",
+    "queen trigger"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "balistoides-conspicillum",
+   "base": "Balistoides conspicillum clown triggerfish",
+   "colour_term": "balistoides conspicillum",
+   "match": [
+    "conspicillum",
+    "clown trigger"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "balistoides-viridescens",
+   "base": "Balistoides viridescens titan triggerfish",
+   "colour_term": "balistoides viridescens",
+   "match": [
+    "viridescens",
+    "titan trigger"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "melichthys-indicus",
+   "base": "Melichthys indicus Indian triggerfish",
+   "colour_term": "melichthys indicus",
+   "match": [
+    "indicus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "melichthys-niger",
+   "base": "Melichthys niger black durgon triggerfish",
+   "colour_term": "melichthys niger",
+   "match": [
+    "melichthys niger",
+    "black durgon"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "melichthys-vidua",
+   "base": "Melichthys vidua pinktail triggerfish",
+   "colour_term": "melichthys vidua",
+   "match": [
+    "vidua",
+    "pinktail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "odonus-niger",
+   "base": "Odonus niger niger triggerfish",
+   "colour_term": "odonus niger",
+   "match": [
+    "odonus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paraluterus-prionurus",
+   "base": "Paraluteres prionurus mimic filefish",
+   "colour_term": "paraluteres prionurus",
+   "match": [
+    "prionurus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudobalistes-flavimarginatus",
+   "base": "Pseudobalistes flavimarginatus yellowmargin triggerfish",
+   "colour_term": "pseudobalistes flavimarginatus",
+   "match": [
+    "flavimarginatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudobalistes-fuscus",
+   "base": "Pseudobalistes fuscus blue triggerfish",
+   "colour_term": "pseudobalistes fuscus",
+   "match": [
+    "pseudobalistes fuscus",
+    "blue triggerfish",
+    "rippled triggerfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinecanthus-aculeatus",
+   "base": "Rhinecanthus aculeatus Picasso triggerfish",
+   "colour_term": "rhinecanthus aculeatus",
+   "match": [
+    "aculeatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinecanthus-assasi",
+   "base": "Rhinecanthus assasi Picasso triggerfish",
+   "colour_term": "rhinecanthus assasi",
+   "match": [
+    "assasi"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinecanthus-rectangulus",
+   "base": "Rhinecanthus rectangulus wedgetail triggerfish",
+   "colour_term": "rhinecanthus rectangulus",
+   "match": [
+    "rectangulus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinecanthus-verrucosus",
+   "base": "Rhinecanthus verrucosus blackpatch triggerfish",
+   "colour_term": "rhinecanthus verrucosus",
+   "match": [
+    "verrucosus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-canaliculatus",
+   "base": "Siganus canaliculatus white spotted rabbitfish",
+   "colour_term": "siganus canaliculatus",
+   "match": [
+    "canaliculatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-corallinus",
+   "base": "Siganus corallinus coral rabbitfish",
+   "colour_term": "siganus corallinus",
+   "match": [
+    "corallinus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-doliatus",
+   "base": "Siganus doliatus barred rabbitfish",
+   "colour_term": "siganus doliatus",
+   "match": [
+    "doliatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-guttatus",
+   "base": "Siganus guttatus orange spotted rabbitfish",
+   "colour_term": "siganus guttatus",
+   "match": [
+    "guttatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-lineatus",
+   "base": "Siganus lineatus lined rabbitfish",
+   "colour_term": "siganus lineatus",
+   "match": [
+    "siganus lineatus",
+    "lined rabbitfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-magnificus",
+   "base": "Siganus magnificus magnificent foxface",
+   "colour_term": "siganus magnificus",
+   "match": [
+    "magnificus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-niger",
+   "base": "Siganus niger black foxface",
+   "colour_term": "siganus niger",
+   "match": [
+    "siganus niger"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-puelloides",
+   "base": "Siganus puelloides blackeye rabbitfish",
+   "colour_term": "siganus puelloides",
+   "match": [
+    "puelloides"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-puellus",
+   "base": "Siganus puellus masked rabbitfish",
+   "colour_term": "siganus puellus",
+   "match": [
+    "puellus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-punctatus",
+   "base": "Siganus punctatus goldspotted rabbitfish",
+   "colour_term": "siganus punctatus",
+   "match": [
+    "siganus punctatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-spinus",
+   "base": "Siganus spinus little spinefoot",
+   "colour_term": "siganus spinus",
+   "match": [
+    "siganus spinus",
+    "little spinefoot"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-unimaculatus",
+   "base": "Siganus unimaculatus onespot foxface",
+   "colour_term": "siganus unimaculatus",
+   "match": [
+    "unimaculatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-uspi",
+   "base": "Siganus uspi bicolor foxface",
+   "colour_term": "siganus uspi",
+   "match": [
+    "uspi",
+    "bicolor foxface",
+    "bicolor rabbitfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-virgatus",
+   "base": "Siganus virgatus virgate rabbitfish",
+   "colour_term": "siganus virgatus",
+   "match": [
+    "virgatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siganus-vulpinus",
+   "base": "Siganus vulpinus foxface rabbitfish",
+   "colour_term": "siganus vulpinus",
+   "match": [
+    "vulpinus",
+    "foxface"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sufflamen-chrysopterus",
+   "base": "Sufflamen chrysopterum halfmoon triggerfish",
+   "colour_term": "sufflamen chrysopterum",
+   "match": [
+    "chrysopter"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "xanthichthys-auromarginatus",
+   "base": "Xanthichthys auromarginatus bluechin triggerfish",
+   "colour_term": "xanthichthys auromarginatus",
+   "match": [
+    "auromarginatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "xanthichthys-caeruleolineatus",
+   "base": "Xanthichthys caeruleolineatus bluelined triggerfish",
+   "colour_term": "xanthichthys caeruleolineatus",
+   "match": [
+    "caeruleolineatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "xanthichthys-mento",
+   "base": "Xanthichthys mento crosshatch triggerfish",
+   "colour_term": "xanthichthys mento",
+   "match": [
+    "mento",
+    "crosshatch"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "xanthichthys-ringens",
+   "base": "Xanthichthys ringens sargassum triggerfish",
+   "colour_term": "xanthichthys ringens",
+   "match": [
+    "ringens"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

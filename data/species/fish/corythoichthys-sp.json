@@ -1,0 +1,114 @@
+{
+  "id": "corythoichthys-sp",
+  "profile": "curated",
+  "scientific_name": "Corythoichthys sp.",
+  "authority": "Kaup, 1853",
+  "rank": "genus",
+  "family": "Syngnathidae",
+  "worms_aphia_id": 205735,
+  "other_names": [
+    {
+      "name": "Messmate Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Reeftop Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Scribbled Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Network Pipefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Banded Messmate Pipefish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Corythoichthys"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "frozen_mysis",
+        "frozen_brine",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dragonface Pipefish"
+      ],
+      "summary": "Corythoichthys pipefish: slow, pair-living hunters that pick tiny crustaceans off rock. They need a large, mature reef full of copepods.",
+      "description": "Pairs of these pipefish keep a daily appointment. In a sequence filmed for the BBC's Blue Planet, the female leaves her sleeping place at sunrise each morning and swims to her partner for about ten minutes of side-by-side swimming that keeps the pair together, and FishBase records the genus as monogamous, with pairs sharing a home range rather than defending a territory. After spawning the male carries the eggs on his underside until the young hatch. Corythoichthys has 13 accepted species in WoRMS, found from the Red Sea and East Africa across the Indo-Pacific, mostly on shallow sand, rubble and coral of reef flats and lagoons. Reef keepers like them as quiet, harmless hunters that spend the day creeping over the rockwork and sucking up tiny crustaceans one by one. The fish sold as dragonface pipefish are usually identified as Corythoichthys haematopterus or Corythoichthys intestinalis, two species that are easily confused, so this page covers the genus as a whole.",
+      "care": "For experienced keepers with a large, mature reef of at least 200 litres that has carried a thriving copepod and amphipod population for months; a refugium that feeds pods into the tank helps a lot. Every specimen sold is wild-collected. The usual failure is slow starvation: the fish looks fine for weeks while it eats more than the tank can replace. Keep a single fish or a pair, with calm, slow tankmates only. Mandarins, scooter blennies and other pod hunters compete for the same food, and boisterous fish keep it from feeding.",
+      "feeding": "A micro-predator that hunts copepods, amphipods and other tiny crustaceans on rock and sand throughout the day. Some fish learn to take thawed frozen mysis, brine shrimp and other small frozen foods, but many never do, so do not count on it. Offer small portions three to five times a day near where it hunts, alongside the natural pod supply or live copepods and enriched brine shrimp.",
+      "behaviour": "Peaceful toward other fish, invertebrates and corals. Adults are nearly always seen in pairs, and partners stay together. The male broods the eggs, and the young are on their own from the moment they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cachimbo-cara-de-dragão"
+      ],
+      "summary": "Peixes-cachimbo Corythoichthys: caçadores lentos que vivem em casal e catam pequenos crustáceos nas rochas. Exigem aquário grande, maduro e cheio de copépodes.",
+      "description": "Os casais desses peixes-cachimbo têm um encontro marcado todos os dias. Numa sequência filmada para a série Blue Planet, da BBC, a fêmea deixa o lugar onde dormiu ao nascer do sol e nada até o parceiro para cerca de dez minutos de natação lado a lado que mantêm o casal unido, e o FishBase registra o gênero como monogâmico, com casais que dividem uma área de vida em vez de defender um território. Depois da desova, o macho carrega os ovos na parte de baixo do corpo até os filhotes nascerem. Corythoichthys tem 13 espécies aceitas no WoRMS, do mar Vermelho e da África Oriental por todo o Indo-Pacífico, quase sempre em areia, cascalho e coral rasos de planícies recifais e lagoas. Os aquaristas gostam deles como caçadores quietos e inofensivos, que passam o dia percorrendo as rochas devagar e sugando minúsculos crustáceos um a um. Os peixes vendidos como dragonface pipefish costumam ser identificados como Corythoichthys haematopterus ou Corythoichthys intestinalis, duas espécies fáceis de confundir, por isso esta página trata do gênero como um todo.",
+      "care": "Para aquaristas experientes com um aquário reef grande e maduro, de pelo menos 200 litros, que mantenha há meses uma população farta de copépodes e anfípodes; um refúgio que solte esses bichinhos no aquário ajuda muito. Todos os exemplares à venda são capturados na natureza. O problema mais comum é a fome lenta: o peixe parece bem por semanas enquanto come mais do que o aquário consegue repor. Mantenha um exemplar ou um casal, só com companheiros calmos e lentos. Mandarins, blênios-scooter e outros caçadores de copépodes disputam a mesma comida, e peixes agitados o impedem de comer.",
+      "feeding": "Um micropredador que caça copépodes, anfípodes e outros crustáceos minúsculos nas rochas e na areia ao longo do dia. Alguns aprendem a comer mysis, artêmia e outros congelados pequenos descongelados, mas muitos nunca aceitam, então não conte com isso. Ofereça porções pequenas de três a cinco vezes por dia perto de onde ele caça, além da população natural de copépodes ou de copépodes vivos e artêmia enriquecida.",
+      "behaviour": "Pacífico com outros peixes, invertebrados e corais. Os adultos quase sempre aparecem em casal, e os parceiros ficam juntos. O macho incuba os ovos, e os filhotes ficam por conta própria desde que nascem."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
