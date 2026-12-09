@@ -85,5 +85,25 @@
       "behaviour": "Pacífico com outros peixes, mas defende a toca contra outros da mesma espécie e outros basslets. Fica perto das rochas e passa boa parte do dia fora de vista, aparecendo mais à medida que ganha confiança. Na natureza, o casal faz a corte nadando lado a lado; não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "liopropoma-carmabi-hero-01",
+      "role": "hero",
+      "file": "media/liopropoma-carmabi/hero-01-9847f7d3.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Candy Basslet swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Candy basslet nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
