@@ -1,0 +1,103 @@
+{
+  "id": "echidna-catenata",
+  "profile": "curated",
+  "scientific_name": "Echidna catenata",
+  "authority": "(Bloch, 1795)",
+  "rank": "species",
+  "worms_aphia_id": 278676,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Chain Eel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chain Moray Eel",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chainlink Moray Eel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Chained Moray",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Echidna"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 470,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chain Moray"
+      ],
+      "summary": "An Atlantic moray that hunts crabs even out of the water at low tide; a crustacean specialist that can be slow to accept dead food.",
+      "description": "Chain morays hunt crabs in tide pools and on reef exposed at low tide: they can stay out of the water for up to half an hour and strike from 5 to 10 cm away with the body partly or wholly in air. Crabs are the mainstay of the diet: small ones are swallowed whole, larger ones torn apart, and the blunt teeth are suited to crushing shells. Shrimps, worms, octopuses and small fish are eaten too. It lives on reefs and rocky shores in clear water, usually within 2 metres of the surface and rarely below 12 metres, from Bermuda, Florida and the Bahamas through the Caribbean to Brazil, and on Atlantic islands such as Cape Verde and Ascension. For aquarists it is a crustacean hunter that rests in a crevice by day and becomes active at night.",
+      "care": "Suits a keeper with some experience who can supply crustacean prey while it settles. An adult needs about 470 litres with plenty of caves and crevices among stable rock. Every specimen sold is wild-collected. Most reach about 40 to 50 cm, but the species can grow to 165 cm in the wild, so plan the tank for a large eel. Fit a tight lid and close all gaps: this moray leaves the water to hunt in nature and will crawl out of an open tank. A frequent problem is a new eel that refuses dead food; offer live shrimps or small crabs first and wean it slowly. Keep one per tank.",
+      "feeding": "A crab eater by nature. Start a new eel on live grass shrimp, ghost shrimp or small crabs, then move it on to thawed shrimp, krill, crab meat and pieces of fish offered on a feeding stick or long tongs. Two or three meals a week are enough for an adult. It strikes at anything moving close to its den, so never feed it by hand: the bite is not venomous but infects easily.",
+      "behaviour": "Solitary and mainly nocturnal. By day it rests in a hole with the head out, opening and closing its mouth to move water over the gills; this is breathing, not a threat. At night it searches crevices for crabs and shrimps. Corals are safe, but crabs, shrimps and small fish are prey. Breeding in aquariums is not known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia catenata"
+      ],
+      "summary": "Moreia do Atlântico que caça caranguejos até fora d'água na maré baixa; especialista em crustáceos que pode demorar a aceitar comida morta.",
+      "description": "Essa moreia caça caranguejos em poças de maré e no recife exposto na maré baixa: aguenta até meia hora fora d'água e dá o bote a 5 a 10 cm de distância, com o corpo parcial ou totalmente fora d'água. Caranguejos são a base da dieta: os pequenos são engolidos inteiros, os maiores são despedaçados, e os dentes rombudos servem para quebrar cascas. Também come camarões, vermes, polvos e peixes pequenos. Vive em recifes e costões rochosos de água clara, em geral a até 2 metros da superfície e raramente abaixo de 12 metros, das Bermudas, da Flórida e das Bahamas, pelo Caribe, até o Brasil, e em ilhas do Atlântico como Cabo Verde e Ascensão. Para o aquarista é uma caçadora de crustáceos que descansa numa fresta de dia e fica ativa à noite.",
+      "care": "Serve para quem já tem alguma experiência e consegue oferecer crustáceos vivos enquanto ela se adapta. Um adulto precisa de uns 470 litros, com muitas tocas e frestas entre rochas firmes. Todos os exemplares à venda são selvagens. A maioria chega a uns 40 a 50 cm, mas a espécie pode alcançar 165 cm na natureza, então planeje o aquário para uma moreia grande. Use tampa bem fechada e vede todas as frestas: na natureza ela sai da água para caçar e vai rastejar para fora de um aquário aberto. Um problema frequente é um exemplar novo recusar comida morta; ofereça primeiro camarões ou caranguejos pequenos vivos e faça a transição aos poucos. Mantenha uma por aquário.",
+      "feeding": "Comedora de caranguejos por natureza. Comece com camarões vivos (de água doce ou fantasma) ou caranguejos pequenos, depois passe para camarão, krill, carne de caranguejo e pedaços de peixe descongelados, oferecidos num palito de alimentação ou com pinça longa. Duas ou três refeições por semana bastam para um adulto. Ela ataca qualquer coisa que se mexa perto da toca, então nunca alimente com a mão: a mordida não tem veneno, mas infecciona fácil.",
+      "behaviour": "Solitária e principalmente noturna. De dia fica num buraco com a cabeça para fora, abrindo e fechando a boca para passar água pelas brânquias; isso é respiração, não ameaça. À noite vasculha as frestas atrás de caranguejos e camarões. Corais estão seguros, mas caranguejos, camarões e peixes pequenos são presas. Não há registro de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

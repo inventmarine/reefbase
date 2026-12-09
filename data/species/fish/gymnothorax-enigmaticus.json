@@ -1,0 +1,100 @@
+{
+  "id": "gymnothorax-enigmaticus",
+  "profile": "curated",
+  "scientific_name": "Gymnothorax enigmaticus",
+  "authority": "McCosker & Randall, 1982",
+  "rank": "species",
+  "worms_aphia_id": 217487,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Enigmatic Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tiger Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "シマウツボ",
+      "lang": "ja",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gymnothorax"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Enigmatic Moray Eel"
+      ],
+      "summary": "A shallow-water Indo-Pacific moray, often mixed up with the banded Rüppell's moray, that needs caves, a sealed lid and tankmates too big to eat.",
+      "description": "Its scientific name means enigmatic, and telling it apart is the first challenge: it is easily confused with Rüppell's moray, a close relative that is also sold as the banded moray, and it was described as a species only in 1982. It is a fish of the very shallow reef. Adults live on coastal and intertidal reefs, juveniles in lagoons, and unlike many morays it is sometimes out and about in daylight. It ranges from the Red Sea, East Africa and the Gulf of Aden across the Indian Ocean and the western Pacific to the Tuamotu Islands, north to the Ryukyu Islands and south to Australia, but it is relatively uncommon. For keepers it is a medium-sized moray suited to a predator or fish-only tank or a reef without small fish and shrimp.",
+      "care": "For an experienced keeper with a tank of at least 400 litres, long rather than tall, with firm rockwork, several caves or pipes and a cover with every gap closed. Every specimen sold is wild-collected. The most frequent losses come from escapes through openings around equipment. Keep one moray per tank, with fish it cannot swallow; small fish, ornamental shrimp and crabs are prey, while corals are not touched. Feed with tongs: its bite is not venomous but cuts and infects easily.",
+      "feeding": "A carnivore. Feed thawed pieces of marine fish, shrimp, squid and mussel from tongs, holding the food near its head so it can smell it. Adults do well on two or three meals a week, young ones on more frequent smaller meals. New arrivals may need some quiet days before they feed.",
+      "behaviour": "Solitary. It keeps a home cave and watches from the entrance, sometimes leaving it by day. It leaves alone fish too large to swallow but lunges at food and at hands near its cave. More than one moray in a tank leads to fights over shelter. No captive breeding is known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia enigmaticus"
+      ],
+      "summary": "Moreia de águas rasas do Indo-Pacífico, muitas vezes confundida com a moreia de Rüppell, que precisa de tocas, tampa vedada e companheiros grandes.",
+      "description": "O nome científico quer dizer enigmática, e o primeiro desafio é reconhecê-la: é fácil confundi-la com a moreia de Rüppell, uma parente próxima também vendida como banded moray, e ela só foi descrita como espécie em 1982. É um peixe de recife bem raso. Os adultos vivem em recifes costeiros e entremarés, os jovens em lagunas, e, diferente de muitas moreias, às vezes circula durante o dia. Ocorre do Mar Vermelho, da África Oriental e do Golfo de Áden, passando pelo Oceano Índico e o Pacífico ocidental, até as ilhas Tuamotu, ao norte até as ilhas Ryukyu e ao sul até a Austrália, mas é relativamente incomum. Para o aquarista é uma moreia de porte médio, adequada a um aquário de predadores ou só de peixes, ou a um reef sem peixes pequenos e camarões.",
+      "care": "Para aquaristas experientes com um aquário de pelo menos 400 litros, mais comprido do que alto, com rocha firme, várias tocas ou canos e uma tampa com todas as frestas fechadas. Todos os exemplares à venda são selvagens. As perdas mais frequentes são fugas por aberturas em volta dos equipamentos. Mantenha uma moreia por aquário, com peixes que ela não consiga engolir; peixes pequenos, camarões ornamentais e caranguejos são presas, enquanto os corais não são tocados. Alimente com pinça: a mordida não tem veneno, mas corta e infecciona com facilidade.",
+      "feeding": "Carnívora. Dê pedaços descongelados de peixe marinho, camarão, lula e mexilhão na pinça, segurando a comida perto da cabeça para que ela sinta o cheiro. Adultos vão bem com duas ou três refeições por semana; os jovens, com refeições menores e mais frequentes. Exemplares recém-chegados podem precisar de alguns dias de sossego antes de comer.",
+      "behaviour": "Solitária. Mantém uma toca fixa e observa da entrada, às vezes saindo durante o dia. Deixa em paz os peixes grandes demais para engolir, mas avança na comida e nas mãos perto da toca. Mais de uma moreia no aquário leva a brigas por abrigo. Não se conhece reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
