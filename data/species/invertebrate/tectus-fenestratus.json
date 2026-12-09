@@ -105,5 +105,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Costuma descansar em buracos e fendas da rocha entre uma raspagem e outra."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "tectus-fenestratus-hero-01",
+      "role": "hero",
+      "file": "media/tectus-fenestratus/hero-01-62e864c7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A conical Tectus snail with ridged whorls grazes on pale rock.",
+        "pt-BR": "Um caramujo Tectus de concha cônica com relevos pasta sobre rocha clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

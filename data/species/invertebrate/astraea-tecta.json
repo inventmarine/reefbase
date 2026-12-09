@@ -102,5 +102,25 @@
       "behaviour": "Pacífico e seguro com corais, peixes e outros invertebrados. Sobe pela rocha e pelo vidro e trabalha sobretudo à noite. Pode desovar no aquário, mas os filhotes não são criados em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "astraea-tecta-hero-01",
+      "role": "hero",
+      "file": "media/astraea-tecta/hero-01-1e1aa952.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A West Indian starsnail with a pale rough cone clings to reef rock.",
+        "pt-BR": "Um caramujo-estrela-do-Caribe de concha cônica e áspera se prende à rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

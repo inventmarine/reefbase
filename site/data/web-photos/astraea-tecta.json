@@ -1,0 +1,38 @@
+{
+ "species_id": "astraea-tecta",
+ "source": "google_images",
+ "query": "Lithopoma tectum West Indian starsnail",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://ts4.mm.bing.net/th?id=OIP.dpNglq0xrKdNrSiKJ30yqgHaFj&pid=15.1",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://reefguide.org/pix/starsnail2.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://reefguide.org/carib/pixhtml/starsnail2.html",
+   "site": "reefguide.org",
+   "title": "West Indian Starsnail - Lithopoma tectum - British Virgin Islands ..."
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://ts1.mm.bing.net/th?id=OIP.I5xztI_CneqifhgV3LmaeAHaFj&pid=15.1",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/155068235/medium.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://www.inaturalist.org/taxa/430087-Lithopoma-tectum",
+   "site": "inaturalist.org",
+   "title": "West Indian Starsnail (Lithopoma tectum) · iNaturalist"
+  }
+ ]
+}

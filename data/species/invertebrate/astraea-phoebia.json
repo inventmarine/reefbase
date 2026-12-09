@@ -96,5 +96,25 @@
       "behaviour": "Pacífico com corais, peixes e outros invertebrados. Pasta na rocha e no vidro, principalmente à noite. Não é criado em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "astraea-phoebia-hero-01",
+      "role": "hero",
+      "file": "media/astraea-phoebia/hero-01-ab7d9989.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A longspine star snail has pointed projections around the edge of its pale shell.",
+        "pt-BR": "Um caramujo-estrela apresenta pontas ao redor da borda da concha clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
