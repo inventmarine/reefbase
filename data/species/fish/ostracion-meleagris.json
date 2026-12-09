@@ -109,5 +109,25 @@
       "behaviour": "Pacífico com peixes de outras famílias, aos quais quase não reage. Os machos não aceitam outros machos da espécie, e dois peixes-cofre no mesmo aquário costumam dar problema, tanto pelas brigas quanto pela toxina. Belisca vermes tubícolas, esponjas e pequenos invertebrados na rocha e pode mordiscar corais carnosos ou o manto de tridacnas, embora a maioria ignore os corais duros. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "ostracion-meleagris-hero-01",
+      "role": "hero",
+      "file": "media/ostracion-meleagris/hero-01-01c03d5e.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female spotted boxfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de peixe-cofre-pintado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
