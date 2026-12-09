@@ -1,0 +1,109 @@
+{
+  "id": "tectus-fenestratus",
+  "profile": "curated",
+  "scientific_name": "Tectus fenestratus",
+  "authority": "(Gmelin, 1791)",
+  "rank": "species",
+  "family": "Tegulidae",
+  "other_names": [
+    {
+      "name": "False Trochus Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Top Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pyramid Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Fenestrate Top Shell",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Latticed Top Shell",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 567234,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Tectus"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "indo_pacific",
+    "south_china_sea",
+    "coral_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Turban Snail"
+      ],
+      "summary": "Western Pacific top snail sold as turban or false trochus snail. A hardy grazer of film and short hair algae on rock and glass. Reef safe.",
+      "description": "Shops sell this grazer as turban snail, top snail or false trochus, and the last name fits: although it is often taken for a trochus, WoRMS places the genus Tectus in its own family, Tegulidae, apart from the true Trochus snails. In the wild it lives on reefs from Indo-China and Indonesia through the western and central Pacific to New Caledonia and northern Australia, hiding by day in holes and cracks in the reef rock. Its shell is variable in shape and is often overgrown with algae in the wild. Reef keepers value it as a steady grazer of live rock and glass that stays small enough not to move rockwork. It is commonly confused with the trochus snails, such as Trochus maculatus, and with the turbo snails.",
+      "care": "Suits beginners with an established reef or marine tank of 60 litres or more and plenty of live rock to graze. Every specimen sold is wild-collected. Acclimate it slowly by drip, keep calcium and alkalinity in the normal reef range so the shell can grow, and never use copper. The thing that most often goes wrong is starvation once the algae it was bought to clear are gone. Several can share a tank, in proportion to the algae available.",
+      "feeding": "Grazes film algae, diatoms and short filamentous algae from rock and glass. When natural growth runs low, feed a piece of nori or an algae wafer a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It often rests in holes and crevices of the rock between grazing trips."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Turban Snail"
+      ],
+      "summary": "Caramujo do Pacífico ocidental vendido como turban ou falso trochus. Raspador resistente de filme e algas curtas em rocha e vidro. Seguro para recife.",
+      "description": "As lojas vendem este raspador como turban snail, top snail ou falso trochus, e o último nome tem razão de ser: embora seja confundido com um Trochus, o WoRMS coloca o gênero Tectus numa família própria, Tegulidae, separada dos Trochus verdadeiros. Na natureza vive nos recifes desde a Indochina e a Indonésia, pelo Pacífico ocidental e central, até a Nova Caledônia e o norte da Austrália, abrigado em buracos e fendas do recife. A concha varia de forma e, na natureza, costuma estar coberta de algas. Os aquaristas o valorizam como um raspador constante de rocha viva e vidro, pequeno o bastante para não mover as rochas. É confundido com os Trochus, como Trochus maculatus, e com os caramujos Turbo.",
+      "care": "Serve para iniciantes com aquário marinho ou de recife estabelecido de 60 litros ou mais e bastante rocha viva para raspar. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento, mantenha cálcio e alcalinidade na faixa normal de recife para a concha crescer e nunca use cobre. O problema mais comum é passar fome depois que as algas que ele veio limpar acabam. Vários podem dividir o aquário, de acordo com a quantidade de algas.",
+      "feeding": "Raspa filme de algas, diatomáceas e algas filamentosas curtas da rocha e do vidro. Quando o crescimento natural diminui, ofereça um pedaço de nori ou uma pastilha de algas algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Costuma descansar em buracos e fendas da rocha entre uma raspagem e outra."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

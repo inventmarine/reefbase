@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com a maioria dos peixes, mas defende o seu poleiro e o seu buraco e persegue outros blênios e peixes de formato parecido. Pode beliscar o tecido de corais duros de pólipo pequeno. Como outros Salarias, forma casais e põe ovos adesivos em superfícies duras; as larvas vivem no plâncton."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "salarias-segmentatus-hero-01",
+      "role": "hero",
+      "file": "media/salarias-segmentatus/hero-01-23ff17dd.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Segmented Sailfin Blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio segmentado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

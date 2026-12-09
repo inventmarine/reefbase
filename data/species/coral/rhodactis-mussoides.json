@@ -1,0 +1,123 @@
+{
+  "id": "rhodactis-mussoides",
+  "profile": "curated",
+  "scientific_name": "Platyzoanthus mussoides",
+  "authority": "Saville-Kent, 1893",
+  "rank": "species",
+  "synonyms": [
+    "Rhodactis mussoides"
+  ],
+  "family": "Discosomidae",
+  "worms_aphia_id": 290775,
+  "other_names": [
+    {
+      "name": "Elephant Ear Mushroom Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Rhodactis mussoides",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Orelha-de-elefante",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Corallimorpharia",
+    "genus": "Platyzoanthus"
+  },
+  "group": "coral",
+  "subgroup": "mushroom",
+  "native_range": [
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 25,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 30,
+      "max": 100
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "solitary"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Elephant Ear Mushroom"
+      ],
+      "summary": "Large, single-polyp mushroom coral with a wavy, leathery disc. Undemanding under low light and gentle flow, but it needs room to spread.",
+      "description": "A mushroom coral whose single disc carries several mouths instead of the usual one. Saville-Kent described it in 1893 from Australian waters as Platyzoanthus mussoides. It was later moved to Rhodactis, and the trade still sells it as Rhodactis mussoides, but WoRMS has returned it to Platyzoanthus. Like other corallimorphs it builds no skeleton, although its internal anatomy is that of a stony coral. It is one of the larger mushrooms kept in reef tanks and keeps growing for years after it settles. Symbiotic algae (zooxanthellae) in its tissue supply most of its food, and it can also take up bacteria and fine particles. It is commonly confused with the Giant Cup Mushroom, Amplexidiscus fenestrafer, which shares the elephant ear name.",
+      "care": "Easy to keep, but plan for its adult size: a tank of 100 litres or more, and a spot low on the rock or on the sand with about 15 cm of clear space around it. Every specimen sold is wild-collected. Low to moderate light, about 30 to 100 PAR, and gentle flow suit it. Bright light and strong flow are the usual mistakes: the disc stays folded and small. Once settled, avoid moving the rock it sits on.",
+      "feeding": "It gets most of its energy from its symbiotic algae and needs no feeding. A small piece of mysis or a fine coral food placed on the disc now and then is taken readily and helps growth.",
+      "behaviour": "Semi-aggressive towards corals: its disc stings what it touches, and a large specimen can shade the corals below it. It does not bother fish or mobile invertebrates. It multiplies slowly by splitting lengthwise into two polyps.",
+      "colour": "Broad brown, tan or green disc with a wavy, leathery surface and several mouths; little fluorescence."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cogumelo orelha-de-elefante"
+      ],
+      "summary": "Cogumelo grande de pólipo único, com disco ondulado e de textura de couro. Pouco exigente com luz e fluxo baixos, mas precisa de espaço.",
+      "description": "Um cogumelo cujo disco único tem várias bocas em vez de uma só. Saville-Kent o descreveu em 1893, de águas australianas, como Platyzoanthus mussoides. Depois foi transferido para Rhodactis, e o comércio ainda o vende como Rhodactis mussoides, mas o WoRMS o devolveu a Platyzoanthus. Como os outros corallimorpharia, não forma esqueleto, embora a anatomia interna seja a de um coral duro. É um dos cogumelos maiores mantidos em aquário e continua crescendo por anos depois de se fixar. Algas simbiontes (zooxantelas) nos tecidos fornecem a maior parte do alimento, e ele também absorve bactérias e partículas finas. É confundido com o cogumelo gigante Amplexidiscus fenestrafer, que também é chamado de orelha-de-elefante.",
+      "care": "Fácil de manter, mas pense no tamanho adulto: aquário a partir de 100 litros e um lugar baixo na rocha ou na areia com uns 15 cm livres em volta. Todo exemplar à venda é coletado na natureza. Luz de baixa a moderada, cerca de 30 a 100 de PAR, e fluxo suave são o ideal. Luz forte e fluxo forte são os erros mais comuns: o disco fica fechado e pequeno. Depois que ele se fixar, evite mudar a rocha de lugar.",
+      "feeding": "Tira a maior parte da energia das algas simbiontes e não precisa ser alimentado. Um pedacinho de mysis ou um alimento fino para corais sobre o disco de vez em quando é bem aceito e ajuda no crescimento.",
+      "behaviour": "Semiagressivo com corais: o disco queima o que encosta, e um exemplar grande pode sombrear os corais abaixo dele. Não incomoda peixes nem invertebrados móveis. Multiplica-se devagar, dividindo-se ao comprido em dois pólipos.",
+      "colour": "Disco largo marrom, bege ou verde, ondulado e com textura de couro, com várias bocas; pouca fluorescência."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

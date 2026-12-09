@@ -1,0 +1,102 @@
+{
+  "id": "amblycirrhites-pinos",
+  "profile": "curated",
+  "scientific_name": "Amblycirrhitus pinos",
+  "authority": "(Mowbray, 1927)",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 277569,
+  "synonyms": [
+    "Amblycirrhites pinos"
+  ],
+  "other_names": [
+    {
+      "name": "Caribbean Redspotted Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Granny Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Amblycirrhitus"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 9.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Redspotted Hawkfish"
+      ],
+      "summary": "The hawkfish of the Caribbean: a small, hardy crevice-dweller that leaves corals alone but hunts small shrimp.",
+      "description": "Hawkfish are almost all Indo-Pacific fish; this is the only one found in the western Atlantic. It ranges from southern Florida, Texas and the Bahamas through the Caribbean Sea and south along Brazil to Rio de Janeiro, so it is a natural choice for a Caribbean biotope tank. On the reef it is found in rocky areas and rubble, often tucked into crevices and shallow caves, and it usually rests on the bottom rather than on a high perch. Its natural food is small crustaceans, copepods, shrimp and crab larvae, and small worms. Reef keepers value it as a small, tough predator that ignores corals. It is often still sold under the misspelt name \"Amblycirrhites\"; the genus is Amblycirrhitus.",
+      "care": "Suits a beginner with a reef or fish-only tank of 110 litres or more and plenty of rockwork with caves and ledges. All fish on sale are wild-caught. Keep one per tank; it does not tolerate other hawkfish. The thing that most often goes wrong is a jump, so a tight lid or mesh cover is needed. Small ornamental shrimp are at risk, and very small bottom-dwelling fish may be hunted. Larger hawkfish from the Indo-Pacific will bully it.",
+      "feeding": "A carnivore of small crustaceans. Offer thawed frozen mysis, brine shrimp and finely chopped seafood once or twice a day. Most fish also learn to take pellets. Let some food sink near its cave, since it prefers to feed close to cover.",
+      "behaviour": "Territorial with other bottom-dwelling fish of its size and with other hawkfish, and otherwise calm with larger tankmates. It spawns in open water, releasing eggs that drift with the plankton. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão redspotted"
+      ],
+      "summary": "O peixe-falcão do Caribe e da costa brasileira: pequeno, resistente, vive nas frestas, não mexe nos corais e caça camarões pequenos.",
+      "description": "Quase todos os peixes-falcão são do Indo-Pacífico; este é o único que ocorre no Atlântico ocidental. Ocorre do sul da Flórida, Texas e Bahamas, por todo o Mar do Caribe e ao longo da costa do Brasil até o Rio de Janeiro, então é uma escolha natural para um aquário biótopo caribenho ou do nosso litoral. No recife fica em áreas de rocha e cascalho, muitas vezes enfiado em frestas e pequenas tocas, e costuma descansar no fundo em vez de num poleiro alto. Na natureza come pequenos crustáceos, copépodes, larvas de camarão e de caranguejo, e pequenos vermes. O aquarista gosta dele por ser um predador pequeno e resistente que ignora os corais. Ainda é vendido com o nome escrito errado, \"Amblycirrhites\"; o gênero correto é Amblycirrhitus.",
+      "care": "Serve para iniciantes com aquário reef ou só de peixes a partir de 110 litros, com bastante rocha, tocas e saliências. Todos os exemplares à venda são selvagens. Mantenha um por aquário; não tolera outros peixes-falcão. O problema mais comum é o salto, então use tampa bem fechada ou tela. Camarões ornamentais pequenos correm risco, e peixes de fundo muito pequenos podem ser caçados. Peixes-falcão maiores do Indo-Pacífico vão persegui-lo.",
+      "feeding": "Carnívoro de pequenos crustáceos. Ofereça mysis, artêmia e frutos do mar bem picados, congelados e descongelados, uma ou duas vezes por dia. A maioria aprende a comer ração também. Deixe parte da comida afundar perto da toca, pois ele prefere comer perto de abrigo.",
+      "behaviour": "Territorial com outros peixes de fundo do seu tamanho e com outros peixes-falcão; tranquilo com companheiros maiores. Desova na coluna d'água, e os ovos seguem com o plâncton. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

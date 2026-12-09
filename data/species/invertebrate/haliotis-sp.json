@@ -1,0 +1,89 @@
+{
+  "id": "haliotis-sp",
+  "profile": "curated",
+  "scientific_name": "Haliotis sp.",
+  "authority": "Linnaeus, 1758",
+  "rank": "genus",
+  "family": "Haliotidae",
+  "other_names": [
+    {
+      "name": "Abalone Snail",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 138050,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Lepetellida",
+    "genus": "Haliotis"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tropical Abalone"
+      ],
+      "summary": "Tropical abalone sold without a species name: large, careful night grazers for mature reefs with plenty of algae.",
+      "description": "This record covers abalone sold only under the genus name. Abalone breathe and release waste through a row of holes in the shell. Most species live in cool temperate seas and are fished and farmed for food; the few sold for reef tanks are tropical Indo-Pacific species, and many are hatchery-raised, such as the donkey's ear abalone, Haliotis asinina, and its hybrids with Haliotis squamata. In the tank they behave like a very large Stomatella: they hide in the rock by day and come out at night to graze algae from rock and glass, holding on tightly even in strong flow. They are commonly confused with Stomatella snails.",
+      "care": "For a mature reef of at least 100 litres with good water movement, steady algae growth, low nitrate and no copper. Many hobby specimens are aquacultured. Never buy abalone from a seafood market for a reef tank: they are cold-water species and die within days in tropical water. Starvation is the usual cause of death, followed by injuries from pulling an animal off the rock; slide a card under the front edge instead.",
+      "feeding": "Grazes microalgae and film algae, mostly at night. Feed nori or spirulina tablets when the rock is grazed clean.",
+      "behaviour": "Peaceful toward corals, fish and other invertebrates. Shy by day, active at night. Not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Abalone Tropical"
+      ],
+      "summary": "Abalones tropicais vendidos sem nome de espécie: pastadores noturnos grandes e cuidadosos para recifes maduros com bastante alga.",
+      "description": "Este registro cobre os abalones vendidos só pelo nome do gênero. Os abalones respiram e eliminam resíduos por uma fileira de furos na concha. A maioria das espécies vive em mares temperados frios e é pescada e cultivada para alimentação; as poucas vendidas para aquários de recife são tropicais do Indo-Pacífico, e muitas vêm de cultivo, como Haliotis asinina e seus híbridos com Haliotis squamata. No aquário se comportam como um Stomatella muito grande: escondem-se na rocha de dia e saem à noite para pastar algas da rocha e do vidro, segurando firme mesmo com fluxo forte. São confundidos com caramujos Stomatella.",
+      "care": "Para recife maduro de pelo menos 100 litros, com boa circulação, crescimento constante de algas, nitrato baixo e nada de cobre. Muitos exemplares do hobby são de cultivo. Nunca compre abalone de peixaria para o aquário: são espécies de água fria e morrem em poucos dias na água tropical. A fome é a causa de morte mais comum, seguida de ferimentos ao arrancá-los da rocha; passe um cartão por baixo da borda da frente em vez de puxar.",
+      "feeding": "Pastam microalgas e película de algas, principalmente à noite. Ofereça nori ou pastilhas de spirulina quando a rocha estiver limpa.",
+      "behaviour": "Pacíficos com corais, peixes e outros invertebrados. Tímidos de dia, ativos à noite. Não são reproduzidos em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
