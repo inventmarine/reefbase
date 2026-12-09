@@ -61,7 +61,7 @@ browse by.
 
 | group | subgroups (initial) |
 |---|---|
-| `fish` | angelfish, dwarf_angelfish, anthias, basslet, blenny, butterflyfish, cardinalfish, clownfish, damselfish, dottyback, dragonet, eel, filefish, frogfish, goby, grouper, hawkfish, hogfish, jawfish, lionfish, puffer, rabbitfish, seahorse_pipefish, shark_ray, tang, triggerfish, wrasse, other |
+| `fish` | angelfish, dwarf_angelfish, anthias, basslet, blenny, butterflyfish, cardinalfish, clownfish, damselfish, dottyback, dragonet, eel, filefish, frogfish, goby, grouper, hawkfish, hogfish, jawfish, lionfish, scorpionfish, puffer, rabbitfish, seahorse_pipefish, shark_ray, tang, triggerfish, wrasse, other |
 | `coral` | sps, lps, soft, zoanthid_palythoa, mushroom, gorgonian, non_photosynthetic, other |
 | `anemone` | host_anemone, rock_anemone, other |
 | `invertebrate` | shrimp, crab, snail, starfish, urchin, clam, cucumber, nudibranch_slug, cephalopod, worm, other |

@@ -33,8 +33,8 @@ REEF = {'yes': 'reef safe', 'with_caution': 'reef safe with caution', 'no': 'not
 SUB_NOUN = {'sps': 'SPS coral', 'lps': 'LPS coral', 'soft': 'soft coral', 'zoanthid_palythoa': 'zoanthid', 'mushroom': 'mushroom coral',
             'host_anemone': 'host anemone', 'dwarf_angelfish': 'dwarf angelfish', 'seahorse_pipefish': 'seahorse or pipefish',
             'shark_ray': 'shark or ray', 'nudibranch_slug': 'sea slug', 'other': None}
-# Genera whose subgroup the sources get wrong (they file Ricordea under soft corals).
-SUBGROUP_BY_GENUS = {'Ricordea': 'mushroom'}
+# Genera whose subgroup the sources get wrong (they file Ricordea under soft corals, scorpionfish under lionfish).
+SUBGROUP_BY_GENUS = {'Ricordea': 'mushroom', **{g: 'scorpionfish' for g in ['Synanceia', 'Choridactylus', 'Inimicus', 'Rhinopias', 'Ablabys', 'Sebastapistes', 'Scorpaenopsis', 'Scorpaena', 'Taenianotus', 'Pteroidichthys', 'Parascorpaena']}}
 
 def lo(v): return v['min'] if isinstance(v, dict) else v
 def hi(v): return v['max'] if isinstance(v, dict) else v
