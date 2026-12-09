@@ -37,16 +37,16 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 832,
+      "count": 831,
       "variants": 28,
       "profiles": {
-        "basic": 173,
-        "curated": 659
+        "basic": 93,
+        "curated": 738
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
-        "goby": 65,
+        "goby": 64,
         "other": 59,
         "damselfish": 56,
         "tang": 48,
@@ -61,7 +61,7 @@
         "basslet": 18,
         "cardinalfish": 18,
         "clownfish": 17,
-        "rabbitfish": 17,
+        "rabbitfish": 16,
         "grouper": 15,
         "lionfish": 15,
         "seahorse_pipefish": 15,
@@ -69,7 +69,7 @@
         "hawkfish": 11,
         "filefish": 10,
         "shark_ray": 9,
-        "dragonet": 7,
+        "dragonet": 8,
         "jawfish": 6,
         "frogfish": 5
       }
@@ -79,19 +79,20 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 169,
+      "count": 176,
       "variants": 290,
       "profiles": {
-        "curated": 169
+        "basic": 103,
+        "curated": 73
       },
       "subgroups": {
-        "sps": 64,
-        "lps": 61,
-        "soft": 20,
-        "non_photosynthetic": 9,
-        "mushroom": 8,
+        "sps": 61,
+        "lps": 56,
+        "soft": 25,
+        "other": 20,
+        "non_photosynthetic": 5,
+        "mushroom": 4,
         "zoanthid_palythoa": 4,
-        "other": 2,
         "gorgonian": 1
       }
     },
@@ -100,11 +101,11 @@
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
-      "count": 198,
+      "count": 197,
       "variants": 0,
       "profiles": {
-        "basic": 97,
-        "curated": 101
+        "basic": 98,
+        "curated": 99
       },
       "subgroups": {
         "snail": 35,
@@ -120,8 +121,8 @@
         "lobster": 6,
         "worm": 6,
         "cephalopod": 5,
-        "sponge": 5,
         "scallop": 4,
+        "sponge": 4,
         "jellyfish": 3,
         "mantis_shrimp": 3,
         "tunicate": 2,
@@ -162,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1223,
+      "count": 1228,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 174,
+      "count": 165,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -178,14 +179,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 736,
+      "count": 778,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 271,
+      "count": 268,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
