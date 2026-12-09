@@ -100,6 +100,25 @@
       "behaviour": "Nadador ativo e constante que ignora a maioria dos companheiros, inclusive outros anjos, fora uma ou outra perseguição a comedores de plâncton pequenos. Machos brigam entre si. Um harém só funciona em aquário muito grande; quando falta o macho, a maior fêmea vira macho."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "genicanthus-lamarck-hero-01",
+      "role": "hero",
+      "file": "media/genicanthus-lamarck/hero-01-d8abdb7d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female Lamarck’s angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anjo lamarck nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
