@@ -1,0 +1,115 @@
+{
+  "id": "scleronephthya-sp",
+  "profile": "curated",
+  "scientific_name": "Scleronephthya sp.",
+  "authority": "Studer, 1887",
+  "rank": "genus",
+  "family": "Nephtheidae",
+  "worms_aphia_id": 205324,
+  "other_names": [
+    {
+      "name": "Flower Tree Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Strawberry Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Scleronephthya"
+  },
+  "group": "coral",
+  "subgroup": "non_photosynthetic",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "orange",
+    "pink",
+    "red"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 0,
+      "max": 50
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Scleronephthya",
+        "Flower Tree Coral"
+      ],
+      "summary": "Orange to pink tree coral without symbiotic algae. It depends entirely on fine food, and most colonies starve in aquariums.",
+      "description": "A soft coral that lives entirely on food from the water. Like its relative Dendronephthya, it has no symbiotic algae, so its colours are its own and light gives it nothing; on Indo-Pacific reefs it grows in shaded, current-swept places such as walls and overhangs. It is sold in the trade as a slightly hardier alternative to Dendronephthya, but in practice it needs the same constant supply of fine food and fails in most aquariums. WoRMS lists nine accepted species, which can only be told apart by their sclerites under a microscope, so colonies are sold under the genus name. It is confused with Dendronephthya, Umbellulifera and Nephthyigorgia.",
+      "care": "For specialists only, ideally in a dedicated non-photosynthetic tank of 200 litres or more with heavy feeding and strong nutrient export. Every specimen sold is wild-collected. Light plays no part in its nutrition; a shaded spot under a ledge keeps algae off its base. It needs moderate to strong, turbulent flow that keeps food in suspension, but not a jet aimed straight at the colony, which keeps it closed. Give it about 10 cm of space. The usual failure is slow starvation over weeks to months: the colony expands less, shrinks and finally melts away.",
+      "feeding": "Feed live or preserved phytoplankton, rotifers, copepod nauplii and fine particulate coral foods several times a day, or continuously with a dosing pump. Large foods such as mysis and pellets are too big for its polyps. Feeding has to continue every day for the life of the colony.",
+      "behaviour": "Peaceful and without sweeper tentacles. The colony swells when it feeds and shrinks when it rests, often on a daily rhythm. It rarely grows in aquariums.",
+      "colour": "Orange, pink, red or yellow stalks and branches, usually all in shades of one colour, with paler or white polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Scleronephthya",
+        "Coral árvore-flor"
+      ],
+      "summary": "Coral árvore laranja a rosa sem algas simbiontes. Depende só de alimento fino, e a maioria das colônias morre de fome no aquário.",
+      "description": "Um coral mole que vive só do alimento da água. Como o parente Dendronephthya, não tem algas simbiontes, então as cores são dele mesmo e a luz não lhe dá nada; nos recifes do Indo-Pacífico cresce em locais sombreados e com correnteza, como paredões e marquises. No comércio é vendido como uma alternativa um pouco mais resistente ao Dendronephthya, mas na prática precisa do mesmo fornecimento constante de alimento fino e fracassa na maioria dos aquários. O WoRMS lista nove espécies aceitas, que só se diferenciam pelos escleritos ao microscópio, por isso as colônias são vendidas pelo nome do gênero. É confundido com Dendronephthya, Umbellulifera e Nephthyigorgia.",
+      "care": "Só para especialistas, de preferência num aquário dedicado a corais não fotossintéticos a partir de 200 litros, com alimentação pesada e boa exportação de nutrientes. Todos os exemplares à venda são coletados na natureza. A luz não participa da nutrição; um local sombreado embaixo de uma laje evita alga na base. Precisa de fluxo moderado a forte e turbulento que mantenha a comida em suspensão, mas não de um jato direto na colônia, que a deixa fechada. Deixe uns 10 cm de espaço. O problema mais comum é a fome lenta ao longo de semanas ou meses: a colônia se expande menos, encolhe e acaba se desfazendo.",
+      "feeding": "Ofereça fitoplâncton vivo ou conservado, rotíferos, náuplios de copépodes e rações finas para corais várias vezes ao dia, ou continuamente com uma bomba dosadora. Alimentos grandes como mysis e ração em grão são grandes demais para os pólipos. A alimentação precisa continuar todos os dias, por toda a vida da colônia.",
+      "behaviour": "Pacífico e sem tentáculos varredores. A colônia incha quando se alimenta e murcha quando descansa, muitas vezes num ritmo diário. Raramente cresce no aquário.",
+      "colour": "Tronco e ramos laranja, rosa, vermelhos ou amarelos, geralmente em tons de uma só cor, com pólipos mais claros ou brancos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

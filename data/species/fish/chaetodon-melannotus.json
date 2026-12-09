@@ -108,6 +108,25 @@
       "behaviour": "Pacífico com os outros peixes e em geral ignorado por eles. Vive sozinho ou em casal, e o casal fica junto e desova na coluna d'água, sem cuidar dos ovos. Dois exemplares sem par podem se perseguir. Come corais moles, pólipos de corais duros, zoantídeos e o manto de tridacnas."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "chaetodon-melannotus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-melannotus/hero-01-8af95873.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blackback Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-de-dorso-negro nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

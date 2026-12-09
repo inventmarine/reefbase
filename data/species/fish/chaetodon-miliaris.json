@@ -97,5 +97,25 @@
       "behaviour": "Pacífico e sociável. Na natureza forma cardumes e agregações para comer, sem defender território, então vários podem dividir um aquário grande se entrarem juntos. Ameaça menos os corais que a maioria dos Chaetodon, mas ainda pode beliscar corais moles, zoantídeos e vermes-espanador; coloque-o num recife com cautela e observe."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-miliaris-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-miliaris/hero-01-16bc39e1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Lemon Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-limão nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

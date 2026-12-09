@@ -1,0 +1,142 @@
+{
+  "id": "porites-sp",
+  "profile": "curated",
+  "scientific_name": "Porites sp.",
+  "authority": "Link, 1807",
+  "rank": "genus",
+  "family": "Poritidae",
+  "worms_aphia_id": 206485,
+  "other_names": [
+    {
+      "name": "Jewel Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Finger Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hump Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Porites"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific",
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "yellow",
+    "brown",
+    "green",
+    "cream",
+    "blue",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "phyto",
+        "rotifers"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "encrusting",
+      "branching",
+      "massive"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Porites"
+      ],
+      "summary": "Reef-building stony corals with tiny fuzzy polyps, kept as encrusting or finger-shaped aquacultured frags. Slow growing; needs stable water and strong light.",
+      "description": "Massive Porites heads are among the oldest living things on a reef: a colony on the Great Barrier Reef was estimated at about 700 years old, growing roughly 1 cm a year. Because their skeletons lay down yearly bands, cores drilled from them are used to reconstruct past sea temperatures. On shallow reef flats they form microatolls, flat-topped rings that record old sea levels. The genus is one of the main reef builders worldwide, in the Indo-Pacific, the eastern Pacific and the Atlantic, including Brazil. Its colonies are often studded with Christmas tree worms, and rocks of wild Porites carrying the worms are sold for their sake. In reef tanks, aquacultured encrusting and finger-shaped strains in yellow, blue, green and purple are kept for their colour and their velvety look when the tiny polyps are open. It is commonly confused with Montipora, Goniopora and Stylocoeniella.",
+      "care": "Suits a keeper who already keeps stony corals in a mature, stable tank of 100 litres or more. Aquacultured frags adapt far better than wild colonies; wild Christmas tree worm rocks are much harder to keep, because both the worms and the coral need regular feeding. Give moderate to strong light, about 150 to 350 PAR, and strong, changing flow. Keep calcium, alkalinity and magnesium steady and nutrients low but not at zero. Place it in the middle or upper rockwork with about 10 cm to neighbours. Growth is slow, so tissue lost to a stinging neighbour or an alkalinity swing takes a long time to grow back. Some Atlantic species occur in Brazil, where collecting wild coral is banned.",
+      "feeding": "Its symbiotic algae supply most of its energy. The tiny polyps can take very fine foods, so small amounts of phytoplankton, rotifers or fine coral food a few times a week are enough.",
+      "behaviour": "Peaceful, with very short polyps and no sweeper tentacles, so it can sit closer to other peaceful corals than most. In aquariums encrusting strains spread over the rock first and then send up bumps or fingers; they are propagated by cutting the colony into frags.",
+      "colour": "Wild colonies mostly cream, yellow-brown or green; aquarium strains yellow, sky blue, green or purple, often with contrasting red, pink or yellow polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Porites"
+      ],
+      "summary": "Corais construtores de recife com pólipos minúsculos e felpudos, mantidos em frags incrustantes ou em dedos. Crescem devagar; pedem água estável e luz forte.",
+      "description": "As cabeças maciças de Porites estão entre os seres vivos mais antigos de um recife: uma colônia na Grande Barreira de Corais foi estimada em cerca de 700 anos, crescendo mais ou menos 1 cm por ano. Como o esqueleto forma faixas anuais, testemunhos perfurados nele são usados para reconstruir temperaturas do mar do passado. Em planícies recifais rasas, formam microatóis, anéis de topo achatado que registram antigos níveis do mar. O gênero é um dos principais construtores de recife do mundo, no Indo-Pacífico, no Pacífico oriental e no Atlântico, inclusive no Brasil. As colônias costumam estar cheias de vermes árvore-de-natal, e rochas de Porites selvagem com esses vermes são vendidas por causa deles. No aquário marinho, linhagens de aquicultura incrustantes ou em dedos, amarelas, azuis, verdes e roxas, são mantidas pela cor e pelo aspecto aveludado quando os pólipos minúsculos estão abertos. É confundido com Montipora, Goniopora e Stylocoeniella.",
+      "care": "Indicado para quem já mantém corais duros em um aquário maduro e estável, a partir de 100 litros. Frags de aquicultura se adaptam muito melhor que colônias selvagens; rochas selvagens com vermes árvore-de-natal são bem mais difíceis, porque tanto os vermes quanto o coral precisam de alimentação regular. Ofereça luz de moderada a forte, por volta de 150 a 350 de PAR, e fluxo forte e variado. Mantenha cálcio, alcalinidade e magnésio estáveis e nutrientes baixos, mas não zerados. Posicione no meio ou no alto da rocha, com uns 10 cm até os vizinhos. O crescimento é lento, então tecido perdido para um vizinho que queima ou para uma oscilação de alcalinidade demora muito a voltar. Algumas espécies do Atlântico ocorrem no Brasil, onde a coleta de corais na natureza é proibida.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia. Os pólipos minúsculos aceitam alimentos muito finos, então pequenas doses de fitoplâncton, rotíferos ou alimento fino para corais algumas vezes por semana bastam.",
+      "behaviour": "Pacífico, com pólipos muito curtos e sem tentáculos varredores, por isso pode ficar mais perto de outros corais pacíficos que a maioria. No aquário, as linhagens incrustantes cobrem a rocha primeiro e depois formam calombos ou dedos; são propagadas cortando a colônia em frags.",
+      "colour": "Selvagens creme, amarelo-amarronzadas ou verdes; linhagens de aquário amarelas, azul-céu, verdes ou roxas, com pólipos vermelhos, rosa ou amarelos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

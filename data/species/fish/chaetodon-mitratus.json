@@ -95,5 +95,25 @@
       "behaviour": "Pacífico e um pouco tímido, melhor com colegas tranquilos. Na natureza aparece em pequenos grupos e casais. Como come plâncton e pequenos invertebrados em vez de coral, oferece menos risco num recife que a maioria dos peixes-borboleta, mas ainda pode beliscar corais moles, zoantídeos e vermes tubícolas; coloque-o com cautela."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-mitratus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-mitratus/hero-01-ac857215.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Mitratus Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-indiano nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

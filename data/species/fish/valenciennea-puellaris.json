@@ -108,5 +108,25 @@
       "behaviour": "Pacífico com outros peixes e seguro com corais e invertebrados, mas joga areia sobre corais apoiados no fundo e pode descalçar rochas soltas. Casais ficam juntos e mantêm uma só toca, onde se abrigam à noite. Adultos sem par da mesma espécie brigam, e ele pode perseguir outros góbios peneiradores. A reprodução em aquário não está documentada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "valenciennea-puellaris-hero-01",
+      "role": "hero",
+      "file": "media/valenciennea-puellaris/hero-01-4ec86f5f.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Diamond Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Góbio-diamante nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

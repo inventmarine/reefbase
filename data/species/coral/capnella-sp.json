@@ -1,0 +1,117 @@
+{
+  "id": "capnella-sp",
+  "profile": "curated",
+  "scientific_name": "Capnella sp.",
+  "authority": "Gray, 1869",
+  "rank": "genus",
+  "family": "Capnellidae",
+  "worms_aphia_id": 146763,
+  "other_names": [
+    {
+      "name": "Cauliflower Soft Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pineapple Tree Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Capnella"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "high"
+    },
+    "par": {
+      "min": 50,
+      "max": 200
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 15
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Kenya Tree Coral"
+      ],
+      "summary": "Hardy, fast-growing tree-shaped soft coral that spreads by dropping branches. A good first coral, but it fills a tank quickly.",
+      "description": "A soft coral that plants its own offspring. A branch forms a swelling near its base, pinches off, falls and glues itself to the rock within about a day, so one colony turns into a scattered grove without help. That habit, together with its tolerance of varied light and water, makes it one of the easiest corals to propagate and share. Its tissue contains defensive terpenes; one of them, capnellene, takes its name from Capnella imbricata, from which it was first isolated. Kenya tree corals live from the East African coast to the western Pacific, on reef slopes with strong tidal currents and sometimes on shaded rubble close to shore. WoRMS now places the genus in its own family, Capnellidae, rather than Nephtheidae. It is confused with Litophyton, Lemnalia, Paralemnalia and Neospongodes.",
+      "care": "A good first coral for a stable tank of 75 litres or more, and widely aquacultured. It grows under low to high light, about 50 to 200 PAR, with moderate to strong, changing flow. Keep it about 15 cm from stony corals, run activated carbon to remove the compounds it releases into the water, and expect it to need regular pruning. The one thing that most often goes wrong is its spread: dropped branches settle in the rockwork, the intakes and around other corals, so remove them before they attach.",
+      "feeding": "It gets most of its food from its symbiotic algae and from fine particles in the water. No target feeding is needed; phytoplankton or fine coral foods now and then are optional.",
+      "behaviour": "No sweeper tentacles, but it releases terpenes that can irritate nearby stony corals. Colonies shrink and expand over the day. Propagation is easy: cut a branch, or collect the branches it drops itself.",
+      "colour": "Cream, tan or grey-brown trunk and branches with brown polyps; green, pink and frosted silver forms are sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Kenya tree",
+        "Coral árvore"
+      ],
+      "summary": "Coral mole em forma de árvore, resistente e de crescimento rápido, que se espalha soltando ramos. Bom primeiro coral, mas toma o aquário.",
+      "description": "Um coral mole que planta os próprios filhotes. Um ramo forma um inchaço perto da base, se estrangula, cai e gruda na rocha em cerca de um dia, e assim uma colônia vira um bosque espalhado sem ajuda. Esse hábito, junto com a tolerância a luz e água variadas, faz dele um dos corais mais fáceis de propagar e repassar. Os tecidos contêm terpenos de defesa; um deles, o capneleno, leva o nome da Capnella imbricata, da qual foi isolado pela primeira vez. Os Kenya trees vivem da costa leste da África ao Pacífico ocidental, em encostas de recife com correntes de maré fortes e às vezes em cascalho sombreado perto da costa. O WoRMS hoje coloca o gênero numa família própria, Capnellidae, e não mais em Nephtheidae. É confundido com Litophyton, Lemnalia, Paralemnalia e Neospongodes.",
+      "care": "Um bom primeiro coral para um aquário estável a partir de 75 litros, e muito cultivado em aquicultura. Cresce com pouca a muita luz, entre 50 e 200 de PAR, e fluxo moderado a forte e variado. Mantenha-o a uns 15 cm de corais duros, use carvão ativado para tirar da água os compostos que ele libera e conte com podas frequentes. O que mais dá errado é o avanço: os ramos soltos se fixam na rocha, nas entradas das bombas e ao redor de outros corais, então retire-os antes que grudem.",
+      "feeding": "A maior parte do alimento vem das algas simbiontes e de partículas finas da água. Não precisa de alimentação alvo; fitoplâncton ou rações finas de vez em quando são opcionais.",
+      "behaviour": "Sem tentáculos varredores, mas libera terpenos que podem irritar corais duros próximos. As colônias murcham e incham ao longo do dia. A propagação é fácil: corte um ramo ou recolha os ramos que ele mesmo solta.",
+      "colour": "Tronco e ramos creme, bege ou marrom-acinzentado com pólipos marrons; há formas verdes, rosa e prateadas à venda."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

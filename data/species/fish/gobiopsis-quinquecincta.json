@@ -87,5 +87,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. Fica no fundo, perto de abrigo, e se enfia numa fresta quando é incomodado. Pode ser territorial com os da mesma espécie, principalmente num aquário pequeno ou cheio."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "gobiopsis-quinquecincta-hero-01",
+      "role": "hero",
+      "file": "media/gobiopsis-quinquecincta/hero-01-1e0ad7bc.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Jaguar Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Jaguar Goby nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

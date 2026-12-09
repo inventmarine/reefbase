@@ -110,6 +110,25 @@
       "behaviour": "Pacífico com outras espécies e seguro para reef. Peixes colocados em momentos diferentes podem ser perseguidos pelo grupo já instalado. O grupo divide os abrigos e mergulha junto nas rochas quando se assusta."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "ptereleotris-zebra-hero-01",
+      "role": "hero",
+      "file": "media/ptereleotris-zebra/hero-01-84aa7ac5.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Zebra Barred Dartfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Zebra barred dartfish nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
