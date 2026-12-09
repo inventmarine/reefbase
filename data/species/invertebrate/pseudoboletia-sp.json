@@ -1,0 +1,89 @@
+{
+  "id": "pseudoboletia-sp",
+  "profile": "curated",
+  "scientific_name": "Pseudoboletia sp.",
+  "authority": "Troschel, 1869",
+  "rank": "genus",
+  "family": "Toxopneustidae",
+  "other_names": [
+    {
+      "name": "Purple Short Spine Urchin",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 204373,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "genus": "Pseudoboletia"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "behaviour": [
+      "algae_grazer",
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Purple Short Spine Pincushion Urchin"
+      ],
+      "summary": "Pseudoboletia urchins sold by colour as short-spined pincushions. Night grazers of algae that need a mature reef and nori once the algae run out.",
+      "description": "This record covers urchins of the genus Pseudoboletia, sold as purple short-spine pincushion urchins without a species name. The genus belongs to the same family as the collector urchin and the pincushion urchin Lytechinus, the Toxopneustidae, and its species live in tropical and subtropical seas, several of them in the Indo-Pacific. In the trade they are offered as compact algae grazers for the cleanup crew. Their spines are short but sharp enough to puncture skin. Without a close look the trade animals cannot be named to species, so they are sold by colour. They are commonly confused with the tuxedo urchin, Mespilia globulus, and with small collector urchins, Tripneustes gratilla. If you know the species, its own page has the exact care.",
+      "care": "Suits a mature reef of 100 litres or more with plenty of live rock. All are wild-collected. The main problem is starvation once the tank's algae are grazed down, so be ready to feed nori. It also moves loose frags and shells, so glue frags down. Keep salinity stable, nitrate low and copper out of the tank; dropping spines are a warning sign. Several can share a large tank with enough algae and shelter.",
+      "feeding": "Grazes algae and film on rock and sand, mostly at night, and scavenges bits of food. When algae are scarce, give nori every day or two.",
+      "behaviour": "Peaceful; it hides among rocks or under algae by day and grazes at night. Usually roams alone. Keep it away from triggerfish and large puffers."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Purple Short Spine Pincushion Urchin"
+      ],
+      "summary": "Ouriços Pseudoboletia vendidos pela cor como pincushion de espinho curto. Pastam alga à noite e precisam de aquário maduro e nori quando a alga acabar.",
+      "description": "Este registro cobre os ouriços do gênero Pseudoboletia, vendidos como purple short spine pincushion urchin sem nome de espécie. O gênero pertence à mesma família do ouriço Tripneustes gratilla e do Lytechinus, a Toxopneustidae, e suas espécies vivem em mares tropicais e subtropicais, várias delas no Indo-Pacífico. No comércio são oferecidos como pastadores de alga compactos para a equipe de limpeza. Os espinhos são curtos, mas afiados o bastante para furar a pele. Sem olhar o animal de perto não dá para saber a espécie, por isso são vendidos pela cor. São confundidos com o ouriço tuxedo, Mespilia globulus, e com pequenos Tripneustes gratilla. Se você souber a espécie, a página dela tem os cuidados exatos.",
+      "care": "Para aquário de recife maduro de 100 litros ou mais, com bastante rocha viva. Todos são coletados na natureza. O problema mais comum é a fome depois que a alga do aquário acaba, então esteja pronto para dar nori. Ele também mexe frags e conchas soltos, então cole os frags. Mantenha salinidade estável, nitrato baixo e nada de cobre; espinhos caindo são sinal de alerta. Vários podem dividir um aquário grande com alga e esconderijos suficientes.",
+      "feeding": "Pasta alga e biofilme nas rochas e na areia, principalmente à noite, e aproveita restos de comida. Quando faltar alga, dê nori a cada um ou dois dias.",
+      "behaviour": "Pacífico; fica entre as rochas ou embaixo de algas de dia e pasta à noite. Costuma andar sozinho. Mantenha longe de peixes-porco e baiacus grandes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "plectorhinchus-lineatus",
+  "profile": "curated",
+  "scientific_name": "Plectorhinchus lineatus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Haemulidae",
+  "worms_aphia_id": 273489,
+  "other_names": [
+    {
+      "name": "Diagonal-banded Sweetlips",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lined Sweetlips",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Goldman's Sweetlips",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Plectorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1890,
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "live_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowbanded Sweetlips"
+      ],
+      "summary": "Western Pacific sweetlips sold as a juvenile that grows to about 70 cm. A shy, often reluctant feeder that needs a very large, calm fish-only tank.",
+      "description": "By day, groups of adults hang almost motionless along the coral slopes of clear lagoons and outer reefs, resting in plain view; at night they spread out over open sand flats and seagrass beds to feed on bottom invertebrates. Around Palau the adults gather to spawn around the new moon. Juveniles live alone on shallow, sheltered reefs and look very different from the adults, and it is these juveniles that reach the aquarium trade. The range runs from the Ryukyu and Ogasawara Islands south to the Great Barrier Reef and New Caledonia, at 1 to 50 m. It reaches about 72 cm. In the trade it is easily mixed up with the oriental sweetlips, Plectorhinchus vittatus.",
+      "care": "For expert keepers only. Juveniles are hard to start on food and many never adapt, so buy only a fish that is already eating. It needs a calm, mature tank with caves and overhangs and no boisterous tankmates while it is small, and it grows quickly into a fish that needs a fish-only system of about 1900 litres or more. Every fish sold is wild-collected. Keep one per tank. Quarantine new arrivals against marine velvet and white spot.",
+      "feeding": "A carnivore. Live foods such as enriched brine shrimp and small live shrimp help a new juvenile start eating; then move it to thawed mysis and brine shrimp, chopped shrimp, clam and squid, mixed frozen foods and pellets. Small portions several times a day for juveniles, two or three meals for larger fish.",
+      "behaviour": "Peaceful and shy with fish it cannot swallow. It eats shrimp, crabs, snails, worms and small fish, so it does not belong in a reef tank. Wild adults rest by day and forage at night. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sweetlips-de-faixas-amarelas"
+      ],
+      "summary": "Sweetlips do Pacífico ocidental vendido juvenil, que cresce até uns 70 cm. Tímido e muitas vezes difícil de alimentar; pede aquário enorme e calmo.",
+      "description": "De dia, grupos de adultos ficam quase parados ao longo das encostas de coral de lagunas de água limpa e recifes externos, descansando à vista; à noite se espalham sobre bancos de areia e pradarias de capim marinho para comer invertebrados do fundo. Em Palau os adultos se reúnem para desovar perto da lua nova. Os juvenis vivem sozinhos em recifes rasos e abrigados e são muito diferentes dos adultos, e são esses juvenis que chegam ao comércio de aquário. A distribuição vai das ilhas Ryukyu e Ogasawara até a Grande Barreira de Corais e a Nova Caledônia, entre 1 e 50 m. Chega a uns 72 cm. No comércio é facilmente confundido com o sweetlips oriental, Plectorhinchus vittatus.",
+      "care": "Só para especialistas. Os juvenis custam a começar a comer e muitos nunca se adaptam; compre apenas um peixe que já esteja comendo. Precisa de um aquário maduro e calmo, com tocas e saliências e sem companheiros agitados enquanto é pequeno, e cresce rápido até virar um peixe que pede um aquário só de peixes de uns 1900 litros ou mais. Todos os exemplares à venda são selvagens. Mantenha um por aquário. Faça quarentena contra oodínio e ictio.",
+      "feeding": "Carnívoro. Alimento vivo, como artêmia enriquecida e camarões vivos pequenos, ajuda o juvenil novo a começar a comer; depois passe para mysis e artêmia congelados, camarão, marisco e lula picados, mix carnívoro congelado e ração. Porções pequenas várias vezes ao dia para juvenis, duas ou três refeições para peixes maiores.",
+      "behaviour": "Pacífico e tímido com peixes que não consegue engolir. Come camarões, caranguejos, caramujos, vermes e peixes pequenos, então não combina com reef. Na natureza os adultos descansam de dia e forrageiam à noite. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -106,5 +106,25 @@
       "behaviour": "Solitária, tímida e ativa principalmente à noite; passa o dia enterrada ou enfiada na rocha com a cabeça para fora. Não persegue peixes, mas engole qualquer peixe ou camarão que caiba na boca. Duas no mesmo aquário disputam tocas. Não há reprodução em cativeiro conhecida."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pseudechidna-brummeri-hero-01",
+      "role": "hero",
+      "file": "media/pseudechidna-brummeri/hero-01-90e43cad.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "White Ribbon Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia brummeri nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

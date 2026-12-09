@@ -1,0 +1,123 @@
+{
+  "id": "synanceia-verrucosa",
+  "profile": "curated",
+  "scientific_name": "Synanceia verrucosa",
+  "authority": "Bloch & Schneider, 1801",
+  "rank": "species",
+  "family": "Synanceiidae",
+  "synonyms": [
+    "Synanceichthys verrucosus"
+  ],
+  "other_names": [
+    {
+      "name": "Stonefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Barrier Reef Stonefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Synanceichthys verrucosus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 215627,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Synanceia"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "recommended",
+    "features": [
+      "caves",
+      "species_only"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Reef Stonefish"
+      ],
+      "summary": "One of the most venomous fish known, camouflaged as a lump of rock. Only for experienced keepers with a dedicated tank.",
+      "description": "The reef stonefish is counted among the most venomous fish in the world. The stout spines of its dorsal fin are grooved, each with a venom sac at its base; a sting is excruciatingly painful and can be fatal, and an antivenom exists that works best when given quickly. In the wild it lies motionless on sand and rubble of reef flats and shallow lagoons, and in pools at low tide, so well hidden that algae sometimes grow on it, and swallows passing fish and crustaceans. It is the most widespread stonefish, ranging from the Red Sea and East Africa to French Polynesia, north to the Ryukyu and Ogasawara islands and south to Queensland, and it has also been recorded in the eastern Mediterranean. It is often confused with the estuarine stonefish, Synanceia horrida.",
+      "care": "Only for experienced keepers who accept the risk of a potentially deadly sting. One adult needs at least 500 litres of its own with rockwork, caves and overhangs, and a tight lid is advised. Every specimen sold is wild-collected. It swallows any fish, shrimp or crab that fits in its mouth. The real danger is to the keeper: it looks like a rock and does not move away, so always locate it before putting a hand in and work with long tools only. A sting is a medical emergency: soak the area in water as hot as can be tolerated without scalding and get to a hospital at once, where antivenom can be given.",
+      "feeding": "An ambush carnivore of fish and crustaceans. Offer thawed frozen whole fish, krill and chopped seafood on long tongs, moved slowly in front of its head; new fish may need live marine shrimp at first. Large adults need only a few meals a week, so do not overfeed.",
+      "behaviour": "Solitary and almost motionless. It waits for prey to come close rather than hunting it down, and ignores fish too large to swallow. It does not move away when approached, so accidental contact is the main risk."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-pedra"
+      ],
+      "summary": "Um dos peixes mais venenosos que se conhecem, disfarçado de pedra. Só para aquaristas experientes, em aquário só para ele.",
+      "description": "O peixe-pedra está entre os peixes mais venenosos do mundo. Os espinhos fortes da nadadeira dorsal têm sulcos, cada um com uma bolsa de veneno na base; a ferroada é dolorosíssima e pode matar, e existe um soro antiveneno que funciona melhor quando aplicado logo. Na natureza fica imóvel sobre areia e cascalho de platôs recifais e lagunas rasas, e em poças na maré baixa, tão bem disfarçado que às vezes crescem algas sobre ele, e engole peixes e crustáceos que passam. É o peixe-pedra de distribuição mais ampla: vai do Mar Vermelho e da África Oriental até a Polinésia Francesa, ao norte até as ilhas Ryukyu e Ogasawara e ao sul até Queensland, e também já foi registrado no leste do Mediterrâneo. É muito confundido com o peixe-pedra estuarino, Synanceia horrida.",
+      "care": "Só para aquaristas experientes que aceitam o risco de uma ferroada potencialmente mortal. Um adulto precisa de pelo menos 500 litros só para ele, com rochas, tocas e saliências, e uma tampa bem ajustada é recomendada. Todos os exemplares à venda são selvagens. Engole qualquer peixe, camarão ou caranguejo que caiba na boca. O perigo real é para o aquarista: ele parece uma pedra e não sai do lugar, então localize-o sempre antes de pôr a mão na água e trabalhe só com ferramentas longas. Uma ferroada é emergência médica: mergulhe o local em água tão quente quanto se possa suportar, sem queimar, e vá imediatamente a um hospital, onde pode ser aplicado o soro antiveneno.",
+      "feeding": "Carnívoro de emboscada que come peixes e crustáceos. Ofereça peixinhos inteiros, krill e frutos do mar picados, congelados e descongelados, numa pinça longa, movendo devagar na frente da cabeça; recém-chegados podem precisar de camarões marinhos vivos no início. Adultos grandes precisam de poucas refeições por semana, então não exagere.",
+      "behaviour": "Solitário e quase imóvel. Espera a presa chegar perto em vez de caçá-la e ignora peixes grandes demais para engolir. Não se afasta quando alguém chega perto, então o contato acidental é o maior risco."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "synanceia-verrucosa-hero-01",
+      "role": "hero",
+      "file": "media/synanceia-verrucosa/hero-01-bf9ab9e5.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Reef Stonefish resting on sand in front of live rock in a reef aquarium.",
+        "pt-BR": "Peixe-pedra pousado na areia diante de rochas vivas em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

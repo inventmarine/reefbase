@@ -1,0 +1,117 @@
+{
+  "id": "faunus-ater",
+  "profile": "curated",
+  "scientific_name": "Faunus ater",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Pachychilidae",
+  "other_names": [
+    {
+      "name": "Black Faunus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lava Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Devil Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Devil Spike Snail",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 581169,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "genus": "Faunus"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 28
+      },
+      "sg": {
+        "min": 1.0,
+        "max": 1.01
+      },
+      "ph": {
+        "min": 7.0,
+        "max": 8.4
+      },
+      "dkh": {
+        "min": 4,
+        "max": 12
+      }
+    },
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Devil Snail"
+      ],
+      "summary": "Brackish and freshwater snail sold as the black devil snail. It cannot live in full-strength seawater, so it does not belong in a reef tank.",
+      "description": "Faunus ater is the only living species of its genus and the only member of its family, Pachychilidae, that lives in brackish water; all its relatives are freshwater snails. It is listed here because it turns up in invertebrate lists next to marine snails, but it lives in slightly brackish and fresh water, in the lower reaches of rivers and estuaries from India and Sri Lanka through Southeast Asia to New Guinea, the Solomon Islands and northern Australia. Wild populations can reach thousands of snails per square metre, and people eat it in the Philippines and Thailand. Freshwater keepers like it as a sand-dwelling detritus eater for planted and brackish tanks. It is commonly confused with the rabbit snails (Tylomelania) and with the Malaysian trumpet snail.",
+      "care": "For a freshwater or low-salinity brackish aquarium of at least 40 litres with soft sand, never for a marine reef: the usual mistake is adding it to seawater, where it dies. Keep the water hard enough, with calcium, to protect the shell, and warm, around 22 to 28 °C; in cooler water it becomes sluggish. All specimens sold are wild-collected. A snail that dies unnoticed in the sand fouls the water quickly, so check on it if it stays still for days. Keep it away from crabs, crayfish and fish that eat snails.",
+      "feeding": "Eats detritus, algae and leftover food from the substrate. Give sinking algae wafers or blanched vegetables such as courgette when the tank offers little to scavenge.",
+      "behaviour": "Peaceful with fish, shrimp and other snails, and several can be kept together. It spends much of its time digging through the sand. Breeding needs brackish water, and young are not raised in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Black Devil"
+      ],
+      "summary": "Caramujo de água doce e salobra vendido como black devil. Não vive em água do mar de salinidade normal, por isso não serve para aquário de recife.",
+      "description": "Faunus ater é a única espécie viva do seu gênero e o único membro da família Pachychilidae que vive em água salobra; todos os parentes são caramujos de água doce. Aparece aqui porque surge em listas de invertebrados ao lado de caramujos marinhos, mas vive em água levemente salobra e doce, no curso baixo de rios e em estuários da Índia e do Sri Lanka, pelo Sudeste Asiático, até a Nova Guiné, as Ilhas Salomão e o norte da Austrália. Na natureza chega a milhares de caramujos por metro quadrado, e é consumido como alimento nas Filipinas e na Tailândia. Aquaristas de água doce gostam dele como comedor de detritos que vive na areia, em aquários plantados e salobros. É confundido com os caramujos-coelho (Tylomelania) e com o caramujo-trombeta-malaio.",
+      "care": "Para aquário de água doce ou salobra de baixa salinidade com pelo menos 40 litros e areia fina, nunca para recife marinho: o erro mais comum é colocá-lo em água salgada, onde morre. Mantenha a água dura, com cálcio, para proteger a concha, e quente, entre 22 e 28 °C; em água mais fria ele fica lento. Todos os exemplares vendidos são coletados na natureza. Um caramujo que morre escondido na areia polui a água depressa, então confira se ficar parado por dias. Não o mantenha com caranguejos, lagostins ou peixes que comem caramujos.",
+      "feeding": "Come detritos, algas e sobras de ração no substrato. Ofereça pastilhas de alga que afundam ou legumes escaldados, como abobrinha, quando houver pouco para catar.",
+      "behaviour": "Pacífico com peixes, camarões e outros caramujos, e vários podem ficar juntos. Passa boa parte do tempo cavando a areia. A reprodução exige água salobra, e os filhotes não são criados em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

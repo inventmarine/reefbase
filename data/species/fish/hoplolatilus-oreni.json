@@ -1,0 +1,88 @@
+{
+  "id": "hoplolatilus-oreni",
+  "profile": "curated",
+  "scientific_name": "Hoplolatilus oreni",
+  "authority": "(Clark & Ben-Tuvia, 1973)",
+  "rank": "species",
+  "worms_aphia_id": 218375,
+  "family": "Malacanthidae",
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hoplolatilus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "burrower",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Oreni Tilefish"
+      ],
+      "summary": "Rare tilefish described from one Red Sea specimen, now seen only occasionally in the trade; a jumper that needs a quiet tank.",
+      "description": "For decades this fish was known from a single preserved specimen. It was described in 1973 from Massawa on the Red Sea coast of Eritrea, first in a genus of its own, Asymmetrurus, and was named after Otto Oren, an oceanographer at the Haifa fisheries research station that published the description. FishBase still lists that one specimen as its only record, so almost nothing is written about its life in the wild. There is no published study of its habitat or diet. That is why it draws so much attention when one appears for sale: the few sold in recent years are reported by their sellers to come from East Africa, and it is rarely offered. In the aquarium it behaves much like other Hoplolatilus, hovering near the bottom and retreating to a burrow or a gap in the rock.",
+      "care": "Only for an experienced reef keeper with a calm, mature tank of at least 300 litres, a sand and rubble area and a lid with no gaps. Every specimen sold is wild-collected, and so few have been kept that there is no reliable record of how they do over the long term; treat it as a sensitive deep-water fish. The most common risk with any tilefish is jumping when it is startled, so the cover must be complete before it goes in. Keep one per tank, with peaceful tankmates that leave it room near its shelter and at feeding time.",
+      "feeding": "Assumed to feed on plankton like other Hoplolatilus. Offer small meaty foods three to five times a day: frozen mysis, enriched brine shrimp, copepods and fine mixed frozen foods, adding small pellets once it eats well. Watch that it really swallows food during the first weeks, since a new deep-water fish may only take a few bites before hiding.",
+      "behaviour": "Peaceful toward other fish and ignores corals and invertebrates. It stays near the bottom, close to a retreat it chooses itself. Its social and breeding behaviour in the wild has not been described; its relatives live in monogamous pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tilefish oreni"
+      ],
+      "summary": "Tilefish raro, descrito a partir de um único exemplar do mar Vermelho e só às vezes visto no comércio; salta e pede aquário calmo.",
+      "description": "Por décadas este peixe foi conhecido por um único exemplar preservado. Foi descrito em 1973 a partir de Massawa, na costa da Eritreia no mar Vermelho, primeiro num gênero próprio, Asymmetrurus, e recebeu o nome de Otto Oren, oceanógrafo da estação de pesquisa pesqueira de Haifa que publicou a descrição. O FishBase ainda aponta esse exemplar como o único registro, então quase nada se sabe sobre sua vida na natureza. Não há estudo publicado sobre seu habitat ou sua dieta. Por isso chama tanta atenção quando aparece à venda: os poucos vendidos nos últimos anos vêm da África Oriental, segundo os vendedores, e ele raramente é oferecido. No aquário se comporta como os outros Hoplolatilus, pairando perto do fundo e se recolhendo numa toca ou fresta da rocha.",
+      "care": "Só para aquaristas experientes, com um aquário de recife calmo e maduro de pelo menos 300 litros, uma área de areia e cascalho e tampa sem frestas. Todos os exemplares vendidos são capturados na natureza, e tão poucos foram mantidos que não há registro confiável de como se saem a longo prazo; trate-o como um peixe sensível de águas profundas. O risco mais comum com qualquer tilefish é saltar quando se assusta, então a tampa precisa estar completa antes de ele entrar. Mantenha um por aquário, com companheiros pacíficos que lhe deixem espaço perto do abrigo e na hora da comida.",
+      "feeding": "Deve comer plâncton como os outros Hoplolatilus. Ofereça alimentos carnosos pequenos de três a cinco vezes ao dia: mysis congelado, artêmia enriquecida, copépodes e misturas congeladas finas, e acrescente ração em grânulos pequenos quando ele já estiver comendo bem. Nas primeiras semanas confira se ele de fato engole a comida, porque um peixe de águas profundas recém-chegado pode dar só algumas mordidas e se esconder.",
+      "behaviour": "Pacífico com outros peixes e não mexe em corais nem invertebrados. Fica perto do fundo, junto de um abrigo que ele mesmo escolhe. O comportamento social e reprodutivo na natureza não foi descrito; os parentes vivem em casais monogâmicos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
