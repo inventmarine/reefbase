@@ -21,7 +21,7 @@
       "url": "https://github.com/inventmarine/reefbase/blob/main/LICENSE"
     },
     "attribution": "Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/",
-    "third_party": "Not covered by the ReefBase licenses: data/web-photos/* and data/videos/* only link to photos and videos owned by others (shown with their attribution), and a contributed photo (a media item with \"credit\") is licensed by its photographer under the license in its \"license\" field and must be credited as given there."
+    "third_party": "Not covered by the ReefBase licenses: data/web-photos/*, data/videos/* and data/articles/* link to photos, videos and articles owned by others (shown with their attribution), and a contributed photo (a media item with \"credit\") is licensed by its photographer under the license in its \"license\" field and must be credited as given there."
   },
   "schemas": {
     "index": "schema/index.schema.json",
@@ -29,7 +29,8 @@
     "aliases": "schema/aliases.schema.json",
     "changes": "schema/changes.schema.json",
     "web_photos": "schema/web-photos.schema.json",
-    "videos": "schema/videos.schema.json"
+    "videos": "schema/videos.schema.json",
+    "articles": "schema/articles.schema.json"
   },
   "categories": [
     {
@@ -40,8 +41,8 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 34,
-        "curated": 796
+        "basic": 33,
+        "curated": 797
       },
       "subgroups": {
         "wrasse": 132,
@@ -178,17 +179,24 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 995,
+      "count": 997,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 354,
+      "count": 356,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
+    },
+    "articles": {
+      "path": "data/articles/index.json",
+      "count": 1,
+      "schema": "schema/articles.schema.json",
+      "third_party": true,
+      "description": "Species with featured articles at data/articles/<id>.json: links, attribution and bilingual descriptions."
     }
   }
 }

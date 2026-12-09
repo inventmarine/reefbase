@@ -131,6 +131,9 @@ Bottom-dwelling fish get their own pose (user, 2026-12-09). Scorpionfish, stonef
 their hero shows the fish resting on sand or rock, never floating. Flatfish and rays are shown from directly above.
 The `reefbase-fish-hero` skill picks the matching prompt template (`prompt-single-bottom.md`, `prompt-single-flat.md`);
 review rejects a bottom fish that floats or hovers.
+Eels (morays, ribbon eels, snake eels; not garden eels) never hover either: their hero shows the whole eel out in the
+open, moving along the sand with the body touching it, never inside a cave, which would hide the body needed for
+identification (`prompt-single-eel.md`). Flying gurnards use the bottom template too.
 
 Everything below in this step applies to the other groups (corals, anemones, invertebrates, macroalgae).
 
@@ -263,13 +266,19 @@ loaded inline from the Keychain, see step 0), then choose the videos and write `
   in the report. Never pad the list with videos about the group or the hobby in general.
 - Keep the curation notes in `$REEFBASE_PRIVATE_DIR/videos/<id>/curation.md`.
 
+## 7a. Featured articles (optional)
+
+Add an article when the user names it or when a reputable publication has a clearly species-specific article.
+Verify the link, title, publisher and date, then write a short original description in English and Brazilian
+Portuguese in `site/data/articles/<id>.json`. Never invent an entry. The API updater generates the articles index.
+
 ## 8. Site
 
 - `python3 scripts/build_temp_data.py $REEFBASE_PRIVATE_DIR/dumps/_merged/species.json`. Curated records replace the generated ones.
   It ends by running `scripts/update_api.py`, which sets `updated_at`, rewrites `site/data/changes.json` and the manifest
   `site/data/index.json`, and copies `updated_at` back into the profile file. `python3 scripts/update_api.py --check` must print `API OK`.
-- Open `#/s/<id>` on the local site and check the photo, the texts, the tables, the Variants carousel (open one photo) and the Videos panel (press one card).
-- Run the source-name check before staging: `git diff --cached` (except the attribution files in `site/data/web-photos/` and `site/data/videos/`) must not contain any pattern from
+- Open `#/s/<id>` on the local site and check the photo, the texts, the tables, the Variants carousel (open one photo) and the Videos panel (press one card). Check the Featured articles panel when present.
+- Run the source-name check before staging: `git diff --cached` (except the attribution files in `site/data/web-photos/`, `site/data/videos/` and `site/data/articles/`) must not contain any pattern from
   `$REEFBASE_PRIVATE_DIR/.blocked-names`. The pre-commit hook enforces this.
 
 ## 9. Report
@@ -345,3 +354,4 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Caulerpa: the legal status (California has banned the whole genus since 1 January 2024, Fish and Game Code §2300) and the "going sexual" risk belong in the content of every Caulerpa profile.
 - Pests and nuisance algae (bubble algae, Bryopsis, Dictyota) get no records; they appear only as hitchhiker warnings in the text.
 - Scorpionfish, stonefish, waspfish, coral crouchers, frogfish, batfish, seamoths and flatheads have no swim bladder and rest on the bottom; their heroes show them on the substrate. Flatfish and rays are photographed from above.
+- Eels are shown out in the open moving along the sand, whole body visible; cave shots hide the body and are not used as hero references.

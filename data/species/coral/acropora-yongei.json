@@ -127,7 +127,7 @@
       "colour": "Galhos verdes, azuis ou creme."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-yongei--green-slimer",
@@ -250,6 +250,26 @@
           "summary": "Verde vivo a verde-azulado por inteiro, com ramos longos e finos como os de um chifre-de-veado e sem pontas contrastantes.",
           "description": "Dallas é um nome comercial para uma Acropora staghorn australiana verde viva, também vendida como Green Dallas Acropora Staghorn, e os anúncios não indicam uma espécie certa. Os vendedores contam que o nome homenageia Dallas Warren, um aquarista australiano que tinha uma peça nos anos 1990 e a dividiu com outros hobistas, e um deles acrescenta que testes genéticos não definiram a espécie, mas a ligam a A. yongei e A. valida, e por isso aqui ela fica em A. yongei. É um coral de uma cor só, verde vivo a verde-turquesa da base à ponta, com pólipos verdes e ramos de staghorn que um vendedor descreve como grossos e de crescimento rápido. Um artigo do hobby a chama de versão australiana da Green Slimer, e os vendedores pedem luz e fluxo fortes, como para a espécie. O tom vai de verde-grama a verde-azulado conforme a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-yongei-hero-01",
+      "role": "hero",
+      "file": "media/acropora-yongei/hero-01-52710ee8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Spreading Acropora yongei colony with long, interlocking branches",
+        "pt-BR": "Colônia expansiva de Acropora yongei com ramos longos e entrelaçados"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]

@@ -11303,6 +11303,26 @@
     "stripey"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "dactyloptena-orientalis",
+   "base": "dactyloptena orientalis oriental flying gurnard",
+   "colour_term": "dactyloptena orientalis",
+   "match": [
+    "dactyloptena orientalis",
+    "oriental flying gurnard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "holothuria-atra",
+   "base": "Holothuria atra Black Sea Cucumber",
+   "colour_term": "Holothuria atra Black Sea Cucumber",
+   "match": [
+    "holothuria atra",
+    "holothuria"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

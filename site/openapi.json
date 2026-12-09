@@ -250,6 +250,62 @@
         ]
       }
     },
+    "/data/articles/index.json": {
+      "get": {
+        "summary": "Species with featured articles",
+        "description": "Species ids with a curated article file.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "species": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/articles/{id}.json": {
+      "get": {
+        "summary": "Featured articles for a species",
+        "description": "Article links, publisher attribution and bilingual descriptions.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "https://inventmarine.github.io/reefbase/schema/articles.schema.json"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "Species id, as listed in the index file",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          }
+        ]
+      }
+    },
     "/data/videos/index.json": {
       "get": {
         "summary": "Species with videos",

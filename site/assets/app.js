@@ -609,6 +609,39 @@
     supp: I('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/>'),
   };
 
+  let articleIndex;
+  async function mountArticles(speciesId, el) {
+    try {
+      const manifest = await loadIndex();
+      if (!manifest.files.articles) return;
+      articleIndex ||= await getJSON(manifest.files.articles.path);
+      if (!articleIndex.species.includes(speciesId)) return;
+      const articles = await getJSON(`data/articles/${speciesId}.json`);
+      if (!el.isConnected) return;
+      const links = articles.filter(({ url }) => /^https?:\/\//i.test(url));
+      if (!links.length) return;
+      const locale = /^pt(?:-|$)/i.test(navigator.language) ? 'pt-BR' : 'en';
+      const title = locale === 'pt-BR' ? 'Artigos em destaque' : 'Featured articles';
+      const date = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeZone: 'UTC' });
+      el.innerHTML = `
+        <section class="panel" aria-labelledby="articlesTitle" lang="${locale}">
+          <div class="vid-head"><h2 id="articlesTitle">${title}</h2></div>
+          <ul class="vid-list">${links.map((article) => `
+            <li class="vid-item">
+              <a class="vid-play article-link" href="${esc(article.url)}" target="_blank" rel="noopener">
+                <span class="vid-meta">
+                  <b class="vid-title">${esc(article.title)}</b>
+                  <span class="vid-ch">${esc(article.site)} · <time datetime="${esc(article.published)}">${esc(date.format(new Date(article.published)))}</time></span>
+                  <span class="vid-why">${esc(article.description[locale])}</span>
+                </span>
+              </a>
+            </li>`).join('')}</ul>
+        </section>`;
+    } catch (e) {
+      console.warn('articles:', e.message);
+    }
+  }
+
   async function species(id) {
     const all = await loadAll();
     const s = all.find((x) => x.id === id);
@@ -703,7 +736,7 @@
             <p class="note">${stand ? shown(stand) : mediaNote(heroOf(s))}</p>
           </div>
           ${variants ? `<div class="sp-var">${variants}</div>` : ''}
-          ${index ? `<div class="sp-web">${genusPanel}</div>` : '<div class="sp-web" id="webPhotos"></div><div class="sp-vid" id="videos"></div>'}
+          ${index ? `<div class="sp-web">${genusPanel}</div>` : '<div class="sp-web" id="webPhotos"></div><div class="sp-vid"><div id="videos"></div><div id="articles"></div></div>'}
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
@@ -739,7 +772,10 @@
       box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
     })();
     fillVcardThumbs(app);
-    if (!index) window.Videos?.mount(s.id, $('#videos'));
+    if (!index) {
+      window.Videos?.mount(s.id, $('#videos'));
+      mountArticles(s.id, $('#articles'));
+    }
     // Tapping the main photo enlarges it; the arrows then go on through the species' web photos.
     const hero = app.querySelector('.sp-img .hero-img');
     if (hero && window.WebPhotos?.open) {
@@ -993,6 +1029,7 @@
         ${row(f.defaults.path, 'Water parameters per group, for records that do not list their own.')}
         ${row(f.web_photos.path, 'Species with web photos at <code>data/web-photos/&lt;id&gt;.json</code> (third-party, links only).', f.web_photos.count)}
         ${row(f.videos.path, 'Species with videos at <code>data/videos/&lt;id&gt;.json</code> (third-party, YouTube ids only).', f.videos.count)}
+        ${f.articles ? row(f.articles.path, 'Species with featured articles at <code>data/articles/&lt;id&gt;.json</code> (links, attribution and bilingual descriptions).', f.articles.count) : ''}
       </tbody></table></div>
       <p>JSON Schemas (Draft 2020-12): ${Object.entries(idx.schemas).map(([k, p]) => `<a href="${esc(p)}">${esc(k)}</a>`).join(' · ')}. Also: <a href="openapi.json">openapi.json</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/inventmarine/reefbase/blob/main/docs/api.md" target="_blank" rel="noopener">docs/api.md</a>.</p>
       <h2>Records</h2>

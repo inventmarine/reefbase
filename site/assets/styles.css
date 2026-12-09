@@ -384,7 +384,7 @@ body.wp-noscroll { overflow: hidden; }
 /* ---------- Species page: Videos panel (assets/videos.js) */
 .sp { grid-template-areas: "img info" "web info" "vid info" "names info" "rest info"; grid-template-rows: auto auto auto auto 1fr; }
 .sp-vid { grid-area: vid; min-width: 0; }
-.sp-vid:empty { display: none; }
+.sp-vid > :empty, .sp-vid:not(:has(.panel)) { display: none; }
 @media (max-width: 900px) { .sp { grid-template-areas: "img" "info" "web" "vid" "names"; grid-template-rows: auto; } }
 .vid-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .vid-head h2 { margin: 0; }
@@ -394,6 +394,9 @@ body.wp-noscroll { overflow: hidden; }
 .vid-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .vid-item { min-width: 0; }
 .vid-play { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 14px; align-items: start; width: calc(100% + 16px); margin: 0 -8px; padding: 8px; border: 0; border-radius: 12px; background: none; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+.article-link { grid-template-columns: minmax(0, 1fr); text-decoration: none; }
+.article-link .vid-title { display: block; }
+#articles .vid-head { margin-bottom: 8px; }
 .vid-play:hover, .vid-play:focus-visible { background: #f7f4ee; }
 .vid-thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 10px; overflow: hidden; background: #e9e4da; }
 .vid-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }

@@ -1,0 +1,97 @@
+{
+  "id": "dactyloptena-orientalis",
+  "profile": "curated",
+  "scientific_name": "Dactyloptena orientalis",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Dactylopteridae",
+  "worms_aphia_id": 218158,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dactyloptena"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Flying Gurnard",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "min_tank_size": 760,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Oriental Flying Gurnard"
+      ],
+      "summary": "A bottom-dwelling Indo-Pacific fish that uses its fin rays to move across sand.",
+      "description": "Despite its name, the oriental flying gurnard cannot fly. It moves over sandy coastal bottoms and uses its free fin rays to explore the substrate while searching for prey. Its range extends from the Red Sea and East Africa to oceanic Pacific islands.",
+      "care": "For experienced keepers with a mature aquarium of at least 760 litres and a broad open sand bed. Wild-collected fish can need time to accept prepared foods. Keep one, give it room to move without scraping against rockwork, and choose companions too large to be swallowed.",
+      "feeding": "Offer small pieces of marine shrimp, clam and fish on the bottom daily. A newly acquired fish may need live marine prey initially; ensure faster fish do not take its food.",
+      "behaviour": "It spends much of its time on the bottom and generally leaves suitably sized fish alone. Small fish and mobile invertebrates can be eaten."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Voador-oriental"
+      ],
+      "summary": "Peixe de fundo do Indo-Pacífico que usa raios das nadadeiras para se deslocar pela areia.",
+      "description": "Apesar do nome, o voador-oriental não voa. Ele percorre fundos costeiros arenosos e usa os raios livres das nadadeiras para explorar o substrato enquanto procura presas. Sua distribuição vai do mar Vermelho e leste da África até ilhas oceânicas do Pacífico.",
+      "care": "Para aquaristas experientes com aquário maduro de pelo menos 760 litros e ampla área livre de areia. Animais coletados na natureza podem demorar a aceitar alimentos preparados. Mantenha um exemplar, deixe espaço para ele se mover sem raspar nas rochas e escolha companheiros grandes demais para serem engolidos.",
+      "feeding": "Ofereça diariamente pequenos pedaços de camarão marinho, moluscos e peixe junto ao fundo. Um recém-chegado pode precisar inicialmente de presas marinhas vivas; confira se peixes mais rápidos não roubam sua comida.",
+      "behaviour": "Passa boa parte do tempo no fundo e geralmente deixa em paz peixes de tamanho adequado. Pode comer peixes pequenos e invertebrados móveis."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dactyloptena-orientalis-hero-01",
+      "role": "hero",
+      "file": "media/dactyloptena-orientalis/hero-01-bdbe7f3e.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Oriental flying gurnard resting on sand in a reef aquarium.",
+        "pt-BR": "Voador-oriental em repouso sobre a areia em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2-bottom",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}
