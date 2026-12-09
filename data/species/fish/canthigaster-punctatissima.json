@@ -1,0 +1,99 @@
+{
+  "id": "canthigaster-punctatissima",
+  "profile": "curated",
+  "scientific_name": "Canthigaster punctatissima",
+  "authority": "(Günther, 1870)",
+  "rank": "species",
+  "worms_aphia_id": 275264,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Central American Sharpnose Puffer",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Botete bonito",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Canthigaster"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "pair_forming",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotted Sharpnose Puffer"
+      ],
+      "summary": "The eastern Pacific's own sharpnose puffer, a 9 cm toby of shaded rocky reefs that bites at small invertebrates and corals.",
+      "description": "This is the sharpnose puffer of the tropical eastern Pacific, found from Guaymas in the Gulf of California south to Panama and the Galápagos Islands. Further west its place is taken by close relatives: the honeycomb toby in the western Pacific and the Hawaiian whitespotted toby around Hawaii. Unlike tobies that patrol open reef flats, it keeps to shaded, protected recesses in rocky reefs, on boulder-strewn slopes and along walls, between about 3 and 21 metres. It is reported to be monogamous. Its appeal for aquarists is the personality of a puffer in a fish that stays under 10 centimetres. It is easily mixed up with the honeycomb toby.",
+      "care": "Suits a keeper with some marine experience and a fish-only aquarium, or a reef where the risk to small invertebrates is accepted. A tank of 150 litres or more works, with rockwork that leaves shaded overhangs and caves, as it spends much of its time in sheltered recesses. Every specimen sold is wild-collected. The usual mistake is putting it among small shrimp, crabs, snails and clams: it eats them and also bites at coral polyps. Keep one per tank; tobies fight among themselves. Its skin and organs are toxic, as in other puffers, which is no risk to the keeper but means it must never be eaten. It inflates when alarmed, so catch it in a container of water rather than a net.",
+      "feeding": "Omnivore that feeds on small bottom invertebrates in the wild. Offer two or three small meals a day of thawed mysis and mixed meaty foods, with krill, squid and pieces of clam, mussel or shrimp in the shell. Hard shells keep its continuously growing, beak-like teeth worn down; a beak that is allowed to overgrow stops it eating and must be trimmed. Pellets are often taken once it has settled.",
+      "behaviour": "Generally calm with fish of other families, though slow fish with long fins can be nipped. It is aggressive toward other sharpnose puffers. By day it explores the rockwork and investigates anything new, and it uses the shaded parts of the tank as a base. In the wild adults are reported to form monogamous pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu punctatissima"
+      ],
+      "summary": "O baiacu de nariz pontudo do Pacífico oriental, um toby de 9 cm de recifes rochosos sombreados que morde pequenos invertebrados e corais.",
+      "description": "Este é o baiacu de nariz pontudo do Pacífico oriental tropical, encontrado de Guaymas, no golfo da Califórnia, até o Panamá e as ilhas Galápagos. Mais a oeste, o lugar dele é ocupado por parentes próximos: o honeycomb toby no Pacífico ocidental e o toby de pintas brancas do Havaí. Ao contrário dos tobies que patrulham platôs abertos, ele fica em reentrâncias sombreadas e protegidas de recifes rochosos, em encostas cheias de pedras e ao longo de paredões, entre 3 e 21 metros. É descrito como monogâmico. Para o aquarista, oferece a personalidade de um baiacu num peixe que fica abaixo de 10 centímetros. É fácil confundi-lo com o honeycomb toby.",
+      "care": "Indicado para quem já tem alguma experiência com aquário marinho e um aquário só de peixes, ou um reef em que o risco para pequenos invertebrados seja aceito. Um aquário a partir de 150 litros serve, com rocha que forme saliências e tocas sombreadas, porque ele passa boa parte do tempo em abrigos. Todos os exemplares à venda são selvagens. O erro comum é colocá-lo junto com camarões, caranguejos, caramujos e tridacnas pequenos: ele os come e ainda morde pólipos de coral. Mantenha um por aquário; tobies brigam entre si. A pele e os órgãos são tóxicos, como em outros baiacus, o que não traz risco para quem cuida do aquário, mas significa que ele nunca deve ser comido. Ele infla quando se assusta, então pegue-o com um pote com água e não com o puçá.",
+      "feeding": "Onívoro que, na natureza, come pequenos invertebrados do fundo. Ofereça duas ou três refeições pequenas por dia de mysis e mix carnívoro congelados e descongelados, com krill, lula e pedaços de marisco, mexilhão ou camarão com casca. As cascas duras mantêm gastos os dentes em forma de bico, que crescem sem parar; um bico que cresce demais impede o peixe de comer e precisa ser aparado. Muitas vezes aceita ração depois de ambientado.",
+      "behaviour": "Em geral tranquilo com peixes de outras famílias, embora peixes lentos de nadadeiras longas possam ser beliscados. É agressivo com outros baiacus de nariz pontudo. De dia explora a rocha e investiga qualquer novidade, e usa as partes sombreadas do aquário como base. Na natureza, os adultos são descritos como casais monogâmicos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
