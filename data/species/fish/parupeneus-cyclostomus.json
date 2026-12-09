@@ -115,5 +115,25 @@
       "behaviour": "Calmo com peixes grandes demais para engolir, mas caça bem peixes pequenos e todos os camarões ornamentais, caranguejos e caramujos. Não come corais, mas revira rochas e areia. Os adultos são solitários. Desova em água aberta e não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "parupeneus-cyclostomus-hero-01",
+      "role": "hero",
+      "file": "media/parupeneus-cyclostomus/hero-01-bcd175fd.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Goldsaddle Goatfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Saramunete-de-sela-dourada nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
