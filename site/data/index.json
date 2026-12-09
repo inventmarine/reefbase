@@ -101,11 +101,11 @@
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
-      "count": 197,
+      "count": 195,
       "variants": 0,
       "profiles": {
-        "basic": 98,
-        "curated": 99
+        "basic": 87,
+        "curated": 108
       },
       "subgroups": {
         "snail": 35,
@@ -113,9 +113,9 @@
         "starfish": 22,
         "crab": 13,
         "urchin": 12,
-        "brittle_star": 11,
         "cucumber": 11,
         "hermit_crab": 11,
+        "brittle_star": 9,
         "clam": 9,
         "nudibranch_slug": 8,
         "lobster": 6,
@@ -163,13 +163,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1229,
+      "count": 1227,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 158,
+      "count": 160,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 241,
+      "count": 245,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
