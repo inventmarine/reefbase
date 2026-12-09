@@ -10688,6 +10688,32 @@
     "abalone"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "cerithium-caeruleum",
+   "base": "Cerithium caeruleum",
+   "match": [
+    "caeruleum",
+    "black cerith"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cerithium-nodulosum",
+   "base": "Cerithium nodulosum giant knobby cerith snail",
+   "match": [
+    "nodulosum",
+    "giant knobby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cerithium-sp",
+   "base": "Cerithium snail",
+   "match": [
+    "cerith"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

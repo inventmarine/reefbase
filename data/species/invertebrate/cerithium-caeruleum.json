@@ -84,5 +84,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Enterra-se na areia de dia e sobe pela rocha e pelo vidro à noite. Não é criado em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cerithium-caeruleum-hero-01",
+      "role": "hero",
+      "file": "media/cerithium-caeruleum/hero-01-f848679d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A black cerith snail with a knobbly brown shell crawls over pale rock.",
+        "pt-BR": "Um caramujo cerith preto de concha marrom nodosa rasteja sobre uma rocha clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
