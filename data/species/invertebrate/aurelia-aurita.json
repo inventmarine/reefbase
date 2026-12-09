@@ -98,5 +98,25 @@
       "behaviour": "Flutua e pulsa na corrente o dia todo. Não brigam e podem ficar em grupo, mas nenhum peixe ou outro animal deve dividir o aquário com elas. A queimadura é fraca e a maioria das pessoas não sente, mas peles sensíveis podem reagir."
     }
   },
+  "media": [
+    {
+      "id": "aurelia-aurita-hero-01",
+      "role": "hero",
+      "file": "media/aurelia-aurita/hero-01-b7e1cfb5.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A translucent moon jelly floats in dark water.",
+        "pt-BR": "Uma água-viva-da-lua translúcida flutua em água escura."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
