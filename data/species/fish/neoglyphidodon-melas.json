@@ -108,5 +108,25 @@
       "behaviour": "Bastante pacífica quando filhote, agressiva quando adulta com a maioria dos peixes, sobretudo com a própria espécie e outras donzelas. Na natureza vive sozinha ou em casais. As fêmeas põem os ovos numa saliência, rocha ou concha e vão embora; o macho fica para guardá-los e ventilá-los até a eclosão, alguns dias depois."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "neoglyphidodon-melas-hero-01",
+      "role": "hero",
+      "file": "media/neoglyphidodon-melas/hero-01-ebe148c5.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bluefin Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela melas nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

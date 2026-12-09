@@ -1,0 +1,89 @@
+{
+  "id": "turbo-castanea",
+  "profile": "curated",
+  "scientific_name": "Turbo castanea",
+  "authority": "Gmelin, 1791",
+  "rank": "species",
+  "family": "Turbinidae",
+  "other_names": [
+    {
+      "name": "Chestnut Turban",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange Cat Eye Snail",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 528089,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Turbo"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chestnut Turbo Snail"
+      ],
+      "summary": "Small Atlantic turban snail from the Caribbean and Gulf of Mexico that grazes film and hair algae on rock and glass. Reef safe and easy.",
+      "description": "Unlike the Mexican turbo from the eastern Pacific and the many Indo-Pacific turbo snails, the chestnut turban is Atlantic: it ranges from North Carolina through the Gulf of Mexico and the Caribbean to Brazil, from the surface down to about 140 metres. It stays small for a turban snail, which makes it a handy grazer for tanks where a big snail would push frags and loose rock around. Like all turban snails it seals its shell with a heavy, chalky lid (operculum) when disturbed, and wild shells are often overgrown with algae that hide them on the reef. It is commonly confused with the Mexican turbo snail, Turbo fluctuosus, and with the Astraea snail, Lithopoma tectum.",
+      "care": "Suits beginners with an established reef or marine tank of 60 litres or more and live rock to graze. Every specimen sold is wild-collected. Drip-acclimate it slowly, since it handles sudden changes in salinity poorly, keep calcium and alkalinity stable and never use copper. Turban snails can struggle to right themselves on smooth glass or open sand, so turn over any snail you find on its back. The other common problem is starvation once the algae are gone. Several can share a tank.",
+      "feeding": "Grazes film algae, diatoms and hair algae from rock and glass. When the natural growth runs low, offer nori or an algae wafer a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It shelters in crevices and grazes in the open, especially at night."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chestnut Turbo"
+      ],
+      "summary": "Pequeno caramujo Turbo do Atlântico, do Caribe e golfo do México, que raspa filme e algas filamentosas de rocha e vidro. Seguro para recife e fácil.",
+      "description": "Ao contrário do turbo mexicano, do Pacífico oriental, e dos muitos Turbo do Indo-Pacífico, este é do Atlântico: ocorre da Carolina do Norte, pelo golfo do México e o Caribe, até o Brasil, da superfície até cerca de 140 metros de profundidade. Fica pequeno para um Turbo, o que o torna um raspador prático para aquários onde um caramujo grande empurraria frags e rochas soltas. Como todos os Turbo, fecha a concha com uma tampa pesada e calcária (opérculo) quando incomodado, e na natureza a concha costuma estar coberta de algas que o escondem no recife. É confundido com o turbo mexicano, Turbo fluctuosus, e com o caramujo Astraea, Lithopoma tectum.",
+      "care": "Serve para iniciantes com aquário marinho ou de recife estabelecido de 60 litros ou mais e rocha viva para raspar. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento, porque tolera mal mudanças bruscas de salinidade, mantenha cálcio e alcalinidade estáveis e nunca use cobre. Caramujos Turbo podem ter dificuldade para se desvirar no vidro liso ou na areia aberta, então desvire qualquer um que encontrar de costas. O outro problema comum é passar fome quando as algas acabam. Vários podem dividir o aquário.",
+      "feeding": "Raspa filme de algas, diatomáceas e algas filamentosas da rocha e do vidro. Quando o crescimento natural diminui, ofereça nori ou uma pastilha de algas algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Abriga-se em fendas e sai para raspar à vista, principalmente à noite."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

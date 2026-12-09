@@ -1,0 +1,101 @@
+{
+  "id": "ophiocoma-sp",
+  "profile": "curated",
+  "scientific_name": "Ophiocoma sp.",
+  "authority": "L. Agassiz, 1836",
+  "rank": "genus",
+  "family": "Ophiocomidae",
+  "other_names": [
+    {
+      "name": "Ofiuro Black",
+      "kind": "trade",
+      "lang": "pt-BR"
+    },
+    {
+      "name": "Fancy Banded Serpent Sea Star",
+      "kind": "trade",
+      "lang": "en"
+    }
+  ],
+  "worms_aphia_id": 123592,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Ophiuroidea",
+    "order": "Ophiacanthida",
+    "genus": "Ophiocoma"
+  },
+  "group": "invertebrate",
+  "subgroup": "brittle_star",
+  "native_range": [
+    "caribbean",
+    "western_atlantic",
+    "eastern_pacific",
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Brittle Star (Ophiocoma)"
+      ],
+      "summary": "Ophiocoma brittle stars sold without a species name. Hardy night scavengers of tropical reefs that leave corals alone.",
+      "description": "This record covers brittle stars sold only under the genus name Ophiocoma, often as black or banded brittle stars. The genus lives in shallow tropical seas around the world, from the Caribbean and the eastern Pacific to the Red Sea and Hawaii, in crevices, rubble and seagrass. Its species mix scavenging with filter feeding, holding arms up into the current to catch particles, and some intertidal species even feed from the sea surface. Reef keepers use them as sturdy night-time cleaners for the rockwork. The species also sold under their own names are Ophiocoma echinata from the Caribbean and the lagoon brittle star, Ophiocoma scolopendrina, from the Indo-Pacific; some of the animals once filed under Ophiocoma now belong to Ophiomastix.",
+      "care": "Easy for a tank of 100 litres or more with rockwork full of crevices that has been running for a few months. Every animal sold is wild-collected. Acclimate it by slow drip over two to three hours: like all echinoderms it copes badly with sudden changes in salinity, and it must not be lifted out of the water. It does not tolerate copper. Losses mostly follow a rushed acclimation. One per small tank; several in a large one.",
+      "feeding": "Scavenges leftovers and detritus and filters fine particles. Feed mysis, chopped shrimp or a sinking pellet near an arm two or three times a week.",
+      "behaviour": "Hides by day and forages at night. Harmless to corals and invertebrates; a large, underfed star may take a sleeping small fish. Not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ofiúro (Ophiocoma)"
+      ],
+      "summary": "Ofiúros do gênero Ophiocoma vendidos sem nome de espécie. Faxineiros noturnos resistentes dos recifes tropicais, não mexem em corais.",
+      "description": "Este registro reúne ofiúros vendidos só com o nome do gênero Ophiocoma, muitas vezes como ofiúro preto ou listrado. O gênero vive em mares tropicais rasos do mundo todo, do Caribe e do Pacífico Oriental ao Mar Vermelho e ao Havaí, em frestas, cascalho e prados de capim marinho. As espécies combinam limpeza do fundo com filtração, erguendo os braços na correnteza para pegar partículas, e algumas espécies de maré chegam a se alimentar na superfície do mar. Os aquaristas as usam como faxineiras noturnas robustas para as rochas. As espécies também vendidas com nome próprio são Ophiocoma echinata, do Caribe, e Ophiocoma scolopendrina, do Indo-Pacífico; alguns animais antes classificados em Ophiocoma hoje pertencem a Ophiomastix.",
+      "care": "Fácil para aquário de 100 litros ou mais, com rochas cheias de frestas e alguns meses de montagem. Todo animal vendido é coletado na natureza. Faça a aclimatação por gotejamento lento durante duas a três horas: como todo equinodermo, ele tolera mal mudanças bruscas de salinidade, e não deve ser tirado da água. Não tolera cobre. As perdas vêm principalmente de aclimatação apressada. Um por aquário pequeno; vários num aquário grande.",
+      "feeding": "Come restos de comida e detritos e filtra partículas finas. Dê mysis, camarão picado ou ração de fundo perto de um braço duas ou três vezes por semana.",
+      "behaviour": "Fica escondido de dia e procura comida à noite. Não faz mal a corais e invertebrados; um animal grande e mal alimentado pode pegar um peixe pequeno dormindo. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
