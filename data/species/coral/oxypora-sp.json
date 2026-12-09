@@ -123,5 +123,25 @@
       "colour": "Placas finas verdes, vermelhas, laranja, marrons ou roxas, geralmente com pólipos pequenos de cor contrastante."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "oxypora-sp-hero-01",
+      "role": "hero",
+      "file": "media/oxypora-sp/hero-01-7d3c5aac.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Oxypora coral in a reef aquarium.",
+        "pt-BR": "Coral Oxypora em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
