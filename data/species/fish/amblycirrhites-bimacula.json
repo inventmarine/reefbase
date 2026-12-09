@@ -90,5 +90,25 @@
       "behaviour": "Mais tímido do que ousado, mas territorial: defende a sua fresta de outros peixes de fundo do mesmo tamanho e não tolera outros peixes-falcão. Ignora peixes maiores que nadam na meia-água. Reprodução em aquário doméstico não foi confirmada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "amblycirrhites-bimacula-hero-01",
+      "role": "hero",
+      "file": "media/amblycirrhites-bimacula/hero-01-420dbbf9.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Two spot hawkfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-falcão de duas manchas nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

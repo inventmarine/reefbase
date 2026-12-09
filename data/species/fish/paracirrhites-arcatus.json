@@ -97,5 +97,25 @@
       "behaviour": "Territorial e folgado com os peixes colocados depois dele, e hostil com outros peixes-falcão. Na natureza costuma ficar sozinho no seu coral, mas machos e fêmeas formam casais para desovar, subindo juntos um pouco na coluna d'água ao entardecer. Reprodução em aquário doméstico não foi confirmada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "paracirrhites-arcatus-hero-01",
+      "role": "hero",
+      "file": "media/paracirrhites-arcatus/hero-01-8c532067.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Arc-eye hawkfish with a white stripe and orange eye markings",
+        "pt-BR": "Peixe-gavião com faixa branca e marcas alaranjadas ao redor do olho"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
