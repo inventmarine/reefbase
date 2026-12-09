@@ -9247,6 +9247,66 @@
     "dwarf seahorse"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "corythoichthys-sp",
+   "base": "Corythoichthys pipefish",
+   "colour_term": "corythoichthys sp.",
+   "match": [
+    "corythoichthys",
+    "dragonface pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-dactyliophorus",
+   "base": "Dunckerocampus dactyliophorus pipefish",
+   "colour_term": "dunckerocampus dactyliophorus",
+   "match": [
+    "dactyliophorus",
+    "zebra pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-excisus",
+   "base": "Doryrhamphus excisus pipefish",
+   "colour_term": "doryrhamphus excisus",
+   "match": [
+    "excisus",
+    "bluestripe pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-janssi",
+   "base": "Doryrhamphus janssi pipefish",
+   "colour_term": "doryrhamphus janssi",
+   "match": [
+    "janssi",
+    "janss' pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "doryrhamphus-pessuliferus",
+   "base": "Dunckerocampus pessuliferus pipefish",
+   "colour_term": "dunckerocampus pessuliferus",
+   "match": [
+    "pessuliferus",
+    "yellow multibanded pipefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "syngnathoides-biaculeatus",
+   "base": "Syngnathoides biaculeatus pipefish",
+   "colour_term": "syngnathoides biaculeatus",
+   "match": [
+    "biaculeatus",
+    "alligator pipefish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
