@@ -82,5 +82,25 @@
       "behaviour": "Pacíficos e seguros para corais; não derrubam frags. Ficam enterrados de dia e pastam na rocha e no vidro à noite. Desovam no aquário, mas as larvas não são criadas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cerithium-sp-hero-01",
+      "role": "hero",
+      "file": "media/cerithium-sp/hero-01-e3da9822.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A mottled cerith snail crawls on sand with its tentacles extended.",
+        "pt-BR": "Um caramujo cerith de concha mosqueada rasteja na areia com os tentáculos estendidos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

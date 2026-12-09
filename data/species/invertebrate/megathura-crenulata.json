@@ -90,5 +90,25 @@
       "behaviour": "Pacífica com peixes e invertebrados móveis. Agarra-se à rocha e ao vidro e anda devagar enquanto pasta. Não é criada em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "megathura-crenulata-hero-01",
+      "role": "hero",
+      "file": "media/megathura-crenulata/hero-01-e9b8820c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A giant keyhole limpet rests on rock with its broad mantle spread around a single shell opening.",
+        "pt-BR": "Uma lapa-gigante repousa na rocha com o manto largo ao redor da única abertura da concha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -97,6 +97,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Mais ativa à noite, fica sob as rochas de dia. Várias convivem sem problema."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "monetaria-annulus-hero-01",
+      "role": "hero",
+      "file": "media/monetaria-annulus/hero-01-cc015300.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A ring cowrie with a golden line on its pale shell crawls across rock.",
+        "pt-BR": "Um búzio-anelado de concha clara com uma faixa dourada rasteja sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

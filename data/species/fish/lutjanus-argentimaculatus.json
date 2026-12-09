@@ -1,0 +1,91 @@
+{
+  "id": "lutjanus-argentimaculatus",
+  "profile": "curated",
+  "scientific_name": "Lutjanus argentimaculatus",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Lutjanidae",
+  "worms_aphia_id": 218498,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lutjanus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 3000,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 120,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mangrove Jack"
+      ],
+      "summary": "A powerful snapper that uses mangroves when young and moves to offshore reefs as it grows.",
+      "description": "The mangrove jack spends its early life in estuaries and can enter freshwater streams. Older fish move towards deeper coastal reefs. Its ability to use different habitats does not reduce the space needed by an adult.",
+      "care": "This is a very large predator for experienced keepers and specialist systems of at least 3,000 litres. Specimens sold for aquariums are wild-collected. House one with strong filtration, stable rockwork and clear swimming space. The main problem is adult size: arrange permanent housing before buying a juvenile. Smaller fish and crustaceans are food.",
+      "feeding": "Offer a varied diet of marine fish, shrimp and other seafood cut to a suitable size. Feed once daily and remove uneaten food; avoid relying on a single food.",
+      "behaviour": "Usually best kept singly in an aquarium because of its size and predatory habits. Tankmates must be robust and too large to swallow, and even large companions need careful observation."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pargo-do-mangue"
+      ],
+      "summary": "Pargo predador que usa manguezais quando jovem e se desloca para recifes mais afastados ao crescer.",
+      "description": "O pargo-do-mangue passa o início da vida em estuários e pode entrar em rios de água doce. Com o crescimento, desloca-se para recifes costeiros mais profundos. A capacidade de ocupar habitats diferentes não diminui o espaço necessário para um adulto.",
+      "care": "É um predador de grande porte para aquaristas experientes e sistemas especializados de pelo menos 3.000 litros. Os exemplares vendidos para aquário são coletados na natureza. Mantenha um, com filtragem forte, rochas estáveis e espaço livre para nadar. O maior problema é o tamanho adulto: planeje o alojamento definitivo antes de comprar um jovem. Peixes menores e crustáceos podem virar alimento.",
+      "feeding": "Ofereça uma dieta variada de peixe marinho, camarão e outros frutos do mar em pedaços adequados. Alimente uma vez ao dia e retire as sobras; não dependa de um único alimento.",
+      "behaviour": "Em aquário, geralmente é melhor manter um só, pelo porte e pelo hábito predador. Os companheiros precisam ser resistentes e grandes demais para serem engolidos, e mesmo animais grandes devem ser observados."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lutjanus-argentimaculatus-hero-01",
+      "role": "hero",
+      "file": "media/lutjanus-argentimaculatus/hero-01-ec254cda.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Mangrove jack swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Pargo-do-mangue nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

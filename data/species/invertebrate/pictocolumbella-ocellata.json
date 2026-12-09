@@ -88,5 +88,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Circula entre as superfícies duras e a areia. Aquaristas relatam que esses caramujos se multiplicam em aquários maduros, o que os torna uma parte da equipe de limpeza que se renova sozinha."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pictocolumbella-ocellata-hero-01",
+      "role": "hero",
+      "file": "media/pictocolumbella-ocellata/hero-01-a599ebd8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A lightning dove snail with cream spots on its dark shell crawls across reef sand.",
+        "pt-BR": "Um caramujo lightning dove de concha escura com manchas claras rasteja na areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,91 @@
+{
+  "id": "lutjanus-sebae",
+  "profile": "curated",
+  "scientific_name": "Lutjanus sebae",
+  "authority": "(Cuvier, 1816)",
+  "rank": "species",
+  "family": "Lutjanidae",
+  "worms_aphia_id": 218499,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lutjanus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 2000,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 76,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Emperor Red Snapper"
+      ],
+      "summary": "A large reef snapper whose juveniles grow into powerful predators requiring a very large aquarium.",
+      "description": "The emperor red snapper lives around reefs in the Indo-West Pacific. Young fish can occur in groups, while adults may be encountered alone. Its adult size makes it a species for exceptionally large systems rather than ordinary home reefs.",
+      "care": "For experienced keepers with a system of at least 2,000 litres and room for a large adult. All aquarium specimens are wild-collected. Keep one unless the system is considerably larger. Rapid growth can outstrip a juvenile setup; plan adult housing before purchase. Small fish and ornamental crustaceans can be eaten, and heavy filtration is essential.",
+      "feeding": "Feed a varied marine carnivore diet of appropriately sized pieces of shrimp, fish and other seafood. Offer food once daily, adjusting portions to the fish and removing leftovers.",
+      "behaviour": "Young fish may associate with others, but a single adult is the practical choice in an aquarium. Choose large, robust tankmates and avoid animals that fit in its mouth."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pargo-imperador"
+      ],
+      "summary": "Pargo de recife que cresce muito e precisa de um aquário de grandes dimensões.",
+      "description": "O pargo-imperador vive próximo a recifes no Indo-Pacífico ocidental. Os jovens podem formar grupos, enquanto adultos também são encontrados sozinhos. Pelo porte adulto, é uma espécie para sistemas excepcionais, não para o reef doméstico comum.",
+      "care": "Para aquaristas experientes, em sistema de pelo menos 2.000 litros e espaço para um adulto grande. Os exemplares de aquário são coletados na natureza. Mantenha um, a menos que o sistema seja muito maior. O crescimento pode superar rapidamente o espaço reservado ao jovem; planeje a moradia adulta antes da compra. Peixes pequenos e crustáceos ornamentais podem ser comidos, e a filtragem precisa ser forte.",
+      "feeding": "Ofereça uma dieta carnívora marinha variada, com pedaços de camarão, peixe e outros frutos do mar adequados ao tamanho do animal. Alimente uma vez por dia, ajuste as porções e retire as sobras.",
+      "behaviour": "Os jovens podem se associar, mas manter um adulto é a escolha prática em aquário. Escolha companheiros grandes e resistentes e evite animais que caibam na boca dele."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lutjanus-sebae-hero-01",
+      "role": "hero",
+      "file": "media/lutjanus-sebae/hero-01-693886d4.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Emperor red snapper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Pargo-imperador nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}
