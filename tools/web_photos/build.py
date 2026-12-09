@@ -36,7 +36,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('species_id'); ap.add_argument('curated')
     ap.add_argument('--query', required=True, help='the Google Images query the "See more" link repeats')
-    ap.add_argument('--source', choices=('google_images', 'wikimedia_commons'), default='google_images')
+    ap.add_argument('--source', choices=('google_images', 'wikimedia_commons', 'inaturalist'), default='google_images')
     ap.add_argument('--filters', default='', help='ordered morph:Label pairs; default: morphs in input order, capitalised')
     ap.add_argument('--exclude-names', help='file of regular expressions; matching photos are dropped')
     ap.add_argument('--retrieved', default=datetime.date.today().isoformat())
