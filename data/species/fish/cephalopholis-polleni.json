@@ -1,0 +1,116 @@
+{
+  "id": "cephalopholis-polleni",
+  "profile": "curated",
+  "scientific_name": "Cephalopholis polleni",
+  "authority": "(Bleeker, 1868)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Harlequin Hind",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Harlequin Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Harlequin Rockcod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garoupa-arlequim",
+      "lang": "pt",
+      "kind": "common"
+    },
+    {
+      "name": "Pollenei Grouper",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 218175,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cephalopholis"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 1
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Polleni Grouper"
+      ],
+      "summary": "Deep-water hind from oceanic islands, seldom seen above 30 m. Needs about 800 litres, dim caves and tankmates too big to swallow.",
+      "description": "A grouper of steep drop-offs at oceanic islands, rarely seen shallower than 30 metres and taken as deep as 120. It hides in caves and crevices and often swims upside down along the roof of a cave or archway. Its range is a scatter of island localities from the Comoros to the Line Islands; it is unknown from the Red Sea, the East African coast, Sri Lanka, Australia, New Guinea and the larger Indonesian islands. Because it lives so deep, few are collected, and it turns up in the trade only now and then. It lives alone and feeds on fish and crustaceans. It is often confused with the blue line grouper (Cephalopholis formosa).",
+      "care": "For experienced keepers with a large predator or fish-only aquarium of at least 800 litres. Every specimen sold is wild-collected from deep water, and the most common problem is a fish that hides and refuses food after the stress of collection and shipping. Give it a quiet, dimly lit tank with deep caves and overhangs, no bullying tankmates, and time to settle. Corals are safe, but small fish and shrimp are prey. It needs good filtration and skimming and a lid. Keep one per tank.",
+      "feeding": "Eats fish and crustaceans. Start new arrivals on thawed mysis, shrimp and small pieces of fish offered near their cave, and move on to chopped seafood and large carnivore pellets. Juveniles eat once a day; settled adults need a meal only every second day.",
+      "behaviour": "Shy at first, then territorial around its cave. It attacks fish small enough to eat and does not tolerate other groupers. It spends much of the day in shaded crevices. It is recorded as a protogynous hermaphrodite: individuals mature as females and can later change into males. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-arlequim"
+      ],
+      "summary": "Garoupa de águas profundas de ilhas oceânicas, rara acima de 30 m. Precisa de uns 800 litros, tocas escuras e companheiros grandes demais para engolir.",
+      "description": "Uma garoupa dos paredões de ilhas oceânicas, raramente vista acima de 30 metros e já capturada a 120. Esconde-se em grutas e fendas e muitas vezes nada de cabeça para baixo junto ao teto de uma gruta ou arco de pedra. A distribuição é um conjunto esparso de ilhas, das Comores às ilhas Line; não é conhecida no Mar Vermelho, na costa leste da África, no Sri Lanka, na Austrália, na Nova Guiné nem nas grandes ilhas da Indonésia. Por viver tão fundo, poucos exemplares são coletados, e ela aparece no comércio só de vez em quando. Vive sozinha e come peixes e crustáceos. É confundida com a garoupa-formosa (Cephalopholis formosa).",
+      "care": "Para aquaristas experientes com um aquário grande de predadores ou de peixes, de pelo menos 800 litros. Todos os exemplares vendidos são coletados em águas profundas, e o problema mais comum é um peixe que se esconde e recusa comida depois do estresse da coleta e do transporte. Ofereça um aquário calmo, com pouca luz, tocas fundas e lajes, sem companheiros que a intimidem, e dê tempo para ela se adaptar. Os corais estão seguros, mas peixes pequenos e camarões são presas. Precisa de boa filtragem, skimmer e tampa. Mantenha uma por aquário.",
+      "feeding": "Come peixes e crustáceos. Comece com mysis, camarão e pedaços pequenos de peixe descongelados, oferecidos perto da toca, e passe depois para frutos do mar picados e ração grande para carnívoros. Filhotes comem uma vez por dia; adultos adaptados só precisam de uma refeição a cada dois dias.",
+      "behaviour": "Tímida no começo, depois territorial em volta da toca. Ataca peixes pequenos o bastante para comer e não tolera outras garoupas. Passa boa parte do dia em fendas sombreadas. É registrada como hermafrodita protogínica: amadurece como fêmea e pode virar macho depois. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

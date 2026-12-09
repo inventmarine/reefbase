@@ -1,0 +1,83 @@
+{
+  "id": "choridactylus-multibarbus",
+  "profile": "curated",
+  "scientific_name": "Choridactylus multibarbus",
+  "authority": "Richardson, 1848",
+  "rank": "species",
+  "family": "Synanceiidae",
+  "worms_aphia_id": 212573,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Choridactylus"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 190,
+    "lid_required": "no",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "burrower"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orangebanded Stingfish"
+      ],
+      "summary": "Venomous stingfish that buries itself in sand and walks on finger-like fin rays. Needs a sand bed and tankmates too big to eat.",
+      "description": "The lowest rays of its pectoral fins are free and finger-like, and it uses them to walk over the bottom and to seize prey; the genus name comes from the Greek for \"separate fingers\". It belongs to the stonefish family, Synanceiidae, and spends much of its time buried in sand or mud up to its raised eyes, waiting for small fish and crustaceans to come within reach. It lives on soft bottoms from the Red Sea and the Persian Gulf east to Pakistan, India, the Gulf of Thailand, China and the Philippines, and in parts of its range it is a minor food fish. Its dorsal, pelvic and anal spines are venomous, and a sting is painful.",
+      "care": "For a keeper with some experience who sets up a tank for venomous fish. One fish needs at least 190 litres with a sand bed deep enough to bury itself in; open sand matters more than rockwork. Every specimen sold is wild-collected. Tankmates must be too large to fit in its wide mouth, because shrimp and small fish will be eaten. The thing that most often goes wrong is a sting from a fish hidden under the sand, so always find it before putting a hand in and use long tools. If stung, soak the area in water as hot as can be tolerated without scalding and see a doctor. Keep one per tank.",
+      "feeding": "An ambush carnivore of small fish and crustaceans. Start a new fish on live ghost shrimp, then switch to thawed frozen mysis and chopped shrimp held on a feeding stick near its head. Most specimens learn to take frozen food without much trouble.",
+      "behaviour": "A sit-and-wait hunter that stays buried for long periods with only its eyes showing. It crawls on its free pectoral rays rather than swimming. Fish too large to swallow are left alone."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-pedra de faixas laranja"
+      ],
+      "summary": "Peixe venenoso da família dos peixes-pedra que se enterra na areia e anda sobre raios das nadadeiras. Precisa de leito de areia.",
+      "description": "Os raios de baixo das nadadeiras peitorais são soltos, como dedos, e ele os usa para andar sobre o fundo e agarrar a presa; o nome do gênero vem do grego para \"dedos separados\". Pertence à família dos peixes-pedra, Synanceiidae, e passa boa parte do tempo enterrado na areia ou na lama até os olhos, que ficam no alto da cabeça, esperando pequenos peixes e crustáceos chegarem perto. Vive em fundos moles do Mar Vermelho e do Golfo Pérsico até o Paquistão, a Índia, o Golfo da Tailândia, a China e as Filipinas, e em parte dessa área é pescado para consumo em pequena escala. Os espinhos das nadadeiras dorsal, pélvicas e anal são venenosos e a ferroada é dolorosa.",
+      "care": "Para quem já tem alguma experiência e monta um aquário para peixes venenosos. Um exemplar precisa de pelo menos 190 litros, com uma camada de areia funda o bastante para ele se enterrar; areia livre importa mais que rocha. Todos os exemplares à venda são selvagens. Os companheiros precisam ser grandes demais para caber na boca larga dele, porque camarões e peixes pequenos serão comidos. O que mais dá errado é levar uma ferroada de um peixe escondido na areia; localize-o sempre antes de pôr a mão na água e use ferramentas longas. Em caso de ferroada, mergulhe o local em água tão quente quanto se possa suportar, sem queimar, e procure um médico. Mantenha um por aquário.",
+      "feeding": "Carnívoro de emboscada que come pequenos peixes e crustáceos. Comece com camarões-fantasma vivos e depois passe para mysis congelado descongelado e camarão picado, oferecidos numa varinha perto da cabeça. A maioria aprende a aceitar congelados sem muita dificuldade.",
+      "behaviour": "Caçador de espera que fica enterrado por longos períodos, só com os olhos de fora. Anda sobre os raios soltos das peitorais em vez de nadar. Deixa em paz os peixes grandes demais para engolir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
