@@ -8760,6 +8760,97 @@
     "grey face"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-apogonoides",
+   "base": "Ostorhinchus apogonoides cardinalfish",
+   "colour_term": "ostorhinchus apogonoides",
+   "match": [
+    "apogonoides",
+    "goldbelly cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-compressus",
+   "base": "Ostorhinchus compressus cardinalfish",
+   "colour_term": "ostorhinchus compressus",
+   "match": [
+    "compressus",
+    "ochrestriped cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-cyanosoma",
+   "base": "Ostorhinchus cyanosoma cardinalfish",
+   "colour_term": "ostorhinchus cyanosoma",
+   "match": [
+    "cyanosoma",
+    "yellowstriped cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-luteus",
+   "base": "Ostorhinchus luteus cardinalfish",
+   "colour_term": "ostorhinchus luteus",
+   "match": [
+    "luteus",
+    "yellow cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostorhinchus-properuptus",
+   "base": "Ostorhinchus properuptus cardinalfish",
+   "colour_term": "ostorhinchus properuptus",
+   "match": [
+    "properuptus",
+    "gold stripe cardinal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sphaeramia-nematoptera",
+   "base": "Sphaeramia nematoptera cardinalfish",
+   "colour_term": "sphaeramia nematoptera",
+   "match": [
+    "nematoptera",
+    "pajama cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sphaeramia-orbicularis",
+   "base": "Sphaeramia orbicularis cardinalfish",
+   "colour_term": "sphaeramia orbicularis",
+   "match": [
+    "orbicularis",
+    "gold belly cardinal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zoramia-leptacantha",
+   "base": "Zoramia leptacanthus cardinalfish",
+   "colour_term": "zoramia leptacanthus",
+   "match": [
+    "leptacantha",
+    "leptacanthus",
+    "longspine cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "zoramia-viridiventer",
+   "base": "Zoramia viridiventer cardinalfish",
+   "colour_term": "zoramia viridiventer",
+   "match": [
+    "viridiventer",
+    "glass cardinal"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
