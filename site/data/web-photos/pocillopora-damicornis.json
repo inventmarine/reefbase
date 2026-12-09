@@ -1,0 +1,66 @@
+{
+ "species_id": "pocillopora-damicornis",
+ "source": "google_images",
+ "query": "Pocillopora damicornis coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  },
+  {
+   "id": "pink",
+   "label": "Pink"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/195882639/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/195882639/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/116062737",
+   "site": "iNaturalist",
+   "title": "Pocillopora damicornis"
+  },
+  {
+   "morph": "pink",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/112771139/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/112771139/large.jpg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/69494233",
+   "site": "iNaturalist",
+   "title": "Pocillopora damicornis"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/244811166/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/244811166/large.jpg",
+   "width": 1024,
+   "height": 684,
+   "page": "https://www.inaturalist.org/observations/142760921",
+   "site": "iNaturalist",
+   "title": "Pocillopora damicornis"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/178986870/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/178986870/large.jpg",
+   "width": 768,
+   "height": 1024,
+   "page": "https://www.inaturalist.org/observations/106537563",
+   "site": "iNaturalist",
+   "title": "Pocillopora damicornis"
+  }
+ ]
+}

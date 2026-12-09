@@ -135,5 +135,25 @@
       "colour": "Creme, rosa, amarelo, marrom ou azul na natureza; colônias de aquário em geral rosa ou verdes, às vezes com pólipos roxos ou verdes."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "seriatopora-hystrix-hero-01",
+      "role": "hero",
+      "file": "media/seriatopora-hystrix/hero-01-bad2521e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Tan birdsnest coral with dense, interwoven pointed branches",
+        "pt-BR": "Coral ninho-de-pássaro bege com ramos pontiagudos densos e entrelaçados"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

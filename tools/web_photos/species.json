@@ -11105,6 +11105,80 @@
     "spotted coral croucher"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pavona-decussatus",
+   "base": "Pavona decussata coral",
+   "match": [
+    "pavona",
+    "decussata",
+    "decussatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pavona-maldivensis",
+   "base": "Pavona maldivensis coral",
+   "match": [
+    "pavona",
+    "maldivensis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pocillopora-damicornis",
+   "base": "Pocillopora damicornis coral",
+   "match": [
+    "pocillopora",
+    "damicornis",
+    "cauliflower coral"
+   ],
+   "filters": "standard:Standard,pink:Pink"
+  },
+  {
+   "id": "seriatopora-hystrix",
+   "base": "Seriatopora hystrix coral",
+   "match": [
+    "seriatopora",
+    "hystrix",
+    "birdsnest"
+   ],
+   "filters": "standard:Standard,pink:Pink"
+  },
+  {
+   "id": "stylophora-pistillata",
+   "base": "Stylophora pistillata coral",
+   "match": [
+    "stylophora",
+    "pistillata",
+    "cat's paw"
+   ],
+   "filters": "standard:Standard,pink:Pink,purple:Purple"
+  },
+  {
+   "id": "pachyseris-sp",
+   "base": "Pachyseris coral",
+   "match": [
+    "pachyseris",
+    "elephant skin coral"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "porites-sp",
+   "base": "Porites coral",
+   "match": [
+    "porites"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "psammocora-sp",
+   "base": "Psammocora coral",
+   "match": [
+    "psammocora"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
