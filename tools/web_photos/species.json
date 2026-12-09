@@ -9166,6 +9166,87 @@
     "coronation trout"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-abdominalis",
+   "base": "Hippocampus abdominalis seahorse",
+   "colour_term": "hippocampus abdominalis",
+   "match": [
+    "abdominalis",
+    "potbelly seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-barbouri",
+   "base": "Hippocampus barbouri seahorse",
+   "colour_term": "hippocampus barbouri",
+   "match": [
+    "barbouri",
+    "barbouri seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-erectus",
+   "base": "Hippocampus erectus seahorse",
+   "colour_term": "hippocampus erectus",
+   "match": [
+    "erectus",
+    "lined seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-ingens",
+   "base": "Hippocampus ingens seahorse",
+   "colour_term": "hippocampus ingens",
+   "match": [
+    "ingens",
+    "ingen's seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-kuda",
+   "base": "Hippocampus kuda seahorse",
+   "colour_term": "hippocampus kuda",
+   "match": [
+    "kuda",
+    "kuda seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-reidi",
+   "base": "Hippocampus reidi seahorse",
+   "colour_term": "hippocampus reidi",
+   "match": [
+    "reidi",
+    "reidi seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-semispinosus",
+   "base": "Hippocampus spinosissimus seahorse",
+   "colour_term": "hippocampus spinosissimus",
+   "match": [
+    "semispinosus",
+    "spinosissimus",
+    "half-spined seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-zosterae",
+   "base": "Hippocampus zosterae seahorse",
+   "colour_term": "hippocampus zosterae",
+   "match": [
+    "zosterae",
+    "dwarf seahorse"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

@@ -1,0 +1,110 @@
+{
+  "id": "hippocampus-reidi",
+  "profile": "curated",
+  "scientific_name": "Hippocampus reidi",
+  "authority": "Ginsburg, 1933",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Reidi Seahorse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Slender Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brazilian Seahorse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Cavalo-marinho",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 159446,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 25
+      }
+    },
+    "features": [
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Longsnout Seahorse"
+      ],
+      "summary": "Slender western Atlantic seahorse that lives in faithful pairs, from North Carolina to Brazil. Captive-bred fish suit a calm seahorse tank.",
+      "description": "Pairs of this seahorse are monogamous: a male and a female share a home range and stay together, without defending it against others. It lives from North Carolina through the Caribbean to Brazil, usually holding on to gorgonians or seagrass, but it also drifts with floating Sargassum or swims in open water. It is uncommon in most places, although it can be locally common, and it is listed as Near Threatened. For Brazilian hobbyists it is a native seahorse. It has been reared in captivity, and captive-bred fish are offered to hobbyists in several colours. It is commonly confused with the lined seahorse, which lives in the same waters.",
+      "care": "Suits a keeper who has already kept saltwater fish and will give it its own tank: at least 115 litres for a pair, taller than it is long, with gentle flow and plenty of hitching posts such as macroalgae and branching decor. Choose captive-bred fish, which eat frozen mysis; wild ones often need live food and may bring parasites and disease. Keep the water clean and at about 22 to 25 °C, because bacterial infections in warm, dirty water are the usual cause of losses. Keep a pair or a small group, alone or with a few slow, peaceful fish, and no anemones or stinging corals. All seahorses are listed in CITES Appendix II.",
+      "feeding": "Sucks in small crustaceans through its long snout. Feed thawed frozen mysis two or three times a day, letting it settle where the fish can pick it up. Enriched live adult brine shrimp works as a treat or to wean a new arrival. Remove leftovers after each meal.",
+      "behaviour": "Peaceful. Mated pairs stay together and greet each other with a daily courtship display. The female passes her eggs to the male, who carries them in his brood pouch and then gives birth to the young; it breeds in captivity, but rearing the fry takes live food and a separate tank. It does not harm corals or invertebrates, but stinging corals, anemones, strong pumps and fast, aggressive fish are a risk to it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-de-focinho-longo"
+      ],
+      "summary": "Cavalo-marinho esguio do Atlântico ocidental, da Carolina do Norte ao Brasil, que vive em casais fiéis. Exemplares de cativeiro pedem aquário calmo.",
+      "description": "Os casais deste cavalo-marinho são monogâmicos: macho e fêmea dividem uma área de vida e ficam juntos, sem defendê-la de outros. Vive da Carolina do Norte, pelo Caribe, até o Brasil, quase sempre agarrado a gorgônias ou capim marinho, mas também anda à deriva com o sargaço ou nada em mar aberto. É pouco comum na maior parte da área, embora possa ser abundante em alguns lugares, e é classificado como Quase Ameaçado. Para o aquarista brasileiro, é um cavalo-marinho nativo. Já foi criado em cativeiro, e exemplares de criação são oferecidos em várias cores. É muito confundido com o cavalo-marinho-raiado, que vive nas mesmas águas.",
+      "care": "Indicado para quem já manteve peixes marinhos e vai dar a ele um aquário só seu: pelo menos 115 litros para um casal, mais alto do que comprido, com correnteza suave e muitos pontos de apoio, como macroalgas e galhos. Escolha exemplares de cativeiro, que comem mysis congelado; os selvagens muitas vezes precisam de alimento vivo e podem trazer parasitas e doenças. Mantenha a água limpa e entre 22 e 25 °C, porque infecções bacterianas em água quente e suja são a causa habitual de perdas. Mantenha um casal ou um pequeno grupo, sozinhos ou com poucos peixes lentos e pacíficos, sem anêmonas nem corais urticantes. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Suga pequenos crustáceos com o focinho comprido. Dê mysis congelado e descongelado duas ou três vezes por dia, deixando-o assentar onde os peixes conseguem pegar. Artêmia adulta viva e enriquecida serve como petisco ou para adaptar um recém-chegado. Retire as sobras depois de cada refeição.",
+      "behaviour": "Pacífico. Os casais formados ficam juntos e se cumprimentam todo dia com uma exibição de cortejo. A fêmea passa os ovos para o macho, que os carrega na bolsa incubadora e depois dá à luz os filhotes; reproduz em cativeiro, mas criar os filhotes exige alimento vivo e um aquário separado. Não faz mal a corais nem invertebrados, mas corais urticantes, anêmonas, bombas fortes e peixes rápidos e agressivos são um risco para ele."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
