@@ -1,0 +1,138 @@
+{
+  "id": "seriatopora-guttatus",
+  "profile": "curated",
+  "scientific_name": "Seriatopora guttata",
+  "authority": "Veron, 2000",
+  "rank": "species",
+  "synonyms": [
+    "Seriatopora guttatus"
+  ],
+  "family": "Pocilloporidae",
+  "worms_aphia_id": 763800,
+  "other_names": [
+    {
+      "name": "Guttatus Birdnest",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Birdnest Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Seriatopora guttatus",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Coral ninho-de-pássaro",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Seriatopora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "green",
+    "orange",
+    "pink"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Seriatopora guttata"
+      ],
+      "summary": "Birdnest coral sold as aquacultured orange and green strains with speckled polyps. Fast growing, fragile, for a stable SPS tank.",
+      "description": "Long sold as Seriatopora guttatus, it is now spelt guttata, because the species name has to agree with the feminine genus name; guttata is Latin for spotted or speckled. The coral taxonomist Charlie Veron described it in 2000. In the wild it grows on sheltered reef slopes, vertical walls and under overhangs, down to about 40 m, from Madagascar and the Indian Ocean to Indonesia, Australia and the South China Sea. Although it is common, the IUCN Red List rates it Endangered. In reef tanks it is known from aquacultured lines, mainly an orange form with teal polyps and green forms, valued for their colour contrast and fast growth. It is commonly confused with Seriatopora hystrix and Seriatopora caliendrum.",
+      "care": "Suits a keeper who already keeps stony corals in a mature, stable tank of 100 litres or more. Specimens on sale are aquacultured frags. Give moderate to strong light, about 150 to 350 PAR, and moderate to strong, intermittent flow. Keep calcium, alkalinity and magnesium steady and nutrients low. Place it in the middle or upper rockwork with about 10 cm to neighbours, out of reach of corals that sting. The branches are thin and break easily, and the colour fades if the light is too weak or nutrients run high.",
+      "feeding": "Its symbiotic algae supply most of its energy. Fine particulate coral food, rotifers, copepods or phytoplankton a few times a week help growth but are not essential.",
+      "behaviour": "Peaceful, with no sweeper tentacles; stronger corals sting it easily. It grows quickly into a dense bush. In aquariums it is propagated by cutting branch tips.",
+      "colour": "Aquarium strains orange with teal polyps or green with green to pink polyps, the polyps giving a speckled look."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Seriatopora guttata"
+      ],
+      "summary": "Coral ninho-de-pássaro vendido em linhagens de aquicultura laranja e verdes, com pólipos pintados. Cresce rápido, é frágil e pede um aquário de SPS estável.",
+      "description": "Vendida por muito tempo como Seriatopora guttatus, hoje se escreve guttata, porque o nome da espécie precisa concordar com o gênero, que é feminino; guttata é latim para pintada ou salpicada. O taxonomista de corais Charlie Veron a descreveu em 2000. Na natureza cresce em encostas abrigadas, paredões verticais e sob saliências, até cerca de 40 m, de Madagascar e do Índico até a Indonésia, a Austrália e o Mar do Sul da China. Embora seja comum, a Lista Vermelha da IUCN a classifica como Em Perigo. No aquário marinho é conhecida por linhagens de aquicultura, sobretudo uma forma laranja com pólipos azul-esverdeados e formas verdes, valorizadas pelo contraste de cores e pelo crescimento rápido. É confundida com Seriatopora hystrix e Seriatopora caliendrum.",
+      "care": "Indicada para quem já mantém corais duros em um aquário maduro e estável, a partir de 100 litros. Os exemplares à venda são frags de aquicultura. Ofereça luz de moderada a forte, por volta de 150 a 350 de PAR, e fluxo de moderado a forte, intermitente. Mantenha cálcio, alcalinidade e magnésio estáveis e nutrientes baixos. Posicione no meio ou no alto da rocha, com uns 10 cm até os vizinhos, longe de corais que queimam. Os galhos são finos e quebram fácil, e a cor desbota se a luz for fraca demais ou os nutrientes subirem.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia. Alimento particulado fino para corais, rotíferos, copépodes ou fitoplâncton algumas vezes por semana ajudam no crescimento, mas não são essenciais.",
+      "behaviour": "Pacífica, sem tentáculos varredores; corais mais fortes a queimam com facilidade. Cresce rápido formando uma moita densa. No aquário é propagada cortando pontas de galhos.",
+      "colour": "Linhagens de aquário laranja com pólipos azul-esverdeados ou verdes com pólipos verdes a rosados, que dão um aspecto salpicado."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

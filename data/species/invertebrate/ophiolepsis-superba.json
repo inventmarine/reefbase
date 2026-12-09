@@ -1,0 +1,110 @@
+{
+  "id": "ophiolepsis-superba",
+  "profile": "curated",
+  "scientific_name": "Ophiolepis superba",
+  "authority": "H.L. Clark, 1915",
+  "rank": "species",
+  "family": "Ophiolepididae",
+  "synonyms": [
+    "Ophiolepsis superba"
+  ],
+  "other_names": [
+    {
+      "name": "Fancy Tiger Striped Serpent Sea Star",
+      "kind": "trade",
+      "lang": "en"
+    },
+    {
+      "name": "Banded Brittle Star",
+      "kind": "common",
+      "lang": "en"
+    },
+    {
+      "name": "Ophiolepsis superba",
+      "kind": "former"
+    },
+    {
+      "name": "Ofiúro-listrado",
+      "kind": "common",
+      "lang": "pt-BR"
+    }
+  ],
+  "worms_aphia_id": 213464,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Ophiuroidea",
+    "order": "Amphilepidida",
+    "genus": "Ophiolepis"
+  },
+  "group": "invertebrate",
+  "subgroup": "brittle_star",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Banded Serpent Star"
+      ],
+      "summary": "Indo-Pacific serpent star that lives under rubble and scavenges detritus and carrion at night. Hardy and safe with corals.",
+      "description": "It is a hidden cleaner of shallow reefs: in the wild it lives under coral rubble on reef flats and slopes down to about 30 metres, coming out to feed on detritus and dead animals. Its range runs from the Red Sea and East Africa to the Philippines and New Caledonia. For reef keepers it is a hardy serpent star that eats leftover meaty food in places a fish or snail cannot reach, and it shows itself more once it learns when food arrives. The trade name Ophiolepsis superba is a misspelling of the genus Ophiolepis. It is often confused with other banded brittle stars, such as Ophiocoma scolopendrina and Ophiolepis species sold without a name.",
+      "care": "Easy for a reef or fish-only tank of 100 litres or more with rubble or rock to hide under and a patch of sand. Every specimen sold is wild-collected. Acclimate it by slow drip over two to three hours: like all echinoderms it copes badly with sudden changes in salinity, and it must not be lifted out of the water. It does not tolerate copper. Most losses follow a rushed acclimation or poor water after a long shipment. One or two per tank is enough.",
+      "feeding": "A scavenger of detritus and meaty scraps. Give a piece of mysis, chopped shrimp or mussel, or a sinking pellet near its hiding place two or three times a week.",
+      "behaviour": "Peaceful and shy: most of the day it stays under rock or rubble, and at night or at feeding time it crawls out over the sand. It does not harm corals, fish or other invertebrates. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ofiúro-listrado"
+      ],
+      "summary": "Serpente-do-mar do Indo-Pacífico que vive sob cascalho e come detritos e animais mortos à noite. Resistente e segura para corais.",
+      "description": "É uma faxineira escondida dos recifes rasos: na natureza vive sob cascalho de coral em platôs e encostas até uns 30 metros e sai para comer detritos e animais mortos. Ocorre do Mar Vermelho e da África Oriental até as Filipinas e a Nova Caledônia. No aquário marinho é uma serpente-do-mar resistente, que come restos de alimento carnoso em lugares onde peixes e caramujos não chegam, e aparece mais depois que aprende a hora da comida. O nome comercial Ophiolepsis superba é um erro de grafia do gênero Ophiolepis. É confundida com outros ofiúros listrados, como Ophiocoma scolopendrina e espécies de Ophiolepis vendidas sem nome.",
+      "care": "Fácil para aquário de recife ou só de peixes com 100 litros ou mais, com cascalho ou rochas para se esconder e um trecho de areia. Todos os exemplares são coletados na natureza. Faça a aclimatação por gotejamento lento durante duas a três horas: como todo equinodermo, ele tolera mal mudanças bruscas de salinidade, e não deve ser tirado da água. Não tolera cobre. A maioria das perdas vem de aclimatação apressada ou de água ruim depois de um transporte longo. Um ou dois por aquário bastam.",
+      "feeding": "Come detritos e restos de alimento carnoso. Dê um pedaço de mysis, camarão ou mexilhão picado, ou uma ração de fundo perto do esconderijo duas ou três vezes por semana.",
+      "behaviour": "Pacífica e tímida: passa a maior parte do dia sob rochas ou cascalho e, à noite ou na hora da comida, sai andando pela areia. Não faz mal a corais, peixes ou outros invertebrados. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

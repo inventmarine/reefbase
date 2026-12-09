@@ -1,0 +1,103 @@
+{
+  "id": "echinometra-sp",
+  "profile": "curated",
+  "scientific_name": "Echinometra sp.",
+  "authority": "Gray, 1825",
+  "rank": "genus",
+  "family": "Echinometridae",
+  "other_names": [
+    {
+      "name": "Shortspine Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Rock Burrowing Urchin",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 179659,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "genus": "Echinometra"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific",
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "burrower",
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rock-boring Urchin"
+      ],
+      "summary": "Echinometra urchins sold without a species name. Small night grazers that bore into rock; they need live rock, stable water and no copper.",
+      "description": "This record covers Echinometra urchins sold only under the genus name, usually as shortspine or rock-burrowing urchins. Echinometra are the rock-boring urchins of tropical shores: with spines and teeth they carve hollows into limestone and dead coral, shelter there by day and graze algae at night, and on many reefs they are a major cause of bioerosion. The genus lives in warm seas worldwide, with Echinometra mathaei and Echinometra oblonga in the Indo-Pacific, Echinometra lucunter and Echinometra viridis in the Atlantic and Caribbean, and Echinometra vanbrunti in the eastern Pacific. Without a close look at the animal the species cannot be told apart, so shops sell them by colour. If you know the species, its own page has the exact care.",
+      "care": "Suits a mature reef or fish-only tank of 100 litres or more with plenty of live rock. All are wild-collected. They are small, steady grazers, but they scrape and bore into rock and can push loose frags off, so glue frags down. Never use copper, keep salinity stable and nitrate low; shedding spines are a warning sign. Several can share a large tank, each with its own hole.",
+      "feeding": "Graze film and algae on rock at night. When algae run short, place a small piece of nori near the urchin's hole every day or two.",
+      "behaviour": "Peaceful and sedentary; each keeps to its own hole or crevice and may push other urchins away from it. Active at night. Triggerfish, large wrasses and puffers eat them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Rock-boring Urchin"
+      ],
+      "summary": "Ouriços Echinometra vendidos sem nome de espécie. Pequenos pastadores noturnos que cavam a rocha; precisam de rocha viva, água estável e nada de cobre.",
+      "description": "Este registro cobre os ouriços Echinometra vendidos só com o nome do gênero, em geral como shortspine urchin ou ouriço escavador. Os Echinometra são os ouriços que perfuram rocha nas costas tropicais: com espinhos e dentes eles abrem buracos em calcário e coral morto, ficam neles de dia e pastam alga à noite, e em muitos recifes são uma causa importante de bioerosão. O gênero vive em mares quentes do mundo todo, com Echinometra mathaei e Echinometra oblonga no Indo-Pacífico, Echinometra lucunter e Echinometra viridis no Atlântico e no Caribe, e Echinometra vanbrunti no Pacífico Oriental; Echinometra lucunter ocorre nos costões do litoral brasileiro. Sem olhar o animal de perto não dá para distinguir as espécies, por isso são vendidos pela cor. Se você souber a espécie, a página dela tem os cuidados exatos.",
+      "care": "Para aquário de recife maduro ou só de peixes, de 100 litros ou mais e com bastante rocha viva. Todos são coletados na natureza. São pastadores pequenos e constantes, mas raspam e cavam a rocha e podem derrubar frags soltos, então cole os frags. Nunca use cobre, mantenha salinidade estável e nitrato baixo; espinhos caindo são sinal de alerta. Vários podem dividir um aquário grande, cada um com sua toca.",
+      "feeding": "Pastam biofilme e alga nas rochas à noite. Quando faltar alga, coloque um pedacinho de nori perto da toca a cada um ou dois dias.",
+      "behaviour": "Pacíficos e sedentários; cada um fica na sua toca ou fenda e pode afastar outros ouriços dela. Ativos à noite. Peixes-porco, bodiões grandes e baiacus os comem."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

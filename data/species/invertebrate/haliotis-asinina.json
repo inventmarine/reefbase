@@ -1,0 +1,105 @@
+{
+  "id": "haliotis-asinina",
+  "profile": "curated",
+  "scientific_name": "Haliotis asinina",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Haliotidae",
+  "other_names": [
+    {
+      "name": "Tropical Abalone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ass's Ear Abalone",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Abalone Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Green Abalone Snail",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 147456,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Lepetellida",
+    "genus": "Haliotis"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Donkey's Ear Abalone"
+      ],
+      "summary": "Tropical abalone that grazes algae on rock and glass at night. Hardy in a mature reef with plenty of algae; hobby animals are often hatchery-raised.",
+      "description": "Most abalone are cold-water animals fished and farmed for food, but the donkey's ear abalone is tropical, which is why it is one of the few that can live in a reef tank. It lives on shallow coral reefs, in the intertidal and down to about 10 metres, from the eastern Indian Ocean to the central Pacific, including southern Japan and northern Australia. By day it shelters in crevices; at night it glides over rock and rubble grazing algae. It is farmed for food in Southeast Asia, and many of the abalone now offered to reef keepers are hatchery-raised, including hybrids with Haliotis squamata. Keepers like it as a large, steady grazer that moves with care and rarely topples corals. It is commonly confused with Stomatella snails and with other abalone.",
+      "care": "Moderate: it needs a mature reef of at least 100 litres with good water movement and enough algae to graze, plus low nitrate and no copper. Hobby specimens are often aquacultured. Abalone from seafood markets are temperate species and do not survive in a tropical tank. The thing that most often goes wrong is starvation once the algae is gone; the second is injury from prying it off the rock. Never pull it from behind: slide a card under the front edge, or let it crawl onto your hand. Several can share a large tank.",
+      "feeding": "Grazes microalgae and film algae from rock and glass, mostly at night. Supplement with dried seaweed (nori) or spirulina tablets when the rock is grazed bare.",
+      "behaviour": "Peaceful and coral safe. It hides in crevices by day and grazes at night, clamping tightly to the rock when disturbed. It is bred in hatcheries but not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Haliotis asinina"
+      ],
+      "summary": "Abalone tropical que pasta algas na rocha e no vidro à noite. Resistente num recife maduro com bastante alga; os do hobby muitas vezes vêm de cultivo.",
+      "description": "A maioria dos abalones é de água fria, pescada e cultivada para consumo, mas Haliotis asinina é tropical, e por isso é um dos poucos que vivem num aquário de recife. Vive em recifes de coral rasos, da zona entremarés até uns 10 metros, do leste do Oceano Índico ao Pacífico central, incluindo o sul do Japão e o norte da Austrália. De dia se abriga em fendas; à noite desliza pela rocha e pelo cascalho pastando algas. É cultivado para alimentação no Sudeste Asiático, e muitos dos abalones oferecidos hoje aos aquaristas vêm de cultivo, inclusive híbridos com Haliotis squamata. O aquarista gosta dele como pastador grande e constante, que se move com cuidado e raramente derruba corais. É confundido com caramujos Stomatella e com outros abalones.",
+      "care": "Moderado: precisa de um recife maduro de pelo menos 100 litros, com boa circulação e alga suficiente para pastar, além de nitrato baixo e nada de cobre. Os exemplares do hobby muitas vezes são de cultivo. Abalones de peixaria são espécies de água fria e não sobrevivem num aquário tropical. O que mais dá errado é a fome quando a alga acaba; em seguida vêm os ferimentos ao arrancá-lo da rocha. Nunca o puxe por trás: passe um cartão por baixo da borda da frente ou deixe que suba na sua mão. Vários podem dividir um aquário grande.",
+      "feeding": "Pasta microalgas e película de algas da rocha e do vidro, principalmente à noite. Complemente com alga seca (nori) ou pastilhas de spirulina quando a rocha estiver limpa.",
+      "behaviour": "Pacífico e seguro para corais. Esconde-se em fendas de dia e pasta à noite, grudando com força na rocha quando incomodado. É reproduzido em fazendas de cultivo, mas não em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
