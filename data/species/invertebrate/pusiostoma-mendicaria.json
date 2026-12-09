@@ -100,5 +100,25 @@
       "behaviour": "Pacífico com peixes e corais, mas predador de pequenos invertebrados como vermes e caramujos. Ativo principalmente à noite e escondido em fendas durante o dia. Vários podem conviver."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "pusiostoma-mendicaria-hero-01",
+      "role": "hero",
+      "file": "media/pusiostoma-mendicaria/hero-01-444e19b2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A bumblebee snail with black and yellow bands crawls over sand.",
+        "pt-BR": "Um caramujo-abelha de faixas pretas e amarelas rasteja sobre a areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

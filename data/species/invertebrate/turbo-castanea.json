@@ -85,5 +85,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Abriga-se em fendas e sai para raspar à vista, principalmente à noite."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "turbo-castanea-hero-01",
+      "role": "hero",
+      "file": "media/turbo-castanea/hero-01-b797cde8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A chestnut turban snail with a knobbly shell grazes on rock.",
+        "pt-BR": "Um caramujo-turbo-castanho de concha nodosa pasta sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

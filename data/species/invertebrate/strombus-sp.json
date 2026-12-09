@@ -101,6 +101,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Ativo de dia, revolve a areia e salta por ela, às vezes se enterrando, o que mantém a camada de cima remexida."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "strombus-sp-hero-01",
+      "role": "hero",
+      "file": "media/strombus-sp/hero-01-618f818d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A fighting conch extends its eyes and foot from a flared shell on the sand.",
+        "pt-BR": "Um estrombo estende os olhos e o pé para fora da concha alargada sobre a areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

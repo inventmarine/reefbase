@@ -1,0 +1,38 @@
+{
+ "species_id": "trochus-radiatus",
+ "source": "google_images",
+ "query": "Trochus radiatus radiate topshell",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://static.inaturalist.org/photos/582849272/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://static.inaturalist.org/photos/582849272/large.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://www.inaturalist.org/observations/322213316",
+   "site": "iNaturalist",
+   "title": "Radiate topshell (Trochus radiatus)"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/481787467/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/481787467/large.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://www.inaturalist.org/observations/268054955",
+   "site": "iNaturalist",
+   "title": "Radiate topshell (Trochus radiatus)"
+  }
+ ]
+}
