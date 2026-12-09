@@ -38,7 +38,8 @@
     "western_pacific",
     "central_pacific",
     "great_barrier_reef",
-    "hawaii"
+    "hawaii",
+    "eastern_pacific"
   ],
   "origin_types": [
     "wild"
@@ -96,5 +97,25 @@
       "behaviour": "Pacífico e lento. Não mexe com corais, peixes ou crustáceos e passa o tempo andando sobre a areia, muitas vezes exposto durante o dia. Quando é manuseado com força ou atacado, solta um líquido vermelho tóxico e pode expelir o intestino. Não é reproduzido em aquário, mas pode se dividir em dois sozinho."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "holothuria-atra-hero-01",
+      "role": "hero",
+      "file": "media/holothuria-atra/hero-01-60b5731a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A black sea cucumber resting on pale sand.",
+        "pt-BR": "Um pepino-do-mar preto sobre areia clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
