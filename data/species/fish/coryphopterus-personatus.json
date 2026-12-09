@@ -1,0 +1,64 @@
+{
+  "id": "coryphopterus-personatus",
+  "profile": "curated",
+  "scientific_name": "Coryphopterus personatus",
+  "authority": "(Jordan & Thompson, 1905)",
+  "rank": "species",
+  "family": "Gobiidae",
+  "worms_aphia_id": 276432,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Coryphopterus"
+  },
+  "group": "fish",
+  "subgroup": "goby",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Masked Goby"
+      ],
+      "summary": "A small Caribbean goby that hovers in groups and feeds on plankton.",
+      "description": "Masked gobies gather above Caribbean reefs to pick zooplankton from the water. They retreat toward shelter when disturbed and may mix with the closely related glass goby, Coryphopterus hyalinus, which is easily confused with them.",
+      "care": "For a keeper with a mature aquarium of at least 40 litres and sheltered rockwork. Fish in the trade are generally wild-collected. A small group needs room to hover and peaceful companions; larger or predatory fish may eat them.",
+      "feeding": "Offer appropriately small zooplankton, enriched live foods or fine frozen foods in small portions two or more times daily. Watch each fish to ensure it feeds.",
+      "behaviour": "A peaceful, social goby that hovers near shelter and retreats into the reef when threatened. Keep with small, non-aggressive fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Góbio-mascarado"
+      ],
+      "summary": "Pequeno góbio do Caribe que nada em grupos e se alimenta de plâncton.",
+      "description": "Góbios-mascarados se reúnem acima dos recifes caribenhos para capturar zooplâncton na água. Recuam para abrigos quando perturbados e podem se misturar ao góbio-de-vidro, Coryphopterus hyalinus, espécie próxima com a qual são facilmente confundidos.",
+      "care": "Para aquarista com aquário maduro de pelo menos 40 litros e rochas com abrigos. Os animais do comércio geralmente são coletados na natureza. Um pequeno grupo precisa de espaço para nadar e de companheiros pacíficos; peixes maiores ou predadores podem comê-los.",
+      "feeding": "Ofereça zooplâncton de tamanho adequado, alimento vivo enriquecido ou congelados finos em pequenas porções duas ou mais vezes ao dia. Observe se cada peixe se alimenta.",
+      "behaviour": "Góbio pacífico e social que nada perto do abrigo e se recolhe ao recife quando ameaçado. Mantenha com peixes pequenos e não agressivos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -11365,6 +11365,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "coryphopterus-personatus",
+   "base": "coryphopterus personatus masked goby",
+   "colour_term": "coryphopterus personatus",
+   "match": [
+    "coryphopterus personatus",
+    "masked goby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "cleidopus-gloriamaris",
    "base": "cleidopus gloriamaris australian pineapplefish",
    "colour_term": "cleidopus gloriamaris",
