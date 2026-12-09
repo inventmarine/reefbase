@@ -1,0 +1,114 @@
+{
+  "id": "tubipora-musica",
+  "profile": "curated",
+  "scientific_name": "Tubipora musica",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Tubiporidae",
+  "worms_aphia_id": 207409,
+  "other_names": [
+    {
+      "name": "Organ Pipe Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Tubipora"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "green",
+    "red"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": "moderate",
+    "growth_rate": "slow",
+    "growth_form": [
+      "colonial_polyps",
+      "massive"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pipe Organ Coral"
+      ],
+      "summary": "Octocoral that builds a bright red skeleton of upright tubes, each topped by a feathery polyp. Peaceful, slow-growing and stays put.",
+      "description": "A soft coral that builds a hard skeleton. Each polyp sits in a stony tube made of fused sclerites, and the tubes stand side by side like the pipes of an organ, joined at intervals by horizontal platforms. The skeleton is bright red, which shows only where the polyps are closed or the tissue has died back. WoRMS accepts seven Tubipora species, and aquarium colonies are sold as Tubipora musica; trade in all of them is regulated under CITES Appendix II. On reefs from the Red Sea and East Africa to Australia and the Marshall Islands, it grows on reef flats and slopes, often in shallow water. In the aquarium it is valued as a peaceful, polyp-covered coral that stays where it is put. It is confused with green star polyps and clove polyps.",
+      "care": "Suits keepers with a mature, stable tank of 75 litres or more. Aquacultured frags are available alongside wild colonies. Give it moderate to high light, about 100 to 250 PAR, and moderate, changing flow that keeps detritus off the colony without pressing the polyps flat. It needs stable calcium, alkalinity and magnesium for its skeleton. It does not sting neighbours, but give it about 10 cm so that faster corals do not overgrow it. The most common problem is algae or cyanobacteria settling between the tubes; once the tissue there dies back, it rarely recovers, so clean water and good flow matter most.",
+      "feeding": "Most of its energy comes from its symbiotic algae. Phytoplankton or fine particulate coral foods once or twice a week are optional.",
+      "behaviour": "Peaceful, without sweeper tentacles, and it does not spread over the rockwork. The polyps close at night and when disturbed. It grows slowly; pieces of the skeleton with living tissue can be broken off and glued down to start new colonies.",
+      "colour": "Tan, grey-green or bright green feathery polyps over a deep red tubular skeleton; purple-polyp forms are also sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral tubo de órgão"
+      ],
+      "summary": "Octocoral que constrói um esqueleto vermelho de tubos eretos, cada um com um pólipo plumoso. Pacífico, cresce devagar e não se espalha.",
+      "description": "Um coral mole que constrói um esqueleto duro. Cada pólipo fica num tubo rígido feito de escleritos fundidos, e os tubos ficam lado a lado como os canos de um órgão, ligados de tempos em tempos por plataformas horizontais. O esqueleto é vermelho-vivo, o que só aparece onde os pólipos estão fechados ou o tecido morreu. O WoRMS aceita sete espécies de Tubipora, e as colônias de aquário são vendidas como Tubipora musica; o comércio de todas é regulado pelo Anexo II da CITES. Nos recifes do Mar Vermelho e da África Oriental até a Austrália e as Ilhas Marshall, cresce em platôs e encostas, muitas vezes em águas rasas. No aquário é apreciado como um coral pacífico, coberto de pólipos, que fica onde é colocado. É confundido com o GSP e os clove polyps.",
+      "care": "Para quem tem um aquário marinho maduro e estável a partir de 75 litros. Há frags de aquicultura além de colônias selvagens. Ofereça luz moderada a forte, entre 100 e 250 de PAR, e fluxo moderado e variado, que tire o detrito da colônia sem achatar os pólipos. Precisa de cálcio, alcalinidade e magnésio estáveis para o esqueleto. Não queima os vizinhos, mas deixe uns 10 cm para que corais mais rápidos não o cubram. O problema mais comum é alga ou cianobactéria se instalando entre os tubos; quando o tecido ali morre, raramente volta, então água limpa e bom fluxo são o mais importante.",
+      "feeding": "A maior parte da energia vem das algas simbiontes. Fitoplâncton ou rações finas para corais uma ou duas vezes por semana são opcionais.",
+      "behaviour": "Pacífico, sem tentáculos varredores, e não se espalha pela rocha. Os pólipos fecham à noite e quando incomodados. Cresce devagar; pedaços do esqueleto com tecido vivo podem ser quebrados e colados para formar novas colônias.",
+      "colour": "Pólipos plumosos bege, verde-acinzentados ou verde-vivo sobre um esqueleto tubular vermelho-escuro; há formas de pólipos roxos à venda."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

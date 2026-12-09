@@ -24,7 +24,8 @@
     "western_pacific"
   ],
   "origin_types": [
-    "wild"
+    "wild",
+    "captive_bred"
   ],
   "tank_requirements": {
     "min_tank_size": 100,
@@ -62,7 +63,8 @@
     "behaviour": [
       "territorial",
       "hides"
-    ]
+    ],
+    "reproduction": "breeds_in_captivity"
   },
   "content": {
     "en": {
@@ -71,9 +73,9 @@
       ],
       "summary": "Rare, nervous little cave fish from the seas around southern Japan and Taiwan. Peaceful and reef safe; the male broods the eggs in his mouth.",
       "description": "The northern member of a small genus of mouthbrooders. Of the three Assessor species, this is the one that lives far from Australia, mainly in the seas around southern Japan and Taiwan, while its two relatives are found from the Great Barrier Reef to New Guinea and New Caledonia. It is named after the ichthyologist John E. Randall, who collected the first specimens. It lives in shallow reef gullies, at about 1 to 6 metres, where it hovers at the mouths of holes and caves, and field guides describe it as strikingly nervous: it vanishes into the rock at the slightest disturbance. As in its relatives, the male guards the eggs in his mouth until they hatch. Despite the basslet name used in the trade, it belongs to the longfins (Plesiopidae). It reaches the aquarium trade only now and then, and for keepers it is a small, harmless fish for a calm tank with plenty of shelter. It is most often confused with the blue assessor.",
-      "care": "For a calm reef or fish-only tank of 100 litres or more, with many caves and overhangs. Every fish sold is wild-collected, and it is seldom available. It is more timid than its relatives, so it suits keepers who can give it quiet, gentle tankmates and time to settle; with boisterous fish it may hide for good and starve. Keep one, or a small group in a larger tank with several separate caves. Cover the tank, as a frightened cave fish can jump.",
+      "care": "For a calm reef or fish-only tank of 100 litres or more, with many caves and overhangs. It is seldom available, as wild fish from Japan or as captive-bred fish. It is more timid than its relatives, so it suits keepers who can give it quiet, gentle tankmates and time to settle; with boisterous fish it may hide for good and starve. Keep one, or a small group in a larger tank with several separate caves. Cover the tank, as a frightened cave fish can jump.",
       "feeding": "A small carnivore that picks tiny crustaceans and other plankton from the water. Feed two or three small portions a day of thawed frozen mysis, brine shrimp or a fine mixed meaty food, and try small pellets once it is eating. Let food drift close to its cave and check that it actually gets some, since a shy newcomer is easily outcompeted.",
-      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates, though it defends its hole against its own kind and similar cave fish. Very skittish: it hovers at the entrance of a crevice, often upside down, and darts inside at any movement. Males mouthbrood the eggs."
+      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates, though it defends its hole against its own kind and similar cave fish. Very skittish: it hovers at the entrance of a crevice, often upside down, and darts inside at any movement. Males mouthbrood the eggs, and the species has been bred commercially."
     },
     "pt-BR": {
       "common_names": [
@@ -81,9 +83,9 @@
       ],
       "summary": "Pequeno peixe de toca, raro e nervoso, dos mares do sul do Japão e de Taiwan. Pacífico e seguro para reef; o macho incuba os ovos na boca.",
       "description": "O representante do norte num pequeno gênero de peixes que incubam os ovos na boca. Das três espécies de Assessor, esta é a que vive longe da Austrália, principalmente nos mares do sul do Japão e de Taiwan, enquanto as duas parentes ocorrem da Grande Barreira de Corais até a Nova Guiné e a Nova Caledônia. O nome homenageia o ictiólogo John E. Randall, que coletou os primeiros exemplares. Vive em canais rasos de recife, entre cerca de 1 e 6 metros, onde paira na entrada de buracos e tocas, e os guias de campo o descrevem como muito nervoso: some na rocha ao menor movimento. Como nos parentes, o macho guarda os ovos na boca até a eclosão. Apesar do nome de basslet usado no comércio, pertence à família Plesiopidae. Aparece no comércio só de vez em quando e, para o aquarista, é um peixe pequeno e inofensivo para um aquário calmo e com muito abrigo. É mais confundido com o blue assessor.",
-      "care": "Para um aquário marinho calmo, reef ou só de peixes, a partir de 100 litros, com muitas tocas e saliências. Todos os exemplares vendidos são selvagens, e ele raramente aparece à venda. É mais tímido que os parentes, então combina com aquaristas que podem oferecer companheiros tranquilos e tempo para a adaptação; com peixes agitados, pode ficar escondido de vez e morrer de fome. Mantenha um, ou um pequeno grupo num aquário maior com várias tocas separadas. Tampe o aquário, porque um peixe de toca assustado pode saltar.",
+      "care": "Para um aquário marinho calmo, reef ou só de peixes, a partir de 100 litros, com muitas tocas e saliências. Raramente aparece à venda, como exemplares selvagens do Japão ou de cativeiro. É mais tímido que os parentes, então combina com aquaristas que podem oferecer companheiros tranquilos e tempo para a adaptação; com peixes agitados, pode ficar escondido de vez e morrer de fome. Mantenha um, ou um pequeno grupo num aquário maior com várias tocas separadas. Tampe o aquário, porque um peixe de toca assustado pode saltar.",
       "feeding": "Pequeno carnívoro que captura crustáceos minúsculos e outros organismos do plâncton. Ofereça duas ou três porções pequenas por dia de mysis, artêmia ou mix carnívoro fino congelados e descongelados, e tente ração em grânulos pequenos quando ele já estiver comendo. Deixe a comida passar perto da toca e confira se ele realmente come, porque um recém-chegado tímido perde fácil a disputa.",
-      "behaviour": "Pacífico com os outros peixes e inofensivo para corais e invertebrados, mas defende seu buraco contra a própria espécie e contra peixes de toca parecidos. Muito arisco: paira na entrada de uma fenda, muitas vezes de cabeça para baixo, e entra correndo a qualquer movimento. Os machos incubam os ovos na boca."
+      "behaviour": "Pacífico com os outros peixes e inofensivo para corais e invertebrados, mas defende seu buraco contra a própria espécie e contra peixes de toca parecidos. Muito arisco: paira na entrada de uma fenda, muitas vezes de cabeça para baixo, e entra correndo a qualquer movimento. Os machos incubam os ovos na boca, e a espécie já é criada comercialmente."
     }
   },
   "updated_at": "2026-12-09",

@@ -110,5 +110,25 @@
       "behaviour": "Pacífico com outros peixes, mas pode perseguir peixes-borboleta parecidos. Forma casais para reproduzir; dois adultos sem par podem brigar num aquário pequeno. Como a maioria dos peixes-borboleta, pode beliscar pólipos de coral, zoantídeos, vermes-espanadores e o manto de tridacnas, por isso não é confiável em aquário de corais. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-robustus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-robustus/hero-01-797b65b9.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Three-banded Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-de-três-faixas nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

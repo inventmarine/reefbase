@@ -1,0 +1,113 @@
+{
+  "id": "parupeneus-multifasciatus",
+  "profile": "curated",
+  "scientific_name": "Parupeneus multifasciatus",
+  "authority": "(Quoy & Gaimard, 1825)",
+  "rank": "species",
+  "family": "Mullidae",
+  "worms_aphia_id": 277820,
+  "other_names": [
+    {
+      "name": "Multibar Goatfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Crimson Manybar Goatfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Banded Goatfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saramunete",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Parupeneus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Manybar Goatfish"
+      ],
+      "summary": "Pacific goatfish that probes sand and rubble with its barbels for crabs and shrimp. Active and peaceful with fish, but it eats ornamental crustaceans.",
+      "description": "A Pacific goatfish found from Christmas Island in the eastern Indian Ocean across to Hawaii, the Marquesas and the Tuamotus, north to southern Japan and south to Lord Howe Island. It forages by day over sand patches, rubble, limestone and coral bottoms of reef flats and shallow lagoons, and has been recorded down to about 160 m. Its two chin barbels, packed with taste receptors, do the searching, and it mostly eats small crabs and shrimps, plus fish eggs laid on the bottom, molluscs and foraminiferans. It can shift quickly between a pale and a darker, richly marked colour, depending on mood and activity. For a reef keeper it is a lively bottom fish for a large fish-only tank: always on the move, it turns over the sand and keeps the lower part of the tank busy.",
+      "care": "Suits a keeper with some experience and a mature tank of at least 600 litres, with a long run of soft, open sand and rock kept to the sides. All fish sold are wild-collected. The thing that goes wrong most is feeding: it needs several meals a day and loses weight fast on one. Do not add it to a reef tank with ornamental shrimp, small crabs or a sand bed you want to keep full of worms. Keep one, or a small group in a very large system. Cover the tank, since startled goatfish can jump.",
+      "feeding": "Carnivore. Feed three to five small meals a day of thawed mysis, chopped shrimp, clam and squid, mixed frozen meaty foods and sinking pellets. Live brine shrimp or small live shrimp help a reluctant new fish start eating.",
+      "behaviour": "Peaceful with fish it cannot swallow and leaves corals alone, but it hunts shrimp, crabs and other small crustaceans and digs through the sand. It sometimes forages in small groups in the wild. It spawns in open water and has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Saramunete-de-muitas-barras"
+      ],
+      "summary": "Saramunete do Pacífico que vasculha areia e cascalho com os barbilhões atrás de caranguejos e camarões. Pacífico com peixes, mas come crustáceos.",
+      "description": "Um saramunete do Pacífico que vai da ilha Christmas, no leste do Índico, até o Havaí, as Marquesas e as Tuamotu, ao norte até o sul do Japão e ao sul até a ilha Lord Howe. Forrageia durante o dia sobre manchas de areia, cascalho, calcário e fundos de coral em platôs recifais e lagunas rasas, e já foi registrado a cerca de 160 m. Quem procura são os dois barbilhões do queixo, cheios de receptores de sabor, e ele come principalmente caranguejos e camarões pequenos, além de ovos de peixe postos no fundo, moluscos e foraminíferos. Pode mudar depressa de uma coloração pálida para outra mais escura e marcada, conforme o humor e a atividade. Para o aquarista é um peixe de fundo animado para um aquário grande só de peixes: sempre em movimento, revira a areia e dá vida à parte de baixo do aquário.",
+      "care": "Indicado para quem tem alguma experiência e um aquário maduro de pelo menos 600 litros, com uma faixa longa de areia fina e livre e as rochas nas laterais. Todos os exemplares à venda são selvagens. O que mais dá errado é a alimentação: ele precisa de várias refeições por dia e emagrece rápido com uma só. Não o coloque num reef com camarões ornamentais, caranguejos pequenos ou um leito de areia que você quer cheio de vida. Mantenha um, ou um grupo pequeno num sistema muito grande. Tampe o aquário, porque saramunetes assustados podem saltar.",
+      "feeding": "Carnívoro. Dê de três a cinco refeições pequenas por dia de mysis descongelado, camarão, marisco e lula picados, mix carnívoro congelado e ração granulada que afunde. Artêmia viva ou camarões vivos pequenos ajudam um peixe novo e arredio a começar a comer.",
+      "behaviour": "Pacífico com peixes que não consegue engolir e não mexe em corais, mas caça camarões, caranguejos e outros crustáceos pequenos e cava a areia. Na natureza às vezes forrageia em grupos pequenos. Desova em água aberta e não foi reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

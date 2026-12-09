@@ -1,0 +1,101 @@
+{
+  "id": "sargocentron-xantherythrum",
+  "profile": "curated",
+  "scientific_name": "Sargocentron xantherythrum",
+  "authority": "(Jordan & Evermann, 1903)",
+  "rank": "species",
+  "family": "Holocentridae",
+  "other_names": [
+    {
+      "name": "Striped Squirrelfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red-white Squirrelfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 272221,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Sargocentron"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "live_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hawaiian Squirrelfish"
+      ],
+      "summary": "Small squirrelfish found only around Hawaii and Johnston Atoll. One of the better sizes for aquariums, but a night hunter of shrimp and crabs.",
+      "description": "A squirrelfish that lives nowhere but Hawaii. FishBase lists it only from the Hawaiian Islands and nearby Johnston Atoll, where it is a common sight for divers on seaward reefs below the surge zone, gathering around caves and ledges by day. It has been recorded from 1 m down to more than 200 m. At night it leaves the rock to feed, mainly on crustaceans. For aquarium keepers its appeal is its size: at around 15 cm it is one of the smallest Sargocentron in the trade, so it fits tanks that the larger species outgrow. Like other squirrelfish it carries a long spine at the corner of each gill cover, and the family is known for the clicks and grunts it makes with its swim bladder. It is easily confused with the crown squirrelfish (Sargocentron diadema), which shares its Hawaiian reefs, and with the blue-lined squirrelfish (S. tiere).",
+      "care": "A good choice for a keeper with a stable tank of at least 250 litres and rockwork full of caves and ledges, ideally with a dim corner. Every fish in the trade is wild-collected in Hawaiian waters. Most adapt well, but a new arrival may hide and refuse food for a few days; feed at lights-out and use live shrimp if needed. The usual problem is predation on cleaner shrimp, small crabs and very small fish, so plan the stocking around it. Keep one, or a few together in a larger tank with a cave for each. Lift it out in a container rather than a net, as the gill-cover spines catch easily.",
+      "feeding": "Mainly a crustacean eater. Feed thawed mysis, chopped shrimp and mixed frozen seafood once or twice a day, preferably in the evening. Many learn to take large pellets once they are settled.",
+      "behaviour": "Peaceful with fish it cannot swallow and harmless to corals, but crustaceans are its natural prey. It stays in the shade of its cave during the day and becomes active at dusk. Several can share a tank if each has a refuge. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-esquilo havaiano"
+      ],
+      "summary": "Peixe-esquilo pequeno, encontrado só no Havaí e no atol Johnston. Um dos tamanhos mais práticos para aquário, mas caça camarões e caranguejos à noite.",
+      "description": "Um peixe-esquilo que só existe no Havaí. O FishBase o registra apenas nas ilhas havaianas e no vizinho atol Johnston, onde é presença comum para mergulhadores nos recifes externos, abaixo da zona de arrebentação, reunido perto de tocas e marquises durante o dia. Já foi registrado de 1 m até mais de 200 m de profundidade. À noite deixa a rocha para comer, sobretudo crustáceos. Para o aquarista, o atrativo é o tamanho: com cerca de 15 cm, é um dos menores Sargocentron do comércio, então cabe em aquários que as espécies grandes logo deixam pequenos. Como outros peixes-esquilo, tem um espinho longo no canto de cada opérculo, e a família é conhecida pelos estalos e grunhidos que faz com a bexiga natatória. É fácil confundi-lo com Sargocentron diadema, que divide os mesmos recifes havaianos, e com S. tiere.",
+      "care": "Boa escolha para quem tem um aquário estável de pelo menos 250 litros, com rochas cheias de tocas e marquises, de preferência com um canto mais escuro. Todos os exemplares à venda são selvagens, coletados em águas havaianas. A maioria se adapta bem, mas o recém-chegado pode se esconder e recusar comida por alguns dias; alimente quando a luz apagar e use camarão vivo se precisar. O problema mais comum é a predação de camarões-limpadores, caranguejos pequenos e peixes muito pequenos, então planeje a população com isso em mente. Mantenha um, ou alguns juntos num aquário maior com uma toca para cada. Retire-o com um pote e não com puçá, porque os espinhos do opérculo enroscam fácil.",
+      "feeding": "Come principalmente crustáceos. Ofereça mysis descongelado, camarão picado e mix de frutos do mar congelados uma ou duas vezes ao dia, de preferência à noitinha. Muitos aprendem a aceitar ração em grânulos grandes depois de adaptados.",
+      "behaviour": "Pacífico com peixes que não consegue engolir e inofensivo para corais, mas crustáceos são sua presa natural. Fica à sombra da toca durante o dia e se ativa ao entardecer. Vários podem dividir o aquário se cada um tiver um refúgio. Não é reproduzido em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

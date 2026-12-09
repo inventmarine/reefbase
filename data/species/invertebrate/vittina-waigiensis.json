@@ -1,0 +1,87 @@
+{
+  "id": "vittina-waigiensis",
+  "profile": "curated",
+  "scientific_name": "Vittina waigiensis",
+  "authority": "(Lesson, 1831)",
+  "rank": "species",
+  "family": "Neritidae",
+  "other_names": [
+    {
+      "name": "Red Racer Nerite",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Neritina waigiensis",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 850640,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Cycloneritida",
+    "genus": "Vittina"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 3,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Racer Nerite Snail"
+      ],
+      "summary": "Colourful nerite from mangroves and river mouths of the Philippines and Indonesia. A grazer of film algae, mostly kept in fresh or brackish water.",
+      "description": "This nerite is mainly a snail of fresh and brackish water: WoRMS lists it from brackish and fresh water, not from the sea, and in the wild it lives in mangrove forests and river deltas of the Philippines and Indonesia, among them Sulawesi and the Maluku Islands. It is amphibious and often climbs above the waterline. Its patterned shells, its hardiness and a life span of around four years have made it a sought-after snail for freshwater aquariums, and it is also offered for marine tanks because it tolerates salt water. Its larvae need brackish water to develop, so it does not breed in a freshwater tank, and the eggs it lays there come to nothing. For a reef tank, a marine nerite of the genus Nerita is the more natural choice. It was formerly placed in Neritina and is commonly confused with other colourful nerites of Neritina and Vittina.",
+      "care": "Easy in a mature tank of 40 litres or more with algae film on rock and glass. Every specimen sold is wild-collected. Snails are often shipped in salt water and must be acclimated very slowly to the salinity of the receiving tank. In a reef tank it lives far from its natural mangrove and river-mouth habitat, so watch it closely. Never use copper. The thing that most often goes wrong is escape: it climbs out of the water and dries out, so cover the tank. Several can be kept together.",
+      "feeding": "Grazes film algae and biofilm from rock, glass and wood. Offer nori, blanched vegetables or algae wafers when the natural growth runs low.",
+      "behaviour": "Peaceful and harmless to corals, fish, shrimp and other snails. Females lay clutches of about 50 to 100 eggs in small capsules on hard surfaces, but the young need brackish water to grow up and are not reared in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Nerita Red Racer"
+      ],
+      "summary": "Nerita colorida de manguezais e fozes de rios das Filipinas e da Indonésia. Raspa filme de algas e é mantida sobretudo em água doce ou salobra.",
+      "description": "Esta nerita é sobretudo um caramujo de água doce e salobra: o WoRMS a registra em água salobra e doce, não no mar, e na natureza vive em manguezais e deltas de rios das Filipinas e da Indonésia, entre eles Celebes e as ilhas Molucas. É anfíbia e costuma subir acima da linha d'água. As conchas desenhadas, a resistência e uma vida de cerca de quatro anos a tornaram muito procurada para aquários de água doce, e ela também é oferecida para aquários marinhos porque tolera água salgada. As larvas precisam de água salobra para se desenvolver, por isso ela não se reproduz em aquário de água doce, e os ovos que põe ali não vingam. Para um aquário de recife, uma nerita marinha do gênero Nerita é a escolha mais natural. Já foi classificada em Neritina e é confundida com outras neritas coloridas dos gêneros Neritina e Vittina.",
+      "care": "Fácil num aquário maduro de 40 litros ou mais, com filme de algas na rocha e no vidro. Todos os exemplares vendidos são coletados na natureza. Muitas vezes os caramujos chegam em água salgada e precisam ser aclimatados bem devagar à salinidade do aquário que vai recebê-los. Num aquário de recife ela vive longe do seu ambiente natural de manguezal e foz de rio, então acompanhe com atenção. Nunca use cobre. O problema mais comum é a fuga: ela sai da água e resseca, então tampe o aquário. Várias podem ficar juntas.",
+      "feeding": "Raspa filme de algas e biofilme da rocha, do vidro e de troncos. Ofereça nori, legumes escaldados ou pastilhas de algas quando o crescimento natural diminuir.",
+      "behaviour": "Pacífica e inofensiva para corais, peixes, camarões e outros caramujos. As fêmeas põem lotes de cerca de 50 a 100 ovos em pequenas cápsulas sobre superfícies duras, mas os filhotes precisam de água salobra para crescer e não são criados em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "octopus-sp",
+  "profile": "curated",
+  "scientific_name": "Octopus sp.",
+  "authority": "Cuvier, 1797",
+  "rank": "genus",
+  "family": "Octopodidae",
+  "other_names": [
+    {
+      "name": "Assorted Octopus",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Caribbean Octopus",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 138268,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "genus": "Octopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cephalopod",
+  "native_range": [
+    "caribbean",
+    "western_atlantic",
+    "eastern_atlantic",
+    "mediterranean",
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "eastern_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "species_only",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Octopus"
+      ],
+      "summary": "Octopuses sold without a species name, mostly from the Caribbean. Intelligent escape artists that need a sealed species tank and live alone.",
+      "description": "This record covers octopuses sold only under the genus name. Octopus is a large genus of shell-less, eight-armed cephalopods found in tropical and temperate seas around the world; they change colour and skin texture in an instant, solve problems, live in dens and have three hearts pumping blue, copper-based blood. Most of those offered to aquarists are collected in the Caribbean, among them the Caribbean reef octopus, Octopus briareus, and dwarf species such as the Atlantic pygmy octopus, Octopus joubini. Size, life span and care differ a lot between species, so it pays to find out which one is on offer; the Atlantic pygmy octopus and the day octopus, Octopus cyanea, have their own pages. Blue-ringed octopuses belong to another genus, Hapalochlaena, and their bite can kill a person.",
+      "care": "For a dedicated keeper with a sealed species tank: 300 litres or more for a medium-sized octopus, less only for dwarf species. All are wild-collected. Escape is what most often goes wrong, as an octopus can pass through any gap its beak fits through, so close or screen every opening, cable hole and overflow. Octopuses produce a lot of waste, so the tank needs a mature biological filter and a generous protein skimmer. They do not tolerate copper, and ink released in a closed tank calls for a prompt water change and fresh carbon. Keep one per tank. Most species live only one to two years, and an animal bought fully grown may have only weeks or months left, so a young one gives the most time together.",
+      "feeding": "Carnivores that eat crabs, shrimp, molluscs and fish. Most can be moved from live crabs and shrimp onto thawed shrimp, clams, mussels and crab, which are easier to supply all year. Offer food on a feeding stick about once a day and remove shells and scraps.",
+      "behaviour": "Solitary and curious, and often active at night, although some species hunt by day. An octopus eats any crustacean, snail or fish it can catch and often attacks other octopuses, so it is kept alone. All octopuses have a venomous bite for subduing prey. They are strong, move rocks and open lids, and they need objects and puzzles to explore."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Polvo"
+      ],
+      "summary": "Polvos vendidos sem nome de espécie, quase sempre do Caribe. Inteligentes e mestres da fuga; precisam de aquário exclusivo bem fechado e vivem sozinhos.",
+      "description": "Este registro cobre os polvos vendidos só pelo nome do gênero. Octopus é um gênero grande de cefalópodes sem concha e com oito braços, presentes em mares tropicais e temperados do mundo todo; mudam de cor e de textura da pele num instante, resolvem problemas, vivem em tocas e têm três corações que bombeiam um sangue azul, à base de cobre. A maioria dos que chegam aos aquaristas é coletada no Caribe, entre eles o polvo-de-recife-do-caribe, Octopus briareus, e espécies anãs como Octopus joubini. Tamanho, tempo de vida e cuidados variam muito entre as espécies, então vale descobrir qual está sendo oferecida; Octopus joubini e Octopus cyanea têm páginas próprias. Os polvos-de-anéis-azuis pertencem a outro gênero, Hapalochlaena, e a mordida deles pode matar uma pessoa.",
+      "care": "Para quem vai se dedicar a um aquário exclusivo e bem vedado: 300 litros ou mais para um polvo de porte médio, menos só para as espécies anãs. Todos são coletados na natureza. A fuga é o problema mais comum, já que um polvo passa por qualquer fresta onde caiba o bico, então feche ou tele toda abertura, furo de cabo e overflow. Polvos produzem muita sujeira, por isso o aquário precisa de filtragem biológica madura e um skimmer folgado. Não toleram cobre, e tinta liberada num aquário fechado exige TPA rápida e carvão novo. Mantenha um por aquário. A maioria das espécies vive só um ou dois anos, e um animal comprado já adulto pode ter apenas semanas ou meses pela frente, então um jovem garante mais tempo de convivência.",
+      "feeding": "Carnívoros que comem caranguejos, camarões, moluscos e peixes. A maioria aceita trocar caranguejos e camarões vivos por camarão, marisco, mexilhão e caranguejo descongelados, mais fáceis de conseguir o ano todo. Ofereça o alimento numa vareta cerca de uma vez por dia e retire cascas e restos.",
+      "behaviour": "Solitários e curiosos, muitas vezes ativos à noite, embora algumas espécies cacem de dia. Um polvo come qualquer crustáceo, caramujo ou peixe que consiga pegar e costuma atacar outros polvos, por isso vive sozinho. Todos os polvos têm mordida venenosa para dominar as presas. São fortes, movem pedras e abrem tampas, e precisam de objetos e desafios para explorar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

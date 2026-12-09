@@ -100,6 +100,25 @@
       "behaviour": "Ousado para um anjo anão depois que conhece seu território, patrulhando as rochas e mergulhando nas tocas quando se assusta. É agressivo com outros anjos anões e peixes de formato parecido. Todo peixe começa como fêmea, e a fêmea dominante vira macho quando não há macho no grupo."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "centropyge-ferrugata-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-ferrugata/hero-01-3bcec2ca.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Rusty Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo rusty nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

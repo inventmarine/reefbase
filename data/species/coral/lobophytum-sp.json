@@ -1,0 +1,125 @@
+{
+  "id": "lobophytum-sp",
+  "profile": "curated",
+  "scientific_name": "Lobophytum sp.",
+  "authority": "Marenzeller, 1886",
+  "rank": "genus",
+  "family": "Sarcophytidae",
+  "worms_aphia_id": 206153,
+  "other_names": [
+    {
+      "name": "Devil's Hand Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lobed Leather Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Couro mão do diabo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Lobophytum"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "colors": [
+    "tan",
+    "cream",
+    "brown",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 40,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "leather"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Devil's Hand Leather",
+        "Lobophytum"
+      ],
+      "summary": "Leather coral with thick lobes and ridges rising from a low base. Hardy and easy; its chemical defences mean it needs space and carbon.",
+      "description": "A leather coral named for the thick, finger-like lobes that rise from its surface. Lobophytum and the toadstool leathers, Sarcophyton, are close relatives that WoRMS places together in the family Sarcophytidae, and small colonies of the two are hard to tell apart. The genus has more than 50 species, separated by their sclerites, and lives in shallow water across the tropical Indo-Pacific. Like other leather corals, Lobophytum makes terpene compounds that discourage predators and competing corals, and these have made it a regular subject of marine natural-products research. It has algae in its tissue and in the aquarium it tolerates a wide range of conditions. It is confused with Sarcophyton and Sinularia.",
+      "care": "Suits a first reef tank of 100 litres or more. Colonies are wild-collected or aquacultured. It tolerates a wide range of light; moderate to high light, around 100 to 250 PAR, and moderate to strong flow suit it best. Flow matters because it sheds a waxy skin from time to time, and moving water helps it clear. Its chemical defences affect stony corals, so give it 15 cm of space, run activated carbon and change water regularly. The usual mistake is placing it in a small mixed reef where its compounds hold back the stony corals.",
+      "feeding": "It lives mainly from light and needs no target feeding. Fine particulate coral foods are optional.",
+      "behaviour": "Semi-aggressive by chemistry only; it has no sweeper tentacles. From time to time it closes its polyps and sheds a waxy film, then reopens within a few days. It is propagated by cutting off a lobe or a wedge of the colony with a clean blade.",
+      "colour": "Tan, cream, brown or yellowish surface with white, cream or green polyps; pink forms occur."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lobophytum",
+        "Couro mão do diabo"
+      ],
+      "summary": "Coral couro com lóbulos e cristas grossas sobre uma base baixa. Resistente e fácil; pela defesa química, precisa de espaço e carvão ativado.",
+      "description": "Um coral couro cujo nome em inglês, mão do diabo, vem dos lóbulos grossos em forma de dedo que saem da superfície. Lobophytum e os couros cogumelo, Sarcophyton, são parentes próximos que o WoRMS coloca juntos na família Sarcophytidae, e colônias pequenas dos dois são difíceis de distinguir. O gênero tem mais de 50 espécies, separadas pelos escleritos, e vive em águas rasas de todo o Indo-Pacífico tropical. Como outros corais couro, produz terpenos que afastam predadores e corais concorrentes, e por isso é estudado com frequência na pesquisa de produtos naturais marinhos. Tem algas nos tecidos e, no aquário, tolera uma ampla faixa de condições. É confundido com Sarcophyton e Sinularia.",
+      "care": "Serve para o primeiro aquário de recife a partir de 100 litros. As colônias são coletadas na natureza ou de aquicultura. Tolera uma faixa ampla de luz; iluminação de moderada a forte, entre 100 e 250 de PAR, e fluxo de moderado a forte são o ideal. O fluxo importa porque ele solta de tempos em tempos uma película cerosa, e a água em movimento ajuda a removê-la. A defesa química afeta os corais duros, então deixe 15 cm de espaço, use carvão ativado e faça trocas parciais regulares. O erro mais comum é colocá-lo num aquário misto pequeno, onde os compostos atrasam os corais duros.",
+      "feeding": "Vive principalmente da luz e não precisa de alimentação alvo. Rações finas para corais são opcionais.",
+      "behaviour": "Semiagressivo só pela química; não tem tentáculos varredores. De tempos em tempos fecha os pólipos e solta uma película cerosa, voltando a abrir em poucos dias. É propagado cortando um lóbulo ou uma fatia da colônia com uma lâmina limpa.",
+      "colour": "Superfície bege, creme, marrom ou amarelada com pólipos brancos, creme ou verdes; há formas rosadas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
