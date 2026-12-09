@@ -11067,6 +11067,26 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "eurypegasus-draconis",
+   "base": "Eurypegasus draconis short dragonfish",
+   "colour_term": "Eurypegasus draconis",
+   "match": [
+    "eurypegasus draconis",
+    "short dragonfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parapegasus-natans",
+   "base": "Pegasus volitans longtail seamoth",
+   "colour_term": "Pegasus volitans",
+   "match": [
+    "pegasus volitans",
+    "longtail seamoth"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "caracanthus-madagascariensis",
    "base": "caracanthus madagascariensis madagascar coral croucher",
    "colour_term": "caracanthus madagascariensis",
