@@ -1,0 +1,101 @@
+{
+  "id": "paracirrhites-arcatus",
+  "profile": "curated",
+  "scientific_name": "Paracirrhites arcatus",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 218866,
+  "other_names": [
+    {
+      "name": "Arc-eye Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Arc-eyed Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paracirrhites"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Arc Eye Hawkfish"
+      ],
+      "summary": "Hardy, alert hawkfish that perches on top of branching corals. Coral-safe, but it eats shrimp, crabs and small fish.",
+      "description": "On the reef this hawkfish claims the top of a small branching coral, usually Pocillopora, Stylophora or Acropora, and uses it as a lookout from which it drops onto passing prey. It lives in lagoons and on seaward reefs from about 1 to at least 33 metres, across a huge area from East Africa to Hawaii, the Line Islands and Mangareva, and from southern Japan to Australia. Its diet in the wild is mainly shrimp, small fish and crabs. Reef keepers like it for its watchful character and toughness, and because it ignores corals, but it is a real predator of shrimp and small fish.",
+      "care": "Suits a keeper with a fish-only tank, or a reef without small fish and ornamental shrimp, of 250 litres or more. Give it high perches such as a tall rock or sturdy branching coral. All fish on sale are wild-caught. Keep one per tank and add it last: once settled it becomes territorial and harasses newcomers, including larger fish. The thing that most often goes wrong is a jump, so the tank needs a tight lid or mesh. Shrimp, crabs and small fish will be eaten.",
+      "feeding": "A carnivore that hunts shrimp, crabs and small fish. Offer thawed frozen mysis, krill, chopped prawn and mixed seafood once or twice a day. It takes pellets readily and is not a fussy eater.",
+      "behaviour": "Territorial and pushy towards fish added after it, and hostile to other hawkfish. In the wild it is often solitary on its coral, but males and females also pair to spawn, rising together a short distance into the water at dusk. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão arc eye"
+      ],
+      "summary": "Peixe-falcão resistente e atento que pousa no alto de corais ramificados. Seguro com corais, mas come camarões, caranguejos e peixes.",
+      "description": "No recife este peixe-falcão toma conta do topo de um coral ramificado pequeno, em geral Pocillopora, Stylophora ou Acropora, e o usa como mirante, de onde dá o bote nas presas que passam. Vive em lagunas e recifes externos de cerca de 1 a pelo menos 33 metros, numa área enorme, da África Oriental até o Havaí, as ilhas Line e Mangareva, e do sul do Japão até a Austrália. Na natureza come principalmente camarões, peixes pequenos e caranguejos. O aquarista gosta dele pela personalidade vigilante e pela resistência, e porque ignora os corais, mas é um predador de verdade de camarões e peixes pequenos.",
+      "care": "Serve para aquário só de peixes, ou reef sem peixes pequenos e camarões ornamentais, a partir de 250 litros. Ofereça poleiros altos, como uma rocha alta ou um coral ramificado resistente. Todos os exemplares à venda são selvagens. Mantenha um por aquário e coloque-o por último: depois de adaptado fica territorial e persegue os recém-chegados, até peixes maiores. O problema mais comum é o salto, então use tampa bem fechada ou tela. Camarões, caranguejos e peixes pequenos viram comida.",
+      "feeding": "Carnívoro que caça camarões, caranguejos e peixes pequenos. Ofereça mysis, krill, camarão picado e mix de frutos do mar, congelados e descongelados, uma ou duas vezes por dia. Aceita ração com facilidade e não é exigente.",
+      "behaviour": "Territorial e folgado com os peixes colocados depois dele, e hostil com outros peixes-falcão. Na natureza costuma ficar sozinho no seu coral, mas machos e fêmeas formam casais para desovar, subindo juntos um pouco na coluna d'água ao entardecer. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

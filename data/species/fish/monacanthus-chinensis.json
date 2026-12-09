@@ -1,0 +1,119 @@
+{
+  "id": "monacanthus-chinensis",
+  "profile": "curated",
+  "scientific_name": "Monacanthus chinensis",
+  "authority": "(Osbeck, 1765)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Fan-bellied Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fan Belly Leatherjacket Filefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Centreboard Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fantail Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chinese Filefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 276256,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Monacanthus"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_snails",
+      "eats_small_crustaceans",
+      "eats_ornamental_shrimp"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fan-bellied Filefish"
+      ],
+      "summary": "Large coastal filefish of seagrass, weed and silty reefs that eats both plants and small animals; for a spacious fish-only tank.",
+      "description": "Unlike most filefish in the trade, this one is as much a grazer as a hunter: studies of its gut contents show seagrass and algae alongside amphipods and small shrimps, plus bryozoans, hydroids, sea squirts and copepods. It lives in coastal waters from Malaysia and Indonesia east to Samoa, north to southern Japan and south to north-western Australia and New South Wales, in estuaries, on weed beds and on coastal and offshore reefs with muddy or silty bottoms, down to about 50 metres. It is caught in trawls and sold for food in parts of its range. Its tolerance of turbid, weedy habitats makes it a sturdy fish once settled, but it grows large, up to 38 cm in the wild. It is often confused with other leatherjackets of seagrass and weed beds.",
+      "care": "For keepers with a fish-only aquarium of 600 litres or more, with open swimming room, rockwork with shelter and gentle to moderate flow. Every specimen sold is wild-collected. It is not reef-safe: it eats small shrimps and other crustaceans, snails and clams, and picks at corals. Keep one per tank, with peaceful tank mates; aggressive fish of the same size stress it. The usual mistake is buying a small juvenile for a tank it will outgrow.",
+      "feeding": "Omnivore that needs both meaty and plant food. Feed two or three times a day with thawed mysis, enriched brine shrimp, chopped shrimp or clam and mixed frozen foods, and always include nori or other marine algae. Pellets are taken once it has settled.",
+      "behaviour": "Peaceful and slow, staying near weed or rockwork and changing its colour to match its surroundings. It may quarrel with other filefish. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Filefish de barriga em leque"
+      ],
+      "summary": "Filefish costeiro grande, de capim marinho, algas e recifes com sedimento, que come plantas e pequenos animais; para aquário amplo só de peixes.",
+      "description": "Diferente da maioria dos filefish do comércio, esse pasta tanto quanto caça: análises do conteúdo do estômago mostram capim marinho e algas junto com anfípodes e camarõezinhos, além de briozoários, hidroides, ascídias e copépodes. Vive em águas costeiras da Malásia e da Indonésia até Samoa, chegando ao sul do Japão, ao noroeste da Austrália e a Nova Gales do Sul, em estuários, bancos de algas e recifes costeiros e afastados da costa com fundo de lama ou sedimento, até uns 50 metros. Em parte da sua área é pescado de arrasto e vendido para consumo. A tolerância a ambientes turvos e cheios de algas faz dele um peixe resistente depois de adaptado, mas ele cresce muito, até 38 cm na natureza. É muitas vezes confundido com outros leatherjackets de capim marinho e de algas.",
+      "care": "Para quem tem um aquário só de peixes de 600 litros ou mais, com espaço livre para nadar, rochas com abrigo e correnteza de suave a moderada. Todos os exemplares à venda são selvagens. Não é seguro para reef: come camarões e outros crustáceos pequenos, caramujos e tridacnas, e belisca corais. Mantenha um por aquário, com companheiros pacíficos; peixes agressivos do mesmo tamanho o estressam. O erro típico é comprar um filhote pequeno para um aquário que ele vai superar.",
+      "feeding": "Onívoro que precisa de alimento animal e vegetal. Alimente duas ou três vezes ao dia com mysis, artêmia enriquecida, camarão ou marisco picado e mix congelado, sempre com nori ou outra alga marinha. Aceita ração depois de adaptado.",
+      "behaviour": "Pacífico e lento, fica perto das algas ou das rochas e muda de cor para combinar com o ambiente. Pode brigar com outros filefish. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

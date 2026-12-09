@@ -1,0 +1,101 @@
+{
+  "id": "cyprinocirrhites-polyactis",
+  "profile": "curated",
+  "scientific_name": "Cyprinocirrhites polyactis",
+  "authority": "(Bleeker, 1874)",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 218864,
+  "other_names": [
+    {
+      "name": "Lyretail Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Soaring Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Hawkfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cyprinocirrhites"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Swallowtail Hawkfish"
+      ],
+      "summary": "The hawkfish that swims: hovers in open water to pick plankton, then rests on rock. Coral-safe; small shrimp may be eaten.",
+      "description": "Unlike the other hawkfish kept in aquariums, this one does not spend its day on a perch. On the reef it hovers several metres above the bottom on steep slopes and around coral heads and sponges swept by current, picking copepods and other small animals out of the plankton, and only settles on the rock to rest. It lives deeper than most hawkfish, from about 10 to over 130 metres, from East Africa and South Africa east to Tonga, north to southern Japan and south to New Caledonia, south-eastern Australia and northern New Zealand. In the aquarium it uses the middle of the tank while still showing the perching habit of its family, and it ignores corals.",
+      "care": "Suits a keeper with a reef or fish-only tank of 200 litres or more with open swimming space and good water flow. All fish on sale are wild-caught. Unlike most hawkfish, it can be kept in a small group if all are added at the same time to a roomy tank; do not mix it with other, more aggressive hawkfish. The thing that most often goes wrong is a jump, so the tank needs a tight lid or mesh. Very small shrimp may still be eaten.",
+      "feeding": "A planktivore. Offer small, meaty foods such as thawed frozen mysis, brine shrimp and fine mixed seafood three to five times a day, released into the current so it can catch them in open water. It also takes small pellets and flakes. Several small feedings suit it far better than one large one.",
+      "behaviour": "It feeds mostly on plankton, so it hunts its tankmates less than the perching hawkfish do, though very small shrimp are not safe. Several fish can share a tank when they are introduced together, but a single fish added to an established group may be chased. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão swallowtail"
+      ],
+      "summary": "O peixe-falcão que nada: paira na meia-água catando plâncton e depois descansa na rocha. Seguro com corais; come camarões miúdos.",
+      "description": "Ao contrário dos outros peixes-falcão de aquário, este não passa o dia num poleiro. No recife fica pairando alguns metros acima do fundo, em encostas íngremes e em volta de cabeças de coral e esponjas batidas pela correnteza, pegando copépodes e outros bichinhos do plâncton, e só pousa na rocha para descansar. Vive mais fundo que a maioria dos peixes-falcão, de uns 10 a mais de 130 metros, da África Oriental e África do Sul até Tonga, ao norte até o sul do Japão e ao sul até a Nova Caledônia, o sudeste da Austrália e o norte da Nova Zelândia. No aquário ocupa a meia-água sem perder o hábito de pousar da família, e ignora os corais.",
+      "care": "Serve para aquário reef ou só de peixes a partir de 200 litros, com espaço livre para nadar e boa circulação. Todos os exemplares à venda são selvagens. Ao contrário da maioria dos peixes-falcão, pode ser mantido em pequeno grupo se todos entrarem juntos num aquário espaçoso; não misture com peixes-falcão mais agressivos. O problema mais comum é o salto, então use tampa bem fechada ou tela. Camarões muito pequenos ainda podem ser comidos.",
+      "feeding": "Planctívoro. Ofereça alimentos carnosos pequenos, como mysis, artêmia e mix fino de frutos do mar, congelados e descongelados, de três a cinco vezes por dia, soltos na correnteza para que ele os pegue na meia-água. Também aceita ração pequena e flocos. Várias porções pequenas funcionam bem melhor que uma grande.",
+      "behaviour": "Como come principalmente plâncton, caça os companheiros menos que os peixes-falcão de poleiro, mas camarões muito pequenos não estão seguros. Vários exemplares podem dividir o aquário se forem introduzidos juntos, mas um peixe colocado depois num grupo já formado pode ser perseguido. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
