@@ -105,5 +105,25 @@
       "behaviour": "Pacífico e inofensivo para corais e invertebrados. O macho tem a primeira nadadeira dorsal maior, ergue essa nadadeira diante de rivais e briga com outros machos; com fêmeas convive em paz. Ao entardecer o casal faz a corte e sobe junto do fundo para desovar."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "synchiropus-ocellatus-hero-01",
+      "role": "hero",
+      "file": "media/synchiropus-ocellatus/hero-01-6671d41c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Scooter dragonet with a patterned raised dorsal fin",
+        "pt-BR": "Peixe-dragão com nadadeira dorsal erguida e estampada"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

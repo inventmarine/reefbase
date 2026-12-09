@@ -107,5 +107,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. O macho tem o primeiro espinho dorsal mais longo e briga com outros machos, mas macho e fêmea convivem bem. Ao entardecer o casal faz a corte e sobe lado a lado para soltar ovos e esperma; já desovou em aquários domésticos, e laboratórios o criam em escala comercial."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "synchiropus-picturatus-hero-01",
+      "role": "hero",
+      "file": "media/synchiropus-picturatus/hero-01-424149e8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Spotted mandarin with blue and orange rings",
+        "pt-BR": "Mandarim-pintado com anéis azuis e alaranjados"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
