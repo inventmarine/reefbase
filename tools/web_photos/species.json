@@ -10834,6 +10834,15 @@
     "tropical"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "margarites-pupillus",
+   "base": "Margarites pupillus puppet margarite",
+   "match": [
+    "Margarites",
+    "pupillus"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
