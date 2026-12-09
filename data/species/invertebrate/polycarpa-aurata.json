@@ -1,0 +1,103 @@
+{
+  "id": "polycarpa-aurata",
+  "profile": "curated",
+  "scientific_name": "Polycarpa aurata",
+  "authority": "(Quoy & Gaimard, 1834)",
+  "rank": "species",
+  "family": "Styelidae",
+  "other_names": [
+    {
+      "name": "Ink-spot Sea Squirt",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Oxheart Ascidian",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sea Squirt",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ascídia",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 251001,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Ascidiacea",
+    "order": "Stolidobranchia",
+    "genus": "Polycarpa"
+  },
+  "group": "invertebrate",
+  "subgroup": "tunicate",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    }
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Gold-mouth Sea Squirt"
+      ],
+      "summary": "Solitary Indo-Pacific sea squirt that pumps water in and out through two siphons. Harmless, but it usually starves slowly in aquariums.",
+      "description": "A sea squirt looks like a simple bag, yet it is a chordate, in the same phylum as fish: its tadpole-like larva swims with a notochord and a nerve cord before it settles head-first on rock and reshapes itself into the sessile adult. Polycarpa aurata is a solitary species of Indo-Pacific reefs, from Indonesia and the Philippines to the Great Barrier Reef, and divers see it often on reef slopes. Water enters through one siphon, passes through a pharynx lined with mucus that traps food, and leaves through the other. It is confused with other solitary sea squirts sold simply as \"sea squirt\", and with Polycarpa species of other colours.",
+      "care": "Only for experts with a mature, plankton-rich tank; most specimens shrink and die over months because they cannot find enough fine food. Every specimen is wild-collected. Wedge the base between rocks in a shaded place with a strong, indirect or alternating current that carries food past both siphons; it will attach on its own. Keep it away from angelfish, butterflyfish and other fish that pick at tunicates. Do not lift it out of the water more than necessary. Several can be kept together if they are fed.",
+      "feeding": "Strains bacteria, phytoplankton and fine organic particles from the water. Feed live or bottled phytoplankton and other very fine filter-feeder foods every day, near the animal with the pumps turned down for a few minutes. A siphon that stays closed for days is a warning sign.",
+      "behaviour": "Sessile and harmless to all tankmates. When touched it closes its siphons and squirts out water, which is where sea squirts get their name."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Polycarpa aurata"
+      ],
+      "summary": "Ascídia solitária do Indo-Pacífico que bombeia água por dois sifões. Inofensiva, mas costuma morrer de fome aos poucos no aquário.",
+      "description": "Uma ascídia parece um simples saquinho, mas é um cordado, do mesmo filo dos peixes: sua larva, parecida com um girino, nada com notocorda e cordão nervoso antes de se fixar de cabeça na rocha e se transformar no adulto séssil. Polycarpa aurata é uma espécie solitária dos recifes do Indo-Pacífico, da Indonésia e das Filipinas até a Grande Barreira de Corais, vista com frequência por mergulhadores nas encostas. A água entra por um sifão, passa por uma faringe forrada de muco que prende o alimento e sai pelo outro. É confundida com outras ascídias solitárias vendidas apenas como \"ascídia\" e com espécies de Polycarpa de outras cores.",
+      "care": "Só para especialistas, com aquário maduro e rico em plâncton; a maioria dos exemplares encolhe e morre ao longo de meses porque não encontra alimento fino suficiente. Todos são coletados na natureza. Encaixe a base entre rochas num local sombreado, com corrente forte, indireta ou alternada, que leve alimento aos dois sifões; ela se fixa sozinha. Mantenha longe de peixes-anjo, peixes-borboleta e outros peixes que beliscam ascídias. Não tire da água mais do que o necessário. Várias podem ficar juntas se forem alimentadas.",
+      "feeding": "Filtra bactérias, fitoplâncton e partículas orgânicas finas. Ofereça fitoplâncton vivo ou engarrafado e outros alimentos bem finos para filtradores todos os dias, perto do animal, com as bombas reduzidas por alguns minutos. Um sifão que fica fechado por dias é sinal de alerta.",
+      "behaviour": "Séssil e inofensiva para todos os companheiros. Quando tocada, fecha os sifões e esguicha água, comportamento que dá às ascídias o nome em inglês, sea squirt."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

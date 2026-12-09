@@ -1,0 +1,138 @@
+{
+  "id": "echinophyllia-sp",
+  "profile": "curated",
+  "scientific_name": "Echinophyllia sp.",
+  "authority": "Klunzinger, 1879",
+  "rank": "genus",
+  "family": "Lobophylliidae",
+  "worms_aphia_id": 204799,
+  "other_names": [
+    {
+      "name": "Chalice Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chalice",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chalice",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Echinophyllia"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "orange",
+    "red",
+    "pink",
+    "purple",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "pellet",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": {
+      "min": "slow",
+      "max": "moderate"
+    },
+    "growth_form": [
+      "encrusting",
+      "plating"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Echinophyllia"
+      ],
+      "summary": "Chalice corals: plating and encrusting LPS with bright, contrasting mouths. Moderate light and flow, stable water and 15 cm from neighbours.",
+      "description": "Chalice is a trade name rather than a scientific group: it covers plating corals from several genera, including Echinophyllia, Oxypora and Mycedium, and Echinophyllia supplies many of them. WoRMS accepts 11 species in the genus, from the widespread Echinophyllia aspera, described in 1786, to species named in 2013 and 2016. Older books place it in the family Pectiniidae; WoRMS now lists it in Lobophylliidae. The genus is found across the Indo-Pacific, usually as crusts or thin plates on reef slopes and in lagoons, often in shaded places. Species are hard to tell apart without the skeleton, so most aquarium colonies are sold under the genus name or a colour name. For reef keepers the appeal is the range of colour combinations, with mouths that contrast with the surrounding tissue, and many named colour lines are propagated as frags. They are commonly confused with Oxypora, Mycedium and Echinopora.",
+      "care": "Suits a keeper with a mature, stable reef tank of 100 litres or more. Both aquacultured frags and wild colonies are sold; frags usually adapt faster. Mount it low or in the middle of the rockwork with room to spread sideways, under low to moderate light, around 50 to 150 PAR, with moderate indirect flow. Keep calcium, alkalinity and magnesium stable. Chalices extend sweeper tentacles, so leave at least 15 cm to other corals. The most common problem is tissue receding after a sudden change in lighting or water quality; acclimate slowly and avoid large swings.",
+      "feeding": "Most of their energy comes from symbiotic algae. Small meaty foods such as mysis, brine shrimp, small pellets or a fine coral food, offered in the evening about once a week, support growth.",
+      "behaviour": "Semi-aggressive. Sweeper tentacles sting nearby corals at night, and a spreading plate can overgrow slower neighbours. Growth is slow to moderate. Colonies are easy to propagate by cutting the plates into frags.",
+      "colour": "Thin plates in green, orange, red, pink, purple or blue, with mouths in a contrasting colour, often orange, green or red."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Echinophyllia"
+      ],
+      "summary": "Corais chalice: LPS em placas e incrustantes, com bocas coloridas e contrastantes. Luz e fluxo moderados, água estável e 15 cm dos vizinhos.",
+      "description": "Chalice é um nome comercial, não um grupo científico: cobre corais em placas de vários gêneros, como Echinophyllia, Oxypora e Mycedium, e Echinophyllia fornece muitos deles. O WoRMS aceita 11 espécies no gênero, da amplamente distribuída Echinophyllia aspera, descrita em 1786, a espécies descritas em 2013 e 2016. Livros mais antigos o colocam na família Pectiniidae; o WoRMS hoje o lista em Lobophylliidae. O gênero ocorre em todo o Indo-Pacífico, geralmente como crostas ou placas finas em encostas recifais e lagunas, muitas vezes em locais sombreados. As espécies são difíceis de separar sem ver o esqueleto, por isso a maioria das colônias de aquário é vendida pelo nome do gênero ou por um nome de cor. Para o aquarista o atrativo é a variedade de combinações de cor, com bocas que contrastam com o tecido, e muitas linhagens de cor são propagadas como frags. São confundidos com Oxypora, Mycedium e Echinopora.",
+      "care": "Indicado para quem tem um aquário marinho maduro e estável a partir de 100 litros. Há frags de cultivo e colônias coletadas na natureza; os frags costumam se adaptar mais rápido. Fixe-o na parte baixa ou no meio da rocha, com espaço para se espalhar para os lados, com luz baixa a moderada, entre 50 e 150 de PAR, e fluxo moderado e indireto. Mantenha cálcio, alcalinidade e magnésio estáveis. Os chalices soltam tentáculos varredores, então deixe pelo menos 15 cm até outros corais. O problema mais comum é o tecido recuar depois de mudança brusca de iluminação ou de qualidade da água; aclimate devagar e evite oscilações grandes.",
+      "feeding": "A maior parte da energia vem das algas simbiontes. Alimentos cárneos pequenos, como mysis, artêmia, ração em grânulos pequenos ou alimento fino para corais, oferecidos ao anoitecer mais ou menos uma vez por semana, ajudam no crescimento.",
+      "behaviour": "Semiagressivo. À noite os tentáculos varredores queimam os corais próximos, e uma placa que se espalha pode cobrir vizinhos mais lentos. Cresce de devagar a moderadamente. As colônias são fáceis de propagar cortando as placas em frags.",
+      "colour": "Placas finas verdes, laranja, vermelhas, rosa, roxas ou azuis, com bocas de cor contrastante, muitas vezes laranja, verdes ou vermelhas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

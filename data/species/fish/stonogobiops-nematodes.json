@@ -105,5 +105,25 @@
       "behaviour": "Pacífico com outros peixes. Pode brigar com outros da mesma espécie que não formam casal, sobretudo em aquários pequenos, mas o casal vive junto sobre a mesma toca. Há relatos de desova em aquário, mas a criação dos filhotes em cativeiro não foi confirmada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "stonogobiops-nematodes-hero-01",
+      "role": "hero",
+      "file": "media/stonogobiops-nematodes/hero-01-f6e760ad.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Hi Fin Red Banded Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Góbio-hi-fin nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

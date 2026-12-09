@@ -84,6 +84,25 @@
       "behaviour": "Pacífico. Vive em grupos soltos na parte de cima da água e foge para o abrigo quando se assusta. É pequeno demais para se defender e não deve ficar com peixes grandes o bastante para engoli-lo."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "parioglossus-raoi-hero-01",
+      "role": "hero",
+      "file": "media/parioglossus-raoi/hero-01-06e2314d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Rao's Dart Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Rao's dart goby nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

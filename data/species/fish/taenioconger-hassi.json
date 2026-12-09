@@ -115,5 +115,25 @@
       "behaviour": "Muito pacífica e tímida. Passa a vida na toca, recua a qualquer movimento brusco e fica enterrada à noite. Cada enguia fica na sua toca, e não faz mal a outros peixes nem a invertebrados. Não há reprodução em aquário doméstico conhecida; os filhotes passam uma fase no plâncton antes de se fixar na areia."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "taenioconger-hassi-hero-01",
+      "role": "hero",
+      "file": "media/taenioconger-hassi/hero-01-9b66e6ab.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Spotted Garden Eel rising upright from its burrow in the sand of a reef aquarium.",
+        "pt-BR": "Enguia de jardim erguida para fora da toca na areia de um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

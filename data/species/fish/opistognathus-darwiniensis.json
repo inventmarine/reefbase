@@ -1,0 +1,86 @@
+{
+  "id": "opistognathus-darwiniensis",
+  "profile": "curated",
+  "scientific_name": "Opistognathus darwiniensis",
+  "authority": "MacLeay, 1878",
+  "rank": "species",
+  "family": "Opistognathidae",
+  "worms_aphia_id": 276446,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Opistognathus"
+  },
+  "group": "fish",
+  "subgroup": "jawfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Darwin Jawfish"
+      ],
+      "summary": "Large Australian jawfish that digs and guards a rubble-lined burrow. Needs a big floor, deep sand and rubble, and a tight lid.",
+      "description": "A jawfish on a large scale. Most jawfish in the trade stay around 10 cm, while this one, endemic to the north-west of Australia, is a much heavier fish, reaching about 17 cm without the tail, and some references list far larger animals. It lives in shallow water, mostly from 1 to 4 m, on sand and rubble near reefs, from Ningaloo Reef and Exmouth Gulf in Western Australia to the Cobourg Peninsula in the Northern Territory, and it takes its name from Port Darwin, where it was first collected. Like its smaller relatives it digs a burrow, lines the entrance with stones and shell carried in its mouth, and watches the world from the opening with only its head showing. The male broods the eggs in his mouth. It is seldom offered for sale.",
+      "care": "For a keeper who can give it room: a tank of at least 300 litres with a wide, open floor and a sand bed of 10 to 15 cm mixed with plenty of rubble and shell, laid around rockwork that stands on the glass. Every fish sold is wild-collected. The biggest risk is jumping when it is startled, so the cover must be tight. A deep, mixed substrate matters as much as the lid: on a thin sand bed it cannot build a stable burrow and stays stressed. Keep one per tank unless the floor is large enough for separate territories.",
+      "feeding": "A meat eater that takes food from the water near its burrow. Feed frozen mysis, brine shrimp, mixed meaty frozen foods and marine pellets two or three times a day, and make sure the food reaches the burrow entrance.",
+      "behaviour": "Calm with fish too large to swallow and with corals, but small shrimp and other small crustaceans are at risk from a fish of this size. It is territorial towards other jawfish near its burrow. Expect it to move large amounts of sand and rubble."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mandíbula de Darwin"
+      ],
+      "summary": "Peixe-mandíbula australiano grande que cava e vigia uma toca forrada de cascalho. Pede muito fundo livre, areia funda e tampa.",
+      "description": "Um peixe-mandíbula em escala grande. A maioria dos peixes-mandíbula do comércio fica por volta de 10 cm, enquanto este, endêmico do noroeste da Austrália, é um peixe bem mais robusto, que chega a cerca de 17 cm sem a cauda, e algumas referências citam animais bem maiores. Vive em águas rasas, em geral de 1 a 4 m, sobre areia e cascalho perto de recifes, do recife de Ningaloo e do golfo de Exmouth, na Austrália Ocidental, até a península de Cobourg, no Território do Norte, e o nome vem de Port Darwin, onde foi coletado pela primeira vez. Como os parentes menores, cava uma toca, reforça a entrada com pedras e conchas que carrega na boca e observa tudo da abertura, só com a cabeça para fora. O macho incuba os ovos na boca. Raramente aparece à venda.",
+      "care": "Para quem pode dar espaço: um aquário de pelo menos 300 litros, com fundo amplo e livre e um substrato de 10 a 15 cm misturado com bastante cascalho e conchas, colocado em volta de rochas apoiadas no vidro. Todos os exemplares à venda são selvagens. O maior risco é o salto quando ele se assusta, então a tampa precisa ser bem fechada. Um substrato fundo e misturado importa tanto quanto a tampa: com pouca areia ele não consegue montar uma toca firme e vive estressado. Mantenha um por aquário, a não ser que o fundo seja grande o bastante para territórios separados.",
+      "feeding": "Carnívoro que pega a comida na água perto da toca. Dê mysis, artêmia e misturas carnívoras congeladas, além de ração marinha em grânulos, duas ou três vezes ao dia, cuidando para que a comida chegue à entrada da toca.",
+      "behaviour": "Tranquilo com peixes grandes demais para engolir e com corais, mas camarões pequenos e outros crustáceos pequenos correm risco com um peixe desse tamanho. É territorial com outros peixes-mandíbula perto da toca. Espere que ele mova muita areia e cascalho."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

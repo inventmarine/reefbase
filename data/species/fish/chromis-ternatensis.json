@@ -83,5 +83,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. O cardume mantém uma hierarquia frouxa, e os maiores perseguem os menores, principalmente em aquário lotado ou grupo pequeno. Formam casais para desovar; os ovos ficam grudados no fundo, e o macho os vigia e abana."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-ternatensis-hero-01",
+      "role": "hero",
+      "file": "media/chromis-ternatensis/hero-01-80a4d613.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Ternate chromis (Chromis ternatensis), an olive-grey fish with a forked tail, in a reef aquarium",
+        "pt-BR": "Cromis-de-ternate (Chromis ternatensis), peixe cinza-oliva com cauda bifurcada, em um aquário marinho"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
