@@ -131,7 +131,7 @@ Everything below in this step applies to the other groups (corals, anemones, inv
 The photo component is `tools/photo/generate.py`. It takes the subject facts, a style id and reference photos.
 Run step 6 (web photos) first: the hero is generated from the best screened web photo.
 
-For corals, an optional experimental draft-assisted re-render is also available: see `tools/photo/coral-draft/README.md`. It uses a rough cut-out, the original photo and a background-style reference, and can run with the built-in image tool in Codex or with Gemini. The existing `reference-rephoto` workflow remains available; choose by the reference and result. Review and publication rules still apply.
+For corals (stony and soft), the default since 2026-12-09 (user decision) is the draft-assisted re-render in `tools/photo/coral-draft/README.md`, generated with the built-in image tool of a Codex session (no Gemini credit needed). Use `reference-rephoto` with Gemini only when the cut-out draft is unsuitable or the Codex result fails review. Review and publication rules below still apply; record the real generator and method.
 
 Two styles:
 - `reference-rephoto` (the default for macroalgae, corals, anemones and any organic, irregular subject where
