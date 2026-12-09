@@ -850,6 +850,26 @@
       "replaced_by": "briareum-violaceum",
       "since": "2026-12-09",
       "reason": "Former name of Briareum violaceum (WoRMS)."
+    },
+    "collopsongia-sp": {
+      "replaced_by": "collospongia-sp",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Collospongia sp.; merged into it."
+    },
+    "varies-sp": {
+      "replaced_by": null,
+      "since": "2026-12-09",
+      "reason": "Not a taxon: a placeholder name from a shop listing (\"varies\")."
+    },
+    "spirobranchus-porites": {
+      "replaced_by": "spirobranchus-giganteus",
+      "since": "2026-12-09",
+      "reason": "Duplicate of the Christmas tree worm rock (Spirobranchus giganteus on Porites); merged into it."
+    },
+    "parazoanthus-gracilis": {
+      "replaced_by": "undescribed-zoanthid",
+      "since": "2026-12-09",
+      "reason": "Former name of Hydrozoanthus gracilis, the yellow polyps record."
     }
   }
 }

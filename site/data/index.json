@@ -79,20 +79,19 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 173,
+      "count": 169,
       "variants": 290,
       "profiles": {
-        "basic": 11,
-        "curated": 162
+        "curated": 169
       },
       "subgroups": {
-        "sps": 65,
+        "sps": 64,
         "lps": 61,
-        "soft": 24,
+        "soft": 20,
         "non_photosynthetic": 9,
-        "other": 5,
-        "mushroom": 4,
+        "mushroom": 8,
         "zoanthid_palythoa": 4,
+        "other": 2,
         "gorgonian": 1
       }
     },
@@ -101,11 +100,11 @@
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
-      "count": 197,
+      "count": 198,
       "variants": 0,
       "profiles": {
-        "basic": 98,
-        "curated": 99
+        "basic": 97,
+        "curated": 101
       },
       "subgroups": {
         "snail": 35,
@@ -121,8 +120,8 @@
         "lobster": 6,
         "worm": 6,
         "cephalopod": 5,
+        "sponge": 5,
         "scallop": 4,
-        "sponge": 4,
         "jellyfish": 3,
         "mantis_shrimp": 3,
         "tunicate": 2,
@@ -163,13 +162,13 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1226,
+      "count": 1223,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 170,
+      "count": 174,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +185,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 268,
+      "count": 271,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
