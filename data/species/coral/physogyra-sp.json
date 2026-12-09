@@ -117,5 +117,25 @@
       "colour": "Vesículas pequenas brancas, bege ou cinza-claras, às vezes verde-opaco, cobrindo a colônia durante o dia."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "physogyra-sp-hero-01",
+      "role": "hero",
+      "file": "media/physogyra-sp/hero-01-f5f6f31f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pearl Bubble Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Coral bolha pérola em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
