@@ -103,5 +103,25 @@
       "behaviour": "Noturna e solitária; passa o dia enterrada na areia e caça à noite. Come camarões e peixes pequenos, por isso não pode dividir o aquário com crustáceos ornamentais. Como outros cefalópodes, tem mordida venenosa para dominar as presas. As fêmeas põem dois ou três lotes de ovos redondos ao longo de poucas semanas, perto do fim da vida; em água fria os ovos podem levar até quatro meses e meio para eclodir."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "euprymna-tasmanica-hero-01",
+      "role": "hero",
+      "file": "media/euprymna-tasmanica/hero-01-1e046897.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A bobtail squid resting on sand in a reef aquarium.",
+        "pt-BR": "Uma lula-bobtail sobre a areia em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

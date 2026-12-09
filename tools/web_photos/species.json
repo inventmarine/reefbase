@@ -2801,7 +2801,7 @@
     "acro",
     "sps"
    ],
-   "filters": "standard:Standard,pink_floyd:Pink Floyd,tyree_pink_lemonade:Tyree Pink Lemonade,fruity_pebbles:Fruity Pebbles,voodoo_majick:Voodoo Majick,maleficent:Maleficent,fox_flame:Fox Flame,fireworks:Fireworks,pearlberry:Pearlberry,pineapple_juice:Pineapple Juice,banana_hammock:Banana Hammock,grape_ape:Grape Ape,green_dragon:Green Dragon,black_sabbath_dragon:Black Sabbath Dragon,purple_people_eater:Purple People Eater,hells_bells:Hells Bells,rainbow_sherbet:Rainbow Sherbet,orange_creamsicle:Orange Creamsicle,bill_murray:Bill Murray",
+   "filters": "standard:Standard,pink_floyd:Pink Floyd,tyree_pink_lemonade:Tyree Pink Lemonade,fruity_pebbles:Fruity Pebbles,voodoo_majick:Voodoo Majick,maleficent:Maleficent,fox_flame:Fox Flame,fireworks:Fireworks,pearlberry:Pearlberry,pineapple_juice:Pineapple Juice,banana_hammock:Banana Hammock,grape_ape:Grape Ape,green_dragon:Green Dragon,black_sabbath_dragon:Black Sabbath Dragon,purple_people_eater:Purple People Eater,rainbow_sherbet:Rainbow Sherbet,orange_creamsicle:Orange Creamsicle,bill_murray:Bill Murray",
    "queries": {
     "pink_floyd": "Pink Floyd acropora",
     "tyree_pink_lemonade": "Tyree Pink Lemonade acropora",
@@ -2817,7 +2817,6 @@
     "green_dragon": "Green Dragon acropora",
     "black_sabbath_dragon": "Black Sabbath Dragon acropora",
     "purple_people_eater": "Purple People Eater acropora",
-    "hells_bells": "Hells Bells acropora",
     "rainbow_sherbet": "Rainbow Sherbet acropora",
     "orange_creamsicle": "Orange Creamsicle acropora",
     "bill_murray": "Bill Murray acropora"
@@ -10650,6 +10649,25 @@
     "aplysia",
     "aplysia dactylomela",
     "spotted sea hare"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sabellastarte-sp",
+   "base": "Sabellastarte feather duster worm",
+   "colour_term": "Sabellastarte feather duster worm",
+   "match": [
+    "sabellastarte",
+    "feather duster"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sabella-sp",
+   "base": "Sabella feather duster worm",
+   "colour_term": "Sabella feather duster worm",
+   "match": [
+    "sabella"
    ],
    "filters": "standard:Standard"
   }
