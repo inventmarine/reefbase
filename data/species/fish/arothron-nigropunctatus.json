@@ -1,0 +1,106 @@
+{
+  "id": "arothron-nigropunctatus",
+  "profile": "curated",
+  "scientific_name": "Arothron nigropunctatus",
+  "authority": "(Bloch & Schneider, 1801)",
+  "rank": "species",
+  "worms_aphia_id": 219921,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Blackspotted Puffer",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dog-faced Puffer",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 700,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 33,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dogface Puffer"
+      ],
+      "summary": "A tame Indo-Pacific puffer that grows to about 33 cm, eats corals and invertebrates, and needs a fish-only tank of 700 litres or more.",
+      "description": "Zoo vets know the dogface puffer for its teeth: like other puffers its beak grows all its life, and captive fish fed soft food can need their dental plates trimmed under anaesthetic. It is kept for its tameness, and many settle in to beg at the glass and take food from the hand. In the wild it lives from East Africa to Micronesia and Samoa, north to southern Japan and south to New South Wales, but not in the Red Sea, where the masked puffer replaces it. It lives on coastal reefs, reef crests, outer slopes and lagoons rich in invertebrates, mostly in the upper 25 metres, alone or as adult pairs, and feeds on the tips of Acropora corals, crustaceans, molluscs, sponges, tunicates and algae. The species varies a lot in colour, and an all-yellow form exists but is rare, about one fish in a hundred; suspected hybrids with the guineafowl puffer have been seen at Réunion. It is often confused with the masked puffer and with the yellow phase of the guineafowl puffer.",
+      "care": "For a fish-only aquarium of at least 700 litres with open swimming space, some rockwork and strong filtration with a large skimmer; it eats a lot and fouls the water. Fish sold are wild-collected. The most common problem is an overgrown beak from a diet of soft foods: the fish starts to struggle with food, and the teeth then have to be trimmed under sedation. Keep one per tank, with robust tankmates that do not nip its fins, and no ornamental invertebrates. Never lift it out of the water to move it; use a container.",
+      "feeding": "Eats almost any meaty food: clams and mussels in the shell, snails, whole shrimp, krill, squid, crab legs and frozen mixes, plus a sinking pellet. Hard-shelled foods several times a week keep the beak worn down. Feed juveniles once or twice a day and adults once a day or every other day.",
+      "behaviour": "Slow, curious and confident, it follows its keeper along the glass. It is territorial towards other puffers and may bite sleeping or slow fish, but it is usually tolerant of larger, active tankmates. It eats crabs, shrimp, snails, clams and corals. In the wild adults are often seen in pairs. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu dogface"
+      ],
+      "summary": "Um baiacu manso do Indo-Pacífico que chega a uns 33 cm, come corais e invertebrados e pede aquário só de peixes de 700 litros ou mais.",
+      "description": "Veterinários de zoológicos conhecem o baiacu dogface pelos dentes: como em outros baiacus, o bico cresce a vida toda, e peixes em cativeiro alimentados com comida mole podem precisar ter as placas dentárias aparadas sob anestesia. É mantido pela mansidão, e muitos passam a pedir comida no vidro e a comer na mão. Na natureza vive da África Oriental até a Micronésia e Samoa, ao norte até o sul do Japão e ao sul até Nova Gales do Sul, mas não no mar Vermelho, onde é substituído pelo A. diadematus. Vive em recifes costeiros, cristas e encostas externas e lagunas ricas em invertebrados, quase sempre nos primeiros 25 metros, sozinho ou em casais adultos, e come pontas de corais Acropora, crustáceos, moluscos, esponjas, tunicados e algas. A cor varia muito, e existe uma forma toda amarela, mas é rara, cerca de um peixe em cada cem; supostos híbridos com o baiacu meleagris já foram vistos na ilha da Reunião. É muito confundido com o A. diadematus e com a fase amarela do baiacu meleagris.",
+      "care": "Para aquário só de peixes de pelo menos 700 litros, com espaço livre para nadar, um pouco de rocha e filtragem forte com skimmer grande; come muito e suja a água. Os exemplares à venda são selvagens. O problema mais comum é o bico crescido por uma dieta de comida mole: o peixe passa a ter dificuldade para comer, e os dentes então precisam ser aparados com sedação. Mantenha um por aquário, com companheiros robustos que não beliscam nadadeiras, e sem invertebrados ornamentais. Nunca o tire da água para mudar de lugar; use um pote.",
+      "feeding": "Come quase todo alimento carnoso: mariscos e mexilhões na concha, caramujos, camarão inteiro, krill, lula, patas de caranguejo e mix congelado, além de ração afundante. Alimentos de casca dura algumas vezes por semana mantêm o bico gasto. Alimente jovens uma ou duas vezes por dia e adultos uma vez por dia ou em dias alternados.",
+      "behaviour": "Lento, curioso e confiante, acompanha o dono pelo vidro. É territorial com outros baiacus e pode morder peixes lentos ou dormindo, mas costuma tolerar companheiros maiores e ativos. Come caranguejos, camarões, caramujos, mariscos e corais. Na natureza, os adultos aparecem muitas vezes em casais. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

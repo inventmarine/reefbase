@@ -1,0 +1,98 @@
+{
+  "id": "pseudochromis-fridmani",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis fridmani",
+  "authority": "Klausewitz, 1968",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 218336,
+  "other_names": [
+    {
+      "name": "Fridman's Dottyback",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fridman's Pseudochromis",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "native_range": [
+    "red_sea"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orchid Dottyback"
+      ],
+      "summary": "Red Sea dottyback that is calmer than most of its genus; hardy, widely captive-bred and easy to feed, though tiny crustaceans are still at risk.",
+      "description": "Pseudochromis fridmani is found only in the Red Sea, where it lives on vertical rock faces and beneath overhangs, never far from the small holes it shoots into when threatened. Loose groups gather near ledges and pick zooplankton from the water drifting past. Its spawning and larval rearing in aquariums were described in 1996, together with those of the sunrise dottyback, and tank-raised fish are now widely sold. For a reef keeper the attraction is a dottyback with the edge taken off: it still claims a cave, but it is usually far less quarrelsome than many relatives, and it hunts bristleworms and small mantis shrimp in the rockwork. It is often confused with the magenta dottyback, Pictichromis porphyrea.",
+      "care": "A sound choice for a beginner's reef. One fish needs a tank of at least 75 litres with plenty of rockwork full of caves and crevices; give it more room when other small bottom-dwellers share the tank. Both captive-bred and wild-collected fish are on sale, and the captive-bred ones settle in faster and already eat prepared food. Keep one per tank unless you have a known pair; when more than one dottyback is planned, add them on the same day. What most often goes wrong is a clash with a fish of similar size and shape, such as a small goby or another dottyback, so plan tank mates with that in mind. Quarantine it like any new marine fish, and cover the tank, since dottybacks jump.",
+      "feeding": "A meat eater with no feeding difficulty. Two or three small meals a day of marine pellets and thawed frozen mysis, brine shrimp and mixed meaty foods keep it in good colour. Tank-raised fish usually feed on their first day.",
+      "behaviour": "Defends a cave and the rock around it, but mostly ignores fish that look nothing like it. Newcomers of its own size and shape are chased, and two dottybacks fight unless they are a pair. Pairs spawn inside a cave, and the male guards the egg ball until it hatches; the species is raised in captivity on a commercial scale."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Orchid Dottyback",
+        "Fridmani"
+      ],
+      "summary": "Dottyback do mar Vermelho mais calmo que a maioria do gênero; resistente, muito criado em cativeiro e fácil de alimentar, mas pode comer crustáceos minúsculos.",
+      "description": "O Pseudochromis fridmani só existe no mar Vermelho, onde vive em paredões verticais de rocha e debaixo de saliências, sempre perto dos pequenos buracos onde se enfia quando se sente ameaçado. Grupos soltos ficam junto às bordas do recife, capturando o zooplâncton trazido pela corrente. A desova e a criação das larvas em aquário foram descritas em 1996, junto com as do sunrise dottyback, e hoje peixes nascidos em cativeiro estão à venda em muitas lojas. Para o aquarista, o atrativo é ter um dottyback mais manso: ele ainda toma posse de uma toca, mas costuma ser bem menos briguento que muitos parentes, e caça poliquetas (bristleworms) e pequenos tamarutacas na rocha. É muito confundido com o magenta dottyback, Pictichromis porphyrea.",
+      "care": "Boa escolha para um primeiro aquário marinho reef. Um exemplar precisa de pelo menos 75 litros, com bastante rocha cheia de tocas e frestas; dê mais espaço se outros peixinhos de fundo dividirem o aquário. Há exemplares criados em cativeiro e selvagens à venda, e os criados se adaptam mais rápido e já comem ração. Mantenha um por aquário, a não ser que seja um casal formado; se for colocar mais de um dottyback, coloque todos no mesmo dia. O problema mais comum é a briga com um peixe de tamanho e forma parecidos, como um gobi pequeno ou outro dottyback, então escolha os companheiros pensando nisso. Faça quarentena como com qualquer peixe marinho novo e use tampa, porque dottybacks pulam.",
+      "feeding": "Carnívoro sem nenhuma dificuldade para comer. Duas ou três refeições pequenas por dia de ração em grânulos e mysis, artêmia e mix carnívoro congelados e descongelados mantêm a cor bonita. Os nascidos em cativeiro costumam comer já no primeiro dia.",
+      "behaviour": "Defende uma toca e a rocha em volta, mas em geral ignora peixes que não se parecem com ele. Recém-chegados do mesmo tamanho e formato são perseguidos, e dois dottybacks brigam, a não ser que formem um casal. O casal desova dentro da toca e o macho guarda a bola de ovos até a eclosão; a espécie é criada em cativeiro em escala comercial."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
