@@ -120,7 +120,7 @@
       "colour": "Tecido azul, roxo, verde ou creme, muitas vezes com pontas de cor contrastante; as linhagens variam muito."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-tortuosa--oregon-blue-tort",
@@ -244,6 +244,26 @@
           "summary": "Ramos claros, branco-gelo a creme, com coralitos e pontas verde-turquesa a azuis, às vezes com leve tom rosado na base.",
           "description": "Ice Tort é um nome comercial para uma Acropora tortuosa clara, de aspecto congelado, vendida como frags de aquacultura, também anunciada como Ice Tortuosa e oferecida por vários vendedores com prefixos diferentes, inclusive em frags XL. Os ramos são esbranquiçados a creme, salpicados de coralitos verde-turquesa e azuis; algumas peças ficam mais azuis nas pontas, e algumas têm leve tom rosa-lilás perto da base. Os anúncios coletados não trazem texto próprio da linhagem. O corpo claro a diferencia do azul sólido da Oregon Blue Tort, e o manejo é o de outras A. tortuosa. Corais claros assim mudam muito de aparência com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-tortuosa-hero-01",
+      "role": "hero",
+      "file": "media/acropora-tortuosa/hero-01-0155cbb9.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Lavender Acropora tortuosa with thick irregular forks and small radial corallites",
+        "pt-BR": "Acropora tortuosa lilás com bifurcações grossas e irregulares e pequenos coralitos radiais"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]
