@@ -107,5 +107,25 @@
       "colour": "Cores variadas como nas outras Montiporas: tecido marrom ou verde é o mais comum, com formas laranja, rosa, roxas ou azuis."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-confusa-hero-01",
+      "role": "hero",
+      "file": "media/montipora-confusa/hero-01-56b77814.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Montipora confusa colony with a ridged encrusting base and purple-tipped projections",
+        "pt-BR": "Colônia de Montipora confusa com base incrustante estriada e projeções de pontas roxas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
