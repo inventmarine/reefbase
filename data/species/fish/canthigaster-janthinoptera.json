@@ -1,0 +1,107 @@
+{
+  "id": "canthigaster-janthinoptera",
+  "profile": "curated",
+  "scientific_name": "Canthigaster janthinoptera",
+  "authority": "(Bleeker, 1855)",
+  "rank": "species",
+  "worms_aphia_id": 219940,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Honeycomb Pufferfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Honeycomb Puffer",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Canthigaster"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 9,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Honeycomb Toby"
+      ],
+      "summary": "One of the smaller sharpnose puffers, a sponge eater from Indo-Pacific reefs that hides in coral holes. Fine with fish, but nips corals and clams.",
+      "description": "Sponges are among the few things most reef fish refuse to eat, yet they are a main food of this toby, which is usually found close to them on the reef. It also takes worms and filamentous algae, with smaller amounts of tunicates, crustaceans, echinoderms and coral. For aquarists it is a puffer that stays under 10 cm, small enough for a modest fish-only tank, and it likes to keep a hole in the rock close by. In the wild it lives on clear lagoon and outer reefs from 1 to 30 metres, sheltering in holes in dead and living coral, alone or in pairs. Its range runs from East Africa and South Africa's Eastern Cape across the Indo-Pacific to the Line, Marquesas and Oeno islands, north to southern Japan and south to Lord Howe Island. In Hawaii its place is taken by the Hawaiian whitespotted toby, and in the eastern Pacific by the spotted sharpnose puffer.",
+      "care": "Suits a keeper with some experience and a fish-only or fish-only-with-live-rock tank of 120 litres or more, with plenty of caves and holes it can back into. Every fish sold is wild-collected. The usual problem is the reef: it picks at coral polyps and clam mantles and eats small crustaceans and snails, so only a tank with hardy corals and no clams or small shrimp is a fair risk. Keep one per tank unless you have a pair. Move it in a cup or bag rather than a net so it does not inflate with air.",
+      "feeding": "Feed once or twice a day with thawed mysis, mixed frozen meaty foods and small pellets, plus nori for its algae intake. Because sponges are an important natural food, a frozen food that contains sponge is a good regular addition. Its teeth grow continuously: offer hard-shelled foods each week, such as clams or mussels in the shell, small snails and shrimp with the shell on, to keep the beak short.",
+      "behaviour": "Retiring and fond of shelter, it moves between holes in the rock and rarely strays far from cover. It tolerates unrelated fish of similar size but does not accept another of its own kind, except a partner. When alarmed it inflates with water. In the wild it lives alone or in pairs."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu janthinoptera"
+      ],
+      "summary": "Um dos menores baiacus-de-bico, comedor de esponjas dos recifes do Indo-Pacífico que se esconde em buracos de coral. Convive com peixes, mas belisca corais.",
+      "description": "Esponjas estão entre as poucas coisas que a maioria dos peixes de recife recusa, mas são um dos principais alimentos deste baiacu, que costuma ser encontrado perto delas no recife. Também come vermes e algas filamentosas, e em menor quantidade tunicados, crustáceos, equinodermos e corais. Para o aquarista é um baiacu que fica abaixo de 10 cm, pequeno o bastante para um aquário só de peixes de tamanho modesto, e gosta de ter sempre um buraco na rocha por perto. Na natureza vive em lagoas de água clara e recifes externos, de 1 a 30 metros, abrigado em buracos de corais vivos e mortos, sozinho ou em casal. Ocorre da África Oriental e da província do Cabo Oriental, na África do Sul, por todo o Indo-Pacífico até as ilhas Line, Marquesas e Oeno, ao norte até o sul do Japão e ao sul até a ilha Lord Howe. No Havaí é substituído pelo Canthigaster jactator, e no Pacífico oriental pelo Canthigaster punctatissima.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário só de peixes, ou com rocha viva, a partir de 120 litros, com muitas tocas e buracos onde possa entrar de ré. Todos os exemplares à venda são selvagens. O problema de sempre é o reef: ele belisca pólipos de corais e o manto de tridacnas e come pequenos crustáceos e caramujos, então só vale o risco num aquário com corais resistentes e sem tridacnas nem camarões pequenos. Mantenha um por aquário, a não ser que seja um casal. Transporte-o num copo ou saco, não na rede, para ele não inflar com ar.",
+      "feeding": "Alimente uma ou duas vezes ao dia com mysis e mix carnívoro congelados e descongelados e ração em grânulos pequenos, além de nori para a parte de algas. Como esponjas são um alimento natural importante, um congelado que contenha esponja é um bom complemento regular. Os dentes crescem sem parar: ofereça toda semana alimentos com casca dura, como mariscos ou mexilhões na concha, caramujos pequenos e camarão com casca, para manter o bico curto.",
+      "behaviour": "Reservado e apegado a abrigos, circula entre os buracos da rocha e raramente se afasta deles. Tolera peixes de outras espécies de tamanho parecido, mas não aceita outro da mesma espécie, a não ser o parceiro. Quando se assusta, infla com água. Na natureza vive sozinho ou em casal."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
