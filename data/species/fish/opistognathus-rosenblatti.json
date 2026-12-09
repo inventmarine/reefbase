@@ -1,0 +1,107 @@
+{
+  "id": "opistognathus-rosenblatti",
+  "profile": "curated",
+  "scientific_name": "Opistognathus rosenblatti",
+  "authority": "Allen & Robertson, 1991",
+  "rank": "species",
+  "family": "Opistognathidae",
+  "worms_aphia_id": 276476,
+  "other_names": [
+    {
+      "name": "Blue Dot Jawfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue Spotted Jawfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Spot Jawfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Opistognathus"
+  },
+  "group": "fish",
+  "subgroup": "jawfish",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "yes",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 25
+      }
+    },
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluespotted Jawfish"
+      ],
+      "summary": "Burrowing jawfish from the Gulf of California that hovers over its den. Reef safe, but it needs deep sand, a sealed lid and cooler water.",
+      "description": "A fish that locks its front door every night. In the wild it lives only in the Gulf of California, in large colonies on sand and rubble near reefs down to about 12 m, and each fish digs its own burrow. At dusk it pulls stones and shell over the entrance and seals itself in; every morning it digs the opening out again. During the day it hangs just above the hole, rising into the current to snap up passing plankton and small bottom animals, and drops back tail first the moment something threatens it. For reef keepers that daily routine is the appeal: a settled fish builds, repairs and guards its home in plain view, so the sand bed becomes the stage. The species was described only in 1991.",
+      "care": "For a keeper with some experience and a mature tank of at least 120 litres with plenty of open floor. It needs a sand bed of at least 10 cm, deeper in one spot, mixed with rubble, shell and small stones it can use to shore up its burrow; build the rockwork on the tank bottom first so its digging cannot topple it. Every fish sold is wild-collected. The most common loss is a jump: it leaps when startled, especially in its first weeks, so the lid must be tight and close the gaps around pipes and cables. It does best a little cooler than a typical reef, at about 22 to 25 °C. Keep one, or a pair, per tank; several only in a large tank where each gets its own patch of sand.",
+      "feeding": "A plankton picker that eats small meaty food. Offer frozen mysis, enriched brine shrimp, copepods and mixed frozen foods, plus small marine pellets once it accepts them, in small portions three or more times a day. Let the food drift past the burrow: a new fish rarely goes far from home to eat, and fast, greedy tankmates can starve it.",
+      "behaviour": "Peaceful with other fish of different shape and with corals and invertebrates, though tiny crustaceans may be eaten. It defends the ground around its burrow against other jawfish and burrowing gobies, and fish of its own kind fight unless they are a pair. Its digging moves a lot of sand, which can bury frags placed on the bottom. Like other jawfish, the male broods the eggs in his mouth."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mandíbula de pintas azuis"
+      ],
+      "summary": "Peixe-mandíbula do golfo da Califórnia que vive sobre a toca que cava. Seguro para reef, mas pede areia funda, tampa vedada e água mais fria.",
+      "description": "Um peixe que tranca a porta de casa toda noite. Na natureza vive só no golfo da Califórnia, em grandes colônias sobre areia e cascalho perto dos recifes, até uns 12 m de profundidade, e cada peixe cava a própria toca. Ao anoitecer ele puxa pedrinhas e conchas sobre a entrada e se fecha lá dentro; toda manhã abre a passagem de novo. Durante o dia fica parado logo acima do buraco, sobe na correnteza para pegar plâncton e pequenos animais do fundo e volta de ré num instante quando algo o assusta. É essa rotina que atrai os aquaristas: um peixe adaptado constrói, conserta e vigia a toca à vista de todos, e o substrato vira o palco do aquário. A espécie só foi descrita em 1991.",
+      "care": "Para quem já tem alguma experiência e um aquário maduro de pelo menos 120 litros, com bastante fundo livre. Precisa de um substrato de no mínimo 10 cm, mais fundo em um ponto, misturado com cascalho, conchas e pedrinhas que ele usa para firmar a toca; monte as rochas direto no vidro antes da areia, para que a escavação não as derrube. Todos os exemplares à venda são selvagens. A perda mais comum é o salto: ele pula quando se assusta, principalmente nas primeiras semanas, então a tampa precisa ser bem vedada, inclusive nas passagens de canos e cabos. Vai melhor numa água um pouco mais fria que a de um reef típico, por volta de 22 a 25 °C. Mantenha um, ou um casal, por aquário; vários só num aquário grande em que cada um tenha seu pedaço de areia.",
+      "feeding": "Come pequenos alimentos carnosos tirados da coluna d'água. Ofereça mysis congelado, artêmia enriquecida, copépodes e misturas congeladas, além de ração em grânulos pequenos quando ele aceitar, em porções pequenas três ou mais vezes ao dia. Deixe a comida passar perto da toca: um peixe recém-chegado quase não se afasta de casa para comer, e companheiros rápidos e gulosos podem deixá-lo sem comida.",
+      "behaviour": "Pacífico com peixes de outro formato, com corais e com invertebrados, embora possa comer crustáceos muito pequenos. Defende o entorno da toca contra outros peixes-mandíbula e góbios que cavam, e dois da mesma espécie brigam se não forem um casal. A escavação move muita areia e pode soterrar mudas colocadas no fundo. Como nos outros peixes-mandíbula, o macho incuba os ovos na boca."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

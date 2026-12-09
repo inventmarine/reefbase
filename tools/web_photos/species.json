@@ -8925,7 +8925,7 @@
    "match": [
     "meleagris"
    ],
-   "filters": "standard:Standard"
+   "filters": "male:Male,female:Female"
   },
   {
    "id": "ostracion-cubicum",
@@ -8936,7 +8936,7 @@
     "cubicus",
     "yellow boxfish"
    ],
-   "filters": "standard:Standard"
+   "filters": "juvenile:Juvenile,standard:Standard"
   },
   {
    "id": "tetrasomus-gibbosus",
@@ -8976,7 +8976,7 @@
     "warty frogfish",
     "clown frogfish"
    ],
-   "filters": "standard:Standard"
+   "filters": "standard:Standard,white:White"
   },
   {
    "id": "antennarius-commersoni",
@@ -9008,7 +9008,7 @@
     "striated frogfish",
     "hairy frogfish"
    ],
-   "filters": "standard:Standard"
+   "filters": "standard:Standard,hairy:Hairy"
   },
   {
    "id": "parupeneus-barberinoides",
@@ -9028,7 +9028,7 @@
     "gold saddle",
     "goldsaddle"
    ],
-   "filters": "standard:Standard"
+   "filters": "standard:Standard,yellow:Yellow phase"
   },
   {
    "id": "parupeneus-multifasciatus",
@@ -9124,7 +9124,7 @@
     "chaetodonoides",
     "harlequin sweetlips"
    ],
-   "filters": "standard:Standard"
+   "filters": "standard:Adult,juvenile:Juvenile"
   },
   {
    "id": "sargocentron-tiere",
@@ -9181,7 +9181,7 @@
     "brown banded",
     "bamboo shark"
    ],
-   "filters": "standard:Standard"
+   "filters": "standard:Standard,juvenile:Juvenile"
   },
   {
    "id": "chiloscyllium-plagiosum",

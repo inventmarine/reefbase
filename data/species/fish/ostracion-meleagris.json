@@ -1,0 +1,113 @@
+{
+  "id": "ostracion-meleagris",
+  "profile": "curated",
+  "scientific_name": "Ostracion meleagris",
+  "authority": "Shaw, 1796",
+  "rank": "species",
+  "worms_aphia_id": 219905,
+  "family": "Ostraciidae",
+  "other_names": [
+    {
+      "name": "Whitespotted Boxfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Boxfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Black Boxfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Spotted boxfish",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ostracion"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotted Boxfish"
+      ],
+      "summary": "Boxfish whose males and females look like two different fish. Slow, toxic when stressed and often a fussy eater: one for a large, calm tank.",
+      "description": "Few reef fish separate the sexes as sharply as this boxfish. Juveniles and females share one pattern, while large males take on a completely different colouring, so dealers often list the two as if they were separate fish, the blue boxfish and the black boxfish. Like all boxfish it lives inside a rigid shell of fused bony plates and steers with small sculling movements of its fins, and its skin can release a toxin, pahutoxin (also called ostracitoxin), when the fish is frightened, injured or dying. It ranges further than most reef fish, from East Africa across the Indian and Pacific oceans to the Pacific coast of Mexico; Hawaii and the eastern Pacific islands have their own subspecies, and in the Red Sea it is replaced by the bluetail trunkfish. It lives on clear lagoon and seaward reefs down to about 30 metres. Juveniles shelter among boulders, often near long-spined sea urchins, and adults move over reef crests and slopes, picking at tunicates, sponges, worms, molluscs, small crustaceans and algae. Males roam more openly, with females staying close by. It is most often confused with the bluetail trunkfish (Ostracion cyanurus).",
+      "care": "For experienced keepers only, in a mature, calm aquarium of at least 680 litres with open swimming space. Every specimen sold is wild-collected. Two things go wrong most often: a new fish that will not feed and slowly starves, and a stressed or dying fish poisoning the water and killing its tankmates. Acclimate it gently, move it in a container rather than lifting it out in a net, keep activated carbon at hand and remove a dead boxfish at once. Keep one boxfish per tank, with peaceful, slow fish that will not nip at it or race it for food. It is not a good choice for a reef tank stocked with tubeworms, small shrimp or other ornamental invertebrates.",
+      "feeding": "In the wild it browses on sponges, tunicates, worms and small invertebrates, so a new arrival may ignore prepared food at first. Start with live or enriched brine shrimp and thawed mysis, then move it on to chopped clam and mussel, frozen mixes that contain sponge, sinking pellets and nori. Feed small amounts two or three times a day and check that it really eats, because it feeds slowly and loses out to quicker fish.",
+      "behaviour": "Peaceful towards fish of other families and slow to react to them. Males do not tolerate other males of their kind, and two boxfish in one tank usually means trouble, both from fighting and from the toxin. It picks at tubeworms, sponges and small invertebrates on the rock, and may nibble fleshy corals or clam mantles, though most ignore stony corals. It has not been bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cofre-pintado"
+      ],
+      "summary": "Peixe-cofre em que macho e fêmea parecem peixes diferentes. Lento, tóxico quando estressado e muitas vezes chato para comer: pede aquário grande e calmo.",
+      "description": "Poucos peixes de recife mostram tanta diferença entre os sexos quanto este peixe-cofre. Jovens e fêmeas têm um padrão, e os machos grandes mudam para uma coloração totalmente diferente, por isso as lojas muitas vezes anunciam os dois como se fossem peixes distintos, o blue boxfish e o black boxfish. Como todo peixe-cofre, vive dentro de uma carapaça rígida de placas ósseas soldadas e se movimenta com batidas curtas das nadadeiras, e a pele pode liberar uma toxina, a pahutoxina (ou ostracitoxina), quando o peixe se assusta, se machuca ou está morrendo. Tem uma distribuição enorme, da África Oriental, passando pelos oceanos Índico e Pacífico, até a costa pacífica do México; o Havaí e as ilhas do Pacífico oriental têm subespécies próprias, e no Mar Vermelho o seu lugar é ocupado pelo Ostracion cyanurus. Vive em lagunas de água clara e recifes externos até cerca de 30 metros. Os jovens se escondem entre pedras, muitas vezes perto de ouriços de espinhos longos, e os adultos circulam pelas cristas e encostas do recife, beliscando ascídias, esponjas, vermes, moluscos, pequenos crustáceos e algas. Os machos nadam mais expostos, com as fêmeas por perto. É confundido principalmente com o Ostracion cyanurus.",
+      "care": "Só para aquaristas experientes, num aquário maduro e tranquilo de pelo menos 680 litros, com espaço livre para nadar. Todos os exemplares à venda são selvagens. Dois problemas aparecem com mais frequência: o peixe novo que não come e definha aos poucos, e o peixe estressado ou morrendo que envenena a água e mata os outros. Aclimate com calma, transfira o peixe num pote em vez de tirá-lo da água com a rede, deixe carvão ativado à mão e retire na hora um peixe-cofre morto. Mantenha um peixe-cofre por aquário, com peixes pacíficos e lentos, que não o belisquem nem disputem a comida com ele. Não combina com um reef cheio de vermes tubícolas, camarões pequenos ou outros invertebrados ornamentais.",
+      "feeding": "Na natureza belisca esponjas, ascídias, vermes e pequenos invertebrados, então o peixe recém-chegado pode ignorar ração no começo. Comece com artêmia viva ou enriquecida e mysis descongelado, depois passe para marisco e mexilhão picados, congelados com esponja na composição, ração que afunda e nori. Ofereça pouco, duas ou três vezes ao dia, e confira se ele está mesmo comendo, porque come devagar e perde a comida para peixes mais rápidos.",
+      "behaviour": "Pacífico com peixes de outras famílias, aos quais quase não reage. Os machos não aceitam outros machos da espécie, e dois peixes-cofre no mesmo aquário costumam dar problema, tanto pelas brigas quanto pela toxina. Belisca vermes tubícolas, esponjas e pequenos invertebrados na rocha e pode mordiscar corais carnosos ou o manto de tridacnas, embora a maioria ignore os corais duros. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

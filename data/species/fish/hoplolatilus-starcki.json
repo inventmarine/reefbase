@@ -1,0 +1,114 @@
+{
+  "id": "hoplolatilus-starcki",
+  "profile": "curated",
+  "scientific_name": "Hoplolatilus starcki",
+  "authority": "Randall & Dooley, 1974",
+  "rank": "species",
+  "worms_aphia_id": 278094,
+  "family": "Malacanthidae",
+  "other_names": [
+    {
+      "name": "Bluehead Tilefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Jaw Tilefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blueface Tilefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Purple-headed Sand Tilefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hoplolatilus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "burrower",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Starck's Tilefish"
+      ],
+      "summary": "Pair-living sand tilefish of steep outer-reef slopes in the western and central Pacific; a planktivore whose blue juveniles swim with anthias.",
+      "description": "Young Starck's tilefish look nothing like their parents. Small juveniles are sky blue and have been seen schooling with juvenile anthias of a similar colour, a habit recorded in FishBase and still not explained. Adults live in pairs on patches of rubble and scree on steep outer reef slopes, from about 20 to over 100 m deep, and share a burrow into which both dive head first when disturbed. Analysis of their stomachs found copepods, pelagic tunicates and fish eggs, with small amounts of shrimp larvae and other plankton. The species was described in 1974 from Guam and honours the reef researcher Walter Starck. It ranges from Bali and the Philippines to Timor, north to the Marianas, south to the Rowley Shoals, the Great Barrier Reef and New Caledonia, through Micronesia and east to Pitcairn. In the trade it is sometimes mixed up with the dusky tilefish, Hoplolatilus cuniculus.",
+      "care": "Suits a reef keeper with some experience and a long tank of at least 300 litres with open water above a sand and rubble area and rock with holes for cover. Every specimen sold is wild-collected. Once it settles it is fairly hardy, but it is a strong jumper, and a gap in the cover is the usual way one is lost; seal the lid before it goes in. Keep one, or a pair bought together, with calm tankmates, and give it a quiet first few weeks with subdued light.",
+      "feeding": "Feeds on plankton in the wild. Offer three to five small meals a day of frozen mysis, enriched brine shrimp, copepods and fine mixed frozen foods, and small pellets once it eats readily. It feeds near its retreat, so let food drift past that spot.",
+      "behaviour": "Peaceful with other fish and leaves corals and invertebrates alone. It may defend its burrow area against other tilefish, so more than one needs space and separate shelters unless they are a pair. It hovers in mid-water near cover and disappears at sudden movements. Spawning in aquariums has been reported, but no captive-raised young are documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tilefish de Starck"
+      ],
+      "summary": "Tilefish que vive em casal nas encostas externas íngremes do Pacífico ocidental e central; come plâncton, e os jovens azuis andam com anthias.",
+      "description": "Os jovens do tilefish de Starck não se parecem com os pais. Os filhotes pequenos são azul-celeste e já foram vistos em cardume com jovens de anthias de cor parecida, um hábito registrado no FishBase e ainda sem explicação. Os adultos vivem em casais sobre manchas de cascalho e fragmentos de rocha nas encostas externas íngremes, de cerca de 20 a mais de 100 m de profundidade, e dividem uma toca onde os dois mergulham de cabeça quando perturbados. A análise do conteúdo estomacal encontrou copépodes, tunicados pelágicos e ovos de peixe, com pequenas quantidades de larvas de camarão e outro plâncton. A espécie foi descrita em 1974 a partir de Guam e homenageia o pesquisador de recifes Walter Starck. Ocorre de Bali e das Filipinas ao Timor, ao norte até as Marianas, ao sul até os Rowley Shoals, a Grande Barreira de Coral e a Nova Caledônia, pela Micronésia e a leste até Pitcairn. No comércio às vezes é confundido com o tilefish dusky, Hoplolatilus cuniculus.",
+      "care": "Indicado para aquaristas com alguma experiência e um aquário comprido de pelo menos 300 litros, com água aberta sobre uma área de areia e cascalho e rochas com buracos para abrigo. Todos os exemplares vendidos são capturados na natureza. Depois de adaptado é razoavelmente resistente, mas salta muito bem, e uma fresta na tampa é o jeito mais comum de perdê-lo; feche bem a tampa antes de colocá-lo. Mantenha um, ou um casal comprado junto, com companheiros calmos, e dê a ele semanas iniciais tranquilas com luz suave.",
+      "feeding": "Na natureza come plâncton. Ofereça de três a cinco refeições pequenas por dia de mysis congelado, artêmia enriquecida, copépodes e misturas congeladas finas, e ração em grânulos pequenos quando ele aceitar bem. Ele come perto do abrigo, então deixe a comida passar por ali com a corrente.",
+      "behaviour": "Pacífico com outros peixes e não mexe em corais nem invertebrados. Pode defender a área da toca contra outros tilefish, então mais de um precisa de espaço e abrigos separados, a não ser que formem casal. Paira na meia-água perto do abrigo e some a qualquer movimento brusco. Há relatos de desova em aquário, mas não há registro de filhotes criados em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
