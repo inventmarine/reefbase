@@ -107,7 +107,7 @@
       "colour": "Frags de aquicultura em verdes, marrons e roxos; a cor depende muito da linhagem e da iluminação."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-spathulata--eternal",
@@ -134,6 +134,26 @@
           "summary": "Corpo magenta a rosa-arroxeado com bordas dos coralitos verde-amareladas e pontas azul-água; pode ficar vermelho-escuro sob luz branca.",
           "description": "Eternal é um nome comercial para uma Acropora spathulata magenta e azul vendida como frags de aquacultura, oferecida por alguns vendedores com o mesmo prefixo de fazenda. O corpo é magenta a rosa-arroxeado, com bordas dos coralitos amarelas a verde-limão e pontas azul-água ou azul-claro; colônias parecem quase todas magenta com pontas azuis, enquanto sob luz mais branca as peças podem ficar vermelho-escuras com pontas claras. Os vendedores descrevem ramos grossos e afilados e bom ritmo de crescimento, e dizem que ela gosta de bastante fluxo e luz, o que está de acordo com a espécie. O rosa-arroxeado puxa para vermelho ou violeta conforme a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-spathulata-hero-01",
+      "role": "hero",
+      "file": "media/acropora-spathulata/hero-01-4df1ce12.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Acropora spathulata colony with closely packed, thick, blunt branches",
+        "pt-BR": "Colônia de Acropora spathulata com ramos grossos, próximos e de pontas arredondadas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]
