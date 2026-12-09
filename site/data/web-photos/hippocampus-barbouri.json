@@ -1,0 +1,26 @@
+{
+ "species_id": "hippocampus-barbouri",
+ "source": "google_images",
+ "query": "Hippocampus barbouri seahorse",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://ts3.mm.bing.net/th?id=OIP.nI5vz956l0DY9tvygXQFOwHaJY&pid=15.1",
+   "thumb_width": 474,
+   "thumb_height": 600,
+   "image": "http://www.divegallery.com/seahorse8.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://www.uniprot.org/taxonomy/109276",
+   "site": "uniprot.org",
+   "title": "Hippocampus barbouri (Barbour's seahorse)"
+  }
+ ]
+}
