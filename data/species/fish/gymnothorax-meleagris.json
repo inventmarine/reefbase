@@ -1,0 +1,101 @@
+{
+  "id": "gymnothorax-meleagris",
+  "profile": "curated",
+  "scientific_name": "Gymnothorax meleagris",
+  "authority": "(Shaw, 1795)",
+  "rank": "species",
+  "worms_aphia_id": 217503,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Turkey Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Guineafowl Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Moreia meleagris",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gymnothorax"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "central_pacific",
+    "hawaii",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 80,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Whitemouth Moray"
+      ],
+      "summary": "A medium-sized moray that hunts by day as well as by night and readily takes fish; for predator tanks with large, robust tankmates.",
+      "description": "Unlike many morays, this one seems to hunt by day as well as by night, and in the wild it is often seen working the reef at low tide among partly exposed coral. It is a predator of shallow water: adults live in coral-rich lagoons and seaward reefs from about 1 to 36 metres, and juveniles are often found in the intertidal zone. It ambushes passing fish from a hole in the reef, finding them mainly by smell, and takes crustaceans now and then. Its range runs from East Africa across the Indian Ocean and Indonesia to the Marquesas, north to the Ryukyu Islands and Hawaii and south to Lord Howe Island; it is considered fairly rare in most of that area but common in Hawaii. For aquarists it is a mid-sized moray that is more often visible than strictly nocturnal species, but its taste for fish limits its tankmates.",
+      "care": "Suits a keeper with some experience who wants a predator tank. An adult needs about 500 litres or more, with solid rockwork that forms caves and tunnels; PVC pipes make good extra dens. All specimens sold are wild-collected. Fit a tight lid and close every gap: morays climb out through small openings and die on the floor. The thing that most often goes wrong is a tankmate disappearing: any fish small enough to swallow is at risk. Heavy meaty meals load the water, so plan for strong filtration and skimming. Keep one per tank.",
+      "feeding": "Eats mainly fish in the wild, and crustaceans now and then. Offer thawed frozen marine foods such as silversides, squid, krill and shrimp from long feeding tongs. Adults do well on two or three meals a week. It has poor eyesight and finds food by smell, so never hand-feed it: a bite is not venomous but infects easily.",
+      "behaviour": "Solitary and predatory. It shelters in a cave with its head out and strikes at fish that pass close; it is not interested in corals. Small fish and ornamental shrimp are likely to be eaten. Breeding in aquariums is not known."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia meleagris"
+      ],
+      "summary": "Moreia de porte médio que caça de dia e de noite e come peixes sem cerimônia; para aquários de predadores com companheiros grandes e robustos.",
+      "description": "Diferente de muitas moreias, esta parece caçar tanto de dia quanto de noite, e na natureza costuma ser vista explorando o recife na maré baixa, entre corais parcialmente expostos. É uma predadora de águas rasas: adultos vivem em lagoas ricas em coral e em recifes externos, de cerca de 1 a 36 metros, e os jovens aparecem muito na zona entremarés. Ela embosca peixes de dentro de um buraco no recife, encontrando-os principalmente pelo cheiro, e de vez em quando come crustáceos. Ocorre da África Oriental, pelo oceano Índico e a Indonésia, até as ilhas Marquesas, ao norte até as ilhas Ryukyu e o Havaí e ao sul até a ilha Lord Howe; é considerada pouco comum na maior parte dessa área, mas comum no Havaí. Para o aquarista é uma moreia de porte médio que aparece mais do que as espécies estritamente noturnas, mas o gosto por peixes limita os companheiros.",
+      "care": "Serve para quem já tem alguma experiência e quer um aquário de predadores. Um adulto precisa de uns 500 litros ou mais, com rocha firme formando tocas e túneis; canos de PVC servem como tocas extras. Todos os exemplares à venda são selvagens. Use tampa bem fechada e vede todas as frestas: moreias saem por aberturas pequenas e morrem no chão. O que mais dá errado é um companheiro sumir: qualquer peixe pequeno o bastante para ser engolido corre risco. Refeições carnudas pesam na água, então planeje filtragem e skimmer fortes. Mantenha só uma por aquário.",
+      "feeding": "Na natureza come principalmente peixes e, de vez em quando, crustáceos. Ofereça alimentos marinhos congelados e descongelados, como peixinhos inteiros (silversides), lula, krill e camarão, com uma pinça longa. Adultos vão bem com duas ou três refeições por semana. Enxerga mal e acha a comida pelo cheiro, então nunca alimente com a mão: a mordida não tem veneno, mas infecciona fácil.",
+      "behaviour": "Solitária e predadora. Fica numa toca com a cabeça para fora e ataca peixes que passam perto; não se interessa por corais. Peixes pequenos e camarões ornamentais provavelmente serão comidos. Não há registro de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

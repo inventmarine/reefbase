@@ -1,0 +1,89 @@
+{
+  "id": "liopropoma-carmabi",
+  "profile": "curated",
+  "scientific_name": "Liopropoma carmabi",
+  "authority": "(Randall, 1963)",
+  "rank": "species",
+  "worms_aphia_id": 275937,
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Deepwater Candy Basslet",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Liopropoma"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Candy Basslet"
+      ],
+      "summary": "Tiny, shy Caribbean basslet collected from deep reefs, which makes it scarce and costly. Needs caves and gentle tankmates.",
+      "description": "Its name honours CARMABI, the marine research institute on Curaçao. It lives on deep Caribbean reefs, mostly between about 15 and 70 metres, from the Florida Keys and the Bahamas to the coast of northern South America, hiding in rocky recesses, rubble and shelter-rich areas with few corals. Because collectors have to reach those depths and bring the fish up slowly, few are caught, and it is rare and costly in the trade. Reef keepers want it for its small size and peaceful nature: it fits a modest reef tank and does not touch corals. Courting pairs swim side by side with their gill covers touching. It is often confused with the Swissguard basslet (Liopropoma rubre) and Swales' basslet (Liopropoma swalesi).",
+      "care": "For a keeper with a mature, stable reef or fish-only tank of 75 litres or more, plenty of caves and only calm tankmates. Every fish sold is wild-collected from deep water, so buy one that has already settled and is eating in the shop. Keep one per tank. The usual losses come from stress after collection and from a fish that hides and never gets enough food; dim corners and many hiding places help it settle. Sources differ on temperature: most keep it at normal reef temperatures, while some suppliers of deep-collected fish advise the cooler end of the range. Cover the tank, since basslets can jump.",
+      "feeding": "A carnivore with a small mouth that takes tiny crustaceans. Feed once or twice a day with thawed frozen mysis, brine shrimp or a finely chopped meaty mix, released near its cave. It is a slow, hesitant feeder at first, so keep fast-eating fish out of the tank.",
+      "behaviour": "Peaceful toward other fish, but it guards its cave against its own kind and other basslets. It stays close to the rockwork and spends much of the day out of sight, appearing more as it gains confidence. In the wild, pairs court by swimming side by side; captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Candy basslet"
+      ],
+      "summary": "Basslet pequeno e tímido do Caribe, coletado em recifes profundos, por isso raro e caro. Precisa de tocas e companheiros calmos.",
+      "description": "O nome homenageia o CARMABI, o instituto de pesquisa marinha de Curaçao. Vive em recifes profundos do Caribe, em geral entre 15 e 70 metros, das Florida Keys e Bahamas até o norte da América do Sul, escondido em reentrâncias, cascalho e áreas cheias de abrigos e com poucos corais. Como os coletores precisam descer a essas profundidades e subir o peixe devagar, poucos são capturados, e ele é raro e caro no comércio. Os aquaristas o procuram pelo tamanho pequeno e pela índole pacífica: cabe num aquário reef modesto e não mexe nos corais. Na corte, o casal nada lado a lado com os opérculos encostados. É muito confundido com o Swissguard basslet (Liopropoma rubre) e com o Swales basslet (Liopropoma swalesi).",
+      "care": "Para quem tem um aquário marinho maduro e estável, reef ou só de peixes, a partir de 75 litros, com muitas tocas e apenas companheiros calmos. Todo exemplar vendido é selvagem, coletado em águas profundas, então prefira um que já esteja adaptado e comendo na loja. Mantenha um por aquário. As perdas mais comuns vêm do estresse da coleta e do peixe que se esconde e nunca come o bastante; cantos com menos luz e muitos esconderijos ajudam na adaptação. As fontes divergem sobre a temperatura: a maioria o mantém na temperatura normal de um reef, mas alguns fornecedores de peixes de águas profundas recomendam o lado mais frio da faixa. Tampe o aquário, pois basslets podem saltar.",
+      "feeding": "Carnívoro de boca pequena, que come crustáceos miúdos. Alimente uma ou duas vezes ao dia com mysis, artêmia ou mix carnívoro picadinho, congelados e descongelados, soltos perto da toca. No começo come devagar e com receio, então evite peixes que comem muito rápido.",
+      "behaviour": "Pacífico com outros peixes, mas defende a toca contra outros da mesma espécie e outros basslets. Fica perto das rochas e passa boa parte do dia fora de vista, aparecendo mais à medida que ganha confiança. Na natureza, o casal faz a corte nadando lado a lado; não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
