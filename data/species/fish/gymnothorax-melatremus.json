@@ -1,0 +1,117 @@
+{
+  "id": "gymnothorax-melatremus",
+  "profile": "curated",
+  "scientific_name": "Gymnothorax melatremus",
+  "authority": "Schultz, 1953",
+  "rank": "species",
+  "worms_aphia_id": 217481,
+  "family": "Muraenidae",
+  "other_names": [
+    {
+      "name": "Golden Dwarf Moray",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Dwarf Moray Eel",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Dwarf Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackspot Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dirty Yellow Moray",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "ヒメウツボ",
+      "lang": "ja",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gymnothorax"
+  },
+  "group": "fish",
+  "subgroup": "eel",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "yes",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Dwarf Moray Eel"
+      ],
+      "summary": "One of the few morays that stays small enough for a mid-sized tank, but still a night hunter that eats shrimp and small fish and escapes through gaps.",
+      "description": "Most morays outgrow a home aquarium, which is why this little species draws interest: it stays under about 30 centimetres, so a moray becomes possible in a tank of modest size. It is also hard to see in the wild. It lives alone in holes and crevices on the seaward side of reefs, from the surge zone to below 25 metres, and divers rarely spot it; across a huge range from East Africa to Hawaii, the Marquesas and the Austral Islands it is still seldom collected, so it reaches shops only now and then. In the trade it is easy to mix up with the yellow banana form of the goldentail moray, because both are offered as golden morays, though the goldentail grows more than twice as long.",
+      "care": "Fits a keeper with some marine experience and a mature tank of 250 litres or more with plenty of rock, caves and tunnels; pipe sections make good dens. Every specimen sold is wild-collected. The lid is the critical part: a small eel finds small gaps, and escape is the usual way it is lost. A predator's meals add a lot of waste, so filtration and skimming must cope. Keep one per tank. Corals are safe, but small shrimp, crabs and small bottom-dwelling fish such as gobies and firefish are at risk, so choose tankmates that are too large to swallow.",
+      "feeding": "Carnivorous. Offer thawed mysis and krill, small pieces of shrimp, squid and marine fish from feeding tongs or a feeding stick. Adults need only two or three meals a week; small specimens a little more often. It may take some days to start eating after the move, and food offered in the evening near its cave works best.",
+      "behaviour": "Shy and mostly active at night, it spends the day in a crevice and may be out of sight for long periods. It is calmer than the large morays and leaves fish it cannot swallow alone, but it still strikes at food near its cave and can bite fingers in the way; the bite is not venomous but may become infected. Keep it as the only moray. Not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Moreia melatremus"
+      ],
+      "summary": "Uma das poucas moreias que ficam pequenas o bastante para um aquário médio, mas ainda caça à noite, come camarões e peixes pequenos e foge por frestas.",
+      "description": "A maioria das moreias fica grande demais para um aquário doméstico, e é por isso que esta espécie pequena chama atenção: não passa de uns 30 centímetros, o que torna possível ter uma moreia num aquário de tamanho moderado. Ela também é difícil de ver na natureza. Vive sozinha em buracos e frestas do lado externo dos recifes, da zona de arrebentação até mais de 25 metros, e mergulhadores raramente a encontram; mesmo com uma distribuição enorme, da África Oriental até o Havaí, as Marquesas e as ilhas Austrais, é pouco coletada e só aparece nas lojas de vez em quando. No comércio é fácil confundi-la com a forma amarela da moreia dourada (a moreia banana), porque as duas são vendidas como golden moray, embora a moreia dourada chegue a mais que o dobro do comprimento.",
+      "care": "Serve para quem já tem alguma experiência em marinho e um aquário maduro de 250 litros ou mais, com bastante rocha, tocas e túneis; pedaços de cano funcionam bem como abrigo. Todos os exemplares à venda são selvagens. A tampa é o ponto crítico: uma moreia pequena acha frestas pequenas, e a fuga é a forma mais comum de perdê-la. As refeições de um predador geram muita sujeira, então a filtragem e o skimmer precisam dar conta. Mantenha uma por aquário. Corais ficam seguros, mas camarões pequenos, caranguejos e peixes pequenos de fundo, como gobies e peixes-dardo, correm risco; escolha companheiros grandes demais para serem engolidos.",
+      "feeding": "Carnívora. Ofereça mysis e krill descongelados e pedacinhos de camarão, lula e peixe marinho com pinça ou num palito de alimentação. Adultos precisam de só duas ou três refeições por semana; exemplares pequenos, um pouco mais. Pode levar alguns dias para começar a comer depois da mudança, e a comida oferecida no começo da noite perto da toca funciona melhor.",
+      "behaviour": "Tímida e ativa principalmente à noite, passa o dia numa fresta e pode ficar muito tempo sem aparecer. É mais calma do que as moreias grandes e deixa em paz os peixes que não consegue engolir, mas ainda dá o bote na comida perto da toca e pode morder dedos no caminho; a mordida não tem veneno, mas pode infeccionar. Mantenha-a como a única moreia. Não há reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

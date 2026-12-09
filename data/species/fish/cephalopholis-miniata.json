@@ -1,0 +1,123 @@
+{
+  "id": "cephalopholis-miniata",
+  "profile": "curated",
+  "scientific_name": "Cephalopholis miniata",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Coral Hind",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Vermilion Seabass",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral Rockcod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garoupa-estrelada",
+      "lang": "pt",
+      "kind": "common"
+    },
+    {
+      "name": "Cephalopholis miniatus",
+      "lang": "en",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 218184,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cephalopholis"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 1
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Miniatus Grouper"
+      ],
+      "summary": "Indo-Pacific hind that reaches 40 to 50 cm. Needs about 800 litres and hunts anthias and other small fish, so tankmates must be large.",
+      "description": "On Red Sea reefs this grouper lives largely on anthias: fish make up about 80 % of its diet, and most of them are the sea goldie (Pseudanthias squamipinnis). It prefers clear water on exposed reef fronts and ranges from 2 to 150 metres deep, from the Red Sea and South Africa across the Indian Ocean to the Line Islands; it is absent from the Persian Gulf and the Gulf of Oman. Adults live in harems of one dominant male and 2 to 12 females, which share a territory of up to 475 square metres split into smaller female areas. Aquarists keep it as a showpiece for large predator systems; it is sold as a small juvenile but reaches 50 centimetres in the wild. It is often confused with the blue-spotted hind (Cephalopholis cyanostigma).",
+      "care": "Suits a keeper with a large fish-only or predator aquarium of at least 800 litres for the adult. Every specimen sold is wild-collected. The most common mistake is housing it with anthias, chromis, small wrasses, gobies or ornamental shrimp: sooner or later it eats them. Corals are safe, so a reef with only large fish is possible. Provide caves big enough for the adult, strong filtration and skimming, and a lid. Keep one per tank unless the aquarium is very large.",
+      "feeding": "A predator of small fish and crustaceans. Feed thawed chopped fish, shrimp, squid, clam and mysis, and large carnivore pellets. Juveniles eat once a day; adults need a meal only every second day. It is a messy eater, so remove scraps and keep nitrate in check.",
+      "behaviour": "Bold and aggressive toward any fish it can swallow and toward other groupers. Larger, fast tankmates are usually left alone. In the wild a dominant male keeps a harem, and individuals start as females and can change into males. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-estrelada"
+      ],
+      "summary": "Garoupa do Indo-Pacífico que chega a 40 a 50 cm. Precisa de uns 800 litros e caça anthias e outros peixes pequenos; os companheiros devem ser grandes.",
+      "description": "Nos recifes do Mar Vermelho esta garoupa vive em grande parte de anthias: os peixes formam cerca de 80 % da dieta, e a maioria é o anthias Pseudanthias squamipinnis. Prefere água limpa nas frentes de recife expostas e ocorre de 2 a 150 metros de profundidade, do Mar Vermelho e da África do Sul, atravessando o Índico, até as ilhas Line; não existe no Golfo Pérsico nem no Golfo de Omã. Os adultos vivem em haréns de um macho dominante e 2 a 12 fêmeas, que dividem um território de até 475 metros quadrados repartido em áreas menores das fêmeas. Os aquaristas a mantêm como peixe de destaque em grandes aquários de predadores; é vendida ainda filhote, mas chega a 50 centímetros na natureza. É confundida com a Cephalopholis cyanostigma.",
+      "care": "Indicada para quem tem um aquário grande de peixes ou de predadores, com pelo menos 800 litros para o adulto. Todos os exemplares vendidos são coletados na natureza. O erro mais comum é colocá-la com anthias, chromis, bodiões pequenos, góbios ou camarões ornamentais: cedo ou tarde ela os come. Os corais estão seguros, então um reef só com peixes grandes é possível. Ofereça tocas do tamanho do adulto, filtragem e skimmer fortes, e tampa. Mantenha uma por aquário, a não ser que ele seja muito grande.",
+      "feeding": "Predadora de peixes pequenos e crustáceos. Ofereça peixe, camarão, lula, marisco e mysis descongelados e picados, e ração grande para carnívoros. Filhotes comem uma vez por dia; adultos só precisam de uma refeição a cada dois dias. Come de forma bagunçada, então retire os restos e mantenha o nitrato sob controle.",
+      "behaviour": "Ousada e agressiva com qualquer peixe que consiga engolir e com outras garoupas. Companheiros maiores e rápidos costumam ser ignorados. Na natureza um macho dominante mantém um harém, e os indivíduos nascem fêmeas e podem virar machos. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
