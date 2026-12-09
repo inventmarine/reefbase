@@ -113,5 +113,25 @@
       "colour": "Pólipos cinza, verdes ou marrons, também rosa, com pontas claras; as formas verdes de aquicultura são as mais vendidas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "galaxea-astreata-hero-01",
+      "role": "hero",
+      "file": "media/galaxea-astreata/hero-01-30bf1c19.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Galaxea astreata coral in a reef aquarium.",
+        "pt-BR": "Coral Galaxea astreata em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
