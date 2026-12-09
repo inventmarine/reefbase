@@ -1,0 +1,94 @@
+{
+  "id": "knopia-sp",
+  "profile": "curated",
+  "scientific_name": "Knopia sp.",
+  "authority": "Alderslade & McFadden, 2007",
+  "rank": "genus",
+  "family": "Clavulariidae",
+  "worms_aphia_id": 517563,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Knopia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "green",
+    "white"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 75,
+      "max": 200
+    },
+    "flow": "moderate",
+    "growth_rate": "fast",
+    "growth_form": [
+      "colonial_polyps",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Jasmine Polyp"
+      ],
+      "summary": "Small encrusting polyps sold on rock as jasmine polyps. Easy to keep, it spreads over rock and can grow onto neighbouring corals.",
+      "description": "A stoloniferous soft coral whose genus was described only in 2007, from Indonesia. Most octocorals have feathery tentacles with rows of side branches called pinnules; in Knopia the pinnules look as if they were fused side to side along the tentacle edges, which is why its describers placed it in a paper titled 'Pinnule-less polyps' (Alderslade & McFadden, Zootaxa, 2007). The genus has a single species, Knopia octocontacanalis. Encrusting polyps sold as jasmine polyps under this name are hard to identify from photos, and some may be other clavulariids. It is confused with clove polyps (Clavularia), green star polyps (Briareum) and Anthelia.",
+      "care": "An easy coral for a stable reef tank of 40 litres or more. Colonies are sold wild-collected on pieces of rock. Give it moderate light, around 75 to 200 PAR, and moderate flow. It spreads over adjacent rock and can creep onto other corals, so keep it about 10 cm from neighbours or on its own rock. Its small polyps are easily stung by more aggressive corals, a frequent reason for a colony to stop opening.",
+      "feeding": "Most of its energy comes from its symbiotic algae. Phytoplankton or fine coral foods once a week are enough.",
+      "behaviour": "Peaceful and without sweeper tentacles, but it spreads by runners over rock and slower corals. The polyps retract when disturbed. It is propagated by cutting off pieces of the mat with the polyps on it.",
+      "colour": "Tan, green or white polyps, often with paler centres, on a thin encrusting base."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Jasmine polyp"
+      ],
+      "summary": "Pequenos pólipos incrustantes vendidos na rocha como jasmine polyps. Fácil de manter, avança sobre a rocha e pode cobrir corais vizinhos.",
+      "description": "Um coral mole estolonífero cujo gênero só foi descrito em 2007, a partir de material da Indonésia. A maioria dos octocorais tem tentáculos plumosos, com fileiras de ramificações laterais chamadas pínulas; em Knopia as pínulas parecem fundidas umas às outras ao longo das bordas do tentáculo, e por isso os autores o descreveram num artigo chamado 'Pinnule-less polyps' (Alderslade & McFadden, Zootaxa, 2007). O gênero tem uma única espécie, Knopia octocontacanalis. Os pólipos incrustantes vendidos com esse nome como jasmine polyps são difíceis de identificar por foto, e alguns podem ser outros clavularídeos. É confundido com os clove polyps (Clavularia), o GSP (Briareum) e Anthelia.",
+      "care": "Um coral fácil para um aquário marinho estável a partir de 40 litros. As colônias são vendidas coletadas na natureza, presas a pedaços de rocha. Ofereça luz moderada, entre 75 e 200 de PAR, e fluxo moderado. Ele avança sobre a rocha ao redor e pode subir em outros corais, então deixe uns 10 cm dos vizinhos ou mantenha-o numa rocha própria. Os pólipos pequenos são facilmente queimados por corais mais agressivos, uma causa frequente de a colônia deixar de abrir.",
+      "feeding": "A maior parte da energia vem das algas simbiontes. Fitoplâncton ou rações finas para corais uma vez por semana bastam.",
+      "behaviour": "Pacífico e sem tentáculos varredores, mas se espalha por estolões sobre a rocha e corais mais lentos. Os pólipos se recolhem quando incomodados. É propagado cortando pedaços da manta com os pólipos.",
+      "colour": "Pólipos bege, verdes ou brancos, muitas vezes com centro mais claro, sobre uma base fina e incrustante."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

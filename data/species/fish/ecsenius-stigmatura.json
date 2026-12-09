@@ -104,5 +104,25 @@
       "behaviour": "Pacífico com outras espécies, mas territorial com outros blênios e peixes de formato parecido, principalmente em aquário pequeno. Os machos crescem mais que as fêmeas. Os casais dividem um buraco, e os ovos são postos lá dentro; as larvas vivem no plâncton."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "ecsenius-stigmatura-hero-01",
+      "role": "hero",
+      "file": "media/ecsenius-stigmatura/hero-01-928a429b.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Tailspot Blenny swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blênio tailspot nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

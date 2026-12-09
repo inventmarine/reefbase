@@ -116,6 +116,25 @@
       "behaviour": "Ativo e confiante depois de adaptado, mas nunca longe de uma toca. Persegue outros anjos anões e peixes de formato parecido, e dois machos brigam. Na natureza vive em pequenos grupos liderados por um macho; casais e trios em aquário podem desovar ao entardecer, mas criar as larvas exige métodos de criadouro."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "centropyge-acanthops-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-acanthops/hero-01-08b3cf1a.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Flameback Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo flameback nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

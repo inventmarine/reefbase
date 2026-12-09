@@ -1,0 +1,108 @@
+{
+  "id": "tripneustes-gratilla",
+  "profile": "curated",
+  "scientific_name": "Tripneustes gratilla",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Toxopneustidae",
+  "other_names": [
+    {
+      "name": "Hairy Pincushion Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Halloween Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Parson's Hat Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ouriço Halloween",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 212453,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "genus": "Tripneustes"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 250,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Collector Urchin"
+      ],
+      "summary": "Large, hungry grazer that strips hair algae and piles shells and rubble on its back. Needs a big, algae-rich reef with glued frags.",
+      "description": "In Hawaii this urchin has been put to work as a gardener: a state hatchery reared tens of thousands of juveniles and released them in Kāneʻohe Bay to graze down invasive seaweeds that were smothering the reefs. The same appetite is what reef keepers buy it for. It grazes day and night on filamentous algae, seagrass and coralline crusts, and it holds shells, rubble, algae and anything loose on its back with its tube feet, which gives it its common name; the cover is thought to shade it from strong light. Across the Indo-Pacific, from the Red Sea to Hawaii, it lives on seagrass beds, rubble and reef flats, and in several countries it is collected for its edible roe. Among its spines sit small pincer-like pedicellariae with a mild venom used against small animals; they are not dangerous to people. In the trade, orange-spined animals are sold as Halloween urchins. It is often confused with the pincushion urchins sold as Lytechinus variegatus and Pseudoboletia.",
+      "care": "Suits a keeper with a reef of 250 litres or more that grows plenty of algae. Every specimen sold is wild-collected. The usual problem is starvation: it clears a tank of hair algae within weeks and then slowly declines unless it is given nori. Glue frags and loose decor down, because it lifts and carries anything it can grip, and keep rockwork stable. Acclimate slowly, keep salinity steady, never use copper and keep nitrate low; spine loss is a sign of poor water or starvation. One per tank is the rule unless the system is very large.",
+      "feeding": "Grazes filamentous algae, film and coralline algae on rock and glass. Once the natural algae are gone, offer a sheet of nori on a clip or under a rock every day or two. Watch that it keeps its full body shape and spine cover.",
+      "behaviour": "Peaceful toward fish and invertebrates, but a bulldozer: it moves frags, shells and small rocks as it covers itself. It is active by day and night. Keep it away from triggerfish and large puffers, which eat urchins. Keepers have no practical way to tell the sexes apart."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ouriço Multicolor"
+      ],
+      "summary": "Ouriço grande e comilão que limpa alga cabelo e carrega conchas e cascalho nas costas. Precisa de aquário grande, com alga e frags colados.",
+      "description": "No Havaí este ouriço virou jardineiro: um laboratório do governo criou dezenas de milhares de filhotes e soltou na baía de Kāneʻohe para controlar algas invasoras que estavam sufocando os recifes. É esse apetite que os aquaristas procuram. Ele pasta dia e noite alga filamentosa, capim marinho e alga coralina, e segura com os pés ambulacrários conchas, cascalho, alga e tudo o que estiver solto, cobrindo o corpo; acredita-se que essa cobertura o proteja da luz forte. Vive em prados de capim marinho, cascalho e platôs de recife do Mar Vermelho ao Havaí, e em vários países é coletado pelas ovas, que são comestíveis. Entre os espinhos ficam pequenas pinças, as pedicelárias, com um veneno fraco usado contra animais pequenos; não são perigosas para pessoas. No comércio, os de espinhos laranja são vendidos como ouriço Halloween. É confundido com os ouriços vendidos como Lytechinus variegatus e Pseudoboletia.",
+      "care": "Para aquário de recife de 250 litros ou mais que produza bastante alga. Todos os exemplares vendidos são coletados na natureza. O problema mais comum é a fome: ele acaba com a alga cabelo em poucas semanas e depois definha se não receber nori. Cole os frags e a decoração solta, porque ele levanta e carrega tudo o que consegue segurar, e monte a rocha de forma firme. Faça a aclimatação devagar, mantenha a salinidade estável, nunca use cobre e mantenha o nitrato baixo; queda de espinhos indica água ruim ou fome. Um por aquário, a não ser em sistemas muito grandes.",
+      "feeding": "Pasta alga filamentosa, biofilme e alga coralina nas rochas e no vidro. Quando a alga natural acabar, ofereça uma folha de nori num prendedor ou embaixo de uma rocha a cada um ou dois dias. Confira se ele mantém o corpo cheio e os espinhos completos.",
+      "behaviour": "Pacífico com peixes e invertebrados, mas um trator: mexe frags, conchas e pedras pequenas enquanto se cobre. Fica ativo de dia e de noite. Não misture com baiacus grandes ou peixes-porco, que comem ouriços. Não há como o aquarista distinguir machos de fêmeas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

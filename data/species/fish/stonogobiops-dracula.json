@@ -87,5 +87,25 @@
       "behaviour": "Pacífico e tímido. Defende um pequeno território em volta da toca e pode se estranhar com góbios parecidos, mas deixa os outros peixes e os invertebrados em paz. Na natureza vive em casais. Não há registro de reprodução em cativeiro desta espécie."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "stonogobiops-dracula-hero-01",
+      "role": "hero",
+      "file": "media/stonogobiops-dracula/hero-01-d7bbeab6.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Dracula Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Góbio-drácula nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

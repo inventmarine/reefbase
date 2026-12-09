@@ -97,5 +97,25 @@
       "behaviour": "Vive em grupos ordenados por tamanho: o maior é a fêmea, o segundo o macho reprodutor e os outros são machos menores que não reproduzem. Alguns dias antes da desova o macho fica mais agressivo com a fêmea e limpa um ninho na rocha ao lado da anêmona, às vezes com a ajuda dela, e depois guarda os ovos. Não tolera outros palhaços no mesmo aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "amphiprion-akindynos-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-akindynos/hero-01-f413f941.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Barrier Reef Clownfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Palhaço akindynos nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
