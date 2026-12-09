@@ -1,0 +1,105 @@
+{
+  "id": "stichopus-chloronotus",
+  "profile": "curated",
+  "scientific_name": "Stichopus chloronotus",
+  "authority": "Brandt, 1835",
+  "rank": "species",
+  "family": "Stichopodidae",
+  "other_names": [
+    {
+      "name": "Greenfish Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spiky Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Knobby Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pepino-do-mar-verde",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 149789,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Synallactida",
+    "genus": "Stichopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed",
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Prickly Black Sea Cucumber"
+      ],
+      "summary": "Square-bodied Indo-Pacific sand-eater. It cleans the sand bed of a big, mature reef, but stress or a pump accident can release its toxins.",
+      "description": "This is one of the sea cucumbers that end up as food: it is gathered across much of its range, and more so where stocks of the prized Japanese sea cucumber, which it resembles, have dwindled. It is still common, and the IUCN lists it as Least Concern. It lives on reefs and rubble on outer reef flats down to about 12 m, from the Red Sea and East Africa through Madagascar and the Seychelles to Australia, Indonesia, China, Japan and the islands of the western Pacific. Like the Holothuria cucumbers it swallows sediment, digesting detritus, bacteria, diatoms and other remains and turning over the bottom as it goes. It can also reproduce by splitting across the middle, each half regrowing what it lacks. It belongs to a different family, Stichopodidae, from the black sand-sifters it is sold next to, such as Holothuria atra.",
+      "care": "For experienced keepers with a mature reef of 500 litres or more and a wide, deep sand bed with plenty of detritus. Every specimen is wild-collected. The thing that most often goes wrong is starvation in a tank that cannot supply enough sediment food; a weakened cucumber may eject its organs or release toxins that can kill fish. Cover every pump intake and overflow, keep activated carbon ready, drip-acclimate slowly because it reacts badly to sudden salinity changes, and never use copper. One per tank.",
+      "feeding": "Lives on detritus and microorganisms sifted from the sand. In a well-stocked tank it needs no regular feeding; if it shrinks, offer a sinking pellet or a little powdered plankton food pushed into the sand a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. It moves slowly over sand and rubble. It is not bred in aquariums, though it can divide on its own."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar-verde"
+      ],
+      "summary": "Pepino de corpo quadrado do Indo-Pacífico. Limpa a areia de um recife grande e maduro, mas estresse ou acidente na bomba podem liberar suas toxinas.",
+      "description": "É um dos pepinos-do-mar que acabam no prato: é coletado em boa parte da sua área, e mais ainda onde os estoques do valorizado pepino-do-mar japonês, com quem se parece, diminuíram. Continua comum, e a IUCN o classifica como pouco preocupante. Vive em recifes e cascalho dos platôs externos até uns 12 m, do Mar Vermelho e da costa da África, passando por Madagascar e Seychelles, até a Austrália, a Indonésia, a China, o Japão e as ilhas do Pacífico ocidental. Como os pepinos Holothuria, engole sedimento e digere detritos, bactérias, diatomáceas e outros restos, revirando o fundo enquanto anda. Também se reproduz partindo-se ao meio, e cada metade regenera o que falta. Pertence a outra família, Stichopodidae, diferente dos pepinos pretos comedores de areia vendidos ao lado dele, como Holothuria atra.",
+      "care": "Para aquaristas experientes, com aquário de recife maduro de 500 litros ou mais e substrato largo e fundo, com bastante detrito. Todos os exemplares são coletados na natureza. O problema mais comum é a fome num aquário que não fornece sedimento suficiente; um pepino fraco pode expelir os órgãos ou liberar toxinas capazes de matar peixes. Proteja toda entrada de bomba e ralo, tenha carvão ativado à mão, aclimate por gotejamento lento, porque reage mal a mudanças bruscas de salinidade, e nunca use cobre. Um por aquário.",
+      "feeding": "Vive de detritos e microrganismos peneirados da areia. Num aquário bem abastecido não precisa de alimentação regular; se encolher, ofereça uma ração afundante ou um pouco de alimento de plâncton em pó enterrado na areia algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Anda devagar sobre areia e cascalho. Não é reproduzido em aquário, embora possa se dividir sozinho."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

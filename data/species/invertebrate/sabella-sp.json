@@ -1,0 +1,86 @@
+{
+  "id": "sabella-sp",
+  "profile": "curated",
+  "scientific_name": "Sabella sp.",
+  "authority": "Linnaeus, 1767",
+  "rank": "genus",
+  "family": "Sabellidae",
+  "other_names": [
+    {
+      "name": "Dwarf Feather Duster",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sabella",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 129549,
+  "taxonomy": {
+    "phylum": "Annelida",
+    "class": "Polychaeta",
+    "order": "Sabellida",
+    "genus": "Sabella"
+  },
+  "group": "invertebrate",
+  "subgroup": "worm",
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": "moderate"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dwarf Colored Feather Duster"
+      ],
+      "summary": "Small fan worm in a parchment tube, sold in several crown colours. Reef safe and peaceful, but it needs a steady supply of fine food.",
+      "description": "Sabella is one of the oldest names in the fan worm family: Linnaeus named the genus in 1767. It includes the Mediterranean fan worm, Sabella spallanzanii, which has spread through shipping to Australia and New Zealand and is treated there as an invasive pest. In the aquarium trade the name is used for small feather dusters with white, pink or yellow crowns, and the animals sold are rarely identified to species; some may belong to other genera of the same family. Like all sabellids they build a flexible tube of mucus and sediment and filter plankton with a crown of feathery radioles that also serves as gills. They are easily confused with the larger Sabellastarte feather dusters and with Bispira cluster dusters.",
+      "care": "Suits keepers with a mature reef tank that carries enough fine food in the water; a new, very clean system starves it. Every specimen is wild-collected. What most often goes wrong is a worm that sheds its crown after shipping or in poor water: if conditions are good it can grow a new one within weeks, so do not discard the tube. Place the base of the tube in a crevice or in rubble at the bottom, out of strong direct flow. Avoid copper. Keep it away from fish that pick at worms, such as many angelfish, butterflyfish and larger wrasses. Several can share a tank.",
+      "feeding": "Filters phytoplankton, bacteria and very small zooplankton. Add live or bottled phytoplankton and fine filter-feeder foods several times a week, ideally daily, near the worm with the pumps turned down.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It pulls its crown into the tube when a shadow passes or something touches it, and opens it again after a few minutes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sabella"
+      ],
+      "summary": "Verme-espanador pequeno em tubo de pergaminho, vendido com penachos de várias cores. Pacífico e seguro para recife, mas precisa de alimento fino.",
+      "description": "Sabella é um dos nomes mais antigos da família dos vermes-espanadores: Lineu nomeou o gênero em 1767. Ele inclui o espanador do Mediterrâneo, Sabella spallanzanii, que se espalhou com a navegação até a Austrália e a Nova Zelândia, onde é tratado como praga invasora. No comércio de aquário o nome é usado para espanadores pequenos de penacho branco, rosa ou amarelo, e os animais vendidos raramente são identificados até espécie; alguns podem ser de outros gêneros da mesma família. Como todo sabelídeo, constroem um tubo flexível de muco e sedimento e filtram plâncton com um penacho de radíolos plumosos que também funciona como brânquia. São confundidos com os espanadores maiores do gênero Sabellastarte e com os tufos de Bispira.",
+      "care": "Para quem tem um aquário marinho maduro, com alimento fino suficiente na água; um sistema novo e muito limpo o mata de fome. Todos os exemplares são coletados na natureza. O problema mais comum é o verme soltar o penacho depois do transporte ou com água ruim: se as condições forem boas, ele forma outro em algumas semanas, então não jogue o tubo fora. Coloque a base do tubo numa fenda ou no cascalho do fundo, fora de circulação forte e direta. Evite cobre. Mantenha longe de peixes que beliscam vermes, como muitos peixes-anjo, peixes-borboleta e bodiões maiores. Vários podem dividir o aquário.",
+      "feeding": "Filtra fitoplâncton, bactérias e zooplâncton bem pequeno. Ofereça fitoplâncton vivo ou engarrafado e alimentos finos para filtradores várias vezes por semana, de preferência todo dia, perto do verme e com as bombas reduzidas.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Recolhe o penacho para dentro do tubo quando passa uma sombra ou algo encosta nele, e volta a abri-lo depois de alguns minutos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

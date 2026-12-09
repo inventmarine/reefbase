@@ -1,0 +1,104 @@
+{
+  "id": "sphaerella-sp",
+  "profile": "curated",
+  "scientific_name": "Sphaerella sp.",
+  "authority": "Gray, 1869",
+  "rank": "genus",
+  "family": "Cladiellidae",
+  "worms_aphia_id": 1346839,
+  "other_names": [
+    {
+      "name": "Medusa Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sphaerella"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "grey"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "live_brine",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 0,
+      "max": 100
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Christmas Tree Coral"
+      ],
+      "summary": "Brown soft coral that opens into a drooping tree by day and closes into a ball at night. Little is known about it; plan on regular feeding.",
+      "description": "A soft coral with a double life: by day it unfolds into a small tree with drooping branches, and at night it pulls everything in and becomes a round or oblong lump. It is sold as Sphaerella, but that name is a problem. In WoRMS, the octocoral genus Sphaerella Gray, 1869 is a junior homonym, a name already used for a mollusc, and its species are referred to Cladiella, the colt corals. What the coral sold as Christmas tree coral actually is remains uncertain, and its biology in the aquarium is poorly documented. The trade describes it as a coral without symbiotic algae that lives on sand or rubble. It is confused with Cladiella colt corals and with Dendronephthya-type tree corals.",
+      "care": "For experienced keepers with a mature tank of 150 litres or more. Every specimen sold is wild-collected. Place it on sand, gravel or rubble low in the tank, out of strong light, with moderate to strong flow. Give it about 10 cm of space, because it swells and shrinks a lot. Since it is sold as a coral without symbiotic algae, it must be fed; the usual failure is a colony that opens less and less and slowly shrinks.",
+      "feeding": "Feed small foods several times a week or daily: phytoplankton, rotifers, newly hatched brine shrimp and fine particulate coral foods, released upstream while it is open.",
+      "behaviour": "Peaceful. It opens during the day and closes into a ball at night, which is normal. Its growth and propagation in aquariums are not documented.",
+      "colour": "Brown, tan or grey stalk and drooping branches with similar-coloured polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral árvore de Natal"
+      ],
+      "summary": "Coral mole marrom que de dia abre como uma árvore de galhos caídos e à noite fecha numa bola. Pouco se sabe dele; conte com alimentação regular.",
+      "description": "Um coral mole com vida dupla: de dia se abre numa pequena árvore de galhos caídos e, à noite, recolhe tudo e vira uma bola redonda ou alongada. É vendido como Sphaerella, mas esse nome é um problema. No WoRMS, o gênero de octocoral Sphaerella Gray, 1869 é um homônimo júnior, um nome já usado antes para um molusco, e suas espécies são referidas a Cladiella, os colt corals. O que de fato é o coral vendido como árvore de Natal continua incerto, e sua biologia no aquário é pouco documentada. O comércio o descreve como um coral sem algas simbiontes que vive sobre areia ou cascalho. É confundido com os colt corals Cladiella e com corais árvore do tipo Dendronephthya.",
+      "care": "Para aquaristas experientes com um aquário maduro a partir de 150 litros. Todos os exemplares à venda são coletados na natureza. Coloque-o sobre areia, cascalho ou entulho na parte de baixo, longe de luz forte, com fluxo moderado a forte. Deixe uns 10 cm de espaço, porque ele incha e murcha bastante. Como é vendido como coral sem algas simbiontes, precisa ser alimentado; o problema mais comum é a colônia abrir cada vez menos e encolher aos poucos.",
+      "feeding": "Ofereça alimentos pequenos várias vezes por semana ou todo dia: fitoplâncton, rotíferos, náuplios de artêmia e rações finas para corais, soltos antes da colônia, na direção da correnteza, enquanto ela estiver aberta.",
+      "behaviour": "Pacífico. Abre durante o dia e fecha numa bola à noite, o que é normal. Crescimento e propagação no aquário não são documentados.",
+      "colour": "Tronco e galhos caídos marrons, bege ou cinza, com pólipos da mesma cor."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

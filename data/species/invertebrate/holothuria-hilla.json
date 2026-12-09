@@ -1,0 +1,113 @@
+{
+  "id": "holothuria-hilla",
+  "profile": "curated",
+  "scientific_name": "Holothuria hilla",
+  "authority": "Lesson, 1830",
+  "rank": "species",
+  "family": "Holothuriidae",
+  "other_names": [
+    {
+      "name": "Tiger Tail Cucumber",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Contractile Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sand Sifting Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Light Spotted Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pepino-do-mar Tiger Tail",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 529402,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Holothuriida",
+    "genus": "Holothuria"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "pellet"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tiger Tail Sea Cucumber"
+      ],
+      "summary": "Long Indo-Pacific sand-sifter that hides its rear in the rock and stretches out to clean the sand. It needs room, detritus and guarded pumps.",
+      "description": "Its range is huge: it lives from the Red Sea and the Persian Gulf across the Indian Ocean and the Pacific to Hawaii, and has even been recorded off Panama and Costa Rica. Reef keepers know it as the tiger tail cucumber, a sand cleaner that keeps its rear end wedged in a crevice and stretches its front half out over the sand, raking sediment into its mouth with its tentacles and voiding clean sand behind it. It lives on sand, rock and coral rubble in lagoons and seagrass beds, mostly in shallow water. It has the sticky defensive threads some sea cucumbers fire at attackers but does not throw them out. It breeds by spawning in warmer months and by splitting in two in cooler ones; around Réunion, where it is rare, splitting is the only breeding seen. Its scientific name is often written with the subgenus, as Holothuria (Mertensiothuria) hilla, and it is often sold simply as Holothuria sp.",
+      "care": "Suits keepers with a mature reef of 400 litres or more, a sand bed with plenty of detritus and rockwork with caves at sand level. It can stretch to 30 cm or more in a tank and about 40 cm in the wild, and it contracts to a fraction of that. Every specimen is wild-collected. The thing that most often goes wrong is a cucumber wandering into a pump, powerhead or overflow: cover every intake, because an injured or dead cucumber releases toxins that can poison the tank. Keep activated carbon ready, drip-acclimate slowly and avoid copper. One per tank in most systems.",
+      "feeding": "Lives on detritus, bacteria, microalgae and leftovers it sifts from the sand, so a mature tank feeds it. If it thins out, bury a sinking pellet near its hiding place a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. It spends the day with most of its body tucked into the rock and comes out further at night to feed. It can split in two on its own but is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar Tiger Tail"
+      ],
+      "summary": "Pepino longo do Indo-Pacífico que esconde a traseira na rocha e se estica para limpar a areia. Pede espaço, detritos e bombas protegidas.",
+      "description": "Sua distribuição é enorme: vai do Mar Vermelho e do Golfo Pérsico, pelo Índico e pelo Pacífico, até o Havaí, e já foi registrado no Panamá e na Costa Rica. Os aquaristas o conhecem como tiger tail, um limpador de areia que mantém a parte de trás presa numa fenda e estica a metade da frente sobre o substrato, puxando sedimento para a boca com os tentáculos e soltando areia limpa atrás. Vive em areia, rocha e cascalho de coral em lagunas e prados marinhos, quase sempre em águas rasas. Tem os filamentos pegajosos de defesa que alguns pepinos disparam contra predadores, mas não os expele. Reproduz-se liberando gametas nos meses quentes e se dividindo em dois nos meses frios; na ilha da Reunião, onde é raro, só a divisão foi observada. O nome científico costuma aparecer com o subgênero, Holothuria (Mertensiothuria) hilla, e muitas vezes é vendido apenas como Holothuria sp.",
+      "care": "Indicado para quem tem aquário de recife maduro de 400 litros ou mais, areia com bastante detrito e rochas com tocas no nível da areia. Pode se esticar até 30 cm ou mais no aquário e uns 40 cm na natureza, e se contrai a uma fração disso. Todos os exemplares são coletados na natureza. O problema mais comum é o pepino entrar numa bomba, circulador ou ralo: proteja todas as entradas, porque um pepino ferido ou morto libera toxinas que podem envenenar o aquário. Tenha carvão ativado à mão, aclimate por gotejamento lento e evite cobre. Um por aquário na maioria dos sistemas.",
+      "feeding": "Vive de detritos, bactérias, microalgas e sobras que peneira da areia, e um aquário maduro o alimenta. Se ele afinar, enterre uma ração afundante perto da toca algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Passa o dia com a maior parte do corpo enfiada na rocha e sai mais à noite para comer. Pode se dividir em dois sozinho, mas não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

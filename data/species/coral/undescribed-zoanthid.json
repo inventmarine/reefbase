@@ -1,0 +1,127 @@
+{
+  "id": "undescribed-zoanthid",
+  "profile": "curated",
+  "scientific_name": "Hydrozoanthus gracilis",
+  "authority": "(Lwowsky, 1913)",
+  "rank": "species",
+  "synonyms": [
+    "Parazoanthus gracilis"
+  ],
+  "family": "Hydrozoanthidae",
+  "worms_aphia_id": 283869,
+  "other_names": [
+    {
+      "name": "Yellow Colony Polyp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Polyp",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Parazoanthus gracilis",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Yellow polyps",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Zoantharia",
+    "genus": "Hydrozoanthus"
+  },
+  "group": "coral",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_brine",
+        "phyto",
+        "target_feed"
+      ]
+    },
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": {
+      "min": "moderate",
+      "max": "fast"
+    },
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 5
+    },
+    "supplements": [
+      "iodine",
+      "trace_elements"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Polyps"
+      ],
+      "summary": "Bright yellow colonial zoanthid with slender tentacles. Easy and quick to spread, but it does better with regular feeding than most zoanthids.",
+      "description": "The yellow polyps of the hobby are sold as Parazoanthus gracilis, and some trade lists call them simply an undescribed zoanthid. WoRMS now places Lwowsky's species, described in 1913, in Hydrozoanthus, a genus of zoanthids whose wild colonies grow on hydroids, and WoRMS records it from the Indian Ocean to New Caledonia and Japan. Whether every colony sold as yellow polyps belongs to this species has not been settled. Zoanthids are colonial, anemone-like relatives of corals; each polyp is joined to its neighbours by a shared base of tissue. Symbiotic algae (zooxanthellae) supply part of the colony's food, and the polyps also catch plankton. Reef keepers like the colour it brings to the lower rockwork and the speed at which a small colony fills in. It is commonly confused with Zoanthus and Palythoa button polyps.",
+      "care": "Easy, and a good choice for a newer reef tank of 40 litres or more. Wild colonies are sold, and it is also propagated in aquariums. Give it moderate light, about 50 to 150 PAR, and moderate flow that keeps detritus off the polyps. It spreads over rock and rubble by budding, so place it where it can grow without reaching slower corals, and keep about 5 cm between it and other corals. The most common problem is starvation: colonies kept on light alone slowly shrink and close up, so plan on regular feeding.",
+      "feeding": "Its symbiotic algae supply only part of its needs. Feed the colony two or three times a week with fine foods: brine shrimp, a fine coral food or phytoplankton-based foods, spread over the polyps with the pumps turned down for a few minutes.",
+      "behaviour": "Semi-aggressive towards corals: the polyps sting, though weakly, and a spreading colony can grow up against its neighbours. It is harmless to fish. It reproduces by budding new polyps from its base, so a colony slowly widens over the rock.",
+      "colour": "Bright yellow to golden polyps with slender tentacles around a yellow or pale disc, on a thin yellow-brown base."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pólipo amarelo"
+      ],
+      "summary": "Zoantídeo colonial amarelo vivo, de tentáculos finos. Fácil e se espalha rápido, mas precisa de mais alimentação que a maioria dos zoanthus.",
+      "description": "Os pólipos amarelos do aquarismo são vendidos como Parazoanthus gracilis, e algumas listas do comércio os chamam só de zoantídeo não descrito. O WoRMS hoje coloca a espécie de Lwowsky, descrita em 1913, em Hydrozoanthus, gênero de zoantídeos cujas colônias na natureza crescem sobre hidroides, e a registra do Oceano Índico até a Nova Caledônia e o Japão. Ainda não está resolvido se toda colônia vendida como pólipo amarelo pertence a esta espécie. Zoantídeos são parentes coloniais dos corais, parecidos com pequenas anêmonas; cada pólipo é ligado aos vizinhos por uma base comum de tecido. Algas simbiontes (zooxantelas) fornecem parte do alimento da colônia, e os pólipos também capturam plâncton. Os aquaristas gostam da cor que ele traz para a parte baixa da rocha e da rapidez com que uma colônia pequena se espalha. É confundido com os zoanthus e as palythoas.",
+      "care": "Fácil, e uma boa escolha para um aquário marinho mais novo, a partir de 40 litros. Há colônias da natureza à venda, e ele também é propagado em aquário. Dê luz moderada, cerca de 50 a 150 de PAR, e fluxo moderado que mantenha os detritos longe dos pólipos. Espalha-se por rocha e cascalho por brotamento, então coloque-o onde possa crescer sem alcançar corais mais lentos e mantenha uns 5 cm até outros corais. O problema mais comum é a fome: colônias mantidas só com luz encolhem e se fecham aos poucos, então conte com alimentação regular.",
+      "feeding": "As algas simbiontes fornecem só parte do que ele precisa. Alimente a colônia duas ou três vezes por semana com alimentos finos: artêmia, alimento fino para corais ou alimentos à base de fitoplâncton, espalhados sobre os pólipos com as bombas desligadas por alguns minutos.",
+      "behaviour": "Semiagressivo com corais: os pólipos queimam, ainda que pouco, e uma colônia em expansão pode crescer encostada nos vizinhos. É inofensivo para peixes. Reproduz-se por brotos que nascem da base, então a colônia se alarga aos poucos sobre a rocha.",
+      "colour": "Pólipos amarelo-vivos a dourados, de tentáculos finos em volta de um disco amarelo ou claro, sobre uma base fina amarelo-amarronzada."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

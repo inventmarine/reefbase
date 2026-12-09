@@ -1,0 +1,92 @@
+{
+  "id": "nephtheis-fascicularis",
+  "profile": "curated",
+  "scientific_name": "Nephtheis fascicularis",
+  "authority": "(Drasche, 1882)",
+  "rank": "species",
+  "family": "Clavelinidae",
+  "other_names": [
+    {
+      "name": "Lollipop Tunicate",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ascídia",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 250959,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Ascidiacea",
+    "order": "Aplousobranchia",
+    "genus": "Nephtheis"
+  },
+  "group": "invertebrate",
+  "subgroup": "tunicate",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    }
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Lollipop Tunicate"
+      ],
+      "summary": "Colonial sea squirt from the western Pacific: stalks topped with heads of tiny filter-feeding animals. Hard to feed; for experts.",
+      "description": "What looks like a single plant-like animal is a colony: each stalk carries a head made of many small zooids, every one a complete sea squirt with its own siphons, all sharing one stalk and one tunic. Sea squirts are chordates, in the same phylum as fish and people, and their swimming larvae have a notochord that they lose when they settle. A notable habit of this species is that colonies can let their heads regress, sometimes after shipping or a move in the tank, and grow new zooids weeks later. It lives on shallow reefs of the western Pacific, including Indonesia. It is sometimes confused with other colonial tunicates, such as the light-bulb tunicates of the genus Clavelina.",
+      "care": "Only for experts with a mature, plankton-rich reef. Every specimen is wild-collected. The thing that most often goes wrong is slow starvation in a clean, heavily skimmed tank. A colony that drops its heads and covers itself in clear mucus is not necessarily dead: keep it in place, keep the water stable and wait several weeks. Place it in shade on a rock where a strong, intermittent current reaches the heads. Angelfish, Moorish idols and some nudibranchs eat tunicates, so keep it away from them. Do not take it out of the water more than necessary. Several colonies can be kept together.",
+      "feeding": "Pumps water through the zooids and strains out bacteria, phytoplankton and fine organic particles. Dose live or bottled phytoplankton and other very fine filter-feeder foods every day, with the pumps reduced for a few minutes so the food reaches the colony. It cannot use pellets or frozen food.",
+      "behaviour": "Sessile and harmless to all tankmates. The colony does not move, but it slowly grows new heads by budding when it is well fed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Nephtheis fascicularis"
+      ],
+      "summary": "Ascídia colonial do Pacífico ocidental: hastes com cabeças formadas por animaizinhos filtradores. Difícil de alimentar; só para especialistas.",
+      "description": "O que parece um único animal em forma de planta é uma colônia: cada haste sustenta uma cabeça formada por muitos zooides pequenos, cada um uma ascídia completa com os próprios sifões, todos dividindo a mesma haste e a mesma túnica. As ascídias são cordados, do mesmo filo de peixes e pessoas, e suas larvas nadadoras têm uma notocorda que perdem ao se fixar. Um hábito marcante da espécie é que a colônia pode regredir as cabeças, às vezes depois do transporte ou de uma mudança de lugar no aquário, e formar novos zooides semanas depois. Vive em recifes rasos do Pacífico ocidental, incluindo a Indonésia. Às vezes é confundida com outras ascídias coloniais, como as ascídias do gênero Clavelina.",
+      "care": "Só para especialistas, com aquário marinho maduro e rico em plâncton. Todos os exemplares são coletados na natureza. O problema mais comum é a fome lenta num aquário muito limpo, com skimmer forte. Uma colônia que perde as cabeças e se cobre de muco transparente não está necessariamente morta: deixe no lugar, mantenha a água estável e espere algumas semanas. Coloque na sombra, numa rocha onde uma circulação forte e alternada chegue às cabeças. Peixes-anjo, ídolos-mouriscos e alguns nudibrânquios comem ascídias, então mantenha longe deles. Não tire da água mais do que o necessário. Várias colônias podem ficar juntas.",
+      "feeding": "Bombeia água pelos zooides e retém bactérias, fitoplâncton e partículas orgânicas finas. Ofereça fitoplâncton vivo ou engarrafado e outros alimentos bem finos para filtradores todos os dias, com as bombas reduzidas por alguns minutos para o alimento chegar à colônia. Não aproveita ração nem alimento congelado.",
+      "behaviour": "Séssil e inofensiva para todos os companheiros. A colônia não se move, mas forma novas cabeças por brotamento quando bem alimentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
