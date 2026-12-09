@@ -1,0 +1,107 @@
+{
+  "id": "hippocampus-abdominalis",
+  "profile": "curated",
+  "scientific_name": "Hippocampus abdominalis",
+  "authority": "Lesson, 1827",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Bigbelly Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Big-belly Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pot-bellied Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Eastern Potbelly Seahorse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 275182,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 16,
+        "max": 22
+      }
+    },
+    "features": [
+      "low_flow",
+      "species_only"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Potbelly Seahorse"
+      ],
+      "summary": "Large cold-water seahorse from southern Australia and New Zealand. Needs a tall, chilled species tank; choose captive-bred fish.",
+      "description": "A seahorse from cool temperate seas, which sets it apart from nearly every other seahorse kept at home. It is the largest seahorse of southeastern Australia, and no other seahorse has as many dorsal fin rays and tail rings. It lives from rock pools at low tide, where it sits still among the seaweed, down to deeper water, where it clings to sponges and colonial hydroids, and it also gathers around jetties and other man-made structures. The young drift in open water or hang on to floating weed before they settle. Keepers value it for its size and for the ease with which captive-bred fish take frozen food. It is traded live for aquariums and dried for traditional medicine, yet it is still listed as Least Concern.",
+      "care": "For keepers prepared to run a cold-water tank: it needs water of about 16 to 22 °C, which usually means a chiller, so it cannot share a tropical reef aquarium. Allow at least 300 litres for a pair, in a tall tank with gentle flow and sturdy hitching posts such as macroalgae and smooth branches. Buy captive-bred fish, which are farmed in Australia and eat frozen food from the start; wild fish are harder to wean and may carry parasites. Warm water and dirty water lead to bacterial infections, a frequent cause of losses. Keep a pair or a small group of its own kind, without anemones, stinging corals or fast fish that grab the food first. All seahorses are listed in CITES Appendix II, so international trade needs export permits.",
+      "feeding": "Eats small crustaceans such as copepods and amphipods in the wild. Offer thawed frozen mysis two or three times a day, letting it drift slowly past the fish or placing it in a feeding dish. Captive-bred fish accept frozen food readily; enriched live adult brine shrimp can tempt one that stops eating. Siphon out leftovers, which spoil quickly in a tank with low flow.",
+      "behaviour": "Peaceful and sociable. Several can share a tank, and in the wild adults are seen in groups at night. During courtship the male pumps up his brood pouch to show it off. The female places her eggs in his pouch, where he carries them until the young are born; captive breeding is well established. It never bothers corals or other fish, but a reef tank is risky for it: stinging corals, anemones and strong pumps can injure it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-barrigudo"
+      ],
+      "summary": "Cavalo-marinho grande de água fria do sul da Austrália e da Nova Zelândia. Pede aquário alto e refrigerado; prefira exemplares de cativeiro.",
+      "description": "Um cavalo-marinho de mares temperados e frios, o que o separa de quase todos os outros mantidos em casa. É o maior cavalo-marinho do sudeste da Austrália, e nenhum outro tem tantos raios na nadadeira dorsal e tantos anéis na cauda. Vive desde poças de maré, onde fica parado entre as algas, até águas mais fundas, onde se agarra a esponjas e hidroides, e também aparece em volta de píeres e outras estruturas feitas pelo homem. Os filhotes vivem à deriva em mar aberto ou presos a algas flutuantes antes de se fixar no fundo. Os aquaristas gostam dele pelo tamanho e pela facilidade com que os exemplares de cativeiro aceitam comida congelada. É comercializado vivo para aquários e seco para a medicina tradicional, mas ainda é classificado como Pouco Preocupante.",
+      "care": "Para quem está disposto a manter um aquário de água fria: ele precisa de água entre 16 e 22 °C, o que quase sempre exige um chiller, então não pode dividir um aquário marinho tropical. Reserve pelo menos 300 litros para um casal, num aquário alto, com correnteza suave e pontos de apoio firmes, como macroalgas e galhos lisos. Compre exemplares de cativeiro, criados em fazendas na Austrália e que comem congelados desde o início; os selvagens são mais difíceis de adaptar e podem trazer parasitas. Água quente ou suja leva a infecções bacterianas, uma causa frequente de perdas. Mantenha um casal ou um pequeno grupo da mesma espécie, sem anêmonas, corais urticantes ou peixes rápidos que pegam a comida primeiro. Todos os cavalos-marinhos estão no Apêndice II da CITES, e o comércio internacional exige licença de exportação.",
+      "feeding": "Na natureza come pequenos crustáceos, como copépodes e anfípodes. Ofereça mysis congelado e descongelado duas ou três vezes por dia, deixando a comida passar devagar diante do peixe ou num comedouro. Exemplares de cativeiro aceitam congelados sem dificuldade; artêmia adulta viva e enriquecida ajuda a reanimar um peixe que parou de comer. Sifone as sobras, que estragam rápido num aquário de pouca correnteza.",
+      "behaviour": "Pacífico e sociável. Vários podem dividir o aquário, e na natureza os adultos são vistos em grupos à noite. No cortejo, o macho infla a bolsa incubadora para exibi-la. A fêmea deposita os ovos na bolsa do macho, que os carrega até o nascimento dos filhotes; a reprodução em cativeiro já é bem conhecida. Não incomoda corais nem outros peixes, mas o aquário reef é arriscado para ele: corais urticantes, anêmonas e bombas fortes podem feri-lo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

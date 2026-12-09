@@ -1,0 +1,108 @@
+{
+  "id": "sphaeramia-nematoptera",
+  "profile": "curated",
+  "scientific_name": "Sphaeramia nematoptera",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Pajama Cardinal",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pyjama Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Polkadot Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spotted Cardinalfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 278349,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Sphaeramia"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming",
+      "nocturnal"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pajama Cardinalfish"
+      ],
+      "summary": "Popular, peaceful cardinalfish that hovers in groups by day and feeds at dusk; hardy, eats frozen food, and captive-bred fish are available.",
+      "description": "A popular aquarium fish whose wild home is the inside of a coral thicket. In sheltered bays and lagoons from Java east to Fiji and Tonga, north to the Ryukyu Islands and south to the Great Barrier Reef, groups hang almost motionless among the branches of finger-like Porites corals during the day. At night they spread out and feed close to the bottom. That habit of hovering in plain view by day makes it easy to enjoy in a reef tank: it is calm, hardy, harmless to corals and invertebrates, and comfortable in a loose group. The species has been reared in captivity, and captive-bred fish are now sold beside wild-caught ones. As in all cardinalfish, partners pair up to spawn and the male broods the eggs in his mouth. It is often confused with the orbiculate cardinalfish and the Banggai cardinalfish.",
+      "care": "A good fish for beginners in a peaceful reef or fish-only tank of 100 litres or more, with branching corals or rockwork it can hover beside. Choose captive-bred fish when you can find them: they eat prepared food at once and settle quickly; wild fish are also sold. Keep a group of three or more, or a pair, and add the group at the same time. What goes wrong most often is a fish that is pushed aside at feeding time by fast tankmates, so avoid boisterous company and strong flow across its resting spot.",
+      "feeding": "A carnivore that eats zooplankton and small invertebrates. Give two or three small meals a day of thawed frozen mysis, brine shrimp and mixed meaty foods; most also take small pellets. It feeds most eagerly in dim light, so an evening meal shortly before the lights go out suits it well.",
+      "behaviour": "Peaceful with other species. A group hovers together in mid-water by day. Once pairs form, they may chase other members away from their spot, so a small tank may end up with only one pair. The male holds the eggs in his mouth until they hatch and eats little during that time."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cardinal Pijama"
+      ],
+      "summary": "Peixe-cardeal popular e pacífico que fica parado em grupo de dia e come ao anoitecer; resistente, come congelados e há peixes de cativeiro.",
+      "description": "Um peixe popular no aquarismo cuja casa na natureza é o interior de uma moita de coral. Em baías e lagoas abrigadas, de Java a Fiji e Tonga, ao norte até as Ilhas Ryukyu e ao sul até a Grande Barreira de Corais, grupos ficam quase imóveis entre os ramos de corais Porites em forma de dedos durante o dia. À noite eles se espalham e comem perto do fundo. Esse hábito de ficar parado à vista durante o dia faz dele um peixe fácil de apreciar num aquário reef: é calmo, resistente, não mexe com corais nem com invertebrados e vive bem num grupo solto. A espécie já foi criada em cativeiro, e hoje peixes de cativeiro são vendidos ao lado dos selvagens. Como todos os peixes-cardeais, forma casais para desovar e o macho incuba os ovos na boca. Costuma ser confundido com o cardeal-orbicular e com o cardinal Banggai.",
+      "care": "Um bom peixe para iniciantes, num aquário tranquilo, reef ou só de peixes, a partir de 100 litros, com corais ramificados ou rochas junto aos quais ele possa ficar parado. Prefira peixes criados em cativeiro quando encontrar: comem ração desde o início e se adaptam rápido; também se vendem peixes selvagens. Mantenha um grupo de três ou mais, ou um casal, e coloque o grupo todo de uma vez. O erro mais comum é o peixe ficar sem comida porque companheiros rápidos chegam antes, por isso evite peixes agitados e correnteza forte no ponto onde ele descansa.",
+      "feeding": "Carnívoro que come zooplâncton e pequenos invertebrados. Dê duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados e descongelados; a maioria também aceita ração em grânulos pequenos. Ele come com mais vontade com pouca luz, então uma refeição no fim do dia, pouco antes de apagar as luzes, combina bem com ele.",
+      "behaviour": "Pacífico com outras espécies. Durante o dia o grupo fica parado junto no meio da coluna d'água. Quando os casais se formam, podem expulsar outros membros do seu canto, e num aquário pequeno pode sobrar só um casal. O macho guarda os ovos na boca até a eclosão e quase não come nesse período."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

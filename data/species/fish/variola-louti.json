@@ -1,0 +1,120 @@
+{
+  "id": "variola-louti",
+  "profile": "curated",
+  "scientific_name": "Variola louti",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Yellow-edged Lyretail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coronation Trout",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coronation Cod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Moontail Seabass",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Louti Grouper",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red Louti Grouper",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218304,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Variola"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 75,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lyretail Grouper"
+      ],
+      "summary": "Active Indo-Pacific grouper of clear offshore reefs, sold as small juveniles but reaching about 75 cm. Eats any fish or shrimp it can swallow.",
+      "description": "A prized food fish that some places will not let anyone sell. It is caught across the Indo-Pacific with handlines, spears and traps and kept alive in the markets of Hong Kong, but because it eats mostly other fish, large individuals can carry ciguatera toxin, and its sale is banned in Mauritius after cases of poisoning. On the reef it is a roving hunter rather than a cave-sitter: it prefers clear water around islands and offshore reefs, is usually seen below 15 metres and has been found as deep as 300 metres. Besides fish it takes crabs, shrimp and mantis shrimp. In the aquarium trade it appears as small juveniles under names such as cherry or skunk louti, which are stages of the same species. Its range runs from the Red Sea and South Africa to the Pitcairn Islands, north to southern Japan and south to New South Wales, but it is absent from the Persian Gulf and Hawaii. It is often confused with the white-edged lyretail, Variola albimarginata.",
+      "care": "For experienced keepers with a fish-only system of at least 1500 litres, preferably long, with open swimming room and some large caves. Corals are safe, but it eats any fish, shrimp or crab it can swallow, and it grows into a strong predator. All specimens on sale are wild-caught. Keep one per tank, with robust tankmates of similar or larger size, and add it last. It is a heavy eater and messy feeder, so plan strong filtration and frequent water changes. The most common mistake is adding a small juvenile to a community or reef tank, where its tankmates disappear one by one.",
+      "feeding": "A carnivore that eats mainly fish in the wild. Offer thawed fish, squid, prawns, krill and mysis for smaller fish, and carnivore pellets once it accepts them. Juveniles eat once a day; adults do well on a meal every second day. Avoid feeding live freshwater fish.",
+      "behaviour": "An aggressive, active predator that patrols the open water more than most groupers. It does not tolerate another lyretail grouper and may chase other large predators in a crowded tank. It is not bred in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-papagaio"
+      ],
+      "summary": "Garoupa ativa de recifes de água clara do Indo-Pacífico, vendida pequena mas que chega a cerca de 75 cm. Come qualquer peixe ou camarão que caiba na boca.",
+      "description": "Um peixe de consumo valorizado que, em alguns lugares, ninguém pode vender. É pescado em todo o Indo-Pacífico com linha de mão, arpão e armadilhas e mantido vivo nos mercados de Hong Kong, mas, como come principalmente outros peixes, exemplares grandes podem acumular toxina de ciguatera, e sua venda é proibida nas Ilhas Maurício por causa de casos de intoxicação. No recife é uma caçadora errante, não uma garoupa de toca: prefere a água clara de ilhas e recifes afastados da costa, costuma ser vista abaixo dos 15 metros e já foi encontrada a 300 metros. Além de peixes, come caranguejos, camarões e tamarutacas. No comércio de aquarismo aparece em forma de filhotes, com nomes como cherry ou skunk louti, que são fases da mesma espécie. Ocorre do Mar Vermelho e da África do Sul às Ilhas Pitcairn, ao norte até o sul do Japão e ao sul até Nova Gales do Sul, mas não no Golfo Pérsico nem no Havaí. É muito confundida com a Variola albimarginata.",
+      "care": "Para aquaristas experientes com um aquário só de peixes de pelo menos 1500 litros, de preferência comprido, com espaço livre para nadar e algumas tocas grandes. Os corais ficam seguros, mas ela come qualquer peixe, camarão ou caranguejo que consiga engolir e cresce até virar uma predadora forte. Todos os exemplares à venda são selvagens. Mantenha uma por aquário, com companheiros robustos de tamanho igual ou maior, e coloque-a por último. Come muito e faz sujeira, então planeje filtragem forte e trocas de água frequentes. O erro mais comum é colocar um filhote num aquário comunitário ou reef, onde os companheiros somem um por um.",
+      "feeding": "Carnívora que come principalmente peixes na natureza. Ofereça peixe, lula, camarão, krill e, para os menores, mysis descongelados, e ração carnívora em grânulos quando ela aceitar. Os jovens comem uma vez por dia; os adultos ficam bem com uma refeição a cada dois dias. Evite dar peixes vivos de água doce.",
+      "behaviour": "Predadora agressiva e ativa, que patrulha a coluna d'água mais que a maioria das garoupas. Não tolera outra garoupa-papagaio e pode perseguir outros predadores grandes num aquário apertado. Não é reproduzida em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
