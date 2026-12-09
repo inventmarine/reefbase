@@ -103,6 +103,25 @@
       "behaviour": "Solitário e sedentário, avança poucos passos de cada vez sobre a rocha, apoiado nas nadadeiras. Ignora o que é grande demais para engolir e ataca o que é menor, inclusive outros da mesma espécie. Desova uma jangada flutuante de ovos envoltos em gelatina."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "antennarius-commersoni-hero-01",
+      "role": "hero",
+      "file": "media/antennarius-commersoni/hero-01-c6dd6335.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Giant Frogfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-sapo gigante nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
