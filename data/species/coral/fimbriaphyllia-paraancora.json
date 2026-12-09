@@ -114,5 +114,25 @@
       "colour": "Tentáculos bege-claros ou marrom-esverdeados com pontas em âncora verde-limão ou amarelas; há formas douradas e roxas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "fimbriaphyllia-paraancora-hero-01",
+      "role": "hero",
+      "file": "media/fimbriaphyllia-paraancora/hero-01-2e410f13.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A branching hammer coral colony with green tentacles and pale curved tips.",
+        "pt-BR": "Uma colônia de coral martelo ramificado com tentáculos verdes e pontas curvas claras."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
