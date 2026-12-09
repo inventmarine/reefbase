@@ -1,0 +1,65 @@
+{
+  "id": "caracanthus-madagascariensis",
+  "profile": "curated",
+  "scientific_name": "Caracanthus madagascariensis",
+  "authority": "(Guichenot, 1869)",
+  "rank": "species",
+  "family": "Scorpaenidae",
+  "worms_aphia_id": 220368,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Caracanthus"
+  },
+  "group": "fish",
+  "subgroup": "scorpionfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Madagascar Coral Croucher"
+      ],
+      "summary": "A tiny venomous scorpionfish that shelters among coral branches and needs gentle tankmates.",
+      "description": "The Madagascar coral croucher is a small reef-associated scorpionfish of the western Indian Ocean. Despite a trade name that calls it a goby, it belongs to Scorpaenidae. It may be confused with Caracanthus maculatus.",
+      "care": "A mature aquarium of at least 115 litres with branching coral or similarly complex shelter suits a careful keeper. Aquarium fish are wild-collected. Keep one or a known compatible pair with calm companions. Its venomous spines can injure a hand, so avoid handling the fish and use a container for transfers. Its small size makes it vulnerable to larger fish and intake openings.",
+      "feeding": "Offer small portions of thawed mysis, brine shrimp and finely chopped marine seafood once or twice a day. Place food near the shelter and check that this slow fish gets its share.",
+      "behaviour": "Generally quiet with other peaceful fish but may dispute shelter with its own kind in a small aquarium. Avoid predatory or boisterous companions."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-escorpião-de-madagáscar"
+      ],
+      "summary": "Pequeno peixe-escorpião venenoso que se abriga entre corais e precisa de companheiros tranquilos.",
+      "description": "O peixe-escorpião-de-madagáscar vive associado a recifes no oceano Índico ocidental. Embora um nome de comércio o chame de goby, pertence à família Scorpaenidae. Pode ser confundido com Caracanthus maculatus.",
+      "care": "Um aquário maduro de pelo menos 115 litros, com coral ramificado ou abrigo igualmente complexo, atende um aquarista cuidadoso. Os exemplares de aquário são coletados na natureza. Mantenha um ou um casal compatível conhecido com companheiros tranquilos. Os espinhos venenosos podem ferir a mão: evite tocar no peixe e use um recipiente nas transferências. O tamanho pequeno o deixa vulnerável a peixes maiores e entradas de bombas.",
+      "feeding": "Ofereça pequenas porções de mysis, artêmia e frutos do mar marinhos bem picados, descongelados, uma ou duas vezes ao dia. Coloque a comida perto do abrigo e confira se esse peixe lento consegue comer.",
+      "behaviour": "Em geral é tranquilo com outros peixes pacíficos, mas pode disputar abrigo com indivíduos da mesma espécie em aquários pequenos. Evite companheiros predadores ou agitados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

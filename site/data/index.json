@@ -40,15 +40,15 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 39,
-        "curated": 791
+        "basic": 37,
+        "curated": 793
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
         "goby": 65,
-        "other": 58,
         "damselfish": 56,
+        "other": 56,
         "tang": 48,
         "blenny": 44,
         "angelfish": 37,
@@ -67,10 +67,10 @@
         "hogfish": 12,
         "hawkfish": 11,
         "filefish": 10,
+        "scorpionfish": 9,
         "shark_ray": 9,
         "dragonet": 8,
         "lionfish": 8,
-        "scorpionfish": 7,
         "jawfish": 6,
         "frogfish": 5
       }
@@ -178,7 +178,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 974,
+      "count": 976,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
