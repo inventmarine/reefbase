@@ -1,0 +1,109 @@
+{
+  "id": "cespitularia-sp",
+  "profile": "curated",
+  "scientific_name": "Cespitularia sp.",
+  "authority": "Milne Edwards & Haime, 1850",
+  "rank": "genus",
+  "family": "Xeniidae",
+  "worms_aphia_id": 205452,
+  "other_names": [
+    {
+      "name": "Blue Cespitularia",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue Xenia",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Cespitularia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "purple"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "none"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cespitularia",
+        "Blue Cespitularia"
+      ],
+      "summary": "Xeniid soft coral with long, non-pulsing polyps, sold mostly in blue and purple. Its genus is still unsettled in WoRMS.",
+      "description": "A coral whose very name is in question. WoRMS lists Cespitularia as a taxon inquirendum, a genus whose definition is in doubt, and a 2018 study of its type material found that the literature had misread the genus and moved two of its species into new xeniid genera (Benayahu, van Ofwegen & McFadden, ZooKeys, 2018). Colonies sold as Cespitularia are named by their look alone, so the label is a best guess. It belongs to the same family as Xenia and Anthelia and, like them, gets most of its food from the algae in its tissue. Its polyps sway in the current but do not pulse. Reef keepers seek it out for its blue and purple colonies, which shift in shade with the light they grow under. It is confused with Xenia, Anthelia and Sympodium.",
+      "care": "For keepers with a stable, mature reef tank of 60 litres or more. Aquacultured frags are available and usually settle better than wild colonies. Moderate light, around 50 to 150 PAR, suits it; under strong lighting start it low and move it up over a few weeks. Moderate flow keeps the stalks moving without bending them flat. It does not sting, but it spreads and can grow into its neighbours, so keep about 10 cm of clear rock around it. What most often goes wrong is a colony that collapses after a quick change in water chemistry or lighting, so make every change slowly.",
+      "feeding": "It lives mainly from light and needs no target feeding; a fine filter-feeder food now and then is optional. Like other xeniids it tends to do better with some nitrate and phosphate in the water than in a very low-nutrient tank.",
+      "behaviour": "Peaceful, with no sweeper tentacles. The polyps sway but do not pulse. It spreads by growing new stalks from its base, and keepers propagate it by cutting off stalks and holding them against rubble until they attach.",
+      "colour": "Blue to purple stalks and polyps; light blue under intense light, two-tone purple and blue under dimmer light."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cespitularia"
+      ],
+      "summary": "Coral mole da família da xênia, de pólipos longos que não pulsam, vendido sobretudo em azul e roxo. O gênero ainda está indefinido no WoRMS.",
+      "description": "Um coral cujo próprio nome está em discussão. O WoRMS classifica Cespitularia como taxon inquirendum, um gênero de definição duvidosa, e um estudo de 2018 sobre o material-tipo mostrou que a literatura vinha interpretando o gênero de forma errada e passou duas de suas espécies para gêneros novos da família da xênia (Benayahu, van Ofwegen & McFadden, ZooKeys, 2018). As colônias vendidas como Cespitularia são identificadas só pela aparência, então o nome na etiqueta é uma aposta. Pertence à mesma família da xênia e da Anthelia e, como elas, tira a maior parte do alimento das algas dos seus tecidos. Os pólipos balançam na correnteza, mas não pulsam. Os aquaristas o procuram pelas colônias azuis e roxas, cujo tom muda conforme a luz. É confundido com xênia, Anthelia e Sympodium.",
+      "care": "Para quem tem um aquário de recife estável e maduro a partir de 60 litros. Há frags de aquicultura, que costumam se adaptar melhor que colônias selvagens. Iluminação moderada, entre 50 e 150 de PAR, é o ideal; sob luz forte, comece embaixo e suba aos poucos ao longo de algumas semanas. Fluxo moderado mantém os troncos em movimento sem dobrá-los. Não queima, mas se espalha e pode crescer sobre os vizinhos, então deixe uns 10 cm de rocha livre em volta. O que mais dá errado é a colônia desabar depois de uma mudança rápida na química da água ou na iluminação; faça toda mudança devagar.",
+      "feeding": "Vive principalmente da luz e não precisa de alimentação alvo; um alimento fino para filtradores de vez em quando é opcional. Como outros corais da família, costuma ir melhor com um pouco de nitrato e fosfato na água do que num aquário com nutrientes zerados.",
+      "behaviour": "Pacífico e sem tentáculos varredores. Os pólipos balançam, mas não pulsam. Espalha-se formando novos troncos a partir da base, e os aquaristas o propagam cortando troncos e prendendo-os num cascalho até que se fixem.",
+      "colour": "Troncos e pólipos de azul a roxo; azul-claro sob luz intensa, roxo e azul sob luz mais fraca."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

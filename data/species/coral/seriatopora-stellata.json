@@ -1,0 +1,128 @@
+{
+  "id": "seriatopora-stellata",
+  "profile": "curated",
+  "scientific_name": "Seriatopora stellata",
+  "authority": "Quelch, 1886",
+  "rank": "species",
+  "family": "Pocilloporidae",
+  "worms_aphia_id": 206974,
+  "other_names": [
+    {
+      "name": "Thick Branch Birdnest",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Birdnest Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral ninho-de-pássaro",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Seriatopora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "pink",
+    "green",
+    "yellow"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Seriatopora stellata"
+      ],
+      "summary": "Birdnest coral with short, thick, tapering branches, sold as pink aquacultured frags. Sturdier than the thin birdnests.",
+      "description": "The thick-branched birdnest. Its branches are short, strongly tapered and 5 to 9 mm thick, much stouter than the needle-like branches of Seriatopora hystrix, and they usually fuse into clumps. Down their sides the corallites sit in rows raised into ridges, a feature that separates it from its relatives. It lives in shallow reef environments over a wide depth range, which makes its shape very variable, and is described as uncommon. WoRMS records it from Mauritius in the Indian Ocean to Fiji in the Pacific. In reef tanks it is sold as aquacultured frags of a pink colony and kept like other birdnest corals. It is commonly confused with Seriatopora aculeata and Seriatopora hystrix.",
+      "care": "Suits a keeper who already keeps stony corals in a mature, stable tank of 100 litres or more. Specimens on sale are aquacultured frags. Give moderate to strong light, about 150 to 350 PAR; brighter light gives the strongest pink. Provide moderate to strong flow, keep calcium, alkalinity and magnesium steady, and place it in the middle or upper rockwork with about 10 cm to neighbours. Its thicker branches break less easily than those of the thin birdnests, but it is just as sensitive to swings in alkalinity and temperature.",
+      "feeding": "Its symbiotic algae supply most of its energy. The polyps open at night, when small amounts of fine coral food, rotifers, copepods or phytoplankton help growth.",
+      "behaviour": "Peaceful, with no sweeper tentacles; other corals sting it easily. The tentacles are usually extended only at night. In aquariums it is propagated by cutting branches.",
+      "colour": "Pink or yellow-green branches; aquarium frags mostly bright pink."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Seriatopora stellata"
+      ],
+      "summary": "Coral ninho-de-pássaro com galhos curtos, grossos e afilados, vendido em frags rosa de aquicultura. Mais robusto que os ninhos de galho fino.",
+      "description": "O ninho-de-pássaro de galhos grossos. Os galhos são curtos, bem afilados e têm de 5 a 9 mm de espessura, muito mais robustos que os galhos em agulha da Seriatopora hystrix, e em geral se fundem em moitas. Nas laterais, os coralitos ficam em fileiras elevadas em cristas, um traço que a separa das parentes. Vive em ambientes recifais rasos numa faixa ampla de profundidade, o que deixa a forma muito variável, e é descrita como pouco comum. O WoRMS a registra de Maurício, no Índico, até Fiji, no Pacífico. No aquário marinho é vendida em frags de aquicultura de uma colônia rosa e mantida como os outros ninhos-de-pássaro. É confundida com Seriatopora aculeata e Seriatopora hystrix.",
+      "care": "Indicada para quem já mantém corais duros em um aquário maduro e estável, a partir de 100 litros. Os exemplares à venda são frags de aquicultura. Ofereça luz de moderada a forte, por volta de 150 a 350 de PAR; mais luz dá o rosa mais forte. Ofereça fluxo de moderado a forte, mantenha cálcio, alcalinidade e magnésio estáveis e posicione no meio ou no alto da rocha, com uns 10 cm até os vizinhos. Os galhos grossos quebram menos que os dos ninhos de galho fino, mas ela é tão sensível quanto eles a oscilações de alcalinidade e temperatura.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia. Os pólipos se abrem à noite, quando pequenas doses de alimento fino para corais, rotíferos, copépodes ou fitoplâncton ajudam no crescimento.",
+      "behaviour": "Pacífica, sem tentáculos varredores; outros corais a queimam com facilidade. Os tentáculos em geral só se estendem à noite. No aquário é propagada cortando galhos.",
+      "colour": "Galhos rosa ou verde-amarelados; frags de aquário em geral rosa vivo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

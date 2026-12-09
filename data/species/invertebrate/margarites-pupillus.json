@@ -1,0 +1,99 @@
+{
+  "id": "margarites-pupillus",
+  "profile": "curated",
+  "scientific_name": "Margarites pupillus",
+  "authority": "(A. A. Gould, 1849)",
+  "rank": "species",
+  "family": "Margaritesidae",
+  "other_names": [
+    {
+      "name": "Little Margarite",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Puppet Margarite",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Puppet Top Shell",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 528731,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Margarites"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 10,
+        "max": 20
+      }
+    },
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 2,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Margarita Snail"
+      ],
+      "summary": "Small cold-water top snail from the North Pacific sold as the Margarita snail. Good algae grazer, but a warm tropical reef shortens its life.",
+      "description": "The Margarita snail sold for reef cleanup crews is a cold-water animal. Its natural range runs from the Bering Sea to Southern California, from the low intertidal down to about 100 metres, where it grazes on and around kelp; in the San Juan Islands of Washington its numbers rise with the amount of kelp, to more than 400 snails per square metre. In the aquarium it grazes film algae, diatoms and fine hair algae from rock and glass and leaves corals alone. The catch is temperature: a tropical reef is warmer than any water it meets in nature, and it can be expected to live a shorter life there. Shops sometimes offer animals whose shells are overgrown with coralline algae as a separate coralline Margarita; it is the same species. It is commonly confused with Stomatella snails and with small Trochus and Turbo snails.",
+      "care": "Best in a cool tank: it comes from water that rarely goes above about 20 °C, so a reef kept at 25 to 26 °C is outside its natural range. A temperate or chilled tank of 20 litres or more with algae on the rock suits it. All specimens sold are wild-collected. Drip-acclimate slowly and avoid copper and high nitrate. If you keep a warm reef, choose a tropical grazer such as an Astraea or Trochus snail instead.",
+      "feeding": "Grazes algae film, diatoms and fine hair algae. Offer a small piece of nori when the algae is gone.",
+      "behaviour": "Peaceful and coral safe. It grazes over rock and glass. It is not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Margarita"
+      ],
+      "summary": "Pequeno caramujo de água fria do Pacífico Norte vendido como Margarita. Bom pastador de algas, mas vive pouco num recife tropical quente.",
+      "description": "O caramujo Margarita vendido para a equipe de limpeza é um animal de água fria. Sua distribuição natural vai do Mar de Bering ao sul da Califórnia, da zona entremarés baixa até uns 100 metros, onde pasta sobre e ao redor das florestas de kelp; nas Ilhas San Juan, em Washington, o número de caramujos acompanha a quantidade de kelp e passa de 400 por metro quadrado. No aquário pasta película de algas, diatomáceas e algas cabelo finas da rocha e do vidro e não mexe nos corais. O problema é a temperatura: um recife tropical é mais quente que qualquer água que ele encontra na natureza, e ali tende a viver menos. Às vezes as lojas oferecem exemplares com a concha coberta de alga coralina como \"Margarita coralina\"; é a mesma espécie. É confundido com caramujos Stomatella e com Trochus e Turbo pequenos.",
+      "care": "Fica melhor num aquário frio: vem de águas que raramente passam de uns 20 °C, então um recife a 25 ou 26 °C está fora da sua faixa natural. Um aquário temperado ou com chiller, de 20 litros ou mais e com algas na rocha, é o adequado. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e evite cobre e nitrato alto. Num recife quente, prefira um pastador tropical, como Astraea ou Trochus.",
+      "feeding": "Pasta película de algas, diatomáceas e algas cabelo finas. Ofereça um pedacinho de nori quando a alga acabar.",
+      "behaviour": "Pacífico e seguro para corais. Pasta na rocha e no vidro. Não é criado em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

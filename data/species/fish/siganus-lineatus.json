@@ -1,0 +1,116 @@
+{
+  "id": "siganus-lineatus",
+  "profile": "curated",
+  "scientific_name": "Siganus lineatus",
+  "authority": "(Valenciennes, 1835)",
+  "rank": "species",
+  "worms_aphia_id": 273916,
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Lined Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden-lined Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Goldlined Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Lined Rabbitfish",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "schooling",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Golden Lined Rabbitfish"
+      ],
+      "summary": "Large schooling rabbitfish of sheltered lagoons with venomous spines, also sold captive-bred. It grows past 30 cm and needs a tank of 800 litres or more.",
+      "description": "Its schools shrink as the fish grow, down to ten to twenty-five adults, but in the spawning season they gather in congregations of several thousand fish. Adults live in sheltered lagoons and bays near rock or reef, resting on rubble or sand and scraping encrusting algae from beach rock and reef pavement, while the young grow up in estuaries, mangroves and seagrass flats. It matures slowly, not spawning before about two years of age. It is a commercial food fish, caught in set nets and traps and sold fresh in markets. For reef keepers, its draw is that captive-bred fish are offered alongside wild ones, which is still rare among rabbitfish. It is found from the Maldives, India and Sri Lanka through eastern Indonesia and New Guinea to Australia, New Caledonia, Vanuatu, the Philippines, southern Japan and Palau. It is often confused with the orange-spotted rabbitfish, Siganus guttatus, which replaces it in South-east Asia.",
+      "care": "Only for keepers with a very large aquarium, at least 800 litres and well over 200 cm long. It reaches about 30 cm in captivity and over 40 cm in the wild. Captive-bred fish are worth choosing when available: they already eat prepared food and are less likely to carry disease. The most common mistake is putting a small juvenile into an average reef tank that it will soon outgrow. The dorsal, pelvic and anal spines are venomous, so move it with a container and treat any sting with hot water and medical advice. Keep one in most home tanks; a school needs a public-aquarium-sized system. Keep it well fed with algae so it leaves corals alone, and quarantine wild fish.",
+      "feeding": "A grazer that scrapes and browses algae. Offer nori or other marine seaweed every day and two or three meals of spirulina or seaweed-based pellets and flakes, with frozen herbivore blends as variety. It is a hearty eater and adds a heavy load to the filtration.",
+      "behaviour": "Peaceful with other fish. Rabbitfish kept together in too little space may quarrel. At night or under stress it fades and mottles, which is normal. It is bred commercially in hatcheries, but not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-de-linhas-douradas"
+      ],
+      "summary": "Peixe-coelho grande de lagunas abrigadas, que vive em cardume e tem espinhos venenosos; também há exemplares de criação. Pede aquário de 800 litros ou mais.",
+      "description": "Os seus cardumes diminuem à medida que os peixes crescem, até dez a vinte e cinco adultos, mas na época de desova eles se reúnem em agregações de vários milhares de peixes. Os adultos vivem em lagunas e baías abrigadas, perto de rochas ou recifes, descansando sobre cascalho ou areia e raspando algas incrustantes de rochas de praia e do platô do recife, enquanto os jovens crescem em estuários, manguezais e pradarias de capim-marinho. Amadurece devagar e não desova antes dos dois anos de idade. É pescado comercialmente para consumo, com redes de espera e armadilhas, e vendido fresco nos mercados. Para o aquarista, o atrativo é que há exemplares criados em cativeiro à venda junto com os selvagens, algo ainda raro entre os peixes-coelho. Ocorre das Maldivas, Índia e Sri Lanka, pelo leste da Indonésia e Nova Guiné, até a Austrália, Nova Caledônia, Vanuatu, Filipinas, sul do Japão e Palau. É confundido com frequência com o peixe-coelho-de-pintas-laranja, Siganus guttatus, que o substitui no Sudeste Asiático.",
+      "care": "Só para quem tem um aquário muito grande, de pelo menos 800 litros e bem mais de 200 cm de comprimento. Chega a uns 30 cm em cativeiro e passa dos 40 cm na natureza. Vale escolher exemplares criados em cativeiro quando houver: já comem ração e trazem menos doenças. O erro mais comum é colocar um filhote pequeno num aquário reef comum, que logo fica pequeno para ele. Os espinhos dorsais, pélvicos e anais são venenosos, então transfira-o com um pote e trate qualquer ferroada com água quente e atendimento médico. Na maioria dos aquários domésticos, mantenha só um; um cardume pede um sistema do porte de aquário público. Mantenha-o bem alimentado com algas para que deixe os corais em paz e faça quarentena dos selvagens.",
+      "feeding": "Pastador que raspa e arranca algas. Ofereça nori ou outra alga marinha todos os dias e duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas, com congelados para herbívoros para variar. Come bastante e pesa na filtragem.",
+      "behaviour": "Pacífico com outros peixes. Peixes-coelho mantidos juntos em pouco espaço podem brigar. À noite ou sob estresse fica apagado e manchado, o que é normal. É reproduzido comercialmente em laboratórios, mas não em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

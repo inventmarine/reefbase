@@ -1,0 +1,92 @@
+{
+  "id": "pholidochromis-cerasina",
+  "profile": "curated",
+  "scientific_name": "Pholidochromis cerasina",
+  "authority": "Gill & Tanaka, 2004",
+  "rank": "species",
+  "family": "Pseudochromidae",
+  "worms_aphia_id": 398488,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pholidochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "other_names": [
+    {
+      "name": "Red Spotted Dottyback",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cherry Dottyback"
+      ],
+      "summary": "A small, rarely seen dottyback from the Philippines and Indonesia: hardy and shy, but territorial and a danger to small shrimp.",
+      "description": "The cherry dottyback was named only in 2004, yet its type specimen had been collected in 1909, at Talisei Island off the northern tip of Sulawesi, by the research steamer Albatross. The specimen sat in a museum for nearly a century until aquarium photographs of live fish, collected in the Philippines, led two ichthyologists to recognise it as a new species. Its name comes from the Latin cerasinus, \"of cherry\". It is one of only two species in Pholidochromis, alongside the margined dottyback from Papua New Guinea and the Solomon Islands. Almost nothing is known about it in the wild; it probably lives in coral crevices and under overhangs like its relatives. In the trade it turns up now and then among wild-collected fish. It can be confused with two Pseudochromis species of similar shape, the yellow dottyback (Pseudochromis fuscus) and Pseudochromis fowleri.",
+      "care": "Hardy and easy to feed, so it suits a keeper who plans around a dottyback's temper. A tank of 75 litres or more with plenty of rockwork, cracks and caves gives it the cover it needs. Every specimen sold is wild-collected; captive breeding is not known. Keep one per tank and avoid other dottybacks. The common mistake is adding it to a tank of small ornamental shrimp or small, delicate fish: it hunts small crustaceans and worms, and harasses fish it can dominate. Dottybacks jump, so a lid or mesh cover is advisable.",
+      "feeding": "A carnivore that takes meaty food readily. Feed small portions two to three times a day: thawed frozen mysis, brine shrimp and mixed meaty foods, plus pellets and flake.",
+      "behaviour": "Shy and often hidden, but territorial: it defends its crevice against fish that come close and does not tolerate other dottybacks. Males and females differ in colour. Keep it with fish a little larger than itself that will not be easily bullied."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cherry Dottyback"
+      ],
+      "summary": "Dottyback pequeno e raro das Filipinas e da Indonésia: resistente e tímido, mas territorial e perigoso para camarões pequenos.",
+      "description": "O cherry dottyback só recebeu nome em 2004, mas o exemplar-tipo tinha sido coletado em 1909, na ilha Talisei, no extremo norte de Sulawesi, pelo navio de pesquisa Albatross. O exemplar passou quase um século num museu até que fotos de peixes vivos em aquário, coletados nas Filipinas, levaram dois ictiólogos a reconhecê-lo como espécie nova. O nome vem do latim cerasinus, \"de cereja\". É uma de apenas duas espécies de Pholidochromis; a outra é o margined dottyback, de Papua-Nova Guiné e das ilhas Salomão. Quase nada se sabe dele na natureza; provavelmente vive em frestas de coral e sob saliências, como os parentes. No comércio aparece de vez em quando, entre peixes selvagens. Pode ser confundido com duas espécies de Pseudochromis de forma parecida, o dottyback-amarelo (Pseudochromis fuscus) e Pseudochromis fowleri.",
+      "care": "Resistente e fácil de alimentar, serve para quem planeja o aquário levando em conta o temperamento de um dottyback. Um aquário de 75 litros ou mais, com bastante rocha, frestas e tocas, dá o abrigo de que ele precisa. Todos os exemplares à venda são selvagens; não se conhece criação em cativeiro. Mantenha um por aquário e evite outros dottybacks. O erro comum é colocá-lo com camarões ornamentais pequenos ou peixes pequenos e delicados: ele caça pequenos crustáceos e vermes e persegue os peixes que consegue dominar. Dottybacks pulam, então uma tampa ou tela é recomendável.",
+      "feeding": "Carnívoro que aceita comida carnívora com facilidade. Dê porções pequenas duas a três vezes ao dia: mysis, artêmia e mix carnívoro congelados e descongelados, além de grânulos e flocos.",
+      "behaviour": "Tímido e muitas vezes escondido, mas territorial: defende a fresta contra peixes que chegam perto e não tolera outros dottybacks. Machos e fêmeas têm cores diferentes. Mantenha com peixes um pouco maiores que ele, que não se deixem intimidar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

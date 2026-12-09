@@ -114,5 +114,25 @@
       "behaviour": "Solitária e principalmente noturna, mas no aquário costuma ficar de dia com a cabeça para fora da toca e aprende a hora da comida. Ignora corais e peixes que não consegue engolir, e convive com companheiros grandes e robustos, como peixes-leão, cirurgiões, peixes-porco e bodiões. Peixes muito pequenos, como donzelas, podem ser comidos. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "echidna-nebulosa-hero-01",
+      "role": "hero",
+      "file": "media/echidna-nebulosa/hero-01-1838a3e3.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Snowflake Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia floco de neve nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
