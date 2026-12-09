@@ -94,6 +94,25 @@
       "behaviour": "Ativo e confiante depois de adaptado, usa o aquário inteiro. É territorial com outros peixes-anjo, principalmente com outros da espécie e com o anjo-rainha, então deve ser o único anjo grande do sistema. O ideal é colocá-lo depois dos peixes mais pacíficos, junto com companheiros semiagressivos de tamanho parecido. Não foi reproduzido em cativeiro."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "holacanthus-bermudensis-hero-01",
+      "role": "hero",
+      "file": "media/holacanthus-bermudensis/hero-01-9816db32.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blue angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo azul nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
