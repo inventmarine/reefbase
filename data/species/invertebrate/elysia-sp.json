@@ -102,5 +102,25 @@
       "behaviour": "Pacífica e lenta, anda exposta sobre rochas e vidro. Não faz mal a nada no aquário além das algas. Como outras lesmas-do-mar, é hermafrodita, e casais podem acasalar e desovar no aquário."
     }
   },
+  "media": [
+    {
+      "id": "elysia-sp-hero-01",
+      "role": "hero",
+      "file": "media/elysia-sp/hero-01-c9ca186b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A blue-green lettuce sea slug crawls on reef rock.",
+        "pt-BR": "Uma lesma-alface azul-esverdeada rasteja sobre uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
