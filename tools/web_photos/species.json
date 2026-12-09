@@ -10753,6 +10753,69 @@
     "lightning dove"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "cypraea-arabica",
+   "base": "Mauritia arabica Arabian cowrie",
+   "match": [
+    "arabica",
+    "arabian cowrie"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cypraea-caputserpentis",
+   "base": "Monetaria caputserpentis snakehead cowrie",
+   "match": [
+    "caputserpentis",
+    "snakehead"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cypraea-moneta",
+   "base": "Monetaria moneta money cowrie",
+   "match": [
+    "moneta",
+    "money cowrie"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cypraea-sp",
+   "base": "Cypraea cowrie",
+   "match": [
+    "cypraea",
+    "tiger cowrie"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cypraea-tigris",
+   "base": "Cypraea tigris tiger cowrie",
+   "match": [
+    "tigris",
+    "tiger cowrie"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cypraea-vitellus",
+   "base": "Lyncina vitellus calf cowrie",
+   "match": [
+    "vitellus",
+    "calf cowrie"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "monetaria-annulus",
+   "base": "Monetaria annulus gold ring cowrie",
+   "match": [
+    "annulus",
+    "ring cowrie"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
