@@ -8,7 +8,7 @@
   "additionalProperties": false,
   "properties": {
     "species_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-    "source": { "enum": ["google_images"] },
+    "source": { "enum": ["google_images", "wikimedia_commons"] },
     "query": { "type": "string", "minLength": 1 },
     "retrieved": { "type": "string", "format": "date" },
     "filters": {
@@ -38,7 +38,10 @@
           "height": { "type": ["integer", "null"] },
           "page": { "type": "string", "pattern": "^https?://", "description": "the article or product page the photo appears on" },
           "site": { "type": "string", "minLength": 1 },
-          "title": { "type": "string" }
+          "title": { "type": "string" },
+          "credit": { "type": "string" },
+          "license": { "type": "string" },
+          "license_url": { "type": "string", "pattern": "^https?://" }
         }
       }
     }

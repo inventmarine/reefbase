@@ -3,6 +3,7 @@
    links to the page it appears on. Nothing is copied to ReefBase. */
 (() => {
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const attribution = (p) => p.credit || p.license ? `<span class="wp-credit">${p.credit ? `© ${esc(p.credit)}` : ''}${p.credit && p.license ? ' · ' : ''}${p.license ? (p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener">${esc(p.license)}</a>` : esc(p.license)) : ''}</span>` : '';
   const getJSON = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
   let INDEX = null;
   const CHIPS_SHOWN = 8; // "All" plus 7 variants; the rest behind "+N more"
@@ -65,7 +66,7 @@
       <section class="panel wp" aria-labelledby="wpTitle">
         <div class="wp-head">
           <h2 id="wpTitle">${opts.slug ? 'Photos' : 'Variants'}</h2>
-          <span class="wp-src"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Google Images</span>
+          <span class="wp-src"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>${doc.source === 'wikimedia_commons' ? 'Wikimedia Commons' : 'Google Images'}</span>
         </div>
         <p class="wp-lead">Real photos of this ${opts.slug ? 'variant' : 'species'} from around the web. Tap one to enlarge it and visit the page it comes from.</p>
         ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by variant">${filters.map((f, i) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}"${i >= CHIPS_SHOWN && filters.length > CHIPS_SHOWN + 1 ? ' class="wp-extra"' : ''}>${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}${filters.length > CHIPS_SHOWN + 1 ? `<button type="button" class="wp-toggle" aria-expanded="false">+${filters.length - CHIPS_SHOWN} more</button>` : ''}</div>` : ''}
@@ -87,10 +88,10 @@
     };
     const fill = () => {
       track.innerHTML = visible().map((p, i) => `
-        <button type="button" class="wp-card" data-i="${i}" aria-label="Enlarge photo from ${esc(p.site)}">
+        <div class="wp-item"><button type="button" class="wp-card" data-i="${i}" aria-label="Enlarge photo from ${esc(p.site)}">
           <img src="${esc(p.thumb)}" alt="${esc(p.title || p.site)}" loading="lazy" referrerpolicy="no-referrer">
           <span>${esc(p.site)}</span>
-        </button>`).join('');
+        </button>${attribution(p)}</div>`).join('');
       track.scrollLeft = 0;
       const f = doc.filters.find((x) => x.id === state.morph);
       el.querySelector('.wp-more').href = searchUrl(doc, opts.label || (f ? f.label.split(' & ')[0].toLowerCase() : ''));
@@ -148,7 +149,7 @@
         <button type="button" class="wp-lb-x" aria-label="Close">×</button>
         ${p.page ? `<a class="wp-lb-img" href="${esc(p.page)}" target="_blank" rel="noopener" title="Open the page this photo comes from">` : '<div class="wp-lb-img">'}<img src="${esc(p.thumb)}" alt="${esc(p.title || p.site)}" referrerpolicy="no-referrer">${p.page ? '</a>' : '</div>'}
         <figcaption>
-          <span class="wp-lb-t">${p.title ? `<b>${esc(p.title)}</b>` : ''}<small>${esc(p.site)} · ${at + 1} of ${list.length}</small></span>
+          <span class="wp-lb-t">${p.title ? `<b>${esc(p.title)}</b>` : ''}<small>${esc(p.site)} · ${at + 1} of ${list.length}</small>${attribution(p)}</span>
           ${p.page ? `<a href="${esc(p.page)}" target="_blank" rel="noopener">Visit page ↗</a>` : ''}
         </figcaption>
         ${list.length > 1 ? '<button type="button" class="wp-lb-nav l" data-go="-1" aria-label="Previous photo">‹</button><button type="button" class="wp-lb-nav r" data-go="1" aria-label="Next photo">›</button>' : ''}
