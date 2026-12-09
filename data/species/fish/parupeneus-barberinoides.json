@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com peixes grandes demais para engolir e não mexe em corais, mas caça camarões ornamentais, caranguejos pequenos, caramujos, vermes e ofiúros. Ao cavar pode desestabilizar corais apoiados na areia. Peixes rápidos e agressivos podem afastá-lo da comida. Saramunetes desovam em água aberta e não são reproduzidos em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "parupeneus-barberinoides-hero-01",
+      "role": "hero",
+      "file": "media/parupeneus-barberinoides/hero-01-ef5fba65.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bicolor Goatfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Saramunete-bicolor nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

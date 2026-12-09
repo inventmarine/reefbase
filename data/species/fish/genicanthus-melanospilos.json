@@ -97,6 +97,25 @@
       "behaviour": "Pacífico com outros peixes e tranquilo em aquário comunitário. Machos são agressivos entre si, e colocar um segundo macho num grupo já formado acaba em briga. Todos nascem fêmeas; quando o grupo fica sem macho, a fêmea dominante muda de sexo. Os jovens dos lotes criados em cativeiro parecem fêmeas pequenas, e as cores de macho só aparecem depois da mudança de sexo."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "genicanthus-melanospilos-hero-01",
+      "role": "hero",
+      "file": "media/genicanthus-melanospilos/hero-01-68d18859.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female swallowtail angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anjo cauda de andorinha nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

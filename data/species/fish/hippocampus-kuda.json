@@ -112,5 +112,25 @@
       "behaviour": "Pacífico e lento. Na natureza os adultos andam aos pares, embora estudos em laboratório não tenham mostrado que os casais sejam fiéis. O macho carrega os ovos na bolsa incubadora e solta os filhotes quando nascem; reproduz em cativeiro, mas criar os filhotes exige alimento vivo e um aquário separado. Não faz mal a corais nem invertebrados; o perigo está no próprio aquário reef, com corais urticantes, anêmonas e bombas fortes."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "hippocampus-kuda-hero-01",
+      "role": "hero",
+      "file": "media/hippocampus-kuda/hero-01-3999f593.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Kuda Seahorse swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Cavalo-marinho-kuda nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

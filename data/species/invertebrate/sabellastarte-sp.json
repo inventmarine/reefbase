@@ -87,22 +87,42 @@
       "common_names": [
         "Feather Duster"
       ],
-      "summary": "Large fan worm in a parchment tube with a wide crown of banded radioles. Reef safe and long-lived when it gets enough fine food.",
-      "description": "The crown that gives the feather duster its name is not a flower but the worm's head: a ring of feathery radioles that works at once as gills and as a sieve, sorting plankton and particles by size and passing them down to the mouth at its centre. The rest of the segmented body stays hidden in a tube the worm builds from mucus and sediment. When a shadow falls on it the crown vanishes in a fraction of a second, and a badly stressed worm can drop the whole crown and grow a new one. Sabellastarte species live on reefs and in harbours of the Indo-Pacific and the Caribbean, and the trade sells them under names such as giant feather duster and campfire feather duster. They are often confused with the smaller Sabella and Bispira fan worms and with the hard-tube coco worm, Protula bispiralis.",
+      "summary": "A peaceful tube-dwelling filter feeder that needs a mature aquarium and a dependable supply of fine suspended food.",
+      "description": "Feather dusters use the same crown to collect suspended food and exchange gases. They can withdraw rapidly into a protective tube when disturbed, and some can regrow a lost crown. Sabellastarte includes species from the Indo-Pacific and the Caribbean; animals sold under the genus name are not always identified to species. They can be confused with Sabella and Bispira fan worms and with Protula bispiralis.",
       "care": "A good filter feeder for keepers with a mature reef; in a new, very clean tank it slowly starves. Every specimen is wild-collected. The thing that most often goes wrong is crown shedding after shipping or a sudden change in water: keep the tube in place, keep the water stable, and a new crown usually appears within a few weeks. Wedge the base of the tube in a crevice or bury it in rubble, with moderate, indirect flow so the crown is not bent flat. It does not need light. It does not tolerate copper. Keep it away from fish that pick at worms, such as many angelfish, butterflyfish and hogfish. Several can share a tank.",
       "feeding": "Filters phytoplankton, bacteria, small zooplankton and organic particles. In a tank with fish it catches part of the fine waste from feeding; add live or bottled phytoplankton or fine filter-feeder food several times a week, ideally daily, near the crown with the pumps turned down.",
-      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It stays in its tube for life and only the crown moves."
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It lives in its tube and retracts its crown when disturbed."
     },
     "pt-BR": {
       "common_names": [
         "Verme-espanador"
       ],
-      "summary": "Verme-espanador grande em tubo de pergaminho, com penacho largo de radíolos listrados. Seguro para recife e duradouro se tiver alimento fino.",
-      "description": "O penacho que dá nome ao espanador não é uma flor, e sim a cabeça do verme: um anel de radíolos plumosos que funciona ao mesmo tempo como brânquia e como peneira, separando plâncton e partículas por tamanho e levando-os até a boca, no centro. O resto do corpo segmentado fica escondido num tubo que o verme constrói com muco e sedimento. Quando passa uma sombra o penacho some numa fração de segundo, e um verme muito estressado pode soltar o penacho inteiro e formar outro. As espécies de Sabellastarte vivem em recifes e portos do Indo-Pacífico e do Caribe, e o comércio as vende com nomes como espanador gigante e campfire feather duster. São confundidas com os vermes menores dos gêneros Sabella e Bispira e com o verme de tubo duro Protula bispiralis.",
+      "summary": "Verme filtrador pacífico que vive em tubo e precisa de aquário maduro e oferta constante de alimento fino em suspensão.",
+      "description": "Os vermes-espanadores usam o mesmo penacho para captar alimento em suspensão e fazer trocas gasosas. Quando perturbados, podem se recolher rapidamente no tubo protetor, e alguns conseguem regenerar um penacho perdido. Sabellastarte inclui espécies do Indo-Pacífico e do Caribe; os animais vendidos pelo nome do gênero nem sempre são identificados até a espécie. Podem ser confundidos com os espanadores Sabella e Bispira e com Protula bispiralis.",
       "care": "Bom filtrador para quem tem um aquário marinho maduro; num aquário novo e muito limpo ele morre de fome aos poucos. Todos os exemplares são coletados na natureza. O problema mais comum é soltar o penacho depois do transporte ou de uma mudança brusca na água: mantenha o tubo no lugar e a água estável, e um novo penacho costuma aparecer em poucas semanas. Encaixe a base do tubo numa fenda ou enterre no cascalho, com circulação moderada e indireta, para o penacho não ficar dobrado. Não precisa de luz. Não tolera cobre. Mantenha longe de peixes que beliscam vermes, como muitos peixes-anjo, peixes-borboleta e bodiões do gênero Bodianus. Vários podem dividir o aquário.",
       "feeding": "Filtra fitoplâncton, bactérias, zooplâncton pequeno e partículas orgânicas. Num aquário com peixes aproveita parte dos restos finos da alimentação; ofereça fitoplâncton vivo ou engarrafado ou alimento fino para filtradores várias vezes por semana, de preferência todo dia, perto do penacho e com as bombas reduzidas.",
-      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Passa a vida no tubo, e só o penacho se move."
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Vive em seu tubo e recolhe o penacho quando é perturbado."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sabellastarte-sp-hero-01",
+      "role": "hero",
+      "file": "media/sabellastarte-sp/hero-01-6e5cc460.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A brown feather duster worm extends its feathery crown from a tube among reef rubble.",
+        "pt-BR": "Um verme-espanador marrom abre o penacho plumoso de seu tubo entre pedras de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
