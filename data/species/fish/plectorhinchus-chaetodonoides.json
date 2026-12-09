@@ -1,0 +1,110 @@
+{
+  "id": "plectorhinchus-chaetodonoides",
+  "profile": "curated",
+  "scientific_name": "Plectorhinchus chaetodonoides",
+  "authority": "Lacepède, 1801",
+  "rank": "species",
+  "family": "Haemulidae",
+  "worms_aphia_id": 273483,
+  "other_names": [
+    {
+      "name": "Spotted Sweetlips",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Clown Sweetlips",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Many-spotted Sweetlips",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Plectorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1890,
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "live_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Harlequin Sweetlips"
+      ],
+      "summary": "Sweetlips sold as a small, wriggling juvenile that grows to about 70 cm. Many juveniles never feed in captivity; adults need a huge fish-only tank.",
+      "description": "The juvenile is a mimic. A few centimetres long, it swims with an exaggerated, wriggling motion which is thought to make it pass for a distasteful flatworm, and it bears no resemblance to the adult it becomes. That small, eye-catching juvenile is the form sold to reef keepers, and it is easy to forget that it grows into a heavy-bodied reef fish of up to 72 cm and 7 kg. In the wild it lives in coral-rich areas of clear lagoons and outer reefs from the Maldives and the Cocos Islands across Indonesia to Fiji and New Caledonia, north to the Ryukyu Islands. Juveniles hide among corals; adults rest alone near ledges and caves by day and feed at night on crustaceans, molluscs and fish.",
+      "care": "An expert fish. Juveniles are delicate and many die in the first weeks because they never start eating, so buy only a fish you have seen feed. Give it a calm, mature tank with caves and no aggressive tankmates; bullied or stressed juveniles stop eating. It grows quickly, and an adult needs a fish-only system of about 1900 litres or more. Every fish sold is wild-collected. Keep one per tank. Quarantine new fish against marine velvet and white spot.",
+      "feeding": "A carnivore. Start new juveniles on live foods such as enriched brine shrimp, small live shrimp or blackworms, then mix in thawed mysis and brine shrimp, and later chopped shrimp, clam and fish flesh, mixed frozen foods and pellets. Feed juveniles small portions several times a day; larger fish two or three times a day.",
+      "behaviour": "Peaceful and timid; it rarely bothers fish it cannot swallow. As it grows it eats shrimp, crabs, snails, worms and small fish, so it does not suit a reef tank long term. In the wild adults are solitary and most active at night. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sweetlips-arlequim"
+      ],
+      "summary": "Sweetlips vendido como juvenil pequeno e ondulante que cresce até uns 70 cm. Muitos juvenis nunca comem em cativeiro; adultos pedem aquário enorme.",
+      "description": "O juvenil é um imitador. Com poucos centímetros, nada com um movimento ondulante exagerado que parece fazê-lo passar por um platelminto de gosto ruim, e não lembra em nada o adulto em que vai se transformar. Esse juvenil pequeno e chamativo é a forma vendida aos aquaristas, e é fácil esquecer que ele vira um peixe de recife robusto de até 72 cm e 7 kg. Na natureza vive em áreas ricas em coral de lagunas de água limpa e recifes externos, das Maldivas e ilhas Cocos, passando pela Indonésia, até Fiji e a Nova Caledônia, ao norte até as ilhas Ryukyu. Os juvenis se escondem entre os corais; os adultos descansam sozinhos perto de tocas e cavernas durante o dia e comem à noite crustáceos, moluscos e peixes.",
+      "care": "Peixe para especialistas. Os juvenis são delicados e muitos morrem nas primeiras semanas porque nunca começam a comer; compre só um exemplar que você viu se alimentar. Ofereça um aquário maduro e tranquilo, com tocas e sem companheiros agressivos; juvenis estressados ou perseguidos param de comer. Ele cresce rápido, e um adulto precisa de um aquário só de peixes de uns 1900 litros ou mais. Todos os exemplares à venda são selvagens. Mantenha um por aquário. Faça quarentena contra oodínio e ictio.",
+      "feeding": "Carnívoro. Comece os juvenis com alimento vivo, como artêmia enriquecida, camarões vivos pequenos ou blackworms, depois misture mysis e artêmia congelados e, mais tarde, camarão, marisco e filé de peixe picados, mix carnívoro congelado e ração. Dê porções pequenas várias vezes ao dia aos juvenis; peixes maiores comem duas ou três vezes ao dia.",
+      "behaviour": "Pacífico e tímido; raramente incomoda peixes que não consegue engolir. Conforme cresce, come camarões, caranguejos, caramujos, vermes e peixes pequenos, então não serve para reef a longo prazo. Na natureza os adultos são solitários e mais ativos à noite. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "mastigia-sp",
+  "profile": "curated",
+  "scientific_name": "Mastigias sp.",
+  "authority": "Agassiz, 1862",
+  "rank": "genus",
+  "family": "Mastigiidae",
+  "synonyms": [
+    "Mastigia sp."
+  ],
+  "other_names": [
+    {
+      "name": "Violet Jellyfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Spotted Jelly",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Jellyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mastigia sp.",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 206018,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Rhizostomeae",
+    "genus": "Mastigias"
+  },
+  "group": "invertebrate",
+  "subgroup": "jellyfish",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "no",
+    "features": [
+      "species_only",
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    }
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotted Lagoon Jellyfish"
+      ],
+      "summary": "Indo-Pacific lagoon jellyfish that farms symbiotic algae and needs strong light, live food and a dedicated jellyfish tank. Experts only.",
+      "description": "Mastigias is the jellyfish of Jellyfish Lake in Palau, a marine lake where isolated populations of Mastigias papua swim across the lake every day following the sun, keeping the symbiotic algae in their tissues in the light. Snorkellers swim among them because their sting is too weak for most people to feel. The same algae, related to those of reef corals, supply much of the jelly's food, so in captivity it needs strong lighting as well as plankton. In the open lagoons of the Indo-Pacific it is widespread, and the animals sold under trade names such as violet jellyfish are usually not identified to species. It is sometimes confused with the upside-down jellyfish, Cassiopea, which carries similar algae but lies on the bottom.",
+      "care": "Only for experts with a dedicated jellyfish tank: a kreisel or other round system with gentle, laminar circular flow and covered intakes, plus strong lighting for its algae. Most specimens sold are wild-collected. It cannot live in a reef or fish tank, where pumps and tankmates destroy it. The thing that most often goes wrong is a slow decline from too little light or food, or holes in the bell from trapped air bubbles and poor water. Keep warm tropical water stable, remove uneaten food and change water often. It is short-lived even in good conditions. Several can share a suitably large tank.",
+      "feeding": "Combines what its algae make with live zooplankton. Feed freshly hatched, live brine shrimp nauplii or a fine jellyfish food once or twice a day so the current carries it to the oral arms, and keep the light strong.",
+      "behaviour": "Swims constantly, pulsing through the water column. Peaceful toward its own kind; it must not share a tank with fish or other invertebrates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Mastigias"
+      ],
+      "summary": "Água-viva de lagoas do Indo-Pacífico que abriga algas simbióticas e precisa de luz forte, alimento vivo e aquário próprio. Só para especialistas.",
+      "description": "Mastigias é a água-viva do Lago das Águas-Vivas, em Palau, um lago marinho onde populações isoladas de Mastigias papua atravessam o lago todos os dias seguindo o sol, mantendo à luz as algas simbióticas que levam nos tecidos. Turistas nadam entre elas porque a queimadura é fraca demais para a maioria das pessoas sentir. Essas algas, parentes das dos corais, fornecem boa parte do alimento da medusa, então em cativeiro ela precisa de iluminação forte além de plâncton. Nas lagoas abertas do Indo-Pacífico é comum, e os animais vendidos com nomes comerciais como violet jellyfish geralmente não são identificados até espécie. Às vezes é confundida com a água-viva-invertida, Cassiopea, que tem algas parecidas mas fica pousada no fundo.",
+      "care": "Só para especialistas, com aquário próprio para medusas: kreisel ou outro sistema redondo com fluxo circular suave e laminar e entradas protegidas, além de iluminação forte para as algas. A maioria dos exemplares vendidos é coletada na natureza. Não vive em aquário de recife nem de peixes, onde bombas e companheiros a destroem. O problema mais comum é o declínio lento por falta de luz ou de alimento, ou furos na umbrela causados por bolhas de ar presas e água ruim. Mantenha a água tropical quente e estável, retire o alimento que sobrar e troque água com frequência. Vive pouco tempo, mesmo em boas condições. Várias podem dividir um aquário de tamanho adequado.",
+      "feeding": "Combina o que as algas produzem com zooplâncton vivo. Ofereça náuplios de artêmia recém-eclodidos, vivos, ou alimento fino para medusas uma ou duas vezes por dia, para a corrente levá-los até os braços orais, e mantenha a luz forte.",
+      "behaviour": "Nada sem parar, pulsando pela coluna de água. Pacífica com as da mesma espécie; não deve dividir o aquário com peixes ou outros invertebrados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

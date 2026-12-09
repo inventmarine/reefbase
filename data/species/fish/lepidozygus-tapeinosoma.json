@@ -113,6 +113,25 @@
       "behaviour": "Pacífica com outros peixes e inofensiva para corais e invertebrados ornamentais. É um peixe social, que vive melhor com outros da mesma espécie ou com outros peixes de cardume pacíficos, e o grupo não costuma escolher o mais fraco para perseguir. As cores mudam conforme a atividade. Na reprodução os peixes formam casais bem definidos; os ovos ficam presos ao fundo, e o macho cuida deles e os ventila."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "lepidozygus-tapeinosoma-hero-01",
+      "role": "hero",
+      "file": "media/lepidozygus-tapeinosoma/hero-01-4c2dafb7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Fusilier Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela tapeinosoma nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

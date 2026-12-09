@@ -1,0 +1,118 @@
+{
+  "id": "sarcophyton-elegans",
+  "profile": "curated",
+  "scientific_name": "Sarcophyton elegans",
+  "authority": "Moser, 1919",
+  "rank": "species",
+  "family": "Sarcophytidae",
+  "worms_aphia_id": 209615,
+  "other_names": [
+    {
+      "name": "Yellow Toadstool Leather",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yellow Leather Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Couro amarelo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sarcophyton"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "yellow",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "leather"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Leather"
+      ],
+      "summary": "Yellow Sarcophyton that grows low and ruffled instead of on a tall stalk. Needs stable water; its chemistry can harm stony corals.",
+      "description": "A toadstool leather that the trade sells by its colour: most Sarcophyton are brown or tan, and this one is yellow. Moser described it in 1919, and WoRMS records it from the Red Sea, the Seychelles and Japan. Like other Sarcophyton it produces sarcophytoxide, a terpene that deters fish and, in experiments, cut the photosynthesis of the algae inside a nearby stony coral. Sarcophyton species are separated by their sclerites, so colonies sold under this name are identified by colour and shape, and the name is not certain. It keeps a short stalk and spreads close to the rock, unlike the tall toadstools. It is confused with yellow forms of other Sarcophyton and with Lobophytum.",
+      "care": "For keepers with a stable, mature reef tank of 100 litres or more. Most colonies on sale are wild-collected. Moderate to high light, around 100 to 250 PAR, and moderate to strong flow suit it; move it into brighter spots slowly. Like all leather corals it releases compounds that can stunt stony corals, so give it 15 cm of space, run activated carbon and change water regularly. A colony that stays closed for more than a week or keeps shrinking needs its conditions checked; short closures while it sheds a waxy film are normal.",
+      "feeding": "Light supplies most of its energy. Fine particulate or plankton foods once or twice a week are optional.",
+      "behaviour": "Semi-aggressive through chemistry; no sweeper tentacles. It closes and sheds a thin waxy skin from time to time and reopens within a few days. It is propagated by cutting a wedge from the cap and attaching it to rock or rubble.",
+      "colour": "Pale to bright yellow cap, stalk and polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Couro amarelo"
+      ],
+      "summary": "Sarcophyton amarelo que cresce baixo e ondulado, sem tronco alto. Precisa de água estável; sua química pode prejudicar os corais duros.",
+      "description": "Um couro cogumelo que o comércio vende pela cor: a maioria dos Sarcophyton é marrom ou bege, e este é amarelo. Foi descrito por Moser em 1919, e o WoRMS o registra no Mar Vermelho, nas Seychelles e no Japão. Como outros Sarcophyton, produz sarcofitóxido, um terpeno que afasta peixes e que, em experimentos, reduziu a fotossíntese das algas de um coral duro próximo. As espécies de Sarcophyton se distinguem pelos escleritos, então as colônias vendidas com este nome são identificadas pela cor e pela forma, e o nome não é garantido. Mantém um tronco curto e se espalha rente à rocha, ao contrário dos couros cogumelo altos. É confundido com formas amarelas de outros Sarcophyton e com Lobophytum.",
+      "care": "Para quem tem um aquário de recife estável e maduro a partir de 100 litros. A maioria das colônias à venda é coletada na natureza. Iluminação de moderada a forte, entre 100 e 250 de PAR, e fluxo de moderado a forte são o ideal; leve-o para lugares mais claros aos poucos. Como todo coral couro, libera compostos que podem atrasar os corais duros, então deixe 15 cm de espaço, use carvão ativado e faça trocas parciais regulares. Uma colônia que fica fechada por mais de uma semana ou continua encolhendo pede uma revisão da água; fechamentos curtos enquanto solta a película cerosa são normais.",
+      "feeding": "A luz fornece a maior parte da energia. Alimentos finos ou plâncton uma ou duas vezes por semana são opcionais.",
+      "behaviour": "Semiagressivo pela química; não tem tentáculos varredores. De tempos em tempos fecha e solta uma película cerosa fina, voltando a abrir em poucos dias. É propagado cortando uma fatia do chapéu e prendendo-a numa rocha ou cascalho.",
+      "colour": "Chapéu, tronco e pólipos de amarelo-claro a amarelo vivo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

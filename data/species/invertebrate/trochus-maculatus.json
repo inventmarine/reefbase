@@ -1,0 +1,92 @@
+{
+  "id": "trochus-maculatus",
+  "profile": "curated",
+  "scientific_name": "Trochus maculatus",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Trochidae",
+  "other_names": [
+    {
+      "name": "Maculated Top Shell",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mottled Top Snail",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 216349,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Trochus"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Maculated Top Shell Snail"
+      ],
+      "summary": "Indo-Pacific trochus snail that grazes film and filamentous algae and, unlike turbo snails, can turn itself upright. Reef safe and easy.",
+      "description": "Its shell is unusually variable in shape and colour, and in the aquarium it is often hidden under a coat of algae and coralline, so two maculated top shells can look like different animals. It ranges from the Red Sea and East Africa across the Indo-Pacific to northern Australia, grazing algae on shallow reefs. For reef keepers its main appeal is that, like other trochus snails, it can usually right itself when it falls onto its back, where turbo and Astraea snails are often left stranded. In the wild it spawns by releasing eggs and sperm into the water. It is commonly confused with other trochus snails, such as Trochus radiatus, and with the false trochus, Tectus fenestratus.",
+      "care": "A good beginner snail for any established reef or marine tank of 75 litres or more with live rock to graze. Every specimen sold is wild-collected. Acclimate it slowly by drip, keep calcium and alkalinity stable for shell growth and never use copper. A new snail may need help turning over in its first days; after that it manages on its own. The thing that most often goes wrong is starvation once the algae are gone. Several can share a tank.",
+      "feeding": "Scrapes film algae, diatoms and green, brown and red algal growth off rock and glass with its rasping tongue. Supplement with nori or algae wafers when the tank runs low on algae.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It grazes slowly over rock and glass by day and night. Spawning snails release eggs and sperm that can briefly cloud the water."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Trochus maculatus"
+      ],
+      "summary": "Trochus do Indo-Pacífico que raspa filme e algas filamentosas e, ao contrário dos Turbo, consegue se desvirar sozinho. Seguro para recife e fácil.",
+      "description": "A concha varia muito de forma e de cor, e no aquário costuma ficar escondida sob uma camada de algas e coralina, de modo que dois exemplares podem parecer animais diferentes. Ocorre do mar Vermelho e da África oriental, por todo o Indo-Pacífico, até o norte da Austrália, raspando algas em recifes rasos. Para o aquarista, a grande vantagem é que, como outros Trochus, em geral consegue se desvirar quando cai de costas, situação em que os caramujos Turbo e Astraea muitas vezes ficam presos. Na natureza se reproduz liberando óvulos e espermatozoides na água. É confundido com outros Trochus, como Trochus radiatus, e com o falso trochus, Tectus fenestratus.",
+      "care": "Bom caramujo para iniciantes em qualquer aquário marinho ou de recife estabelecido de 75 litros ou mais, com rocha viva para raspar. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento, mantenha cálcio e alcalinidade estáveis para a concha crescer e nunca use cobre. Um caramujo recém-chegado pode precisar de ajuda para se desvirar nos primeiros dias; depois se vira sozinho. O problema mais comum é passar fome quando as algas acabam. Vários podem dividir o aquário.",
+      "feeding": "Raspa filme de algas, diatomáceas e algas verdes, pardas e vermelhas da rocha e do vidro com sua língua raspadora. Complemente com nori ou pastilhas de algas quando faltar alga no aquário.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Raspa devagar a rocha e o vidro, de dia e de noite. Na desova libera óvulos e espermatozoides que podem turvar a água por pouco tempo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "opistognathus-whitehurstii",
+  "profile": "curated",
+  "scientific_name": "Opistognathus whitehursti",
+  "authority": "(Longley, 1927)",
+  "rank": "species",
+  "family": "Opistognathidae",
+  "worms_aphia_id": 276480,
+  "synonyms": [
+    "Opistognathus whitehurstii"
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Opistognathus"
+  },
+  "group": "fish",
+  "subgroup": "jawfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dusky Jawfish"
+      ],
+      "summary": "Hardy Caribbean jawfish that watches the tank from its burrow. Reef safe; it needs a deep, mixed sand bed and a tight lid.",
+      "description": "The father keeps the eggs in his mouth. In the dusky jawfish, as in its relatives, the male takes the egg mass after spawning and incubates it in his mouth until the larvae hatch. It lives in the western Atlantic, from southern Florida and the Bahamas through the Gulf of Mexico and the Caribbean to northern South America, at 1 to 12 m on rock and sand bottoms and along the eroding edges of seagrass beds. Each fish digs a burrow, reinforces it with shell and rubble and spends the day at the entrance with only its head showing, which is what makes it entertaining in an aquarium: it rebuilds, guards and peers out of its home in full view. It is often confused with the banded jawfish, Opistognathus macrognathus, and the mottled jawfish, Opistognathus maxillosus.",
+      "care": "A good jawfish for a first attempt, in a stable tank of at least 120 litres with a sand bed of 8 to 10 cm or more mixed with shell and rubble, and rockwork placed on the glass before the sand. Every fish sold is wild-collected. The one thing that most often goes wrong is a jump out of an open or gappy tank, so keep a tight lid. One per tank is simplest; several can share a large tank if each finds its own patch of sand.",
+      "feeding": "Takes small meaty foods from the water: frozen mysis, brine shrimp, copepods, mixed frozen foods and small pellets, several times a day in small portions. It feeds from its burrow entrance, so let food drift past it.",
+      "behaviour": "Peaceful with other fish, corals and most invertebrates, but it defends its burrow from other jawfish and burrowing fish. Its digging can bury frags placed on the sand. It grows to about 14 cm in the wild, larger than most aquarium specimens."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mandíbula escuro"
+      ],
+      "summary": "Peixe-mandíbula resistente do Caribe que observa o aquário da toca. Seguro para reef; pede areia funda e misturada e tampa bem fechada.",
+      "description": "Quem cuida dos ovos é o pai, e na boca. No peixe-mandíbula escuro, como nos parentes, o macho recolhe a massa de ovos depois da desova e a incuba na boca até as larvas eclodirem. Vive no Atlântico ocidental, do sul da Flórida e das Bahamas, passando pelo golfo do México e pelo Caribe, até o norte da América do Sul, entre 1 e 12 m, em fundos de rocha e areia e nas bordas erodidas de bancos de capim marinho. Cada peixe cava uma toca, reforça a entrada com conchas e cascalho e passa o dia na abertura, só com a cabeça para fora; é isso que o torna divertido no aquário, porque reconstrói, vigia e espia da toca à vista de todos. É confundido com o banded jawfish, Opistognathus macrognathus, e com o mottled jawfish, Opistognathus maxillosus.",
+      "care": "Bom peixe-mandíbula para uma primeira tentativa, num aquário estável de pelo menos 120 litros com substrato de 8 a 10 cm ou mais, misturado com conchas e cascalho, e rochas apoiadas no vidro antes da areia. Todos os exemplares à venda são selvagens. O que mais dá errado é o salto num aquário aberto ou com frestas, então use tampa bem ajustada. Um por aquário é o mais simples; vários podem dividir um aquário grande se cada um achar seu pedaço de areia.",
+      "feeding": "Pega pequenos alimentos carnosos na água: mysis congelado, artêmia, copépodes, misturas congeladas e ração em grânulos pequenos, várias vezes ao dia em porções pequenas. Ele come da entrada da toca, então deixe a comida passar perto dele.",
+      "behaviour": "Pacífico com outros peixes, corais e a maioria dos invertebrados, mas defende a toca contra outros peixes-mandíbula e peixes que cavam. A escavação pode soterrar mudas colocadas na areia. Na natureza chega a uns 14 cm, mais que a maioria dos exemplares de aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

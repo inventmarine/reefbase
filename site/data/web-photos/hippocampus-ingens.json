@@ -1,0 +1,50 @@
+{
+ "species_id": "hippocampus-ingens",
+ "source": "google_images",
+ "query": "Hippocampus ingens seahorse",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://ts2.mm.bing.net/th?id=OIP.L2s1-SoTD0CyGRBzuIO38QHaKX&pid=15.1",
+   "thumb_width": 474,
+   "thumb_height": 663,
+   "image": "https://nathistoc.bio.uci.edu/Fish/Hippocampus ingens/Pacific Seahorse (4).jpg",
+   "width": null,
+   "height": null,
+   "page": "https://nathistoc.bio.uci.edu/Fish/Hippocampus ingens/index.htm",
+   "site": "nathistoc.bio.uci.edu",
+   "title": "Pacific Seahorse, Hippocampus ingens"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://ts4.mm.bing.net/th?id=OIP.Dr_Vy63M2rFQp33neSYikwHaE8&pid=15.1",
+   "thumb_width": 474,
+   "thumb_height": 316,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/5354006/medium.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://www.inaturalist.org/taxa/102824-Hippocampus-ingens",
+   "site": "inaturalist.org",
+   "title": "Giant Seahorse (Hippocampus ingens) · iNaturalist"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://ts2.mm.bing.net/th?id=OIP.SiEAEijI1ZbHawvDQo9v2wAAAA&pid=15.1",
+   "thumb_width": 440,
+   "thumb_height": 569,
+   "image": "http://daveharasti.com/Seahorses/Hippocampus_ingens/Hippocampus_ingens05.jpg",
+   "width": null,
+   "height": null,
+   "page": "http://www.daveharasti.com/Seahorses/Hippocampus_ingens/index.html",
+   "site": "daveharasti.com",
+   "title": "Pacific Seahorse (Hippocampus ingens)"
+  }
+ ]
+}

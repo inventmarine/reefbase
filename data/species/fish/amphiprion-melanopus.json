@@ -114,5 +114,25 @@
       "behaviour": "Casais e pequenos grupos seguem o tamanho: o maior é a fêmea e o seguinte o macho reprodutor; se a fêmea some, o macho muda de sexo e a substitui. Fica mais ousado e territorial com a idade e defende a anêmona ou o seu canto de outros peixes. Reproduz-se em cativeiro: o casal põe os ovos numa superfície plana perto de casa e os protege até a eclosão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "amphiprion-melanopus-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-melanopus/hero-01-7d0069f0.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Cinnamon Clownfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Palhaço melanopus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
