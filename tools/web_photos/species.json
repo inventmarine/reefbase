@@ -11433,6 +11433,16 @@
     "sandperch"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "parapegasus-natans",
+   "base": "pegasus volitans longtail seamoth",
+   "colour_term": "pegasus volitans",
+   "match": [
+    "pegasus volitans",
+    "longtail seamoth"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
