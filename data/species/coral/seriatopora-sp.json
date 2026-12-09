@@ -1,0 +1,138 @@
+{
+  "id": "seriatopora-sp",
+  "profile": "curated",
+  "scientific_name": "Seriatopora sp.",
+  "authority": "Lamarck, 1816",
+  "rank": "genus",
+  "family": "Pocilloporidae",
+  "worms_aphia_id": 205121,
+  "other_names": [
+    {
+      "name": "Birdsnest Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Coral ninho-de-pássaro",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Seriatopora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "pink",
+    "green",
+    "cream",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods"
+      ]
+    },
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 200,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_form": [
+      "branching"
+    ],
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Birdsnest Coral"
+      ],
+      "summary": "Branching stony corals that need stable water, moderate to strong light and water movement.",
+      "description": "Birdsnest corals belong to Seriatopora, a genus of reef-building corals kept in marine aquariums. They occur in the Red Sea and the Indian and Pacific oceans. Corals sold as Seriatopora sp. have not necessarily been identified to species, so their names and care needs can vary.",
+      "care": "Keep in a mature, stable reef tank of at least 100 litres. Choose aquacultured frags where available. Give moderate to strong light and varied water movement, acclimating new pieces gradually. Place them in the middle or upper rockwork, with room away from neighbouring corals. Keep alkalinity, calcium and magnesium stable; sudden swings can cause tissue loss.",
+      "feeding": "Symbiotic algae supply much of their energy. Small amounts of fine coral food, rotifers or copepods can supplement their nutrition.",
+      "behaviour": "Colonies can grow into nearby corals and may be damaged by their stings. Branches are fragile and can be propagated as frags.",
+      "colour": "Pink, green, cream or brown, depending on the coral and lighting."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral ninho-de-pássaro"
+      ],
+      "summary": "Corais duros ramificados que precisam de água estável, luz moderada a forte e circulação.",
+      "description": "Os corais ninho-de-pássaro pertencem a Seriatopora, um gênero de corais construtores de recifes mantidos em aquários marinhos. Ocorrem no mar Vermelho e nos oceanos Índico e Pacífico. Corais vendidos como Seriatopora sp. não estão necessariamente identificados até a espécie, então seus nomes e necessidades podem variar.",
+      "care": "Mantenha em aquário de recife maduro e estável, com pelo menos 100 litros. Prefira frags de aquicultura quando disponíveis. Ofereça luz moderada a forte e circulação variada, aclimatando as peças novas aos poucos. Posicione no meio ou no alto das rochas, com espaço para os corais vizinhos. Mantenha alcalinidade, cálcio e magnésio estáveis; oscilações bruscas podem causar perda de tecido.",
+      "feeding": "As algas simbiontes fornecem boa parte da energia. Pequenas quantidades de alimento fino para corais, rotíferos ou copépodes podem complementar a nutrição.",
+      "behaviour": "As colônias podem crescer em direção a outros corais e ser queimadas por eles. Os galhos são frágeis e podem ser usados para produzir frags.",
+      "colour": "Rosa, verde, creme ou marrom, conforme o coral e a iluminação."
+    }
+  },
+  "media": [
+    {
+      "id": "seriatopora-sp-hero-01",
+      "role": "hero",
+      "file": "media/seriatopora-sp/hero-01-3f824863.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A cream birdsnest coral colony with dense, pointed branches.",
+        "pt-BR": "Uma colônia creme de coral ninho-de-pássaro com galhos densos e pontiagudos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-assisted-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}

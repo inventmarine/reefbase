@@ -80,13 +80,13 @@
       "label": "Corals",
       "path": "data/coral.json",
       "file": "coral.json",
-      "count": 169,
+      "count": 170,
       "variants": 289,
       "profiles": {
-        "curated": 169
+        "curated": 170
       },
       "subgroups": {
-        "sps": 64,
+        "sps": 65,
         "lps": 61,
         "soft": 20,
         "non_photosynthetic": 9,
@@ -162,7 +162,7 @@
   "files": {
     "changes": {
       "path": "data/changes.json",
-      "count": 1216,
+      "count": 1217,
       "schema": "schema/changes.schema.json",
       "description": "Every live species id with category, profile, updated_at, content hash and variant ids, plus retired ids. Fetch this to sync."
     },

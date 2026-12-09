@@ -129,17 +129,17 @@
     {
       "id": "seriatopora-dendritica-hero-01",
       "role": "hero",
-      "file": "media/seriatopora-dendritica/hero-01-3947dd33.webp",
+      "file": "media/seriatopora-dendritica/hero-01-432a1447.webp",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Ponape birdsnest coral with irregular green branches and pointed mauve tips",
-        "pt-BR": "Coral ninho-de-pássaro Ponape com ramos verdes irregulares e pontas malva"
+        "en": "A green branching birdsnest coral with violet tips in a reef aquarium.",
+        "pt-BR": "Um coral ninho-de-pássaro verde com galhos de pontas violetas em um aquário de recife."
       },
       "license": "CC-BY-4.0",
       "generation": {
         "model": "codex-image-gen",
-        "prompt_id": "codex-coral-draft-v1",
+        "prompt_id": "coral-draft-assisted-v1",
         "generated_at": "2026-12-09",
         "status": "approved"
       }
