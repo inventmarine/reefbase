@@ -87,6 +87,25 @@
       "behaviour": "Forma cardume na meia-água e em geral tolera os outros peixes, mas os machos defendem um trecho de fundo duro na desova: os ovos ficam presos ao substrato e o macho os guarda e ventila. Dentro do grupo há algumas perseguições por espaço na hora da comida. É segura com corais e invertebrados."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "neopomacentrus-cyanomos-hero-01",
+      "role": "hero",
+      "file": "media/neopomacentrus-cyanomos/hero-01-1f103a5d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Regal Demoiselle swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela cyanomos nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
