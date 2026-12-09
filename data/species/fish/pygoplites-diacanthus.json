@@ -111,6 +111,25 @@
       "behaviour": "Tímido e apegado às tocas no início, fica mais à vista conforme se adapta. Não incomoda outros peixes e tem mais chance de ser perseguido por cirurgiões, anjos anões e outros anjos grandes do que de persegui-los, então precisa de companheiros calmos. Dois regals no mesmo aquário costumam brigar, a não ser que venham como casal já formado. A reprodução em cativeiro é feita por criadouros comerciais."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "pygoplites-diacanthus-hero-01",
+      "role": "hero",
+      "file": "media/pygoplites-diacanthus/hero-01-534623bb.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Regal angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo régio nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
