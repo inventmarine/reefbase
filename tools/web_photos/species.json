@@ -10825,6 +10825,15 @@
     "crenulata"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "nassarius-sp",
+   "base": "Nassarius marine snail",
+   "match": [
+    "Nassarius",
+    "marine"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
