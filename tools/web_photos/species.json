@@ -9398,6 +9398,106 @@
     "glass cardinal"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "amblycirrhites-bimacula",
+   "base": "Amblycirrhitus bimacula two spot hawkfish",
+   "colour_term": "two spot hawkfish",
+   "match": [
+    "bimacul",
+    "two spot hawkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "amblycirrhites-pinos",
+   "base": "Amblycirrhitus pinos caribbean redspotted hawkfish",
+   "colour_term": "caribbean redspotted hawkfish",
+   "match": [
+    "caribbean redspotted hawkfish",
+    "pino"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cirrhitichthys-bleekeri",
+   "base": "Cirrhitichthys bleekeri bleeker's hawkfish",
+   "colour_term": "bleeker's hawkfish",
+   "match": [
+    "bleeker",
+    "bleeker's hawkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cirrhitichthys-falco",
+   "base": "Cirrhitichthys falco falco hawkfish",
+   "colour_term": "falco hawkfish",
+   "match": [
+    "falc",
+    "falco hawkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cirrhitichthys-oxycephalus",
+   "base": "Cirrhitichthys oxycephalus pixie hawkfish",
+   "colour_term": "pixie hawkfish",
+   "match": [
+    "oxycephalu",
+    "pixie hawkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cirrhitops-fasciatus",
+   "base": "Cirrhitops fasciatus blood red hawkfish",
+   "colour_term": "blood red hawkfish",
+   "match": [
+    "blood red hawkfish",
+    "fasciatu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cyprinocirrhites-polyactis",
+   "base": "Cyprinocirrhites polyactis red hawkfish",
+   "colour_term": "red hawkfish",
+   "match": [
+    "polyacti",
+    "red hawkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "neocirrhites-armatus",
+   "base": "Neocirrhites armatus flame hawkfish",
+   "colour_term": "flame hawkfish",
+   "match": [
+    "armatu",
+    "flame hawkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paracirrhites-arcatus",
+   "base": "Paracirrhites arcatus arc eye hawkfish",
+   "colour_term": "arc eye hawkfish",
+   "match": [
+    "arc eye hawkfish",
+    "arcatu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paracirrhites-forsteri",
+   "base": "Paracirrhites forsteri freckled hawkfish",
+   "colour_term": "freckled hawkfish",
+   "match": [
+    "forster",
+    "freckled hawkfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
