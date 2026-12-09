@@ -1,0 +1,85 @@
+{
+  "id": "dactylopus-dactylopus",
+  "profile": "curated",
+  "scientific_name": "Dactylopus dactylopus",
+  "authority": "(Valenciennes, 1837)",
+  "rank": "species",
+  "family": "Callionymidae",
+  "worms_aphia_id": 278368,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dactylopus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fingered Dragonet"
+      ],
+      "summary": "Bottom-walking dragonet of Western Pacific sand and mud flats that props itself on finger-like pelvic rays. Needs a big, mature tank.",
+      "description": "This dragonet walks: the front ray of each pelvic fin is fused with the spine into a separate, finger-like rod, and the fish uses these two \"fingers\" to prop itself up and step across the bottom. It lives on sheltered sand and mud flats and slopes, often among weed, from shallow water down to about 55 metres, and also enters estuaries. Its range covers the Western Pacific from Japan to Australia, including Guam and Palau. It is seen alone or in pairs. In the trade it is offered only now and then, always wild-collected. It is easily confused with its close relative, the orange and black dragonet (Dactylopus kuiteri), and it belongs to the same family as the mandarin and the scooter blenny.",
+      "care": "A fish for an experienced keeper with a large, long-running reef or a dedicated sand-bottom system: at least 300 litres, with a wide open area of fine sand, plenty of mature live rock and ideally a refugium that keeps copepods and amphipods coming. It is much larger than a mandarin and needs more food, so the usual failure is slow starvation in a tank whose pod population cannot keep up. Every specimen sold is wild-collected. Keep one, or a male with a female, and house it only with calm fish that do not race it for food.",
+      "feeding": "Hunts small crustaceans and other invertebrates on the sand. Besides the live prey a mature tank produces, offer live or enriched brine shrimp, small mysis and finely chopped frozen seafood two to three times a day, placed close to the fish. Some specimens take frozen food only after a long period of training; watch the belly for weight loss.",
+      "behaviour": "Peaceful and slow. It ignores corals and other fish, but males do not tolerate each other. It moves in short, deliberate steps on its pelvic rays and raises its first dorsal fin when disturbed or when meeting another dragonet; fully grown males carry long filaments on that fin."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Fingered Dragonet"
+      ],
+      "summary": "Dragonet do Pacífico ocidental que caminha sobre a areia apoiado em raios das nadadeiras pélvicas em forma de dedos. Pede aquário grande e maduro.",
+      "description": "Este dragonet caminha: o primeiro raio de cada nadadeira pélvica é fundido ao espinho e forma uma haste separada, parecida com um dedo, e o peixe usa esses dois \"dedos\" para se apoiar e andar pelo fundo. Vive em planícies e encostas abrigadas de areia e lama, muitas vezes entre algas, do raso até cerca de 55 metros, e também entra em estuários. Ocorre no Pacífico ocidental, do Japão à Austrália, incluindo Guam e Palau. É visto sozinho ou em casais. No comércio aparece só de vez em quando, sempre coletado na natureza. É fácil confundi-lo com o parente próximo orange and black dragonet (Dactylopus kuiteri), e ele pertence à mesma família do mandarim e do scooter blenny.",
+      "care": "Peixe para aquarista experiente com um reef grande e antigo ou um sistema dedicado de fundo de areia: pelo menos 300 litros, com uma área ampla de areia fina, bastante rocha viva madura e, de preferência, um refúgio que mantenha a produção de copépodes e anfípodes. É bem maior que um mandarim e come mais, então o erro mais comum é a morte lenta por fome num aquário cuja população de copépodes não dá conta. Todos os exemplares vendidos são selvagens. Mantenha um só ou um casal, e apenas com peixes calmos que não disputem a comida com ele.",
+      "feeding": "Caça pequenos crustáceos e outros invertebrados na areia. Além das presas vivas que um aquário maduro produz, ofereça artêmia viva ou enriquecida, mysis pequeno e frutos do mar congelados bem picados duas a três vezes ao dia, perto do peixe. Alguns exemplares só aceitam congelados depois de um longo período de adaptação; observe a barriga para perceber perda de peso.",
+      "behaviour": "Pacífico e lento. Ignora corais e outros peixes, mas os machos não se toleram. Anda em passos curtos e cuidadosos sobre os raios pélvicos e ergue a primeira nadadeira dorsal quando é incomodado ou quando encontra outro dragonet; os machos adultos têm filamentos longos nessa nadadeira."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
