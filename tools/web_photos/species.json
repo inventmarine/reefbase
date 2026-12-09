@@ -10854,20 +10854,59 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "ovula-ovum",
-   "base": "Ovula ovum egg cowrie",
+   "id": "calloplesiops-altivelis",
+   "base": "calloplesiops altivelis marine betta",
+   "colour_term": "calloplesiops altivelis",
    "match": [
-    "Ovula",
-    "ovum"
+    "calloplesiops altivelis",
+    "marine betta"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "paraplesiops-meleagris",
+   "base": "paraplesiops meleagris southern blue devil",
+   "colour_term": "paraplesiops meleagris",
+   "match": [
+    "paraplesiops meleagris",
+    "southern blue devil"
    ],
    "filters": "standard:Standard"
   },
   {
-   "id": "pusiostoma-mendicaria",
-   "base": "Engina mendicaria bumblebee snail",
+   "id": "paraplesiops-poweri",
+   "base": "paraplesiops poweri northern blue devil",
+   "colour_term": "paraplesiops poweri",
    "match": [
-    "Engina",
-    "mendicaria"
+    "paraplesiops poweri",
+    "northern blue devil"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nerita-polita",
+   "base": "Nerita polita polished nerite",
+   "match": [
+    "Nerita",
+    "polita"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nerita-sp",
+   "base": "Nerita saltwater snail",
+   "match": [
+    "Nerita",
+    "saltwater"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "vittina-waigiensis",
+   "base": "Vittina waigiensis red racer nerite",
+   "match": [
+    "Vittina",
+    "waigiensis"
    ],
    "filters": "standard:Standard"
   },
@@ -10886,6 +10925,24 @@
    "match": [
     "Lambis",
     "lambis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ovula-ovum",
+   "base": "Ovula ovum egg cowrie",
+   "match": [
+    "Ovula",
+    "ovum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pusiostoma-mendicaria",
+   "base": "Engina mendicaria bumblebee snail",
+   "match": [
+    "Engina",
+    "mendicaria"
    ],
    "filters": "standard:Standard"
   },
