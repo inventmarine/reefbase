@@ -11373,6 +11373,16 @@
     "masked goby"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "cleidopus-gloriamaris",
+   "base": "cleidopus gloriamaris australian pineapplefish",
+   "colour_term": "cleidopus gloriamaris",
+   "match": [
+    "cleidopus gloriamaris",
+    "pineapplefish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
