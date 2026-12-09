@@ -1,0 +1,87 @@
+{
+  "id": "paraplesiops-poweri",
+  "profile": "curated",
+  "scientific_name": "Paraplesiops poweri",
+  "authority": "Ogilby, 1908",
+  "rank": "species",
+  "family": "Plesiopidae",
+  "worms_aphia_id": 282088,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paraplesiops"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "coral_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 270,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ],
+    "water": {
+      "temp_c": {
+        "min": 18.3,
+        "max": 23.9
+      }
+    }
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Northern Blue Devil"
+      ],
+      "summary": "An Australian reef predator that needs rocky cover and tankmates too large to swallow.",
+      "description": "The northern blue devil inhabits inshore rocky and coral reefs along eastern Australia. It uses shelter in the reef and hunts small animals. Although sold under a grouper name, it belongs to the roundhead family Plesiopidae.",
+      "care": "Suitable for a keeper able to maintain a cooler marine system of at least 270 litres. Provide secure rockwork with shaded caves and open swimming space. Aquarium specimens are wild-collected. Keep one in a home aquarium and avoid small fish and ornamental crustaceans, which may be eaten.",
+      "feeding": "Offer appropriately sized pieces of marine fish and shrimp, along with suitable frozen carnivore foods. Feed once daily and remove leftovers.",
+      "behaviour": "Give it a quiet place to retreat. Choose robust companions too large to swallow and watch for territorial behaviour around shelters."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Diabo-azul-do-norte"
+      ],
+      "summary": "Predador de recifes australianos que precisa de abrigos entre rochas e companheiros grandes demais para serem engolidos.",
+      "description": "O diabo-azul-do-norte vive em recifes rochosos e de coral próximos à costa oriental da Austrália. Usa os abrigos do recife e caça pequenos animais. Embora seja vendido com nome de garoupa, pertence à família Plesiopidae.",
+      "care": "Indicado para quem consegue manter um sistema marinho mais fresco, com pelo menos 270 litros. Monte rochas firmes com cavernas sombreadas e deixe espaço para nadar. Os exemplares de aquário são coletados na natureza. Mantenha um no aquário doméstico e evite peixes pequenos e crustáceos ornamentais, que podem ser comidos.",
+      "feeding": "Ofereça pedaços de peixe marinho e camarão adequados ao tamanho do animal, além de congelados para carnívoros. Alimente uma vez por dia e retire as sobras.",
+      "behaviour": "Deixe um abrigo tranquilo para o peixe se recolher. Escolha companheiros resistentes e grandes demais para serem engolidos e observe a defesa das tocas."
+    }
+  },
+  "other_names": [
+    {
+      "name": "Blue Tip Longfin Grouper",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
