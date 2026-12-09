@@ -1,0 +1,95 @@
+{
+  "id": "bispira-brunnea",
+  "profile": "curated",
+  "scientific_name": "Bispira brunnea",
+  "authority": "(Treadwell, 1917)",
+  "rank": "species",
+  "family": "Sabellidae",
+  "other_names": [
+    {
+      "name": "Social Feather Duster",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Colored Cluster Duster",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Cluster Duster, Colored",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 421069,
+  "taxonomy": {
+    "phylum": "Annelida",
+    "class": "Polychaeta",
+    "order": "Sabellida",
+    "genus": "Bispira"
+  },
+  "group": "invertebrate",
+  "subgroup": "worm",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": "moderate"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cluster Duster"
+      ],
+      "summary": "Caribbean fan worm that lives in dense clumps of small tubes, each worm with its own feathery crown. Reef safe; needs fine food.",
+      "description": "Divers in the Caribbean know it as the social feather duster, because it never lives alone: dozens of worms, sometimes more than a hundred, grow side by side, their thin parchment tubes cemented together and to the rock. Each worm opens a small crown of radioles, which serve both as gills and as a net for plankton, and pulls it in at the slightest shadow or touch. A clump in full display is one of the more striking filter feeders a reef keeper can add, and it needs no light. It is often confused with other fan worms such as the larger Sabellastarte feather dusters.",
+      "care": "For keepers with a mature tank that carries enough fine food in the water. Every clump is wild-collected. The thing that most often goes wrong is slow starvation in a clean, nutrient-poor system, followed by worms shedding their crowns. Place the clump in a shaded spot, under an overhang or in a crevice, with gentle to moderate flow. The tubes break easily: handle the clump by its rock base and keep it away from fish that pick at worms, large hermit crabs, serpent stars and urchins that can damage it. Avoid copper. A worm that sheds its crown can grow a new one if water quality and food are good.",
+      "feeding": "Filters phytoplankton, bacteria and very small zooplankton. Feed live or bottled phytoplankton and fine filter-feeder foods several times a week, ideally daily, released near the clump with the pumps turned down.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. The worms stay in their tubes and retract at once when disturbed; they reappear within minutes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Bispira brunnea"
+      ],
+      "summary": "Verme-espanador do Caribe que vive em tufos densos de tubinhos, cada um com seu penacho. Seguro para recife; precisa de alimento fino.",
+      "description": "Mergulhadores do Caribe o conhecem como espanador social, porque nunca vive sozinho: dezenas de vermes, às vezes mais de cem, crescem lado a lado, com os tubos finos de pergaminho grudados uns aos outros e à rocha. Cada verme abre um pequeno penacho de radíolos, que servem ao mesmo tempo de brânquias e de rede para plâncton, e o recolhe ao menor sinal de sombra ou toque. Um tufo todo aberto é um dos filtradores mais bonitos que se pode ter no aquário marinho, e não precisa de luz. É confundido com outros vermes-espanadores, como os espanadores maiores do gênero Sabellastarte.",
+      "care": "Para quem tem um aquário maduro, com bastante alimento fino na água. Todos os tufos são coletados na natureza. O problema mais comum é a fome lenta num sistema muito limpo e pobre em nutrientes, e então os vermes soltam o penacho. Coloque o tufo num local sombreado, sob uma saliência ou numa fenda, com circulação fraca a moderada. Os tubos quebram fácil: segure pela base de rocha e mantenha longe de peixes que beliscam vermes, ermitões grandes, ofiúros-serpente e ouriços que possam danificá-lo. Evite cobre. Um verme que solta o penacho pode formar outro se a água e a alimentação estiverem boas.",
+      "feeding": "Filtra fitoplâncton, bactérias e zooplâncton bem pequeno. Ofereça fitoplâncton vivo ou engarrafado e alimentos finos para filtradores várias vezes por semana, de preferência todo dia, perto do tufo e com as bombas reduzidas.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Os vermes ficam nos tubos e se recolhem na hora quando incomodados; reaparecem em poucos minutos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "eucidaris-tribuloides",
+  "profile": "curated",
+  "scientific_name": "Eucidaris tribuloides",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Cidaridae",
+  "other_names": [
+    {
+      "name": "Slate Pencil Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Club Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Mine Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ouriço-satélite",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 396741,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Cidaroida",
+    "genus": "Eucidaris"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pencil Urchin"
+      ],
+      "summary": "Slow Atlantic urchin with thick, blunt spines that feeds on algae, sponges and corals at night. Best in a fish-only or rock-only tank.",
+      "description": "This urchin belongs to the cidaroids, an old branch of the sea urchin tree, and biologists study its embryos to understand how the sea urchin larval skeleton evolved. Its thick, blunt primary spines are not covered by living skin, so they gradually become overgrown with coralline algae, sponges and other growth. It lives on rocky shores and reefs on both sides of the Atlantic: from North Carolina through the Caribbean and the Gulf of Mexico to Rio de Janeiro in Brazil, with a closely related form at the Cape Verde Islands, the Gulf of Guinea, the Azores and Ascension. Since 1998 it has also been established in Maltese waters, probably carried there in ballast water. By day it wedges itself into crevices using its spines, and at night it forages close by, eating corals and sponges as well as algae. It is commonly confused with the slate pencil urchins of the genus Heterocentrotus.",
+      "care": "Suits a fish-only tank with live rock, or a reef keeper who accepts losses among soft corals, sponges and small sessile invertebrates; 100 litres or more. Every specimen sold is wild-collected. The usual problem is coral damage: at night it eats corals and sponges and knocks over frags as it wedges into the rock. Build stable rockwork and glue anything loose. It needs stable salinity, low nitrate and no copper; dropping spines mean poor water. Never pull it out of a crevice, as the spines break before it lets go. One per tank.",
+      "feeding": "Eats algae, film, sponges, sea squirts and coral tissue. Offer nori and a few times a week a small piece of meaty frozen food or a sinking pellet near its crevice in the evening.",
+      "behaviour": "Slow and peaceful toward fish, but a threat to sessile invertebrates. It hides wedged in a crevice by day and forages at night, rarely far from home. Keepers cannot tell the sexes apart."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ouriço Pencil"
+      ],
+      "summary": "Ouriço lento do Atlântico, de espinhos grossos e rombudos, que come alga, esponjas e corais à noite. Melhor em aquário só de peixes ou rochas.",
+      "description": "Este ouriço pertence aos cidaróides, um ramo antigo da árvore dos ouriços-do-mar, e biólogos estudam seus embriões para entender como evoluiu o esqueleto das larvas de ouriço. Os espinhos primários, grossos e rombudos, não são cobertos por pele viva, por isso aos poucos ficam incrustados de alga coralina, esponjas e outros organismos. Vive em costões e recifes dos dois lados do Atlântico: da Carolina do Norte, passando pelo Caribe e pelo Golfo do México, até o Rio de Janeiro, e uma forma muito próxima ocorre em Cabo Verde, no Golfo da Guiné, nos Açores e na Ilha de Ascensão. Desde 1998 está estabelecido também em Malta, provavelmente levado em água de lastro. De dia fica encaixado em fendas, preso pelos espinhos, e à noite procura comida por perto, comendo corais e esponjas além de alga. É confundido com os ouriços do gênero Heterocentrotus.",
+      "care": "Indicado para aquário só de peixes com rocha viva, ou para quem aceita perdas entre corais moles, esponjas e pequenos invertebrados fixos; 100 litros ou mais. Todos os exemplares vendidos são coletados na natureza. O problema mais comum são danos aos corais: à noite ele come corais e esponjas e derruba frags ao se encaixar nas rochas. Monte as rochas de forma firme e cole o que estiver solto. Precisa de salinidade estável, nitrato baixo e nada de cobre; espinhos caindo indicam água ruim. Nunca puxe o animal de dentro de uma fenda, porque os espinhos quebram antes de ele soltar. Um por aquário.",
+      "feeding": "Come alga, biofilme, esponjas, ascídias e tecido de coral. Ofereça nori e, algumas vezes por semana, um pedacinho de alimento congelado de origem animal ou uma ração de fundo perto da toca, no começo da noite.",
+      "behaviour": "Lento e pacífico com peixes, mas uma ameaça para invertebrados fixos. Fica encaixado numa fenda de dia e procura comida à noite, sem se afastar muito. Não há como distinguir machos de fêmeas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "siganus-spinus",
+  "profile": "curated",
+  "scientific_name": "Siganus spinus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 219689,
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Marbled Rabbitfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Scribbled Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spiny Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "schooling",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Little Spinefoot"
+      ],
+      "summary": "Small, mottled schooling rabbitfish of shallow reef flats with venomous spines. It reaches about 20 cm and needs a tank of 500 litres or more.",
+      "description": "A master of camouflage: it can switch between several mottled patterns in shades of brown, grey and off-white, and its look changes with its mood and surroundings. It is one of the smaller rabbitfish, living on shallow reef flats in small groups of usually fewer than ten, while juveniles gather in larger numbers around coral bases overgrown with algae. Young fish browse fine, filamentous algae and move on to coarser algae as they grow, which makes it an effective turf grazer in an aquarium. Its spines can deliver painful stings. In much of the Pacific it is better known as food than as an aquarium fish: the fry are sold fresh, pickled in brine or made into fish paste. Its range spans the Indo-West Pacific from India east to French Polynesia, and from southern Japan down to New Caledonia. Its shifting pattern makes it easy to mix up with other mottled rabbitfish.",
+      "care": "Suits a keeper with an established tank of at least 500 litres and about 150 cm in length with plenty of grazing rock. It stays smaller than many rabbitfish, but it is still a schooling fish that reaches about 20 cm. Every specimen sold is wild-collected. Stings are what most often go wrong: the fin spines are venomous, so move it with a container and treat a sting with hot water and medical advice. Keep one in most tanks; several need a very large system. Feed it well with algae so it does not turn to corals, and quarantine it like any reef fish.",
+      "feeding": "An herbivore that browses algae all day. Give nori or other marine seaweed daily and two or three small meals of spirulina or seaweed-based pellets and flakes, plus frozen herbivore blends. It also crops filamentous algae from the rock.",
+      "behaviour": "Peaceful with other fish. It may chase other rabbitfish in a small tank. It changes its pattern often, turning darker and more blotchy when resting, frightened or at night; this is normal and not a sign of disease. It is active by day. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-marmorizado"
+      ],
+      "summary": "Peixe-coelho pequeno e mosqueado de platôs rasos de recife, que vive em grupo e tem espinhos venenosos. Chega a uns 20 cm e pede aquário de 500 litros ou mais.",
+      "description": "Um mestre da camuflagem: alterna entre vários padrões mosqueados em tons de marrom, cinza e branco sujo, e o seu visual muda com o humor e o ambiente. É um dos peixes-coelho menores e vive em platôs rasos de recife, em grupos pequenos, geralmente de menos de dez peixes, enquanto os jovens se juntam em maior número na base de corais cobertos de algas. Os jovens pastam algas finas e filamentosas e passam para algas mais grossas à medida que crescem, o que faz dele um bom pastador de algas rasteiras no aquário. Os espinhos podem dar ferroadas doloridas. Em boa parte do Pacífico é mais conhecido como alimento do que como peixe de aquário: os filhotes são vendidos frescos, em salmoura ou como pasta de peixe. Ocorre no Indo-Pacífico ocidental, da Índia até a Polinésia Francesa e do sul do Japão até a Nova Caledônia. O padrão variável facilita a confusão com outros peixes-coelho mosqueados.",
+      "care": "Indicado para quem tem um aquário estabelecido de pelo menos 500 litros e cerca de 150 cm de comprimento, com bastante rocha para pastar. Fica menor que muitos peixes-coelho, mas ainda assim vive em grupo e chega a uns 20 cm. Todos os exemplares vendidos são selvagens. O problema mais comum são as ferroadas: os espinhos das nadadeiras são venenosos, então transfira-o com um pote e trate uma ferroada com água quente e atendimento médico. Na maioria dos aquários, mantenha só um; vários pedem um sistema muito grande. Alimente-o bem com algas para que não passe para os corais e faça quarentena como com qualquer peixe de recife.",
+      "feeding": "Herbívoro que pasta algas o dia todo. Dê nori ou outra alga marinha diariamente e duas ou três refeições pequenas de ração em grânulos ou flocos à base de spirulina ou algas, além de congelados para herbívoros. Também apara as algas filamentosas da rocha.",
+      "behaviour": "Pacífico com outros peixes. Pode perseguir outros peixes-coelho num aquário pequeno. Muda de padrão com frequência, ficando mais escuro e manchado quando descansa, se assusta ou à noite; isso é normal e não é sinal de doença. É ativo de dia. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

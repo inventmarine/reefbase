@@ -116,5 +116,25 @@
       "behaviour": "Tímida e principalmente noturna; de dia descansa numa toca com a cabeça para fora. Na natureza divide muitas vezes o abrigo com outras moreias. Não mexe com corais, mas come peixes pequenos, camarões e caranguejos. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "siderea-thysoidea-hero-01",
+      "role": "hero",
+      "file": "media/siderea-thysoidea/hero-01-f9f68e8a.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "White-Eyed Moray swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia thyrsoideus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

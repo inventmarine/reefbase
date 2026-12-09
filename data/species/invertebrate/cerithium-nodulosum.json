@@ -1,0 +1,88 @@
+{
+  "id": "cerithium-nodulosum",
+  "profile": "curated",
+  "scientific_name": "Cerithium nodulosum",
+  "authority": "Bruguière, 1792",
+  "rank": "species",
+  "family": "Cerithiidae",
+  "other_names": [
+    {
+      "name": "Giant Knobbed Cerith",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 139062,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "genus": "Cerithium"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "sand_sifter",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Giant Knobby Cerith Snail"
+      ],
+      "summary": "Large Indo-Pacific cerith with a heavy knobbed shell. Grazes algae and turns over the sand; reef safe, but suits medium to large tanks.",
+      "description": "A heavyweight among ceriths: animals offered for sale are often 5 to 10 cm long, several times the size of the small ceriths sold by the dozen for cleanup crews. It ranges from the Red Sea and East Africa across the Indian Ocean to the western Pacific as far as Japan, on sand and rubble around reefs. In the aquarium it ploughs through the top of the sand bed and climbs rock and glass, eating diatoms, film algae, short hair algae and detritus. Because of its size one animal clears more ground than a small cerith, and it needs a larger area to find enough food. It is commonly confused with Cerithium caeruleum and with the many smaller ceriths sold without a species name.",
+      "care": "Easy, but give it a mature tank of at least 75 litres with an open sand bed and algae on the rock. All specimens sold are wild-collected. Drip-acclimate it slowly and never use copper in its tank. Its size makes starvation the main risk in a clean, young tank: watch that it stays active and feed it when algae runs short. One or two are enough for most tanks.",
+      "feeding": "Eats diatoms, algae film, soft hair algae and detritus. When natural food runs low, give a sinking algae wafer or a piece of nori.",
+      "behaviour": "Peaceful and coral safe. It moves between the sand and the rock and is harmless to fish and other invertebrates. It is not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cerithium nodulosum"
+      ],
+      "summary": "Cerith grande do Indo-Pacífico com concha pesada e nodosa. Pasta algas e revira a areia; seguro para recife, mas pede aquário médio ou grande.",
+      "description": "Um peso-pesado entre os ceritídeos: os exemplares à venda costumam ter de 5 a 10 cm, várias vezes o tamanho dos cerith pequenos vendidos às dúzias para a equipe de limpeza. Vai do Mar Vermelho e da África Oriental, pelo Oceano Índico, até o Pacífico ocidental e o Japão, em areia e cascalho ao redor dos recifes. No aquário revira a camada de cima da areia e sobe pela rocha e pelo vidro, comendo diatomáceas, película de algas, algas cabelo curtas e detritos. Pelo tamanho, um só exemplar limpa mais área que um cerith pequeno e precisa de mais espaço para achar comida. É confundido com Cerithium caeruleum e com os muitos cerith menores vendidos sem nome de espécie.",
+      "care": "Fácil, mas dê a ele um aquário maduro de pelo menos 75 litros com areia aberta e algas na rocha. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e nunca use cobre no aquário. Pelo tamanho, a fome é o maior risco num aquário novo e limpo: confira se continua ativo e alimente quando faltar alga. Um ou dois bastam para a maioria dos aquários.",
+      "feeding": "Come diatomáceas, película de algas, algas cabelo macias e detritos. Quando faltar alimento natural, ofereça uma pastilha de alga que afunda ou um pedaço de nori.",
+      "behaviour": "Pacífico e seguro para corais. Circula entre a areia e a rocha e não incomoda peixes nem outros invertebrados. Não é criado em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

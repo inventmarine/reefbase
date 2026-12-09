@@ -1,0 +1,86 @@
+{
+  "id": "cerithium-sp",
+  "profile": "curated",
+  "scientific_name": "Cerithium sp.",
+  "authority": "Bruguière, 1789",
+  "rank": "genus",
+  "family": "Cerithiidae",
+  "other_names": [],
+  "worms_aphia_id": 137760,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "genus": "Cerithium"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "caribbean",
+    "western_atlantic",
+    "eastern_pacific",
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "nocturnal",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Cerith Snail"
+      ],
+      "summary": "Ceriths sold without a species name: small snails that graze algae on rock and glass and stir the sand. Hardy and reef safe.",
+      "description": "This record covers cerith snails sold only under the genus name. Cerithium is a large genus of tall-spired snails from tropical and subtropical seas worldwide, and many aquarium ceriths come from the Caribbean and from the Pacific coast of Mexico, usually sold without a species name. Their appeal is that one snail does two jobs: it burrows through the top of the sand, eating detritus and keeping it loose, and at night it climbs the rock and glass to graze diatoms and film algae. Ceriths often lay strings of eggs on the glass after dark; the young rarely survive in a reef tank. Species with their own pages include Cerithium caeruleum and the larger Cerithium nodulosum. They are commonly confused with Nassarius snails, which are scavengers, not algae eaters.",
+      "care": "Easy for beginners in a stable tank of 20 litres or more with a sand bed and some algae. All specimens sold are wild-collected. Acclimate them slowly by drip, because they react to quick changes in salinity, and keep them away from copper. The usual cause of losses is too many snails for the food in the tank: in a clean tank they slowly starve unless fed. They can be kept in groups.",
+      "feeding": "Diatoms, film algae, soft hair algae and detritus. When the tank runs low, add a sinking algae wafer or a small piece of nori a few times a week.",
+      "behaviour": "Peaceful and coral safe; they do not knock over frags. They burrow in the sand by day and graze rock and glass at night. They spawn in aquariums, but the larvae are not raised."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Cerith"
+      ],
+      "summary": "Cerith vendidos sem nome de espécie: caramujos pequenos que pastam algas na rocha e no vidro e reviram a areia. Resistentes e seguros para recife.",
+      "description": "Este registro cobre os caramujos cerith vendidos só pelo nome do gênero. Cerithium é um gênero grande de caramujos de espiral alta dos mares tropicais e subtropicais do mundo todo, e muitos cerith de aquário vêm do Caribe e da costa do Pacífico do México, quase sempre vendidos sem nome de espécie. A vantagem é que um só caramujo faz dois serviços: cava a camada de cima da areia, comendo detritos e deixando-a solta, e à noite sobe pela rocha e pelo vidro para pastar diatomáceas e película de algas. Os cerith costumam pôr cordões de ovos no vidro depois do escurecer; os filhotes raramente sobrevivem num aquário de recife. Espécies com página própria incluem Cerithium caeruleum e o maior Cerithium nodulosum. São confundidos com os Nassarius, que são necrófagos e não comem algas.",
+      "care": "Fáceis para iniciantes num aquário estável de 20 litros ou mais, com areia e alguma alga. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento, porque sofrem com mudanças rápidas de salinidade, e mantenha longe de cobre. A causa mais comum de perdas é ter caramujos demais para a comida disponível: num aquário limpo eles definham se não forem alimentados. Podem ser mantidos em grupo.",
+      "feeding": "Diatomáceas, película de algas, algas cabelo macias e detritos. Quando faltar, coloque uma pastilha de alga que afunda ou um pedacinho de nori algumas vezes por semana.",
+      "behaviour": "Pacíficos e seguros para corais; não derrubam frags. Ficam enterrados de dia e pastam na rocha e no vidro à noite. Desovam no aquário, mas as larvas não são criadas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

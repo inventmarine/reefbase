@@ -1,0 +1,117 @@
+{
+  "id": "galaxea-astreata",
+  "profile": "curated",
+  "scientific_name": "Galaxea astreata",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Euphylliidae",
+  "worms_aphia_id": 207368,
+  "other_names": [
+    {
+      "name": "Galaxy Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Galaxea",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Galaxea"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "green",
+    "grey",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_brine",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 75,
+      "max": 200
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "massive",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 20
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Galaxea astreata"
+      ],
+      "summary": "Small-polyped Galaxea that grows into broad mounds on sheltered reefs. Moderate light and flow, and wide space for its long night sweepers.",
+      "description": "A coral with a musical past: one of its junior synonyms is Madrepora musicalis, a name Linnaeus gave in 1767, and WoRMS now files that name under this species, which Lamarck described in 1816. It is one of the two common species of Galaxea on Indo-Pacific reefs, alongside Galaxea fascicularis, and Corals of the World treats both as species complexes. Corals of the World notes that its tentacles are seldom fully extended during the day. In the wild it forms submassive, columnar or encrusting colonies, often more than 2 metres across in turbid water, on reefs sheltered from strong waves from East Africa to Samoa. It is common there. In the aquarium it is kept like other Galaxea, and frags sold under this name are aquacultured. It is confused with Galaxea fascicularis, Galaxea paucisepta and Galaxea cryptoramosa.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more and space around the colony. The frags sold under this name are aquacultured. Give it moderate light, around 75 to 200 PAR, and moderate flow, low or in the middle of the rockwork. Keep calcium, alkalinity and magnesium stable. Its sweeper tentacles are long, so keep other corals at least 20 cm away. The usual problem is a neighbour stung by surprise after the colony has grown; check the distance every few months. The skeleton is brittle and sharp, so handle it by the base.",
+      "feeding": "Its symbiotic algae provide most of its energy. Fine foods suit its small polyps: a fine coral food, baby brine shrimp or copepods once or twice a week in the evening, with the flow turned down.",
+      "behaviour": "Aggressive through long night-time sweepers that sting corals within reach. It grows by budding new corallites and can be fragged by cutting through the skeleton.",
+      "colour": "Grey, green or brown polyps, also pink, with pale tips; aquacultured green forms are the ones usually sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Galaxea astreata"
+      ],
+      "summary": "Galaxea de pólipos pequenos que forma montes largos em recifes protegidos. Luz e fluxo moderados e muito espaço para os varredores noturnos.",
+      "description": "Um coral com passado musical: um dos seus sinônimos é Madrepora musicalis, nome dado por Lineu em 1767, e o WoRMS hoje coloca esse nome sob esta espécie, descrita por Lamarck em 1816. É uma das duas espécies comuns de Galaxea nos recifes do Indo-Pacífico, ao lado de Galaxea fascicularis, e o Corals of the World trata as duas como complexos de espécies. O Corals of the World observa que os tentáculos raramente ficam totalmente estendidos durante o dia. Na natureza forma colônias submaciças, em coluna ou incrustantes, muitas vezes com mais de 2 metros em águas turvas, em recifes protegidos das ondas fortes, da África Oriental até Samoa. Lá é comum. No aquário é mantido como as outras Galaxea, e os frags vendidos com este nome vêm de aquicultura. É confundido com Galaxea fascicularis, Galaxea paucisepta e Galaxea cryptoramosa.",
+      "care": "Indicado para quem tem um aquário marinho estável a partir de 100 litros e espaço ao redor da colônia. Os frags vendidos com este nome são de aquicultura. Ofereça luz moderada, entre 75 e 200 de PAR, e fluxo moderado, na parte baixa ou no meio da rocha. Mantenha cálcio, alcalinidade e magnésio estáveis. Os tentáculos varredores são longos, então mantenha outros corais a pelo menos 20 cm. O problema comum é um vizinho queimado de surpresa depois que a colônia cresceu; confira a distância a cada poucos meses. O esqueleto é frágil e afiado, então segure-o pela base.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia. Alimentos finos combinam com os pólipos pequenos: ração fina para corais, náuplios de artêmia ou copépodes uma ou duas vezes por semana, à noitinha e com o fluxo reduzido.",
+      "behaviour": "Agressivo pelos varredores noturnos longos, que queimam os corais ao alcance. Cresce formando coralitos novos e pode ser fragmentado cortando o esqueleto.",
+      "colour": "Pólipos cinza, verdes ou marrons, também rosa, com pontas claras; as formas verdes de aquicultura são as mais vendidas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

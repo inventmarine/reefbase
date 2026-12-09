@@ -1,0 +1,125 @@
+{
+  "id": "siganus-sp",
+  "profile": "curated",
+  "scientific_name": "Siganus sp.",
+  "authority": "Fabricius, 1775",
+  "rank": "genus",
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Rabbitfishes",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spinefoots",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Foxfaces",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peixes-coelho",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Lo",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 126071,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 480,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Rabbitfishes",
+        "Foxfaces"
+      ],
+      "summary": "The rabbitfishes: peaceful, venomous-spined algae grazers of the Indo-Pacific. The foxfaces are the ones kept in reef tanks.",
+      "description": "Siganus is the only living genus of its family, Siganidae, with 31 accepted species in WoRMS. Rabbitfish live in shallow water from the Red Sea and East Africa across the Indo-Pacific to Pitcairn Island, and two Red Sea species, Siganus rivulatus and Siganus luridus, have spread through the Suez Canal into the eastern Mediterranean. They graze algae and seagrass with small, rabbit-like mouths, and the spines of their dorsal, pelvic and anal fins carry venom that, in the species studied, resembles that of stonefish. Several species are important food fish. Adults of most species live in pairs, while juveniles gather in schools. In the hobby the foxfaces, a group with striped faces once placed in their own genus, Lo, are the usual choice: the Foxface Rabbitfish, the One-spot, Bicolor, Magnificent and Black Foxfaces. Other species, such as the Masked and Blue-spotted Rabbitfish, are sold less often, and many grow large or school as food fish, which suits few home tanks. Hybrids between species are known from the wild.",
+      "care": "Foxfaces suit a keeper with a mature tank of at least 480 litres and about 150 cm long; the larger non-foxface species need 600 litres or more, and some outgrow almost any home tank. Nearly every rabbitfish sold is wild-collected. The thing that most often goes wrong is a sting while netting or moving the fish: use a net and a container, never bare hands, and soak a sting in water as hot as can be tolerated, getting medical help for a strong reaction. Keep one per tank, or a pair bought together, and avoid mixing rabbitfish species in all but very large systems.",
+      "feeding": "Herbivores that should have seaweed, such as nori on a clip, available every day. Add two or three small meals of an algae-based pellet or flake, with thawed mysis or mixed frozen food a few times a week. Some species, such as the Blackeye Rabbitfish, also eat sponges and tunicates in the wild.",
+      "behaviour": "Peaceful with fish of other families, but often quarrelsome with other rabbitfish. Most are reef safe with caution: well-fed fish leave most corals alone, but some nip soft corals, zoanthids and LPS. At night and when frightened they switch to a dark, mottled camouflage pattern. None is bred in home aquariums, although a few food species are farmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixes-coelho",
+        "Foxfaces"
+      ],
+      "summary": "Os peixes-coelho: pastadores de algas pacíficos, de espinhos venenosos, do Indo-Pacífico. Os foxfaces são os mantidos em aquários reef.",
+      "description": "Siganus é o único gênero vivo da família Siganidae, com 31 espécies aceitas no WoRMS. Os peixes-coelho vivem em águas rasas do mar Vermelho e da África Oriental, passando pelo Indo-Pacífico, até a ilha Pitcairn, e duas espécies do mar Vermelho, Siganus rivulatus e Siganus luridus, chegaram ao Mediterrâneo oriental pelo canal de Suez. Raspam algas e capim-marinho com a boca pequena, que lembra a de um coelho, e os espinhos das nadadeiras dorsal, pélvicas e anal têm veneno que, nas espécies estudadas, se parece com o do peixe-pedra. Várias espécies são importantes na pesca para consumo. Os adultos da maioria das espécies vivem em casais, e os jovens andam em cardume. No aquarismo, a escolha comum são os foxfaces, um grupo de face listrada que já teve gênero próprio, Lo: o foxface comum e os foxfaces one spot, bicolor, magnificus e preto. Outras espécies, como o peixe-coelho-mascarado e o de pintas azuis, aparecem menos à venda, e muitas crescem demais ou vivem em cardumes como peixes de pesca, o que serve para poucos aquários domésticos. Há híbridos entre espécies registrados na natureza.",
+      "care": "Os foxfaces servem para quem tem um aquário maduro de pelo menos 480 litros e uns 150 cm de comprimento; as espécies maiores, que não são foxfaces, pedem 600 litros ou mais, e algumas ficam grandes demais para quase qualquer aquário doméstico. Quase todos os peixes-coelho à venda são selvagens. O que mais dá errado é uma ferroada na hora de pescar ou transferir o peixe: use rede e pote, nunca as mãos, e mergulhe o local em água o mais quente que se aguente, procurando atendimento médico se a reação for forte. Mantenha um por aquário, ou um casal comprado junto, e evite misturar espécies de peixe-coelho, a não ser em sistemas muito grandes.",
+      "feeding": "Herbívoros que devem ter alga marinha, como nori num prendedor, disponível todos os dias. Complete com duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas, e mysis ou mix congelado algumas vezes por semana. Algumas espécies, como o peixe-coelho-de-olho-preto, também comem esponjas e tunicados na natureza.",
+      "behaviour": "Pacíficos com peixes de outras famílias, mas muitas vezes brigões com outros peixes-coelho. A maioria é segura para reef com cautela: bem alimentados, deixam a maior parte dos corais em paz, mas alguns beliscam corais moles, zoantídeos e LPS. À noite e quando se assustam assumem um padrão escuro e manchado de camuflagem. Nenhum se reproduz em aquários domésticos, embora algumas espécies de pesca sejam criadas em fazendas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

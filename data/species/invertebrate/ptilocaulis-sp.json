@@ -1,0 +1,88 @@
+{
+  "id": "ptilocaulis-sp",
+  "profile": "curated",
+  "scientific_name": "Ptilocaulis sp.",
+  "authority": "Carter, 1883",
+  "rank": "genus",
+  "family": "Axinellidae",
+  "other_names": [
+    {
+      "name": "Red Tree Sponge",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ptilocaulis",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 165605,
+  "taxonomy": {
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Axinellida",
+    "genus": "Ptilocaulis"
+  },
+  "group": "invertebrate",
+  "subgroup": "sponge",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": "high"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tree Sponge"
+      ],
+      "summary": "Branching red to orange sponge from the tropical western Atlantic. Harmless to tankmates, but it seldom lives long in aquariums.",
+      "description": "Ptilocaulis sponges grow upright from a short trunk into thick, rough branches, which is why the trade calls them tree sponges. Most of the described species, such as Ptilocaulis walpersii and Ptilocaulis marquezii, live on reefs of the Caribbean and the tropical western Atlantic, where they stand in currents that bring them food. They have no symbiotic algae: every bit of energy comes from the bacteria and organic matter they filter from the water passing through their canals. Their colour and shape make them sought after by keepers of non-photosynthetic and shaded reefs, but long-term success is rare. They are easily confused with other branching sponges such as Acanthella and the orange Axinella species.",
+      "care": "Only for experts with a mature system rich in fine particles and dissolved organics, such as a non-photosynthetic filter-feeder tank. Every specimen is wild-collected. Most decline over weeks or months, first losing colour at branch tips. It must never be lifted out of water: air caught in the canals kills the tissue. Handle and mount it under water, by the base, and turn it gently under water if bubbles get in. Give it strong, turbulent but indirect flow and shade, and keep algae, cyanobacteria and detritus from settling on it. Cut off dead, grey parts before they rot. Keep it away from angelfish and other sponge eaters.",
+      "feeding": "Lives on bacteria, dissolved organic matter and very fine particles from the water it pumps. Daily phytoplankton or other fine filter-feeder food helps; larger foods are of no use to it.",
+      "behaviour": "Sessile and harmless to corals, fish and other invertebrates. Corals with long sweeper tentacles can damage it if placed too close."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ptilocaulis"
+      ],
+      "summary": "Esponja ramificada vermelha a laranja do Atlântico ocidental tropical. Inofensiva para os companheiros, mas raramente vive muito no aquário.",
+      "description": "As esponjas do gênero Ptilocaulis crescem eretas a partir de um tronco curto, em ramos grossos e ásperos, e por isso o comércio as chama de esponjas-árvore. A maioria das espécies descritas, como Ptilocaulis walpersii e Ptilocaulis marquezii, vive em recifes do Caribe e do Atlântico ocidental tropical, em locais com corrente que traz alimento. Não têm algas simbióticas: toda a energia vem das bactérias e da matéria orgânica que filtram da água que passa pelos canais. A cor e a forma as tornam desejadas por quem mantém aquários sombreados ou de filtradores, mas o sucesso a longo prazo é raro. São facilmente confundidas com outras esponjas ramificadas, como Acanthella e as espécies laranja de Axinella.",
+      "care": "Só para especialistas, com sistema maduro rico em partículas finas e matéria orgânica dissolvida, como um aquário de filtradores sem corais fotossintéticos. Todos os exemplares são coletados na natureza. A maioria definha em semanas ou meses, primeiro perdendo a cor nas pontas dos ramos. Nunca deve sair da água: o ar preso nos canais mata o tecido. Manuseie e fixe sempre embaixo da água, pela base, e gire com cuidado submersa se entrarem bolhas. Dê circulação forte e turbulenta, mas indireta, e sombra, e não deixe algas, cianobactérias e detritos se acumularem sobre ela. Corte as partes mortas e cinzentas antes que apodreçam. Mantenha longe de peixes-anjo e outros comedores de esponja.",
+      "feeding": "Vive de bactérias, matéria orgânica dissolvida e partículas muito finas da água que bombeia. Fitoplâncton diário ou outro alimento fino para filtradores ajuda; alimentos maiores não servem para ela.",
+      "behaviour": "Séssil e inofensiva para corais, peixes e outros invertebrados. Corais com tentáculos varredores longos podem danificá-la se ficarem muito perto."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
