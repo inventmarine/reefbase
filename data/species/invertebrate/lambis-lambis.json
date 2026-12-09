@@ -95,6 +95,25 @@
       "behaviour": "Pacífico e inofensivo para peixes, corais e outros invertebrados, mas pelo tamanho age como um trator. Avança aos trancos, usando o opérculo em forma de foice como alavanca. Não há registro de reprodução em aquário."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "lambis-lambis-hero-01",
+      "role": "hero",
+      "file": "media/lambis-lambis/hero-01-57e1aded.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A spider conch rests on pale sand, with curved projections along its shell lip.",
+        "pt-BR": "Um búzio-aranha repousa na areia clara, com prolongamentos curvos na borda da concha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

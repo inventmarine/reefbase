@@ -101,6 +101,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Ativo de dia, anda pela areia aos saltos curtos e às vezes se enterra em parte. Vários convivem sem problema."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "conomurex-luhuanus-hero-01",
+      "role": "hero",
+      "file": "media/conomurex-luhuanus/hero-01-1e24c0ff.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A strawberry conch peeks from its orange shell opening on the sand.",
+        "pt-BR": "Um estrombo-morango espreita pela abertura laranja da concha na areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
