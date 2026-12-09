@@ -1,0 +1,94 @@
+{
+  "id": "serranus-tigrinus",
+  "profile": "curated",
+  "scientific_name": "Serranus tigrinus",
+  "authority": "(Bloch, 1790)",
+  "rank": "species",
+  "family": "Serranidae",
+  "worms_aphia_id": 273909,
+  "other_names": [
+    {
+      "name": "Harlequin Basslet",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Serranus"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Harlequin Bass"
+      ],
+      "summary": "Hardy Caribbean sea bass with a big appetite for shrimp and small fish. Coral-safe, but only for tanks without small crustaceans.",
+      "description": "A small hunter that lives as a married couple. On Caribbean reefs harlequin bass are found alone or, more often, in pairs that share a home range without defending it as an exclusive territory, and field studies describe them as monogamous. Each fish is a simultaneous hermaphrodite, able to spawn as male or female, and self-fertilisation has been reported. It hunts by drawing small crustaceans into its large mouth and swallowing them whole, so it leaves corals alone but treats ornamental shrimp as food. Reef keepers like it as a sturdy, active fish with plenty of character for a tank without small shrimp or tiny fish. Its range covers the whole Caribbean, from Bermuda and southern Florida to the north coast of South America, on rocky reef areas and patches of scattered coral down to about 40 metres. It is sometimes confused with other small Serranus basses such as the lantern bass and the tobacco basslet.",
+      "care": "Suits a reef or fish-only tank of 200 litres or more with caves and overhangs, stocked with fish too big to swallow. Most adults stay around 10 cm, but published maximum lengths reach 29 cm, so plan for a larger fish. Every harlequin bass sold is wild-collected. It is hardy and accepts frozen meaty foods. What most often goes wrong is the loss of shrimp, small gobies or other small tankmates, which it eats as it grows. Keep one per tank, or a pair that is already bonded; two unrelated fish, or other small basses on the same patch of rock, tend to fight. A lid or mesh cover is a sensible precaution.",
+      "feeding": "A carnivore that eats mainly crustaceans. Feed once or twice a day with thawed frozen mysis, a mixed meaty food, and chopped shrimp or fish flesh. Most take frozen foods well once settled; use a varied diet rather than brine shrimp alone.",
+      "behaviour": "Semi-aggressive: it bosses smaller fish that share its patch of rock and will eat any it can swallow, but it usually ignores larger, unrelated fish. In the wild it forms lasting pairs. Courtship and spawning have been filmed in home aquariums; the eggs drift with the current, and captive rearing has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Harlequin bass"
+      ],
+      "summary": "Serranídeo do Caribe, resistente e com muito apetite por camarões e peixes pequenos. Seguro com corais, mas não com crustáceos pequenos.",
+      "description": "Um pequeno caçador que vive em casal. Nos recifes do Caribe, o harlequin bass aparece sozinho ou, mais vezes, em casais que dividem uma área de vida sem defendê-la como território exclusivo, e estudos de campo o descrevem como monogâmico. Cada peixe é hermafrodita simultâneo, capaz de desovar como macho ou fêmea, e há registro de autofecundação. Caça puxando pequenos crustáceos para dentro da boca grande e engolindo-os inteiros, por isso não mexe com corais, mas trata camarões ornamentais como comida. Os aquaristas gostam dele por ser resistente, ativo e cheio de personalidade, para aquários sem camarões ou peixes muito pequenos. Ocorre das Bermudas e do sul da Flórida por todo o Caribe até o norte da América do Sul, em áreas rochosas e manchas de coral espalhado até uns 40 metros de profundidade. Às vezes é confundido com outros Serranus pequenos, como o lantern bass e o tobacco basslet.",
+      "care": "Indicado para aquário marinho, reef ou só de peixes, a partir de 200 litros, com tocas e saliências e companheiros grandes demais para serem engolidos. A maioria dos adultos fica em torno de 10 cm, mas o comprimento máximo publicado chega a 29 cm, então planeje para um peixe maior. Todo harlequin bass vendido é coletado na natureza. É resistente e aceita alimentos carnívoros congelados. O que mais dá errado é perder camarões, gobies pequenos ou outros companheiros pequenos, que ele come à medida que cresce. Mantenha um por aquário, ou um casal já formado; dois peixes sem vínculo, ou outros serranídeos pequenos na mesma rocha, tendem a brigar. Uma tampa ou tela é uma precaução sensata.",
+      "feeding": "Carnívoro que come principalmente crustáceos. Alimente uma ou duas vezes ao dia com mysis ou mix carnívoro congelados e descongelados e pedaços de camarão ou peixe. A maioria aceita bem congelados depois de adaptada; varie a dieta em vez de dar só artêmia.",
+      "behaviour": "Semiagressivo: manda nos peixes menores que dividem sua rocha e come qualquer um que caiba na boca, mas costuma ignorar peixes maiores de outras espécies. Na natureza forma casais duradouros. Corte e desova já foram filmadas em aquários domésticos; os ovos ficam à deriva na correnteza, e a criação em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
