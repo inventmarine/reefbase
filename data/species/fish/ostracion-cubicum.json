@@ -123,5 +123,25 @@
       "behaviour": "Calmo e lento, ignora a maioria dos peixes de outras famílias, mas não tolera outro peixe-cofre, e adultos da mesma espécie brigam. Belisca vermes tubícolas, esponjas, pequenos crustáceos e outros invertebrados e pode mordiscar corais carnosos, embora a maioria deixe os corais duros em paz. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "ostracion-cubicum-hero-01",
+      "role": "hero",
+      "file": "media/ostracion-cubicum/hero-01-b28308b0.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow Boxfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-cofre-amarelo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
