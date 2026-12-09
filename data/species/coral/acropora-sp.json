@@ -137,7 +137,7 @@
       "colour": "Na natureza, marrom, creme ou verde; linhagens de aquário em azul, verde, roxo, rosa, vermelho ou amarelo, com pontas e pólipos contrastantes."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-sp--pink-floyd",
@@ -508,17 +508,21 @@
           "common_names": [
             "Hells Bells Acropora"
           ],
-          "summary": "An aquacultured Acropora trade name with almost no published description of its colours or growth.",
-          "description": "Hells Bells is a trade name for an Acropora sold as aquacultured frags, and little is published about it beyond the name and the genus label. Its only seller describes neither its colours nor its growth. Nothing suggests its care differs from other Acropora. Trade names travel loosely and colours depend on the lighting, so judge any coral sold under this name by what is in front of you."
+          "summary": "A green aquacultured Acropora frag with reddish-purple corallites, sold under the Hells Bells name.",
+          "description": "Hells Bells is a trade name for a green Acropora sold as an aquacultured frag. Its green encrusting tissue carries raised reddish-purple corallites. The one seller found labels it Acropora without a species name and reports propagating it since 2019. Its eventual colony form and species are uncertain, and colours can change with lighting and aquarium conditions."
         },
         "pt-BR": {
           "common_names": [
             "Acropora Hells Bells"
           ],
-          "summary": "Nome comercial de uma Acropora de aquicultura quase sem descrição publicada de cores ou crescimento.",
-          "description": "Hells Bells é um nome comercial para uma Acropora vendida como frags de aquicultura, e pouco se publicou sobre ela além do nome e do gênero. O único vendedor não descreve cores nem crescimento. Nada indica que os cuidados sejam diferentes dos de outras Acroporas. Nomes comerciais circulam de forma solta e as cores dependem da iluminação, então avalie qualquer coral vendido com esse nome pelo que você tem à sua frente."
+          "summary": "Frag de Acropora de cultivo, verde com coralitos vermelho-arroxeados, vendido como Hells Bells.",
+          "description": "Hells Bells é o nome comercial de uma Acropora verde vendida como frag de cultivo. Seu tecido verde incrustante tem coralitos salientes vermelho-arroxeados. O único vendedor encontrado a identifica como Acropora, sem indicar a espécie, e informa que a propaga desde 2019. A espécie e a forma da colônia adulta são incertas, e as cores podem mudar conforme a iluminação e as condições do aquário."
         }
-      }
+      },
+      "colors": [
+        "green",
+        "purple"
+      ]
     },
     {
       "id": "acropora-sp--rainbow-sherbet",

@@ -97,5 +97,25 @@
       "behaviour": "Solitária e reservada, passa boa parte do tempo numa toca ou debaixo da rocha. Como outras moreias, ignora peixes que não consegue engolir e dá o bote na comida, e nas mãos, perto do abrigo. Duas moreias no mesmo aquário disputam as tocas. Não se conhece reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "gymnothorax-saxicola-hero-01",
+      "role": "hero",
+      "file": "media/gymnothorax-saxicola/hero-01-8fba9ccd.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Ocellated Moray Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia saxicola nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

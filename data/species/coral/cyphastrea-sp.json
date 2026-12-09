@@ -119,5 +119,25 @@
       "colour": "Pólipos minúsculos sobre base contrastante: muitas vezes vermelhos, rosa ou laranja sobre verde ou azul; também marrom, creme e muitas formas com nome."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cyphastrea-sp-hero-01",
+      "role": "hero",
+      "file": "media/cyphastrea-sp/hero-01-8a702f4a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Cyphastrea coral in a reef aquarium.",
+        "pt-BR": "Coral Cyphastrea em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,112 @@
+{
+  "id": "lytechinus-variegatus",
+  "profile": "curated",
+  "scientific_name": "Lytechinus variegatus",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Toxopneustidae",
+  "other_names": [
+    {
+      "name": "Variegated Sea Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Sea Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Variegated Pincushion Sea Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pincushion Sea Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Ouriço-verde",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 367850,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "genus": "Lytechinus"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pincushion Urchin"
+      ],
+      "summary": "Western Atlantic grazer that covers itself with shells and algae. Aquacultured animals are sold; it eats a lot of algae and moves loose frags.",
+      "description": "Few urchins have been studied as closely: this species is a laboratory model for embryology and developmental biology, and labs spawn it routinely to obtain eggs and sperm. In the wild it lives on seagrass meadows, rocky reefs, sand and mud in the warm western Atlantic, from North Carolina through the Gulf of Mexico and the Caribbean to Brazil, sometimes at densities of 15 to a square metre. It grazes mainly seagrass and algae with the five teeth of its Aristotle's lantern. It often carries algae, seagrass and shell fragments on its back, held by its tube feet; this may shade it from bright light, and in wave-tank experiments covered urchins stayed in place on sand while bare ones rolled away. Aquacultured animals are offered to reef keepers as algae grazers. It is commonly confused with Lytechinus williamsi and the collector urchin, Tripneustes gratilla.",
+      "care": "Suits a reef or fish-only tank of 200 litres or more with plenty of live rock and some open sand. Aquacultured animals are available and are the better choice; others are wild-collected. The usual problem is hunger: it eats a lot of algae and slowly starves in a clean tank unless fed nori. It also picks up and carries loose frags, shells and small rocks, so glue frags down and build stable rockwork. It needs stable salinity, low nitrate and no copper; losing spines is a sign of poor water. Several can share a large tank with enough algae.",
+      "feeding": "Grazes algae and film on rock and glass, and takes seagrass and macroalgae. Once the natural algae are gone, give nori every day or two on a clip or under a rock.",
+      "behaviour": "Peaceful; generally solitary but tolerates its own kind. It hides in caves or partly buries itself by day and grazes at night. It may nibble some sessile invertebrates. Triggerfish and puffers pick at urchins and should be avoided."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ouriço-verde"
+      ],
+      "summary": "Ouriço pastador do Atlântico Ocidental que se cobre de conchas e alga. Há exemplares de aquicultura; come muita alga e mexe frags soltos.",
+      "description": "Poucos ouriços foram tão estudados: esta espécie é um modelo de laboratório em embriologia e biologia do desenvolvimento, e os laboratórios a fazem desovar com frequência para obter óvulos e espermatozoides. Na natureza vive em prados de capim marinho, recifes rochosos, areia e lama no Atlântico Ocidental quente, da Carolina do Norte, passando pelo Golfo do México e pelo Caribe, até o Brasil, às vezes com 15 animais por metro quadrado. Pasta principalmente capim marinho e alga com os cinco dentes da lanterna de Aristóteles. Costuma carregar alga, capim marinho e pedaços de concha nas costas, presos pelos pés ambulacrários; isso pode protegê-lo da luz forte, e em experimentos em tanques com ondas os ouriços cobertos ficaram parados na areia enquanto os descobertos rolavam. Exemplares de aquicultura são oferecidos aos aquaristas como comedores de alga. É confundido com Lytechinus williamsi e com o ouriço Tripneustes gratilla.",
+      "care": "Para aquário de recife ou só de peixes de 200 litros ou mais, com bastante rocha viva e um pouco de areia aberta. Há animais de aquicultura, que são a melhor escolha; os demais são coletados na natureza. O problema mais comum é a fome: ele come muita alga e definha aos poucos num aquário limpo se não receber nori. Também pega e carrega frags, conchas e pedras pequenas soltas, então cole os frags e monte rochas firmes. Precisa de salinidade estável, nitrato baixo e nada de cobre; perda de espinhos indica água ruim. Vários podem dividir um aquário grande com alga suficiente.",
+      "feeding": "Pasta alga e biofilme nas rochas e no vidro, e come capim marinho e macroalgas. Quando a alga natural acabar, dê nori a cada um ou dois dias, num prendedor ou embaixo de uma rocha.",
+      "behaviour": "Pacífico; em geral solitário, mas tolera outros da mesma espécie. Fica em tocas ou parcialmente enterrado de dia e pasta à noite. Pode beliscar alguns invertebrados fixos. Peixes-porco e baiacus atacam ouriços e devem ser evitados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

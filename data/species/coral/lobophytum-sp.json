@@ -121,5 +121,25 @@
       "colour": "Superfície bege, creme, marrom ou amarelada com pólipos brancos, creme ou verdes; há formas rosadas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lobophytum-sp-hero-01",
+      "role": "hero",
+      "file": "media/lobophytum-sp/hero-01-ea6333d4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Devil's Hand Leather coral in a reef aquarium.",
+        "pt-BR": "Coral Lobophytum em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

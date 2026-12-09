@@ -125,5 +125,25 @@
       "colour": "Pólipos marrom-claros, marrons, verdes, rosa ou brancos, muitas vezes com listras fluorescentes verdes ou laranja nos tentáculos e boca verde ou roxa."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "clavularia-sp-hero-01",
+      "role": "hero",
+      "file": "media/clavularia-sp/hero-01-615319e9.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Clove Polyps coral in a reef aquarium.",
+        "pt-BR": "Coral Clavulária em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

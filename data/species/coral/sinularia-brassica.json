@@ -129,5 +129,25 @@
       "colour": "Lóbulos creme, bege ou marrons com pólipos claros; há formas de pólipos verdes sobre corpo escuro e formas rosa."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sinularia-brassica-hero-01",
+      "role": "hero",
+      "file": "media/sinularia-brassica/hero-01-a477507f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Cabbage Leather coral in a reef aquarium.",
+        "pt-BR": "Coral Couro repolho em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,107 @@
+{
+  "id": "euprymna-tasmanica",
+  "profile": "curated",
+  "scientific_name": "Euprymna tasmanica",
+  "authority": "(Pfeffer, 1884)",
+  "rank": "species",
+  "family": "Sepiolidae",
+  "other_names": [
+    {
+      "name": "Southern Dumpling Squid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Southern Bobtail Squid",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dumpling Squid",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 342324,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Sepiolida",
+    "genus": "Euprymna"
+  },
+  "group": "invertebrate",
+  "subgroup": "cephalopod",
+  "native_range": [
+    "western_pacific",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 16,
+        "max": 22
+      }
+    },
+    "features": [
+      "species_only",
+      "sand_bed",
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 6,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "burrower"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bobtail Squid"
+      ],
+      "summary": "Small cool-water squid from southern Australia that buries in sand by day and hides its silhouette with glowing bacteria. Short-lived; for experts.",
+      "description": "Inside its mantle this little squid carries a butterfly-shaped light organ filled with bioluminescent bacteria, which each young squid has to pick up from the sea water after hatching; the glow cancels out its silhouette when it hunts at night. By day it buries in sand or mud under a coat of sediment held together by mucus, and when disturbed it can drop that coat as a decoy as well as releasing ink. It lives in seagrass beds and on soft bottoms along the temperate coasts of southern Australia, from Brisbane to Shark Bay and around Tasmania, and it is a research animal for studies of mating behaviour and egg development. It is a close relative of the Hawaiian bobtail squid, Euprymna scolopes, and shares the name southern bobtail squid with a smaller Australian species that has not yet been described.",
+      "care": "Only for an expert or a public aquarium. It needs a chilled species tank kept at about 16 to 22 °C, with a bed of fine sand deep enough to bury in, dim light and gentle flow; about 100 litres suits one animal. Every specimen is wild-collected. Its short life is what most often disappoints: it lives five to eight months, so an adult may die within weeks of arrival, and females die one to two weeks after laying eggs. Keep it alone, because bobtail squid can attack and eat each other. Never use copper, avoid handling and keep water chemistry stable.",
+      "feeding": "Hunts small crustaceans and fish after dark. Offer live mysis, amphipods or small shrimp in the evening, when it is active, and try thawed mysis on a feeding stick once it is feeding well. Remove uneaten food the next morning.",
+      "behaviour": "Nocturnal and solitary; it spends the day buried in the sand and hunts at night. It eats shrimp and small fish, so it cannot share a tank with ornamental crustaceans. Like other cephalopods it has a venomous bite for subduing prey. Females lay two or three batches of round eggs over a few weeks near the end of their lives; in cool water the eggs can take up to four and a half months to hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Euprymna tasmanica"
+      ],
+      "summary": "Lula pequena de águas frias do sul da Austrália que se enterra na areia de dia e disfarça a silhueta com bactérias luminosas. Vive pouco; para especialistas.",
+      "description": "Dentro do manto esta pequena lula tem um órgão luminoso em forma de borboleta, cheio de bactérias bioluminescentes que cada filhote precisa captar da água do mar depois de eclodir; a luz apaga a silhueta do animal quando ele caça à noite. De dia se enterra na areia ou na lama sob uma capa de sedimento presa por muco, e quando incomodada pode soltar essa capa como isca, além de liberar tinta. Vive em pradarias de capim marinho e fundos moles das costas temperadas do sul da Austrália, de Brisbane a Shark Bay e ao redor da Tasmânia, e é usada em pesquisas sobre acasalamento e desenvolvimento dos ovos. É parente próxima da lula-bobtail-havaiana, Euprymna scolopes, e divide o nome de lula-bobtail-do-sul com uma espécie australiana menor que ainda não foi descrita.",
+      "care": "Só para especialistas ou aquários públicos. Precisa de um aquário exclusivo com chiller, mantido entre 16 e 22 °C, com uma camada de areia fina funda o bastante para se enterrar, luz fraca e fluxo suave; cerca de 100 litros atendem um animal. Todos os exemplares são coletados na natureza. A vida curta é o que mais decepciona: vive de cinco a oito meses, então um adulto pode morrer poucas semanas depois de chegar, e as fêmeas morrem uma a duas semanas depois da desova. Mantenha sozinha, porque essas lulas podem atacar e comer umas às outras. Nunca use cobre, evite manipular o animal e mantenha a química da água estável.",
+      "feeding": "Caça pequenos crustáceos e peixes depois que escurece. Ofereça misidáceos, anfípodes ou camarõezinhos vivos à noitinha, quando ela está ativa, e tente misidáceos descongelados numa vareta quando já estiver comendo bem. Retire a comida que sobrar na manhã seguinte.",
+      "behaviour": "Noturna e solitária; passa o dia enterrada na areia e caça à noite. Come camarões e peixes pequenos, por isso não pode dividir o aquário com crustáceos ornamentais. Como outros cefalópodes, tem mordida venenosa para dominar as presas. As fêmeas põem dois ou três lotes de ovos redondos ao longo de poucas semanas, perto do fim da vida; em água fria os ovos podem levar até quatro meses e meio para eclodir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

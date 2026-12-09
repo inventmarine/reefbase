@@ -94,5 +94,25 @@
       "behaviour": "Territorial com a própria espécie e com peixes recém-chegados, e persegue peixes de tamanho parecido. Antes da desova o macho limpa com a boca um trecho de rocha ou coral; a fêmea prende os ovos ali, e o macho os guarda e ventila. Não faz mal a corais nem a invertebrados."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dascyllus-reticulatus-hero-01",
+      "role": "hero",
+      "file": "media/dascyllus-reticulatus/hero-01-35ce5f7d.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Two Stripe Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela two stripe nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

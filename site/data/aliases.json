@@ -672,9 +672,9 @@
       "reason": "Duplicate of Amphiprion polymnus with a misspelled genus; merged into it."
     },
     "gobiodon-strangulatus": {
-      "replaced_by": "gobiodon-sp",
+      "replaced_by": "gobiodon-acicularis",
       "since": "2026-12-09",
-      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby is seldom identified to species, so the record folds into the Gobiodon genus page."
+      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby most often matches the needlespine coral goby, Gobiodon acicularis."
     },
     "amblygobius-hectori": {
       "replaced_by": "koumansetta-hectori",
@@ -791,6 +791,41 @@
       "since": "2026-12-09",
       "reason": "Misspelled duplicate of Cephalopholis miniata; merged into it."
     },
+    "scorpaena-frondosa": {
+      "replaced_by": "rhinopias-frondosa",
+      "since": "2026-12-09",
+      "reason": "Synonym of Rhinopias frondosa (WoRMS)."
+    },
+    "scorpaena-horrida": {
+      "replaced_by": "synanceia-horrida",
+      "since": "2026-12-09",
+      "reason": "Synonym of Synanceia horrida (WoRMS)."
+    },
+    "synanceichthys-verrucosus": {
+      "replaced_by": "synanceia-verrucosa",
+      "since": "2026-12-09",
+      "reason": "Synonym of Synanceia verrucosa (WoRMS)."
+    },
+    "synchiropus-kuiteri": {
+      "replaced_by": "dactylopus-kuiteri",
+      "since": "2026-12-09",
+      "reason": "Synonym of Dactylopus kuiteri (WoRMS)."
+    },
+    "pseudochromis-veliferus": {
+      "replaced_by": "oxycercichthys-veliferus",
+      "since": "2026-12-09",
+      "reason": "Synonym of Oxycercichthys veliferus (WoRMS)."
+    },
+    "ogilbyina-velifera": {
+      "replaced_by": "oxycercichthys-veliferus",
+      "since": "2026-12-09",
+      "reason": "Synonym of Oxycercichthys veliferus (WoRMS)."
+    },
+    "siganus-usp": {
+      "replaced_by": "siganus-uspi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Siganus uspi; merged into it."
+    },
     "favia-sp": {
       "replaced_by": "dipsastraea-sp",
       "since": "2026-12-09",
@@ -870,6 +905,41 @@
       "replaced_by": "undescribed-zoanthid",
       "since": "2026-12-09",
       "reason": "Former name of Hydrozoanthus gracilis, the yellow polyps record."
+    },
+    "astraea-sp": {
+      "replaced_by": "astraea-tecta",
+      "since": "2026-12-09",
+      "reason": "The trade \"Astraea snail\" is Lithopoma tectum; merged into its record."
+    },
+    "ophiure-protoreaster": {
+      "replaced_by": "ophiuroidea-sp",
+      "since": "2026-12-09",
+      "reason": "Not a valid scientific name; a generic fancy brittle star listing, merged into the brittle star record."
+    },
+    "ophiuroidea-megacantha": {
+      "replaced_by": "ophiuroidea-sp",
+      "since": "2026-12-09",
+      "reason": "Not a valid scientific name; the red brittle star listing cannot be identified to species and was merged into the brittle star record."
+    },
+    "heterocentrotus-mammilatus": {
+      "replaced_by": "heterocentrotus-mamillatus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Heterocentrotus mamillatus; merged into it."
+    },
+    "sabellastarta-sp": {
+      "replaced_by": "sabellastarte-sp",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Sabellastarte sp.; merged into it."
+    },
+    "ostracion-cubicus": {
+      "replaced_by": "ostracion-cubicum",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Ostracion cubicum under a misspelled name; merged into it."
+    },
+    "parupeneus-cyclostoma": {
+      "replaced_by": "parupeneus-cyclostomus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Parupeneus cyclostomus (the yellow colour phase sold as Yellow Goatfish); merged into it."
     }
   }
 }

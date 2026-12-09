@@ -111,5 +111,25 @@
       "behaviour": "Pacífico com outros peixes e tímido no começo. Os casais ficam juntos, mas adultos da mesma espécie sem par se perseguem. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-collare-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-collare/hero-01-e2ff6600.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Pakistan Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-do-paquistão nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

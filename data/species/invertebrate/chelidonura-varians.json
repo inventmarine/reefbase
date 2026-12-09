@@ -1,0 +1,102 @@
+{
+  "id": "chelidonura-varians",
+  "profile": "curated",
+  "scientific_name": "Chelidonura varians",
+  "authority": "Eliot, 1903",
+  "rank": "species",
+  "family": "Aglajidae",
+  "other_names": [
+    {
+      "name": "Blue Velvet Headshield Slug",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Headshield Sea Slug",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 599344,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Cephalaspidea",
+    "genus": "Chelidonura"
+  },
+  "group": "invertebrate",
+  "subgroup": "nudibranch_slug",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pest_control"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Velvet Nudibranch"
+      ],
+      "summary": "Black headshield slug edged in electric blue that eats acoel flatworms. Useful against a flatworm plague, but it starves once the flatworms are gone.",
+      "description": "Reef keepers buy this slug for one job: it hunts the small rust-red acoel flatworms, often called red planaria, that can carpet rock and sand in a reef tank, and it sucks them up as it ploughs along. Despite its trade name it is not a nudibranch but a headshield slug, a group that tracks prey with sensory hairs along the front edge of the head. In the wild it lives on sandy and muddy bottoms in shallow lagoons and reef areas of the tropical Indo-West Pacific, down to about 30 m. Other Chelidonura headshield slugs are sometimes sold under the same name.",
+      "care": "Best used as a temporary helper in a tank with a flatworm outbreak. Any stable tank of 40 litres or more works, and all specimens are wild-collected. Starvation is what most often goes wrong: it eats only live flatworms, so once they are gone it slowly wastes away unless it is moved to another tank that still has them. Even well fed it does not live long. Screen pump intakes and overflows, keep nitrate low and never use copper; drip-acclimate it slowly. Use one or a few, according to the size of the outbreak.",
+      "feeding": "Eats only live acoel flatworms, which it finds by touch and taste. It will not take prepared food of any kind. A slug that shrinks or slows down has run out of prey.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It moves almost constantly over sand and rock, often half buried. It is a hermaphrodite, and pairs regularly mate and lay eggs in aquariums, but raising the larvae has had little success."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Chelidonura varians"
+      ],
+      "summary": "Lesma-do-mar preta com bordas azul-elétrico que come planárias. Ajuda contra uma praga de planárias, mas morre de fome quando elas acabam.",
+      "description": "Os aquaristas compram esta lesma para uma tarefa só: ela caça as pequenas planárias acelas avermelhadas, chamadas de planárias vermelhas, que podem cobrir rochas e areia num aquário de recife, e as suga enquanto avança. Apesar do nome comercial, não é um nudibrânquio, e sim uma lesma de escudo cefálico, grupo que encontra as presas com pelos sensoriais na borda da frente da cabeça. Na natureza vive em fundos de areia e lama de lagunas rasas e áreas de recife do Indo-Pacífico Ocidental tropical, até cerca de 30 m. Outras lesmas do gênero Chelidonura às vezes são vendidas com o mesmo nome.",
+      "care": "Funciona melhor como ajudante temporária num aquário com surto de planárias. Qualquer aquário estável de 40 litros ou mais serve, e todos os exemplares são coletados na natureza. O problema mais comum é a fome: ela só come planárias vivas, então quando elas acabam a lesma definha aos poucos, a não ser que seja levada para outro aquário que ainda as tenha. Mesmo bem alimentada, vive pouco. Proteja as entradas das bombas e o overflow, mantenha o nitrato baixo e nunca use cobre; faça a aclimatação por gotejamento, devagar. Use uma ou algumas, conforme o tamanho do surto.",
+      "feeding": "Come só planárias acelas vivas, que encontra pelo tato e pelo olfato. Não aceita nenhum tipo de ração. Uma lesma que encolhe ou fica lenta ficou sem presas.",
+      "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Anda quase o tempo todo sobre areia e rocha, muitas vezes meio enterrada. É hermafrodita, e casais acasalam e desovam com frequência no aquário, mas a criação das larvas teve pouco sucesso."
+    }
+  },
+  "media": [
+    {
+      "id": "chelidonura-varians-hero-01",
+      "role": "hero",
+      "file": "media/chelidonura-varians/hero-01-c1e4cc5e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A black headshield slug with blue lines moves over sand.",
+        "pt-BR": "Uma lesma-do-mar preta com linhas azuis se desloca sobre a areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}

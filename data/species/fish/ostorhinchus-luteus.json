@@ -18,6 +18,7 @@
     "central_pacific"
   ],
   "origin_types": [
+    "captive_bred",
     "wild"
   ],
   "tank_requirements": {
@@ -55,16 +56,17 @@
       "schooling",
       "pair_forming",
       "hides"
-    ]
+    ],
+    "reproduction": "breeds_in_captivity"
   },
   "content": {
     "en": {
       "common_names": [
         "Yellow Cardinalfish"
       ],
-      "summary": "Tiny, peaceful cardinalfish of western Pacific lagoons that feeds by day and night; easy on frozen food and best kept in a small group.",
-      "description": "A recently named cardinalfish: it was only described in 1998, by John Randall and Michel Kulbicki, and it stays under about five centimetres. It lives in sheltered, clear lagoons and on seaward reefs from the Philippines east to the Marshall Islands, down to nearly 50 metres, where groups crowd under ledges, into holes and among the spines of sea urchins. Unlike many relatives, which wait for nightfall, it feeds on planktonic crustaceans and small invertebrates both by day and at night. Its small size and calm nature make it a good fit for a peaceful reef tank with small tankmates. As in other cardinalfish, partners pair up for courtship and spawning, and the eggs are brooded in the mouth. It is often confused with the yellowstriped cardinalfish, Ostorhinchus cyanosoma.",
-      "care": "Suits a beginner with a calm reef tank of 100 litres or more, with caves or ledges and only small, peaceful tankmates. Every specimen sold is wild-collected. Keep a small group of four or more; a single fish of this size tends to hide. What goes wrong most often is a tankmate that is large or quick enough to bully it or to swallow it, so leave out large wrasses, dottybacks, hawkfish and anything with a big mouth.",
+      "summary": "Tiny, peaceful cardinalfish that feeds by day and night; captive-bred fish exist, it eats frozen food and is best kept in a small group.",
+      "description": "A recently named cardinalfish: it was only described in 1998, by John Randall and Michel Kulbicki, and it stays under about five centimetres. It lives in sheltered, clear lagoons and on seaward reefs from the Philippines east to the Marshall Islands, down to nearly 50 metres, where groups crowd under ledges, into holes and among the spines of sea urchins. Unlike many relatives, which wait for nightfall, it feeds on planktonic crustaceans and small invertebrates both by day and at night. It was seldom seen in the trade as a wild fish, but captive breeding began in 2017, and its small size and calm nature make it a good fit for a peaceful reef tank with small tankmates. As in other cardinalfish, partners pair up for courtship and spawning, and the eggs are brooded in the mouth. It is often confused with the yellowstriped cardinalfish, Ostorhinchus cyanosoma.",
+      "care": "Suits a beginner with a calm reef tank of 100 litres or more, with caves or ledges and only small, peaceful tankmates. Choose captive-bred fish, which have been produced since 2017 and are used to prepared food; wild fish turn up only now and then. Keep a small group of four or more; a single fish of this size tends to hide. What goes wrong most often is a tankmate that is large or quick enough to bully it or to swallow it, so leave out large wrasses, dottybacks, hawkfish and anything with a big mouth.",
       "feeding": "Eats planktonic crustaceans and small invertebrates. Offer two or three small meals a day of thawed frozen mysis, brine shrimp and finely chopped mixed meaty foods, in pieces small enough for its mouth.",
       "behaviour": "Peaceful and sociable; in the wild it lives in groups. Pairs form for courtship and spawning, and the eggs are then carried in the mouth until they hatch. It spends the day close to cover and rarely strays far from it."
     },
@@ -72,9 +74,9 @@
       "common_names": [
         "Peixe-cardeal-amarelo"
       ],
-      "summary": "Peixe-cardeal minúsculo e pacífico das lagoas do Pacífico ocidental, que come de dia e de noite; aceita congelados e fica melhor em grupo.",
-      "description": "Um peixe-cardeal de nome recente: só foi descrito em 1998, por John Randall e Michel Kulbicki, e não passa de uns cinco centímetros. Vive em lagoas abrigadas de água clara e em recifes externos, das Filipinas às Ilhas Marshall, até quase 50 metros, onde os grupos se amontoam sob saliências, em buracos e entre os espinhos de ouriços-do-mar. Ao contrário de muitos parentes, que esperam a noite, come crustáceos do plâncton e pequenos invertebrados tanto de dia quanto à noite. O tamanho pequeno e o temperamento calmo fazem dele um bom morador de um aquário reef tranquilo, com companheiros pequenos. Como os outros peixes-cardeais, forma casais para o cortejo e a desova, e os ovos são incubados na boca. Costuma ser confundido com o cardeal-de-listras-amarelas, Ostorhinchus cyanosoma.",
-      "care": "Bom para iniciantes, num aquário reef calmo a partir de 100 litros, com tocas ou saliências e só companheiros pequenos e pacíficos. Todos os exemplares à venda são coletados na natureza. Mantenha um pequeno grupo de quatro ou mais; um peixe deste tamanho sozinho tende a se esconder. O erro mais comum é um companheiro grande ou rápido o bastante para persegui-lo ou engoli-lo, por isso deixe de fora bodiões grandes, dottybacks, peixes-falcão e qualquer peixe de boca grande.",
+      "summary": "Peixe-cardeal minúsculo e pacífico que come de dia e de noite; há peixes de cativeiro, aceita congelados e fica melhor em pequeno grupo.",
+      "description": "Um peixe-cardeal de nome recente: só foi descrito em 1998, por John Randall e Michel Kulbicki, e não passa de uns cinco centímetros. Vive em lagoas abrigadas de água clara e em recifes externos, das Filipinas às Ilhas Marshall, até quase 50 metros, onde os grupos se amontoam sob saliências, em buracos e entre os espinhos de ouriços-do-mar. Ao contrário de muitos parentes, que esperam a noite, come crustáceos do plâncton e pequenos invertebrados tanto de dia quanto à noite. Era raro no comércio como peixe selvagem, mas a criação em cativeiro começou em 2017, e o tamanho pequeno e o temperamento calmo fazem dele um bom morador de um aquário reef tranquilo, com companheiros pequenos. Como os outros peixes-cardeais, forma casais para o cortejo e a desova, e os ovos são incubados na boca. Costuma ser confundido com o cardeal-de-listras-amarelas, Ostorhinchus cyanosoma.",
+      "care": "Bom para iniciantes, num aquário reef calmo a partir de 100 litros, com tocas ou saliências e só companheiros pequenos e pacíficos. Prefira peixes criados em cativeiro, produzidos desde 2017 e acostumados a comida preparada; os selvagens aparecem só de vez em quando. Mantenha um pequeno grupo de quatro ou mais; um peixe deste tamanho sozinho tende a se esconder. O erro mais comum é um companheiro grande ou rápido o bastante para persegui-lo ou engoli-lo, por isso deixe de fora bodiões grandes, dottybacks, peixes-falcão e qualquer peixe de boca grande.",
       "feeding": "Come crustáceos do plâncton e pequenos invertebrados. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados, bem picados e descongelados, em pedaços que caibam na boca dele.",
       "behaviour": "Pacífico e sociável; na natureza vive em grupos. Os casais se formam para o cortejo e a desova, e depois os ovos são carregados na boca até a eclosão. Passa o dia perto de um abrigo e raramente se afasta dele."
     }
