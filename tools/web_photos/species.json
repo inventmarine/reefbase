@@ -10679,6 +10679,15 @@
     "devil snail"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "haliotis-asinina",
+   "base": "Haliotis asinina abalone snail",
+   "match": [
+    "asinina",
+    "abalone"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
