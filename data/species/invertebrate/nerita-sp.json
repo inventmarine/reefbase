@@ -94,5 +94,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Costuma ficar parada na linha d'água ou logo acima dela. As fêmeas põem cápsulas de ovos em superfícies duras, mas as neritas não são criadas em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nerita-sp-hero-01",
+      "role": "hero",
+      "file": "media/nerita-sp/hero-01-51bc9996.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A marine nerite with a checkered shell grazes on rock.",
+        "pt-BR": "Uma neritina marinha de concha quadriculada pasta sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

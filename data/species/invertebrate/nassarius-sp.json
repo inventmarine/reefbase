@@ -102,5 +102,25 @@
       "behaviour": "Pacíficos e seguros para corais. Passam a maior parte do tempo enterrados e saem quando sentem cheiro de comida. Costumam pôr ovos no vidro e na rocha, mas os filhotes não são criados em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nassarius-sp-hero-01",
+      "role": "hero",
+      "file": "media/nassarius-sp/hero-01-e5ec6ba6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A Nassarius snail extends its long siphon from beneath a banded shell.",
+        "pt-BR": "Um caramujo Nassarius estende o sifão comprido sob a concha listrada."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
