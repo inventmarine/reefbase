@@ -11065,6 +11065,26 @@
     "teira batfish"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "caracanthus-madagascariensis",
+   "base": "caracanthus madagascariensis madagascar coral croucher",
+   "colour_term": "caracanthus madagascariensis",
+   "match": [
+    "caracanthus madagascariensis",
+    "madagascar coral croucher"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "caracanthus-maculatus",
+   "base": "caracanthus maculatus spotted coral croucher",
+   "colour_term": "caracanthus maculatus",
+   "match": [
+    "caracanthus maculatus",
+    "spotted coral croucher"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
