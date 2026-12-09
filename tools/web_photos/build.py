@@ -36,6 +36,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('species_id'); ap.add_argument('curated')
     ap.add_argument('--query', required=True, help='the Google Images query the "See more" link repeats')
+    ap.add_argument('--source', choices=('google_images', 'wikimedia_commons'), default='google_images')
     ap.add_argument('--filters', default='', help='ordered morph:Label pairs; default: morphs in input order, capitalised')
     ap.add_argument('--exclude-names', help='file of regular expressions; matching photos are dropped')
     ap.add_argument('--retrieved', default=datetime.date.today().isoformat())
@@ -68,6 +69,9 @@ def main():
             'image': r['image'], 'width': r.get('width'), 'height': r.get('height'),
             'page': clean_url(r['page']), 'site': r['site'].strip(), 'title': (r.get('title') or '').strip(),
         })
+        for key in ('credit', 'license', 'license_url'):
+            if r.get(key):
+                photos[-1][key] = r[key]
 
     morphs = list(dict.fromkeys(p['morph'] for p in photos))
     if a.filters:
@@ -88,7 +92,7 @@ def main():
                 ordered.append(buckets[f['id']].pop(0))
 
     os.makedirs(OUT_DIR, exist_ok=True)
-    doc = {'species_id': a.species_id, 'source': 'google_images', 'query': a.query, 'retrieved': a.retrieved,
+    doc = {'species_id': a.species_id, 'source': a.source, 'query': a.query, 'retrieved': a.retrieved,
            'filters': filters, 'photos': ordered}
     with open(os.path.join(OUT_DIR, f'{a.species_id}.json'), 'w') as f:
         json.dump(doc, f, indent=1, ensure_ascii=False); f.write('\n')
