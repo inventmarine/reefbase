@@ -1,0 +1,75 @@
+{
+  "id": "taeniura-lymma",
+  "profile": "curated",
+  "scientific_name": "Taeniura lymma",
+  "authority": "(Fabricius, 1775)",
+  "rank": "species",
+  "family": "Dasyatidae",
+  "worms_aphia_id": 217422,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "genus": "Taeniura"
+  },
+  "group": "fish",
+  "subgroup": "shark_ray",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "red_sea",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Blue Dot Stingray",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1070,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "carnivore"
+    ],
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluespotted Ribbontail Ray"
+      ],
+      "summary": "A venomous Indo-Pacific ray with demanding feeding and space requirements.",
+      "description": "The bluespotted ribbontail ray forages over sandy reef flats and shelters around coral reefs. It uses a venomous tail spine for defence and hunts bottom-dwelling invertebrates and small fish.",
+      "care": "For expert keepers with a mature, purpose-built aquarium of at least 1,070 litres and a broad, unobstructed sand bed; floor area matters more than volume alone. Wild-collected individuals often fail to feed in captivity. The species reaches up to 70 cm total length and 35 cm disc width. Keep singly unless the system is considerably larger, protect the underside from sharp surfaces, and plan all maintenance around the venomous spine.",
+      "feeding": "Offer small pieces of marine shrimp, shellfish and fish on the bottom once daily, adjusting to the individual. A newly acquired ray may need live marine food to start; confirm sustained feeding before acquisition.",
+      "behaviour": "This bottom-dwelling predator rests on sand or under reef shelter and may consume crustaceans, molluscs and small fish. Give it space away from aggressive or fin-nipping tankmates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Raia-de-pintas-azuis"
+      ],
+      "summary": "Raia venenosa do Indo-Pacífico que exige alimentação especializada e amplo espaço.",
+      "description": "A raia-de-pintas-azuis procura alimento em fundos arenosos e se abriga junto aos recifes de coral. Usa um ferrão venenoso na cauda para defesa e caça invertebrados de fundo e peixes pequenos.",
+      "care": "Para aquaristas experientes com aquário maduro e projetado para raias, de pelo menos 1.070 litros e ampla área livre de areia; a área de fundo importa mais que o volume isolado. Animais coletados na natureza muitas vezes não se alimentam em cativeiro. Pode atingir 70 cm de comprimento total e 35 cm de largura de disco. Mantenha uma, a menos que o sistema seja bem maior, proteja a parte inferior de superfícies cortantes e planeje a manutenção considerando o ferrão venenoso.",
+      "feeding": "Ofereça pedaços pequenos de camarão marinho, moluscos e peixe no fundo uma vez ao dia, ajustando ao animal. Uma raia recém-chegada pode precisar inicialmente de alimento marinho vivo; confirme que ela se alimenta de modo consistente antes da aquisição.",
+      "behaviour": "Predadora de fundo, repousa na areia ou sob abrigos do recife e pode consumir crustáceos, moluscos e peixes pequenos. Dê espaço e evite companheiros agressivos ou que mordisquem suas nadadeiras."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
