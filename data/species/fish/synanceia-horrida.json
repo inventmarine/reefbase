@@ -1,0 +1,95 @@
+{
+  "id": "synanceia-horrida",
+  "profile": "curated",
+  "scientific_name": "Synanceia horrida",
+  "authority": "(Linnaeus, 1766)",
+  "rank": "species",
+  "family": "Synanceiidae",
+  "synonyms": [
+    "Scorpaena horrida"
+  ],
+  "other_names": [
+    {
+      "name": "Scorpaena horrida",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 276862,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Synanceia"
+  },
+  "group": "fish",
+  "subgroup": "lionfish",
+  "native_range": [
+    "indo_pacific",
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "species_only"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "burrower",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Estuarine Stonefish"
+      ],
+      "summary": "One of the most venomous fish known. A large ambush predator for experienced keepers with a dedicated, species-only tank.",
+      "description": "Stonefish carry some of the most dangerous fish venoms known, and this species is often named as the most venomous fish of all. A sting from its dorsal spines is extremely painful and can be life-threatening. It lives on coastal reefs and also in estuaries, from India to China, the Philippines, Papua New Guinea and Australia, and it has been reported from Vanuatu. It scoops sand or mud aside with its pectoral fins until the sediment is piled around its body, then lies motionless in the hollow, extremely hard to see, waiting for fish and crustaceans to pass. At night it comes out and often moves onto the reef. It is often confused with the reef stonefish, Synanceia verrucosa.",
+      "care": "Only for experienced keepers who accept the risk of a potentially deadly sting. A fish that can reach 60 cm needs a species-only tank of about 1000 litres with a deep, soft sand bed to dig into, and a tight lid is advised. Every specimen sold is wild-collected. It swallows any fish, shrimp or crab that fits in its mouth. The real danger is to the keeper: it buries itself and stays put, so always locate it before putting a hand in, and work with long tools only. A sting is a medical emergency: soak the area in water as hot as can be tolerated without scalding and get to a hospital at once, where antivenom can be given.",
+      "feeding": "An ambush carnivore of fish and crustaceans. Offer thawed frozen whole fish, krill and chopped seafood on long tongs, moved slowly in front of its head; new fish may need live marine shrimp at first. Large adults need only a few meals a week, so do not overfeed.",
+      "behaviour": "Solitary and almost motionless by day, more active at night. It waits for prey rather than chasing it and ignores fish too large to swallow. It does not move away when approached, so accidental contact is the main risk."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-pedra estuarino"
+      ],
+      "summary": "Um dos peixes mais venenosos que se conhecem. Predador grande de emboscada para aquaristas experientes, em aquário só para ele.",
+      "description": "Os peixes-pedra têm alguns dos venenos de peixe mais perigosos que se conhecem, e esta espécie é muitas vezes citada como o peixe mais venenoso de todos. A ferroada dos espinhos dorsais é extremamente dolorosa e pode pôr a vida em risco. Vive em recifes costeiros e também em estuários, da Índia à China, às Filipinas, a Papua-Nova Guiné e à Austrália, e já foi registrado em Vanuatu. Ele afasta a areia ou a lama com as nadadeiras peitorais até o sedimento se acumular em volta do corpo e fica imóvel na cova, quase impossível de ver, esperando peixes e crustáceos passarem. À noite sai e muitas vezes sobe para o recife. É muito confundido com o peixe-pedra de recife, Synanceia verrucosa.",
+      "care": "Só para aquaristas experientes que aceitam o risco de uma ferroada potencialmente mortal. Um peixe que pode chegar a 60 cm precisa de um aquário só para ele, de uns 1000 litros, com uma camada funda de areia fina para cavar, e uma tampa bem ajustada é recomendada. Todos os exemplares à venda são selvagens. Engole qualquer peixe, camarão ou caranguejo que caiba na boca. O perigo real é para o aquarista: ele se enterra e não sai do lugar, então localize-o sempre antes de pôr a mão na água e trabalhe só com ferramentas longas. Uma ferroada é emergência médica: mergulhe o local em água tão quente quanto se possa suportar, sem queimar, e vá imediatamente a um hospital, onde pode ser aplicado o soro antiveneno.",
+      "feeding": "Carnívoro de emboscada que come peixes e crustáceos. Ofereça peixinhos inteiros, krill e frutos do mar picados, congelados e descongelados, numa pinça longa, movendo devagar na frente da cabeça; recém-chegados podem precisar de camarões marinhos vivos no início. Adultos grandes precisam de poucas refeições por semana, então não exagere.",
+      "behaviour": "Solitário e quase imóvel de dia, mais ativo à noite. Espera a presa em vez de persegui-la e ignora peixes grandes demais para engolir. Não se afasta quando alguém chega perto, então o contato acidental é o maior risco."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

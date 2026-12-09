@@ -1,0 +1,115 @@
+{
+  "id": "leptoseris-foliosa",
+  "profile": "curated",
+  "scientific_name": "Leptoseris foliosa",
+  "authority": "Dinesen, 1980",
+  "rank": "species",
+  "family": "Agariciidae",
+  "worms_aphia_id": 207286,
+  "other_names": [
+    {
+      "name": "Wrinkle Leptoseris",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Leptoseris"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "plating",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leptoseris foliosa"
+      ],
+      "summary": "Indo-Pacific Leptoseris that grows as thin, folded plates and tiers on reef walls. Prefers shade, steady water and moderate to strong flow.",
+      "description": "Leptoseris foliosa is a wall coral. On the reef it grows mostly on vertical or overhanging faces, laying down thin plates that either encrust the rock or stand out in whorls and tiers. It was described in 1980 in a revision of the genus Leptoseris and is known from the Red Sea, the Seychelles, Aldabra and the Chagos to Australia, including the northern Great Barrier Reef. It is an uncommon coral in the wild and appears in the trade only now and then. Like the rest of its genus it hosts symbiotic algae and lives in places where light is dim. It is confused with Leptoseris mycetoseroides and with Pachyseris inattesa.",
+      "care": "For keepers with a mature, stable reef tank of 100 litres or more and some experience with stony corals. Every specimen sold is wild-collected. Place it in a shaded part of the rockwork, low or in the middle, around 50 to 150 PAR; a vertical or sloping position mimics its natural place on reef walls. Give it moderate to strong, changing flow so detritus does not settle on the plates. Keep calcium, alkalinity and magnesium steady. Its short tentacles can sting at night, so leave about 10 cm to its neighbours. The thing that most often goes wrong is too much light after import, which bleaches the plates; start it in shade and move it only if it keeps its colour.",
+      "feeding": "Most of its energy comes from its symbiotic algae. A fine coral food or other small food in the evening, when the tentacles are extended, is a useful extra but not required.",
+      "behaviour": "Semi-aggressive at close range: short tentacles, mostly extended at night, sting corals that touch it. The colony grows as thin plates and can be propagated by snapping off pieces of a plate edge.",
+      "colour": "Cream, tan or brown plates, sometimes greenish; Red Sea colonies are often pale."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Leptoseris foliosa"
+      ],
+      "summary": "Leptoseris do Indo-Pacífico que cresce em placas finas, dobradas e em camadas, em paredes de recife. Prefere sombra, água estável e fluxo moderado a forte.",
+      "description": "A Leptoseris foliosa é um coral de parede. No recife cresce sobretudo em faces verticais ou sob saliências, formando placas finas que incrustam a rocha ou se projetam em espirais e camadas. Foi descrita em 1980, numa revisão do gênero Leptoseris, e é conhecida do Mar Vermelho, das Seychelles, de Aldabra e de Chagos até a Austrália, incluindo o norte da Grande Barreira de Corais. É pouco comum na natureza e só aparece no comércio de vez em quando. Como o resto do gênero, abriga algas simbiontes e vive em lugares de pouca luz. É confundida com a Leptoseris mycetoseroides e com a Pachyseris inattesa.",
+      "care": "Para quem tem aquário marinho maduro e estável a partir de 100 litros e alguma experiência com corais duros. Todo exemplar à venda é coletado na natureza. Coloque numa parte sombreada da rocha, embaixo ou no meio, entre 50 e 150 de PAR; uma posição vertical ou inclinada imita o lugar dela nas paredes do recife. Dê fluxo moderado a forte e variado, para que detritos não se acumulem nas placas. Mantenha cálcio, alcalinidade e magnésio estáveis. Os tentáculos curtos podem queimar à noite, então deixe cerca de 10 cm até os vizinhos. O erro mais comum é luz demais depois da importação, que desbota as placas; comece na sombra e só mude de lugar se ela mantiver a cor.",
+      "feeding": "A maior parte da energia vem das algas simbiontes. Um alimento fino para corais ou outro alimento pequeno ao entardecer, com os tentáculos estendidos, é um complemento útil, mas não obrigatório.",
+      "behaviour": "Semiagressiva a curta distância: os tentáculos curtos, estendidos sobretudo à noite, queimam os corais que encostam nela. A colônia cresce em placas finas e pode ser propagada quebrando pedaços da borda de uma placa.",
+      "colour": "Placas creme, bege ou marrons, às vezes esverdeadas; colônias do Mar Vermelho costumam ser claras."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

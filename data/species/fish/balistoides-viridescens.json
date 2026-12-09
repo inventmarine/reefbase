@@ -1,0 +1,115 @@
+{
+  "id": "balistoides-viridescens",
+  "profile": "curated",
+  "scientific_name": "Balistoides viridescens",
+  "authority": "(Bloch & Schneider, 1801)",
+  "worms_aphia_id": 219875,
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Giant Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Moustache Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Titan Trigger",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Balistoides"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 2500,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Titan Triggerfish"
+      ],
+      "summary": "The largest triggerfish, known to divers for charging anyone near its nest. Only public-aquarium-sized systems can house an adult.",
+      "description": "FishBase lists it as the largest of all triggerfish, and divers know it as the reef fish most likely to attack them: nest-guarding females charge and bite swimmers who stray over their nest, even unprovoked. Dive guides teach that the guarded zone widens upward like a cone, so the safe escape is to swim away sideways rather than towards the surface. On the reef it plays a useful part, eating sea urchins and, as television footage has shown, crown-of-thorns starfish, alongside crabs, molluscs, tube worms and coral. Adults live alone or in pairs on the slopes of lagoons and seaward reefs across the Indo-Pacific and the Red Sea, while juveniles shelter around branching coral and rubble in shallow sandy places. Small juveniles turn up in the aquarium trade now and then, but the species is rarely kept because of its size and strength. It is sometimes confused with the yellowmargin triggerfish, Pseudobalistes flavimarginatus.",
+      "care": "Not a fish for home aquariums. A juvenile grows into a heavy-bodied fish that needs a system of several thousand litres, such as a public aquarium or a very large fish-only tank of at least 2500 litres with a long open swimming area, a deep sand bed and rock fixed in place. Every fish sold is wild-collected. What most often goes wrong is buying a cute juvenile with no plan for the adult: it outgrows ordinary tanks within a few years and few public aquariums accept donated fish. Keep it alone or with very large, tough fish. It eats invertebrates and small fish, breaks corals, and bites hard enough to injure a keeper, so work in its tank with care.",
+      "feeding": "Eats any meaty food. Give whole shell-on shrimp, clams and mussels in the shell, squid, krill and large marine pellets, once or twice a day for adults and more often for juveniles. Hard-shelled foods keep its teeth worn down.",
+      "behaviour": "Solitary and very aggressive to other triggerfish and to anything it sees as a rival. It digs and moves rubble and sand constantly and can shift surprisingly large rocks. In the wild, pairs nest on sand, and the female guards the eggs fiercely. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Titan trigger"
+      ],
+      "summary": "O maior dos peixes-porco, famoso entre mergulhadores por atacar quem chega perto do ninho. Só sistemas do porte de aquário público comportam um adulto.",
+      "description": "O FishBase o aponta como o maior de todos os peixes-porco, e os mergulhadores o conhecem como o peixe de recife que mais costuma atacá-los: fêmeas que guardam o ninho investem e mordem quem passa por cima dele, mesmo sem provocação. Guias de mergulho ensinam que a área defendida se abre para cima como um cone, então a fuga segura é nadar para o lado, e não em direção à superfície. No recife tem um papel útil: come ouriços e, como já mostraram filmagens de televisão, estrelas-coroa-de-espinhos, além de caranguejos, moluscos, vermes tubícolas e coral. Os adultos vivem sozinhos ou em casais nas encostas de lagunas e recifes externos do Indo-Pacífico e do Mar Vermelho, enquanto os jovens se abrigam entre corais ramificados e cascalho em locais rasos de areia. Filhotes aparecem de vez em quando no comércio, mas a espécie é pouco mantida por causa do tamanho e da força. Às vezes é confundido com o peixe-porco de margem amarela, Pseudobalistes flavimarginatus.",
+      "care": "Não é peixe para aquário doméstico. Um filhote vira um peixe pesado que precisa de um sistema de vários milhares de litros, como um aquário público ou um aquário muito grande só de peixes, de pelo menos 2500 litros, com uma longa área livre para nadar, areia funda e rochas fixadas. Todos os exemplares vendidos são selvagens. O erro mais comum é comprar um filhote bonitinho sem plano para o adulto: em poucos anos ele não cabe em aquários comuns, e poucos aquários públicos aceitam doações. Mantenha sozinho ou com peixes muito grandes e resistentes. Come invertebrados e peixes pequenos, quebra corais e morde forte o bastante para ferir quem cuida dele, então trabalhe no aquário com cuidado.",
+      "feeding": "Come qualquer alimento carnoso. Ofereça camarão inteiro com casca, mariscos e mexilhões na concha, lula, krill e ração marinha em grânulos grandes, uma ou duas vezes ao dia para adultos e com mais frequência para jovens. Alimentos com casca dura mantêm os dentes desgastados.",
+      "behaviour": "Solitário e muito agressivo com outros peixes-porco e com qualquer peixe que veja como rival. Cava e move cascalho e areia o tempo todo e consegue deslocar rochas surpreendentemente grandes. Na natureza, os casais fazem o ninho na areia, e a fêmea guarda os ovos com ferocidade. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

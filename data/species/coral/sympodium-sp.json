@@ -1,0 +1,109 @@
+{
+  "id": "sympodium-sp",
+  "profile": "curated",
+  "scientific_name": "Sympodium sp.",
+  "authority": "Ehrenberg, 1834",
+  "rank": "genus",
+  "family": "Xeniidae",
+  "worms_aphia_id": 204328,
+  "other_names": [
+    {
+      "name": "Blue Sympodium",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue Sympodium Polyp",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sympodium"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "blue",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "none"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "colonial_polyps",
+      "mat"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sympodium",
+        "Blue Sympodium"
+      ],
+      "summary": "Xeniid soft coral that spreads as a low crust of feathery, non-pulsing polyps. Kept mainly for its blue colonies; peaceful but slow to settle.",
+      "description": "A soft coral from a genus that scientists have only recently begun to sort out: of the ten species WoRMS lists, eight were described in 2021 or later. The first, Sympodium caeruleum, was named by Ehrenberg in 1834, and others are known from Madagascar, South Africa and southern Japan. It belongs to the same family as Xenia and Anthelia and, like them, lives mainly on the sugars made by the algae in its tissue. Unlike pulsing Xenia, its polyps stay still, and they rise from a thin crust that creeps over the rock instead of from a tall stalk. Reef keepers want it for its blue colonies, which turn up in the trade only from time to time. It is confused with Anthelia, Xenia and Cespitularia.",
+      "care": "For keepers with a stable reef tank of 60 litres or more. Most colonies on sale are wild-collected, and like other xeniids they can take a while to recover from shipping; a colony that has kept its polyps open for a week or two has usually settled. Moderate light, around 50 to 150 PAR, and moderate flow that sways the polyps without flattening them suit it. It has no sting and grows more slowly than Xenia, but it still creeps over rock, so leave about 10 cm of clear space or give it its own rock. What most often goes wrong is a colony that shrinks and keeps its polyps closed after a sudden change in water quality or a move, so keep conditions steady and place it once.",
+      "feeding": "It lives mainly from light and needs no target feeding. A fine filter-feeder food once a week is optional. Xeniids in general do better in a tank with some nitrate and phosphate than in one stripped of nutrients.",
+      "behaviour": "Peaceful, with no sweeper tentacles. Its polyps do not pulse. The colony grows by extending its encrusting base over the rock, and it is propagated by cutting off a piece of the crust with its polyps and letting it attach to rubble.",
+      "colour": "Rich blue polyp centres and stalks with jade-green pinnules along the tentacles."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sympodium"
+      ],
+      "summary": "Coral mole da família da xênia que se espalha como uma crosta baixa de pólipos plumosos que não pulsam. Procurado pelas colônias azuis.",
+      "description": "Um coral mole de um gênero que os cientistas só começaram a organizar há pouco tempo: das dez espécies listadas no WoRMS, oito foram descritas a partir de 2021. A primeira, Sympodium caeruleum, foi descrita por Ehrenberg em 1834, e outras são conhecidas de Madagascar, da África do Sul e do sul do Japão. Pertence à mesma família da xênia e da Anthelia e, como elas, vive principalmente dos açúcares produzidos pelas algas dos seus tecidos. Ao contrário da xênia pulsante, os pólipos ficam parados e saem de uma crosta fina que avança sobre a rocha, e não de um tronco alto. Os aquaristas o procuram pelas colônias azuis, que aparecem no comércio só de vez em quando. É confundido com Anthelia, xênia e Cespitularia.",
+      "care": "Para quem tem um aquário de recife estável a partir de 60 litros. A maioria das colônias à venda é coletada na natureza e, como outros corais da família da xênia, pode demorar a se recuperar do transporte; uma colônia que mantém os pólipos abertos por uma ou duas semanas costuma estar adaptada. Iluminação moderada, entre 50 e 150 de PAR, e fluxo moderado, que balance os pólipos sem deitá-los, são o ideal. Não queima os vizinhos e cresce mais devagar que a xênia, mas avança sobre a rocha, então deixe uns 10 cm livres ou dê a ele uma rocha só sua. O problema mais comum é a colônia encolher e manter os pólipos fechados depois de uma mudança brusca na água ou de uma troca de lugar; mantenha os parâmetros estáveis e escolha o lugar de uma vez.",
+      "feeding": "Vive principalmente da luz e não precisa de alimentação alvo. Um alimento fino para filtradores uma vez por semana é opcional. Em geral, os corais da família da xênia vão melhor num aquário com um pouco de nitrato e fosfato do que num aquário zerado.",
+      "behaviour": "Pacífico e sem tentáculos varredores. Os pólipos não pulsam. A colônia cresce estendendo a base incrustante sobre a rocha e é propagada cortando um pedaço da crosta com os pólipos e deixando que se fixe num cascalho.",
+      "colour": "Centro dos pólipos e troncos em azul intenso, com as pínulas dos tentáculos em verde-jade."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
