@@ -85,5 +85,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Fixa-se onde o fluxo o agrada e fica ali com os tentáculos abertos. Peixes que beliscam espanadores também beliscam os tentáculos dele. Não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "colochirus-robustus-hero-01",
+      "role": "hero",
+      "file": "media/colochirus-robustus/hero-01-bad0076e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow Sea Cucumber on reef rock with feeding tentacles extended.",
+        "pt-BR": "Pepino-do-mar-amarelo sobre rocha marinha, com tentáculos de alimentação estendidos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
