@@ -1,0 +1,104 @@
+{
+  "id": "lutjanus-kasmira",
+  "profile": "curated",
+  "scientific_name": "Lutjanus kasmira",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Lutjanidae",
+  "worms_aphia_id": 218482,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lutjanus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 700,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluestripe Snapper"
+      ],
+      "summary": "A reef snapper that gathers in schools by day and hunts small animals after dark.",
+      "description": "The bluestripe snapper gathers around reef structures during the day and disperses to feed after dark. Juveniles can use seagrass beds near patch reefs, while adults occupy lagoons and outer reefs. It has been introduced to Hawaii, outside its native range. It may be confused with Lutjanus quinquelineatus.",
+      "care": "An experienced keeper should provide at least 700 litres, with open swimming room and secure rockwork forming shelters. Specimens in the aquarium trade are wild-collected. Keep one in a home system; a group needs substantially more space. The principal risk is predation on small fish and ornamental crustaceans. Use a covered aquarium and robust filtration.",
+      "feeding": "Offer a varied marine meaty diet, including chopped shrimp, fish and suitable frozen preparations, once or twice daily. Cut portions to suit the fish and avoid overfeeding.",
+      "behaviour": "This snapper forms aggregations in nature. In an aquarium, choose robust companions too large to swallow and monitor interactions, especially in a confined tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cioba-de-listras-azuis"
+      ],
+      "summary": "Um pargo de recife que se reúne em cardumes durante o dia e caça pequenos animais ao anoitecer.",
+      "description": "A cioba-de-listras-azuis se reúne perto de estruturas do recife durante o dia e se dispersa para procurar alimento à noite. Os jovens podem usar pradarias marinhas próximas aos recifes, enquanto os adultos vivem em lagoas e recifes externos. Foi introduzida no Havaí, fora da sua área nativa. Pode ser confundida com Lutjanus quinquelineatus.",
+      "care": "Indicada a aquaristas experientes, precisa de pelo menos 700 litros, espaço livre para nadar e rochas firmes formando abrigos. Os exemplares do comércio são coletados na natureza. Mantenha um no aquário doméstico; um grupo precisa de muito mais espaço. O principal risco é a predação de peixes pequenos e crustáceos ornamentais. Use tampa e filtragem robusta.",
+      "feeding": "Ofereça uma dieta variada de origem marinha, com camarão e peixe picados e congelados apropriados, uma ou duas vezes ao dia. Ajuste o tamanho das porções e evite excessos.",
+      "behaviour": "Na natureza vive em agregações. No aquário, escolha companheiros resistentes e grandes demais para serem engolidos e observe as interações, sobretudo em espaço limitado."
+    }
+  },
+  "other_names": [
+    {
+      "name": "Blue Line Snapper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blueline Snapper",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "lutjanus-kasmira-hero-01",
+      "role": "hero",
+      "file": "media/lutjanus-kasmira/hero-01-1776aa34.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bluestripe snapper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Cioba-de-listras-azuis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

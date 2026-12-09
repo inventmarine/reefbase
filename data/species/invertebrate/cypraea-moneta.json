@@ -106,6 +106,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Ativa principalmente à noite; de dia fica sob rochas ou cascalho. Várias convivem bem."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "cypraea-moneta-hero-01",
+      "role": "hero",
+      "file": "media/cypraea-moneta/hero-01-ddd547a5.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A money cowrie with a yellow shell and patterned mantle crawls over rock.",
+        "pt-BR": "Um búzio-moeda de concha amarela e manto estampado rasteja sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

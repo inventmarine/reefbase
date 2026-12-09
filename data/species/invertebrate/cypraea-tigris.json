@@ -94,6 +94,25 @@
       "behaviour": "Pacífica com peixes e crustáceos. Esconde-se de dia e circula à noite. Adultas podem comer corais moles, esponjas, anêmonas e animais que vivem em tubos, e derrubar frags. Não há registro de reprodução em aquário."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "cypraea-tigris-hero-01",
+      "role": "hero",
+      "file": "media/cypraea-tigris/hero-01-e329eb8d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A tiger cowrie with dark spots on its pale shell rests on reef rock.",
+        "pt-BR": "Um búzio-tigre de concha clara com pintas escuras repousa sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

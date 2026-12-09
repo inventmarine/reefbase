@@ -1,0 +1,84 @@
+{
+  "id": "paraplesiops-meleagris",
+  "profile": "curated",
+  "scientific_name": "Paraplesiops meleagris",
+  "authority": "(Peters, 1869)",
+  "rank": "species",
+  "family": "Plesiopidae",
+  "worms_aphia_id": 282087,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Paraplesiops"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ],
+    "water": {
+      "temp_c": {
+        "min": 16,
+        "max": 21
+      }
+    }
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 33,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Southern Blue Devil"
+      ],
+      "summary": "A temperate Australian reef fish that lives around caves and needs a cool, spacious marine system.",
+      "description": "The southern blue devil lives on the temperate reefs of southern Australia, usually around a particular cave or overhang. Adults can remain associated with a site for years. It may be confused with Paraplesiops sinclairi.",
+      "care": "For experienced keepers with a cooled marine aquarium of at least 680 litres and secure caves. Specimens sold for aquariums are wild-collected. Keep one unless a known pair has a substantially larger system. The key challenge is maintaining a cool, stable temperature rather than standard tropical reef conditions. Small fish and crustaceans can be eaten.",
+      "feeding": "Offer a varied diet of marine shrimp, chopped fish and suitable frozen carnivore foods. A newly introduced fish may need live marine food initially; feed appropriate portions several times a week.",
+      "behaviour": "Wild fish are often found as breeding pairs around a shelter. In an aquarium allow space for retreat and choose large, calm companions that cannot be swallowed. In nature the male guards eggs laid on a hard surface."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Diabo-azul-do-sul"
+      ],
+      "summary": "Peixe de recifes temperados da Austrália que vive perto de cavernas e precisa de um sistema marinho fresco e espaçoso.",
+      "description": "O diabo-azul-do-sul vive nos recifes temperados do sul da Austrália, geralmente junto a uma caverna ou saliência específica. Os adultos podem permanecer associados a um local por anos. Pode ser confundido com Paraplesiops sinclairi.",
+      "care": "Para aquaristas experientes, em aquário marinho refrigerado de pelo menos 680 litros, com cavernas firmes. Os exemplares vendidos para aquário são coletados na natureza. Mantenha um, a menos que um casal conhecido disponha de um sistema bem maior. O principal desafio é manter temperatura fresca e estável, diferente da usada no reef tropical. Peixes pequenos e crustáceos podem ser comidos.",
+      "feeding": "Ofereça dieta variada de camarão marinho, peixe picado e congelados para carnívoros. Um peixe recém-chegado pode precisar de alimento marinho vivo no início; dê porções adequadas algumas vezes por semana.",
+      "behaviour": "Na natureza, muitas vezes vive em casais reprodutores junto a um abrigo. No aquário, deixe espaço para se recolher e escolha companheiros grandes e tranquilos, que não possam ser engolidos. Na natureza, o macho guarda os ovos depositados numa superfície firme."
+    }
+  },
+  "other_names": [
+    {
+      "name": "Western Blue Devil",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
