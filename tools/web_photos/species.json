@@ -8418,14 +8418,415 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "gramma-melacara",
-   "base": "Gramma melacara basslet",
-   "colour_term": "melacara basslet",
+   "id": "canthigaster-bennetti",
+   "base": "Canthigaster bennetti toby",
+   "colour_term": "canthigaster bennetti",
    "match": [
-    "melacara",
-    "blackcap basslet",
-    "black cap basslet",
-    "blackcap gramma"
+    "bennetti",
+    "bennett"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-callisterna",
+   "base": "Canthigaster callisterna clown toby",
+   "colour_term": "canthigaster callisterna",
+   "match": [
+    "callisterna",
+    "clown toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-coronata",
+   "base": "Canthigaster coronata crowned toby",
+   "colour_term": "canthigaster coronata",
+   "match": [
+    "coronata",
+    "crowned",
+    "saddle puffer",
+    "saddled toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-janthinoptera",
+   "base": "Canthigaster janthinoptera honeycomb toby",
+   "colour_term": "canthigaster janthinoptera",
+   "match": [
+    "janthinoptera",
+    "honeycomb toby",
+    "honeycomb puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-margaritata",
+   "base": "Canthigaster margaritata pearl toby",
+   "colour_term": "canthigaster margaritata",
+   "match": [
+    "margaritata",
+    "pearl toby",
+    "red sea toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-papuan",
+   "base": "Canthigaster papua toby",
+   "colour_term": "canthigaster papua",
+   "match": [
+    "papua",
+    "false eye",
+    "false-eye",
+    "papuan toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-punctatissima",
+   "base": "Canthigaster punctatissima sharpnose puffer",
+   "colour_term": "canthigaster punctatissima",
+   "match": [
+    "punctatissima",
+    "spotted sharpnose"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-solandri",
+   "base": "Canthigaster solandri toby",
+   "colour_term": "canthigaster solandri",
+   "match": [
+    "solandri",
+    "spotted sharpnose",
+    "blue spotted puffer",
+    "blue-spotted"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-valentini",
+   "base": "Canthigaster valentini saddled puffer",
+   "colour_term": "canthigaster valentini",
+   "match": [
+    "valentini",
+    "valentinni",
+    "saddled puffer",
+    "black saddled"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-catenata",
+   "base": "Echidna catenata chain moray",
+   "colour_term": "echidna catenata",
+   "match": [
+    "catenata",
+    "chain moray",
+    "chain eel",
+    "chainlink"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-nebulosa",
+   "base": "Echidna nebulosa snowflake moray",
+   "colour_term": "echidna nebulosa",
+   "match": [
+    "nebulosa",
+    "snowflake",
+    "starry moray",
+    "clouded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-polyzona",
+   "base": "Echidna polyzona barred moray",
+   "colour_term": "echidna polyzona",
+   "match": [
+    "polyzona",
+    "barred moray",
+    "banded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "echidna-xanthospilos",
+   "base": "Echidna xanthospilos moray",
+   "colour_term": "echidna xanthospilos",
+   "match": [
+    "xanthospilos",
+    "skeletor"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "enchelycore-pardalis",
+   "base": "Enchelycore pardalis dragon moray",
+   "colour_term": "enchelycore pardalis",
+   "match": [
+    "pardalis",
+    "dragon moray",
+    "dragon eel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnomuraena-zebra",
+   "base": "Gymnomuraena zebra zebra moray",
+   "colour_term": "gymnomuraena zebra",
+   "match": [
+    "gymnomuraena",
+    "zebra moray",
+    "zebra eel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "muraena-lentiginosa",
+   "base": "Muraena lentiginosa jewel moray",
+   "colour_term": "muraena lentiginosa",
+   "match": [
+    "lentiginosa",
+    "jewel moray",
+    "jeweled moray",
+    "jewelled moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pseudechidna-brummeri",
+   "base": "Pseudechidna brummeri white ribbon eel",
+   "colour_term": "pseudechidna brummeri",
+   "match": [
+    "brummeri",
+    "white ribbon",
+    "ghost eel",
+    "ghost moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinomuraena-quaesita",
+   "base": "Rhinomuraena quaesita ribbon eel",
+   "colour_term": "rhinomuraena quaesita",
+   "match": [
+    "quaesita",
+    "ribbon eel",
+    "ribbon moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "taenioconger-hassi",
+   "base": "Heteroconger hassi spotted garden eel",
+   "colour_term": "heteroconger hassi",
+   "match": [
+    "hassi",
+    "garden eel"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-enigmaticus",
+   "base": "Gymnothorax enigmaticus moray",
+   "colour_term": "gymnothorax enigmaticus",
+   "match": [
+    "enigmaticus",
+    "enigmatic moray",
+    "banded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-favagineus",
+   "base": "Gymnothorax favagineus laced moray",
+   "colour_term": "gymnothorax favagineus",
+   "match": [
+    "favagineus",
+    "laced moray",
+    "tessellate",
+    "tessalata",
+    "honeycomb moray",
+    "leopard moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-fimbriatus",
+   "base": "Gymnothorax fimbriatus fimbriated moray",
+   "colour_term": "gymnothorax fimbriatus",
+   "match": [
+    "fimbriatus",
+    "fimbriated"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-flavimarginatus",
+   "base": "Gymnothorax flavimarginatus yellow-edged moray",
+   "colour_term": "gymnothorax flavimarginatus",
+   "match": [
+    "flavimarginatus",
+    "yellow-edged",
+    "yellow edged",
+    "yellowmargin",
+    "yellow margin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-funebris",
+   "base": "Gymnothorax funebris green moray",
+   "colour_term": "gymnothorax funebris",
+   "match": [
+    "funebris",
+    "green moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-melatremus",
+   "base": "Gymnothorax melatremus dwarf moray",
+   "colour_term": "gymnothorax melatremus",
+   "match": [
+    "melatremus",
+    "dwarf moray",
+    "golden dwarf"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-meleagris",
+   "base": "Gymnothorax meleagris whitemouth moray",
+   "colour_term": "gymnothorax meleagris",
+   "match": [
+    "meleagris",
+    "whitemouth",
+    "white mouth",
+    "comet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-miliaris",
+   "base": "Gymnothorax miliaris goldentail moray",
+   "colour_term": "gymnothorax miliaris",
+   "match": [
+    "miliaris",
+    "goldentail",
+    "golden tail",
+    "banana eel",
+    "banana moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-pseudothyrsoideus",
+   "base": "Gymnothorax pseudothyrsoideus moray",
+   "colour_term": "gymnothorax pseudothyrsoideus",
+   "match": [
+    "pseudothyrsoideus",
+    "highfin moray",
+    "high fin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-saxicola",
+   "base": "Gymnothorax saxicola honeycomb moray",
+   "colour_term": "gymnothorax saxicola",
+   "match": [
+    "saxicola",
+    "black edge",
+    "blackedge",
+    "ocellated moray",
+    "honeycomb moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siderea-thysoidea",
+   "base": "Gymnothorax thyrsoideus white-eyed moray",
+   "colour_term": "gymnothorax thyrsoideus",
+   "match": [
+    "thyrsoide",
+    "thysoide",
+    "white-eyed",
+    "white eyed",
+    "greyface",
+    "grey face"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-carmabi",
+   "base": "Liopropoma carmabi basslet",
+   "colour_term": "carmabi basslet",
+   "match": [
+    "carmabi",
+    "candy basslet",
+    "candy bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-mitratum",
+   "base": "Liopropoma mitratum basslet",
+   "colour_term": "mitratum basslet",
+   "match": [
+    "mitratum",
+    "headband perchlet",
+    "pinstriped basslet",
+    "yellowtail reef basslet",
+    "mitratum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-mowbrayi",
+   "base": "Liopropoma mowbrayi basslet",
+   "colour_term": "mowbrayi basslet",
+   "match": [
+    "mowbrayi",
+    "cave basslet",
+    "mowbray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-rubre",
+   "base": "Liopropoma rubre basslet",
+   "colour_term": "rubre basslet",
+   "match": [
+    "rubre",
+    "swissguard",
+    "peppermint bass",
+    "peppermint basslet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-swalesi",
+   "base": "Liopropoma swalesi basslet",
+   "colour_term": "swalesi basslet",
+   "match": [
+    "swalesi",
+    "swales",
+    "swissguard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-flavissimus",
+   "base": "Assessor flavissimus assessor",
+   "colour_term": "flavissimus assessor",
+   "match": [
+    "flavissimus",
+    "yellow assessor",
+    "yellow devilfish"
    ],
    "filters": "standard:Standard"
   },
@@ -8452,13 +8853,14 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "assessor-flavissimus",
-   "base": "Assessor flavissimus assessor",
-   "colour_term": "flavissimus assessor",
+   "id": "gramma-melacara",
+   "base": "Gramma melacara basslet",
+   "colour_term": "melacara basslet",
    "match": [
-    "flavissimus",
-    "yellow assessor",
-    "yellow devilfish"
+    "melacara",
+    "blackcap basslet",
+    "black cap basslet",
+    "blackcap gramma"
    ],
    "filters": "standard:Standard"
   }
