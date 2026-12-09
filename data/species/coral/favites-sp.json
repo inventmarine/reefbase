@@ -136,5 +136,25 @@
       "colour": "Coralitos angulosos com paredes e centros contrastantes: paredes verdes, marrons, vermelhas ou roxas com centros verdes, amarelos ou vermelhos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "favites-sp-hero-01",
+      "role": "hero",
+      "file": "media/favites-sp/hero-01-43c53587.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A domed Favites coral with brown walls and green centers in a reef aquarium.",
+        "pt-BR": "Uma colônia de Favites em forma de cúpula, com paredes marrons e centros verdes, em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
