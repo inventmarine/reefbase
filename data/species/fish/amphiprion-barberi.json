@@ -105,5 +105,25 @@
       "behaviour": "Os grupos seguem o tamanho: o maior peixe é a fêmea, o segundo o macho reprodutor e os demais são machos menores que não reproduzem. Se a fêmea morre, o macho reprodutor muda de sexo e ocupa o lugar dela. É territorial e não tolera outros palhaços. Os casais desovam na rocha ao lado da hospedeira e o macho cuida dos ovos; em aquário, os casais desovam mesmo sem anêmona."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "amphiprion-barberi-hero-01",
+      "role": "hero",
+      "file": "media/amphiprion-barberi/hero-01-dcb835f4.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Barberi Clownfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Palhaço barberi nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

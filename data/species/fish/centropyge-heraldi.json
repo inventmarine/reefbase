@@ -113,5 +113,25 @@
       "behaviour": "Ousado e agitado, vai e volta entre as rochas e a água aberta. É agressivo com outros anjos anões e com peixes amarelos ou de formato parecido que vê como rivais, e dois machos brigam. Na natureza vive em pequenos haréns; se o macho some, uma fêmea muda de sexo e assume o lugar dele."
     }
   },
+  "media": [
+    {
+      "id": "centropyge-heraldi-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-heraldi/hero-01-2ec2de11.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Heraldi Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo heraldi nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

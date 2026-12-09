@@ -1,0 +1,104 @@
+{
+  "id": "pusiostoma-mendicaria",
+  "profile": "curated",
+  "scientific_name": "Engina mendicaria",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Pisaniidae",
+  "synonyms": [
+    "Pusiostoma mendicaria"
+  ],
+  "other_names": [
+    {
+      "name": "Bumblebee Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Striped Engina",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pusiostoma mendicaria",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 212164,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Neogastropoda",
+    "genus": "Engina"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 2,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bumble Bee Snail"
+      ],
+      "summary": "Tiny Indo-Pacific snail sold for clean-up crews that is a predator and scavenger, not an algae eater. It can attack other small snails.",
+      "description": "The bumble bee name comes from its shell pattern, but the fact that matters to a reef keeper is what it eats: unlike the turbo, trochus and nerite snails it is often sold with, this little snail is a carnivore. It belongs to the Pisaniidae, a family of predatory whelk relatives, and is still sold under the older name Pusiostoma mendicaria. In the wild it lives on rocky shores and rubble from the Red Sea and East Africa across the tropical Indo-Pacific to northern Australia, mostly hidden under rocks by day and active at night. In aquariums it scavenges leftover food and hunts small worms, and keepers report it attacking other snails, including small members of the clean-up crew. Some reefers add it in the hope that it will control vermetid snails or bristleworms, but how well it does that is not established. It is commonly confused with the nassarius snails, which are scavengers too.",
+      "care": "Easy to keep in an established reef or marine tank of 40 litres or more with live rock to hunt through. Every specimen sold is wild-collected. Acclimate it slowly by drip and never use copper. The thing that most often goes wrong is buying it as an algae eater: it does nothing for algae, and in a tank with little meaty food it turns on small snails. Keep only a few, in proportion to the food available, and leave it out if you keep small ornamental snails.",
+      "feeding": "A carnivore and scavenger. In a mature tank it finds leftovers, small worms and other tiny invertebrates on its own. In a very clean tank, drop a few pieces of thawed mysis or other meaty frozen food near the rockwork after lights-out a few times a week.",
+      "behaviour": "Peaceful towards fish and corals, but a predator of small invertebrates such as worms and snails. Mostly active at night and hidden in crevices by day. Several can live together."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Abelha"
+      ],
+      "summary": "Caramujo minúsculo do Indo-Pacífico vendido para a equipe de limpeza, mas predador e necrófago, não comedor de algas. Pode atacar caramujos pequenos.",
+      "description": "O nome de abelha vem do desenho da concha, mas o que importa para o aquarista é o que ele come: ao contrário dos caramujos Turbo, Trochus e Nerita com que costuma ser vendido, este caramujo é carnívoro. Pertence à família Pisaniidae, parentes predadores dos búzios, e ainda é vendido com o nome antigo Pusiostoma mendicaria. Na natureza vive em costões rochosos e cascalho desde o mar Vermelho e a África oriental, por todo o Indo-Pacífico tropical, até o norte da Austrália, quase sempre escondido sob as pedras de dia e ativo à noite. No aquário come restos de comida e caça pequenos vermes, e há relatos de ataques a outros caramujos, inclusive aos pequenos da equipe de limpeza. Alguns aquaristas o colocam na esperança de controlar vermetídeos ou poliquetas, mas a eficácia disso não está comprovada. É confundido com os Nassarius, que também são necrófagos.",
+      "care": "Fácil de manter num aquário marinho ou de recife estabelecido de 40 litros ou mais, com rocha viva onde possa caçar. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e nunca use cobre. O erro mais comum é comprá-lo para comer algas: ele não faz nada contra algas e, num aquário com pouca comida de origem animal, passa a atacar caramujos pequenos. Mantenha poucos, de acordo com a comida disponível, e evite-o se você mantém caramujos ornamentais pequenos.",
+      "feeding": "Carnívoro e necrófago. Num aquário maduro encontra sozinho sobras, pequenos vermes e outros invertebrados minúsculos. Num aquário muito limpo, solte alguns pedaços de mysis descongelado ou outro alimento congelado de origem animal perto das rochas depois que as luzes apagam, algumas vezes por semana.",
+      "behaviour": "Pacífico com peixes e corais, mas predador de pequenos invertebrados como vermes e caramujos. Ativo principalmente à noite e escondido em fendas durante o dia. Vários podem conviver."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
