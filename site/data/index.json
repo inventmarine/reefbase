@@ -104,8 +104,8 @@
       "count": 197,
       "variants": 0,
       "profiles": {
-        "basic": 98,
-        "curated": 99
+        "basic": 85,
+        "curated": 112
       },
       "subgroups": {
         "snail": 35,
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 241,
+      "count": 248,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
