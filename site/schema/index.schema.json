@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://inventmarine.github.io/reefbase/schema/index.schema.json",
+  "$id": "https://reefbase.inventmarine.com/schema/index.schema.json",
   "title": "ReefBase API manifest",
   "description": "data/index.json: the entry point of the ReefBase API. Every path in it, and every media file path in the records, is relative to base_url. Written by scripts/update_api.py.",
   "type": "object",

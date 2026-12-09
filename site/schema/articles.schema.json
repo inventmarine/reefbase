@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://inventmarine.github.io/reefbase/schema/articles.schema.json",
+  "$id": "https://reefbase.inventmarine.com/schema/articles.schema.json",
   "title": "ReefBase featured articles",
   "description": "Curated links to articles about one species, with publisher attribution and original descriptions.",
   "type": "array",

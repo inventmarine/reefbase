@@ -2,33 +2,33 @@
 
 > Open catalog of reef aquarium livestock (fish, corals, anemones, invertebrates, macroalgae): taxonomy keyed to WoRMS, care facts in metric units (care level, temperament, reef safety, adult size, minimum tank size, water ranges, coral lighting and flow), names in several languages, texts and images. The static JSON files below are the API; the website reads the same files. No key needed, CORS open. Data CC BY 4.0, code MIT.
 
-Base URL: https://inventmarine.github.io/reefbase/ . Every path in the data, including media `file` paths, is relative to it.
+Base URL: https://reefbase.inventmarine.com/ . Every path in the data, including media `file` paths, is relative to it.
 
 Ids are permanent slugs of the scientific name (`amphiprion-ocellaris`); variant ids are `<species-id>--<variant-slug>`. A retired id resolves through `data/aliases.json`. Each record has `profile` (`curated`: hand-written, checked profile; `basic`: generated fact record) and `updated_at`.
 
 ## API
 
-- [Manifest](https://inventmarine.github.io/reefbase/data/index.json): API version, update date, license, schemas, category files with record counts. Start here.
-- [Changes listing](https://inventmarine.github.io/reefbase/data/changes.json): every id with its category file, updated_at and content hash; find which file holds a species, or sync.
-- [Aliases](https://inventmarine.github.io/reefbase/data/aliases.json): retired id -> live id.
-- [Fish](https://inventmarine.github.io/reefbase/data/fish.json), [Corals](https://inventmarine.github.io/reefbase/data/coral.json), [Invertebrates](https://inventmarine.github.io/reefbase/data/invertebrate.json), [Anemones](https://inventmarine.github.io/reefbase/data/anemone.json), [Macroalgae](https://inventmarine.github.io/reefbase/data/macroalgae.json): one JSON array of species records each.
-- [Group defaults](https://inventmarine.github.io/reefbase/data/defaults.json): water parameters used when a record lists none.
+- [Manifest](https://reefbase.inventmarine.com/data/index.json): API version, update date, license, schemas, category files with record counts. Start here.
+- [Changes listing](https://reefbase.inventmarine.com/data/changes.json): every id with its category file, updated_at and content hash; find which file holds a species, or sync.
+- [Aliases](https://reefbase.inventmarine.com/data/aliases.json): retired id -> live id.
+- [Fish](https://reefbase.inventmarine.com/data/fish.json), [Corals](https://reefbase.inventmarine.com/data/coral.json), [Invertebrates](https://reefbase.inventmarine.com/data/invertebrate.json), [Anemones](https://reefbase.inventmarine.com/data/anemone.json), [Macroalgae](https://reefbase.inventmarine.com/data/macroalgae.json): one JSON array of species records each.
+- [Group defaults](https://reefbase.inventmarine.com/data/defaults.json): water parameters used when a record lists none.
 
 ## Docs
 
-- [Developers page](https://inventmarine.github.io/reefbase/developers/): fetch examples, sync pattern, license.
+- [Developers page](https://reefbase.inventmarine.com/developers/): fetch examples, sync pattern, license.
 - [API reference](https://github.com/inventmarine/reefbase/blob/main/docs/api.md): the same in more detail.
 - [Data model](https://github.com/inventmarine/reefbase/blob/main/docs/data-model.md): every field and enum.
-- [OpenAPI description](https://inventmarine.github.io/reefbase/openapi.json)
+- [OpenAPI description](https://reefbase.inventmarine.com/openapi.json)
 
 ## Schemas
 
-- [Species record](https://inventmarine.github.io/reefbase/schema/species.schema.json)
-- [Manifest](https://inventmarine.github.io/reefbase/schema/index.schema.json), [changes](https://inventmarine.github.io/reefbase/schema/changes.schema.json), [aliases](https://inventmarine.github.io/reefbase/schema/aliases.schema.json)
-- [Web photos](https://inventmarine.github.io/reefbase/schema/web-photos.schema.json), [videos](https://inventmarine.github.io/reefbase/schema/videos.schema.json), [featured articles](https://inventmarine.github.io/reefbase/schema/articles.schema.json)
+- [Species record](https://reefbase.inventmarine.com/schema/species.schema.json)
+- [Manifest](https://reefbase.inventmarine.com/schema/index.schema.json), [changes](https://reefbase.inventmarine.com/schema/changes.schema.json), [aliases](https://reefbase.inventmarine.com/schema/aliases.schema.json)
+- [Web photos](https://reefbase.inventmarine.com/schema/web-photos.schema.json), [videos](https://reefbase.inventmarine.com/schema/videos.schema.json), [featured articles](https://reefbase.inventmarine.com/schema/articles.schema.json)
 
 ## Optional
 
-- Attribution: "Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/".
+- Attribution: "Data: ReefBase (CC BY 4.0), https://reefbase.inventmarine.com/".
 - Not covered by the ReefBase licenses: `data/web-photos/*`, `data/videos/*` and `data/articles/*` link to photos, videos and articles owned by others; a contributed photo (media item with `credit`) is credited to its photographer.
 - Static files cached about 10 minutes; please cache locally and sync at most daily.

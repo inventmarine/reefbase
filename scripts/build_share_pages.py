@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Build a copy of index.html at every page path, with that page's own link-preview tags.
 
-The site is a single page app with clean paths (s/<id>/, c/fish/, about/...). GitHub Pages only serves files, so
-each path gets its own index.html: a copy of the app shell with <base href> pointing at the site root, and its own
+The site is a single page app with clean paths (s/<id>/, c/fish/, about/...). Each path gets its own static index.html: a copy of the app shell with <base href> pointing at the site root, and its own
 <title>, description and Open Graph tags. Link-preview crawlers (WhatsApp, Facebook, Telegram, X, Slack...) do not run
 JavaScript, so these tags are what they show.
 
@@ -11,7 +10,7 @@ JavaScript, so these tags are what they show.
     404.html                                         any other path (absolute <base>), the app shows "Not found"
     og/<id>.jpg                                      1200x630 preview image from the hero; og/default.jpg otherwise
 
-The output is generated at deploy time (see .github/workflows/pages.yml) and is not committed.
+The output is generated at deploy time by scripts/deploy_cloudflare.sh and is not committed.
 Local previews run it with --fast (no images).
 
 Usage: python3 scripts/build_share_pages.py [--site site] [--out site] [--fast]

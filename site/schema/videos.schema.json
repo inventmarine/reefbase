@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://inventmarine.github.io/reefbase/schema/videos.schema.json",
+  "$id": "https://reefbase.inventmarine.com/schema/videos.schema.json",
   "title": "ReefBase videos",
   "description": "A short, hand-curated list of YouTube videos about one species, shown in the species page's Videos panel. The videos belong to their channels; ReefBase stores only the video id and attribution, and loads nothing from YouTube until the visitor presses play.",
   "type": "object",

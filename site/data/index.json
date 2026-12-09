@@ -3,12 +3,12 @@
   "description": "Open catalog of reef aquarium livestock: taxonomy, care facts in metric units, texts and images. These static JSON files are the API; the website reads the same files.",
   "api_version": 1,
   "updated_at": "2026-12-09",
-  "base_url": "https://inventmarine.github.io/reefbase/",
+  "base_url": "https://reefbase.inventmarine.com/",
   "docs": {
-    "html": "https://inventmarine.github.io/reefbase/developers/",
+    "html": "https://reefbase.inventmarine.com/developers/",
     "markdown": "https://github.com/inventmarine/reefbase/blob/main/docs/api.md",
-    "llms_txt": "https://inventmarine.github.io/reefbase/llms.txt",
-    "openapi": "https://inventmarine.github.io/reefbase/openapi.json"
+    "llms_txt": "https://reefbase.inventmarine.com/llms.txt",
+    "openapi": "https://reefbase.inventmarine.com/openapi.json"
   },
   "license": {
     "data": {
@@ -20,7 +20,7 @@
       "id": "MIT",
       "url": "https://github.com/inventmarine/reefbase/blob/main/LICENSE"
     },
-    "attribution": "Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/",
+    "attribution": "Data: ReefBase (CC BY 4.0), https://reefbase.inventmarine.com/",
     "third_party": "Not covered by the ReefBase licenses: data/web-photos/*, data/videos/* and data/articles/* link to photos, videos and articles owned by others (shown with their attribution), and a contributed photo (a media item with \"credit\") is licensed by its photographer under the license in its \"license\" field and must be credited as given there."
   },
   "schemas": {

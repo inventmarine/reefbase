@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://inventmarine.github.io/reefbase/schema/aliases.schema.json",
+  "$id": "https://reefbase.inventmarine.com/schema/aliases.schema.json",
   "title": "ReefBase id aliases",
   "description": "data/aliases.json: ids that were published once and are no longer live, mapped to the live id that replaces them (or null when nothing does). Ids are permanent, so this list only grows. An alias never points to another alias.",
   "type": "object",

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for sharing. Every photo is checked by a person before it appears on ReefBase, and accepted photos are published under the name you give below. The full terms are on the [contribute page](https://inventmarine.github.io/reefbase/#/contribute).
+        Thanks for sharing. Every photo is checked by a person before it appears on ReefBase, and accepted photos are published under the name you give below. The full terms are on the [contribute page](https://reefbase.inventmarine.com/contribute/).
 
         **The photo you attach here is public on GitHub as soon as you submit this form.** If your camera stores your location in photos, remove it before attaching.
   - type: input
@@ -14,7 +14,7 @@ body:
     attributes:
       label: Species
       description: The ReefBase page address, the species id (the last part of the address) or the scientific name.
-      placeholder: https://inventmarine.github.io/reefbase/#/s/amphiprion-ocellaris
+      placeholder: https://reefbase.inventmarine.com/s/amphiprion-ocellaris/
     validations:
       required: true
   - type: textarea
