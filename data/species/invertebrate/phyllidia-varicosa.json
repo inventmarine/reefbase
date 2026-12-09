@@ -79,5 +79,25 @@
       "behaviour": "Pacífico e lento; não faz mal a corais, peixes ou outros invertebrados. É hermafrodita, mas precisa de um parceiro para se reproduzir."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "phyllidia-varicosa-hero-01",
+      "role": "hero",
+      "file": "media/phyllidia-varicosa/hero-01-7271c9df.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A pale blue and black warty nudibranch with yellow-tipped bumps crawls on reef rock.",
+        "pt-BR": "Uma lesma-do-mar azul-clara e preta com saliências amarelas rasteja sobre rocha de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
