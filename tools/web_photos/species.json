@@ -11105,6 +11105,16 @@
     "spotted coral croucher"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "bothus-lunatus",
+   "base": "bothus lunatus peacock flounder",
+   "colour_term": "bothus lunatus",
+   "match": [
+    "bothus lunatus",
+    "peacock flounder"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
