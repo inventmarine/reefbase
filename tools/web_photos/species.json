@@ -11303,6 +11303,16 @@
     "stripey"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "dactyloptena-orientalis",
+   "base": "dactyloptena orientalis oriental flying gurnard",
+   "colour_term": "dactyloptena orientalis",
+   "match": [
+    "dactyloptena orientalis",
+    "oriental flying gurnard"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
