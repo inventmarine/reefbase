@@ -1,0 +1,112 @@
+{
+  "id": "pogonoperca-punctata",
+  "profile": "curated",
+  "scientific_name": "Pogonoperca punctata",
+  "authority": "(Valenciennes, 1830)",
+  "rank": "species",
+  "family": "Grammistidae",
+  "other_names": [
+    {
+      "name": "Snowflake Soapfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Spotted Soapfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bearded Soapfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Leaflip Soapfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Clown Grouper",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 218270,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pogonoperca"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 35,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leaflip Grouper"
+      ],
+      "summary": "Soapfish sold as a grouper: a 35 cm night hunter with a toxic skin mucus, for large predator tanks only.",
+      "description": "Sold as a grouper, but it is a soapfish, and it carries the soapfishes' chemical weapon. Its skin makes grammistin, a bitter toxin that it releases when stressed and that can kill other fish sharing the same water. The young fish play a different trick: they are thought to mimic venomous blennies, so predators that have learned to avoid those leave them alone too. It is a fish of deeper reefs. Adults live mostly below 20 metres, around large coral heads on slopes with a moderate current, while juveniles settle in shallow lagoons and sheltered bays. It is a nocturnal hunter of bottom-living crustaceans and small fish. Its range runs from the Comoros and Natal through the western Pacific to the Line, Marquesas and Society Islands, north to southern Japan and south to New Caledonia, though its occurrence is patchy. Reef keepers who want a slow-moving, characterful predator value it, as long as the tank is built around its size and its toxin.",
+      "care": "Only for large fish-only or predator systems of 600 litres or more with sturdy caves. Juveniles of a few centimetres are sold, but adults reach about 35 cm. Every specimen sold is wild-collected. Keep one, with fish too big to swallow. The skin toxin is what most often goes wrong: do not pour its shipping water into the aquarium, catch it calmly, transport it alone, and keep fresh activated carbon and spare salt water ready in case it is badly stressed or dies. Corals are safe, but shrimps, crabs and small fish are prey. Adults are heavy eaters, so plan strong filtration and skimming.",
+      "feeding": "Feed thawed meaty foods: krill, silversides, shrimp, squid and chopped fish, and later large carnivore pellets if accepted. New fish can be shy feeders at first; offering food near the cave at dusk helps. Juveniles eat daily; adults are fed every two or three days, enough to keep them in good condition without overfeeding.",
+      "behaviour": "Spends the day in or near a cave and hunts mainly in the evening and at night. It is calm towards fish too large to eat, but anything that fits in its mouth will disappear sooner or later. Keep one per tank. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Leaflip Grouper"
+      ],
+      "summary": "Peixe-sabão vendido como garoupa: um caçador noturno de 35 cm com muco tóxico na pele, só para aquários grandes de predadores.",
+      "description": "Vendido como garoupa, mas é um peixe-sabão, e carrega a arma química do grupo. A pele produz grammistina, uma toxina amarga que ele libera quando se estressa e que pode matar outros peixes na mesma água. Os jovens usam outro truque: acredita-se que imitam blênios venenosos, e assim os predadores que aprenderam a evitar esses blênios também os deixam em paz. É um peixe de recifes mais fundos. Os adultos vivem quase sempre abaixo de 20 metros, junto a grandes cabeças de coral em encostas com correnteza moderada, enquanto os jovens se instalam em lagunas rasas e baías abrigadas. Caça à noite crustáceos de fundo e peixes pequenos. Ocorre das Comores e de Natal, pelo Pacífico ocidental, até as ilhas Line, Marquesas e da Sociedade, ao norte até o sul do Japão e ao sul até a Nova Caledônia, mas sua ocorrência é esparsa. Quem quer um predador lento e cheio de personalidade gosta dele, desde que o aquário seja pensado para o tamanho e a toxina.",
+      "care": "Só para aquários grandes de peixes ou de predadores, a partir de 600 litros, com tocas firmes. São vendidos jovens de poucos centímetros, mas o adulto chega a uns 35 cm. Todos os exemplares à venda são selvagens. Mantenha um, com peixes grandes demais para serem engolidos. A toxina da pele é o que mais dá errado: não despeje a água do transporte no aquário, capture-o com calma, transporte-o sozinho e deixe carvão ativado novo e água salgada pronta para o caso de ele se estressar muito ou morrer. Corais ficam seguros, mas camarões, caranguejos e peixes pequenos são presas. Adultos comem muito, então planeje filtragem e skimmer fortes.",
+      "feeding": "Dê alimentos carnívoros descongelados: krill, silverside, camarão, lula e peixe picado, e depois ração grande para carnívoros se ele aceitar. Exemplares novos podem demorar a comer; oferecer a comida perto da toca ao entardecer ajuda. Jovens comem todo dia; adultos recebem comida a cada dois ou três dias, o suficiente para ficarem em boa forma sem excesso.",
+      "behaviour": "Passa o dia dentro ou perto de uma toca e caça sobretudo ao entardecer e à noite. É calmo com peixes grandes demais para comer, mas tudo o que couber na boca acaba sumindo. Mantenha um por aquário. Não há registro de reprodução em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
