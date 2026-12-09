@@ -41,15 +41,15 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 31,
-        "curated": 799
+        "basic": 29,
+        "curated": 801
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
-        "goby": 65,
+        "goby": 66,
         "damselfish": 56,
-        "other": 55,
+        "other": 54,
         "tang": 48,
         "blenny": 44,
         "angelfish": 37,
@@ -179,7 +179,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 1003,
+      "count": 1005,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
