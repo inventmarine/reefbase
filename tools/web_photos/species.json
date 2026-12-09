@@ -10688,6 +10688,15 @@
     "abalone"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pictocolumbella-ocellata",
+   "base": "Pictocolumbella ocellata lightning dove snail",
+   "match": [
+    "ocellata",
+    "lightning dove"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
