@@ -8863,6 +8863,346 @@
     "blackcap gramma"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "opistognathus-rosenblatti",
+   "base": "Opistognathus rosenblatti blue spotted jawfish",
+   "colour_term": "opistognathus rosenblatti",
+   "match": [
+    "rosenblatti",
+    "blue spot",
+    "bluespotted jawfish",
+    "blue spotted jawfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "opistognathus-darwiniensis",
+   "base": "Opistognathus darwiniensis Darwin jawfish",
+   "colour_term": "opistognathus darwiniensis",
+   "match": [
+    "darwiniensis",
+    "darwin jawfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "opistognathus-randalli",
+   "base": "Opistognathus randalli gold specs jawfish",
+   "colour_term": "opistognathus randalli",
+   "match": [
+    "randalli",
+    "gold spec",
+    "black cap jawfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "opistognathus-whitehurstii",
+   "base": "Opistognathus whitehursti dusky jawfish",
+   "colour_term": "opistognathus whitehursti",
+   "match": [
+    "whitehurst",
+    "dusky jawfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "opistognathus-aurifrons",
+   "base": "Opistognathus aurifrons yellowhead jawfish",
+   "colour_term": "opistognathus aurifrons",
+   "match": [
+    "aurifrons",
+    "yellowhead jawfish",
+    "yellow head jawfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostracion-meleagris",
+   "base": "Ostracion meleagris spotted boxfish",
+   "colour_term": "ostracion meleagris",
+   "match": [
+    "meleagris"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "ostracion-cubicum",
+   "base": "Ostracion cubicum yellow boxfish",
+   "colour_term": "ostracion cubicum",
+   "match": [
+    "cubicum",
+    "cubicus",
+    "yellow boxfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tetrasomus-gibbosus",
+   "base": "Tetrosomus gibbosus helmet cowfish",
+   "colour_term": "tetrosomus gibbosus",
+   "match": [
+    "gibbosus",
+    "helmet cowfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "acanthostracion-notacanthus",
+   "base": "Acanthostracion notacanthus island cowfish",
+   "colour_term": "acanthostracion notacanthus",
+   "match": [
+    "notacanthus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "lactoria-cornuta",
+   "base": "Lactoria cornuta longhorn cowfish",
+   "colour_term": "lactoria cornuta",
+   "match": [
+    "lactoria cornuta",
+    "longhorn cowfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "antennarius-maculatus",
+   "base": "Antennarius maculatus warty frogfish",
+   "colour_term": "antennarius maculatus",
+   "match": [
+    "antennarius maculatus",
+    "warty frogfish",
+    "clown frogfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "antennarius-commersoni",
+   "base": "Antennarius commerson giant frogfish",
+   "colour_term": "antennarius commerson",
+   "match": [
+    "commerson",
+    "giant frogfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "histrio-histrio",
+   "base": "Histrio histrio sargassum fish",
+   "colour_term": "histrio histrio",
+   "match": [
+    "histrio",
+    "sargassum fish",
+    "sargassumfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "antennarius-striatus",
+   "base": "Antennarius striatus striated frogfish",
+   "colour_term": "antennarius striatus",
+   "match": [
+    "striatus",
+    "striated frogfish",
+    "hairy frogfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parupeneus-barberinoides",
+   "base": "Parupeneus barberinoides bicolor goatfish",
+   "colour_term": "parupeneus barberinoides",
+   "match": [
+    "barberinoides"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parupeneus-cyclostomus",
+   "base": "Parupeneus cyclostomus goldsaddle goatfish",
+   "colour_term": "parupeneus cyclostomus",
+   "match": [
+    "cyclostomus",
+    "gold saddle",
+    "goldsaddle"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parupeneus-multifasciatus",
+   "base": "Parupeneus multifasciatus manybar goatfish",
+   "colour_term": "parupeneus multifasciatus",
+   "match": [
+    "multifasciatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "parupeneus-barberinus",
+   "base": "Parupeneus barberinus dash and dot goatfish",
+   "colour_term": "parupeneus barberinus",
+   "match": [
+    "barberinus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hoplolatilus-cuniculus",
+   "base": "Hoplolatilus cuniculus tilefish",
+   "colour_term": "hoplolatilus cuniculus",
+   "match": [
+    "cuniculus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hoplolatilus-oreni",
+   "base": "Hoplolatilus oreni tilefish",
+   "colour_term": "hoplolatilus oreni",
+   "match": [
+    "oreni"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hoplolatilus-purpureus",
+   "base": "Hoplolatilus purpureus purple tilefish",
+   "colour_term": "hoplolatilus purpureus",
+   "match": [
+    "purpureus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hoplolatius-marcosi",
+   "base": "Hoplolatilus marcosi skunk tilefish",
+   "colour_term": "hoplolatilus marcosi",
+   "match": [
+    "marcosi",
+    "skunk tilefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hoplolatilus-starcki",
+   "base": "Hoplolatilus starcki Starck's tilefish",
+   "colour_term": "hoplolatilus starcki",
+   "match": [
+    "starcki",
+    "starck"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "plectorhinchus-lineatus",
+   "base": "Plectorhinchus lineatus diagonal banded sweetlips",
+   "colour_term": "plectorhinchus lineatus",
+   "match": [
+    "plectorhinchus lineatus",
+    "lineatus sweetlips",
+    "diagonal"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "anisotremus-virginicus",
+   "base": "Anisotremus virginicus porkfish",
+   "colour_term": "anisotremus virginicus",
+   "match": [
+    "virginicus",
+    "porkfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "plectorhinchus-chaetodonoides",
+   "base": "Plectorhinchus chaetodonoides harlequin sweetlips",
+   "colour_term": "plectorhinchus chaetodonoides",
+   "match": [
+    "chaetodonoides",
+    "harlequin sweetlips"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sargocentron-tiere",
+   "base": "Sargocentron tiere blue lined squirrelfish",
+   "colour_term": "sargocentron tiere",
+   "match": [
+    "tiere"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "neoniphon-sammara",
+   "base": "Neoniphon sammara sammara squirrelfish",
+   "colour_term": "neoniphon sammara",
+   "match": [
+    "sammara"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sargocentron-xantherythrum",
+   "base": "Sargocentron xantherythrum Hawaiian squirrelfish",
+   "colour_term": "sargocentron xantherythrum",
+   "match": [
+    "xantherythrum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "myripristis-jacobus",
+   "base": "Myripristis jacobus blackbar soldierfish",
+   "colour_term": "myripristis jacobus",
+   "match": [
+    "jacobus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "myripristis-kuntee",
+   "base": "Myripristis kuntee shoulderbar soldierfish",
+   "colour_term": "myripristis kuntee",
+   "match": [
+    "kuntee"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chiloscyllium-punctatum",
+   "base": "Chiloscyllium punctatum brownbanded bamboo shark",
+   "colour_term": "chiloscyllium punctatum",
+   "match": [
+    "punctatum",
+    "brownbanded",
+    "brown banded",
+    "bamboo shark"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chiloscyllium-plagiosum",
+   "base": "Chiloscyllium plagiosum whitespotted bamboo shark",
+   "colour_term": "chiloscyllium plagiosum",
+   "match": [
+    "plagiosum",
+    "white spotted bamboo",
+    "whitespotted bamboo"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hemiscyllium-ocellatum",
+   "base": "Hemiscyllium ocellatum epaulette shark",
+   "colour_term": "hemiscyllium ocellatum",
+   "match": [
+    "hemiscyllium",
+    "epaulette shark"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
