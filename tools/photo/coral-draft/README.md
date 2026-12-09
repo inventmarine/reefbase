@@ -1,6 +1,6 @@
-# Coral hero: draft-assisted re-render (optional)
+# Coral hero: draft-assisted re-render (default for corals)
 
-This is an experimental alternative to `reference-rephoto` for corals. A December 2026 trial of *Euphyllia cristata* with Codex's built-in image tool preserved the reference's colony layout and colour better than its reference-rephoto candidate. This is one example, not validation across coral forms. Choose either method for each coral, and keep using `reference-rephoto` when it is a better fit. Both may use Gemini; draft-assisted re-render can also use the built-in image tool directly inside a Codex agent.
+Since 2026-12-09 this is the default route for coral heroes, generated with the Codex built-in image tool (user decision); `reference-rephoto` with Gemini is the fallback. A December 2026 trial of *Euphyllia cristata* with Codex's built-in image tool preserved the reference's colony layout and colour better than its reference-rephoto candidate. This is one example, not validation across coral forms. Choose either method for each coral, and keep using `reference-rephoto` when it is a better fit. Both may use Gemini; draft-assisted re-render can also use the built-in image tool directly inside a Codex agent.
 
 ## Prepare
 
