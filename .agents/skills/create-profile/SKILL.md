@@ -126,6 +126,12 @@ own photos, makes one image (at most two), checks it itself and publishes it (re
 are automated and reviewed afterwards. Put its report (mode, photos chosen, generations, drifts) in the step 9 report.
 If it can't make a hero (no curated photos), the page keeps no hero and shows its first web photo.
 
+Bottom-dwelling fish get their own pose (user, 2026-12-09). Scorpionfish, stonefish, stingfish and waspfish (subgroup
+`scorpionfish`), coral crouchers, frogfish, batfish, seamoths and flatheads have no swim bladder and rest on the bottom:
+their hero shows the fish resting on sand or rock, never floating. Flatfish and rays are shown from directly above.
+The `reefbase-fish-hero` skill picks the matching prompt template (`prompt-single-bottom.md`, `prompt-single-flat.md`);
+review rejects a bottom fish that floats or hovers.
+
 Everything below in this step applies to the other groups (corals, anemones, invertebrates, macroalgae).
 
 The photo component is `tools/photo/generate.py`. It takes the subject facts, a style id and reference photos.
@@ -338,3 +344,4 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - `batchgen.py` retries transient HTTP errors. A Batch API job that still stops can be picked up with `--resume <batch name>`; do not start a new batch.
 - Caulerpa: the legal status (California has banned the whole genus since 1 January 2024, Fish and Game Code §2300) and the "going sexual" risk belong in the content of every Caulerpa profile.
 - Pests and nuisance algae (bubble algae, Bryopsis, Dictyota) get no records; they appear only as hitchhiker warnings in the text.
+- Scorpionfish, stonefish, waspfish, coral crouchers, frogfish, batfish, seamoths and flatheads have no swim bladder and rest on the bottom; their heroes show them on the substrate. Flatfish and rays are photographed from above.
