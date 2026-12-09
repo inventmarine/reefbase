@@ -99,5 +99,25 @@
       "behaviour": "Pacífico com os outros peixes e inofensivo para corais e invertebrados, mas defende sua fenda preferida contra outros peixes de toca e contra a própria espécie. Passa boa parte do tempo de cabeça para baixo ou de lado sob as saliências e se esconde nas rochas quando se assusta. Os machos incubam os ovos na boca. Desova em aquário e é criado comercialmente."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "assessor-flavissimus-hero-01",
+      "role": "hero",
+      "file": "media/assessor-flavissimus/hero-01-02965859.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow Assessor swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Yellow assessor nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

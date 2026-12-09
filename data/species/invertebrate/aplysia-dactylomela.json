@@ -97,5 +97,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Fica escondida sob as rochas de dia e circula à noite. Toxinas na pele a tornam intragável para a maioria dos predadores. Como outras lebres-do-mar, é hermafrodita."
     }
   },
+  "media": [
+    {
+      "id": "aplysia-dactylomela-hero-01",
+      "role": "hero",
+      "file": "media/aplysia-dactylomela/hero-01-3fd1231b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A yellow sea hare with dark rings moves across reef rock.",
+        "pt-BR": "Uma lebre-do-mar amarela com anéis escuros se desloca sobre uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
