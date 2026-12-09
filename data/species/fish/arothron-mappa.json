@@ -110,6 +110,25 @@
       "behaviour": "Mais calmo que muitos predadores grandes e em geral pacífico com peixes grandes demais para engolir, mas cada exemplar é diferente, e alguns mordiscam nadadeiras ou mordem companheiros na correria da alimentação. Peixes pequenos, lentos ou de nadadeiras longas correm risco, e peixes-porco agressivos ou garoupas grandes podem persegui-lo. Come camarões, caranguejos, caramujos, mariscos, ouriços, estrelas-do-mar e vermes tubícolas e estraga corais duros e moles, então não é compatível com reef. Não há reprodução em aquário."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "arothron-mappa-hero-01",
+      "role": "hero",
+      "file": "media/arothron-mappa/hero-01-6db354b7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Map Puffer swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu mappa nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
