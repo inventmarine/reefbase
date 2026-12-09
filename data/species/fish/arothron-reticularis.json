@@ -1,0 +1,109 @@
+{
+  "id": "arothron-reticularis",
+  "profile": "curated",
+  "scientific_name": "Arothron reticularis",
+  "authority": "(Bloch & Schneider, 1801)",
+  "rank": "species",
+  "worms_aphia_id": 219932,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Reticulated Toadfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Reticulated Blowfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "no",
+    "features": [
+      "caves",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Reticulated Puffer"
+      ],
+      "summary": "A coastal Arothron puffer from mangroves, seagrass and reef flats that reaches about 40 cm and needs a large fish-only aquarium.",
+      "description": "Few reef puffers are as much at home in murky, brackish water as this one. Young fish grow up among mangrove roots and sometimes swim into the lower reaches of streams, and adults live on shallow reefs next to sand and seaweed, in seagrass, in estuaries and in sheltered muddy bays, where they often rest on the mud during the day. It ranges from the east coast of India through Indonesia to New Guinea, southern Japan and northern Australia, to about 25 metres. For aquarists it is one of the dogface puffers, fish that learn their keeper's face and beg at the glass. Its skin, liver and gonads hold tetrodotoxin and saxitoxin, so it is poisonous to eat. It is often confused with the stars and stripes puffer.",
+      "care": "Suits a keeper with a large fish-only or fish-with-live-rock aquarium of 750 litres or more, with caves and overhangs, an open sandy area and strong filtration. All fish sold are wild-collected. Wild adults reach about 45 cm, so a small juvenile still needs the adult-sized tank planned from the start. The commonest failure is a diet of soft food: its teeth never stop growing and need hard shells to wear them down, or they must be trimmed. Move it in a container, not a net, so it cannot gulp air. Keep one per tank, with large, calm fish that do not nip fins.",
+      "feeding": "Feeds on meaty foods from the first days. Give clams, mussels and cockles in the shell, whole shrimp, crab pieces, squid and frozen meaty mixes, and pellets if accepted. Feed young fish once or twice a day and large adults about once a day, in amounts it clears quickly, since uneaten seafood fouls the water.",
+      "behaviour": "Solitary and slow-moving, it leaves fish too big to swallow mostly alone but will bite at small fish and trailing fins. Other big puffers are poor company. Crustaceans, snails, bivalves, echinoderms, tube worms and corals are all food, so it is not kept in reef tanks. When frightened it inflates with water. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu reticularis"
+      ],
+      "summary": "Baiacu Arothron costeiro de mangues, prados de capim marinho e platôs de recife, que chega a uns 40 cm e pede um aquário grande só de peixes.",
+      "description": "Poucos baiacus de recife ficam tão à vontade em água turva e salobra quanto este. Os jovens crescem entre raízes de mangue e às vezes sobem o trecho final de riachos, e os adultos vivem em recifes rasos perto de areia e algas, em prados de capim marinho, em estuários e em baías lodosas abrigadas, onde muitas vezes descansam sobre o lodo durante o dia. Ocorre da costa leste da Índia, pela Indonésia, até a Nova Guiné, o sul do Japão e o norte da Austrália, até uns 25 metros. Para o aquarista é um dos baiacus Arothron, peixes que aprendem a reconhecer o dono e pedem comida no vidro. A pele, o fígado e as gônadas têm tetrodotoxina e saxitoxina, então é venenoso se ingerido. É muito confundido com o baiacu hispidus.",
+      "care": "Indicado para quem tem um aquário grande só de peixes ou de peixes com rocha viva, de 750 litros ou mais, com tocas e saliências, uma área aberta de areia e filtragem forte. Todos os exemplares à venda são selvagens. Adultos na natureza chegam a uns 45 cm, então mesmo um filhote pequeno precisa do aquário do adulto planejado desde o início. A falha mais comum é a dieta só de comida mole: os dentes nunca param de crescer e precisam de casca dura para se gastar, ou terão de ser aparados. Transfira-o num pote, não com puçá, para que não engula ar. Mantenha um por aquário, com peixes grandes e calmos que não mordisquem nadadeiras.",
+      "feeding": "Aceita alimentos carnívoros desde os primeiros dias. Dê mariscos, mexilhões e berbigões com casca, camarão inteiro, pedaços de caranguejo, lula e mix carnívoro congelado, e ração em grânulos se aceitar. Alimente jovens uma ou duas vezes ao dia e adultos grandes mais ou menos uma vez ao dia, em quantidades que ele termine logo, porque frutos do mar não comidos sujam a água.",
+      "behaviour": "Solitário e lento, deixa em paz quase todos os peixes grandes demais para engolir, mas morde peixes pequenos e nadadeiras compridas. Outros baiacus grandes não são boa companhia. Crustáceos, caramujos, bivalves, equinodermos, vermes tubícolas e corais são todos comida, por isso não vai em aquário reef. Quando se assusta, infla com água. Não há reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

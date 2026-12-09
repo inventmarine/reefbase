@@ -1,0 +1,94 @@
+{
+  "id": "arothron-sp",
+  "profile": "curated",
+  "scientific_name": "Arothron sp.",
+  "authority": "Müller, 1841",
+  "rank": "genus",
+  "worms_aphia_id": 156706,
+  "family": "Tetraodontidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific",
+    "eastern_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 700,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_sps",
+      "eats_lps",
+      "eats_zoanthids",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Arothron Pufferfish"
+      ],
+      "summary": "The large reef and lagoon puffers: 15 species that crush shells and coral with a four-toothed beak, carry tetrodotoxin and need huge fish-only tanks.",
+      "description": "Arothron puffers carry tetrodotoxin, one of the strongest natural poisons, in their organs and skin, yet several species are still eaten in Japan. The genus has 15 accepted species in WoRMS. They live in warm coastal waters of the Indian, Pacific and Atlantic oceans, from the Red Sea and East Africa to the Pacific coast of the Americas, and only one species, A. firmamentum, lives away from the coast in open water. Their jaws are fused into a beak of four tooth plates that crushes crabs, snails, clams, sea urchins and, in some species, the tips of branching corals; fossil skulls with the same beak from southern Taiwan date to the early Pleistocene. Sizes range from about 30 cm in the narrow-lined and immaculate puffers to well over a metre in the starry puffer, A. stellatus. The guineafowl and dogface puffers are unusually variable, with dark, yellow and mixed colour phases. In the aquarium they are kept for their tameness: many learn to recognise their keeper and take food from the hand. They are often confused with the Tetraodon and Chelonodon puffers.",
+      "care": "For experienced keepers with a fish-only aquarium of at least 700 litres for the species that stay around 30 cm, and 1000 litres or more for the guineafowl, stars-and-stripes and other large species; the starry and map puffers need public-aquarium volumes. They eat a lot and produce a lot of waste, so strong filtration and a large protein skimmer matter as much as volume. Practically every fish sold is wild-collected. The most common problem is overgrown teeth: without hard-shelled food the beak grows too long and the fish can no longer eat, and then it has to be trimmed under sedation. Keep one per tank. Never lift a puffer out of the water: move it in a container so it cannot gulp air while inflating. They are not reef-safe and eat crabs, shrimp, snails and clams; several species also eat coral.",
+      "feeding": "Carnivores that take almost any meaty food once settled. Give shell-on foods often, such as clams and mussels in the shell, snails, whole shrimp, krill and crab legs, to wear down the beak, plus squid, fish and frozen mixes, and a sinking pellet if accepted. One or two meals a day for juveniles; adults do well on one meal a day or every other day.",
+      "behaviour": "Mostly solitary, slow-swimming fish of the lower and middle water. They are curious and soon learn who feeds them. Most are tolerant of larger tankmates, but they bite slow or sleeping fish and eat anything small enough to crush. When stressed they inflate with water. Captive breeding in home aquariums is not documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacus Arothron"
+      ],
+      "summary": "Os baiacus grandes de recife e laguna: 15 espécies que quebram conchas e coral com um bico de quatro dentes, têm tetrodotoxina e pedem aquários enormes.",
+      "description": "Os baiacus Arothron carregam tetrodotoxina, um dos venenos naturais mais fortes, nos órgãos e na pele, e mesmo assim várias espécies são consumidas no Japão. O gênero tem 15 espécies aceitas no WoRMS. Vivem em águas costeiras quentes dos oceanos Índico, Pacífico e Atlântico, do mar Vermelho e da África Oriental até a costa pacífica das Américas, e só uma espécie, A. firmamentum, vive longe da costa, em mar aberto. As mandíbulas formam um bico de quatro placas dentárias que quebra caranguejos, caramujos, mariscos, ouriços e, em algumas espécies, as pontas de corais ramificados; crânios fósseis com o mesmo bico, achados no sul de Taiwan, são do início do Pleistoceno. O tamanho vai de cerca de 30 cm no baiacu manilensis e no baiacu immaculatus até bem mais de um metro no A. stellatus. O baiacu meleagris e o baiacu dogface variam muito, com fases de cor escura, amarela e mista. No aquário são mantidos pela mansidão: muitos aprendem a reconhecer o dono e comem na mão. São confundidos com os baiacus dos gêneros Tetraodon e Chelonodon.",
+      "care": "Para aquaristas experientes, com aquário só de peixes de pelo menos 700 litros para as espécies que ficam em torno de 30 cm, e 1000 litros ou mais para o meleagris, o hispidus e as outras espécies grandes; o stellatus e o mappa pedem volume de aquário público. Comem muito e sujam muito, então filtragem forte e um skimmer grande importam tanto quanto o volume. Praticamente todos os exemplares à venda são selvagens. O problema mais comum são os dentes crescidos demais: sem comida com casca, o bico cresce até o peixe não conseguir comer, e então precisa ser aparado com o peixe sedado. Mantenha um por aquário. Nunca tire um baiacu da água: transfira-o num pote, para que não engula ar ao inflar. Não são reef safe e comem caranguejos, camarões, caramujos e mariscos; várias espécies também comem coral.",
+      "feeding": "Carnívoros que, depois de ambientados, aceitam quase qualquer alimento carnoso. Ofereça com frequência alimentos com casca, como mariscos e mexilhões na concha, caramujos, camarão inteiro, krill e patas de caranguejo, para gastar o bico, além de lula, peixe e mix congelado, e ração afundante se aceitar. Uma ou duas refeições por dia para jovens; adultos vão bem com uma refeição por dia ou em dias alternados.",
+      "behaviour": "Peixes quase sempre solitários e de nado lento, da meia-água para baixo. São curiosos e logo aprendem quem os alimenta. A maioria tolera companheiros maiores, mas morde peixes lentos ou dormindo e come tudo o que for pequeno o bastante para quebrar. Quando estressados, inflam com água. Reprodução em aquário doméstico não está documentada."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
