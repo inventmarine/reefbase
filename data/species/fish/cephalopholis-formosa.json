@@ -1,0 +1,111 @@
+{
+  "id": "cephalopholis-formosa",
+  "profile": "curated",
+  "scientific_name": "Cephalopholis formosa",
+  "authority": "(Shaw, 1812)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Bluelined Hind",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue-lined Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bluelined Rockcod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garoupa-formosa",
+      "lang": "pt",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218190,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cephalopholis"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 750,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 1
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 34,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Line Grouper"
+      ],
+      "summary": "Medium-sized hind from shallow continental reefs. Needs about 750 litres and eats any small fish or shrimp it can catch.",
+      "description": "Most hinds of its genus live on clear, healthy coral reefs, but this one prefers shallow reefs of dead coral and silty water. That taste may explain why it is found mostly along continental coasts rather than around oceanic islands. Its range runs from western India to the Philippines, north to southern Japan and south to northern Australia, usually in 1 to 15 metres. It lives alone and hunts from cover, taking small fish and crustaceans. For aquarists its appeal is a grouper that stays at about 34 centimetres, small enough for a large home aquarium. It is often confused with the chocolate hind (Cephalopholis boenak) and the harlequin hind (Cephalopholis polleni).",
+      "care": "For keepers with a large fish-only or predator aquarium of at least 750 litres. Every specimen sold is wild-collected. The most common problem is tankmates: anything small enough to swallow, including firefish, gobies, cardinals and cleaner shrimp, will eventually disappear. Corals are safe. Give it rockwork with caves it can back into, good filtration and skimming for its large meals, and a lid. Keep one per tank, and add it last or together with other large fish.",
+      "feeding": "A carnivore that takes small fish and crustaceans. Feed thawed chopped fish, shrimp, squid and mysis, and large carnivore pellets once it eats well. Juveniles eat once a day; adults are fine with a meal every second day. Feed sparingly: groupers produce a lot of waste.",
+      "behaviour": "Solitary and territorial. It usually ignores fish too large to eat but drives away other groupers and similar bottom predators from its cave. It spends most of the day perched on the rock or in a crevice. It is recorded as a protogynous hermaphrodite: individuals mature as females and can later change into males. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-formosa"
+      ],
+      "summary": "Garoupa de tamanho médio de recifes rasos do continente. Precisa de uns 750 litros e come qualquer peixe pequeno ou camarão que pegar.",
+      "description": "A maioria das garoupas do gênero vive em recifes de coral limpos e saudáveis, mas esta prefere recifes rasos de coral morto e água turva. Essa preferência pode explicar por que aparece sobretudo ao longo das costas continentais e não em ilhas oceânicas. Ocorre do oeste da Índia às Filipinas, ao norte até o sul do Japão e ao sul até o norte da Austrália, em geral entre 1 e 15 metros. Vive sozinha e caça a partir de um esconderijo, pegando peixes pequenos e crustáceos. Para o aquarista, o atrativo é uma garoupa que fica em cerca de 34 centímetros, pequena o bastante para um aquário doméstico grande. É confundida com a Cephalopholis boenak e com a garoupa-arlequim (Cephalopholis polleni).",
+      "care": "Para quem tem um aquário grande de peixes ou de predadores, com pelo menos 750 litros. Todos os exemplares vendidos são coletados na natureza. O problema mais comum são os companheiros: tudo o que cabe na boca, como peixes-dardo, góbios, cardinais e camarões-limpadores, acaba sumindo. Os corais estão seguros. Monte rochas com tocas onde ela possa se abrigar, use boa filtragem e skimmer por causa das refeições grandes, e tampe o aquário. Mantenha uma por aquário e coloque-a por último ou junto com outros peixes grandes.",
+      "feeding": "Carnívora, come peixes pequenos e crustáceos. Ofereça peixe, camarão, lula e mysis descongelados e picados, e ração grande para carnívoros quando estiver comendo bem. Filhotes comem uma vez por dia; adultos ficam bem com uma refeição a cada dois dias. Não exagere: garoupas sujam muito a água.",
+      "behaviour": "Solitária e territorial. Costuma ignorar peixes grandes demais para comer, mas afasta outras garoupas e predadores de fundo parecidos da sua toca. Passa a maior parte do dia pousada na rocha ou numa fenda. É registrada como hermafrodita protogínica: amadurece como fêmea e pode virar macho depois. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

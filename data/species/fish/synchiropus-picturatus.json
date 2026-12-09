@@ -1,0 +1,111 @@
+{
+  "id": "synchiropus-picturatus",
+  "profile": "curated",
+  "scientific_name": "Synchiropus picturatus",
+  "authority": "(Peters, 1877)",
+  "rank": "species",
+  "family": "Callionymidae",
+  "worms_aphia_id": 273257,
+  "other_names": [
+    {
+      "name": "Psychedelic Mandarin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Picturesque Dragonet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Target Mandarin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Spotted Mandarinfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Synchiropus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotted Mandarin"
+      ],
+      "summary": "Slow, peaceful dragonet that picks copepods off rubble all day. Wild fish need a mature, pod-rich reef; captive-bred fish take frozen food.",
+      "description": "Together with the green mandarin, this dragonet is one of only two vertebrates known to make blue colour with a true blue pigment held in special skin cells; almost every other blue animal gets its colour from light scattering. Its scaleless skin is covered by a thick layer of slime, thought to protect it against parasites and predators. In nature it lives on sandy bottoms of shallow, sheltered reefs and hides in rubble below living coral in the Philippines, eastern Indonesia and northwest Australia, usually in small, loose groups, picking tiny benthic invertebrates through the day. Hatchery-bred fish have been sold since 2010 and are trained to eat frozen food and pellets. It is most often confused with the green mandarin (Synchiropus splendidus).",
+      "care": "Not a fish for a new tank. It suits a keeper with a reef that has run for at least six months, with plenty of live rock and sand and a healthy copepod population, in 200 litres or more; a refugium or added cultured copepods keep the supply going. Wild-collected fish often eat only live prey at first, and the usual failure is slow starvation that shows as a sunken belly weeks later. Captive-bred fish that already take frozen food are the safer choice, but they still need several small meals a day. Keep one fish or a male with a female; two males fight. Avoid other dragonets and fast pod-eating fish.",
+      "feeding": "Picks copepods and other tiny crustaceans almost without pause. Start wild fish on live copepods or enriched newly hatched brine shrimp, then add frozen brine shrimp, small mysis and frozen copepod blends. Captive-bred fish usually take these foods and small sinking pellets. Feed small portions two to four times a day close to the fish, or in a feeding dish, and check that the belly stays rounded.",
+      "behaviour": "Peaceful towards other fish, corals and invertebrates. Males carry a longer first dorsal spine and fight other males, while a male and a female live together. Pairs court at dusk and rise off the bottom side by side to release eggs and sperm; it has spawned in home aquariums, and hatcheries raise it commercially."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Mandarim pintado"
+      ],
+      "summary": "Dragonet lento e pacífico que cata copépodes no cascalho o dia todo. Selvagens exigem reef maduro; os de cativeiro aceitam congelados.",
+      "description": "Junto com o mandarim verde, este dragonet é um dos dois únicos vertebrados conhecidos que produzem a cor azul com um pigmento azul de verdade, guardado em células especiais da pele; quase todos os outros animais azuis devem a cor ao espalhamento da luz. A pele sem escamas é coberta por uma camada grossa de muco, que deve protegê-lo contra parasitas e predadores. Na natureza vive em fundos de areia de recifes rasos e abrigados e se esconde no cascalho sob corais vivos nas Filipinas, no leste da Indonésia e no noroeste da Austrália, geralmente em grupos pequenos e soltos, catando invertebrados minúsculos ao longo do dia. Peixes criados em laboratório são vendidos desde 2010 e já vêm treinados para comer congelados e ração. É confundido principalmente com o mandarim verde (Synchiropus splendidus).",
+      "care": "Não é peixe para aquário novo. Serve para quem tem um reef montado há pelo menos seis meses, com bastante rocha viva e areia e uma boa população de copépodes, a partir de 200 litros; um refúgio ou a reposição de copépodes de cultivo mantém essa fonte. Os selvagens muitas vezes só aceitam presas vivas no começo, e o erro mais comum é a morte lenta por fome, que aparece como barriga afundada semanas depois. Os criados em cativeiro que já comem congelados são a escolha mais segura, mas ainda precisam de várias refeições pequenas por dia. Mantenha um só ou um casal; dois machos brigam. Evite outros dragonets e peixes rápidos que comem copépodes.",
+      "feeding": "Cata copépodes e outros crustáceos minúsculos quase sem parar. Comece os selvagens com copépodes vivos ou náuplios de artêmia enriquecidos e depois inclua artêmia congelada, mysis pequeno e misturas congeladas de copépodes. Os de cativeiro costumam aceitar esses alimentos e ração pequena que afunda. Dê pequenas porções de duas a quatro vezes ao dia perto do peixe, ou num comedouro, e confira se a barriga continua arredondada.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados. O macho tem o primeiro espinho dorsal mais longo e briga com outros machos, mas macho e fêmea convivem bem. Ao entardecer o casal faz a corte e sobe lado a lado para soltar ovos e esperma; já desovou em aquários domésticos, e laboratórios o criam em escala comercial."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
