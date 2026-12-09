@@ -112,6 +112,25 @@
       "behaviour": "Pacífico com os outros peixes; dois peixes-borboleta de formato parecido podem se perseguir num aquário pequeno. Vive sozinho ou em casal, e os casais desovam na coluna d'água, sem cuidar dos ovos. É mais seguro com corais que a maioria dos peixes-borboleta, mas varia de um indivíduo para outro: alguns beliscam pólipos de LPS, zoantídeos, corais moles e o manto de tridacnas."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "chaetodon-mertensii-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-mertensii/hero-01-5c827b39.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Merten's Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-de-mertens nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

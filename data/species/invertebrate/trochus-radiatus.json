@@ -1,0 +1,90 @@
+{
+  "id": "trochus-radiatus",
+  "profile": "curated",
+  "scientific_name": "Trochus radiatus",
+  "authority": "Gmelin, 1791",
+  "rank": "species",
+  "family": "Trochidae",
+  "other_names": [
+    {
+      "name": "Radiate Top Shell",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Stripe Trochus Snail",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 216332,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Trochus"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 3.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Radiate Top Shell Snail"
+      ],
+      "summary": "Small Indo-Pacific trochus that grazes encrusting and film algae on rock and glass and can right itself after a fall. Reef safe and easy.",
+      "description": "This small top shell lives on boulders in the tidal zone from Madagascar across the Indian Ocean to the western Pacific, where it grazes the thin algae that encrust rock between the tides. That is close to the job reef keepers buy it for: keeping rock and glass free of film algae and diatoms. It is also sold as red stripe trochus. Like other trochus snails it can usually turn itself upright after a fall, which turbo and Astraea snails often cannot. It is commonly confused with the maculated top shell, Trochus maculatus, and with the false trochus, Tectus fenestratus.",
+      "care": "Easy for beginners in any established reef or marine tank of 40 litres or more with live rock covered in film algae. Every specimen sold is wild-collected. Drip-acclimate it slowly, keep calcium and alkalinity stable and never use copper. The thing that most often goes wrong is starvation in a tank that is too clean or too new. Several can be kept together.",
+      "feeding": "Grazes encrusting algae, film algae, diatoms and detritus from rock and glass. When the natural growth runs out, offer nori or an algae wafer a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It often grazes at night and rests on the rock by day."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Trochus radiatus"
+      ],
+      "summary": "Pequeno Trochus do Indo-Pacífico que raspa algas incrustantes e filme de rocha e vidro e se desvira sozinho. Seguro para recife e fácil.",
+      "description": "Este pequeno caramujo vive em matacões da zona entremarés desde Madagascar, pelo oceano Índico, até o Pacífico ocidental, onde raspa as algas finas que cobrem as rochas entre as marés. É quase o mesmo serviço para o qual o aquarista o compra: manter rocha e vidro livres de filme de algas e diatomáceas. Também é vendido como red stripe trochus. Como outros Trochus, em geral consegue se desvirar depois de uma queda, o que os caramujos Turbo e Astraea muitas vezes não conseguem. É confundido com Trochus maculatus e com o falso trochus, Tectus fenestratus.",
+      "care": "Fácil para iniciantes em qualquer aquário marinho ou de recife estabelecido de 40 litros ou mais, com rocha viva coberta de filme de algas. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento, mantenha cálcio e alcalinidade estáveis e nunca use cobre. O problema mais comum é passar fome num aquário limpo demais ou novo demais. Vários podem ficar juntos.",
+      "feeding": "Raspa algas incrustantes, filme de algas, diatomáceas e detritos da rocha e do vidro. Quando o crescimento natural acaba, ofereça nori ou uma pastilha de algas algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Costuma raspar à noite e ficar parado na rocha durante o dia."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

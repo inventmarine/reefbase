@@ -1,0 +1,90 @@
+{
+  "id": "limulus-polyphemus",
+  "profile": "curated",
+  "scientific_name": "Limulus polyphemus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Limulidae",
+  "other_names": [
+    {
+      "name": "Atlantic Horseshoe Crab",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Límulo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 150514,
+  "taxonomy": {
+    "phylum": "Arthropoda",
+    "class": "Merostomata",
+    "order": "Xiphosurida",
+    "genus": "Limulus"
+  },
+  "group": "invertebrate",
+  "subgroup": "other",
+  "native_range": [
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "deep_sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Horseshoe Crab"
+      ],
+      "summary": "Atlantic relative of spiders and scorpions that ploughs through sand for worms and clams. Grows large; often starves in reef tanks.",
+      "description": "The horseshoe crab is not a crab at all but a chelicerate, closer to spiders and scorpions, from a lineage that appears in fossils hundreds of millions of years old. Its blue, copper-based blood holds cells that clot in the presence of bacterial toxins; an extract of them, Limulus amebocyte lysate, has been used for decades to test medicines and medical devices for contamination, and large numbers of wild crabs are caught, bled and released for it. Each spring adults gather on sandy beaches of the North American Atlantic and Gulf coasts to spawn, by the million in places such as Delaware Bay. The IUCN lists the species as Vulnerable. In the aquarium it is sold small as a sand-bed cleaner, without much thought for its adult size. It is sometimes confused with the Asian horseshoe crabs, such as Tachypleus tridentatus.",
+      "care": "Suits only a keeper with a very large aquarium, 680 litres or more, with a wide, deep bed of fine sand and no other burrowing animals of value. Every specimen is wild-collected. It is a temperate and subtropical animal from coasts and bays, not a coral reef animal. The thing that most often goes wrong is starvation: a sand bed runs out of worms and small clams within months, and a crab that is not target fed slowly wastes away. It moults as it grows; leave the old shell alone and keep the water stable around moults. Give it smooth sand without rock edges it can get stuck on; if it ends up on its back it rights itself with its tail spine, so do not trim or damage the tail. Keep one per tank.",
+      "feeding": "Eats worms, small clams and other animals it digs from the sand. Feed pieces of clam, mussel, shrimp or squid placed on the sand in front of it several times a week, and check that it finds them; it will not compete with fast fish for food.",
+      "behaviour": "Peaceful toward fish and people, and its tail spine is harmless. It spends most of the time ploughing through or buried in the sand, and it overturns and buries small corals and frags placed on the bottom. Larger crabs eat worms, small clams and snails in the sand bed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caranguejo-ferradura"
+      ],
+      "summary": "Parente atlântico de aranhas e escorpiões que revira a areia atrás de vermes e moluscos. Cresce muito e costuma passar fome no aquário.",
+      "description": "O caranguejo-ferradura não é um caranguejo, e sim um quelicerado, mais próximo de aranhas e escorpiões, de uma linhagem que aparece em fósseis de centenas de milhões de anos. Seu sangue azul, à base de cobre, tem células que coagulam na presença de toxinas bacterianas; um extrato delas, o lisado de amebócitos de Limulus, é usado há décadas para testar a contaminação de medicamentos e equipamentos médicos, e muitos animais selvagens são capturados, sangrados e soltos para isso. Toda primavera os adultos se reúnem em praias de areia da costa atlântica da América do Norte e do Golfo do México para desovar, aos milhões em lugares como a Baía de Delaware. A IUCN classifica a espécie como Vulnerável. No aquário é vendido pequeno como limpador de areia, sem que se pense no tamanho adulto. Às vezes é confundido com os caranguejos-ferradura asiáticos, como Tachypleus tridentatus.",
+      "care": "Só para quem tem um aquário muito grande, de 680 litros ou mais, com um leito largo e fundo de areia fina e sem outros animais escavadores de valor. Todos os exemplares são coletados na natureza. É um animal de águas temperadas e subtropicais, de costas e baías, não de recife de coral. O problema mais comum é a fome: o leito de areia fica sem vermes e pequenos moluscos em poucos meses, e o animal que não recebe alimento direcionado definha aos poucos. Faz muda ao crescer; deixe a carapaça velha em paz e mantenha a água estável nessa fase. Dê areia lisa, sem quinas de rocha onde ele possa ficar preso; quando vira de costas, desvira com o espinho da cauda, então não corte nem machuque a cauda. Mantenha um por aquário.",
+      "feeding": "Come vermes, pequenos moluscos e outros animais que desenterra da areia. Ofereça pedaços de marisco, mexilhão, camarão ou lula na areia, na frente dele, várias vezes por semana, e confira se ele encontra; não disputa comida com peixes rápidos.",
+      "behaviour": "Pacífico com peixes e pessoas, e o espinho da cauda é inofensivo. Passa a maior parte do tempo revirando a areia ou enterrado nela, e derruba e enterra corais pequenos e mudas colocados no fundo. Os maiores comem vermes, pequenos moluscos e caramujos do leito de areia."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -92,5 +92,25 @@
       "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Fica pousado à vista, muitas vezes perto de um ponto de limpeza, e outros peixes podem vir se limpar. É territorial com os da mesma espécie, a não ser que os dois formem um casal. Já foi reproduzido e criado em laboratórios de pesquisa no Brasil, e os peixes criados em cativeiro hoje abastecem o comércio."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "elacatinus-figaro-hero-01",
+      "role": "hero",
+      "file": "media/elacatinus-figaro/hero-01-c18d0269.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Yellowline Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Neon goby amarelo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

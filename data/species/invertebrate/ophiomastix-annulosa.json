@@ -1,0 +1,96 @@
+{
+  "id": "ophiomastix-annulosa",
+  "profile": "curated",
+  "scientific_name": "Ophiomastix annulosa",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Ophiocomidae",
+  "other_names": [
+    {
+      "name": "Knobby Fancy Brittle Sea Star",
+      "kind": "trade",
+      "lang": "en"
+    },
+    {
+      "name": "Ofiúro-corrente",
+      "kind": "common",
+      "lang": "pt-BR"
+    }
+  ],
+  "worms_aphia_id": 212396,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Ophiuroidea",
+    "order": "Ophiacanthida",
+    "genus": "Ophiomastix"
+  },
+  "group": "invertebrate",
+  "subgroup": "brittle_star",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chain-link Brittle Star"
+      ],
+      "summary": "Indo-Pacific brittle star with enlarged arm spines. A coral-safe night scavenger that needs a slow acclimation and a mature tank.",
+      "description": "Its young start life riding on another brittle star. On the reef flats of Okinawa, juveniles cling with hooked spines to adults of the lagoon brittle star, Ophiocoma scolopendrina, and move to a bigger host as they grow, possibly sharing the host's food; researchers have compared the habit to brood parasitism, since the host is not harmed. Adults live beneath coral slabs and in holes and crevices on reefs from the Maldives to China and the Red Sea, mostly at 4 to 11 metres. Its enlarged arm spines are described as venomous, though no harm to people is recorded. Reef keepers buy it as a large, unusual scavenger. It is often confused with other Ophiomastix species.",
+      "care": "Moderate: suits a reef of 100 litres or more that has run for several months, with deep rockwork. Every specimen sold is wild-collected. Acclimate it by slow drip over two to three hours: like all echinoderms it copes badly with sudden changes in salinity, and it must not be lifted out of the water. It does not tolerate copper. Handle it with gloves because of the spines. Losses usually come from a star that never recovers from a fast acclimation. Keep one per tank unless the tank is large.",
+      "feeding": "Scavenges detritus and leftovers at night. Feed a piece of mysis, chopped shrimp or a sinking pellet next to its arms two or three times a week so it does not go hungry.",
+      "behaviour": "Peaceful toward corals and most tankmates and stays hidden in the rock by day. Like other large brittle stars it may catch a sleeping or weak small fish, so watch it with gobies and other small bottom fish. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ofiúro-corrente"
+      ],
+      "summary": "Ofiúro do Indo-Pacífico com espinhos grandes nos braços. Faxineiro noturno seguro para corais, pede aclimatação lenta e aquário maduro.",
+      "description": "Os filhotes começam a vida pegando carona em outro ofiúro. Nos platôs recifais de Okinawa, os jovens se prendem com espinhos em gancho a adultos de Ophiocoma scolopendrina e passam para um hospedeiro maior conforme crescem, talvez aproveitando a comida dele; pesquisadores compararam o hábito a um parasitismo de ninhada, já que o hospedeiro não sofre dano. Os adultos vivem sob placas de coral e em buracos e frestas de recifes das Maldivas à China e no Mar Vermelho, quase sempre entre 4 e 11 metros. Os espinhos grandes dos braços são descritos como venenosos, mas não há registro de dano a pessoas. Os aquaristas o compram como faxineiro grande e diferente. É confundido com outras espécies de Ophiomastix.",
+      "care": "Moderado: para aquário de recife de 100 litros ou mais, montado há vários meses, com rochas profundas. Todos os exemplares são coletados na natureza. Faça a aclimatação por gotejamento lento durante duas a três horas: como todo equinodermo, ele tolera mal mudanças bruscas de salinidade, e não deve ser tirado da água. Não tolera cobre. Use luvas ao manuseá-lo por causa dos espinhos. As perdas costumam vir de um animal que não se recupera de uma aclimatação rápida. Mantenha um por aquário, a não ser que o aquário seja grande.",
+      "feeding": "Come detritos e restos de comida à noite. Dê um pedaço de mysis, camarão picado ou ração de fundo junto aos braços duas ou três vezes por semana para que não passe fome.",
+      "behaviour": "Pacífico com corais e com a maioria dos companheiros, fica escondido nas rochas de dia. Como outros ofiúros grandes, pode pegar um peixe pequeno dormindo ou fraco, então fique de olho com gobies e outros peixes pequenos de fundo. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

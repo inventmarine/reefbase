@@ -112,5 +112,25 @@
       "behaviour": "Solitária. Passa boa parte do tempo numa fresta com só a cabeça para fora e sai para vasculhar a rocha atrás de comida. Não mexe com corais e ignora peixes que não consegue engolir, mas trata camarões e caranguejos como comida. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "echidna-polyzona-hero-01",
+      "role": "hero",
+      "file": "media/echidna-polyzona/hero-01-51b5cde2.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Banded Moray swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia polyzona nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

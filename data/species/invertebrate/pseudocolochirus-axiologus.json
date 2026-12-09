@@ -1,0 +1,86 @@
+{
+  "id": "pseudocolochirus-axiologus",
+  "profile": "curated",
+  "scientific_name": "Pseudocolochirus axiologus",
+  "authority": "(H. L. Clark, 1914)",
+  "rank": "species",
+  "family": "Cucumariidae",
+  "other_names": [
+    {
+      "name": "Pepino-do-mar Sea Apple Australiano",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 1259323,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Dendrochirotida",
+    "genus": "Pseudocolochirus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Australian Sea Apple"
+      ],
+      "summary": "Northern Australian sea apple, a filter-feeding cucumber with a feathery crown. Most starve in tanks, and a stressed or dying one can poison the aquarium.",
+      "description": "This sea apple is an Australian animal: it lives in the waters north of Australia, from Western Australia and the Northern Territory to Queensland and the Coral Sea, mostly in fairly deep water, from about 19 m down to 200 m. Like its relatives it is a filter feeder that spreads a crown of feathery tentacles into the current and wipes them one at a time in its mouth to eat the algae, phytoplankton and detritus it has caught. Its appeal for reef keepers is its colour, but it comes with the same risks as every sea apple: when stressed or harassed, for example by fish that pick at its tentacles, it can release toxins into the water. Wild adults reach 22 to 26 cm. It is often confused with the violet sea apple, Pseudocolochirus violaceus.",
+      "care": "Only for experienced keepers with a large, mature reef of 400 litres or more and the time to feed plankton every day. Every specimen is wild-collected. Most die in aquariums, by slow starvation or after a toxin release that can kill the fish. Cover every pump intake, powerhead and overflow, run activated carbon all the time, and keep it away from butterflyfish, large angelfish, hermit crabs and any fish that pick at feather dusters. Drip-acclimate slowly; sudden changes in salinity or pH stress it, and it does not tolerate copper. One per tank.",
+      "feeding": "Filters plankton and fine particles from the water. Feed live or bottled phytoplankton and small zooplankton such as rotifers and copepods every day, aimed at the open tentacles with the pumps turned down.",
+      "behaviour": "Peaceful and harmless to corals and fish. It wanders until it finds a spot with good flow and then usually stays put. Harassment by tentacle-picking fish or crabs can make it release its toxin. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sea Apple Australiano"
+      ],
+      "summary": "Sea apple do norte da Austrália, pepino filtrador com coroa plumosa. A maioria morre de fome no aquário, e um exemplar estressado ou morrendo pode envenená-lo.",
+      "description": "Este sea apple é um animal australiano: vive nas águas ao norte da Austrália, da Austrália Ocidental e do Território do Norte até Queensland e o Mar de Coral, quase sempre em águas mais fundas, de uns 19 m até 200 m. Como os parentes, é um filtrador que abre uma coroa de tentáculos plumosos na correnteza e os leva um a um à boca para comer as algas, o fitoplâncton e os detritos capturados. O que atrai os aquaristas é a cor, mas ele traz os mesmos riscos de todo sea apple: estressado ou perseguido, por exemplo por peixes que beliscam os tentáculos, pode liberar toxinas na água. Adultos na natureza chegam a 22 a 26 cm. É confundido com o sea apple violeta, Pseudocolochirus violaceus.",
+      "care": "Só para aquaristas experientes, com aquário de recife grande e maduro, de 400 litros ou mais, e tempo para alimentar com plâncton todos os dias. Todos os exemplares são coletados na natureza. A maioria morre no aquário, de fome lenta ou depois de uma liberação de toxina que pode matar os peixes. Proteja toda entrada de bomba, circulador e ralo, use carvão ativado o tempo todo e mantenha-o longe de peixes-borboleta, anjos grandes, ermitões e qualquer peixe que belisque espanadores. Aclimate por gotejamento lento; mudanças bruscas de salinidade ou pH o estressam, e ele não tolera cobre. Um por aquário.",
+      "feeding": "Filtra plâncton e partículas finas da água. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, direcionado aos tentáculos abertos com as bombas desligadas.",
+      "behaviour": "Pacífico e inofensivo para corais e peixes. Anda até achar um ponto com boa correnteza e então costuma ficar parado. Ser perseguido por peixes ou caranguejos que beliscam os tentáculos pode fazê-lo liberar a toxina. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

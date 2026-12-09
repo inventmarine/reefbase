@@ -1,0 +1,106 @@
+{
+  "id": "nassarius-sp",
+  "profile": "curated",
+  "scientific_name": "Nassarius sp.",
+  "authority": "Duméril, 1805",
+  "rank": "genus",
+  "family": "Nassariidae",
+  "other_names": [
+    {
+      "name": "Zombie Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Super Tongan Nassarius Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Nassa Mud Snail",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Dog Whelk",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 138235,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Neogastropoda",
+    "genus": "Nassarius"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "caribbean",
+    "western_atlantic",
+    "eastern_pacific",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 20,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 2.5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Nassarius Snail"
+      ],
+      "summary": "Sand-dwelling scavengers that burst out of the substrate when food lands. Easy and reef safe, but they need a sand bed and enough leftovers.",
+      "description": "This record covers Nassarius snails sold without a species name. Nassarius is a large genus of scavenging whelks found in seas worldwide, on sand and mud bottoms; the name comes from the Latin nassa, a narrow-necked wicker fish trap. They lie buried with only the long siphon showing, sampling the water for the smell of food, and when something edible sinks to the bottom the whole group surfaces at once and races to it, which is why hobbyists call them zombie snails. Shops sell several species from the Caribbean, Mexico, Indonesia and Tonga, including the larger super Tongan Nassarius. In a reef tank they clean up leftover food and carrion and keep the top of the sand bed loose; they do not eat algae. They are commonly confused with ceriths, which graze algae, and with bumblebee snails.",
+      "care": "Easy for beginners, but only in a tank with a sand bed several centimetres deep that they can bury in; bare-bottom tanks do not suit them. Plan for at least 20 litres. All specimens sold are wild-collected. Acclimate them slowly by drip and keep them away from copper. The usual problem is hunger in a clean, lightly fed tank: starving Nassarius stay on the surface and may turn on each other. Keep them in groups sized to the amount of food that reaches the sand.",
+      "feeding": "Scavengers of leftover food, carrion and detritus. In a lightly stocked tank, give them a small piece of mysis or shrimp on the sand two or three times weekly.",
+      "behaviour": "Peaceful and coral safe. They spend most of the time buried and emerge when they smell food. They often lay eggs on the glass and rock, but the young are not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Nassarius"
+      ],
+      "summary": "Necrófagos que vivem na areia e saem dela de repente quando cai comida. Fáceis e seguros para recife, mas precisam de areia e de sobras suficientes.",
+      "description": "Este registro cobre os caramujos Nassarius vendidos sem nome de espécie. Nassarius é um gênero grande de búzios necrófagos dos mares do mundo todo, em fundos de areia e lama; o nome vem do latim nassa, um cesto de vime de boca estreita usado para pescar. Ficam enterrados com só o sifão comprido de fora, farejando a água, e quando algo comestível afunda o grupo inteiro aparece de uma vez e corre até a comida, por isso os aquaristas os chamam de \"caramujos zumbis\". As lojas vendem várias espécies do Caribe, do México, da Indonésia e de Tonga, inclusive o Nassarius de Tonga, maior. No aquário de recife limpam sobras de comida e animais mortos e mantêm solta a camada de cima da areia; não comem algas. São confundidos com os cerith, que pastam algas, e com os caramujos abelha.",
+      "care": "Fáceis para iniciantes, mas só num aquário com areia de vários centímetros de profundidade onde possam se enterrar; aquários sem substrato não servem. Calcule pelo menos 20 litros. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e mantenha longe de cobre. O problema mais comum é a fome num aquário limpo e com pouca comida: Nassarius famintos ficam na superfície e podem atacar uns aos outros. Mantenha grupos proporcionais à comida que chega à areia.",
+      "feeding": "Comem sobras de ração, animais mortos e detritos. Num aquário com poucos peixes, coloque um pedacinho de misis ou camarão perto da areia algumas vezes por semana.",
+      "behaviour": "Pacíficos e seguros para corais. Passam a maior parte do tempo enterrados e saem quando sentem cheiro de comida. Costumam pôr ovos no vidro e na rocha, mas os filhotes não são criados em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

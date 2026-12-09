@@ -1,0 +1,88 @@
+{
+  "id": "cerithium-caeruleum",
+  "profile": "curated",
+  "scientific_name": "Cerithium caeruleum",
+  "authority": "G. B. Sowerby II, 1855",
+  "rank": "species",
+  "family": "Cerithiidae",
+  "other_names": [
+    {
+      "name": "Cerith Sand Snail",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 216702,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "genus": "Cerithium"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "sand_bed",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "sand_sifter",
+      "nocturnal",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Sand Cerith Snail"
+      ],
+      "summary": "Knobbed cerith from East Africa and the Red Sea. Hides in the sand by day and grazes algae and detritus at night; reef safe.",
+      "description": "Ceriths are among the few cleanup-crew snails that work both the sand and the rock, and this one does both: it spends the day buried and comes out after dark to graze. In nature it is an intertidal snail of rocky shores covered with a thin film of sediment, where it lives in large numbers along East Africa, Madagascar, the Red Sea, the Arabian Peninsula and western India. Its larvae drift in the plankton for three to four months, and the snail can live about seven years. In the aquarium it eats diatoms, film and short hair algae and the detritus that settles on the sand. It is commonly confused with other ceriths sold without a species name and with the giant knobby cerith, Cerithium nodulosum.",
+      "care": "Easy for any stable reef with a sand bed and some algae; plan for at least 40 litres. All specimens sold are wild-collected. Acclimate it slowly by drip and keep it away from copper. The usual problem is hunger in a very clean tank: when algae and detritus run out, it slowly starves unless it is fed. Several can be kept together.",
+      "feeding": "Grazes diatoms, film algae and soft hair algae at night and picks detritus from the sand. In a tank with little algae, add a sinking algae wafer or a piece of nori a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It burrows in the sand by day and climbs rock and glass at night. It is not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cerithium caeruleum"
+      ],
+      "summary": "Cerith de concha nodosa da África Oriental e do Mar Vermelho. Fica enterrado de dia e pasta algas e detritos à noite; seguro para recife.",
+      "description": "Os ceritídeos estão entre os poucos caramujos da equipe de limpeza que trabalham tanto na areia quanto na rocha, e este faz as duas coisas: passa o dia enterrado e sai depois do escurecer para pastar. Na natureza é um caramujo entremarés de costões rochosos cobertos por uma camada fina de sedimento, onde vive em grande número na África Oriental, em Madagascar, no Mar Vermelho, na Península Arábica e no oeste da Índia. As larvas passam três a quatro meses no plâncton, e o caramujo pode viver uns sete anos. No aquário come diatomáceas, película de algas, algas cabelo curtas e o detrito que se acumula na areia. É confundido com outros cerith vendidos sem nome de espécie e com o cerith gigante, Cerithium nodulosum.",
+      "care": "Fácil em qualquer aquário de recife estável com fundo de areia e alguma alga; calcule pelo menos 40 litros. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e mantenha longe de cobre. O problema mais comum é a fome num aquário muito limpo: quando algas e detritos acabam, ele definha aos poucos se não for alimentado. Vários podem ficar juntos.",
+      "feeding": "Pasta diatomáceas, película de algas e algas cabelo macias à noite e cata detritos na areia. Num aquário com pouca alga, coloque uma pastilha de alga que afunda ou um pedaço de nori algumas vezes por semana.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Enterra-se na areia de dia e sobe pela rocha e pelo vidro à noite. Não é criado em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

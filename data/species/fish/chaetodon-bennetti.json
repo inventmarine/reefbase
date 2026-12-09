@@ -98,5 +98,25 @@
       "behaviour": "Pacífico com outros peixes; os adultos vivem em casais e ficam no seu trecho de recife. Come coral, então não pode conviver com corais duros. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-bennetti-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-bennetti/hero-01-1d75504c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bluelashed Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-de-bennett nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

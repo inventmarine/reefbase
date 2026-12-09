@@ -1,0 +1,117 @@
+{
+  "id": "euphyllia-glabrescens",
+  "profile": "curated",
+  "scientific_name": "Euphyllia glabrescens",
+  "authority": "(Chamisso & Eysenhardt, 1821)",
+  "rank": "species",
+  "family": "Euphylliidae",
+  "worms_aphia_id": 207617,
+  "other_names": [
+    {
+      "name": "Torch",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Euphyllia"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "gold",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 100,
+      "max": 200
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Torch Coral"
+      ],
+      "summary": "Branching stony coral with long, flowing tentacles tipped with round knobs. Moderate light, gentle flow and plenty of space for its strong sweepers.",
+      "description": "A coral with a literary pedigree: it was described in 1821 by the poet and naturalist Adelbert von Chamisso and his colleague Eysenhardt, from material gathered on Otto von Kotzebue's Russian voyage round the world of 1815 to 1818. Today it is widely kept in reef tanks, with long tentacles that ripple in the current and fill the space above its branching skeleton. In the wild it lives in a wide range of reef habitats from the Red Sea, where Corals of the World calls it rare, across the Indian Ocean and the western Pacific to Samoa. It stayed in Euphyllia when the hammer and frogspawn corals moved to Fimbriaphyllia. For reef keepers its appeal is the constant motion and the many colour forms, from plain green to gold. It is confused with the grape coral, Euphyllia cristata, the branching hammer and the long-tentacled plate coral, Heliofungia actiniformis.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more. Both wild colonies and aquacultured frags are sold; frags on plugs usually settle faster. Give it moderate light, around 100 to 200 PAR, and gentle to moderate flow that moves the tentacles without tangling them, low or in the middle of the rockwork. Keep calcium, alkalinity and magnesium stable. Its sweeper tentacles are long and strong: leave at least 15 cm to every other coral and more for delicate ones. The thing that most often goes wrong is sudden tissue loss on a head; watch for it after stings, temperature swings or a new coral arriving, and remove a head that keeps receding.",
+      "feeding": "Its symbiotic algae provide most of its energy, but it catches food readily. Offer mysis, brine shrimp or a fine coral food once a week in the evening with the pumps turned down, and let the tentacles take the food to the mouth.",
+      "behaviour": "Aggressive through its long night sweepers and long day tentacles; it usually tolerates other Euphyllia better than other corals. Clownfish sometimes host in it, which can stress a small colony. Propagated by cutting branches between heads.",
+      "colour": "Grey-green to brown tentacles with cream, green or pink round tips; gold, green-tipped and multicoloured forms are common in the trade."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Torch"
+      ],
+      "summary": "Coral duro ramificado de tentáculos longos e soltos com pontas arredondadas. Luz moderada, fluxo suave e muito espaço para os varredores fortes.",
+      "description": "Um coral com pedigree literário: foi descrito em 1821 pelo poeta e naturalista Adelbert von Chamisso e pelo colega Eysenhardt, com material coletado na viagem russa de volta ao mundo de Otto von Kotzebue, de 1815 a 1818. Hoje é muito mantido em aquários marinhos, com tentáculos longos que ondulam na correnteza e enchem o espaço sobre o esqueleto ramificado. Na natureza vive em muitos tipos de recife, do mar Vermelho, onde o Corals of the World o considera raro, pelo oceano Índico e pelo Pacífico ocidental até Samoa. Continuou em Euphyllia quando o martelo e o frogspawn passaram para Fimbriaphyllia. Para o aquarista, o atrativo é o movimento constante e as muitas formas de cor, do verde simples ao dourado. É confundido com o grape coral, Euphyllia cristata, com o martelo ramificado e com o coral placa de tentáculos longos, Heliofungia actiniformis.",
+      "care": "Indicado para quem tem um aquário marinho estável a partir de 100 litros. São vendidas colônias selvagens e frags de aquicultura; frags em plugs costumam se adaptar mais rápido. Ofereça luz moderada, entre 100 e 200 de PAR, e fluxo suave a moderado, que mova os tentáculos sem embaraçá-los, na parte baixa ou no meio da rocha. Mantenha cálcio, alcalinidade e magnésio estáveis. Os tentáculos varredores são longos e fortes: deixe pelo menos 15 cm até qualquer outro coral, e mais para os delicados. O que mais dá errado é a perda súbita de tecido numa cabeça; fique atento depois de queimaduras, oscilações de temperatura ou da chegada de um coral novo, e retire a cabeça que continuar recuando.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia, mas ele captura comida com facilidade. Ofereça mysis, artêmia ou ração fina para corais uma vez por semana, à noitinha e com as bombas reduzidas, e deixe os tentáculos levarem a comida até a boca.",
+      "behaviour": "Agressivo pelos varredores noturnos longos e pelos tentáculos compridos do dia; costuma tolerar outras Euphyllia melhor que outros corais. Palhaços às vezes se hospedam nele, o que pode estressar uma colônia pequena. Propagado cortando os ramos entre as cabeças.",
+      "colour": "Tentáculos cinza-esverdeados a marrons com pontas redondas creme, verdes ou rosa; formas douradas, de ponta verde e multicoloridas são comuns no comércio."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

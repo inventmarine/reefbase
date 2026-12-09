@@ -94,5 +94,25 @@
       "behaviour": "Territorial em volta do seu coral ou rocha, e mais agressiva com a idade; peixes que chegam perto da sua casa são expulsos. Nos grupos selvagens cada peixe fica no seu canto e os casais permanecem juntos. Os ovos são postos numa superfície dura, e o macho os guarda e ventila. Não faz mal a corais nem a invertebrados."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dascyllus-marginatus-hero-01",
+      "role": "hero",
+      "file": "media/dascyllus-marginatus/hero-01-5973fafc.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Marginated Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela marginatus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

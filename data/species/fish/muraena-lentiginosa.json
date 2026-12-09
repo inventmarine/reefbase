@@ -93,5 +93,25 @@
       "behaviour": "Solitária e reservada de dia, mais ativa depois que as luzes apagam. Defende a toca e ataca o que passar na frente na hora da comida, incluindo nadadeiras de outros peixes e os dedos do aquarista. Ignora peixes grandes demais para engolir. Duas moreias no mesmo aquário brigam por tocas, a não ser num aquário muito grande."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "muraena-lentiginosa-hero-01",
+      "role": "hero",
+      "file": "media/muraena-lentiginosa/hero-01-e2b97edf.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Jeweled Moray Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia lentiginosa nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

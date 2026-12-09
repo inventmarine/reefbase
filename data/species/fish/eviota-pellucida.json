@@ -95,5 +95,25 @@
       "behaviour": "Pacífico com tudo no aquário. Passa o dia parado em rochas, corais ou no vidro e dá pequenos saltos para pegar comida, voltando logo a pousar. Vários podem dividir o aquário, e grupinhos se espalham pela rocha. Como a maioria dos góbios, põe os ovos num ninho escondido, e um aquarista filmou um deles limpando um ninho assim embaixo de uma pedra no aquário. As larvas são minúsculas, e não há relato de criação desta espécie."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "eviota-pellucida-hero-01",
+      "role": "hero",
+      "file": "media/eviota-pellucida/hero-01-bb55aac1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Gold Neon Eviota Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Góbio-anão-transparente nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
