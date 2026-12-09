@@ -25,10 +25,10 @@ Ids are permanent slugs of the scientific name (`amphiprion-ocellaris`); variant
 
 - [Species record](https://inventmarine.github.io/reefbase/schema/species.schema.json)
 - [Manifest](https://inventmarine.github.io/reefbase/schema/index.schema.json), [changes](https://inventmarine.github.io/reefbase/schema/changes.schema.json), [aliases](https://inventmarine.github.io/reefbase/schema/aliases.schema.json)
-- [Web photos](https://inventmarine.github.io/reefbase/schema/web-photos.schema.json), [videos](https://inventmarine.github.io/reefbase/schema/videos.schema.json)
+- [Web photos](https://inventmarine.github.io/reefbase/schema/web-photos.schema.json), [videos](https://inventmarine.github.io/reefbase/schema/videos.schema.json), [featured articles](https://inventmarine.github.io/reefbase/schema/articles.schema.json)
 
 ## Optional
 
 - Attribution: "Data: ReefBase (CC BY 4.0), https://inventmarine.github.io/reefbase/".
-- Not covered by the ReefBase licenses: `data/web-photos/*` and `data/videos/*` link to photos and videos owned by others; a contributed photo (media item with `credit`) is credited to its photographer.
+- Not covered by the ReefBase licenses: `data/web-photos/*`, `data/videos/*` and `data/articles/*` link to photos, videos and articles owned by others; a contributed photo (media item with `credit`) is credited to its photographer.
 - Static files cached about 10 minutes; please cache locally and sync at most daily.
