@@ -8863,6 +8863,66 @@
     "blackcap gramma"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "choridactylus-multibarbus",
+   "base": "Choridactylus multibarbus orangebanded stingfish",
+   "colour_term": "orangebanded stingfish",
+   "match": [
+    "multibarbu",
+    "orangebanded stingfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinopias-eschmeyeri",
+   "base": "Rhinopias eschmeyeri paddle scorpionfish",
+   "colour_term": "paddle scorpionfish",
+   "match": [
+    "eschmeyer",
+    "paddle scorpionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "rhinopias-frondosa",
+   "base": "Rhinopias frondosa rhinopias scorpionfish",
+   "colour_term": "rhinopias scorpionfish",
+   "match": [
+    "frondos",
+    "rhinopias scorpionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "sebastapistes-cyanostigma",
+   "base": "Sebastapistes cyanostigma yellow spot scorpionfish",
+   "colour_term": "yellow spot scorpionfish",
+   "match": [
+    "cyanostigm",
+    "yellow spot scorpionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "synanceia-horrida",
+   "base": "Synanceia horrida estuarine stonefish",
+   "colour_term": "estuarine stonefish",
+   "match": [
+    "estuarine stonefish",
+    "horrid"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "synanceia-verrucosa",
+   "base": "Synanceia verrucosa barrier reef stonefish",
+   "colour_term": "barrier reef stonefish",
+   "match": [
+    "barrier reef stonefish",
+    "verrucos"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
