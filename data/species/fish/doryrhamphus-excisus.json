@@ -1,0 +1,105 @@
+{
+  "id": "doryrhamphus-excisus",
+  "profile": "curated",
+  "scientific_name": "Doryrhamphus excisus",
+  "authority": "Kaup, 1856",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "worms_aphia_id": 218002,
+  "other_names": [
+    {
+      "name": "Fantail Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pacific Bluestripe Pipefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Doryrhamphus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "copepods",
+        "frozen_mysis",
+        "live_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bluestripe Pipefish"
+      ],
+      "summary": "Tiny flagtail pipefish that lives in faithful pairs. Captive-bred fish are now sold, but it still needs a mature tank rich in copepods.",
+      "description": "A pipefish that takes partnership seriously: FishBase lists it as monogamous both in behaviour and in its genes, with pairs that stay together and share a home range rather than defending a territory. It also has a remarkably wide range, from the Persian Gulf and East Africa across the Indo-Pacific to the west coast of the Americas, split into three subspecies, including one in the Red Sea and one in the eastern Pacific. In the wild it is an uncommon, secretive fish of crevices in rock and coral and the shade under ledges, in lagoons and on seaward reefs down to about 50 metres. Its small size suits a mature nano reef, and captive-bred fish have become available in the trade. As in all pipefish, the male carries the eggs in a brood pouch under his tail.",
+      "care": "For keepers with some experience and a mature tank of at least 75 litres with plenty of live rock, crevices and a well-established copepod population. Captive-bred fish are now offered next to wild-collected ones and are the better choice. Most losses come from starvation: its mouth is tiny, it eats slowly, and faster fish or a tank short of pods leave it hungry. Keep a pair, bought together, and only calm tankmates; mandarins and other pod hunters compete for the same food.",
+      "feeding": "Eats copepods and other tiny crustaceans and plankton. Feed very small foods three to five times a day: live copepods, newly hatched or enriched brine shrimp, small frozen mysis and fine frozen plankton foods. Make sure the food drifts past it slowly, near its cover.",
+      "behaviour": "Peaceful and harmless to corals and to all but the tiniest invertebrates. Pairs stay together and swim close to rock and under overhangs. The male carries the eggs under his tail until they hatch, and pairs breed in aquariums; keepers have raised the fry on tiny live foods in separate tanks."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cachimbo-de-listra-azul"
+      ],
+      "summary": "Pequeno peixe-cachimbo de cauda em leque que vive em casais fiéis. Já há exemplares de cativeiro, mas ainda exige aquário maduro e rico em copépodes.",
+      "description": "Um peixe-cachimbo que leva a parceria a sério: o FishBase o descreve como monogâmico tanto no comportamento quanto nos genes, com casais que ficam juntos e dividem uma área de vida em vez de defender um território. Tem também uma distribuição muito ampla, do golfo Pérsico e da África Oriental, por todo o Indo-Pacífico, até a costa oeste das Américas, dividida em três subespécies, uma delas no mar Vermelho e outra no Pacífico leste. Na natureza é um peixe incomum e discreto, que vive em frestas de rochas e corais e na sombra das saliências, em lagoas e recifes externos até cerca de 50 metros. O tamanho pequeno combina com um nano reef maduro, e exemplares criados em cativeiro já aparecem no comércio. Como em todos os peixes-cachimbo, o macho carrega os ovos numa bolsa incubadora sob a cauda.",
+      "care": "Para aquaristas com alguma experiência e um aquário maduro de pelo menos 75 litros, com bastante rocha viva, frestas e uma população de copépodes bem estabelecida. Exemplares criados em cativeiro já são vendidos ao lado dos capturados na natureza e são a melhor escolha. A maior parte das perdas vem da fome: a boca é minúscula, ele come devagar, e peixes mais rápidos ou um aquário com poucos copépodes o deixam com fome. Mantenha um casal comprado junto e só companheiros calmos; mandarins e outros caçadores de copépodes disputam a mesma comida.",
+      "feeding": "Come copépodes e outros crustáceos minúsculos e plâncton. Ofereça alimentos bem pequenos de três a cinco vezes por dia: copépodes vivos, náuplios ou artêmia enriquecida, mysis congelada miúda e plâncton congelado fino. Faça a comida passar devagar perto dele, junto ao abrigo.",
+      "behaviour": "Pacífico e inofensivo para corais e para quase todos os invertebrados, exceto os minúsculos. Os casais ficam juntos e nadam perto das rochas e sob as saliências. O macho leva os ovos sob a cauda até a eclosão, e casais se reproduzem em aquário; aquaristas já criaram os filhotes com alimentos vivos minúsculos em aquários separados."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
