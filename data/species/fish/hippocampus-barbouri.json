@@ -1,0 +1,96 @@
+{
+  "id": "hippocampus-barbouri",
+  "profile": "curated",
+  "scientific_name": "Hippocampus barbouri",
+  "authority": "Jordan & Richardson, 1908",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Barbouri Seahorse",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Zebra-snout Seahorse",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 275186,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 25
+      }
+    },
+    "features": [
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Barbour's Seahorse"
+      ],
+      "summary": "Spiny seahorse from the Philippines, Malaysia and Indonesia that clings to hard corals. Captive-bred fish suit a calm, dedicated tank.",
+      "description": "Most seahorses wrap their tails around seagrass or soft growths, but this one is often found holding on to hard corals, apparently untroubled by their stinging cells. It lives in shallow water, no deeper than about 12 metres, around Indonesia, Malaysia and the Philippines. It is a popular spiny seahorse in the aquarium trade, and captive-bred fish now reach hobbyists alongside wild ones. In the wild it is listed as Vulnerable: besides collection for aquariums, many are bleached, dried and sold for traditional Chinese medicine. As in every seahorse, the male carries the eggs in a pouch on his belly until the young are born. It is often confused with the hedgehog seahorse and the thorny seahorse.",
+      "care": "Suits a keeper with some saltwater experience who can give it a dedicated tank: at least 115 litres for a pair, taller than it is long, with gentle flow and plenty of hitching posts. Choose captive-bred fish, which eat frozen food; wild ones often refuse it at first and can bring parasites. Keep the water clean and on the cool side for a tropical tank, about 22 to 25 °C, because bacterial infections are the usual cause of losses. Keep a pair or a small group, alone or with a few slow, peaceful fish; leave out crabs, fast feeders, anemones and stinging corals, whatever it tolerates on the reef. All seahorses are listed in CITES Appendix II.",
+      "feeding": "A predator of tiny crustaceans that it sucks in through its snout. Give thawed frozen mysis two or three times a day, so that it can pick pieces off the bottom or out of the water as they pass. Enriched live adult brine shrimp helps to start a new fish or one that has stopped eating, but it is not a complete diet on its own. Remove leftovers before they foul the water.",
+      "behaviour": "Gentle and slow. It can be kept as a pair or as a small group of its own kind. The male carries the eggs in his brood pouch and gives birth to fully formed young, which need live food in a separate rearing tank. It does not harm corals, fish or invertebrates; the danger runs the other way, from stinging corals, anemones and aggressive tankmates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-de-barbour"
+      ],
+      "summary": "Cavalo-marinho espinhoso das Filipinas, Malásia e Indonésia que se agarra a corais duros. Exemplares de cativeiro pedem aquário calmo e dedicado.",
+      "description": "A maioria dos cavalos-marinhos enrola a cauda em capim marinho ou em organismos moles, mas este costuma ser encontrado agarrado a corais duros, sem parecer se importar com suas células urticantes. Vive em águas rasas, até uns 12 metros, na Indonésia, na Malásia e nas Filipinas. É um cavalo-marinho espinhoso muito procurado no aquarismo, e hoje exemplares criados em cativeiro chegam ao mercado ao lado dos selvagens. Na natureza é classificado como Vulnerável: além da coleta para aquários, muitos são branqueados, secos e vendidos para a medicina tradicional chinesa. Como em todo cavalo-marinho, o macho carrega os ovos numa bolsa na barriga até o nascimento dos filhotes. É frequentemente confundido com o cavalo-marinho-ouriço e com o Hippocampus histrix.",
+      "care": "Indicado para quem já tem alguma experiência com aquário marinho e pode dar a ele um aquário só seu: pelo menos 115 litros para um casal, mais alto do que comprido, com correnteza suave e muitos pontos de apoio. Escolha exemplares de cativeiro, que comem congelados; os selvagens muitas vezes recusam no início e podem trazer parasitas. Mantenha a água limpa e no lado frio do tropical, entre 22 e 25 °C, porque infecções bacterianas são a causa habitual de perdas. Mantenha um casal ou um pequeno grupo, sozinhos ou com poucos peixes lentos e pacíficos; deixe de fora caranguejos, peixes vorazes, anêmonas e corais urticantes, mesmo que ele os tolere no recife. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Caçador de crustáceos minúsculos, que ele suga pelo focinho. Dê mysis congelado e descongelado duas ou três vezes por dia, para que ele pegue os pedaços no fundo ou quando passam na água. Artêmia adulta viva e enriquecida ajuda a adaptar um peixe novo ou que parou de comer, mas não serve como dieta completa. Retire as sobras antes que sujem a água.",
+      "behaviour": "Manso e lento. Pode ser mantido em casal ou em pequeno grupo da mesma espécie. O macho carrega os ovos na bolsa incubadora e dá à luz filhotes já formados, que precisam de alimento vivo num aquário de criação separado. Não faz mal a corais, peixes ou invertebrados; o perigo é o contrário, vindo de corais urticantes, anêmonas e companheiros agressivos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
