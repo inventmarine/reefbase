@@ -111,6 +111,25 @@
       "colour": "Placas finas vermelhas, vermelhas e azuis, ou azuis a roxas, com brilho iridescente e metálico."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "collospongia-sp-hero-01",
+      "role": "hero",
+      "file": "media/collospongia-sp/hero-01-72f4775a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Photosynthetic Plating Sponge in a reef aquarium.",
+        "pt-BR": "Esponja fotossintética em placas em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

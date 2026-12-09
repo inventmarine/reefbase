@@ -124,5 +124,25 @@
       "colour": "Domo creme, cinza ou marrom-acinzentado de coralitos redondos e elevados, às vezes esverdeado; peças do comércio podem ser verdes e roxas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "diploastrea-heliopora-hero-01",
+      "role": "hero",
+      "file": "media/diploastrea-heliopora/hero-01-de6d2546.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Diploastrea Brain Coral in a reef aquarium.",
+        "pt-BR": "Diploastrea em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -122,6 +122,25 @@
       "colour": "Pólipos amarelo-vivos a dourados, de tentáculos finos em volta de um disco amarelo ou claro, sobre uma base fina amarelo-amarronzada."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "undescribed-zoanthid-hero-01",
+      "role": "hero",
+      "file": "media/undescribed-zoanthid/hero-01-547cf93e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Yellow Polyps in a reef aquarium.",
+        "pt-BR": "Pólipo amarelo em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
