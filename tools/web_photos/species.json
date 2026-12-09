@@ -9398,6 +9398,96 @@
     "glass cardinal"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "acreichthys-tomentosus",
+   "base": "Acreichthys tomentosus aiptasia eating filefish",
+   "colour_term": "aiptasia eating filefish",
+   "match": [
+    "aiptasia eating filefish",
+    "tomentosu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cantherhines-dumerili",
+   "base": "Cantherhines dumerilii clown filefish",
+   "colour_term": "clown filefish",
+   "match": [
+    "clown filefish",
+    "dumerili"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cantherhines-pardalis",
+   "base": "Cantherhines pardalis honeycomb filefish",
+   "colour_term": "honeycomb filefish",
+   "match": [
+    "honeycomb filefish",
+    "pardali"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "chaetodermis-penicilligerus",
+   "base": "Chaetodermis penicilligerus leafy filefish",
+   "colour_term": "leafy filefish",
+   "match": [
+    "leafy filefish",
+    "penicilligeru"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pervagor-alternans",
+   "base": "Pervagor alternans yellow eyed leather jacket",
+   "colour_term": "yellow eyed leather jacket",
+   "match": [
+    "alternan",
+    "yellow eyed leather jacket"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pervagor-melanocephalus",
+   "base": "Pervagor melanocephalus colored filefish",
+   "colour_term": "colored filefish",
+   "match": [
+    "colored filefish",
+    "melanocephalu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "meuschenia-australis",
+   "base": "Meuschenia australis brown striped filefish",
+   "colour_term": "brown striped filefish",
+   "match": [
+    "australi",
+    "brown striped filefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "monacanthus-chinensis",
+   "base": "Monacanthus chinensis fan bellied filefish",
+   "colour_term": "fan bellied filefish",
+   "match": [
+    "chinensi",
+    "fan bellied filefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "oxymonacanthus-longirostris",
+   "base": "Oxymonacanthus longirostris orange spotted filefish",
+   "colour_term": "orange spotted filefish",
+   "match": [
+    "longirostri",
+    "orange spotted filefish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
