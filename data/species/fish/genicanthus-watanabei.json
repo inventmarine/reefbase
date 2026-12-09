@@ -100,6 +100,25 @@
       "behaviour": "Nadador ativo e gentil que convive com a maioria dos peixes pacíficos e pode ser intimidado pelos mais agitados. Machos não se toleram. Pode viver em casal ou num pequeno harém; como nos parentes, todo peixe nasce fêmea e o dominante vira macho."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "genicanthus-watanabei-hero-01",
+      "role": "hero",
+      "file": "media/genicanthus-watanabei/hero-01-0f2c54ae.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female Watanabe’s angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de anjo watanabei nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
