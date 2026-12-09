@@ -99,5 +99,25 @@
       "behaviour": "Passa o dia enterrada e fica ativa depois que escurece. É pacífica com a própria espécie, então um pequeno grupo funciona, mas come qualquer camarão ou peixinho. Como outros cefalópodes, tem mordida venenosa para dominar as presas. Em cativeiro acasala e desova durante toda a vida adulta, e os filhotes já foram criados até a idade adulta em aquários públicos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sepioloidea-lineolata-hero-01",
+      "role": "hero",
+      "file": "media/sepioloidea-lineolata/hero-01-c1011e05.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A striped pyjama squid resting on sand in a marine aquarium.",
+        "pt-BR": "Uma lula-pijama listrada sobre a areia em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

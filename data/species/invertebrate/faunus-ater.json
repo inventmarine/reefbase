@@ -113,5 +113,25 @@
       "behaviour": "Pacífico com peixes, camarões e outros caramujos, e vários podem ficar juntos. Passa boa parte do tempo cavando a areia. A reprodução exige água salobra, e os filhotes não são criados em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "faunus-ater-hero-01",
+      "role": "hero",
+      "file": "media/faunus-ater/hero-01-7cfce3d2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A black devil snail extends its two tentacles as it crawls across pale sand.",
+        "pt-BR": "Um caramujo black devil estende os dois tentáculos ao rastejar sobre a areia clara."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
