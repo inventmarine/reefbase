@@ -1,0 +1,104 @@
+{
+  "id": "ostorhinchus-cyanosoma",
+  "profile": "curated",
+  "scientific_name": "Ostorhinchus cyanosoma",
+  "authority": "(Bleeker, 1853)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Orange-lined Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Goldenstriped Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Apogon à rayures jaunes",
+      "lang": "fr",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 319876,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ostorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowstriped Cardinalfish"
+      ],
+      "summary": "Small, peaceful cardinalfish that shelters in ledges and among urchin spines; hardy, eats frozen food and suits a group in a reef tank.",
+      "description": "A small fish with a big range and an unusual choice of shelter. It is found from the Persian Gulf and the Red Sea south to Mozambique and east to Fiji and Tonga, north to the Ryukyu and Bonin islands and south to New Caledonia. In clear lagoons and on seaward reefs, down to about 50 metres, it gathers in small or large groups under ledges, in holes and even among the long spines of sea urchins. It feeds on planktonic crustaceans and small invertebrates. Keepers like it as a peaceful, reef-safe fish that stays small and looks good in a group, and it has been reared in captivity. As in other cardinalfish, partners pair up for courtship and spawning, and the male broods the eggs in his mouth. It is often confused with the southern orange-lined cardinalfish (Ostorhinchus properuptus) and the yellow cardinalfish (Ostorhinchus luteus).",
+      "care": "A good fish for beginners and for any peaceful reef tank of 100 litres or more with caves and overhangs where it can shelter. Every specimen sold is wild-collected, although the species has been raised in captivity. Keep a group of three to five, or a pair; a lone fish tends to stay hidden. The most frequent problem is a shy newcomer that does not get enough food among quicker fish, so choose calm tankmates and watch that it eats.",
+      "feeding": "A carnivore that eats planktonic crustaceans and small invertebrates. Feed two or three small meals a day of thawed frozen mysis, brine shrimp and mixed meaty foods; many take small pellets once settled. Food that drifts slowly past its shelter is taken most readily.",
+      "behaviour": "Peaceful with other fish and with invertebrates. A group stays close together near cover during the day. Pairs form within the group to spawn; the male then carries the eggs in his mouth until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-de-listras-amarelas"
+      ],
+      "summary": "Peixe-cardeal pequeno e pacífico que se abriga em fendas e entre espinhos de ouriços; resistente, come congelados e vive bem em grupo.",
+      "description": "Um peixe pequeno com uma área enorme e um abrigo fora do comum. Ocorre do Golfo Pérsico e do Mar Vermelho até Moçambique e, a leste, até Fiji e Tonga, ao norte até as ilhas Ryukyu e Bonin e ao sul até a Nova Caledônia. Em lagoas de água clara e em recifes externos, até cerca de 50 metros, junta-se em grupos pequenos ou grandes sob saliências, em buracos e até entre os longos espinhos de ouriços-do-mar. Come crustáceos do plâncton e pequenos invertebrados. Os aquaristas gostam dele por ser pacífico, seguro para o reef, pequeno e bonito em grupo, e a espécie já foi criada em cativeiro. Como os outros peixes-cardeais, forma casais para o cortejo e a desova, e o macho incuba os ovos na boca. Costuma ser confundido com o cardeal-de-listras-laranja-do-sul (Ostorhinchus properuptus) e com o cardeal-amarelo (Ostorhinchus luteus).",
+      "care": "Um bom peixe para iniciantes e para qualquer aquário reef tranquilo a partir de 100 litros, com tocas e saliências onde ele possa se abrigar. Todos os exemplares à venda são coletados na natureza, embora a espécie já tenha sido criada em cativeiro. Mantenha um grupo de três a cinco, ou um casal; sozinho, tende a ficar escondido. O problema mais frequente é o recém-chegado tímido que não come o suficiente no meio de peixes mais rápidos, por isso escolha companheiros calmos e confira se ele está comendo.",
+      "feeding": "Carnívoro que come crustáceos do plâncton e pequenos invertebrados. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados e descongelados; muitos aceitam ração em grânulos pequenos depois de adaptados. Ele pega melhor a comida que passa devagar perto do abrigo.",
+      "behaviour": "Pacífico com outros peixes e com invertebrados. Durante o dia o grupo fica junto perto de um abrigo. Os casais se formam dentro do grupo para desovar; o macho carrega os ovos na boca até a eclosão."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
