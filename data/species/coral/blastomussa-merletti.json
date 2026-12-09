@@ -124,6 +124,25 @@
       "colour": "Mantos vermelho-escuros ou vinho com disco oral verde; também formas rosa, laranja, roxas ou de face azul-esverdeada, e cinza com bordas brancas."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "blastomussa-merletti-hero-01",
+      "role": "hero",
+      "file": "media/blastomussa-merletti/hero-01-b4e59aef.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Blastomussa merleti coral in a reef aquarium.",
+        "pt-BR": "Coral Blastomussa merleti em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

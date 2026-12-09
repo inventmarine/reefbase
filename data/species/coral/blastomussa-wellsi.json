@@ -113,6 +113,25 @@
       "colour": "Mantos carnudos vermelho-escuros, roxos ou verdes em volta de um disco oral contrastante, muitas vezes verde-neon; há formas cinza e de uma só cor."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "blastomussa-wellsi-hero-01",
+      "role": "hero",
+      "file": "media/blastomussa-wellsi/hero-01-f387db30.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Big Polyp Blastomussa coral in a reef aquarium.",
+        "pt-BR": "Coral Blastomussa wellsi em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

@@ -118,5 +118,25 @@
       "colour": "Bolhas lisas brancas, creme ou cinza-azuladas, muitas vezes com tom verde; as formas verdes são comuns no comércio."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "plerogyra-sinuosa-hero-01",
+      "role": "hero",
+      "file": "media/plerogyra-sinuosa/hero-01-183794da.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Bubble Coral coral in a reef aquarium.",
+        "pt-BR": "Coral Coral bolha em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
