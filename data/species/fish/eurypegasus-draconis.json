@@ -1,0 +1,95 @@
+{
+  "id": "eurypegasus-draconis",
+  "profile": "curated",
+  "scientific_name": "Eurypegasus draconis",
+  "authority": "(Linnaeus, 1766)",
+  "rank": "species",
+  "family": "Pegasidae",
+  "worms_aphia_id": 218161,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Eurypegasus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 190,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Short Dragonfish"
+      ],
+      "summary": "A bottom-dwelling seamoth that sheds its skin and searches the substrate for tiny prey.",
+      "description": "The short dragonfish lives on sandy and silty bottoms, often among seagrass in sheltered bays. It periodically sheds its skin in one piece. Adults are usually found in closely associated pairs, and their slow search for tiny prey makes them interesting to observe in a suitable specialist system. It may be confused with Pegasus volitans.",
+      "care": "For expert keepers with a mature aquarium of at least 190 litres and a broad, open area of fine live sand. Specimens sold for aquariums are wild-collected. Keep a compatible pair or a single fish with only very calm companions. The main risk is starvation: confirm a reliable supply of suitable live prey before purchase and avoid competition.",
+      "feeding": "Offer small live marine crustaceans at the substrate in several small feeds each day. Watch each fish eat; a mature sand bed and refugium can help sustain natural prey but do not replace observation and supplementary feeding.",
+      "behaviour": "Slow and peaceful, it can be outcompeted by faster fish. In nature adults form close pairs, and spawning has been observed in aquariums. Avoid aggressive tankmates and animals that disturb or consume its food supply."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mariposa-dragão"
+      ],
+      "summary": "Peixe-mariposa de fundo que troca a pele e procura presas minúsculas no substrato.",
+      "description": "O peixe-mariposa-dragão vive em fundos de areia e lodo, muitas vezes entre capins marinhos de baías abrigadas. Periodicamente troca a pele em uma peça. Os adultos costumam formar pares próximos, e a busca lenta por presas pequenas pode ser observada em um sistema especializado adequado. Pode ser confundido com Pegasus volitans.",
+      "care": "Para aquaristas especialistas, em aquário maduro de pelo menos 190 litros, com ampla área aberta de areia fina viva. Os exemplares do comércio são coletados na natureza. Mantenha um casal compatível ou um só com companheiros muito tranquilos. O maior risco é a fome: garanta uma fonte confiável de presas vivas adequadas antes da compra e evite competição.",
+      "feeding": "Ofereça pequenos crustáceos marinhos vivos junto ao substrato, em várias refeições pequenas ao dia. Observe cada peixe comer; areia madura e refúgio ajudam a manter presas naturais, mas não substituem a observação e a alimentação complementar.",
+      "behaviour": "Lento e pacífico, pode perder alimento para peixes mais rápidos. Na natureza os adultos formam pares próximos, e já houve desova em aquários. Evite companheiros agressivos e animais que perturbem ou consumam sua fonte de alimento."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "eurypegasus-draconis-hero-01",
+      "role": "hero",
+      "file": "media/eurypegasus-draconis/hero-01-417f10f2.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Short dragonfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-mariposa-dragão nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

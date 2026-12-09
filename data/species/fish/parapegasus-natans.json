@@ -1,0 +1,82 @@
+{
+  "id": "parapegasus-natans",
+  "profile": "curated",
+  "scientific_name": "Pegasus volitans",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Pegasidae",
+  "worms_aphia_id": 218163,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pegasus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 380,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed",
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Longtail Seamoth"
+      ],
+      "summary": "A slow-feeding seamoth that moves over sand and mud in search of tiny animals.",
+      "description": "The longtail seamoth lives on soft bottoms in sheltered bays and estuaries of the Indo-West Pacific, sometimes among seagrass. It moves across the bottom rather than behaving like an open-water swimmer. The older trade name Parapegasus natans is a synonym of Pegasus volitans. It may be confused with Eurypegasus draconis.",
+      "care": "For expert keepers with a mature aquarium of at least 380 litres and a broad, open sand bed. Aquarium specimens are wild-collected. Keep one or an established compatible pair with very calm companions. The greatest challenge is providing enough live bottom-dwelling food and confirming that each animal eats; fast tankmates can cause starvation.",
+      "feeding": "Provide small live marine crustaceans where the fish searches the substrate, in several small feeds each day. A mature refugium can help supply prey, but watch feeding closely and supplement as needed.",
+      "behaviour": "Generally peaceful and easily disturbed by active fish. Adults are often encountered in pairs in nature; avoid aggressive companions and competitors that strip the sand bed of small prey."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mariposa-de-cauda-longa"
+      ],
+      "summary": "Peixe-mariposa de alimentação lenta que percorre areia e lodo em busca de pequenos animais.",
+      "description": "O peixe-mariposa-de-cauda-longa vive em fundos macios de baías e estuários abrigados do Indo-Pacífico ocidental, às vezes entre capins marinhos. Desloca-se pelo fundo em vez de nadar como um peixe de águas abertas. O nome antigo de comércio Parapegasus natans é sinônimo de Pegasus volitans. Pode ser confundido com Eurypegasus draconis.",
+      "care": "Para aquaristas especialistas, em aquário maduro de pelo menos 380 litros e ampla área aberta de areia. Os exemplares de aquário são coletados na natureza. Mantenha um ou um casal compatível já formado com companheiros muito tranquilos. O maior desafio é fornecer presas vivas suficientes no fundo e confirmar que cada animal coma; peixes rápidos podem causar fome.",
+      "feeding": "Ofereça pequenos crustáceos marinhos vivos onde o peixe procura alimento no substrato, em várias refeições pequenas ao dia. Um refúgio maduro ajuda a fornecer presas, mas é preciso observar a alimentação e complementar quando necessário.",
+      "behaviour": "Geralmente pacífico e facilmente incomodado por peixes ativos. Na natureza, adultos são encontrados em pares; evite companheiros agressivos e competidores que consumam as pequenas presas da areia."
+    }
+  },
+  "synonyms": [
+    "Parapegasus natans"
+  ],
+  "other_names": [
+    {
+      "name": "Parapegasus natans",
+      "kind": "former"
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
