@@ -1,0 +1,105 @@
+{
+  "id": "doryrhamphus-pessuliferus",
+  "profile": "curated",
+  "scientific_name": "Dunckerocampus pessuliferus",
+  "authority": "Fowler, 1938",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "worms_aphia_id": 310946,
+  "synonyms": [
+    "Doryrhamphus pessuliferus"
+  ],
+  "other_names": [
+    {
+      "name": "Yellowbar Pipefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Multibanded Pipefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Doryrhamphus pessuliferus",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Dunckerocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves",
+      "copepod_population"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "live_brine",
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "cleaner",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Banded Pipefish"
+      ],
+      "summary": "Flagtail pipefish of muddy Indo-Pacific slopes that cleans other fish. Peaceful, but needs a calm, mature reef and patient feeding.",
+      "description": "Most reef pipefish live among coral, but this one prefers mud. FishBase describes adults on muddy bottoms in calm, fairly deep water that waves do not reach, where pairs swim close to the bottom around large, isolated coral heads on mud slopes; it also enters shallow estuaries, and has been recorded from about 1 to 44 metres in the Indo-West Pacific. There it works as an active cleaner, picking parasites from other fish. It is one of the flagtail pipefishes of the genus Dunckerocampus, and older books and shop lists still call it Doryrhamphus pessuliferus. For reef keepers it is an open-swimming pipefish that pairs well and stays in view near its cave. As in all pipefish, the male carries the eggs in a brood pouch under his tail. It is easily confused with the banded pipefish, Dunckerocampus dactyliophorus, and with Dunckerocampus multiannulatus.",
+      "care": "For keepers with some experience and a mature, peaceful reef of at least 150 litres with caves and overhangs and a healthy pod population. Every specimen sold is wild-collected. The thing that most often goes wrong is feeding: new fish may take only live food at first, and fast eaters leave it hungry. Keep one fish or a pair, with calm tankmates only, and keep it away from anemones and other strongly stinging animals.",
+      "feeding": "A carnivore that picks small crustaceans, plankton and parasites. Start with live, enriched adult brine shrimp and live copepods, then wean it onto thawed frozen mysis and brine shrimp. Feed small portions three or four times a day near its cave.",
+      "behaviour": "Peaceful and harmless to corals and to invertebrates it cannot swallow. It lives alone or in pairs, and pairs court and spawn in aquariums. The male carries the eggs under his tail until they hatch. It may clean other fish in the tank."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cachimbo-de-faixas-amarelas"
+      ],
+      "summary": "Peixe-cachimbo de cauda em leque das encostas lamosas do Indo-Pacífico, que limpa outros peixes. Pacífico, mas pede aquário calmo, maduro e paciência.",
+      "description": "A maioria dos peixes-cachimbo de recife vive entre corais, mas este prefere a lama. O FishBase descreve os adultos em fundos lamosos, em águas calmas e relativamente profundas onde as ondas não chegam, com casais nadando rente ao fundo em volta de grandes cabeças de coral isoladas em encostas de lama; ele também entra em estuários rasos e já foi registrado de cerca de 1 a 44 metros no Indo-Pacífico ocidental. Lá trabalha como limpador ativo, tirando parasitas de outros peixes. É um dos peixes-cachimbo de cauda em leque do gênero Dunckerocampus, e livros antigos e listas de lojas ainda o chamam de Doryrhamphus pessuliferus. Para quem tem aquário reef, é um peixe-cachimbo que nada em água aberta, forma casal com facilidade e fica à vista perto da toca. Como em todos os peixes-cachimbo, o macho carrega os ovos numa bolsa incubadora sob a cauda. É fácil de confundir com o peixe-cachimbo-anelado, Dunckerocampus dactyliophorus, e com Dunckerocampus multiannulatus.",
+      "care": "Para aquaristas com alguma experiência e um aquário reef maduro e tranquilo, a partir de 150 litros, com tocas, saliências e uma boa população de copépodes. Todos os exemplares à venda são capturados na natureza. O que mais dá errado é a alimentação: peixes novos podem aceitar só comida viva no início, e peixes rápidos o deixam com fome. Mantenha um exemplar ou um casal, só com companheiros calmos, e longe de anêmonas e outros animais que queimam forte.",
+      "feeding": "Carnívoro que cata pequenos crustáceos, plâncton e parasitas. Comece com artêmia adulta viva e enriquecida e copépodes vivos, depois acostume aos poucos com mysis e artêmia congeladas e descongeladas. Ofereça porções pequenas três ou quatro vezes por dia perto da toca.",
+      "behaviour": "Pacífico e inofensivo para corais e para invertebrados que não consegue engolir. Vive sozinho ou em casal, e casais fazem a corte e desovam em aquário. O macho leva os ovos sob a cauda até a eclosão. Pode limpar outros peixes do aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
