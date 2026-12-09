@@ -136,7 +136,7 @@
       "colour": "Tecido azul, verde, roxo, creme ou amarelo, muitas vezes com pontas de crescimento e pólipos contrastantes em vermelho, verde, rosa ou laranja."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-tenuis--cherry-bomb",
@@ -425,6 +425,26 @@
           "summary": "Coralitos laranja a rosa com pólipos verde-amarelados ou laranja e pontas azul-claro a verde-azuladas em ramos eretos.",
           "description": "Mango Passion é um nome comercial para uma Acropora tenuis laranja e rosa vendida como frags de aquacultura. Tem pólipos laranja-dourados sobre coralitos rosa a laranja, com pontas de crescimento azul-claro a turquesa em ramos eretos; algumas peças parecem quase só rosa e azuis, outras laranja por inteiro com pontas claras. Vários vendedores a oferecem, e uma fazenda diz que seu estoque cresceu bastante. É mais quente e mais laranja que a Blueberry Mai Tai, e o manejo é o de outras A. tenuis. O equilíbrio entre laranja e rosa muda com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-tenuis-hero-01",
+      "role": "hero",
+      "file": "media/acropora-tenuis/hero-01-5c1acea1.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Tan Acropora tenuis bush with tightly spaced radiating branches",
+        "pt-BR": "Colônia bege de Acropora tenuis com ramos radiais próximos"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]

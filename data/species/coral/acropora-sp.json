@@ -580,5 +580,25 @@
         }
       }
     }
+  ],
+  "media": [
+    {
+      "id": "acropora-sp-hero-01",
+      "role": "hero",
+      "file": "media/acropora-sp/hero-01-e94891cf.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pale pink Acropora colony with a spreading network of fine branches",
+        "pt-BR": "Colônia rosa-clara de Acropora com ramos finos e espalhados"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
   ]
 }
