@@ -769,7 +769,9 @@
       box.querySelector('.hero-img').dataset.wp = fromRep ? rep.id : s.id;     // whose web photos the enlarged view browses
       const img = box.querySelector('.hero-img img');
       img.addEventListener('error', () => { if (img.src !== p.thumb) img.src = p.thumb; }, { once: true });
-      box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>, found through Google Images. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
+      const credit = p.credit ? ` · © ${esc(p.credit)}` : '';
+      const license = p.license ? ` · ${p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener">${esc(p.license)}</a>` : esc(p.license)}` : '';
+      box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>${credit}${license}. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
     })();
     fillVcardThumbs(app);
     if (!index) {
