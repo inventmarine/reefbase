@@ -99,5 +99,25 @@
       "behaviour": "Agressivo com outros peixes-falcão e com os peixes que dividem o seu espaço ou chegam depois dele. Na natureza um macho territorial mantém um harém de fêmeas, e os casais sobem juntos ao entardecer para desovar na coluna d'água. Reprodução em aquário doméstico não foi confirmada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "paracirrhites-forsteri-hero-01",
+      "role": "hero",
+      "file": "media/paracirrhites-forsteri/hero-01-2e07abac.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Freckled Hawkfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-falcão freckled nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

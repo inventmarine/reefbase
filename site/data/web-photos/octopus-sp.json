@@ -1,0 +1,26 @@
+{
+ "species_id": "octopus-sp",
+ "source": "google_images",
+ "query": "Octopus Octopus",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://ts4.mm.bing.net/th?id=OIP.Q2kO9m1l9JEwo5UGwk8-_QHaFo&pid=15.1",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/1280px-Octopus2.jpg",
+   "width": null,
+   "height": null,
+   "page": "https://en.wikipedia.org/wiki/Common_octopus",
+   "site": "en.wikipedia.org",
+   "title": "Common octopus - Wikipedia"
+  }
+ ]
+}
