@@ -1,0 +1,129 @@
+{
+  "id": "clavularia-sp",
+  "profile": "curated",
+  "scientific_name": "Clavularia sp.",
+  "authority": "Blainville, 1830",
+  "rank": "genus",
+  "family": "Clavulariidae",
+  "worms_aphia_id": 125286,
+  "other_names": [
+    {
+      "name": "Glove Polyp",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Star Polyps",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Palm Tree Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Eight Tentacle Polyp",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Clavularia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "white",
+    "pink"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "fast",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Clove Polyps",
+        "Clavularia"
+      ],
+      "summary": "Fast-spreading soft coral with tall, eight-tentacled polyps that rise from runners on the rock. Hardy, but it can creep onto its neighbours.",
+      "description": "A soft coral that has interested chemists as much as reef keepers: the Okinawan Clavularia viridis is the source of the clavulones, prostaglandin-like compounds studied for their action on tumour cells. In the aquarium it is kept as an easy, fast-growing coral whose long polyps wave in the current. Each polyp sits in a tube that rises from thin runners, or stolons, which creep over rock and rubble and bud new polyps as they go. WoRMS places the genus in its own family, Clavulariidae, with about 70 accepted species that are separated by their sclerites, so aquarium colonies are sold under the genus name, and fragged colour strains are traded among keepers under trade names. Outside its range it can become a pest: Clavularia cf. viridis of aquarium origin has spread on a rocky reef at Angra dos Reis, Rio de Janeiro, Brazil (Mantelatto et al., Marine Pollution Bulletin, 2018). It is confused with green star polyps, Knopia, Anthelia and Xenia.",
+      "care": "A good soft coral for a first reef tank of 60 litres or more, and most colonies sold are aquacultured frags. Moderate light, around 50 to 150 PAR, suits it, and it accepts more once adjusted. Give it moderate to strong flow: detritus that settles around the base of the polyps slows the colony down. It has no sweeper tentacles and is easily stung by other corals, yet its runners grow over rock and onto neighbours. Keep it on its own rock or at least 10 cm from other corals. The usual mistake is gluing it into the main rockwork, where it spreads towards stony corals; stray runners are easier to pull off than the mats of star polyps. Never release fragments or tank water into the sea.",
+      "feeding": "Most of its energy comes from light. Phytoplankton or a fine particulate coral food once or twice a week is optional and helps growth.",
+      "behaviour": "Peaceful towards fish and invertebrates. The polyps retract into their tubes when touched or nipped and reopen once left alone. In a settled tank it grows quickly by sending runners across the rock, and it is propagated by cutting off a piece of rock or rubble that carries runners and polyps.",
+      "colour": "Tan, brown, green, pink or white polyps, often with fluorescent green or orange tentacle stripes and a contrasting green or purple mouth."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Clavulária",
+        "Clove polyp"
+      ],
+      "summary": "Coral mole de crescimento rápido, com pólipos altos de oito tentáculos que saem de estolões sobre a rocha. Resistente, mas avança sobre os vizinhos.",
+      "description": "Um coral mole que interessou tanto a químicos quanto a aquaristas: a Clavularia viridis de Okinawa é a fonte das clavulonas, compostos parecidos com prostaglandinas estudados pela ação sobre células tumorais. No aquário é mantida como um coral fácil e de crescimento rápido, cujos pólipos longos ondulam com a correnteza. Cada pólipo fica num tubo que sai de estolões finos, que se espalham sobre rochas e cascalho e formam novos pólipos pelo caminho. O WoRMS coloca o gênero numa família própria, Clavulariidae, com cerca de 70 espécies aceitas que se distinguem pelos escleritos; por isso as colônias de aquário são vendidas pelo nome do gênero, e linhagens de cor propagadas em aquário circulam entre os aquaristas com nomes comerciais. Fora da área de origem pode virar praga: a Clavularia cf. viridis, vinda de aquários, se espalhou num costão rochoso em Angra dos Reis, no Rio de Janeiro (Mantelatto et al., Marine Pollution Bulletin, 2018). É confundida com o GSP (pólipo estrela verde), Knopia, Anthelia e xênia.",
+      "care": "Um bom coral mole para o primeiro aquário de recife a partir de 60 litros, e a maioria das colônias à venda são frags de aquicultura. Iluminação moderada, entre 50 e 150 de PAR, é o ideal, e ela aceita mais luz depois de adaptada. Dê fluxo de moderado a forte: a sujeira que se acumula na base dos pólipos atrasa a colônia. Não tem tentáculos varredores e é facilmente queimada por outros corais, mas os estolões crescem sobre a rocha e sobre os vizinhos. Mantenha-a numa rocha própria ou a pelo menos 10 cm de outros corais. O erro mais comum é colá-la no meio do rockscape, de onde se espalha em direção aos corais duros; estolões fora do lugar são mais fáceis de arrancar que os tapetes de GSP. Nunca solte fragmentos ou água do aquário no mar.",
+      "feeding": "A maior parte da energia vem da luz. Fitoplâncton ou uma ração fina para corais uma ou duas vezes por semana é opcional e ajuda no crescimento.",
+      "behaviour": "Pacífica com peixes e invertebrados. Os pólipos se recolhem nos tubos quando tocados ou beliscados e voltam a abrir quando deixados em paz. Num aquário estabilizado cresce rápido, mandando estolões pela rocha, e é propagada cortando um pedaço de rocha ou cascalho com estolões e pólipos.",
+      "colour": "Pólipos marrom-claros, marrons, verdes, rosa ou brancos, muitas vezes com listras fluorescentes verdes ou laranja nos tentáculos e boca verde ou roxa."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

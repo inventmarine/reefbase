@@ -37,16 +37,16 @@
       "label": "Fish",
       "path": "data/fish.json",
       "file": "fish.json",
-      "count": 832,
+      "count": 831,
       "variants": 28,
       "profiles": {
-        "basic": 166,
-        "curated": 666
+        "basic": 93,
+        "curated": 738
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
-        "goby": 65,
+        "goby": 64,
         "other": 59,
         "damselfish": 56,
         "tang": 48,
@@ -61,7 +61,7 @@
         "basslet": 18,
         "cardinalfish": 18,
         "clownfish": 17,
-        "rabbitfish": 17,
+        "rabbitfish": 16,
         "grouper": 15,
         "lionfish": 15,
         "seahorse_pipefish": 15,
@@ -69,7 +69,7 @@
         "hawkfish": 11,
         "filefish": 10,
         "shark_ray": 9,
-        "dragonet": 7,
+        "dragonet": 8,
         "jawfish": 6,
         "frogfish": 5
       }
@@ -101,14 +101,14 @@
       "label": "Invertebrates",
       "path": "data/invertebrate.json",
       "file": "invertebrate.json",
-      "count": 196,
+      "count": 197,
       "variants": 0,
       "profiles": {
-        "basic": 74,
-        "curated": 122
+        "basic": 98,
+        "curated": 99
       },
       "subgroups": {
-        "snail": 34,
+        "snail": 35,
         "shrimp": 31,
         "starfish": 22,
         "crab": 13,
@@ -169,7 +169,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 159,
+      "count": 165,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -179,14 +179,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 737,
+      "count": 778,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 248,
+      "count": 268,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

@@ -1,0 +1,99 @@
+{
+  "id": "pseudopterogorgia-sp",
+  "profile": "curated",
+  "scientific_name": "Pseudopterogorgia sp.",
+  "authority": "Kükenthal, 1919",
+  "rank": "genus",
+  "family": "Gorgoniidae",
+  "worms_aphia_id": 267781,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Pseudopterogorgia"
+  },
+  "group": "coral",
+  "subgroup": "gorgonian",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "purple",
+    "tan"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "live_brine",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Purple Gorgonian"
+      ],
+      "summary": "Upright, branching sea fan relative sold as aquacultured purple gorgonian frags. Needs moderate light and strong flow to stay clean.",
+      "description": "A gorgonian whose name has moved. The Caribbean sea plumes long known as Pseudopterogorgia, including the species that yields pseudopterosins, anti-inflammatory compounds first described in 1986 (Look et al., PNAS) and later used in skin-care products, are now placed in Antillogorgia. As WoRMS defines it today, Pseudopterogorgia holds eight Indo-Pacific species, recorded from Australia to the Philippines and China. Aquacultured purple gorgonians sold under this name grow as upright, bumpy branches with tan polyps; their exact species is not stated, and some may belong to Antillogorgia or other genera. In the aquarium they are valued as hardy, photosynthetic gorgonians that add upright movement to a reef. It is confused with Antillogorgia, Pterogorgia and Eunicea.",
+      "care": "Suits keepers with a mature reef tank of 150 litres or more. The colonies in the trade are aquacultured frags. Give it moderate light, about 100 to 250 PAR, and strong, changing flow, which keeps the branches clean and the polyps open. Attach the base to rock with epoxy and keep about 10 cm from other corals. The most common problem is algae or cyanobacteria settling on the branches, which kills the tissue underneath; brush it off gently as soon as it appears.",
+      "feeding": "It gets much of its energy from its symbiotic algae, but feeding phytoplankton, newly hatched brine shrimp or fine filter-feeder foods a few times a week helps it grow.",
+      "behaviour": "Peaceful and without sweeper tentacles. The polyps are usually open during the day. Branch tips can be cut and attached to plugs or rock to start new colonies.",
+      "colour": "Purple branches with tan polyps that give the colony a fuzzy brown look when open."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Gorgônia roxa"
+      ],
+      "summary": "Gorgônia ereta e ramificada vendida como frags de aquicultura de gorgônia roxa. Precisa de luz moderada e fluxo forte para ficar limpa.",
+      "description": "Uma gorgônia cujo nome mudou de lugar. As gorgônias plumosas do Caribe conhecidas por muito tempo como Pseudopterogorgia, incluindo a espécie que produz as pseudopterosinas, compostos anti-inflamatórios descritos em 1986 (Look et al., PNAS) e depois usados em cosméticos, hoje ficam em Antillogorgia. Como o WoRMS o define hoje, Pseudopterogorgia reúne oito espécies do Indo-Pacífico, registradas da Austrália às Filipinas e à China. As gorgônias roxas de aquicultura vendidas com esse nome crescem em ramos eretos e granulosos com pólipos bege; a espécie exata não é informada, e algumas podem pertencer a Antillogorgia ou a outros gêneros. No aquário são apreciadas como gorgônias fotossintéticas resistentes, que dão movimento vertical ao recife. É confundida com Antillogorgia, Pterogorgia e Eunicea.",
+      "care": "Para quem tem um aquário marinho maduro a partir de 150 litros. As colônias à venda são frags de aquicultura. Ofereça luz moderada, entre 100 e 250 de PAR, e fluxo forte e variado, que mantém os ramos limpos e os pólipos abertos. Fixe a base na rocha com epóxi e deixe uns 10 cm de outros corais. O problema mais comum é alga ou cianobactéria se instalando nos ramos, o que mata o tecido por baixo; escove com cuidado assim que aparecer.",
+      "feeding": "Tira boa parte da energia das algas simbiontes, mas fitoplâncton, náuplios de artêmia ou alimentos finos para filtradores algumas vezes por semana ajudam no crescimento.",
+      "behaviour": "Pacífica e sem tentáculos varredores. Os pólipos costumam ficar abertos durante o dia. Pontas de ramos podem ser cortadas e presas em plugs ou rocha para formar novas colônias.",
+      "colour": "Ramos roxos com pólipos bege, que deixam a colônia com aspecto felpudo e amarronzado quando abertos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
