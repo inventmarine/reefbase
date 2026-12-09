@@ -122,5 +122,25 @@
       "colour": "Dedos creme, azuis, marrons ou roxos com pontas creme ou azuis."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "acropora-humilis-hero-01",
+      "role": "hero",
+      "file": "media/acropora-humilis/hero-01-4513f82d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A dense colony of brown finger coral with thick branches and pale cream tips.",
+        "pt-BR": "Uma colônia densa de coral-dedo marrom, com galhos grossos e pontas creme claras."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-assisted-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
