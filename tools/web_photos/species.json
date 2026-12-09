@@ -10670,6 +10670,24 @@
     "sabella"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "faunus-ater",
+   "base": "Faunus ater black devil snail",
+   "match": [
+    "ater",
+    "devil snail"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "haliotis-asinina",
+   "base": "Haliotis asinina abalone snail",
+   "match": [
+    "asinina",
+    "abalone"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

@@ -82,5 +82,25 @@
       "behaviour": "Pacífica, lenta e inofensiva para corais, peixes e outros invertebrados. Fica quase sempre escondida entre rochas e algas. Como outras lebres-do-mar, é hermafrodita e põe massas emaranhadas de cordões de ovos pegajosos sob as rochas ou entre as algas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "aplysia-parvula-hero-01",
+      "role": "hero",
+      "file": "media/aplysia-parvula/hero-01-3a3646b0.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pygmy Sea Hare resting on rock in a marine aquarium.",
+        "pt-BR": "Aplysia parvula sobre rocha em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
