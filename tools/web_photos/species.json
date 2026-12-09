@@ -9398,6 +9398,17 @@
     "glass cardinal"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "chelidonura-varians",
+   "base": "Chelidonura varians Blue Velvet Nudibranch",
+   "colour_term": "blue velvet nudibranch",
+   "match": [
+    "blue velvet nudibranch",
+    "chelidonura",
+    "chelidonura varians"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
