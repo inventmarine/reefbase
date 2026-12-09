@@ -8914,6 +8914,48 @@
     "spotted soapfish"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-baldwini",
+   "base": "Serranus baldwini bass",
+   "colour_term": "baldwini bass",
+   "match": [
+    "baldwini",
+    "lantern bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-tabacarius",
+   "base": "Serranus tabacarius bass",
+   "colour_term": "tabacarius bass",
+   "match": [
+    "tabacarius",
+    "tobacco basslet",
+    "tobaccofish",
+    "tobacco bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-tigrinus",
+   "base": "Serranus tigrinus bass",
+   "colour_term": "tigrinus bass",
+   "match": [
+    "tigrinus",
+    "harlequin bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-tortugarum",
+   "base": "Serranus tortugarum bass",
+   "colour_term": "tortugarum bass",
+   "match": [
+    "tortugarum",
+    "chalk bass"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

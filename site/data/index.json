@@ -40,14 +40,14 @@
       "count": 833,
       "variants": 28,
       "profiles": {
-        "basic": 221,
-        "curated": 612
+        "basic": 217,
+        "curated": 616
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
         "goby": 65,
-        "other": 62,
+        "other": 61,
         "damselfish": 56,
         "tang": 48,
         "blenny": 44,
@@ -58,13 +58,13 @@
         "eel": 21,
         "triggerfish": 20,
         "dottyback": 19,
-        "grouper": 19,
+        "basslet": 18,
         "clownfish": 17,
         "rabbitfish": 17,
         "cardinalfish": 16,
+        "grouper": 16,
         "lionfish": 15,
         "seahorse_pipefish": 15,
-        "basslet": 14,
         "hogfish": 12,
         "hawkfish": 11,
         "filefish": 10,
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 223,
+      "count": 225,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
