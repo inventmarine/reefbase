@@ -1,0 +1,78 @@
+{
+  "id": "calloplesiops-altivelis",
+  "profile": "curated",
+  "scientific_name": "Calloplesiops altivelis",
+  "authority": "(Steindachner, 1903)",
+  "rank": "species",
+  "family": "Plesiopidae",
+  "worms_aphia_id": 218340,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Calloplesiops"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Marine Betta"
+      ],
+      "summary": "A shy Indo-Pacific predator that shelters in caves and is most active around dusk.",
+      "description": "The marine betta uses a false eye near its tail as a distraction when threatened. It lives among reef crevices across the Indo-Pacific and is more likely to emerge in subdued light. It is a roundhead, not a freshwater betta. It may be confused with Calloplesiops argus.",
+      "care": "A patient keeper can house one in a quiet aquarium of at least 200 litres with several shaded caves. Both wild-collected and captive-bred fish are available. The usual difficulty is getting a newly acquired fish to feed; avoid boisterous tankmates and make sure food reaches its shelter. Small fish and ornamental shrimp may be eaten.",
+      "feeding": "Offer thawed mysis and chopped marine seafood. A reluctant newcomer may need live marine shrimp before it accepts frozen food. Feed appropriate portions several times a week and remove leftovers.",
+      "behaviour": "Generally peaceful with fish too large to swallow, but a predator of small animals. Keep one unless a compatible pair is known and the aquarium has ample shelter. Captive breeding has been achieved."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cometa-marinho"
+      ],
+      "summary": "Predador tímido do Indo-Pacífico que se abriga em cavernas e costuma sair ao entardecer.",
+      "description": "O cometa-marinho usa um falso olho perto da cauda para distrair possíveis predadores. Vive entre fendas de recifes no Indo-Pacífico e tende a sair com luz mais fraca. É um peixe da família Plesiopidae, sem parentesco próximo com o betta de água doce. Pode ser confundido com Calloplesiops argus.",
+      "care": "Um aquarista paciente pode manter um exemplar em aquário tranquilo de pelo menos 200 litros, com várias cavernas sombreadas. Existem exemplares coletados e nascidos em cativeiro. A dificuldade mais comum é fazer um peixe recém-chegado comer; evite companheiros agitados e garanta que a comida chegue ao abrigo. Peixes pequenos e camarões ornamentais podem ser comidos.",
+      "feeding": "Ofereça mysis descongelado e frutos do mar picados. Um recém-chegado que recusa alimento pode precisar de camarão marinho vivo antes de aceitar congelados. Dê porções adequadas algumas vezes por semana e retire as sobras.",
+      "behaviour": "Em geral é pacífico com peixes grandes demais para serem engolidos, mas caça pequenos animais. Mantenha um, a menos que tenha um casal compatível e bastante abrigo. A reprodução em cativeiro já foi conseguida."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -10852,6 +10852,63 @@
     "marine"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "calloplesiops-altivelis",
+   "base": "calloplesiops altivelis marine betta",
+   "colour_term": "calloplesiops altivelis",
+   "match": [
+    "calloplesiops altivelis",
+    "marine betta"
+   ],
+   "filters": "standard:Standard,juvenile:Juvenile"
+  },
+  {
+   "id": "paraplesiops-meleagris",
+   "base": "paraplesiops meleagris southern blue devil",
+   "colour_term": "paraplesiops meleagris",
+   "match": [
+    "paraplesiops meleagris",
+    "southern blue devil"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "paraplesiops-poweri",
+   "base": "paraplesiops poweri northern blue devil",
+   "colour_term": "paraplesiops poweri",
+   "match": [
+    "paraplesiops poweri",
+    "northern blue devil"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nerita-polita",
+   "base": "Nerita polita polished nerite",
+   "match": [
+    "Nerita",
+    "polita"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nerita-sp",
+   "base": "Nerita saltwater snail",
+   "match": [
+    "Nerita",
+    "saltwater"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "vittina-waigiensis",
+   "base": "Vittina waigiensis red racer nerite",
+   "match": [
+    "Vittina",
+    "waigiensis"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
