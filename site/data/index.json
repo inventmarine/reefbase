@@ -40,8 +40,8 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 46,
-        "curated": 784
+        "basic": 43,
+        "curated": 787
       },
       "subgroups": {
         "wrasse": 132,
@@ -185,7 +185,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 350,
+      "count": 351,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
