@@ -1,0 +1,118 @@
+{
+  "id": "siganus-virgatus",
+  "profile": "curated",
+  "scientific_name": "Siganus virgatus",
+  "authority": "(Valenciennes, 1835)",
+  "rank": "species",
+  "worms_aphia_id": 273928,
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Virgate Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Barhead Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Double-barred Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Double-barred Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Fox Face Double Bar",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "south_china_sea",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "pair_forming",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Two Barred Rabbitfish"
+      ],
+      "summary": "Pair-forming rabbitfish of coastal reefs and estuaries with venomous fin spines. It reaches about 25 cm and needs a tank of 600 litres or more.",
+      "description": "A coastal fish that copes with conditions many reef fish avoid: it tolerates murky water, small juveniles shelter in mangroves and even enter fresh water, and larger fish live in pairs over reef flats, slopes and estuaries, around hard corals and patches of rock, sand and soft coral. That adaptability shows in captivity, where it settles in well and grazes turf algae on the rock. It is a relative of the blue-lined rabbitfish, Siganus doliatus, with which it is often confused; the two replace each other geographically and sometimes hybridise where they meet. Its range runs from southern India, Sri Lanka and the Andaman Islands through Thailand, Malaysia, Indonesia and the Philippines to southern China, Taiwan, the Ryukyus and northern Australia. It is a minor food fish and is also collected for aquariums.",
+      "care": "Suits a keeper with a large, established tank of at least 600 litres and about 180 cm in length, with open water and plenty of grazing rock. Fish in the trade are wild-collected. The fin spines are venomous and cause the most trouble: catch it with a container, work in the tank with care and treat a sting with hot water and medical advice. Keep one, or a pair that came together; unrelated rabbitfish often fight. A well-fed fish usually leaves corals alone, but a hungry one may nip fleshy corals. Quarantine it like any other reef fish.",
+      "feeding": "A herbivore that grazes through the day. Offer nori or other marine seaweed daily and two or three meals of spirulina or seaweed-based pellets and flakes, plus frozen herbivore blends now and then. It accepts prepared food readily.",
+      "behaviour": "Peaceful with fish of other families. Adults live in pairs and may chase other rabbitfish. It turns dull and blotchy at night or when alarmed and raises its spines; this is normal. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-de-duas-faixas"
+      ],
+      "summary": "Peixe-coelho de recifes costeiros e estuários, que vive em casal e tem espinhos venenosos. Chega a uns 25 cm e pede aquário de 600 litros ou mais.",
+      "description": "Um peixe costeiro que aguenta condições que muitos peixes de recife evitam: tolera água turva, os filhotes pequenos se abrigam em manguezais e chegam a entrar em água doce, e os peixes maiores vivem em casal sobre platôs, encostas de recife e estuários, perto de corais duros e de manchas de rocha, areia e corais moles. Essa adaptabilidade aparece no aquário, onde se ambienta bem e pasta as algas rasteiras da rocha. É parente do peixe-coelho-de-linhas-azuis, Siganus doliatus, com quem é confundido com frequência; os dois se substituem geograficamente e às vezes hibridizam onde se encontram. Ocorre do sul da Índia, Sri Lanka e Ilhas Andamão, pela Tailândia, Malásia, Indonésia e Filipinas, até o sul da China, Taiwan, as Ryukyu e o norte da Austrália. É pescado em pequena escala para consumo e também coletado para aquários.",
+      "care": "Indicado para quem tem um aquário grande e estabelecido de pelo menos 600 litros e cerca de 180 cm de comprimento, com água livre e bastante rocha para pastar. Os exemplares do comércio são selvagens. Os espinhos das nadadeiras são venenosos e são o que mais dá problema: capture-o com um pote, mexa no aquário com cuidado e trate uma ferroada com água quente e atendimento médico. Mantenha um exemplar ou um casal que chegou junto; peixes-coelho sem parentesco costumam brigar. Bem alimentado, costuma deixar os corais em paz, mas com fome pode beliscar corais carnosos. Faça quarentena como com qualquer peixe de recife.",
+      "feeding": "Herbívoro que pasta ao longo do dia. Ofereça nori ou outra alga marinha diariamente e duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas, mais congelados para herbívoros de vez em quando. Aceita ração com facilidade.",
+      "behaviour": "Pacífico com peixes de outras famílias. Os adultos vivem em casal e podem perseguir outros peixes-coelho. Fica apagado e manchado à noite ou quando se assusta, e eriça os espinhos; isso é normal. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
