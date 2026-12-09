@@ -112,5 +112,25 @@
       "behaviour": "Tímida no começo, depois territorial em volta da toca. Ataca peixes pequenos o bastante para comer e não tolera outras garoupas. Passa boa parte do dia em fendas sombreadas. É registrada como hermafrodita protogínica: amadurece como fêmea e pode virar macho depois. Não é reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cephalopholis-polleni-hero-01",
+      "role": "hero",
+      "file": "media/cephalopholis-polleni/hero-01-5104f7e4.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Polleni Grouper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Garoupa-arlequim nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

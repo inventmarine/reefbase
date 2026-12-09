@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com outros peixes e invertebrados. Na natureza vive em grupos pequenos e soltos. Os casais se formam para o cortejo e a desova; depois o macho incuba os ovos na boca e pode afastar os outros membros do grupo. De dia fica quase parado perto de um abrigo."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sphaeramia-orbicularis-hero-01",
+      "role": "hero",
+      "file": "media/sphaeramia-orbicularis/hero-01-ab60a3d8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Orbiculate Cardinalfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-cardeal-orbicular nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
