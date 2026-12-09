@@ -40,8 +40,8 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 34,
-        "curated": 796
+        "basic": 33,
+        "curated": 797
       },
       "subgroups": {
         "wrasse": 132,
@@ -178,7 +178,7 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 995,
+      "count": 996,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
