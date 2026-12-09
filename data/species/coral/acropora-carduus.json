@@ -108,7 +108,7 @@
       "colour": "Linhagens de aquicultura com tecido vermelho, laranja ou verde em galhos laterais finos, muitas vezes com pontas mais claras."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-carduus--red-dragon",
@@ -161,6 +161,26 @@
           "summary": "Ramos rosa a pêssego com pólipos laranja a amarelos e pontas branco-claras a branco-azuladas; alguns são roxos com pontas verdes.",
           "description": "Fire Dragon é um nome comercial para uma forma laranja e rosa de Acropora carduus vendida como frags de aquacultura, que um vendedor descreve como uma variante laranja intensa da espécie. Os ramos rosa a pêssego-salmão são cobertos de pólipos laranja a amarelos, com pontas branco-claras ou branco-azuladas, embora algumas peças puxem para roxo-magenta com pontas verde-amareladas. Vários vendedores a oferecem, um deles como Flaming Fire Dragon, e são os pólipos laranja que a distinguem do magenta mais chapado da Red Dragon. Um vendedor comenta que ela aguenta luz um pouco mais fraca que muitas Acropora e desaconselha o dip; fora isso, o manejo é o da espécie. O quanto ela parece laranja depende muito da iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-carduus-hero-01",
+      "role": "hero",
+      "file": "media/acropora-carduus/hero-01-721aeeb4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A red branching Acropora carduus coral with pale tips growing on reef rock.",
+        "pt-BR": "Coral Acropora carduus ramificado, vermelho e com pontas claras, sobre rocha de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-assisted-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]
