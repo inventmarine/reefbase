@@ -90,5 +90,25 @@
       "behaviour": "Deixa em paz peixes maiores e de outros grupos, mas defende a toca e a água à frente dela, e fica mais territorial depois de adaptado. Não tolera outros blackcaps nem basslets parecidos. Paira de lado ou de cabeça para baixo junto à rocha e se refugia numa fenda quando se assusta."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "gramma-melacara-hero-01",
+      "role": "hero",
+      "file": "media/gramma-melacara/hero-01-d7d191df.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blackcap Basslet swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Blackcap basslet nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
