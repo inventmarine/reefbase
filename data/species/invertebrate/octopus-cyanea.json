@@ -1,0 +1,103 @@
+{
+  "id": "octopus-cyanea",
+  "profile": "curated",
+  "scientific_name": "Octopus cyanea",
+  "authority": "J. E. Gray, 1849",
+  "rank": "species",
+  "family": "Octopodidae",
+  "other_names": [
+    {
+      "name": "Big Blue Octopus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Polvo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 210788,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "genus": "Octopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cephalopod",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "yes",
+    "features": [
+      "species_only",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Day Octopus"
+      ],
+      "summary": "Indo-Pacific reef octopus that hunts by day and grows to several kilograms within a year. Far too large and active for almost any home aquarium.",
+      "description": "Most octopuses hunt at night, but this one forages in daylight, above all at dawn and dusk, and it is a master of disguise: one researcher counted about 1,000 changes of colour, pattern and skin texture in seven hours. In the Red Sea it has been seen hunting together with groupers and goatfish, and even punching fish that try to take a share of the catch. It ranges from the Red Sea and East Africa across the Indian Ocean and the western Pacific to Hawaii, keeping a den in a crevice or in a hole dug in rubble, often with a midden of crab shells and empty mollusc shells outside. Its growth is extraordinary, from under 100 g to about 6.5 kg in a life of 12 to 15 months, and the arms reach at least 80 cm, which is what rules it out for nearly all aquariums.",
+      "care": "Not a home-aquarium animal: it needs a system of 1,000 litres or more, on the scale of a public aquarium, with a locking lid, strong biological filtration and a large protein skimmer. All specimens are wild-collected. The thing that most often goes wrong is underestimating its growth, since a small juvenile becomes an animal with an arm span of well over a metre within months. It escapes through any gap, does not tolerate copper, and ink released in a closed system calls for a large water change and fresh activated carbon. Keep one per tank. It lives only about a year after settling from the plankton, so even a well-kept animal is short-lived.",
+      "feeding": "Eats crabs, shrimp, molluscs and fish. Offer live crabs or shrimp at first, then move it onto thawed whole shrimp, crab, clams and mussels. A growing day octopus eats a great deal; feed it daily and remove the shells and scraps it leaves at the den.",
+      "behaviour": "Active by day, especially at dawn and dusk, and returns to its den between hunts. It catches any crustacean, snail, clam or fish in the tank, so it lives alone. Its bite is venomous to prey and can be painful to people. It is strong enough to move rocks and push up a loose lid. In public aquariums it has mated and laid eggs at any time of year, and mating can end in one partner eating the other."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Octopus cyanea"
+      ],
+      "summary": "Polvo de recife do Indo-Pacífico que caça de dia e chega a vários quilos em menos de um ano. Grande e ativo demais para quase qualquer aquário doméstico.",
+      "description": "A maioria dos polvos caça à noite, mas este procura alimento de dia, sobretudo ao amanhecer e ao entardecer, e é um mestre do disfarce: um pesquisador contou cerca de 1.000 mudanças de cor, padrão e textura da pele em sete horas. No mar Vermelho já foi visto caçando junto com garoupas e peixes-cabra, e até dando socos em peixes que tentam ficar com parte da presa. Ocorre do mar Vermelho e da África Oriental, passando pelo oceano Índico e o Pacífico ocidental, até o Havaí, e mantém uma toca numa fenda ou num buraco cavado no cascalho, muitas vezes com um monte de carapaças de caranguejo e conchas vazias na entrada. O crescimento é impressionante, de menos de 100 g a cerca de 6,5 kg numa vida de 12 a 15 meses, e os braços passam de 80 cm, o que o descarta para quase todos os aquários.",
+      "care": "Não é animal para aquário doméstico: precisa de um sistema de 1.000 litros ou mais, na escala de um aquário público, com tampa travada, filtragem biológica forte e um skimmer grande. Todos os exemplares são coletados na natureza. O erro mais comum é subestimar o crescimento, já que um filhote pequeno vira em poucos meses um animal com mais de um metro de braço a braço. Foge por qualquer fresta, não tolera cobre, e tinta liberada num sistema fechado exige uma TPA grande e carvão ativado novo. Mantenha um por aquário. Vive só cerca de um ano depois de sair do plâncton, então mesmo um animal bem cuidado dura pouco.",
+      "feeding": "Come caranguejos, camarões, moluscos e peixes. Ofereça caranguejos ou camarões vivos no início e depois passe para camarão inteiro, caranguejo, mariscos e mexilhões descongelados. Um polvo em crescimento come muito; alimente todos os dias e retire as cascas e restos que ele deixa na toca.",
+      "behaviour": "Ativo de dia, principalmente ao amanhecer e ao entardecer, e volta para a toca entre as caçadas. Captura qualquer crustáceo, caramujo, molusco ou peixe do aquário, por isso vive sozinho. A mordida é venenosa para as presas e pode doer em pessoas. É forte o bastante para mover pedras e levantar uma tampa solta. Em aquários públicos já acasalou e desovou em qualquer época do ano, e o acasalamento pode terminar com um parceiro comendo o outro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -88,5 +88,25 @@
       "behaviour": "Territorial e cada vez mais agressiva com a idade, principalmente com peixes menores e mais pacíficos. Forma casais para desovar; os ovos ficam presos numa superfície dura, e o macho os guarda e ventila até a eclosão. Não mexe com corais nem invertebrados."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dascyllus-carneus-hero-01",
+      "role": "hero",
+      "file": "media/dascyllus-carneus/hero-01-6cd90e51.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Cloudy Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela cloudy nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

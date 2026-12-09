@@ -1,0 +1,92 @@
+{
+  "id": "pictocolumbella-ocellata",
+  "profile": "curated",
+  "scientific_name": "Pictocolumbella ocellata",
+  "authority": "(Link, 1807)",
+  "rank": "species",
+  "family": "Columbellidae",
+  "other_names": [
+    {
+      "name": "Lightning Dove Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Lightning Dove Shell",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 511863,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Neogastropoda",
+    "genus": "Pictocolumbella"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore",
+      "detritivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 2,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dove Snail"
+      ],
+      "summary": "Small Indo-Pacific dove snail that grazes film algae and detritus on rock, glass and sand. Reef safe and easy in a mature tank.",
+      "description": "Dove snails (family Columbellidae) are a large family of small sea snails, and this one, the lightning dove shell, is sold by name for reef tanks. In the wild it lives on sandy and muddy bottoms from Madagascar across the Indian Ocean to the western Pacific, and its shell pattern varies a lot from one animal to the next. Reef keepers use it as a small member of the clean-up crew that works the glass, the rock and the surface of the sand alike. Dove snails lay their eggs in small capsules on hard surfaces and are reported to breed in established reef tanks, so a group can grow on its own. It is commonly confused with other small dove snails that arrive as hitchhikers on live rock, and with nassarius snails.",
+      "care": "An easy snail for any established reef or marine tank of 40 litres or more with live rock and a sand bed. Every specimen sold is wild-collected. Acclimate it slowly by drip and never use copper. The thing that most often goes wrong is starvation in a new, very clean tank with little film algae. Several can be kept together.",
+      "feeding": "Grazes film algae, diatoms and detritus on rock, glass and the sand surface, and will also pick at leftover food. When the natural growth runs low, offer a small piece of nori or an algae wafer.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It moves between hard surfaces and the sand. Keepers report dove snails multiplying in mature tanks, which makes them a self-renewing part of the clean-up crew."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dove Snail"
+      ],
+      "summary": "Pequeno caramujo do Indo-Pacífico que raspa algas e detritos de rocha, vidro e areia. Seguro para recife e fácil em aquário maduro.",
+      "description": "Os dove snails (família Columbellidae) formam uma grande família de caramujos marinhos pequenos, e este, Pictocolumbella ocellata, é vendido pelo nome para aquários de recife. Na natureza vive em fundos de areia e lama desde Madagascar, pelo oceano Índico, até o Pacífico ocidental, e o desenho da concha muda muito de um animal para outro. Os aquaristas o usam como um pequeno membro da equipe de limpeza que trabalha tanto no vidro quanto na rocha e na superfície da areia. Os caramujos dessa família põem ovos em pequenas cápsulas sobre superfícies duras, e há relatos de reprodução em aquários de recife já estabelecidos, de modo que um grupo pode crescer sozinho. É confundido com outros caramujos da mesma família que chegam escondidos na rocha viva e com os Nassarius.",
+      "care": "Caramujo fácil para qualquer aquário marinho ou de recife estabelecido de 40 litros ou mais, com rocha viva e leito de areia. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e nunca use cobre. O problema mais comum é passar fome num aquário novo e muito limpo, com pouco filme de algas. Vários podem ficar juntos.",
+      "feeding": "Raspa filme de algas, diatomáceas e detritos da rocha, do vidro e da superfície da areia, e também aproveita sobras de comida. Quando o alimento natural diminui, ofereça um pedacinho de nori ou uma pastilha de algas.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Circula entre as superfícies duras e a areia. Aquaristas relatam que esses caramujos se multiplicam em aquários maduros, o que os torna uma parte da equipe de limpeza que se renova sozinha."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

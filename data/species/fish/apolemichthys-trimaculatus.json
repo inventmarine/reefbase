@@ -97,6 +97,25 @@
       "behaviour": "Tímido quando chega e rápido para se esconder, fica mais à vista quando passa a confiar no ambiente. Costuma tolerar peixes robustos de outras famílias, mas é territorial com outros peixes-anjo, e dois flagfin brigam. Há relato de criação comercial em cativeiro em Bali."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "apolemichthys-trimaculatus-hero-01",
+      "role": "hero",
+      "file": "media/apolemichthys-trimaculatus/hero-01-9ee0e259.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Flagfin Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo flagfin nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

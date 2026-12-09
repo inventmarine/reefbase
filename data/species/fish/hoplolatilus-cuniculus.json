@@ -1,0 +1,92 @@
+{
+  "id": "hoplolatilus-cuniculus",
+  "profile": "curated",
+  "scientific_name": "Hoplolatilus cuniculus",
+  "authority": "Randall & Dooley, 1974",
+  "rank": "species",
+  "worms_aphia_id": 218374,
+  "family": "Malacanthidae",
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hoplolatilus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 16,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "burrower",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Dusky Tilefish"
+      ],
+      "summary": "Plain-coloured sand tilefish from deep outer-reef slopes that feeds on plankton and bolts into its burrow when alarmed.",
+      "description": "Its species name is the Latin word for a rabbit and for an underground tunnel, and both fit: this tilefish lives over a hole in muddy or rubbly sand and vanishes into it at the first sign of danger. It is a deep-water fish, recorded from about 25 to 115 m on outer reef slopes, where small groups hover a metre or so above the bottom picking food out of the passing water. Gut studies found mostly copepods, with larvaceans, siphonophores and fish eggs making up the rest. Pairs stay together, and the species is listed among the tilefishes that keep one partner. Its colour varies from olive brown to yellowish or greenish between places. It ranges from the Maldives and Mauritius across the Indo-Pacific to the Society Islands, north to the Ryukyu Islands and south to the Great Barrier Reef. It turns up in the trade far less often than its relatives, and shop listings sometimes mix it up with Starck's tilefish, Hoplolatilus starcki, and the pastel tilefish, Hoplolatilus fronticinctus.",
+      "care": "For a hobbyist who already keeps a stable reef and can give it a long tank of at least 300 litres with open water and a sand and rubble area where it can dig or take over a hole. Every specimen sold is wild-collected from deep water, and some arrive stressed or refuse food for the first days, so buy one that is already eating. Jumping is the most common cause of loss: a tilefish that is startled shoots straight up, so the tank needs a cover with no gaps around pipes and cables. Keep a single fish or a pair bought together, with calm tankmates that will not chase it away from its burrow.",
+      "feeding": "A plankton picker. Offer small meaty foods several times a day: frozen mysis, enriched brine shrimp, copepods and fine mixed frozen foods, then small pellets once it feeds with confidence. Feed into the current near its burrow so it can grab food without leaving cover, and make sure fast tankmates do not take everything first.",
+      "behaviour": "Peaceful toward other fish and ignores corals and invertebrates. It spends the day hovering near its hole and dives in head first when frightened. In the wild it lives in pairs or loose groups; two unrelated adults in a small tank may quarrel over a burrow."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tilefish dusky"
+      ],
+      "summary": "Tilefish de cor discreta das encostas profundas do recife; come plâncton e se enfia na toca ao menor susto.",
+      "description": "O nome da espécie é a palavra latina para coelho e também para túnel subterrâneo, e as duas combinam: esse tilefish vive sobre um buraco na areia lamosa ou no cascalho e some dentro dele quando se assusta. É um peixe de águas profundas, registrado entre cerca de 25 e 115 m nas encostas externas do recife, onde pequenos grupos pairam um metro acima do fundo pegando alimento da água que passa. Análises do conteúdo estomacal encontraram sobretudo copépodes, e o resto eram larváceos, sifonóforos e ovos de peixe. Os casais ficam juntos, e a espécie aparece entre os tilefish monogâmicos. A cor varia de marrom-oliva a amarelada ou esverdeada conforme a região. Ocorre das Maldivas e de Maurício, atravessando o Indo-Pacífico, até as ilhas da Sociedade, ao norte até as Ryukyu e ao sul até a Grande Barreira de Coral. Aparece no comércio bem menos que os parentes, e anúncios às vezes o confundem com o tilefish de Starck, Hoplolatilus starcki, e com o tilefish pastel, Hoplolatilus fronticinctus.",
+      "care": "Para quem já mantém um aquário de recife estável e pode oferecer um aquário comprido de pelo menos 300 litros, com água livre para nadar e uma área de areia e cascalho onde ele cave ou ocupe uma toca. Todos os exemplares vendidos são capturados na natureza, em águas profundas, e alguns chegam estressados ou recusam comida nos primeiros dias; compre um que já esteja comendo. Saltar é a causa de perda mais comum: assustado, o tilefish dispara para cima, então o aquário precisa de tampa sem frestas em volta de canos e cabos. Mantenha um exemplar só ou um casal comprado junto, com companheiros calmos que não o afastem da toca.",
+      "feeding": "Come plâncton. Ofereça alimentos carnosos pequenos várias vezes ao dia: mysis congelado, artêmia enriquecida, copépodes e misturas congeladas finas, e depois ração em grânulos pequenos quando ele já estiver comendo bem. Solte a comida na corrente perto da toca para ele pegar sem sair do abrigo, e cuide para que peixes rápidos não comam tudo antes.",
+      "behaviour": "Pacífico com outros peixes e não mexe em corais nem invertebrados. Passa o dia pairando perto do buraco e mergulha de cabeça nele quando se assusta. Na natureza vive em casais ou grupos soltos; dois adultos sem vínculo num aquário pequeno podem brigar pela toca."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

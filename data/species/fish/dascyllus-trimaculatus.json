@@ -106,5 +106,25 @@
       "behaviour": "Os filhotes podem viver em grupo e dividir a anêmona com palhaços, embora os palhaços mais agressivos os expulsem. Os adultos são territoriais e ficam mais agressivos com a idade, perseguindo peixes bem maiores que eles. No cortejo o macho faz saltos rápidos de exibição; os ovos são postos numa superfície dura, e o macho os guarda e ventila. Casais já desovaram várias vezes em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dascyllus-trimaculatus-hero-01",
+      "role": "hero",
+      "file": "media/dascyllus-trimaculatus/hero-01-46c964fc.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Domino Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela dominó nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

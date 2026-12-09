@@ -1,0 +1,99 @@
+{
+  "id": "ophiocoma-scolopendrina",
+  "profile": "curated",
+  "scientific_name": "Ophiocoma scolopendrina",
+  "authority": "(Lamarck, 1816)",
+  "rank": "species",
+  "family": "Ophiocomidae",
+  "other_names": [
+    {
+      "name": "Banded Brittle Sea Star",
+      "kind": "trade",
+      "lang": "en"
+    },
+    {
+      "name": "Ofiúro-de-maré",
+      "kind": "common",
+      "lang": "pt-BR"
+    }
+  ],
+  "worms_aphia_id": 212378,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Ophiuroidea",
+    "order": "Ophiacanthida",
+    "genus": "Ophiocoma"
+  },
+  "group": "invertebrate",
+  "subgroup": "brittle_star",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "detritivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lagoon Brittle Star"
+      ],
+      "summary": "Small Indo-Pacific brittle star from tide pools and reef flats. A hardy night scavenger that leaves corals alone.",
+      "description": "It feeds from the sea surface. On intertidal reef flats it anchors one arm in a crack and sweeps two to four others across the water surface as the tide floods, trapping floating particles in mucus on its spines, a habit almost unknown in other brittle stars. It lives in crevices and under boulders and rubble from the Red Sea to Hawaii and Japan, often at around 20 animals per square metre. On Okinawa, young chain-link brittle stars (Ophiomastix annulosa) ride on adults of this species and change hosts as they grow. In the aquarium it is a small, hardy cleanup animal that reaches into gaps other scavengers miss. It is often confused with other banded brittle stars, such as Ophiolepis superba.",
+      "care": "Easy for a tank of 75 litres or more with rockwork full of small crevices. Every specimen sold is wild-collected. Acclimate it by slow drip over two to three hours: like all echinoderms it copes badly with sudden changes in salinity, and it must not be lifted out of the water. It does not tolerate copper. Losses usually follow a rushed acclimation. Several can share a tank.",
+      "feeding": "Picks up detritus and leftovers from rock and sand at night and catches fine particles in the water. In a very clean tank offer a little mysis, brine shrimp or a crushed pellet near its arms two or three times a week.",
+      "behaviour": "Peaceful. Stays in a crevice with arms reaching out, more active at night and at feeding time. It does not harm corals, fish or other invertebrates. In the wild it spawns all year round. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ofiúro-de-maré"
+      ],
+      "summary": "Ofiúro pequeno do Indo-Pacífico, de poças de maré e platôs recifais. Faxineiro noturno resistente que não mexe em corais.",
+      "description": "Ele se alimenta na superfície do mar. Nos platôs recifais que ficam expostos na maré baixa, prende um braço numa fenda e varre a superfície da água com dois a quatro braços enquanto a maré sobe, prendendo partículas flutuantes no muco dos espinhos, um hábito quase desconhecido em outros ofiúros. Vive em frestas e sob pedras e cascalho, do Mar Vermelho ao Havaí e ao Japão, muitas vezes em torno de 20 animais por metro quadrado. Em Okinawa, filhotes de Ophiomastix annulosa andam presos a adultos desta espécie e trocam de hospedeiro conforme crescem. No aquário é um faxineiro pequeno e resistente, que alcança frestas onde outros não chegam. É confundido com outros ofiúros listrados, como Ophiolepis superba.",
+      "care": "Fácil para aquário de 75 litros ou mais, com rochas cheias de pequenas frestas. Todos os exemplares são coletados na natureza. Faça a aclimatação por gotejamento lento durante duas a três horas: como todo equinodermo, ele tolera mal mudanças bruscas de salinidade, e não deve ser tirado da água. Não tolera cobre. As perdas costumam vir de uma aclimatação apressada. Vários podem dividir o mesmo aquário.",
+      "feeding": "Recolhe detritos e restos de comida das rochas e da areia à noite e captura partículas finas na água. Num aquário muito limpo, ofereça um pouco de mysis, artêmia ou ração esfarelada perto dos braços duas ou três vezes por semana.",
+      "behaviour": "Pacífico. Fica numa fresta com os braços esticados para fora, mais ativo à noite e na hora da comida. Não faz mal a corais, peixes ou outros invertebrados. Na natureza desova o ano todo. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
