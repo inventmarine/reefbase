@@ -82,14 +82,14 @@
       "count": 173,
       "variants": 290,
       "profiles": {
-        "basic": 70,
-        "curated": 103
+        "basic": 37,
+        "curated": 136
       },
       "subgroups": {
-        "lps": 64,
-        "sps": 61,
+        "sps": 65,
+        "lps": 61,
         "soft": 25,
-        "other": 9,
+        "other": 8,
         "non_photosynthetic": 5,
         "mushroom": 4,
         "zoanthid_palythoa": 4,
@@ -169,7 +169,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 165,
+      "count": 168,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 246,
+      "count": 256,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
