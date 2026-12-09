@@ -107,6 +107,25 @@
       "behaviour": "Tímida no início e mais calma que a maioria das garoupas, ignora peixes que não consegue engolir. Costuma ser solitária e não tolera outra garoupa do mesmo tamanho num aquário fechado. Os jovens muitas vezes ficam de cabeça para baixo perto do fundo. A espécie já foi reproduzida em laboratórios para a aquicultura, mas não se reproduz em aquários domésticos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "cromileptes-altivelis-hero-01",
+      "role": "hero",
+      "file": "media/cromileptes-altivelis/hero-01-2fb786d7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Panther Grouper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Garoupa-de-bossa nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

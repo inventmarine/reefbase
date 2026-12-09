@@ -104,5 +104,25 @@
       "behaviour": "Pacífico com outras espécies. Durante o dia o grupo fica parado junto no meio da coluna d'água. Quando os casais se formam, podem expulsar outros membros do seu canto, e num aquário pequeno pode sobrar só um casal. O macho guarda os ovos na boca até a eclosão e quase não come nesse período."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sphaeramia-nematoptera-hero-01",
+      "role": "hero",
+      "file": "media/sphaeramia-nematoptera/hero-01-aea19e63.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Pajama Cardinalfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Cardinal Pijama nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
