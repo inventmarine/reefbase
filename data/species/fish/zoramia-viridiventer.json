@@ -89,5 +89,25 @@
       "behaviour": "Pacífico e sociável; vive em grupos que ficam perto de um abrigo. Os casais se formam para o cortejo e a desova, e depois os ovos são carregados na boca até a eclosão. Raramente se afasta por muito tempo da proteção dos corais ou das rochas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "zoramia-viridiventer-hero-01",
+      "role": "hero",
+      "file": "media/zoramia-viridiventer/hero-01-0a6d8068.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Glass Cardinalfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-cardeal-de-vidro nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

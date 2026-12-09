@@ -97,5 +97,25 @@
       "behaviour": "Pacífico com peixes que não consegue engolir e inofensivo para corais, mas crustáceos são sua presa natural. Fica à sombra da toca durante o dia e se ativa ao entardecer. Vários podem dividir o aquário se cada um tiver um refúgio. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sargocentron-xantherythrum-hero-01",
+      "role": "hero",
+      "file": "media/sargocentron-xantherythrum/hero-01-3419d4e3.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Hawaiian Squirrelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-esquilo havaiano nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
