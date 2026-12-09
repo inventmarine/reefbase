@@ -97,17 +97,17 @@
     {
       "id": "amblyapistus-taenionotus-hero-01",
       "role": "hero",
-      "file": "media/amblyapistus-taenionotus/hero-01-0cffcfa1.webp",
+      "file": "media/amblyapistus-taenionotus/hero-01-0fdd8de1.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
-        "en": "Cockatoo Waspfish resting on sand in front of live rock in a reef aquarium.",
-        "pt-BR": "Peixe-vespa-cacatua pousado na areia diante de rochas vivas em um aquário marinho."
+        "en": "Cockatoo Waspfish resting on sand in a reef aquarium.",
+        "pt-BR": "Peixe-vespa-cacatua em repouso sobre a areia em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "fish-hero-v2",
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2-bottom",
         "generated_at": "2026-12-09",
         "status": "approved"
       }
