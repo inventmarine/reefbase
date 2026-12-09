@@ -40,13 +40,13 @@
       "count": 832,
       "variants": 28,
       "profiles": {
-        "basic": 149,
-        "curated": 683
+        "basic": 142,
+        "curated": 690
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
-        "goby": 65,
+        "goby": 64,
         "other": 59,
         "damselfish": 56,
         "tang": 48,
@@ -69,7 +69,7 @@
         "hawkfish": 11,
         "filefish": 10,
         "shark_ray": 9,
-        "dragonet": 7,
+        "dragonet": 8,
         "jawfish": 6,
         "frogfish": 5
       }
@@ -169,7 +169,7 @@
     },
     "aliases": {
       "path": "data/aliases.json",
-      "count": 161,
+      "count": 162,
       "schema": "schema/aliases.schema.json",
       "description": "Retired id -> live id (or null). Resolve any stored id that is not live through it."
     },
@@ -186,7 +186,7 @@
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 247,
+      "count": 249,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."
