@@ -137,5 +137,25 @@
       "behaviour": "Pacífico com peixes de tamanho parecido. É ativo de dia e descansa à noite com o padrão de faixas noturno. Dois adultos que não formam casal costumam brigar, enquanto um casal se acomoda bem. Não é seguro para recife: come coroas de vermes-espanador e de vermes árvore-de-natal, anêmonas pequenas e pólipos de coral."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-ocellatus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-ocellatus/hero-01-57c92abf.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Spotfin Butterflyfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Parum-bicudo nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
