@@ -133,5 +133,25 @@
       "colour": "Disco único e carnudo em combinações sem fim de vermelho, verde, laranja, roxo e azul, muitas vezes em anéis, listras ou pintas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "homophyllia-australis-hero-01",
+      "role": "hero",
+      "file": "media/homophyllia-australis/hero-01-160b2a64.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Australian Scolymia coral in a reef aquarium.",
+        "pt-BR": "Coral Scolymia australiana em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
