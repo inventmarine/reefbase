@@ -108,5 +108,25 @@
       "behaviour": "Pacífico com outros peixes, mas territorial com os da mesma espécie e com outros peixes-borboleta coralívoros; o casal formado fica junto. Come coral duro, então não pode dividir um reef com Acropora. Não é reproduzido em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-baronessa-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-baronessa/hero-01-c4ceba31.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Eastern triangular butterflyfish swimming over pink coral rubble, showing its blue-and-yellow chevron pattern and black-and-yellow tail band",
+        "pt-BR": "Peixe-borboleta-triangular-oriental nadando sobre cascalho de coral rosa, com o padrão de chevrons azuis e amarelos e a faixa preta e amarela na cauda"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

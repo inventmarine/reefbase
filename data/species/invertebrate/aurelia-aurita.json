@@ -1,0 +1,102 @@
+{
+  "id": "aurelia-aurita",
+  "profile": "curated",
+  "scientific_name": "Aurelia aurita",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Ulmaridae",
+  "other_names": [
+    {
+      "name": "Moon Jelly",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Common Jellyfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Saucer Jelly",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Medusa-da-lua",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 135306,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "genus": "Aurelia"
+  },
+  "group": "invertebrate",
+  "subgroup": "jellyfish",
+  "native_range": [
+    "eastern_atlantic",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "species_only",
+      "low_flow"
+    ],
+    "water": {
+      "temp_c": {
+        "min": 16,
+        "max": 25
+      }
+    }
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": true,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Moon Jellyfish"
+      ],
+      "summary": "Cold- to warm-water jellyfish bred in captivity and kept in special round jellyfish tanks. Fed on live brine shrimp; not for reef tanks.",
+      "description": "The moon jellyfish is the jellyfish most people have seen in a public aquarium, and it is the species home jellyfish tanks were designed around. Its life cycle has two forms: the swimming medusa releases larvae that settle as tiny polyps, and each polyp can bud off a stack of baby jellyfish, called ephyrae, again and again. This is why it is bred in large numbers in captivity, and why the animals sold come from culture rather than from the sea. What was long treated as one worldwide species is now known to be a complex of several look-alike species; in the strict sense Aurelia aurita belongs to the North Atlantic, and many cultured moon jellies may belong to other Aurelia species. It is easily confused with those, such as Aurelia labiata from the Pacific.",
+      "care": "Suits a patient keeper willing to run a dedicated jellyfish tank: a round or kreisel-style aquarium with a smooth, laminar circular flow and no exposed intakes, so the jellies are never pulled into a pump or pinned against a strainer. All moon jellies sold are captive-bred. It cannot be kept in a reef or fish tank. The thing that most often goes wrong is water quality: jellies feed heavily and are sensitive to rising ammonia and nitrate, so siphon uneaten food and change water regularly. Air bubbles trapped under the bell cause holes and must be avoided. Keep it at stable room temperature, roughly 16 to 25 °C. Keep several together in a suitably sized tank; a medusa usually lives about a year.",
+      "feeding": "Eats zooplankton. Feed freshly hatched, live brine shrimp nauplii, or a prepared jellyfish food, once or twice a day, added so the current carries it past the bells. Uneaten food must be removed so it does not foul the small water volume.",
+      "behaviour": "Drifts and pulses in the current all day. Moon jellies do not fight and can be kept in groups, but no fish or other animals should share their tank. Its sting is mild and most people do not feel it, though sensitive skin may react."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Medusa-da-lua"
+      ],
+      "summary": "Água-viva criada em cativeiro e mantida em aquários redondos próprios para medusas. Come artêmia viva; não serve para recife.",
+      "description": "A medusa-da-lua é a água-viva que a maioria das pessoas já viu em aquários públicos, e é a espécie para a qual os aquários domésticos de medusas foram criados. O ciclo de vida tem duas formas: a medusa nadadora libera larvas que se fixam como pólipos minúsculos, e cada pólipo pode liberar, várias vezes, uma pilha de filhotes de medusa, chamados éfiras. Por isso é reproduzida em grande número em cativeiro, e os animais vendidos vêm de cultivo, e não do mar. O que por muito tempo foi tratado como uma única espécie mundial é hoje um complexo de várias espécies parecidas; em sentido estrito Aurelia aurita é do Atlântico Norte, e muitas medusas-da-lua de cultivo podem ser de outras espécies de Aurelia. É facilmente confundida com elas, como Aurelia labiata, do Pacífico.",
+      "care": "Para o aquarista paciente, disposto a manter um aquário só para medusas: redondo ou do tipo kreisel, com fluxo circular suave e laminar e sem entradas de bomba expostas, para que as medusas nunca sejam puxadas para uma bomba ou presas numa grade. Todas as medusas-da-lua vendidas são de cativeiro. Não pode ficar em aquário de recife nem de peixes. O problema mais comum é a qualidade da água: medusas comem muito e são sensíveis ao aumento de amônia e nitrato, então sifone o alimento que sobrar e faça trocas de água regulares. Bolhas de ar presas sob a umbrela causam furos e precisam ser evitadas. Mantenha em temperatura ambiente estável, por volta de 16 a 25 °C. Mantenha várias juntas num aquário de tamanho adequado; uma medusa costuma viver cerca de um ano.",
+      "feeding": "Come zooplâncton. Ofereça náuplios de artêmia recém-eclodidos, vivos, ou alimento pronto para medusas, uma ou duas vezes por dia, colocado de forma que a corrente o leve até as umbrelas. Retire o que sobrar para não poluir o pequeno volume de água.",
+      "behaviour": "Flutua e pulsa na corrente o dia todo. Não brigam e podem ficar em grupo, mas nenhum peixe ou outro animal deve dividir o aquário com elas. A queimadura é fraca e a maioria das pessoas não sente, mas peles sensíveis podem reagir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

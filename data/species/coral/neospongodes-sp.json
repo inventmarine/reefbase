@@ -1,0 +1,106 @@
+{
+  "id": "neospongodes-sp",
+  "profile": "curated",
+  "scientific_name": "Neospongodes sp.",
+  "authority": "Kükenthal, 1903",
+  "rank": "genus",
+  "family": "Nephtheidae",
+  "worms_aphia_id": 267625,
+  "other_names": [
+    {
+      "name": "Carnation Tree Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Neospongodes"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "yellow",
+    "tan",
+    "green"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Green Carnation Tree Coral"
+      ],
+      "summary": "Bushy tree coral sold from the Pacific under a genus that WoRMS lists only from Brazil. Needs good light and steady water.",
+      "description": "A soft coral whose name points to the other side of the world. As WoRMS lists it, Neospongodes has a single species, Neospongodes atlantica, which lives off northeastern Brazil, where most other soft corals are considered introduced. A 2022 study found that it appears to have been spreading over shallow and deeper sandy and reef bottoms, often crowding out other reef life, and suggested it may be an ancient introduction; the same study proposed that the Indo-Pacific genus Stereonephthya is the same genus (Cordeiro et al., PeerJ, 2022), a change WoRMS has not adopted. Colonies sold as Neospongodes in the aquarium trade come from the Pacific, from Fiji, and their identity is uncertain. In the aquarium they grow into bushy, branching trees whose colour turns more yellow under strong light. It is confused with Dendronephthya, Capnella and Litophyton.",
+      "care": "For keepers with a mature, stable reef tank of 150 litres or more. Every specimen sold is wild-collected. Start it low in the tank under moderate light and move it higher over two to three weeks once it expands fully; long term it does best around 100 to 250 PAR with moderate to strong, changing flow. Give it about 15 cm of space from other corals. The usual problems are colonies that stay shrunken after a move or a sudden jump in light. In Brazil, collecting wild coral is banned, and that includes the native Neospongodes atlantica.",
+      "feeding": "Most of its energy comes from light. Phytoplankton and fine particulate coral foods once or twice a week help it grow.",
+      "behaviour": "No sweeper tentacles. Like other tree corals it swells and shrinks over the day. Pruned branches can be attached to rubble to start new colonies.",
+      "colour": "Tan to pale yellow-green branches and polyp clusters that turn brighter yellow under strong light."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Neospongodes"
+      ],
+      "summary": "Coral árvore vendido do Pacífico sob um gênero que o WoRMS só lista no Brasil. Precisa de boa luz e água estável.",
+      "description": "Um coral mole cujo nome aponta para o outro lado do mundo. Como o WoRMS o lista, Neospongodes tem uma única espécie, Neospongodes atlantica, que vive no Nordeste do Brasil, onde a maioria dos outros corais moles é considerada introduzida. Um estudo de 2022 mostrou que ela parece estar se espalhando por fundos de areia e de recife rasos e mais profundos, muitas vezes tomando o lugar de outros organismos, e sugeriu que pode ser uma introdução antiga; o mesmo estudo propôs que o gênero Stereonephthya, do Indo-Pacífico, é o mesmo gênero (Cordeiro et al., PeerJ, 2022), mudança que o WoRMS não adotou. As colônias vendidas como Neospongodes no aquarismo vêm do Pacífico, de Fiji, e sua identidade é incerta. No aquário crescem como árvores ramificadas e cheias, que ficam mais amarelas sob luz forte. É confundido com Dendronephthya, Capnella e Litophyton.",
+      "care": "Para quem tem um aquário marinho maduro e estável a partir de 150 litros. Todos os exemplares à venda são coletados na natureza. Comece com ele embaixo, em luz moderada, e suba-o aos poucos ao longo de duas a três semanas depois que estiver bem aberto; a longo prazo vai melhor entre 100 e 250 de PAR com fluxo moderado a forte e variado. Deixe uns 15 cm de distância de outros corais. Os problemas mais comuns são colônias que ficam murchas depois de uma mudança de lugar ou de um aumento brusco de luz. No Brasil, a coleta de corais na natureza é proibida, e isso inclui a Neospongodes atlantica nativa.",
+      "feeding": "A maior parte da energia vem da luz. Fitoplâncton e rações finas para corais uma ou duas vezes por semana ajudam no crescimento.",
+      "behaviour": "Sem tentáculos varredores. Como outros corais árvore, incha e murcha ao longo do dia. Ramos podados podem ser presos em cascalho para formar novas colônias.",
+      "colour": "Ramos e cachos de pólipos bege a verde-amarelado claro, que ficam amarelo mais vivo sob luz forte."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

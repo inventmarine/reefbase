@@ -1,0 +1,104 @@
+{
+  "id": "meuschenia-australis",
+  "profile": "curated",
+  "scientific_name": "Meuschenia australis",
+  "authority": "(Donovan, 1824)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Brown Striped Filefish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Southern Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Donovan's Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 277610,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Meuschenia"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 12,
+        "max": 20
+      }
+    }
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_snails",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Brown-striped Leatherjacket"
+      ],
+      "summary": "Cool-water leatherjacket from the kelp reefs of southern Australia; needs a chiller and a large fish-only tank, not a tropical reef.",
+      "description": "This is not a tropical reef fish. It is endemic to the cool south of Australia, from Wilsons Promontory in Victoria and Tasmania west to Robe in South Australia, where it lives on coastal rocky reefs covered in kelp. It is common on Tasmanian reefs but much rarer on the mainland coast, and divers there record it in water of roughly 10 to 20 °C. Males and females look so different that they are easily taken for two species. In the aquarium trade it appears only now and then, as an Australian export, and it is usually listed among tropical filefish, which is why its temperature needs are easy to miss. It is confused with the six-spine leatherjacket and other Meuschenia species of the same reefs.",
+      "care": "Only for keepers who can run a large, chilled fish-only aquarium of 600 litres or more, with water held at about 12 to 20 °C; it reaches 30 cm. Every specimen sold is wild-collected. The mistake that most often kills it is keeping it at tropical reef temperatures. It cannot be mixed with tropical fish or corals and will pick at invertebrates. Keep one per tank.",
+      "feeding": "Feed two or three times a day with thawed mysis, chopped shrimp, clam, mussel and squid, mixed frozen foods, pellets once accepted, and some marine algae such as nori.",
+      "behaviour": "Little is published on its behaviour in aquariums. Leatherjackets of its size can be pushy at feeding time and may chase similar fish, so choose robust cool-water tank mates. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Leatherjacket de listras marrons"
+      ],
+      "summary": "Leatherjacket de água fria dos recifes de kelp do sul da Austrália; precisa de chiller e de um aquário grande só de peixes, não de um reef tropical.",
+      "description": "Esse não é um peixe de recife tropical. É endêmico do sul frio da Austrália, de Wilsons Promontory, em Victoria, e da Tasmânia até Robe, na Austrália do Sul, onde vive em recifes rochosos costeiros cobertos de kelp. É comum nos recifes da Tasmânia, mas bem mais raro no continente, e os mergulhadores o encontram em águas de mais ou menos 10 a 20 °C. Machos e fêmeas são tão diferentes que facilmente passam por duas espécies. No comércio aparece só de vez em quando, exportado da Austrália, e costuma ser listado junto com filefish tropicais, por isso é fácil ignorar a temperatura de que ele precisa. É confundido com o six-spine leatherjacket e com outras espécies de Meuschenia dos mesmos recifes.",
+      "care": "Só para quem pode manter um aquário grande só de peixes, com chiller, de 600 litros ou mais e água entre uns 12 e 20 °C; chega a 30 cm. Todos os exemplares à venda são selvagens. O erro que mais mata esse peixe é mantê-lo na temperatura de um reef tropical. Não pode ser misturado com peixes ou corais tropicais e belisca invertebrados. Mantenha um por aquário.",
+      "feeding": "Alimente duas ou três vezes ao dia com mysis, camarão, marisco, mexilhão e lula picados, mix congelado, ração depois que ele aceitar, e algumas algas marinhas, como nori.",
+      "behaviour": "Há pouca informação publicada sobre o comportamento em aquário. Leatherjackets desse porte podem ser afobados na hora da comida e perseguir peixes parecidos, então escolha companheiros robustos de água fria. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "octopus-joubini",
+  "profile": "curated",
+  "scientific_name": "Octopus joubini",
+  "authority": "G. C. Robson, 1929",
+  "rank": "species",
+  "family": "Octopodidae",
+  "other_names": [
+    {
+      "name": "Dwarf Octopus",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Small-egg Caribbean Pygmy Octopus",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pygmy Octopus",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 341985,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "genus": "Octopus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cephalopod",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "yes",
+    "water": {
+      "temp_c": {
+        "min": 20,
+        "max": 25
+      }
+    },
+    "features": [
+      "species_only",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Atlantic Pygmy Octopus"
+      ],
+      "summary": "Small Caribbean octopus that shelters in empty shells and cans. Clever and short-lived; it needs a sealed species tank of its own.",
+      "description": "Researchers collecting this octopus often find it living in discarded drink cans and empty clam shells on muddy bottoms, where it pulls the opening shut with its arms and a plug of sand and gravel. It is one of the smallest octopuses offered to aquarists, which appeals to keepers who want a cephalopod without a huge system, and much of what is known about it comes from animals kept in laboratories rather than from the wild. It lives in warm-temperate to tropical water in the Gulf of Mexico and the Caribbean, mostly at 10 to 15 m. It has long been confused with the Caribbean dwarf octopus, Octopus mercatoris.",
+      "care": "Only for a keeper ready to run a dedicated tank for one short-lived animal. A sealed species tank of about 115 litres with live rock, several caves and a mature biological filter suits one octopus, and every specimen is wild-collected. Escape is what most often goes wrong: it squeezes through any gap its beak fits through, so close or screen every opening, cable hole and overflow. Water at 20 to 25 °C suits it better than a warm reef. It copes poorly with copper, high nitrate and sudden changes. Move slowly around the tank, because ink released in a small system calls for a large water change and fresh activated carbon. Keep one per tank. Expect it to live about a year, and less if bought fully grown.",
+      "feeding": "Hunts small crabs, shrimp and snails, mostly from dusk onward. Start with live food such as small crabs or grass shrimp, then wean it onto thawed shrimp, clam and mussel offered on a feeding stick, which are easier to supply all year. Feed once a day or every second day and remove shells and leftovers, because octopuses foul the water quickly.",
+      "behaviour": "Solitary and secretive; it spends the day in its den and comes out at dusk. It eats any shrimp, crab, snail or small fish it can catch, so it lives alone. Like all octopuses it has a venomous bite for subduing prey. It is strong enough to shift small rocks, so fix the rockwork in place. Females brood large clutches of small eggs in the den; the tiny hatchlings are very hard to raise."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Octopus joubini"
+      ],
+      "summary": "Polvo pequeno do Caribe que se abriga em conchas vazias e latas. Esperto e de vida curta; precisa de um aquário só dele, bem fechado.",
+      "description": "Pesquisadores que coletam este polvo costumam encontrá-lo morando em latas de bebida descartadas e conchas vazias de mariscos sobre fundos de lama, onde fecha a abertura com os braços e uma tampa de areia e cascalho. É um dos menores polvos oferecidos a aquaristas, o que atrai quem quer um cefalópode sem montar um sistema enorme, e boa parte do que se sabe sobre ele vem de animais mantidos em laboratório, não da natureza. Vive em águas temperadas quentes a tropicais do Golfo do México e do Caribe, em geral entre 10 e 15 m. Há muito tempo é confundido com o polvo-anão-do-caribe, Octopus mercatoris.",
+      "care": "Só para quem está disposto a manter um aquário exclusivo para um animal de vida curta. Um aquário de espécie única de cerca de 115 litros, bem vedado, com rocha viva, várias tocas e filtragem biológica madura atende um polvo, e todos os exemplares são coletados na natureza. A fuga é o problema mais comum: ele passa por qualquer fresta onde caiba o bico, então feche ou tele toda abertura, furo de cabo e overflow. Água entre 20 e 25 °C combina mais com ele do que um aquário de recife quente. Tolera mal cobre, nitrato alto e mudanças bruscas. Movimente-se devagar perto do aquário, porque tinta liberada num sistema pequeno exige uma TPA grande e carvão ativado novo. Mantenha um por aquário. Espere que viva cerca de um ano, e menos se for comprado já adulto.",
+      "feeding": "Caça pequenos caranguejos, camarões e caramujos, principalmente a partir do anoitecer. Comece com alimento vivo, como caranguejinhos ou camarões, e depois acostume-o a camarão, marisco e mexilhão descongelados oferecidos na ponta de uma vareta, que são mais fáceis de conseguir o ano todo. Alimente uma vez por dia ou em dias alternados e retire cascas e sobras, porque polvos sujam a água rapidamente.",
+      "behaviour": "Solitário e discreto; passa o dia na toca e sai ao entardecer. Come qualquer camarão, caranguejo, caramujo ou peixe pequeno que consiga pegar, por isso vive sozinho. Como todos os polvos, tem uma mordida venenosa para dominar as presas. É forte o bastante para deslocar pedras pequenas, então fixe a rocha. As fêmeas guardam grandes posturas de ovos pequenos na toca; os filhotes minúsculos são muito difíceis de criar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

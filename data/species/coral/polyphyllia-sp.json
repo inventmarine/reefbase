@@ -1,0 +1,122 @@
+{
+  "id": "polyphyllia-sp",
+  "profile": "curated",
+  "scientific_name": "Polyphyllia sp.",
+  "authority": "de Blainville, 1830",
+  "rank": "genus",
+  "family": "Fungiidae",
+  "worms_aphia_id": 206736,
+  "other_names": [
+    {
+      "name": "Tongue Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Mole Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hairy Tongue Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Polyphyllia"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "grey",
+    "green",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "coral_food",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 200
+    },
+    "flow": "moderate",
+    "growth_rate": "slow",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Slipper Coral"
+      ],
+      "summary": "Free-living, elongated stony coral with many mouths and short tentacles out by day. Lies loose on the sand and stings corals it touches.",
+      "description": "Polyphyllia looks like one large polyp, but each slipper is a colony: many small mouths are spread over its upper surface, each among its own tentacles, all sharing one loose skeleton. It belongs to the mushroom-coral family Fungiidae and, like the plate corals, lives unattached on the bottom as an adult, on reef slopes and often among plate corals. WoRMS accepts two species. Polyphyllia talpina ranges from Madagascar, the Chagos and the Maldives through Indonesia to Papua New Guinea and Australia, and Polyphyllia novaehiberniae is known from Papua New Guinea. Specimens in the trade are sold under the genus name. Unlike most plate corals, which extend their feeding tentacles mainly at night, it usually keeps its tentacles out during the day. It is confused with the tongue coral Herpolitha and with the short-tentacle plate corals sold as Fungia.",
+      "care": "A hardy coral for a stable reef tank of 150 litres or more with an open sand bed. Every specimen sold is wild-collected. Lay it on fine sand, never on rock, where it slips and tears. Give it moderate to strong light, around 100 to 200 PAR, and moderate flow. Its tentacles sting other corals on contact and the colony grows long, so leave about 15 cm all around. The thing that most often goes wrong is damage to the soft tissue from rock or rough handling, which can start tissue loss. Lift it by the skeleton, not the tissue.",
+      "feeding": "Its symbiotic algae supply much of its energy. It also takes meaty food: in the evening, with the pumps turned down, spread small pieces of mysis, brine shrimp or a meaty coral food along the colony once or twice a week, since every mouth feeds.",
+      "behaviour": "Semi-aggressive: the short tentacles sting corals they touch, and a loose colony can end up against a neighbour. Reproduction in aquariums is not known.",
+      "colour": "Grey, cream or greenish body covered in short tentacles with white or pale tips; green forms glow under blue light."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Polyphyllia"
+      ],
+      "summary": "Coral duro alongado e solto, com muitas bocas e tentáculos curtos abertos de dia. Fica livre na areia e queima os corais em que encosta.",
+      "description": "A Polyphyllia parece um único pólipo grande, mas cada peça é uma colônia: muitas bocas pequenas se espalham pela face de cima, cada uma entre seus próprios tentáculos, todas compartilhando um mesmo esqueleto solto. Pertence à família dos corais-cogumelo, Fungiidae, e, como as fungias, vive solta no fundo quando adulta, em encostas recifais e muitas vezes entre fungias. O WoRMS aceita duas espécies. A Polyphyllia talpina vai de Madagascar, Chagos e Maldivas, passando pela Indonésia, até Papua-Nova Guiné e Austrália, e a Polyphyllia novaehiberniae é conhecida de Papua-Nova Guiné. No comércio os exemplares são vendidos pelo nome do gênero. Diferente da maioria das fungias, que estendem os tentáculos de alimentação sobretudo à noite, ela costuma manter os tentáculos abertos durante o dia. É confundida com o coral língua Herpolitha e com as fungias de tentáculo curto.",
+      "care": "Um coral resistente para aquário marinho estável a partir de 150 litros, com área de areia livre. Todo exemplar à venda é coletado na natureza. Deite-a sobre areia fina, nunca na rocha, onde escorrega e se rasga. Dê luz moderada a forte, entre 100 e 200 de PAR, e fluxo moderado. Os tentáculos queimam outros corais no contato e a colônia cresce comprida, então deixe cerca de 15 cm em volta. O problema mais comum é dano no tecido mole, por rocha ou manuseio brusco, que pode iniciar perda de tecido. Segure-a pelo esqueleto, não pelo tecido.",
+      "feeding": "As algas simbiontes fornecem boa parte da energia. Ela também aceita alimento cárneo: ao entardecer, com as bombas reduzidas, espalhe pedacinhos de mysis, artêmia ou alimento cárneo para corais ao longo da colônia uma ou duas vezes por semana, já que todas as bocas se alimentam.",
+      "behaviour": "Semiagressiva: os tentáculos curtos queimam os corais em que encostam, e uma colônia solta pode acabar encostada num vizinho. A reprodução em aquário não é conhecida.",
+      "colour": "Corpo cinza, creme ou esverdeado coberto de tentáculos curtos de pontas brancas ou claras; formas verdes brilham sob luz azul."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
