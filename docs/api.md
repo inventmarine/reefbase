@@ -31,9 +31,14 @@ replaced photo gets a new URL.
 | `data/defaults.json` | — | Typical water parameters per group; a record lists `tank_requirements.water` only where it differs |
 | `data/web-photos/index.json`, `data/web-photos/<id>.json` | [`web-photos`](../site/schema/web-photos.schema.json) | **Third-party.** Links to photos of a species found through an image search |
 | `data/videos/index.json`, `data/videos/<id>.json` | [`videos`](../site/schema/videos.schema.json) | **Third-party.** YouTube video ids and channel attribution |
+| `data/articles/index.json`, `data/articles/<id>.json` | [`articles`](../site/schema/articles.schema.json) | Featured article links, publisher attribution and bilingual descriptions |
 | `schema/*.schema.json` | | JSON Schemas, Draft 2020-12, with `$id` at `https://inventmarine.github.io/reefbase/schema/<name>` |
 | `openapi.json` | | OpenAPI 3.1 description of the endpoints above |
 | `llms.txt` | | Short index for language models |
+
+The articles index lists species ids in its `species` array. Each species file is an array of
+entries with `url`, `title`, `site`, `published` (YYYY-MM-DD), and `description` with
+`en` and `pt-BR` text. An optional `variant` holds the full id of a variant of that species.
 
 Which categories exist, and their file paths, come from `categories` in the manifest. Read them
 from there rather than hard-coding the list; a `sponge` category, for example, may appear.
@@ -71,7 +76,8 @@ learn its category, then fetch that category file.
     "aliases": {"path": "data/aliases.json", "count": 5, "schema": "schema/aliases.schema.json", "description": "…"},
     "defaults": {"path": "data/defaults.json", "description": "…"},
     "web_photos": {"path": "data/web-photos/index.json", "count": 8, "third_party": true, "description": "…"},
-    "videos": {"path": "data/videos/index.json", "count": 1, "third_party": true, "description": "…"}
+    "videos": {"path": "data/videos/index.json", "count": 1, "third_party": true, "description": "…"},
+    "articles": {"path": "data/articles/index.json", "count": 1, "third_party": true, "description": "…"}
   }
 }
 ```
@@ -191,6 +197,7 @@ changes a few times a week at most. Please:
   - `data/web-photos/*` only link to photos owned by others. ReefBase grants no rights to them;
     keep their attribution or leave them out.
   - `data/videos/*` are YouTube video ids; the videos belong to their channels.
+  - `data/articles/*` links to articles owned by their publishers and provides attribution.
   - A contributed photo (media item with `credit`) is licensed by its photographer, who keeps the
     copyright, under its `license`; credit the name in `credit`.
 

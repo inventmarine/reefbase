@@ -114,5 +114,25 @@
       "colour": "Roxa com pontas amarelas, marrom-clara com pontas azuis, ou verde ou marrom lisa; linhagens de aquicultura costumam ter pontas roxas."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "acropora-secale-hero-01",
+      "role": "hero",
+      "file": "media/acropora-secale/hero-01-a1b27f34.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Table-shaped Acropora secale colony with a dense layer of small pale-tipped branches",
+        "pt-BR": "Colônia em forma de mesa de Acropora secale com uma camada densa de ramos pequenos de pontas claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

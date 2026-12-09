@@ -112,5 +112,25 @@
       "colour": "Geralmente cinza-claro, às vezes marrom-claro ou creme, em galhos finos e retos."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "acropora-microphthalma-hero-01",
+      "role": "hero",
+      "file": "media/acropora-microphthalma/hero-01-326a6c0c.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Olive-tan Acropora microphthalma with slender branches and pale growing tips",
+        "pt-BR": "Acropora microphthalma em tom verde-oliva com ramos finos e pontas claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

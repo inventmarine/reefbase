@@ -133,6 +133,25 @@
       "colour": "Galhos verdes, creme ou de marrom-rosado a marrom-amarelado, muitas vezes com pontas rosadas ou mais claras."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "acropora-nobilis-hero-01",
+      "role": "hero",
+      "file": "media/acropora-nobilis/hero-01-030ffaba.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Tan Acropora nobilis colony with a broad mound of robust branching fingers",
+        "pt-BR": "Colônia bege de Acropora nobilis com ramos robustos em forma de dedos"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
 }
