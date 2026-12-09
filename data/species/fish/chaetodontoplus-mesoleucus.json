@@ -98,6 +98,25 @@
       "behaviour": "Tímido e fácil de estressar no início; companheiros agitados podem impedi-lo de comer. Depois de adaptado é bem pacífico com peixes de outras famílias, mas territorial com outros peixes-anjo de formato parecido. Na natureza vive em pequenos grupos, mas no aquário dois costumam brigar."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "chaetodontoplus-mesoleucus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodontoplus-mesoleucus/hero-01-f6e0a3ee.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Singapore Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo singapura nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
