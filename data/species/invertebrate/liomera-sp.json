@@ -98,5 +98,25 @@
       "behaviour": "Pacífico com peixes e corais e quase sempre escondido de dia. É territorial com outros caranguejos do mesmo tamanho. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "liomera-sp-hero-01",
+      "role": "hero",
+      "file": "media/liomera-sp/hero-01-76589530.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A red Liomera crab with a ridged shell sits on reef rock.",
+        "pt-BR": "Um caranguejo Liomera vermelho de carapaça enrugada sobre uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
