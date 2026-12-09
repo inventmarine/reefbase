@@ -790,6 +790,41 @@
       "replaced_by": "cephalopholis-miniata",
       "since": "2026-12-09",
       "reason": "Misspelled duplicate of Cephalopholis miniata; merged into it."
+    },
+    "favia-sp": {
+      "replaced_by": "dipsastraea-sp",
+      "since": "2026-12-09",
+      "reason": "Favia sp. is the trade name for Dipsastraea, where WoRMS places the Indo-Pacific \"Favia\"; merged into the Dipsastraea genus record."
+    },
+    "symphyllia-sp": {
+      "replaced_by": "lobophyllia-sp",
+      "since": "2026-12-09",
+      "reason": "WoRMS treats Symphyllia as a synonym of Lobophyllia; merged into the Lobophyllia genus record."
+    },
+    "trachyphyllia-radiata": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-09",
+      "reason": "Trachyphyllia radiata is a synonym of Trachyphyllia geoffroyi (WoRMS); merged into it."
+    },
+    "lobophyllia-pachysepta": {
+      "replaced_by": "acanthastrea-pachysepta",
+      "since": "2026-12-09",
+      "reason": "Synonym of the record's scientific name (WoRMS)."
+    },
+    "scolymia-vitiensis": {
+      "replaced_by": "lobophyllia-vitiensis",
+      "since": "2026-12-09",
+      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
+    },
+    "parascolymia-vitiensis": {
+      "replaced_by": "lobophyllia-vitiensis",
+      "since": "2026-12-09",
+      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
+    },
+    "scolymia-australis": {
+      "replaced_by": "homophyllia-australis",
+      "since": "2026-12-09",
+      "reason": "Former name of Homophyllia australis (WoRMS)."
     }
   }
 }
