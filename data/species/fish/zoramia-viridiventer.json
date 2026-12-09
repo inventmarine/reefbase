@@ -1,0 +1,88 @@
+{
+  "id": "zoramia-viridiventer",
+  "profile": "curated",
+  "scientific_name": "Zoramia viridiventer",
+  "authority": "Greenfield, Langston & Randall, 2005",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Glass Cardinal",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 283230,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Zoramia"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 5,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Glass Cardinalfish"
+      ],
+      "summary": "Tiny schooling cardinalfish of western Pacific lagoons; peaceful and reef-safe, it needs a group and gentle tankmates.",
+      "description": "A cardinalfish that only received a name in 2005, when David Greenfield, Ross Langston and John Randall described it as a new species. Its scientific name means green belly. It ranges from Indonesia east to Samoa, north to Japan and south to Australia, and gathers in groups among branching corals, sponges and other cover in lagoons and bays. Most specimens have been collected between about 2 and 17 metres, though it has been seen as deep as 50 metres. Little else has been published about its life in the wild. For a reef keeper it is a small, peaceful schooling fish that hovers over coral branches and ignores corals and other invertebrates. As in other cardinalfish, pairs form for courtship and spawning, and the eggs are brooded in the mouth. It is often confused with the threadfin cardinalfish, Zoramia leptacanthus, and the fragile cardinalfish, Zoramia fragilis.",
+      "care": "Suits a beginner with a calm reef tank of 100 litres or more, with branching corals or rockwork for cover. Every specimen sold is wild-collected. Keep a group of five or more; a lone fish hides and does poorly. What goes wrong most often is the choice of tankmates: at this size it is easy prey for large-mouthed fish and loses out at feeding time against fast ones, so keep it only with small, peaceful species.",
+      "feeding": "A carnivore that eats small zooplankton. Offer two or three small meals a day of thawed frozen mysis, brine shrimp and finely chopped mixed meaty foods, in pieces small enough for its mouth, and let the food drift through the group.",
+      "behaviour": "Peaceful and sociable; it lives in groups that stay close to cover. Pairs form for courtship and spawning, and the eggs are then carried in the mouth until they hatch. It rarely leaves the shelter of corals or rock for long."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-de-vidro"
+      ],
+      "summary": "Peixe-cardeal minúsculo e de cardume, das lagoas do Pacífico ocidental; pacífico e seguro para o reef, precisa de grupo.",
+      "description": "Um peixe-cardeal que só ganhou nome em 2005, quando David Greenfield, Ross Langston e John Randall o descreveram como espécie nova. O nome científico quer dizer barriga verde. Ocorre da Indonésia até Samoa, ao norte até o Japão e ao sul até a Austrália, e forma grupos entre corais ramificados, esponjas e outros abrigos em lagoas e baías. A maioria dos exemplares foi coletada entre uns 2 e 17 metros, mas ele já foi visto a 50 metros. Pouco mais foi publicado sobre a vida dele na natureza. No aquário marinho é um peixe de cardume pequeno e pacífico, que paira sobre os ramos dos corais e ignora corais e outros invertebrados. Como os outros peixes-cardeais, forma casais para o cortejo e a desova, e os ovos são incubados na boca. Costuma ser confundido com o peixe-cardeal-filamentoso, Zoramia leptacanthus, e com o cardeal-frágil, Zoramia fragilis.",
+      "care": "Bom para iniciantes, num aquário reef calmo a partir de 100 litros, com corais ramificados ou rochas para abrigo. Todos os exemplares à venda são coletados na natureza. Mantenha um grupo de cinco ou mais; sozinho, ele se esconde e não vai bem. O erro mais comum é a escolha dos companheiros: com esse tamanho é presa fácil para peixes de boca grande e perde a comida para os rápidos, por isso mantenha-o só com espécies pequenas e pacíficas.",
+      "feeding": "Carnívoro que come zooplâncton miúdo. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados, bem picados e descongelados, em pedaços que caibam na boca dele, e deixe a comida passar pelo grupo.",
+      "behaviour": "Pacífico e sociável; vive em grupos que ficam perto de um abrigo. Os casais se formam para o cortejo e a desova, e depois os ovos são carregados na boca até a eclosão. Raramente se afasta por muito tempo da proteção dos corais ou das rochas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
