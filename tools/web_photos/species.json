@@ -9398,6 +9398,26 @@
     "glass cardinal"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "oxycercichthys-veliferus",
+   "base": "Oxycercichthys veliferus sailfin dottyback",
+   "colour_term": "sailfin dottyback",
+   "match": [
+    "sailfin dottyback",
+    "veliferu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pholidochromis-cerasina",
+   "base": "Pholidochromis cerasina red spotted dottyback",
+   "colour_term": "red spotted dottyback",
+   "match": [
+    "cerasin",
+    "red spotted dottyback"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
