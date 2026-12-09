@@ -28,7 +28,8 @@
   "subgroup": "tunicate",
   "native_range": [
     "indo_pacific",
-    "western_pacific"
+    "western_pacific",
+    "coral_sea"
   ],
   "origin_types": [
     "wild"
@@ -88,5 +89,25 @@
       "behaviour": "Séssil e inofensiva para todos os companheiros. A colônia não se move, mas forma novas cabeças por brotamento quando bem alimentada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nephtheis-fascicularis-hero-01",
+      "role": "hero",
+      "file": "media/nephtheis-fascicularis/hero-01-7953bb40.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A blue-green lollipop tunicate colony attached to reef rock.",
+        "pt-BR": "Uma colônia de ascídias pirulito azul-esverdeadas presa a uma rocha marinha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
