@@ -1,0 +1,100 @@
+{
+  "id": "canthigaster-papuan",
+  "profile": "curated",
+  "scientific_name": "Canthigaster papua",
+  "authority": "(Bleeker, 1848)",
+  "rank": "species",
+  "worms_aphia_id": 275262,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "False-eyed Puffer",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "False Eye Pufferfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Canthigaster"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 190,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Papuan Toby"
+      ],
+      "summary": "A western Pacific sharpnose puffer of clear lagoons and drop-offs, close kin of the blue spotted puffer, that eats small invertebrates and bites corals.",
+      "description": "The Papuan toby sits on a blurred line between species: some references treat western Pacific fish under this name as a colour form of the blue spotted puffer, while the world register of marine species keeps it as a species of its own. Its life is spread over a wide range of depths and habitats. Adults often live in pairs along deep drop-offs and in clear, coral-rich lagoons and seaward reefs, between about 6 and 50 metres, while juveniles turn up in shallow estuaries; overall it occurs from silty coastal reefs to pristine outer reefs. It is active by day and is found in the eastern Indian Ocean and the western Pacific. For aquarists it is a toby of about 10 centimetres with the inquisitive nature of the group. It is often confused with the blue spotted puffer and the fingerprint toby.",
+      "care": "Best for a keeper with some marine experience and a fish-only aquarium, or a reef where small invertebrates are not part of the plan. Allow 190 litres or more with rockwork and open water. Every specimen sold is wild-collected. The most frequent problem is reef damage: it bites coral polyps and clam mantles and eats small shrimp, crabs and snails. Keep one per tank, since tobies fight among themselves. As in other puffers its skin and organs are toxic, which does not endanger the keeper but rules out eating it. It inflates when alarmed, so move it in a container of water instead of a net.",
+      "feeding": "Omnivore that needs meaty food. Feed two or three small meals a day: thawed mysis and mixed seafood, krill, squid and pieces of clam, mussel or shrimp in the shell. Its beak-like teeth never stop growing; crushing hard shells wears them down, and an overgrown beak keeps the fish from eating and must be trimmed. Most learn to take pellets once settled.",
+      "behaviour": "Curious and active by day, exploring rock and sand. It is usually tolerant of fish of other families, though slow, long-finned fish can be nipped, and it is aggressive toward other sharpnose puffers. In the wild adults are often seen in pairs, sometimes alone."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu papua"
+      ],
+      "summary": "Um baiacu de nariz pontudo do Pacífico ocidental, de lagoas claras e paredões, parente próximo do blue spotted puffer, que come invertebrados e morde corais.",
+      "description": "O Papuan toby fica numa fronteira pouco clara entre espécies: algumas referências tratam os peixes do Pacífico ocidental com esse nome como uma forma de cor do blue spotted puffer, enquanto o registro mundial de espécies marinhas o mantém como espécie própria. A vida dele se espalha por muitas profundidades e ambientes. Os adultos costumam viver em casal ao longo de paredões profundos e em lagoas e recifes externos de água clara e ricos em coral, entre 6 e 50 metros, enquanto os jovens aparecem em estuários rasos; no conjunto, ocorre de recifes costeiros com sedimento a recifes externos intactos. É ativo de dia e vive no leste do oceano Índico e no Pacífico ocidental. Para o aquarista, é um toby de uns 10 centímetros com a curiosidade típica do grupo. É muito confundido com o blue spotted puffer e o fingerprint toby.",
+      "care": "Indicado para quem já tem alguma experiência com aquário marinho e um aquário só de peixes, ou um reef em que pequenos invertebrados não fazem parte do plano. Reserve 190 litros ou mais, com rocha e água livre. Todos os exemplares à venda são selvagens. O problema mais frequente é o estrago no reef: ele morde pólipos de coral e o manto de tridacnas e come camarões, caranguejos e caramujos pequenos. Mantenha um por aquário, porque tobies brigam entre si. Como em outros baiacus, a pele e os órgãos são tóxicos, o que não põe em risco quem cuida do aquário, mas impede que seja comido. Ele infla quando se assusta, então transfira-o num pote com água em vez do puçá.",
+      "feeding": "Onívoro que precisa de alimento carnívoro. Dê duas ou três refeições pequenas por dia: mysis e mix de frutos do mar congelados e descongelados, krill, lula e pedaços de marisco, mexilhão ou camarão com casca. Os dentes em forma de bico nunca param de crescer; triturar cascas duras os desgasta, e um bico grande demais impede o peixe de comer e precisa ser aparado. A maioria aprende a comer ração depois de ambientada.",
+      "behaviour": "Curioso e ativo de dia, explora rocha e areia. Costuma tolerar peixes de outras famílias, embora peixes lentos de nadadeiras longas possam ser beliscados, e é agressivo com outros baiacus de nariz pontudo. Na natureza os adultos aparecem muitas vezes em casal, às vezes sozinhos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
