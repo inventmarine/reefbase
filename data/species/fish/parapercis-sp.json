@@ -1,0 +1,83 @@
+{
+  "id": "parapercis-sp",
+  "profile": "curated",
+  "scientific_name": "Parapercis sp.",
+  "authority": "Bleeker, 1863",
+  "rank": "genus",
+  "family": "Pinguipedidae",
+  "worms_aphia_id": 204083,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Parapercis"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "eastern_atlantic",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Lizard Blenny",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sandhopper Blenny",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "lid_required": "yes",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sandperches"
+      ],
+      "summary": "Bottom-dwelling predators whose adult size and care vary by species.",
+      "description": "Parapercis sandperches rest on sand or rubble and watch for prey from the seabed. The genus includes species in the Indo-Pacific and eastern Atlantic. They are not blennies, although some are sold under blenny names.",
+      "care": "Identify the species before choosing an aquarium: adult sizes and space needs vary widely, so a single minimum volume would be misleading. Most specimens offered are wild-collected. Provide a mature aquarium with open substrate, stable rock shelters and a tight lid; keep one unless the species and tank size support a compatible group.",
+      "feeding": "Offer appropriately sized meaty foods such as marine shrimp, mysis and chopped seafood once or twice daily. Make sure the fish reaches food before quicker tankmates.",
+      "behaviour": "Many perch on the bottom between short movements. Small crustaceans and fish can be taken as food; some individuals may defend a resting area against similar fish."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixes-areia"
+      ],
+      "summary": "Predadores de fundo cujo tamanho adulto e cuidados variam conforme a espécie.",
+      "description": "Os peixes-areia do gênero Parapercis repousam sobre areia ou cascalho e observam as presas junto ao fundo. O gênero inclui espécies do Indo-Pacífico e do Atlântico oriental. Apesar de alguns nomes comerciais, não são blênios.",
+      "care": "Identifique a espécie antes de escolher o aquário: tamanho adulto e espaço necessário variam bastante, portanto um único volume mínimo seria enganoso. A maioria dos exemplares oferecidos é coletada na natureza. Ofereça aquário maduro com substrato aberto, abrigos de rochas firmes e tampa bem ajustada; mantenha um exemplar, a menos que a espécie e o espaço permitam um grupo compatível.",
+      "feeding": "Ofereça alimentos carnívoros de tamanho adequado, como camarão marinho, mysis e frutos do mar picados, uma ou duas vezes ao dia. Confira se o peixe alcança a comida antes dos companheiros mais rápidos.",
+      "behaviour": "Muitos repousam no fundo entre deslocamentos curtos. Podem comer pequenos crustáceos e peixes; alguns indivíduos defendem sua área de repouso contra peixes semelhantes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
