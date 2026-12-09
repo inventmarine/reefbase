@@ -1,15 +1,67 @@
 {
  "species_id": "platax-teira",
- "source": "inaturalist",
+ "source": "google_images",
  "query": "Platax teira",
  "retrieved": "2026-12-09",
  "filters": [
   {
    "id": "standard",
    "label": "Standard"
+  },
+  {
+   "id": "juvenile",
+   "label": "Juvenile"
   }
  ],
  "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTdImYRUt1Xxdz1jqhugs42FVzxmo37aWqjTTsnjXW0A",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.fishbase.se/images/species/Pltei_ub.jpg",
+   "width": 473,
+   "height": 480,
+   "page": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?genusname=Platax&speciesname=teira&c_code=710",
+   "site": "FishBase",
+   "title": "Platax teira"
+  },
+  {
+   "morph": "juvenile",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDJTUUBmZ2zevJyaKxhU0Ko_7leLTbFPMTsLltRzCaKQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.swelluk.com/media/catalog/product/l/o/longfin-batfish-platax-teira_0fo7htgfocmggblm.png?store=default&image-type=image",
+   "width": 600,
+   "height": 600,
+   "page": "https://www.swelluk.com/longfin-batfish-platax-teira",
+   "site": "Swell UK",
+   "title": "Longfin Batfish Platax Teira"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6dkChMG8baOXvyRbGb9RoQWipVTm3-I0Ayy1m7JYl3g",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/PlataxTeiraWW.jpg",
+   "width": 900,
+   "height": 599,
+   "page": "https://fishesofaustralia.net.au/home/species/2210",
+   "site": "Fishes of Australia",
+   "title": "Platax teira"
+  },
+  {
+   "morph": "juvenile",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPrpOXTB9Mpk1oevLIHYS_2btTq2CnXO1K82Gu8XKXPA",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://www.petesaquariums.com/wp-content/uploads/Teira-Batfish-or-Longfin-Spadefish.png",
+   "width": 500,
+   "height": 500,
+   "page": "https://www.petesaquariums.com/teira-batfish-or-longfin-spadefish/",
+   "site": "Pete's Aquariums and Fish",
+   "title": "Teira Batfish Or Longfin Spadefish | Pete's Aquariums And Fish"
+  },
   {
    "morph": "standard",
    "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/771791688/medium.jpg",
