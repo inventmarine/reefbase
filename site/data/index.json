@@ -41,15 +41,15 @@
       "count": 830,
       "variants": 28,
       "profiles": {
-        "basic": 31,
-        "curated": 799
+        "basic": 30,
+        "curated": 800
       },
       "subgroups": {
         "wrasse": 132,
         "butterflyfish": 69,
         "goby": 66,
         "damselfish": 56,
-        "other": 55,
+        "other": 54,
         "tang": 48,
         "blenny": 44,
         "angelfish": 37,
@@ -68,8 +68,8 @@
         "hogfish": 12,
         "hawkfish": 11,
         "filefish": 10,
+        "shark_ray": 10,
         "scorpionfish": 9,
-        "shark_ray": 9,
         "dragonet": 8,
         "lionfish": 8,
         "jawfish": 6,
@@ -179,14 +179,14 @@
     },
     "web_photos": {
       "path": "data/web-photos/index.json",
-      "count": 1001,
+      "count": 1002,
       "schema": "schema/web-photos.schema.json",
       "third_party": true,
       "description": "Species with a web-photo file at data/web-photos/<id>.json: links to photos owned by others."
     },
     "videos": {
       "path": "data/videos/index.json",
-      "count": 357,
+      "count": 358,
       "schema": "schema/videos.schema.json",
       "third_party": true,
       "description": "Species with a video file at data/videos/<id>.json: YouTube ids and attribution only."

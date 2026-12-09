@@ -1,0 +1,70 @@
+{
+  "id": "heterodontus-francisci",
+  "profile": "curated",
+  "scientific_name": "Heterodontus francisci",
+  "authority": "(Girard, 1855)",
+  "rank": "species",
+  "family": "Heterodontidae",
+  "worms_aphia_id": 276694,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "genus": "Heterodontus"
+  },
+  "group": "fish",
+  "subgroup": "shark_ray",
+  "native_range": [
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "recommended",
+    "water": {
+      "temp_c": {
+        "min": 14,
+        "max": 20
+      }
+    },
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 100,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Horn Shark"
+      ],
+      "summary": "A temperate eastern Pacific shark needing a very large, chilled aquarium.",
+      "description": "The horn shark spends much of the day sheltering among rocks and becomes more active after dark. It forages on the seabed for hard-shelled invertebrates and other prey, using different teeth to grasp and crush food. Females lay spiral egg cases that can be wedged into crevices.",
+      "care": "For specialist or public aquariums with chilled, stable water and a very large open bottom area; it is unsuitable for most home tanks. Wild-collected sharks need careful acclimation. Keep with appropriately sized, non-nipping companions and avoid sharp surfaces. A defensible adult minimum volume is not established here: footprint, filtration and animal size must be planned together.",
+      "feeding": "Offer a varied diet of marine shellfish, shrimp and fish, with portions and frequency adjusted to the animal and its condition. Ensure the shark finds its food before faster companions.",
+      "behaviour": "Generally rests in shelters during the day and forages at night. It can consume crustaceans, molluscs and small fish; choose tankmates accordingly."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tubarão-cornudo"
+      ],
+      "summary": "Tubarão do Pacífico oriental temperado que precisa de aquário muito grande e refrigerado.",
+      "description": "O tubarão-cornudo passa boa parte do dia abrigado entre rochas e fica mais ativo à noite. Procura invertebrados de concha dura e outras presas no fundo, usando dentes diferentes para segurar e triturar o alimento. As fêmeas põem cápsulas de ovos espiraladas que podem ficar presas em fendas.",
+      "care": "Para aquários especializados ou públicos, com água refrigerada e estável e uma área de fundo muito ampla; não é adequado para a maioria dos aquários domésticos. Tubarões coletados na natureza precisam de aclimatação cuidadosa. Escolha companheiros de tamanho adequado que não mordisquem suas nadadeiras e evite superfícies cortantes. Não há aqui um volume mínimo estabelecido para adultos: área de fundo, filtragem e tamanho do animal devem ser planejados em conjunto.",
+      "feeding": "Ofereça uma dieta variada de moluscos, camarões e peixes marinhos, ajustando porções e frequência ao animal e à sua condição. Garanta que o tubarão encontre a comida antes dos companheiros mais rápidos.",
+      "behaviour": "Geralmente repousa em abrigos durante o dia e procura alimento à noite. Pode consumir crustáceos, moluscos e peixes pequenos; escolha os companheiros levando isso em conta."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -11355,6 +11355,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "heterodontus-francisci",
+   "base": "heterodontus francisci horn shark",
+   "colour_term": "heterodontus francisci",
+   "match": [
+    "heterodontus francisci",
+    "horn shark"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "coryphopterus-personatus",
    "base": "coryphopterus personatus masked goby",
    "colour_term": "coryphopterus personatus",
