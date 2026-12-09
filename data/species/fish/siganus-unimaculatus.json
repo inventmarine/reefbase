@@ -1,0 +1,114 @@
+{
+  "id": "siganus-unimaculatus",
+  "profile": "curated",
+  "scientific_name": "Siganus unimaculatus",
+  "authority": "(Evermann & Seale, 1907)",
+  "rank": "species",
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "One Spot Foxface",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blotched Foxface",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackblotch Foxface",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Lo unimaculatus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 273925,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 380,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "One-spot Foxface",
+        "Blotched Foxface"
+      ],
+      "summary": "A foxface with a dark blotch on its flank: hardy, peaceful and venomous. It grazes algae and needs a roomy tank and careful handling.",
+      "description": "This is the smallest rabbitfish, and its status as a species is still debated. Apart from the dark blotch on its flank it matches the Foxface Rabbitfish (Siganus vulpinus), it lives alongside it, and DNA studies have not told the two apart, so some researchers treat it as a colour form of that fish. It has two separate populations: one from the Ryukyu and Ogasawara Islands of Japan to the Philippines, and one on the Rowley Shoals off north-western Australia. Small juveniles school in groups of up to a few hundred among staghorn corals; larger fish settle into pairs, which seem to stay together. For reef keepers it offers the same steady algae grazing and calm temper as the common foxface, in a slightly smaller fish. Like all rabbitfish it has venomous fin spines.",
+      "care": "Hardy enough for a beginner who can give it a mature tank of at least 380 litres, about 120 cm long, with open water and rock to graze. Every fish sold is wild-collected. The venomous spines on the dorsal, pelvic and anal fins are what most often cause trouble: net it gently, never hold it in the hand, and move it in a container. If you are stung, hot water as hot as can be tolerated eases the pain; see a doctor if the reaction is strong. Keep one per tank, or an established pair, and no other foxfaces, which include its close look-alike. Keeping it well fed with algae is the best way to keep it off corals.",
+      "feeding": "A herbivore that grazes all day. Offer nori or other seaweed on a clip daily, with two or three small meals of an algae-based pellet or flake. Thawed mysis or mixed frozen food a few times a week adds variety. It usually eats within a day or two of arrival.",
+      "behaviour": "Peaceful towards fish of other families and largely left alone thanks to its spines. It may spar with other rabbitfish, and adults pair up, including same-sex pairs in the wild. Hungry fish may nip soft corals, zoanthids and LPS. It turns dark and blotchy at night or when scared; this is normal. It has not been bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Foxface one spot",
+        "Foxface pintado"
+      ],
+      "summary": "Foxface com uma mancha escura no flanco: resistente, pacífico e venenoso. Raspa algas e precisa de aquário espaçoso e manejo cuidadoso.",
+      "description": "É o menor dos peixes-coelho, e sua posição como espécie ainda é discutida. Tirando a mancha escura no flanco, é igual ao foxface comum (Siganus vulpinus), vive junto com ele, e estudos de DNA não conseguiram separar os dois, por isso alguns pesquisadores o tratam como uma forma de cor daquele peixe. Tem duas populações separadas: uma das ilhas Ryukyu e Ogasawara, no Japão, até as Filipinas, e outra nos Rowley Shoals, no noroeste da Austrália. Os filhotes andam em cardumes de até algumas centenas entre corais-chifre-de-veado; os maiores formam casais, que parecem durar. Para o aquarista oferece o mesmo trabalho constante contra algas e o mesmo temperamento calmo do foxface comum, num peixe um pouco menor. Como todo peixe-coelho, tem espinhos venenosos nas nadadeiras.",
+      "care": "Resistente o bastante para um iniciante que possa oferecer aquário maduro de pelo menos 380 litros e uns 120 cm de comprimento, com água livre e rocha para raspar. Todos os exemplares à venda são selvagens. Os espinhos venenosos das nadadeiras dorsal, pélvicas e anal são o que mais causa problema: pesque com delicadeza, nunca segure com a mão e transfira dentro de um pote. Em caso de ferroada, água o mais quente que se aguente alivia a dor; procure um médico se a reação for forte. Mantenha um por aquário, ou um casal já formado, e nenhum outro foxface, incluindo o seu sósia. Bem alimentado com algas, ele deixa os corais em paz.",
+      "feeding": "Herbívoro que pasta o dia inteiro. Ofereça nori ou outra alga marinha num prendedor todos os dias, com duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas. Mysis ou mix congelado algumas vezes por semana variam a dieta. Costuma comer em um ou dois dias depois de chegar.",
+      "behaviour": "Pacífico com peixes de outras famílias e quase sempre deixado em paz por causa dos espinhos. Pode se estranhar com outros peixes-coelho, e os adultos formam casais, inclusive do mesmo sexo na natureza. Com fome, pode beliscar corais moles, zoantídeos e LPS. Fica escuro e manchado à noite ou quando se assusta, o que é normal. Não foi reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

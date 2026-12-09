@@ -1,0 +1,108 @@
+{
+  "id": "xanthichthys-mento",
+  "profile": "curated",
+  "scientific_name": "Xanthichthys mento",
+  "authority": "(Jordan & Gilbert, 1882)",
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Redtail Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue Cheekline Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Crosshatch Trigger",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 276247,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Xanthichthys"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Crosshatch Triggerfish"
+      ],
+      "summary": "Plankton-eating trigger from Pacific islands, with strikingly different males and females. It needs a large tank and no small shrimp.",
+      "description": "A triggerfish with an odd map. It is antitropical: it lives mainly around oceanic islands north and south of the tropics, from southern Japan and Hawaii to Clipperton, the Revillagigedo Islands and southern California in the north, and to Easter Island and the Pitcairn Islands in the south, but it is scarce or absent on the equatorial reefs in between. There it schools above seaward drop-offs and feeds on zooplankton in the water column, which makes it one of the few triggers that can share a tank with corals. Males and females look so different that a pair can pass for two species. FishBase describes its breeding: males hold a territory only for spawning and raising young, and while females tend the eggs, both parents stand guard. It is easily confused with the bluechin triggerfish (Xanthichthys auromarginatus) and the other Xanthichthys species.",
+      "care": "Suits keepers with experience and a mature reef or fish-only tank of at least 680 litres, long enough for an active fish that patrols the open water, with caves in the rock for the night. Every fish sold is wild-collected. Corals are safe, but shrimp, small crabs, snails and other small invertebrates are at risk. The most common problem is a cramped tank: a grown fish needs room to swim and tankmates of similar size. Keep one, or a male-female pair in a very large system. Use a lid or mesh cover, since triggers can jump when startled.",
+      "feeding": "A planktivore that adapts to prepared foods. Offer frozen mysis, krill and mixed frozen seafood, plus marine pellets or flakes, three to five times a day in small amounts. Occasional pieces of shell-on shrimp or clam help keep the ever-growing teeth worn down.",
+      "behaviour": "Calmer than most triggerfish but still a trigger: it can bully small or slow tankmates once settled, and two males or two triggers of the same genus will fight. Pairs get along and are sold as such. Like its relatives it wedges itself into a crevice at night with the dorsal spine locked up. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Crosshatch trigger"
+      ],
+      "summary": "Peixe-porco planctívoro de ilhas do Pacífico, com macho e fêmea bem diferentes. Precisa de aquário grande e sem camarões pequenos.",
+      "description": "Um peixe-porco com uma distribuição curiosa. É antitropical: vive principalmente em volta de ilhas oceânicas ao norte e ao sul dos trópicos, do sul do Japão e do Havaí até Clipperton, as ilhas Revillagigedo e o sul da Califórnia, no norte, e até a ilha de Páscoa e as ilhas Pitcairn, no sul, mas é raro ou ausente nos recifes equatoriais no meio do caminho. Lá forma cardumes acima de paredões externos e come zooplâncton na coluna d'água, o que faz dele um dos poucos triggers que podem dividir o aquário com corais. Macho e fêmea são tão diferentes que um casal parece duas espécies. O FishBase descreve a reprodução: os machos defendem território só para desovar e cuidar da prole, e as fêmeas cuidam dos ovos enquanto os dois pais montam guarda. É facilmente confundido com o blue throat trigger (Xanthichthys auromarginatus) e com as outras espécies de Xanthichthys.",
+      "care": "Para aquaristas experientes, com um aquário maduro, reef ou só de peixes, de pelo menos 680 litros, comprido o bastante para um peixe ativo que patrulha a água aberta, e com tocas nas rochas para a noite. Todos os exemplares vendidos são selvagens. Os corais ficam seguros, mas camarões, caranguejos pequenos, caramujos e outros invertebrados pequenos correm risco. O problema mais comum é o aquário apertado: um adulto precisa de espaço para nadar e de companheiros do mesmo porte. Mantenha um, ou um casal num sistema muito grande. Use tampa ou tela, porque triggers podem pular quando se assustam.",
+      "feeding": "Planctívoro que se adapta bem à ração. Ofereça mysis congelado, krill e misturas congeladas de frutos do mar, além de ração marinha em grânulos ou flocos, de três a cinco vezes ao dia em pouca quantidade. Pedaços de camarão com casca ou marisco de vez em quando ajudam a gastar os dentes, que não param de crescer.",
+      "behaviour": "Mais calmo que a maioria dos peixes-porco, mas ainda é um trigger: depois de adaptado pode intimidar peixes pequenos ou lentos, e dois machos ou dois triggers do mesmo gênero brigam. Casais se entendem e são vendidos juntos. Como os parentes, à noite se trava numa fenda com o espinho dorsal levantado. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
