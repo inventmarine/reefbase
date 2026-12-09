@@ -1,0 +1,95 @@
+{
+  "id": "serranus-baldwini",
+  "profile": "curated",
+  "scientific_name": "Serranus baldwini",
+  "authority": "(Evermann & Marsh, 1899)",
+  "rank": "species",
+  "family": "Serranidae",
+  "worms_aphia_id": 273893,
+  "other_names": [
+    {
+      "name": "Lantern Basslet",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Serranus"
+  },
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "flake"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "harem"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lantern Bass"
+      ],
+      "summary": "Small, hardy western Atlantic sea bass that hunts shrimp and tiny fish. Leaves corals alone, but not a fit for a shrimp tank.",
+      "description": "A fish that can be both sexes and then give one up. Lantern bass are simultaneous hermaphrodites, but their social groups are run by the largest fish, which defends a territory, mates only as a male and fathers most of the young with a harem of smaller hermaphrodites. Those smaller fish can still spawn with each other in either role, though with far fewer offspring. In the wild it lives on rocky and weedy bottoms and in seagrass beds from 1 to 80 metres deep, and juveniles shelter in empty conch shells. It feeds on caridean shrimp and small fish. Reef keepers know it as a tough little predator that ignores corals but needs tankmates too large to swallow. Its range runs from Florida, the Bahamas and the Gulf of Mexico through the Caribbean and down the South American coast to São Paulo in Brazil. It is often confused with the harlequin bass and the chalk bass.",
+      "care": "Suits a reef or fish-only tank of 150 litres or more with plenty of rock, caves and ledges. Every lantern bass sold is wild-collected. It is hardy, resists disease well and settles quickly. The one thing that most often goes wrong is the loss of small shrimp, gobies or other tiny fish, which it hunts as soon as it is comfortable, so plan the tank around it. One per tank is the safe choice; several can live together only in a larger tank where they are added at the same time and the rockwork offers separate territories. A lid or mesh cover is a sensible precaution.",
+      "feeding": "A carnivore that hunts shrimp and small fish. Feed once or twice a day with thawed frozen mysis, brine shrimp or a mixed meaty food; many also learn to take flake. Offer a varied diet so it does not depend on brine shrimp alone.",
+      "behaviour": "Semi-aggressive. It holds a territory in the rock and can be pushy with smaller fish, especially other small basses, but generally leaves larger fish alone. In the wild the largest fish leads a harem of smaller ones. Its eggs drift with the current, and captive rearing has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Lantern bass"
+      ],
+      "summary": "Serranídeo pequeno e resistente do Atlântico Ocidental, caçador de camarões e peixinhos. Não mexe com corais, mas não serve para aquário com camarões.",
+      "description": "Um peixe que pode ter os dois sexos e depois abrir mão de um. O lantern bass é hermafrodita simultâneo, mas seus grupos sociais são comandados pelo maior peixe, que defende um território, só se reproduz como macho e gera a maior parte dos filhotes com um harém de hermafroditas menores. Esses menores ainda podem desovar entre si em qualquer dos papéis, mas com muito menos descendentes. Na natureza vive em fundos rochosos, com algas, e em pradarias de capim marinho de 1 a 80 metros de profundidade, e os jovens se abrigam em conchas vazias de lambi. Come camarões carídeos e peixes pequenos. Os aquaristas o conhecem como um pequeno predador resistente que ignora os corais, mas precisa de companheiros grandes demais para engolir. Ocorre da Flórida, das Bahamas e do Golfo do México por todo o Caribe e desce a costa da América do Sul até São Paulo, no Brasil. É muito confundido com o harlequin bass e o chalk bass.",
+      "care": "Indicado para aquário marinho, reef ou só de peixes, a partir de 150 litros, com bastante rocha, tocas e saliências. Todo lantern bass vendido é coletado na natureza. É resistente, aguenta bem as doenças e se adapta rápido. O que mais dá errado é perder camarões pequenos, gobies ou outros peixinhos, que ele caça assim que se sente à vontade, então planeje o aquário em torno dele. Um por aquário é a escolha segura; vários só convivem num aquário maior, introduzidos ao mesmo tempo e com rochas que ofereçam territórios separados. Uma tampa ou tela é uma precaução sensata.",
+      "feeding": "Carnívoro que caça camarões e peixes pequenos. Alimente uma ou duas vezes ao dia com mysis, artêmia ou mix carnívoro congelados e descongelados; muitos também aprendem a comer ração em flocos. Varie a dieta para que não dependa só de artêmia.",
+      "behaviour": "Semiagressivo. Defende um território na rocha e pode ser insistente com peixes menores, principalmente outros serranídeos pequenos, mas em geral deixa os peixes maiores em paz. Na natureza o maior peixe comanda um harém de peixes menores. Os ovos ficam à deriva na correnteza, e a criação em cativeiro não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

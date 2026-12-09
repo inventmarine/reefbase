@@ -8630,6 +8630,625 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "gymnothorax-enigmaticus",
+   "base": "Gymnothorax enigmaticus moray",
+   "colour_term": "gymnothorax enigmaticus",
+   "match": [
+    "enigmaticus",
+    "enigmatic moray",
+    "banded moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-favagineus",
+   "base": "Gymnothorax favagineus laced moray",
+   "colour_term": "gymnothorax favagineus",
+   "match": [
+    "favagineus",
+    "laced moray",
+    "tessellate",
+    "tessalata",
+    "honeycomb moray",
+    "leopard moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-fimbriatus",
+   "base": "Gymnothorax fimbriatus fimbriated moray",
+   "colour_term": "gymnothorax fimbriatus",
+   "match": [
+    "fimbriatus",
+    "fimbriated"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-flavimarginatus",
+   "base": "Gymnothorax flavimarginatus yellow-edged moray",
+   "colour_term": "gymnothorax flavimarginatus",
+   "match": [
+    "flavimarginatus",
+    "yellow-edged",
+    "yellow edged",
+    "yellowmargin",
+    "yellow margin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-funebris",
+   "base": "Gymnothorax funebris green moray",
+   "colour_term": "gymnothorax funebris",
+   "match": [
+    "funebris",
+    "green moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-melatremus",
+   "base": "Gymnothorax melatremus dwarf moray",
+   "colour_term": "gymnothorax melatremus",
+   "match": [
+    "melatremus",
+    "dwarf moray",
+    "golden dwarf"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-meleagris",
+   "base": "Gymnothorax meleagris whitemouth moray",
+   "colour_term": "gymnothorax meleagris",
+   "match": [
+    "meleagris",
+    "whitemouth",
+    "white mouth",
+    "comet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-miliaris",
+   "base": "Gymnothorax miliaris goldentail moray",
+   "colour_term": "gymnothorax miliaris",
+   "match": [
+    "miliaris",
+    "goldentail",
+    "golden tail",
+    "banana eel",
+    "banana moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-pseudothyrsoideus",
+   "base": "Gymnothorax pseudothyrsoideus moray",
+   "colour_term": "gymnothorax pseudothyrsoideus",
+   "match": [
+    "pseudothyrsoideus",
+    "highfin moray",
+    "high fin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gymnothorax-saxicola",
+   "base": "Gymnothorax saxicola honeycomb moray",
+   "colour_term": "gymnothorax saxicola",
+   "match": [
+    "saxicola",
+    "black edge",
+    "blackedge",
+    "ocellated moray",
+    "honeycomb moray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "siderea-thysoidea",
+   "base": "Gymnothorax thyrsoideus white-eyed moray",
+   "colour_term": "gymnothorax thyrsoideus",
+   "match": [
+    "thyrsoide",
+    "thysoide",
+    "white-eyed",
+    "white eyed",
+    "greyface",
+    "grey face"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-carmabi",
+   "base": "Liopropoma carmabi basslet",
+   "colour_term": "carmabi basslet",
+   "match": [
+    "carmabi",
+    "candy basslet",
+    "candy bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-mitratum",
+   "base": "Liopropoma mitratum basslet",
+   "colour_term": "mitratum basslet",
+   "match": [
+    "mitratum",
+    "headband perchlet",
+    "pinstriped basslet",
+    "yellowtail reef basslet",
+    "mitratum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-mowbrayi",
+   "base": "Liopropoma mowbrayi basslet",
+   "colour_term": "mowbrayi basslet",
+   "match": [
+    "mowbrayi",
+    "cave basslet",
+    "mowbray"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-rubre",
+   "base": "Liopropoma rubre basslet",
+   "colour_term": "rubre basslet",
+   "match": [
+    "rubre",
+    "swissguard",
+    "peppermint bass",
+    "peppermint basslet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "liopropoma-swalesi",
+   "base": "Liopropoma swalesi basslet",
+   "colour_term": "swalesi basslet",
+   "match": [
+    "swalesi",
+    "swales",
+    "swissguard"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-flavissimus",
+   "base": "Assessor flavissimus assessor",
+   "colour_term": "flavissimus assessor",
+   "match": [
+    "flavissimus",
+    "yellow assessor",
+    "yellow devilfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-macneilli",
+   "base": "Assessor macneilli assessor",
+   "colour_term": "macneilli assessor",
+   "match": [
+    "macneilli",
+    "blue assessor",
+    "macneill"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "assessor-randalli",
+   "base": "Assessor randalli assessor",
+   "colour_term": "randalli assessor",
+   "match": [
+    "randalli",
+    "randall's assessor",
+    "randalls assessor"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "gramma-melacara",
+   "base": "Gramma melacara basslet",
+   "colour_term": "melacara basslet",
+   "match": [
+    "melacara",
+    "blackcap basslet",
+    "black cap basslet",
+    "blackcap gramma"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "belonoperca-chabanaudi",
+   "base": "Belonoperca chabanaudi soapfish",
+   "colour_term": "chabanaudi soapfish",
+   "match": [
+    "chabanaudi",
+    "arrowhead soapfish",
+    "chabanaud"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "grammistes-sexlineatus",
+   "base": "Grammistes sexlineatus soapfish",
+   "colour_term": "sexlineatus soapfish",
+   "match": [
+    "sexlineatus",
+    "six-lined soapfish",
+    "sixline soapfish",
+    "golden striped soapfish",
+    "goldstripe soapfish",
+    "golden stripe"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "plectranthias-inermis",
+   "base": "Xenanthias inermis perchlet",
+   "colour_term": "inermis perchlet",
+   "match": [
+    "inermis",
+    "plectranthias inermis",
+    "geometric pygmy",
+    "geometric hawkfish",
+    "geometric perchlet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pogonoperca-punctata",
+   "base": "Pogonoperca punctata soapfish",
+   "colour_term": "punctata soapfish",
+   "match": [
+    "punctata",
+    "leaflip",
+    "snowflake soapfish",
+    "clown grouper",
+    "spotted soapfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-baldwini",
+   "base": "Serranus baldwini bass",
+   "colour_term": "baldwini bass",
+   "match": [
+    "baldwini",
+    "lantern bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-tabacarius",
+   "base": "Serranus tabacarius bass",
+   "colour_term": "tabacarius bass",
+   "match": [
+    "tabacarius",
+    "tobacco basslet",
+    "tobaccofish",
+    "tobacco bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-tigrinus",
+   "base": "Serranus tigrinus bass",
+   "colour_term": "tigrinus bass",
+   "match": [
+    "tigrinus",
+    "harlequin bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "serranus-tortugarum",
+   "base": "Serranus tortugarum bass",
+   "colour_term": "tortugarum bass",
+   "match": [
+    "tortugarum",
+    "chalk bass"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogon-kallopterus",
+   "base": "Pristiapogon kallopterus cardinalfish",
+   "colour_term": "pristiapogon kallopterus",
+   "match": [
+    "kallopterus",
+    "band tail black spot cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogon-townsendi",
+   "base": "Apogon townsendi cardinalfish",
+   "colour_term": "apogon townsendi",
+   "match": [
+    "townsendi",
+    "red belted cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogonichthyoides-melas",
+   "base": "Apogonichthyoides melas cardinalfish",
+   "colour_term": "apogonichthyoides melas",
+   "match": [
+    "melas",
+    "black cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "apogonichthys-hyalinus",
+   "base": "Foa hyalina cardinalfish",
+   "colour_term": "foa hyalina",
+   "match": [
+    "hyalinus",
+    "hyalina",
+    "red stop light cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cheilodipterus-quinquelineatus",
+   "base": "Cheilodipterus quinquelineatus cardinalfish",
+   "colour_term": "cheilodipterus quinquelineatus",
+   "match": [
+    "quinquelineatus",
+    "five lined cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "fowleria-isostigma",
+   "base": "Fowleria isostigma cardinalfish",
+   "colour_term": "fowleria isostigma",
+   "match": [
+    "isostigma",
+    "fowleria cardinalfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-argus",
+   "base": "Cephalopholis argus grouper",
+   "colour_term": "argus grouper",
+   "match": [
+    "argus",
+    "peacock grouper",
+    "blue dot grouper",
+    "bluespotted grouper",
+    "peacock hind"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-formosa",
+   "base": "Cephalopholis formosa grouper",
+   "colour_term": "formosa grouper",
+   "match": [
+    "formosa",
+    "blue line grouper",
+    "bluelined hind",
+    "blue lined grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-miniata",
+   "base": "Cephalopholis miniata grouper",
+   "colour_term": "miniata grouper",
+   "match": [
+    "miniata",
+    "miniatus",
+    "coral hind",
+    "coral grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-polleni",
+   "base": "Cephalopholis polleni grouper",
+   "colour_term": "polleni grouper",
+   "match": [
+    "polleni",
+    "harlequin hind",
+    "pollen",
+    "polleni"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-spiloparaea",
+   "base": "Cephalopholis spiloparaea grouper",
+   "colour_term": "spiloparaea grouper",
+   "match": [
+    "spiloparaea",
+    "strawberry grouper",
+    "strawberry hind",
+    "orange-red pygmy grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cephalopholis-urodeta",
+   "base": "Cephalopholis urodeta grouper",
+   "colour_term": "urodeta grouper",
+   "match": [
+    "urodeta",
+    "flagtail grouper",
+    "darkfin hind",
+    "red flag grouper",
+    "urodeta"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "cromileptes-altivelis",
+   "base": "Cromileptes altivelis grouper",
+   "colour_term": "altivelis grouper",
+   "match": [
+    "altivelis",
+    "panther grouper",
+    "barramundi cod",
+    "humpback grouper",
+    "polka dot grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "epinephelus-coioides",
+   "base": "Epinephelus coioides grouper",
+   "colour_term": "coioides grouper",
+   "match": [
+    "coioides",
+    "orange-spotted grouper",
+    "orange spotted grouper",
+    "estuary cod"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "epinephelus-lanceolatus",
+   "base": "Epinephelus lanceolatus grouper",
+   "colour_term": "lanceolatus grouper",
+   "match": [
+    "lanceolatus",
+    "giant grouper",
+    "queensland grouper",
+    "bumblebee grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "epinephelus-ongus",
+   "base": "Epinephelus ongus grouper",
+   "colour_term": "ongus grouper",
+   "match": [
+    "ongus",
+    "white-streaked grouper",
+    "speckled grouper",
+    "specklefin grouper"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "plectropomus-laevis",
+   "base": "Plectropomus laevis grouper",
+   "colour_term": "laevis grouper",
+   "match": [
+    "laevis",
+    "black saddle",
+    "blacksaddled coral grouper",
+    "footballer",
+    "saddled coral trout"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "variola-louti",
+   "base": "Variola louti grouper",
+   "colour_term": "louti grouper",
+   "match": [
+    "louti",
+    "lyretail grouper",
+    "yellow-edged lyretail",
+    "louti",
+    "coronation trout"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-abdominalis",
+   "base": "Hippocampus abdominalis seahorse",
+   "colour_term": "hippocampus abdominalis",
+   "match": [
+    "abdominalis",
+    "potbelly seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-barbouri",
+   "base": "Hippocampus barbouri seahorse",
+   "colour_term": "hippocampus barbouri",
+   "match": [
+    "barbouri",
+    "barbouri seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-erectus",
+   "base": "Hippocampus erectus seahorse",
+   "colour_term": "hippocampus erectus",
+   "match": [
+    "erectus",
+    "lined seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-ingens",
+   "base": "Hippocampus ingens seahorse",
+   "colour_term": "hippocampus ingens",
+   "match": [
+    "ingens",
+    "ingen's seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-kuda",
+   "base": "Hippocampus kuda seahorse",
+   "colour_term": "hippocampus kuda",
+   "match": [
+    "kuda",
+    "kuda seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-reidi",
+   "base": "Hippocampus reidi seahorse",
+   "colour_term": "hippocampus reidi",
+   "match": [
+    "reidi",
+    "reidi seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-semispinosus",
+   "base": "Hippocampus spinosissimus seahorse",
+   "colour_term": "hippocampus spinosissimus",
+   "match": [
+    "semispinosus",
+    "spinosissimus",
+    "half-spined seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hippocampus-zosterae",
+   "base": "Hippocampus zosterae seahorse",
+   "colour_term": "hippocampus zosterae",
+   "match": [
+    "zosterae",
+    "dwarf seahorse"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "corythoichthys-sp",
    "base": "Corythoichthys pipefish",
    "colour_term": "corythoichthys sp.",

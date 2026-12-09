@@ -1,0 +1,112 @@
+{
+  "id": "cromileptes-altivelis",
+  "profile": "curated",
+  "scientific_name": "Cromileptes altivelis",
+  "authority": "(Valenciennes, 1828)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Barramundi Cod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Humpback Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Polka-dot Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "High-finned Grouper",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218193,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cromileptes"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1140,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 55,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Panther Grouper"
+      ],
+      "summary": "Indo-Pacific grouper sold as a small juvenile that swims head down. Grows to over 50 cm and eats any fish or shrimp it can swallow.",
+      "description": "Few fish change their image as much as this one. Juveniles are a familiar sight in aquarium shops, hanging head down and swaying awkwardly as they swim, and they are collected in large numbers for the aquarium trade. Adults are valued food fish, sold alive in the markets of Hong Kong and farmed in Asian hatcheries. In the wild it lives in lagoons and on seaward reefs, usually over dead or silty bottoms, and also around coral and in tide pools, where it hunts small fish and crustaceans. It grows very slowly, and wild fish can reach about 70 cm. The natural range covers the western Pacific from southern Japan to Palau, Guam, New Caledonia and southern Queensland, and the eastern Indian Ocean from the Nicobar Islands to north-western Australia. Sightings in Hawaii are probably released aquarium fish, a reminder of what happens when a pet outgrows its tank.",
+      "care": "A good large predator for an experienced keeper with a fish-only system of at least 1140 litres, open swimming room and caves big enough for the adult. Corals are safe, but shrimp, crabs and small fish are eaten. It is farmed for food in Asia, but juveniles for the aquarium trade are commonly caught in the wild. Keep one per tank, with tankmates that are too large to swallow and not aggressive enough to bully a shy newcomer; it often hides for the first days. It is hardy once feeding, but it is messy and produces a lot of waste, so it needs strong filtration. The most common mistake is buying a cute juvenile for a tank that cannot hold the adult.",
+      "feeding": "A carnivore. Offer thawed fish, squid, prawns, krill and mysis, and most fish soon accept carnivore pellets. Some new arrivals only take live food at first and can be weaned onto frozen food. Feed juveniles daily and adults every second or third day, because large groupers have a slow metabolism and easily get fat.",
+      "behaviour": "Shy at first and calmer than most groupers, it ignores fish it cannot swallow. It is usually solitary and does not tolerate another grouper of its size in a closed tank. Juveniles often hang head down near the bottom. The species has been spawned in hatcheries for aquaculture, but it is not bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-de-bossa"
+      ],
+      "summary": "Garoupa do Indo-Pacífico vendida ainda filhote, quando nada de cabeça para baixo. Passa de 50 cm e come qualquer peixe ou camarão que caiba na boca.",
+      "description": "Poucos peixes mudam tanto de imagem quanto este. Os jovens são presença comum nas lojas de aquarismo, parados de cabeça para baixo e balançando desajeitados quando nadam, e são coletados em grande número para o aquarismo. Os adultos são peixes de consumo valorizados, vendidos vivos nos mercados de Hong Kong e criados em laboratórios na Ásia. Na natureza vive em lagunas e recifes externos, geralmente sobre fundos de coral morto ou com sedimento, e também perto de corais e em poças de maré, onde caça peixes pequenos e crustáceos. Cresce muito devagar, e exemplares selvagens chegam a cerca de 70 cm. A área de origem cobre o Pacífico ocidental, do sul do Japão a Palau, Guam, Nova Caledônia e sul de Queensland, e o leste do Oceano Índico, das Ilhas Nicobar ao noroeste da Austrália. Os registros no Havaí provavelmente são peixes de aquário soltos, um lembrete do que acontece quando um peixe fica grande demais para o aquário.",
+      "care": "Uma boa escolha de predador grande para um aquarista experiente com um aquário só de peixes de pelo menos 1140 litros, espaço livre para nadar e tocas que comportem o adulto. Os corais ficam seguros, mas camarões, caranguejos e peixes pequenos são comidos. É criada para consumo na Ásia, mas os filhotes para o aquarismo costumam ser capturados na natureza. Mantenha uma por aquário, com companheiros grandes demais para serem engolidos e não tão agressivos a ponto de intimidar um recém-chegado tímido; nos primeiros dias ela costuma se esconder. É resistente depois que começa a comer, mas é bagunceira e produz muita sujeira, por isso precisa de filtragem forte. O erro mais comum é comprar um filhote bonito para um aquário que não comporta o adulto.",
+      "feeding": "Carnívora. Ofereça peixe, lula, camarão, krill e mysis descongelados; a maioria logo aceita ração carnívora em grânulos. Alguns exemplares recém-chegados só aceitam alimento vivo no início e podem ser acostumados ao congelado. Alimente os jovens todos os dias e os adultos a cada dois ou três dias, porque garoupas grandes têm metabolismo lento e engordam fácil.",
+      "behaviour": "Tímida no início e mais calma que a maioria das garoupas, ignora peixes que não consegue engolir. Costuma ser solitária e não tolera outra garoupa do mesmo tamanho num aquário fechado. Os jovens muitas vezes ficam de cabeça para baixo perto do fundo. A espécie já foi reproduzida em laboratórios para a aquicultura, mas não se reproduz em aquários domésticos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
