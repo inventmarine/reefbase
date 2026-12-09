@@ -127,5 +127,25 @@
       "behaviour": "Territorial e agressivo com outros triggers, recém-chegados e peixes que disputam comida. Pode beliscar a mão do aquarista. À noite se encaixa num buraco, travado com o espinho dorsal. Na natureza desova num ninho no fundo; não se reproduz em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "rhinecanthus-rectangulus-hero-01",
+      "role": "hero",
+      "file": "media/rhinecanthus-rectangulus/hero-01-f0fa03f8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Wedgetail Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Trigger rectangulus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

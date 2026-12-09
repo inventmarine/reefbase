@@ -1,0 +1,96 @@
+{
+  "id": "hoplolatilus-purpureus",
+  "profile": "curated",
+  "scientific_name": "Hoplolatilus purpureus",
+  "authority": "Burgess, 1978",
+  "rank": "species",
+  "worms_aphia_id": 278093,
+  "family": "Malacanthidae",
+  "other_names": [
+    {
+      "name": "Purple Sand Tilefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hoplolatilus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "copepods",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "burrower",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Purple Tilefish"
+      ],
+      "summary": "Deep-water sand tilefish from the western Pacific, kept for its colour; a planktivore and a determined jumper that needs a sealed lid.",
+      "description": "This species was named in a fishkeeping magazine: Warren Burgess described it in 1978 in Tropical Fish Hobbyist, together with another tilefish from the western Pacific. It lives on patches of sand and rubble on steep seaward reef slopes, mostly between 35 and 70 m, from the Philippines south to Indonesia and east to the Solomon Islands. It is usually seen in pairs that hover near their burrow, and the species is counted among the tilefishes that keep one partner. For reef keepers it offers a lot of colour from a fish that swims in the open and leaves corals alone, but it comes with the family's habit of leaping when frightened. It can be confused with the flashing tilefish, Hoplolatilus chlupatyi.",
+      "care": "For a reef keeper with some experience and a long tank of at least 300 litres that has open swimming room, a sand bed and rubble or rock with holes near the bottom. Every specimen sold is wild-collected from deep water; new arrivals are often timid and may need food delivered close to their shelter for the first weeks. Jumping is what kills most of them, so fit a complete cover before adding it and check gaps around pipes, cables and feeders. Keep one, or a pair bought together, with calm tankmates; aggressive or very fast fish keep it hiding and hungry.",
+      "feeding": "A planktivore that takes small foods from the water column. Feed three to five small portions a day of frozen mysis, enriched brine shrimp, copepods and fine mixed frozen foods, and add small pellets once it eats readily. Spot-feeding near its burrow helps a shy new fish get enough while it settles.",
+      "behaviour": "Peaceful with other fish and harmless to corals and invertebrates. Two purple tilefish that are not a pair may fight in a small tank. Once settled it swims actively in open water and bolts for cover at sudden movements, which is when it is most likely to jump. Spawning has been reported in aquariums, but rearing of the young has not been documented."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tilefish roxo"
+      ],
+      "summary": "Tilefish de águas profundas do Pacífico ocidental, mantido pela cor; come plâncton e salta com facilidade, por isso pede tampa bem fechada.",
+      "description": "Esta espécie foi batizada numa revista de aquarismo: Warren Burgess a descreveu em 1978 na Tropical Fish Hobbyist, junto com outro tilefish do Pacífico ocidental. Vive em manchas de areia e cascalho nas encostas íngremes do lado de fora do recife, em geral entre 35 e 70 m, das Filipinas à Indonésia e a leste até as ilhas Salomão. Costuma ser visto em casais que pairam perto da toca, e a espécie está entre os tilefish que mantêm um só parceiro. Para o aquarista, oferece muita cor num peixe que nada na água aberta e não mexe em corais, mas traz o hábito da família de saltar quando se assusta. Pode ser confundido com o tilefish-relâmpago, Hoplolatilus chlupatyi.",
+      "care": "Para aquaristas com alguma experiência e um aquário comprido de pelo menos 300 litros, com espaço aberto para nadar, leito de areia e cascalho ou rochas com buracos perto do fundo. Todos os exemplares vendidos são capturados na natureza, em águas profundas; os recém-chegados costumam ser tímidos e podem precisar de comida levada perto do abrigo nas primeiras semanas. Saltar é o que mata a maioria deles, então coloque uma tampa completa antes de introduzi-lo e verifique as frestas em volta de canos, cabos e alimentadores. Mantenha um, ou um casal comprado junto, com companheiros calmos; peixes agressivos ou muito rápidos o deixam escondido e com fome.",
+      "feeding": "Planctívoro que pega alimentos pequenos na coluna d'água. Dê de três a cinco porções pequenas por dia de mysis congelado, artêmia enriquecida, copépodes e misturas congeladas finas, e acrescente ração em grânulos pequenos quando ele aceitar bem. Alimentar com pipeta perto da toca ajuda um peixe novo e tímido a comer o suficiente enquanto se adapta.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Dois tilefish roxos que não formam casal podem brigar num aquário pequeno. Depois de adaptado nada ativamente na água aberta e dispara para o abrigo a qualquer movimento brusco, que é quando mais corre risco de saltar. Há relatos de desova em aquário, mas a criação dos filhotes não foi documentada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

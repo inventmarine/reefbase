@@ -1,0 +1,102 @@
+{
+  "id": "opistognathus-aurifrons",
+  "profile": "curated",
+  "scientific_name": "Opistognathus aurifrons",
+  "authority": "(Jordan & Thompson, 1905)",
+  "rank": "species",
+  "family": "Opistognathidae",
+  "worms_aphia_id": 276442,
+  "other_names": [
+    {
+      "name": "Pearly Jawfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow-headed Jawfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Yellow Head Jawfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Opistognathus"
+  },
+  "group": "fish",
+  "subgroup": "jawfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellowhead Jawfish"
+      ],
+      "summary": "Caribbean jawfish that hovers upright over its burrow and dives in tail first. Reef safe; needs deep mixed sand, a lid and calm tankmates.",
+      "description": "A fish that stands on its tail in mid-water. The yellowhead jawfish hangs almost vertically a short way above its burrow, picking plankton from the current, and drops back in tail first at the first sign of danger. It lives on sand and crushed-coral bottoms around reefs from southern Florida and the Bahamas to Barbados and northern South America, at 3 to 40 m, often in colonies where many burrows lie close together. Pairs are monogamous and share a home range rather than a defended territory. The male courts the female with an arched body and spread fins, and after spawning he carries the egg mass in his mouth until it hatches. That behaviour, and the burrow building, play out in the open in a well set-up aquarium. It has been reared in captivity.",
+      "care": "For a keeper with a mature tank of at least 120 litres, open sand and peaceful tankmates. Give it a sand bed of at least 10 cm made of mixed grain sizes, with rubble and shell for building; set the rockwork on the glass first so its digging cannot undermine it. Most fish in the trade are wild-collected. The most frequent loss is a jump, especially in the first days, so close every gap in the lid. Several can share a tank with a large enough sand area, ideally added together.",
+      "feeding": "Feeds on plankton in the water above its burrow. Offer frozen mysis, enriched brine shrimp, copepods and mixed frozen foods, moving on to small pellets, in small portions three or more times a day. New fish are shy feeders and will not leave the burrow for food, so let it drift past the entrance.",
+      "behaviour": "Peaceful with other fish, corals and invertebrates; larger burrowing fish and aggressive tankmates can bully it into hiding. Several can live together in a large tank, each hovering over its own burrow. Its digging moves sand onto nearby frags."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mandíbula cabeça-amarela"
+      ],
+      "summary": "Peixe-mandíbula do Caribe que fica em pé sobre a toca e entra nela de ré. Seguro para reef; pede areia funda, tampa e companheiros calmos.",
+      "description": "Um peixe que fica em pé na água. O peixe-mandíbula cabeça-amarela paira quase na vertical um pouco acima da toca, pegando plâncton na correnteza, e volta para dentro de ré ao primeiro sinal de perigo. Vive em fundos de areia e coral moído em volta de recifes, do sul da Flórida e das Bahamas até Barbados e o norte da América do Sul, entre 3 e 40 m, muitas vezes em colônias com muitas tocas próximas. Os casais são monogâmicos e dividem uma área de vida, sem defender um território exclusivo. O macho corteja a fêmea com o corpo arqueado e as nadadeiras abertas e, depois da desova, carrega a massa de ovos na boca até a eclosão. Esse comportamento e a construção da toca acontecem à vista num aquário bem montado. Já foi criado em cativeiro.",
+      "care": "Para quem tem um aquário maduro de pelo menos 120 litros, com areia livre e companheiros pacíficos. Dê um substrato de no mínimo 10 cm, com grãos de vários tamanhos, cascalho e conchas para a construção; monte as rochas no vidro antes, para que a escavação não as solape. A maioria dos exemplares do comércio é selvagem. A perda mais frequente é o salto, principalmente nos primeiros dias, então feche todas as frestas da tampa. Vários podem dividir o aquário se a área de areia for grande, de preferência colocados juntos.",
+      "feeding": "Come plâncton na água acima da toca. Ofereça mysis congelado, artêmia enriquecida, copépodes e misturas congeladas, passando depois para ração em grânulos pequenos, em porções pequenas três ou mais vezes ao dia. Peixes recém-chegados são tímidos e não saem da toca para comer, então deixe a comida passar perto da entrada.",
+      "behaviour": "Pacífico com outros peixes, corais e invertebrados; peixes maiores que cavam e companheiros agressivos podem acuá-lo dentro da toca. Vários podem viver juntos num aquário grande, cada um sobre a própria toca. A escavação joga areia sobre mudas próximas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "turbo-sp",
+  "profile": "curated",
+  "scientific_name": "Turbo sp.",
+  "authority": "Linnaeus, 1758",
+  "rank": "genus",
+  "family": "Turbinidae",
+  "other_names": [
+    {
+      "name": "Zebra Turbo Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Cat's Eye Turbo Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Turban Snail",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 151576,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Trochida",
+    "genus": "Turbo"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "eastern_pacific",
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Turbo Snail"
+      ],
+      "summary": "Turban snails sold without a species name. Strong grazers of film and hair algae on rock and glass; reef safe, but they need plenty of algae.",
+      "description": "This record covers turban snails sold only under the genus name Turbo, such as zebra and cat's eye turbo snails. Turbo is a large genus of warm-water sea snails found in most tropical seas. All of them close their shell with a thick, chalky lid (operculum); in some Indo-Pacific species that polished lid is the cat's eye sold for jewellery, which explains one of the trade names. Reef keepers buy turbo snails as heavy-duty grazers of film and hair algae, but larger ones can push over loose rock and frags, and they starve once the algae are gone. They are commonly confused with the trochus snails and with the Astraea snail, Lithopoma tectum. If you know the species, its own page has the exact care.",
+      "care": "Suits beginners with an established reef or marine tank of 60 litres or more and live rock with algae to graze. Nearly all are wild-collected. Drip-acclimate slowly, keep calcium and alkalinity stable, and never use copper. Fix frags and loose rock if you keep the larger kinds. Turban snails can struggle to right themselves on smooth glass or open sand, so turn over any you find on their backs. The thing that most often goes wrong is starvation after the algae are cleared. Some climb out at the waterline, so check the rim.",
+      "feeding": "Grazes film algae, diatoms and hair algae from rock and glass. When the natural growth runs out, feed nori or algae wafers a few times a week.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates, though large ones are clumsy. Mostly active at night, resting in crevices by day. They are not reliably bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Caramujo Turbo"
+      ],
+      "summary": "Caramujos Turbo vendidos sem nome de espécie. Raspadores fortes de filme e algas filamentosas; seguros para recife, mas precisam de muita alga.",
+      "description": "Este registro cobre os caramujos vendidos só pelo nome do gênero Turbo, como o zebra turbo e o cat's eye turbo. Turbo é um gênero grande de caramujos de águas quentes, presente na maioria dos mares tropicais. Todos fecham a concha com uma tampa grossa e calcária (opérculo); em algumas espécies do Indo-Pacífico essa tampa polida é o olho-de-gato vendido como bijuteria, o que explica um dos nomes comerciais. Os aquaristas compram os Turbo como raspadores pesados de filme e algas filamentosas, mas os maiores podem derrubar rochas soltas e frags e passam fome quando as algas acabam. São confundidos com os Trochus e com o caramujo Astraea, Lithopoma tectum. Se você sabe a espécie, a página dela tem os cuidados exatos.",
+      "care": "Serve para iniciantes com aquário marinho ou de recife estabelecido de 60 litros ou mais e rocha viva com algas para raspar. Quase todos são coletados na natureza. Aclimate devagar por gotejamento, mantenha cálcio e alcalinidade estáveis e nunca use cobre. Fixe frags e rochas soltas se mantiver os tipos maiores. Caramujos Turbo podem ter dificuldade para se desvirar no vidro liso ou na areia aberta, então desvire os que encontrar de costas. O problema mais comum é passar fome depois que as algas acabam. Alguns sobem para fora pela linha d'água, então confira a borda.",
+      "feeding": "Raspa filme de algas, diatomáceas e algas filamentosas da rocha e do vidro. Quando o crescimento natural acaba, ofereça nori ou pastilhas de algas algumas vezes por semana.",
+      "behaviour": "Pacíficos e inofensivos para corais, peixes e outros invertebrados, embora os grandes sejam desajeitados. Ativos principalmente à noite, descansam em fendas durante o dia. Não se reproduzem de forma confiável em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

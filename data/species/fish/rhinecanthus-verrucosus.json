@@ -108,5 +108,25 @@
       "behaviour": "Tímido no começo, depois ousado e territorial. Persegue recém-chegados e peixes de formato parecido, e dois deles brigam. À noite descansa numa fenda, travado com o primeiro espinho dorsal. Na natureza forma casais e põe os ovos num ninho no fundo; não se reproduz em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "rhinecanthus-verrucosus-hero-01",
+      "role": "hero",
+      "file": "media/rhinecanthus-verrucosus/hero-01-df78a035.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Blackpatch Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Trigger verrucosus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

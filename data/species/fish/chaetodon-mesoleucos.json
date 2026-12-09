@@ -99,6 +99,25 @@
       "behaviour": "Pacífico com os outros peixes, mas briga com a própria espécie; mantenha um só ou um casal. Os casais desovam na coluna d'água, sem cuidar dos ovos. Come pólipos de coral, por isso não é reef safe."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "chaetodon-mesoleucos-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-mesoleucos/hero-01-43bef501.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Whiteface Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-de-cara-branca nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

@@ -1,0 +1,95 @@
+{
+  "id": "anisotremus-virginicus",
+  "profile": "curated",
+  "scientific_name": "Anisotremus virginicus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Haemulidae",
+  "worms_aphia_id": 279625,
+  "other_names": [
+    {
+      "name": "Salema",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Anisotremus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling",
+      "cleaner"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Porkfish"
+      ],
+      "summary": "Western Atlantic grunt whose young clean parasites off other fish. Hardy once eating, but it grows to 30 cm or more and eats reef invertebrates.",
+      "description": "Young porkfish work as cleaners: they pick parasites off the bodies of larger fish. Like other grunts, porkfish can make a grunting sound by grinding their throat teeth. The young fish are the ones sold, and they look quite different from adults; they change to the adult pattern at about 10 to 12 cm. In the wild porkfish live on reefs and rocky bottoms, and also in mangrove areas, from Florida and the Gulf of Mexico through the Caribbean to Brazil, at 2 to 70 m; they were introduced to Bermuda. They feed at night on molluscs, echinoderms, worms and crustaceans. In the wild they can reach about 40 cm. The species has been reared in captivity, though most fish sold are wild-collected.",
+      "care": "A hardy fish for a keeper of any level with a fish-only tank of about 680 litres, with open swimming space and a cave or ledge to shelter under. Fish are sold as small juveniles and usually start on frozen food quickly. The common mistake is buying a small one for a reef tank: it eats shrimp, crabs, snails and starfish, and outgrows small tanks. Keep one, or a group of three or more in a large system, added together. Avoid aggressive tankmates.",
+      "feeding": "Mostly a carnivore. Offer thawed mysis, brine shrimp and chopped shrimp, clam and fish flesh, mixed frozen foods for carnivores, and pellets or flakes, two or three times a day. Juveniles need smaller, more frequent meals and may need live brine shrimp at first.",
+      "behaviour": "Peaceful with fish too big to swallow; juveniles may pick at the skin of tankmates as they would at a cleaning station. Adults are social and do well in small groups in roomy tanks. It eats invertebrates and is not reef safe. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Salema"
+      ],
+      "summary": "Peixe-roncador do Atlântico ocidental, inclusive do Brasil, cujos jovens limpam parasitas de outros peixes. Resistente, mas passa de 30 cm e come invertebrados.",
+      "description": "Os jovens de salema trabalham como limpadores: tiram parasitas do corpo de peixes maiores. Como outros roncadores (família Haemulidae), a salema produz um som de ronco ao ranger os dentes da garganta. Os jovens são os vendidos, e são bem diferentes dos adultos; passam para o padrão adulto com uns 10 a 12 cm. Na natureza vive em recifes e fundos rochosos, e também em áreas de manguezal, da Flórida e do golfo do México, pelo Caribe, até o Brasil, entre 2 e 70 m; foi introduzida nas Bermudas. Come à noite moluscos, equinodermos, vermes e crustáceos. Na natureza pode chegar a uns 40 cm. A espécie já foi criada em cativeiro, mas a maioria dos peixes à venda é selvagem.",
+      "care": "Peixe resistente para aquaristas de qualquer nível com um aquário só de peixes de uns 680 litros, com espaço aberto para nadar e uma toca ou saliência para se abrigar. É vendida como juvenil pequeno e costuma aceitar congelados logo. O erro comum é comprar uma pequena para um reef: ela come camarões, caranguejos, caramujos e estrelas-do-mar, e não cabe em aquários pequenos. Mantenha uma, ou um grupo de três ou mais num sistema grande, colocadas juntas. Evite companheiros agressivos.",
+      "feeding": "Principalmente carnívora. Ofereça mysis e artêmia descongelados, camarão, marisco e filé de peixe picados, mix carnívoro congelado e ração em grânulos ou flocos, duas ou três vezes ao dia. Juvenis precisam de refeições menores e mais frequentes e no começo podem precisar de artêmia viva.",
+      "behaviour": "Pacífica com peixes grandes demais para engolir; os juvenis podem beliscar a pele dos companheiros como fariam numa estação de limpeza. Os adultos são sociáveis e vão bem em grupos pequenos em aquários espaçosos. Come invertebrados e não é segura para reef. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

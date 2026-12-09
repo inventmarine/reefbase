@@ -672,9 +672,9 @@
       "reason": "Duplicate of Amphiprion polymnus with a misspelled genus; merged into it."
     },
     "gobiodon-strangulatus": {
-      "replaced_by": "gobiodon-sp",
+      "replaced_by": "gobiodon-acicularis",
       "since": "2026-12-09",
-      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby is seldom identified to species, so the record folds into the Gobiodon genus page."
+      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby most often matches the needlespine coral goby, Gobiodon acicularis."
     },
     "amblygobius-hectori": {
       "replaced_by": "koumansetta-hectori",
@@ -825,6 +825,121 @@
       "replaced_by": "siganus-uspi",
       "since": "2026-12-09",
       "reason": "Misspelled duplicate of Siganus uspi; merged into it."
+    },
+    "favia-sp": {
+      "replaced_by": "dipsastraea-sp",
+      "since": "2026-12-09",
+      "reason": "Favia sp. is the trade name for Dipsastraea, where WoRMS places the Indo-Pacific \"Favia\"; merged into the Dipsastraea genus record."
+    },
+    "symphyllia-sp": {
+      "replaced_by": "lobophyllia-sp",
+      "since": "2026-12-09",
+      "reason": "WoRMS treats Symphyllia as a synonym of Lobophyllia; merged into the Lobophyllia genus record."
+    },
+    "trachyphyllia-radiata": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-09",
+      "reason": "Trachyphyllia radiata is a synonym of Trachyphyllia geoffroyi (WoRMS); merged into it."
+    },
+    "lobophyllia-pachysepta": {
+      "replaced_by": "acanthastrea-pachysepta",
+      "since": "2026-12-09",
+      "reason": "Synonym of the record's scientific name (WoRMS)."
+    },
+    "scolymia-vitiensis": {
+      "replaced_by": "lobophyllia-vitiensis",
+      "since": "2026-12-09",
+      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
+    },
+    "parascolymia-vitiensis": {
+      "replaced_by": "lobophyllia-vitiensis",
+      "since": "2026-12-09",
+      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
+    },
+    "scolymia-australis": {
+      "replaced_by": "homophyllia-australis",
+      "since": "2026-12-09",
+      "reason": "Former name of Homophyllia australis (WoRMS)."
+    },
+    "euphyllia-divisa": {
+      "replaced_by": "fimbriaphyllia-divisa",
+      "since": "2026-12-09",
+      "reason": "Former name of Fimbriaphyllia divisa (WoRMS)."
+    },
+    "euphyllia-paraancora": {
+      "replaced_by": "fimbriaphyllia-paraancora",
+      "since": "2026-12-09",
+      "reason": "Former name of Fimbriaphyllia paraancora (WoRMS)."
+    },
+    "plerogyra-turbida": {
+      "replaced_by": "nemanzophyllia-turbida",
+      "since": "2026-12-09",
+      "reason": "Trade name of the fox coral, Nemenzophyllia turbida."
+    },
+    "sinularia-dura": {
+      "replaced_by": "sinularia-brassica",
+      "since": "2026-12-09",
+      "reason": "Sinularia dura is a junior synonym of Sinularia brassica (WoRMS)."
+    },
+    "pachyclavularia-violacea": {
+      "replaced_by": "briareum-violaceum",
+      "since": "2026-12-09",
+      "reason": "Former name of Briareum violaceum (WoRMS)."
+    },
+    "collopsongia-sp": {
+      "replaced_by": "collospongia-sp",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Collospongia sp.; merged into it."
+    },
+    "varies-sp": {
+      "replaced_by": null,
+      "since": "2026-12-09",
+      "reason": "Not a taxon: a placeholder name from a shop listing (\"varies\")."
+    },
+    "spirobranchus-porites": {
+      "replaced_by": "spirobranchus-giganteus",
+      "since": "2026-12-09",
+      "reason": "Duplicate of the Christmas tree worm rock (Spirobranchus giganteus on Porites); merged into it."
+    },
+    "parazoanthus-gracilis": {
+      "replaced_by": "undescribed-zoanthid",
+      "since": "2026-12-09",
+      "reason": "Former name of Hydrozoanthus gracilis, the yellow polyps record."
+    },
+    "astraea-sp": {
+      "replaced_by": "astraea-tecta",
+      "since": "2026-12-09",
+      "reason": "The trade \"Astraea snail\" is Lithopoma tectum; merged into its record."
+    },
+    "ophiure-protoreaster": {
+      "replaced_by": "ophiuroidea-sp",
+      "since": "2026-12-09",
+      "reason": "Not a valid scientific name; a generic fancy brittle star listing, merged into the brittle star record."
+    },
+    "ophiuroidea-megacantha": {
+      "replaced_by": "ophiuroidea-sp",
+      "since": "2026-12-09",
+      "reason": "Not a valid scientific name; the red brittle star listing cannot be identified to species and was merged into the brittle star record."
+    },
+    "heterocentrotus-mammilatus": {
+      "replaced_by": "heterocentrotus-mamillatus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Heterocentrotus mamillatus; merged into it."
+    },
+    "sabellastarta-sp": {
+      "replaced_by": "sabellastarte-sp",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Sabellastarte sp.; merged into it."
+    },
+    "ostracion-cubicus": {
+      "replaced_by": "ostracion-cubicum",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Ostracion cubicum under a misspelled name; merged into it."
+    },
+    "parupeneus-cyclostoma": {
+      "replaced_by": "parupeneus-cyclostomus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Parupeneus cyclostomus (the yellow colour phase sold as Yellow Goatfish); merged into it."
     }
   }
 }

@@ -111,5 +111,25 @@
       "behaviour": "Solitário e muito agressivo com outros peixes-porco e com qualquer peixe que veja como rival. Cava e move cascalho e areia o tempo todo e consegue deslocar rochas surpreendentemente grandes. Na natureza, os casais fazem o ninho na areia, e a fêmea guarda os ovos com ferocidade. Não é reproduzido em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "balistoides-viridescens-hero-01",
+      "role": "hero",
+      "file": "media/balistoides-viridescens/hero-01-639f6c13.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Titan Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Titan trigger nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

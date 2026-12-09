@@ -117,5 +117,25 @@
       "behaviour": "Classificado como semi-agressivo, mas é mais tranquilo que a maioria dos peixes-porco: ignora quase todos os peixes que não cabem na boca. Pode perseguir outros planctívoros de formato parecido e briga com outros triggers, a não ser que formem um casal. Dorme travado numa fenda com o primeiro espinho dorsal levantado. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "xanthichthys-auromarginatus-hero-01",
+      "role": "hero",
+      "file": "media/xanthichthys-auromarginatus/hero-01-29e31cb7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Male (above) and female bluechin triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Macho (acima) e fêmea de blue throat trigger nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "pair-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,94 @@
+{
+  "id": "hemiscyllium-ocellatum",
+  "profile": "curated",
+  "scientific_name": "Hemiscyllium ocellatum",
+  "authority": "(Bonnaterre, 1788)",
+  "rank": "species",
+  "family": "Hemiscylliidae",
+  "other_names": [
+    {
+      "name": "Australian Epaulette Shark",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 281037,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Orectolobiformes",
+    "genus": "Hemiscyllium"
+  },
+  "group": "fish",
+  "subgroup": "shark_ray",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "yes",
+    "features": [
+      "sand_bed",
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 80,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Epaulette Shark"
+      ],
+      "summary": "Slender reef shark that walks over the bottom on its fins and reaches 70–90 cm. Needs a very large tank with a wide floor and a sealed lid.",
+      "description": "The epaulette shark walks more than it swims, wriggling its body and pushing off the bottom with its paddle-shaped pectoral and pelvic fins; at low tide it can even cross exposed reef to reach another pool. Those tide pools lose oxygen on calm nights, and the species has become a study animal for its tolerance of it: it survives low oxygen by shutting down non-essential brain functions, and lab tests found it unharmed by two hours without any oxygen at all. It lives on shallow coral reefs and reef flats of New Guinea and northern Australia, including the Great Barrier Reef, hiding under coral heads by day and hunting mainly worms and crabs at dawn, dusk and night. It breeds readily in aquariums. It is listed as Least Concern by the IUCN. It is often confused with other Hemiscyllium species and with the bamboo sharks of the genus Chiloscyllium.",
+      "care": "Suits a keeper with a large system planned for its adult size: at least 1500 litres with a broad, open floor, about 2.4 m long and 1 m front to back, since it spends its life crawling over the bottom. Both captive-bred and wild-caught sharks are sold, usually as juveniles of about 20 cm. It is the slimmest and one of the smallest sharks offered, but still grows to 70–90 cm, so a tank it will outgrow is the usual mistake. Use a fine, soft sand bed to protect the belly, place rockwork on the tank floor so it cannot be undermined, and leave caves and overhangs for the day. No copper medications. Close the top completely: an animal that crawls across dry reef can climb out of a tank through a gap. Keep one per tank, or a pair in a very large system.",
+      "feeding": "In the wild it eats mostly worms and crabs. Offer pieces of shrimp, squid, clam, mussel, scallop and marine fish on a feeding stick, in the evening when it becomes active. Juveniles eat daily or every other day; adults need two or three meals a week. Add a vitamin and iodine supplement to the food to prevent goitre in long-kept sharks.",
+      "behaviour": "Nocturnal, peaceful with large fish and harmless to corals, but it hunts shrimp, crabs, snails and small fish, including fish sleeping on the rocks at night. Courting males grip the female with their teeth. Females lay two egg cases about every two weeks during the breeding season, and the young hatch after about four months."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Tubarão-epaulette"
+      ],
+      "summary": "Tubarão de recife esguio que anda pelo fundo com as nadadeiras e chega a 70–90 cm. Precisa de aquário muito grande, fundo amplo e tampa vedada.",
+      "description": "O tubarão-epaulette mais anda do que nada: ondula o corpo e empurra o fundo com as nadadeiras peitorais e pélvicas em forma de remo, e na maré baixa consegue até atravessar trechos de recife expostos para chegar a outra poça. Essas poças de maré perdem oxigênio em noites calmas, e a espécie virou objeto de pesquisa pela tolerância a isso: sobrevive à falta de oxigênio desligando funções cerebrais não essenciais, e testes em laboratório mostraram que ele aguenta duas horas sem nenhum oxigênio sem sequelas. Vive em recifes de coral rasos e platôs recifais da Nova Guiné e do norte da Austrália, incluindo a Grande Barreira de Corais, escondido sob cabeças de coral durante o dia e caçando principalmente vermes e caranguejos no amanhecer, no anoitecer e à noite. Reproduz-se com facilidade em aquário. Está classificado como Pouco Preocupante pela IUCN. É confundido com outras espécies de Hemiscyllium e com os tubarões-bambu do gênero Chiloscyllium.",
+      "care": "Indicado para quem tem um sistema grande planejado para o tamanho adulto: no mínimo 1.500 litros, com fundo largo e livre, de uns 2,4 m de comprimento por 1 m de profundidade, já que ele passa a vida rastejando pelo fundo. São vendidos exemplares criados em cativeiro e selvagens, em geral filhotes de uns 20 cm. É o mais esguio e um dos menores tubarões à venda, mas ainda chega a 70–90 cm, então o erro comum é colocá-lo num aquário que ele vai ultrapassar. Use areia fina e macia para proteger a barriga, apoie as rochas direto no vidro do fundo para que ele não as escave por baixo e deixe tocas e lajes para o dia. Nada de medicamentos com cobre. Feche a parte de cima por completo: um animal que atravessa recife seco consegue sair do aquário por uma fresta. Mantenha um por aquário, ou um casal num sistema muito grande.",
+      "feeding": "Na natureza, come principalmente vermes e caranguejos. Ofereça pedaços de camarão, lula, marisco, mexilhão, vieira e peixe marinho numa vareta, à tardinha, quando ele fica ativo. Filhotes comem todo dia ou dia sim, dia não; adultos precisam de duas ou três refeições por semana. Acrescente suplemento de vitaminas e iodo à comida para evitar bócio em tubarões mantidos por muito tempo.",
+      "behaviour": "Noturno, pacífico com peixes grandes e inofensivo para corais, mas caça camarões, caranguejos, caramujos e peixes pequenos, inclusive peixes dormindo nas rochas à noite. Na corte, o macho segura a fêmea com os dentes. As fêmeas põem dois ovos mais ou menos a cada duas semanas na época de reprodução, e os filhotes nascem depois de uns quatro meses."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

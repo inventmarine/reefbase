@@ -1,0 +1,115 @@
+{
+  "id": "sargocentron-tiere",
+  "profile": "curated",
+  "scientific_name": "Sargocentron tiere",
+  "authority": "(Cuvier, 1829)",
+  "rank": "species",
+  "family": "Holocentridae",
+  "other_names": [
+    {
+      "name": "Blue Lined Squirrelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tahitian Squirrelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blueline Squirrelfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red Lined Squirrelfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 217954,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Sargocentron"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 550,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "live_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue-lined Squirrelfish"
+      ],
+      "summary": "Large, night-active squirrelfish of surge channels and outer reef slopes. Hardy, but it eats shrimp and small fish and needs a big tank with caves.",
+      "description": "A squirrelfish of rough water. Across the Indo-Pacific, from East Africa to Hawaii and the Marquesas, it lives along exposed reef edges and outer slopes, and spends the day tucked into holes and cracks in surge channels where waves pound the reef. Most sightings are in the top 20 m, yet FishBase cites a record from 183 m off Hawaii. After dark it leaves its hole and hunts crabs, shrimp, their drifting larvae, worms and small fish, using the very large eyes that all squirrelfish share. Like other members of its family it can make clicking and grunting sounds with its swim bladder. The spine at the corner of each gill cover is venomous, a detail worth knowing before netting or handling it. For aquarium keepers it is one of the larger squirrelfish on offer, an active predator for a big fish-only or carefully stocked reef tank. It is often confused with other red-and-silver Sargocentron species, such as the crown squirrelfish (S. diadema) and the tailspot squirrelfish (S. caudimaculatum).",
+      "care": "For a keeper with a large, stable tank of at least 550 litres, with deep caves and overhangs where it can hide by day and open water in front to cruise at night. Every fish in the trade is wild-collected. Most are hardy once feeding, but a new fish may hide and ignore food at first; frozen foods offered in dim light, or live shrimp at the start, usually get it going. The usual mistake is housing it with fish or shrimp small enough to swallow: anything that fits in its mouth will be eaten, so choose tankmates of similar size. Keep one, or a small group in a very large tank. Use a container rather than a net to move it, because the gill-cover spines snag in mesh and can cause a painful sting.",
+      "feeding": "A meaty-food predator. Offer thawed mysis, chopped shrimp and mixed frozen seafood once or twice a day, best around lights-out when it is most active. Some fish learn to take large pellets. It does not need live fish, and feeding them only teaches it to hunt tankmates.",
+      "behaviour": "Calm towards fish too large to eat, but a hunter of anything smaller, including cleaner and peppermint shrimp. It spends the day under ledges and comes out as the lights dim. Larger squirrelfish can squabble over the best cave, so space and several hiding places matter if more than one is kept. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-esquilo blue-lined"
+      ],
+      "summary": "Peixe-esquilo grande e noturno de canais de arrebentação e encostas externas. Resistente, mas come camarões e peixes pequenos e pede aquário grande.",
+      "description": "Um peixe-esquilo de mar agitado. No Indo-Pacífico, da África Oriental ao Havaí e às Marquesas, vive nas bordas expostas e nas encostas externas dos recifes, e passa o dia enfiado em buracos e fendas dos canais onde as ondas batem. A maioria dos registros fica nos primeiros 20 m, mas o FishBase cita um encontro a 183 m no Havaí. Quando escurece, sai do esconderijo para caçar caranguejos, camarões, suas larvas, vermes e peixes pequenos, com os olhos enormes típicos da família. Como outros peixes-esquilo, consegue produzir estalos e grunhidos com a bexiga natatória. O espinho no canto de cada opérculo é venenoso, algo bom de saber antes de pegar ou manejar o peixe. No aquarismo é um dos peixes-esquilo maiores à venda, um predador ativo para um aquário grande só de peixes ou um reef montado com cuidado. É muito confundido com outros Sargocentron vermelhos e prateados, como S. diadema e S. caudimaculatum.",
+      "care": "Para quem tem um aquário grande e estável, de pelo menos 550 litros, com tocas fundas e marquises onde se esconder durante o dia e água livre na frente para patrulhar à noite. Todos os exemplares à venda são selvagens. A maioria é resistente depois que começa a comer, mas o peixe novo pode se esconder e recusar comida no início; congelados oferecidos com pouca luz, ou camarão vivo nos primeiros dias, costumam resolver. O erro mais comum é colocá-lo com peixes ou camarões que caibam na boca: tudo o que couber vira comida, então escolha companheiros de porte parecido. Mantenha um só, ou um grupo pequeno num aquário muito grande. Para transferir, use um pote em vez de puçá, porque os espinhos do opérculo enroscam na rede e a ferroada dói.",
+      "feeding": "Predador de alimentos carnosos. Ofereça mysis descongelado, camarão picado e mix de frutos do mar congelados uma ou duas vezes ao dia, de preferência perto do apagar das luzes, quando está mais ativo. Alguns aprendem a aceitar ração em grânulos grandes. Não precisa de peixe vivo, e oferecer isso só o ensina a caçar os companheiros.",
+      "behaviour": "Tranquilo com peixes grandes demais para engolir, mas caçador de qualquer coisa menor, inclusive camarões-limpadores e camarões peppermint. Fica sob as marquises durante o dia e sai quando a luz diminui. Peixes-esquilo maiores podem disputar a melhor toca, então espaço e vários esconderijos são importantes se houver mais de um. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

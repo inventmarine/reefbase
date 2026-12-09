@@ -1,0 +1,107 @@
+{
+  "id": "astropyga-radiata",
+  "profile": "curated",
+  "scientific_name": "Astropyga radiata",
+  "authority": "(Leske, 1778)",
+  "rank": "species",
+  "family": "Diadematidae",
+  "other_names": [
+    {
+      "name": "Radiating Hatpin Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Blue-spotted Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "False Fire Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Radiant Sea Urchin",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 213370,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Diadematoida",
+    "genus": "Astropyga"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 20,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "nocturnal"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blue Spot Longspine Urchin"
+      ],
+      "summary": "Large, venomous long-spined urchin of sandy lagoons that hosts crabs, shrimps and young fish. Needs a very large tank with open sand and algae.",
+      "description": "This is a large urchin, with a body that can reach about 20 centimetres across, and in the wild it is a moving shelter for other animals. Commensal shrimps and the zebra crab, Zebrida adamsii, live among its spines, while cardinalfish, young emperor red snappers and juvenile zebra lionfish hide there from predators. A small crab, Dorippe frascone, even carries one on its back. It lives on sand, shingle and rubble in lagoons and bays of the tropical Indo-Pacific, usually at 10 to 30 metres, sometimes in dense groups, and grazes algae mostly at night. Its shorter spines are venomous and cause painful wounds, though not dangerous ones. It is commonly confused with the fire urchins of the genus Asthenosoma.",
+      "care": "Only for an experienced keeper with a very large system, 500 litres or more, with open sand and rubble as well as rock, and a steady supply of algae. Every specimen sold is wild-collected. Its size is the main problem: it soon needs more grazing area and turning space than most reef tanks offer, and a hungry animal declines quickly. It needs stable salinity, low nitrate and no copper; dropping spines are a warning sign. Glue frags and keep the rockwork solid. Handle it only in a container. One per tank.",
+      "feeding": "Grazes algae and film on sand, rubble and rock, mostly at night. Supplement with nori every day or two once natural algae run short, and watch that its body stays full.",
+      "behaviour": "Peaceful but defensive; it angles its spines toward an approaching threat and is sensitive to light. It is active mainly at night. Small fish and shrimps may shelter in its spines. Keep it away from triggerfish and large puffers."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blue Spot Longspine Urchin"
+      ],
+      "summary": "Ouriço grande e venenoso de espinhos longos, de lagoas arenosas, que abriga caranguejos, camarões e peixes jovens. Precisa de aquário muito grande.",
+      "description": "É um ouriço grande, com o corpo chegando a uns 20 centímetros de diâmetro, e na natureza funciona como abrigo móvel para outros animais. Camarões comensais e o caranguejo-zebra, Zebrida adamsii, vivem entre os espinhos, enquanto peixes-cardinais, filhotes de vermelho-imperador e jovens de peixe-leão-zebra se escondem ali dos predadores. Um pequeno caranguejo, Dorippe frascone, chega a carregar um nas costas. Vive em areia, cascalho e entulho de coral em lagoas e baías do Indo-Pacífico tropical, em geral entre 10 e 30 metros, às vezes em grupos densos, e pasta alga principalmente à noite. Os espinhos mais curtos são venenosos e causam feridas doloridas, mas não perigosas. É confundido com os ouriços-de-fogo do gênero Asthenosoma.",
+      "care": "Só para aquarista experiente com um sistema muito grande, de 500 litros ou mais, com areia e cascalho abertos além das rochas e oferta constante de alga. Todos os exemplares vendidos são coletados na natureza. O tamanho é o principal problema: logo ele precisa de mais área para pastar e para se movimentar do que a maioria dos aquários de recife oferece, e um animal com fome definha rápido. Precisa de salinidade estável, nitrato baixo e nada de cobre; espinhos caindo são sinal de alerta. Cole os frags e mantenha a rocha firme. Manuseie só dentro de um pote. Um por aquário.",
+      "feeding": "Pasta alga e biofilme na areia, no cascalho e nas rochas, principalmente à noite. Complemente com nori a cada um ou dois dias quando a alga natural acabar, e confira se o corpo continua cheio.",
+      "behaviour": "Pacífico, mas defensivo; inclina os espinhos na direção de uma ameaça e é sensível à luz. Fica ativo principalmente à noite. Peixes pequenos e camarões podem se abrigar nos espinhos. Mantenha longe de peixes-porco e baiacus grandes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

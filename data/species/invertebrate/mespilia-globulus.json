@@ -1,0 +1,108 @@
+{
+  "id": "mespilia-globulus",
+  "profile": "curated",
+  "scientific_name": "Mespilia globulus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Temnopleuridae",
+  "other_names": [
+    {
+      "name": "Blue Tuxedo Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Red Tuxedo Urchin",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Globular Sea Urchin",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Sphere Urchin",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 214476,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "genus": "Mespilia"
+  },
+  "group": "invertebrate",
+  "subgroup": "urchin",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "algae_grazer",
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Tuxedo Urchin"
+      ],
+      "summary": "Small, peaceful algae grazer that decorates itself with shells and rubble. Suits most reefs; feed nori once the algae are gone and glue frags.",
+      "description": "This small urchin is the only species in its genus, and it is known for decorating itself: it gathers shell fragments, rubble, algae and sometimes small frags and holds them on its back with its tube feet, probably for shade and camouflage. Keepers read a bare urchin that stops carrying debris as a sign of stress. It lives on shallow reefs, coral rubble and seagrass beds of the Indo-West Pacific, hiding in the reef by day and grazing film and algae at night, and studies have found that grazing by this urchin can improve the survival and growth of young corals by clearing algae around them. Most animals sold are wild-collected, but aquacultured tuxedo urchins have reached the trade, and keepers have recorded spawning in home tanks. It is commonly confused with the small pincushion urchins sold as Pseudoboletia.",
+      "care": "Suits most keepers with a stable reef of 75 litres or more and some algae growth. Aquacultured animals are a good choice when available; others are wild-collected. The main problem is starvation in a very clean tank, so feed nori when the algae are gone. Glue frags down, since it can pick up and carry small ones. Acclimate slowly, keep salinity stable and never use copper; dropping spines or an urchin that stops carrying debris means something is wrong. Several can share a tank with enough algae.",
+      "feeding": "Grazes film, hair algae and coralline algae on rock and glass, mostly at night. Supplement with a small piece of nori on a clip every day or two when algae run short.",
+      "behaviour": "Peaceful toward fish and invertebrates. It hides among rocks by day and roams at night, collecting debris as it goes. It can live with others of its kind. Keep it away from triggerfish and puffers."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Ouriço Tuxedo"
+      ],
+      "summary": "Ouriço pequeno e pacífico que pasta alga e se enfeita com conchas e cascalho. Serve para a maioria dos aquários; dê nori quando a alga acabar.",
+      "description": "Este pequeno ouriço é a única espécie do seu gênero e é conhecido por se enfeitar: junta pedaços de concha, cascalho, alga e às vezes frags pequenos e os segura nas costas com os pés ambulacrários, provavelmente para se proteger da luz e se camuflar. Aquaristas veem um ouriço que deixa de carregar objetos como sinal de estresse. Vive em recifes rasos, cascalho de coral e prados de capim marinho do Indo-Pacífico Ocidental, escondido no recife de dia e pastando biofilme e alga à noite, e estudos mostraram que o pastejo deste ouriço pode melhorar a sobrevivência e o crescimento de corais jovens ao limpar a alga em volta deles. A maioria dos animais vendidos é coletada na natureza, mas ouriços tuxedo de aquicultura já chegaram ao comércio, e aquaristas já registraram desovas em aquários domésticos. É confundido com os pequenos ouriços vendidos como Pseudoboletia.",
+      "care": "Serve para a maioria dos aquaristas com um aquário de recife estável de 75 litros ou mais e algum crescimento de alga. Animais de aquicultura são uma boa escolha quando disponíveis; os demais são coletados na natureza. O problema mais comum é a fome num aquário muito limpo, então dê nori quando a alga acabar. Cole os frags, porque ele pode pegar e carregar os pequenos. Faça a aclimatação devagar, mantenha a salinidade estável e nunca use cobre; espinhos caindo ou um ouriço que para de carregar objetos indicam que algo está errado. Vários podem dividir um aquário com alga suficiente.",
+      "feeding": "Pasta biofilme, alga cabelo e alga coralina nas rochas e no vidro, principalmente à noite. Complemente com um pedacinho de nori num prendedor a cada um ou dois dias quando faltar alga.",
+      "behaviour": "Pacífico com peixes e invertebrados. Fica entre as rochas de dia e circula à noite, juntando objetos pelo caminho. Pode viver com outros da mesma espécie. Mantenha longe de peixes-porco e baiacus."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

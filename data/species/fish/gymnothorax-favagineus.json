@@ -107,5 +107,25 @@
       "behaviour": "Principalmente noturna e solitária. Passa o dia com a cabeça para fora de uma toca e sai para caçar à noite ou na hora da comida, e quase nunca mexe com corais. Qualquer peixe ou camarão que caiba na boca pode ser comido, e adultos grandes podem ficar agressivos com companheiros e com o aquarista. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "gymnothorax-favagineus-hero-01",
+      "role": "hero",
+      "file": "media/gymnothorax-favagineus/hero-01-245ebe28.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Tessalata Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Moreia tessalata nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

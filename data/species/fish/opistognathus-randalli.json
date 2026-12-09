@@ -1,0 +1,96 @@
+{
+  "id": "opistognathus-randalli",
+  "profile": "curated",
+  "scientific_name": "Opistognathus randalli",
+  "authority": "Smith-Vaniz, 2009",
+  "rank": "species",
+  "family": "Opistognathidae",
+  "worms_aphia_id": 712628,
+  "other_names": [
+    {
+      "name": "Black Cap Jawfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Gold Specs Jawfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Opistognathus"
+  },
+  "group": "fish",
+  "subgroup": "jawfish",
+  "native_range": [
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Gold-specs Jawfish"
+      ],
+      "summary": "Western Pacific jawfish whose males wrestle jaw to jaw over burrows. Reef safe and hardy once settled, it needs deep mixed sand and a lid.",
+      "description": "Males of this jawfish settle their disputes by locking jaws. They are strongly territorial and often grab each other mouth to mouth and wrestle, apparently to drive a rival out or take over his burrow. It lives on sand and rubble bottoms near reefs, at about 5 to 30 m, in Indonesia, eastern Borneo and the Philippines, and was only named in 2009. Like other jawfish it digs and maintains its own burrow, hovers above it while it picks food from the water, and vanishes into it tail first when alarmed, which makes it a fish to watch rather than one that roams the tank. Males brood the eggs in their mouths. It is sold under several trade names, including black cap jawfish.",
+      "care": "Suits a keeper with a mature tank of at least 120 litres, a sand bed of 8 to 10 cm or more with rubble and shell mixed in, and rockwork placed on the glass before the sand. Every fish sold is wild-collected. Jumping is the most common way to lose one, so a tight-fitting lid with no gaps is needed. Keep one per tank, or a pair; two males in a small tank will fight.",
+      "feeding": "Eats small meaty foods taken from the water near its burrow: frozen mysis, enriched brine shrimp, copepods, mixed frozen foods and small pellets, in small meals three or more times a day. Target the food near the burrow until it feeds with confidence.",
+      "behaviour": "Peaceful with other fish and with corals, but small shrimp may be eaten. Territorial around its burrow, especially towards other jawfish; males are aggressive with each other. Its digging can bury frags placed on the sand."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-mandíbula gold specs"
+      ],
+      "summary": "Peixe-mandíbula do Pacífico ocidental cujos machos brigam boca contra boca pela toca. Seguro para reef, pede areia funda e tampa.",
+      "description": "Os machos deste peixe-mandíbula resolvem as disputas travando as mandíbulas. São muito territoriais e com frequência agarram um ao outro pela boca e lutam, ao que parece para expulsar um rival ou tomar a toca dele. Vive em fundos de areia e cascalho perto de recifes, entre uns 5 e 30 m, na Indonésia, no leste de Bornéu e nas Filipinas, e só recebeu nome científico em 2009. Como os outros peixes-mandíbula, cava e mantém a própria toca, fica parado acima dela pegando comida na água e some lá dentro de ré quando se assusta; é um peixe para observar, não um que percorre o aquário. Os machos incubam os ovos na boca. É vendido com vários nomes comerciais, entre eles black cap jawfish.",
+      "care": "Indicado para quem tem um aquário maduro de pelo menos 120 litros, com substrato de 8 a 10 cm ou mais misturado com cascalho e conchas, e rochas apoiadas no vidro antes da areia. Todos os exemplares à venda são selvagens. O salto é a forma mais comum de perder um, então é preciso tampa bem ajustada, sem frestas. Mantenha um por aquário, ou um casal; dois machos num aquário pequeno brigam.",
+      "feeding": "Come pequenos alimentos carnosos tirados da água perto da toca: mysis congelado, artêmia enriquecida, copépodes, misturas congeladas e ração em grânulos pequenos, em porções pequenas três ou mais vezes ao dia. Direcione a comida para perto da toca até ele comer com confiança.",
+      "behaviour": "Pacífico com outros peixes e com corais, mas pode comer camarões pequenos. Territorial em volta da toca, principalmente com outros peixes-mandíbula; os machos são agressivos entre si. A escavação pode soterrar mudas colocadas na areia."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

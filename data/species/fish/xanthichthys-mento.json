@@ -104,5 +104,25 @@
       "behaviour": "Mais calmo que a maioria dos peixes-porco, mas ainda é um trigger: depois de adaptado pode intimidar peixes pequenos ou lentos, e dois machos ou dois triggers do mesmo gênero brigam. Casais se entendem e são vendidos juntos. Como os parentes, à noite se trava numa fenda com o espinho dorsal levantado. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "xanthichthys-mento-hero-01",
+      "role": "hero",
+      "file": "media/xanthichthys-mento/hero-01-997fe21f.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Crosshatch Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Crosshatch trigger nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
