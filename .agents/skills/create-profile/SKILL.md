@@ -202,7 +202,8 @@ Every species gets a Variants carousel of Google Images photos, like the yellow 
 - Build straight from the screening agent's picks; the user trusts its judgement and does not review them.
   `review.py` stays available for a manual check when the user asks for one.
 - No photo with a logo, watermark or text overlay goes into a carousel, even when the screener kept it; the first photo becomes the card image.
-- If a species has fewer than 4 good photos, write no file.
+- If a species has fewer than 4 good photos, ship the clean ones anyway (even one), best photo first. Write no file only when
+  there is no clean photo at all (user, 2026-12-09).
 
 ### Zoanthids are managed by strain
 
@@ -321,7 +322,7 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - A `--style-ref` (even a published hero) pulls `reference-rephoto` results back toward the arranged catalog look. Use no style reference with it.
 - Screening thumbnails hide watermarks. Check the full-size original of every reference before generating.
 - Species without a hero show their first web photo in the photo slot and on their cards (site behaviour), so a page with web photos is never photo-less.
-- Web-photo searches with a long base query ("<name> macroalgae aquarium") can return mostly look-alikes. If fewer than 4 photos pass, search again with the bare scientific name; `search.py` merges the new candidates into the old ones, so screen the whole set again.
+- Web-photo searches with a long base query ("<name> macroalgae aquarium") can return mostly look-alikes. If fewer than 4 photos pass, search again once with the bare scientific name; `search.py` merges the new candidates into the old ones, so screen the whole set again.
 - SerpApi HTTP 429 means the plan's searches are used up. Stop searching and report it; do not retry.
 - Rewrite `tools/web_photos/species.json` with `json.dumps(d, indent=1, ensure_ascii=False)` plus a newline, or the whole file shows as changed.
 - When merging main, `tools/web_photos/species.json` and `site/data/web-photos/index.json` conflict as two lists that both grew: take main's version and add your entries. For `site/data/index.json` take main's version. Then run `update_api.py`, which also restamps the asset versions in `index.html`.
