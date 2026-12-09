@@ -1,0 +1,134 @@
+{
+  "id": "siganus-puellus",
+  "profile": "curated",
+  "scientific_name": "Siganus puellus",
+  "authority": "(Schlegel, 1852)",
+  "rank": "species",
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Masked Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Decorated Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Painted Rabbitfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Bluelined Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blue-lined Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Maiden Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Amphacanthus puellus",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 273920,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Masked Rabbitfish",
+        "Masked Spinefoot"
+      ],
+      "summary": "A large, peaceful rabbitfish with venomous spines that grazes algae and picks at sponges. It needs a big tank and careful handling.",
+      "description": "Not a foxface, but one of the rabbitfish with a reduced version of the foxface face mask. It ranges widely, from the Cocos-Keeling Islands and the South China Sea to the Ryukyus, Kiribati, the southern Great Barrier Reef and New Caledonia, in clear, coral-rich lagoons and on seaward reefs. Young fish school over shallow Acropora thickets; from about 7 cm they pair off and move deeper, towards the drop-offs, and pairs stay together. Juveniles eat filamentous algae, while adults add sponges and tunicates to their seaweed, which matters in a reef tank. Genetic work has found that it has hybridised with the Blue-spotted Rabbitfish (Siganus corallinus) in the wild. It grows larger than the foxfaces, so it is a fish for big systems. It is confused with the Blackeye Rabbitfish (Siganus puelloides) of the Indian Ocean.",
+      "care": "For an experienced keeper with a mature tank of at least 680 litres and 180 cm in length: it reaches about 30 cm in aquariums and up to 38 cm in the wild. Every fish sold is wild-collected. Its dorsal, pelvic and anal fin spines are venomous, so it is caught with a net and a container, never by hand; hot water, as hot as is bearable, eases a sting, and a strong reaction needs a doctor. Keep one, or a pair that arrives together; other rabbitfish are best avoided. In a reef, expect it to sample sponges, tunicates and some corals, especially if it is underfed.",
+      "feeding": "Mostly a grazer: seaweed such as nori on a clip every day, plus two or three small meals of an algae-based pellet or flake. Thawed mysis or mixed frozen food several times a week covers the animal part of its natural diet.",
+      "behaviour": "Peaceful with fish of other families. Pairs are common in the wild, and two fish bought together can live as a pair; it may fight with other rabbitfish. It turns mottled at night and when alarmed. It may nip soft corals, LPS, sponges and tunicates. It has not been bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-mascarado",
+        "Masked rabbitfish"
+      ],
+      "summary": "Peixe-coelho grande e pacífico, com espinhos venenosos, que raspa algas e belisca esponjas. Pede aquário grande e manejo cuidadoso.",
+      "description": "Não é um foxface, mas um dos peixes-coelho que têm uma versão reduzida da máscara facial dos foxfaces. Tem distribuição ampla, das ilhas Cocos-Keeling e do mar da China Meridional até as Ryukyu, Kiribati, o sul da Grande Barreira de Corais e a Nova Caledônia, em lagunas de água clara ricas em corais e em recifes externos. Os jovens andam em cardume sobre moitas rasas de Acropora; a partir de uns 7 cm formam casais e descem para perto das paredes do recife, e os casais permanecem juntos. Os jovens comem algas filamentosas, e os adultos acrescentam esponjas e tunicados às macroalgas, o que pesa num aquário reef. Estudos genéticos mostraram que ele já hibridizou na natureza com o peixe-coelho-de-pintas-azuis (Siganus corallinus). Cresce mais que os foxfaces, por isso é peixe para sistemas grandes. É confundido com o peixe-coelho-de-olho-preto (Siganus puelloides), do oceano Índico.",
+      "care": "Para aquaristas experientes com aquário maduro de pelo menos 680 litros e 180 cm de comprimento: chega a uns 30 cm em aquário e a 38 cm na natureza. Todos os exemplares à venda são selvagens. Os espinhos das nadadeiras dorsal, pélvicas e anal são venenosos, então ele é pego com rede e pote, nunca com a mão; água o mais quente que se aguente alivia a ferroada, e uma reação forte exige médico. Mantenha um, ou um casal que chegue junto; é melhor evitar outros peixes-coelho. Num reef, conte com ele provando esponjas, tunicados e alguns corais, principalmente se estiver mal alimentado.",
+      "feeding": "Basicamente pastador: alga marinha, como nori num prendedor, todos os dias, mais duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas. Mysis ou mix congelado várias vezes por semana cobrem a parte animal da dieta natural.",
+      "behaviour": "Pacífico com peixes de outras famílias. Na natureza é comum em casais, e dois peixes comprados juntos podem viver como casal; pode brigar com outros peixes-coelho. Fica manchado à noite e quando se assusta. Pode beliscar corais moles, LPS, esponjas e tunicados. Não foi reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

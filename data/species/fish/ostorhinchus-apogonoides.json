@@ -1,0 +1,100 @@
+{
+  "id": "ostorhinchus-apogonoides",
+  "profile": "curated",
+  "scientific_name": "Ostorhinchus apogonoides",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "other_names": [
+    {
+      "name": "Plain Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Short-tooth Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Apogon à ventre doré",
+      "lang": "fr",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 712645,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Ostorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Goldbelly Cardinalfish"
+      ],
+      "summary": "Peaceful mouthbrooding cardinalfish of rocky slopes from the Red Sea to Polynesia; easy on frozen food and best kept as a pair.",
+      "description": "Its range is huge: it lives from the Red Sea and East Africa east to the Philippines, north to southern Japan and Taiwan, south to northern Australia and out to the Society Islands of French Polynesia. It also spans an unusually wide depth range, from shallow flats to about 60 metres, along rocky cliffs and on sheltered coastal and outer reefs, yet it is described as rather uncommon wherever it occurs. For a reef keeper it offers the quiet, hovering style of the family in a small fish that leaves corals and other invertebrates alone. Like its relatives it is a mouthbrooder: a pair forms for courtship and spawning, and the male then carries the eggs in his mouth. In the wild it eats zooplankton and small invertebrates and is usually seen in pairs or small groups, only now and then in schools. It is often confused with the ring-tailed cardinalfish, Ostorhinchus aureus.",
+      "care": "Suits a beginner with a peaceful reef or fish-only tank of 100 litres or more that has caves or overhangs to shade it. Every specimen sold is wild-collected. Keep one pair, or a small group in a larger tank. What goes wrong most often is the choice of tankmates: fast, pushy fish take the food first and keep this slow cardinalfish hiding, so it slowly starves. Give a new fish a quiet, dim corner and offer food close to its shelter until it settles.",
+      "feeding": "A carnivore that picks zooplankton and small invertebrates out of the water. Offer two or three small meals a day of thawed frozen mysis, brine shrimp and mixed meaty foods. It takes food as it drifts past rather than chasing it, so let it sink slowly near the spot where it hovers.",
+      "behaviour": "Peaceful towards other species. Adults pair off and may chase others of their own kind, so a single pair is the safest choice in a small tank. After spawning, the male holds the egg mass in his mouth until it hatches. Most of the day it hovers close to shelter, often in the shade of a ledge."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-barriga-dourada"
+      ],
+      "summary": "Peixe-cardeal pacífico de encostas rochosas, do Mar Vermelho à Polinésia; aceita bem congelados e fica melhor em casal.",
+      "description": "A área de ocorrência é enorme: ele vive do Mar Vermelho e da África Oriental até as Filipinas, ao norte até o sul do Japão e Taiwan, ao sul até o norte da Austrália e, a leste, até as Ilhas da Sociedade, na Polinésia Francesa. Também ocupa uma faixa de profundidade incomum, de planícies rasas até cerca de 60 metros, junto a paredões rochosos e em recifes costeiros abrigados e externos, mas é considerado pouco comum onde ocorre. No aquário marinho oferece o jeito calmo de flutuar parado típico da família, num peixe pequeno que não mexe com corais nem com outros invertebrados. Como os parentes, incuba os ovos na boca: o casal se forma para o cortejo e a desova, e depois o macho carrega os ovos na boca. Na natureza come zooplâncton e pequenos invertebrados e costuma andar em casais ou pequenos grupos, só às vezes em cardumes. Costuma ser confundido com o cardeal-de-cauda-anelada, Ostorhinchus aureus.",
+      "care": "Bom para iniciantes, num aquário marinho tranquilo, reef ou só de peixes, a partir de 100 litros, com tocas ou saliências que façam sombra. Todos os exemplares à venda são coletados na natureza. Mantenha um casal, ou um pequeno grupo num aquário maior. O erro mais comum é a escolha dos companheiros: peixes rápidos e atrevidos pegam a comida primeiro e deixam este cardeal lento escondido, até que ele definha. Dê ao peixe novo um canto calmo e com pouca luz e ofereça a comida perto do abrigo até ele se adaptar.",
+      "feeding": "Carnívoro que cata zooplâncton e pequenos invertebrados na água. Ofereça duas ou três refeições pequenas por dia de mysis, artêmia e mix carnívoro congelados e descongelados. Ele pega a comida que passa à sua frente em vez de persegui-la, então deixe-a afundar devagar perto do ponto onde ele fica parado.",
+      "behaviour": "Pacífico com outras espécies. Os adultos formam casais e podem perseguir outros da mesma espécie, por isso um único casal é a escolha mais segura num aquário pequeno. Depois da desova, o macho guarda a massa de ovos na boca até a eclosão. Passa a maior parte do dia parado perto de um abrigo, muitas vezes na sombra de uma saliência da rocha."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
