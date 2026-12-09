@@ -1,0 +1,94 @@
+{
+  "id": "gramma-melacara",
+  "profile": "curated",
+  "scientific_name": "Gramma melacara",
+  "authority": "Böhlke & Randall, 1963",
+  "rank": "species",
+  "family": "Grammatidae",
+  "other_names": [
+    {
+      "name": "Blackcap Gramma",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Gramma"
+  },
+  "worms_aphia_id": 280933,
+  "group": "fish",
+  "subgroup": "basslet",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore",
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "flake"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blackcap Basslet"
+      ],
+      "summary": "Hardy Caribbean basslet from deep reef walls that claims a cave and defends it. Reef safe, but keep one per tank.",
+      "description": "The deep-water cousin of the royal gramma. On Caribbean reefs the two species split the wall by depth: the royal gramma lives in the shallows, and between about 15 and 30 metres the blackcap gradually takes over, becoming most common below 30 metres and reaching depths of about 180 metres. It lives on near-vertical cliffs and drop-offs beyond the outer reef, usually alone, hovering close to a crevice and often upside down beneath an overhang, ready to vanish into a recess when threatened. Because it is collected from deeper water than most reef fish, it reaches the trade less often and costs more than its shallow-water relative. For reef keepers it is a hardy, coral-safe fish with real presence, a little larger than the royal gramma. It has been reared in captivity. Its range covers the West Indies, including the Bahamas, and the Caribbean coast of Central America.",
+      "care": "A hardy fish for a reef or fish-only tank of 120 litres or more, with rockwork full of caves and overhangs. Every fish sold is wild-collected. Keep one per tank: it fights with its own kind and with other basslets, and two can share a tank only if it is very large and they go in together. Coming from deep, dim water, a new fish settles better with shaded caves and some time before it faces bright lighting. Introduce it before other cave-dwelling, territorial fish such as dottybacks, and cover the tank, since basslets jump.",
+      "feeding": "A carnivore that feeds on plankton near its cave. Feed once or twice a day with thawed frozen mysis, brine shrimp or a mixed meaty food, plus small pellets or flake, which most settled fish accept. It will eat copepods and amphipods from the rock and may take very small shrimp.",
+      "behaviour": "Leaves unrelated, larger fish alone, but defends its cave and the water in front of it, and becomes more territorial once settled. It does not tolerate other blackcaps or similar basslets. It hovers sideways or upside down near the rock and retreats into a crevice when alarmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Blackcap basslet"
+      ],
+      "summary": "Basslet resistente dos paredões profundos do Caribe, que adota uma toca e a defende. Seguro para reef, mas o ideal é um por aquário.",
+      "description": "O primo de águas profundas do royal gramma. Nos recifes do Caribe, as duas espécies dividem o paredão pela profundidade: o royal gramma vive nas partes rasas e, entre cerca de 15 e 30 metros, o blackcap vai tomando o lugar dele, sendo mais comum abaixo dos 30 metros e chegando a cerca de 180 metros. Vive em paredões quase verticais e quedas além do recife externo, geralmente sozinho, pairando perto de uma fenda e muitas vezes de cabeça para baixo sob uma saliência, pronto para sumir num buraco quando ameaçado. Como é coletado em águas mais profundas que a maioria dos peixes de recife, aparece menos no comércio e custa mais que o parente de águas rasas. Para o aquarista, é um peixe resistente, seguro para corais e com bastante presença, um pouco maior que o royal gramma. Já foi criado em cativeiro. Ocorre nas Antilhas, incluindo as Bahamas, e na costa caribenha da América Central.",
+      "care": "Peixe resistente para aquário marinho, reef ou só de peixes, a partir de 120 litros, com rochas cheias de tocas e saliências. Todos os exemplares vendidos são selvagens. Mantenha um por aquário: briga com outros da mesma espécie e com outros basslets, e dois só convivem num aquário muito grande e se entrarem juntos. Como vem de águas profundas e com pouca luz, o peixe novo se adapta melhor com tocas sombreadas e algum tempo antes de enfrentar iluminação forte. Coloque-o antes de outros peixes territoriais de toca, como os dottybacks, e tampe o aquário, porque basslets saltam.",
+      "feeding": "Carnívoro que se alimenta de plâncton perto da toca. Alimente uma ou duas vezes ao dia com mysis, artêmia ou mix carnívoro congelados e descongelados, além de ração em grânulos pequenos ou flocos, que a maioria aceita depois de adaptada. Come copépodes e anfípodes das rochas e pode comer camarões muito pequenos.",
+      "behaviour": "Deixa em paz peixes maiores e de outros grupos, mas defende a toca e a água à frente dela, e fica mais territorial depois de adaptado. Não tolera outros blackcaps nem basslets parecidos. Paira de lado ou de cabeça para baixo junto à rocha e se refugia numa fenda quando se assusta."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
