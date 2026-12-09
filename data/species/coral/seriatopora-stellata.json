@@ -124,5 +124,25 @@
       "colour": "Galhos rosa ou verde-amarelados; frags de aquário em geral rosa vivo."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "seriatopora-stellata-hero-01",
+      "role": "hero",
+      "file": "media/seriatopora-stellata/hero-01-d3b1957d.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Golden-tan Seriatopora stellata colony with slender pointed branches and dark polyps",
+        "pt-BR": "Colônia bege-dourada de Seriatopora stellata com ramos finos e pontiagudos e pólipos escuros"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,78 @@
+{
+ "species_id": "seriatopora-hystrix",
+ "source": "google_images",
+ "query": "Seriatopora hystrix coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  },
+  {
+   "id": "pink",
+   "label": "Pink"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/103978035/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/103978035/large.jpg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/64656785",
+   "site": "iNaturalist",
+   "title": "Seriatopora hystrix"
+  },
+  {
+   "morph": "pink",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/76816946/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/76816946/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/48412504",
+   "site": "iNaturalist",
+   "title": "Seriatopora hystrix"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/92753131/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/92753131/large.jpeg",
+   "width": 1024,
+   "height": 685,
+   "page": "https://www.inaturalist.org/observations/58116225",
+   "site": "iNaturalist",
+   "title": "Seriatopora hystrix"
+  },
+  {
+   "morph": "pink",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/247961040/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/247961040/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/144470229",
+   "site": "iNaturalist",
+   "title": "Seriatopora hystrix"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/27609988/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/27609988/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/18058544",
+   "site": "iNaturalist",
+   "title": "Seriatopora hystrix"
+  }
+ ]
+}

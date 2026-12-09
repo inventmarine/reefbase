@@ -134,5 +134,25 @@
       "colour": "Linhagens de aquário laranja com pólipos azul-esverdeados ou verdes com pólipos verdes a rosados, que dão um aspecto salpicado."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "seriatopora-guttatus-hero-01",
+      "role": "hero",
+      "file": "media/seriatopora-guttatus/hero-01-bb7da508.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Dotted birdsnest coral with pale tips on a tight lattice of warm tan branches",
+        "pt-BR": "Coral ninho-de-pássaro pontilhado com pontas claras em uma trama de ramos bege"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

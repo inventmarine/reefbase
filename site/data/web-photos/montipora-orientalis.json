@@ -1,0 +1,26 @@
+{
+ "species_id": "montipora-orientalis",
+ "source": "google_images",
+ "query": "Montipora orientalis coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/258654704/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/258654704/large.jpg",
+   "width": 1024,
+   "height": 473,
+   "page": "https://www.inaturalist.org/observations/150046859",
+   "site": "iNaturalist",
+   "title": "Montipora orientalis · Hans Ditlev"
+  }
+ ]
+}

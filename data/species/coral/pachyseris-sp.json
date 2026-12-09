@@ -114,6 +114,25 @@
       "colour": "Placas marrom-claras a escuras ou cinza, muitas vezes com bordas mais claras; formas verde-neon no comércio."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "pachyseris-sp-hero-01",
+      "role": "hero",
+      "file": "media/pachyseris-sp/hero-01-9298c346.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pachyseris colony with closely spaced concentric ridges across a broad plate",
+        "pt-BR": "Colônia de Pachyseris com cristas concêntricas próximas em uma placa larga"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

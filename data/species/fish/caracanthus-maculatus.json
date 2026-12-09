@@ -1,0 +1,89 @@
+{
+  "id": "caracanthus-maculatus",
+  "profile": "curated",
+  "scientific_name": "Caracanthus maculatus",
+  "authority": "(Gray, 1831)",
+  "rank": "species",
+  "family": "Scorpaenidae",
+  "worms_aphia_id": 220364,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Caracanthus"
+  },
+  "group": "fish",
+  "subgroup": "scorpionfish",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 5,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spotted Coral Croucher"
+      ],
+      "summary": "A small venomous scorpionfish that spends much of its time sheltered among branching corals.",
+      "description": "The spotted coral croucher lives among branching corals on shallow Indo-Pacific reefs. It is a scorpionfish rather than a goby, despite some trade names. Its coral shelter and quiet habits make it an interesting fish to observe in a calm reef aquarium. It may be confused with Caracanthus madagascariensis.",
+      "care": "A mature aquarium of at least 75 litres with stable branching coral or similarly complex cover suits a careful keeper. Aquarium fish are wild-collected. Keep one or a compatible pair with peaceful companions. Its venomous spines can injure a hand, so avoid handling it and use a container for transfers. Protect pump intakes and do not house it with fish large enough to swallow it.",
+      "feeding": "Give small portions of thawed mysis, brine shrimp and finely chopped marine seafood once or twice a day. Target food near its shelter and check that quicker fish do not take it all.",
+      "behaviour": "Generally peaceful with other calm fish but can dispute a small shelter with its own kind. Give it protected resting places and avoid large or aggressive tankmates."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-escorpião-do-coral"
+      ],
+      "summary": "Pequeno peixe-escorpião venenoso que passa boa parte do tempo abrigado entre corais ramificados.",
+      "description": "O peixe-escorpião-do-coral vive entre corais ramificados em recifes rasos do Indo-Pacífico. Apesar de alguns nomes de comércio, é um peixe-escorpião, não um goby. Seu abrigo no coral e seus hábitos discretos são interessantes de observar em um reef tranquilo. Pode ser confundido com Caracanthus madagascariensis.",
+      "care": "Um aquário maduro de pelo menos 75 litros, com coral ramificado estável ou abrigo igualmente complexo, atende um aquarista cuidadoso. Os exemplares de aquário são coletados na natureza. Mantenha um ou um casal compatível com companheiros pacíficos. Os espinhos venenosos podem ferir a mão: evite tocar nele e use um recipiente nas transferências. Proteja as entradas das bombas e evite peixes capazes de engoli-lo.",
+      "feeding": "Dê pequenas porções de mysis, artêmia e frutos do mar marinhos bem picados e descongelados, uma ou duas vezes ao dia. Direcione a comida perto do abrigo e confira se peixes mais rápidos não ficam com tudo.",
+      "behaviour": "Geralmente pacífico com peixes tranquilos, mas pode disputar um abrigo pequeno com indivíduos da mesma espécie. Ofereça locais protegidos para repouso e evite companheiros grandes ou agressivos."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "caracanthus-maculatus-hero-01",
+      "role": "hero",
+      "file": "media/caracanthus-maculatus/hero-01-8d0cd612.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Spotted coral croucher swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-escorpião-do-coral nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

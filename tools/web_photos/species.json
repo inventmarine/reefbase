@@ -11085,6 +11085,214 @@
     "longtail seamoth"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "caracanthus-madagascariensis",
+   "base": "caracanthus madagascariensis madagascar coral croucher",
+   "colour_term": "caracanthus madagascariensis",
+   "match": [
+    "caracanthus madagascariensis",
+    "madagascar coral croucher"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "caracanthus-maculatus",
+   "base": "caracanthus maculatus spotted coral croucher",
+   "colour_term": "caracanthus maculatus",
+   "match": [
+    "caracanthus maculatus",
+    "spotted coral croucher"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "nathanodon-speciosus",
+   "base": "Gnathanodon speciosus golden trevally",
+   "colour_term": "Gnathanodon speciosus",
+   "match": [
+    "gnathanodon speciosus",
+    "golden trevally"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "selene-vomer",
+   "base": "Selene vomer lookdown fish",
+   "colour_term": "Selene vomer",
+   "match": [
+    "selene vomer",
+    "lookdown fish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pavona-decussatus",
+   "base": "Pavona decussata coral",
+   "match": [
+    "pavona",
+    "decussata",
+    "decussatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pavona-maldivensis",
+   "base": "Pavona maldivensis coral",
+   "match": [
+    "pavona",
+    "maldivensis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pocillopora-damicornis",
+   "base": "Pocillopora damicornis coral",
+   "match": [
+    "pocillopora",
+    "damicornis",
+    "cauliflower coral"
+   ],
+   "filters": "standard:Standard,pink:Pink"
+  },
+  {
+   "id": "seriatopora-hystrix",
+   "base": "Seriatopora hystrix coral",
+   "match": [
+    "seriatopora",
+    "hystrix",
+    "birdsnest"
+   ],
+   "filters": "standard:Standard,pink:Pink"
+  },
+  {
+   "id": "stylophora-pistillata",
+   "base": "Stylophora pistillata coral",
+   "match": [
+    "stylophora",
+    "pistillata",
+    "cat's paw"
+   ],
+   "filters": "standard:Standard,pink:Pink,purple:Purple"
+  },
+  {
+   "id": "pachyseris-sp",
+   "base": "Pachyseris coral",
+   "match": [
+    "pachyseris",
+    "elephant skin coral"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "porites-sp",
+   "base": "Porites coral",
+   "match": [
+    "porites"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "psammocora-sp",
+   "base": "Psammocora coral",
+   "match": [
+    "psammocora"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "bothus-lunatus",
+   "base": "bothus lunatus peacock flounder",
+   "colour_term": "bothus lunatus",
+   "match": [
+    "bothus lunatus",
+    "peacock flounder"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-confusa",
+   "base": "Montipora confusa coral",
+   "match": [
+    "montipora",
+    "confusa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-hoffmeisteri",
+   "base": "Montipora hoffmeisteri coral",
+   "match": [
+    "montipora",
+    "hoffmeisteri"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-nodosa",
+   "base": "Montipora nodosa coral",
+   "match": [
+    "montipora",
+    "nodosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-orientalis",
+   "base": "Montipora orientalis coral",
+   "match": [
+    "montipora",
+    "orientalis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "montipora-verrucosa",
+   "base": "Montipora verrucosa coral",
+   "match": [
+    "montipora",
+    "verrucosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "leptoseris-foliosa",
+   "base": "Leptoseris foliosa coral",
+   "match": [
+    "leptoseris",
+    "foliosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "seriatopora-dendritica",
+   "base": "Seriatopora dendritica Ponape birdsnest coral",
+   "match": [
+    "seriatopora",
+    "dendritica",
+    "ponape",
+    "phonape"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "seriatopora-guttatus",
+   "base": "Seriatopora guttata coral",
+   "match": [
+    "seriatopora",
+    "guttata",
+    "guttatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "seriatopora-stellata",
+   "base": "Seriatopora stellata coral",
+   "match": [
+    "seriatopora",
+    "stellata"
+   ],
+   "filters": "standard:Standard,pink:Pink"
   }
  ]
 }

@@ -137,5 +137,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-spongodes-hero-01",
+      "role": "hero",
+      "file": "media/montipora-spongodes/hero-01-3c86cb4a.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Montipora spongodes with an encrusting base and short upward-growing branches",
+        "pt-BR": "Montipora spongodes com base incrustante e ramos curtos voltados para cima"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

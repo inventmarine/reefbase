@@ -216,5 +216,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-capricornis-hero-01",
+      "role": "hero",
+      "file": "media/montipora-capricornis/hero-01-56169be6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Rust-orange Montipora capricornis colony with stacked plates and pale rims",
+        "pt-BR": "Colônia laranja-ferrugem de Montipora capricornis com placas sobrepostas e bordas claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

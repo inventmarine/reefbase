@@ -1,0 +1,74 @@
+{
+ "species_id": "pachyseris-sp",
+ "source": "google_images",
+ "query": "Pachyseris coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/617415608/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/617415608/large.jpg",
+   "width": 1024,
+   "height": 803,
+   "page": "https://www.inaturalist.org/observations/339403264",
+   "site": "iNaturalist",
+   "title": "Pachyseris speciosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/94953833/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/94953833/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/59428234",
+   "site": "iNaturalist",
+   "title": "Pachyseris speciosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/582468897/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/582468897/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/322021433",
+   "site": "iNaturalist",
+   "title": "Pachyseris speciosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/732040683/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/732040683/large.jpg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/399027680",
+   "site": "iNaturalist",
+   "title": "Pachyseris speciosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/105380785/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/105380785/large.jpg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/65468338",
+   "site": "iNaturalist",
+   "title": "Pachyseris rugosa"
+  }
+ ]
+}

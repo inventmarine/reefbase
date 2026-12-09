@@ -147,5 +147,25 @@
       }
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "montipora-setosa-hero-01",
+      "role": "hero",
+      "file": "media/montipora-setosa/hero-01-6f88583f.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Burnt-orange Montipora setosa with encrusting lobes and short blunt branches",
+        "pt-BR": "Montipora setosa laranja-queimado com lobos incrustantes e ramos curtos de pontas arredondadas"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -1,0 +1,62 @@
+{
+ "species_id": "montipora-verrucosa",
+ "source": "google_images",
+ "query": "Montipora verrucosa coral",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/247785126/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/247785126/large.jpg",
+   "width": 1024,
+   "height": 683,
+   "page": "https://www.inaturalist.org/observations/144379639",
+   "site": "iNaturalist",
+   "title": "Montipora verrucosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/247674838/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/247674838/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/144320994",
+   "site": "iNaturalist",
+   "title": "Montipora verrucosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/78438141/small.jpg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/78438141/large.jpg",
+   "width": 1000,
+   "height": 750,
+   "page": "https://www.inaturalist.org/observations/49411941",
+   "site": "iNaturalist",
+   "title": "Montipora verrucosa"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/106074225/small.jpeg",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/106074225/large.jpeg",
+   "width": 1024,
+   "height": 768,
+   "page": "https://www.inaturalist.org/observations/65867960",
+   "site": "iNaturalist",
+   "title": "Montipora verrucosa"
+  }
+ ]
+}

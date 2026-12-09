@@ -129,5 +129,25 @@
       "colour": "Galhos rosa, roxos, verdes, creme ou azulados, muitas vezes com pólipos verdes, azul-esverdeados ou rosa contrastantes."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "stylophora-sp-hero-01",
+      "role": "hero",
+      "file": "media/stylophora-sp/hero-01-8b247678.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Brown Stylophora colony with stout, pale-tipped branches",
+        "pt-BR": "Colônia marrom de Stylophora com ramos robustos de pontas claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
