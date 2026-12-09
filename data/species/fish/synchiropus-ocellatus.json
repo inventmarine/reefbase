@@ -1,0 +1,109 @@
+{
+  "id": "synchiropus-ocellatus",
+  "profile": "curated",
+  "scientific_name": "Neosynchiropus ocellatus",
+  "authority": "(Pallas, 1770)",
+  "rank": "species",
+  "family": "Callionymidae",
+  "worms_aphia_id": 315019,
+  "synonyms": [
+    "Synchiropus ocellatus"
+  ],
+  "other_names": [
+    {
+      "name": "Scooter Dragonet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Ocellated Dragonet",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Synchiropus ocellatus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Neosynchiropus"
+  },
+  "group": "fish",
+  "subgroup": "dragonet",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "copepod_population",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "copepods",
+        "live_brine",
+        "frozen_brine",
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Scooter Blenny"
+      ],
+      "summary": "Small, peaceful dragonet (not a blenny) that scoots over sand hunting copepods. Needs a mature tank; captive-bred fish take frozen food.",
+      "description": "Despite its trade name, the scooter blenny is not a blenny at all but a dragonet of the family Callionymidae, a cousin of the mandarin. The name describes how it moves: it scoots in short hops over sand, rubble and rock, stopping to pick up copepods, which make up nearly all of its natural diet. It lives in sandy lagoons, sheltered rocky reefs, rubble, algal turf and even tide pools in a few metres of water, from Indonesia and Japan to Australia and east to the Marquesas and the Pitcairn Islands, usually in small, loose groups. The species is now placed in Neosynchiropus as Neosynchiropus ocellatus, but it is still sold as Synchiropus ocellatus. Hatchery-bred fish are available, raised on copepods as larvae and on pellets as juveniles. It is often confused with the red scooter dragonet (Synchiropus stellatus) and with Moyer's dragonet (Synchiropus moyeri).",
+      "care": "A good dragonet for a keeper with a reef that has run for several months, with live rock, an open sand bed and a healthy copepod population. A tank of 150 litres suits one fish or a pair. Captive-bred fish that already eat frozen food and pellets are the safer choice; wild fish often depend on live pods at first, and the usual failure is a fish that looks busy but slowly starves. Keep one male per tank, alone or with one or more females. Avoid other dragonets and fast pod-eating fish such as larger wrasses, except in a big system full of pods.",
+      "feeding": "Eats copepods and other tiny crustaceans all day. Supplement the tank's pods with live or enriched brine shrimp, frozen copepod blends, small mysis and fine frozen foods two to four times a day, close to the fish. Many fish, especially captive-bred ones, learn to take small sinking pellets.",
+      "behaviour": "Peaceful and harmless to corals and invertebrates. Males have a larger first dorsal fin, raise it at rivals and fight other males; a male lives peacefully with females. Pairs court near dusk and rise together off the bottom to spawn."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Scooter Blenny"
+      ],
+      "summary": "Dragonet pequeno e pacífico (não é um blênio) que anda aos pulinhos caçando copépodes. Pede aquário maduro; os de cativeiro aceitam congelados.",
+      "description": "Apesar do nome comercial, o scooter blenny não é um blênio, e sim um dragonet da família Callionymidae, parente do mandarim. O nome descreve o jeito de se mover: ele avança aos pulinhos sobre areia, cascalho e rocha, parando para catar copépodes, que formam quase toda a sua dieta na natureza. Vive em lagunas de areia, recifes rochosos abrigados, cascalho, tapetes de algas e até poças de maré, a poucos metros de profundidade, da Indonésia e do Japão até a Austrália e, a leste, até as ilhas Marquesas e Pitcairn, geralmente em grupos pequenos e soltos. A espécie hoje está no gênero Neosynchiropus, como Neosynchiropus ocellatus, mas continua sendo vendida como Synchiropus ocellatus. Existem peixes criados em laboratório, alimentados com copépodes na fase de larva e com ração quando juvenis. É confundido com o red scooter dragonet (Synchiropus stellatus) e com o dragonet de Moyer (Synchiropus moyeri).",
+      "care": "Um bom dragonet para quem tem um reef montado há alguns meses, com rocha viva, fundo de areia aberto e uma boa população de copépodes. Um aquário de 150 litros atende um peixe ou um casal. Os criados em cativeiro que já comem congelados e ração são a escolha mais segura; os selvagens muitas vezes dependem de copépodes vivos no começo, e o erro mais comum é o peixe que parece ativo mas vai morrendo de fome. Mantenha um macho por aquário, sozinho ou com uma ou mais fêmeas. Evite outros dragonets e peixes rápidos que comem copépodes, como bodiões maiores, a não ser em aquários grandes e ricos em microfauna.",
+      "feeding": "Come copépodes e outros crustáceos minúsculos o dia todo. Complemente os copépodes do aquário com artêmia viva ou enriquecida, misturas congeladas de copépodes, mysis pequeno e congelados finos de duas a quatro vezes ao dia, perto do peixe. Muitos, principalmente os de cativeiro, aprendem a comer ração pequena que afunda.",
+      "behaviour": "Pacífico e inofensivo para corais e invertebrados. O macho tem a primeira nadadeira dorsal maior, ergue essa nadadeira diante de rivais e briga com outros machos; com fêmeas convive em paz. Ao entardecer o casal faz a corte e sobe junto do fundo para desovar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "pervagor-alternans",
+  "profile": "curated",
+  "scientific_name": "Pervagor alternans",
+  "authority": "(Ogilby, 1899)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Yellow Eyed Leather Jacket",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Yelloweye Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Bright-eye Filefish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 279221,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pervagor"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "western_pacific",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 14,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yelloweye Filefish"
+      ],
+      "summary": "Uncommon small filefish of the south-western Pacific, found north and south of the tropics but not between; may nip corals and clams.",
+      "description": "This filefish has an odd distribution that scientists call antitropical: it lives on the east coast of Australia, at Lord Howe Island and New Caledonia, and again far to the north in the Marshall Islands, and has been recorded from Tonga. It is uncommon throughout, living on coral and rocky reefs down to about 15 metres. Like the other Pervagor species it is a small filefish that stays close to the reef, and it is rarely seen in the aquarium trade, mostly as an Australian export. Little is published on its natural diet or behaviour. It is easily confused with other Pervagor filefish, such as the redtail filefish.",
+      "care": "For keepers with some experience and a mature tank of 150 litres or more with rockwork and hiding places. Every specimen sold is wild-collected. Treat it as reef-safe only with caution: small filefish of this genus can nip at corals and clam mantles. Keep one per tank, or a pair; two of the same genus that are not a pair may fight. The usual problem is a newcomer that is slow to feed, so start with small frozen foods and keep fast, pushy feeders out of the tank.",
+      "feeding": "Omnivore. Feed two or three times a day with thawed mysis, enriched brine shrimp, mixed frozen foods, small pellets and some nori or other algae.",
+      "behaviour": "Peaceful with unrelated fish and inclined to hide. It may chase other filefish, especially other Pervagor. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Filefish de olho amarelo"
+      ],
+      "summary": "Filefish pequeno e incomum do sudoeste do Pacífico, que vive ao norte e ao sul dos trópicos mas não entre eles; pode beliscar corais.",
+      "description": "Esse filefish tem uma distribuição curiosa, que os cientistas chamam de antitropical: vive na costa leste da Austrália, na ilha Lord Howe e na Nova Caledônia, e de novo bem ao norte, nas ilhas Marshall, com registro também em Tonga. É incomum em toda essa área e vive em recifes de coral e de rocha até uns 15 metros. Como as outras espécies de Pervagor, é um filefish pequeno que fica perto do recife, e aparece pouco no comércio, quase sempre exportado da Austrália. Há pouca informação publicada sobre a dieta e o comportamento na natureza. É facilmente confundido com outros filefish do gênero Pervagor, como o filefish de cauda vermelha.",
+      "care": "Para aquaristas com alguma experiência e um aquário maduro de 150 litros ou mais, com rochas e esconderijos. Todos os exemplares à venda são selvagens. Considere-o seguro para reef só com cautela: filefish pequenos desse gênero podem beliscar corais e o manto das tridacnas. Mantenha um por aquário, ou um casal; dois do mesmo gênero que não formam casal podem brigar. O problema típico é o recém-chegado que demora a comer; comece com congelados miúdos e evite peixes rápidos e afobados na hora da comida.",
+      "feeding": "Onívoro. Alimente duas ou três vezes ao dia com mysis, artêmia enriquecida, mix congelado, ração em grânulos pequenos e um pouco de nori ou outra alga.",
+      "behaviour": "Pacífico com peixes de outras famílias e dado a se esconder. Pode perseguir outros filefish, principalmente outros Pervagor. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

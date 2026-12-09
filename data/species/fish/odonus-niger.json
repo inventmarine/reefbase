@@ -1,0 +1,112 @@
+{
+  "id": "odonus-niger",
+  "profile": "curated",
+  "scientific_name": "Odonus niger",
+  "authority": "(Rüppell, 1836)",
+  "rank": "species",
+  "family": "Balistidae",
+  "worms_aphia_id": 219883,
+  "other_names": [
+    {
+      "name": "Niger Trigger",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Redtooth Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Red-toothed Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Odonus"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Niger Triggerfish"
+      ],
+      "summary": "Schooling, plankton-eating triggerfish with red teeth. Among the calmer triggers, but it needs a large tank and eats small invertebrates.",
+      "description": "A triggerfish that lives in crowds. Where most of its relatives guard a patch of reef alone, this one gathers in large schools in reef channels and along current-swept slopes to feed on zooplankton drifting past, and darts back into holes in the reef when danger comes. It is the only species in its genus, and its English names redtooth and red-toothed triggerfish refer to its teeth. It ranges from the Red Sea and East Africa to the Line, Marquesas and Society Islands and north to southern Japan, from 5 m to over 100 m. Pairs form to breed; the female tends the eggs while both parents keep guard. In the aquarium its plankton-feeding habits make it one of the more peaceful triggerfish, and it is a popular aquarium fish. Despite the name it is not the black durgon (Melichthys niger).",
+      "care": "For keepers with a large, mature tank of at least 680 litres, long and open for swimming, with stable rockwork and a hole or cave where it can hide and wedge itself in at night. Every fish sold is wild-collected. The most common mistake is putting it in a reef with ornamental shrimp, crabs and snails: it eats them as it grows, and some individuals also pick at corals and push rocks around. Keep one per tank unless the system is very large; then a small group added at the same time can work. Good tankmates are tangs, larger angelfish and other robust fish. A lid is recommended.",
+      "feeding": "A plankton eater with strong jaws. Feed two or three times a day with frozen mysis, krill, enriched brine shrimp, chopped seafood and marine pellets. Hard, shell-on foods such as whole shrimp help wear down its teeth, which keep growing. New fish may hide at first; food placed near their cave helps.",
+      "behaviour": "Calmer than most triggerfish, but adults become more assertive with size and may chase smaller fish at feeding time or near their hiding hole. Tankmates of other trigger species can trigger fights over caves. It can make audible grunting sounds. In the wild it forms pairs for spawning, and both parents guard the nest."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Trigger niger"
+      ],
+      "summary": "Baliste de dentes vermelhos que forma cardumes e come plâncton. Um dos balistes mais calmos, mas precisa de aquário grande e come invertebrados.",
+      "description": "Um baliste que vive em multidão. Enquanto a maioria dos parentes defende sozinha um pedaço de recife, este se reúne em grandes cardumes nos canais e nas encostas batidas por correnteza para comer o zooplâncton que passa, e volta correndo para os buracos do recife quando há perigo. É a única espécie do seu gênero, e os nomes em inglês redtooth e red-toothed triggerfish se referem aos dentes vermelhos. Ocorre do mar Vermelho e da África Oriental até as ilhas Line, Marquesas e da Sociedade, e ao norte até o sul do Japão, de 5 m a mais de 100 m de profundidade. Forma casais para se reproduzir; a fêmea cuida dos ovos enquanto os dois vigiam o ninho. No aquário, o hábito de comer plâncton faz dele um dos balistes mais pacíficos, e é um peixe popular no aquarismo. Apesar do nome, não é o cangulo-preto (Melichthys niger).",
+      "care": "Para quem tem um aquário grande e maduro de pelo menos 680 litros, comprido e aberto para nadar, com rochas estáveis e um buraco ou toca onde ele possa se esconder e se travar à noite. Todos os exemplares vendidos são selvagens. O erro mais comum é colocá-lo num reef com camarões ornamentais, caranguejos e caramujos: ele os come à medida que cresce, e alguns indivíduos também beliscam corais e empurram rochas. Mantenha um por aquário, a não ser em sistemas muito grandes; aí um grupo pequeno colocado ao mesmo tempo pode dar certo. Bons companheiros são cirurgiões, peixes-anjo maiores e outros peixes robustos. Recomenda-se tampa.",
+      "feeding": "Comedor de plâncton com mandíbulas fortes. Alimente duas ou três vezes por dia com mysis congelado, krill, artêmia enriquecida, frutos do mar picados e ração marinha em grânulos. Alimentos duros e com casca, como camarão inteiro, ajudam a desgastar os dentes, que não param de crescer. Peixes recém-chegados podem se esconder no início; colocar a comida perto da toca ajuda.",
+      "behaviour": "Mais calmo que a maioria dos balistes, mas os adultos ficam mais assertivos com o tamanho e podem perseguir peixes menores na hora da comida ou perto do esconderijo. Outros balistes no mesmo aquário podem gerar brigas por tocas. Pode emitir grunhidos audíveis. Na natureza forma casais para desovar, e os dois vigiam o ninho."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "cirrhitops-fasciatus",
+  "profile": "curated",
+  "scientific_name": "Cirrhitops fasciatus",
+  "authority": "(Bennett, 1828)",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 218861,
+  "other_names": [
+    {
+      "name": "Redbarred Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Banded Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Redbar Hawkfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhitops"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 200,
+    "lid_required": "yes"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 13,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Blood Red Hawkfish"
+      ],
+      "summary": "Robust hawkfish from Hawaii, Japan and the islands off Madagascar. Ignores corals but eats small fish, shrimp and crabs.",
+      "description": "Its range is split into widely separated pieces: it is known from Madagascar, Réunion and Mauritius in the western Indian Ocean, from Japan, and from Hawaii, with no records in between. On the reef it lives on seaward slopes with moderate to rich coral growth, from 1 to about 50 metres, and typically sits at the base of coral heads on hard bottom. Studies of its diet in the wild found it eats small fish, shrimp and crabs in roughly equal measure, with some worms and plankton. For the aquarium it is a sturdy, active predator that leaves corals alone but needs tankmates that can stand up to it.",
+      "care": "Suits a keeper with a fish-only tank or a reef without small fish and shrimp, of 200 litres or more. Provide plenty of rockwork with perches and caves. All fish on sale are wild-caught. Keep one per tank and add it last; its tankmates should be larger than it and able to hold their own. The thing that most often goes wrong is a jump, so the tank needs a tight lid or mesh. Small fish, ornamental shrimp and crabs will be eaten.",
+      "feeding": "A carnivore that takes fish, shrimp and crabs in the wild. Offer thawed frozen mysis, krill, chopped prawn and fish, and mixed seafood once or twice a day. It accepts pellets readily.",
+      "behaviour": "Aggressive for its size. It claims a territory in the rockwork, attacks other hawkfish, and harasses smaller or newly added fish. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão blood red"
+      ],
+      "summary": "Peixe-falcão robusto do Havaí, do Japão e das ilhas perto de Madagascar. Ignora os corais, mas come peixes, camarões e caranguejos.",
+      "description": "A sua distribuição é dividida em pedaços bem separados: é conhecido de Madagascar, Reunião e Maurício, no oeste do Índico, do Japão e do Havaí, sem registros no meio do caminho. No recife vive em encostas externas com cobertura de coral moderada a rica, de 1 a cerca de 50 metros, e costuma ficar na base das cabeças de coral, sobre fundo duro. Estudos da sua dieta na natureza mostraram que come peixes pequenos, camarões e caranguejos em proporções parecidas, além de alguns vermes e plâncton. No aquário é um predador forte e ativo, que deixa os corais em paz mas precisa de companheiros que saibam se defender.",
+      "care": "Serve para aquário só de peixes ou reef sem peixes pequenos e camarões, a partir de 200 litros. Ofereça bastante rocha com poleiros e tocas. Todos os exemplares à venda são selvagens. Mantenha um por aquário e coloque-o por último; os companheiros devem ser maiores que ele e capazes de se impor. O problema mais comum é o salto, então use tampa bem fechada ou tela. Peixes pequenos, camarões ornamentais e caranguejos viram comida.",
+      "feeding": "Carnívoro que, na natureza, come peixes, camarões e caranguejos. Ofereça mysis, krill, camarão e peixe picados e mix de frutos do mar, congelados e descongelados, uma ou duas vezes por dia. Aceita ração com facilidade.",
+      "behaviour": "Agressivo para o tamanho. Toma conta de um território na rocha, ataca outros peixes-falcão e persegue peixes menores ou recém-chegados. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

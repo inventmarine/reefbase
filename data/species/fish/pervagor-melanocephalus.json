@@ -1,0 +1,110 @@
+{
+  "id": "pervagor-melanocephalus",
+  "profile": "curated",
+  "scientific_name": "Pervagor melanocephalus",
+  "authority": "(Bleeker, 1853)",
+  "rank": "species",
+  "family": "Monacanthidae",
+  "other_names": [
+    {
+      "name": "Blackheaded Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Blackhead Filefish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black-headed Leatherjacket",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Colored Filefish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 220071,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pervagor"
+  },
+  "group": "fish",
+  "subgroup": "filefish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming",
+      "hides",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Redtail Filefish"
+      ],
+      "summary": "Small, secretive filefish of deeper reefs, often found in pairs; slow to start feeding and may nip corals and clams.",
+      "description": "Adults of this small filefish are usually seen in pairs, keeping to themselves on clear coastal reefs and sheltered outer reefs with rich invertebrate growth. It prefers deeper water than many reef fish, mostly 20 to 40 metres, which is one reason it is seen less often by divers than its range would suggest: it occurs across the Indo-West Pacific, from South Africa to Japan, Micronesia, Fiji and Samoa. For reef keepers it is a small, secretive filefish that suits a quiet tank. It is easily confused with other Pervagor species, especially the orangetail filefish and the fantail filefish of Hawaii.",
+      "care": "For keepers with some experience and a mature tank of 150 litres or more with plenty of rockwork and shelter. Every specimen sold is wild-collected. Treat it as reef-safe only with caution: it can nip at corals and clam mantles, and the safest setting is a fish-only tank or a reef without prized soft corals and clams. Keep one per tank or a bonded pair. The usual problem is a newcomer that will not eat; offering frozen food pushed into a piece of rock or dead coral, where it can pick as it would on the reef, often helps.",
+      "feeding": "Omnivore. Offer small meals three or four times a day: thawed mysis, enriched brine shrimp, finely chopped seafood, mixed frozen foods, and later small pellets and nori.",
+      "behaviour": "Peaceful with unrelated fish and secretive. In the wild adults usually live in pairs; in the aquarium two that are not a pair may fight, especially with other Pervagor. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Filefish de cauda vermelha"
+      ],
+      "summary": "Filefish pequeno e discreto de recifes mais fundos, muitas vezes em casal; demora a comer e pode beliscar corais e tridacnas.",
+      "description": "Os adultos desse pequeno filefish costumam andar em casal, discretos, em recifes costeiros de água clara e em recifes externos abrigados, cheios de invertebrados. Prefere águas mais fundas que muitos peixes de recife, em geral de 20 a 40 metros, um dos motivos de ser menos visto por mergulhadores do que a distribuição sugere: ocorre em todo o Indo-Pacífico ocidental, da África do Sul ao Japão, Micronésia, Fiji e Samoa. Para o aquarista, é um filefish pequeno e discreto que combina com um aquário tranquilo. É facilmente confundido com outras espécies de Pervagor, principalmente o filefish de cauda laranja e o fantail filefish do Havaí.",
+      "care": "Para aquaristas com alguma experiência e um aquário maduro de 150 litros ou mais, com bastante rocha e abrigo. Todos os exemplares à venda são selvagens. Considere-o seguro para reef só com cautela: pode beliscar corais e o manto das tridacnas, e o mais seguro é um aquário só de peixes ou um reef sem corais moles e tridacnas valiosos. Mantenha um por aquário ou um casal formado. O problema típico é o recém-chegado que não come; colocar alimento congelado enfiado num pedaço de rocha ou coral morto, onde ele possa catar como no recife, costuma ajudar.",
+      "feeding": "Onívoro. Ofereça porções pequenas três ou quatro vezes ao dia: mysis, artêmia enriquecida, frutos do mar bem picados, mix congelado e, depois, ração em grânulos pequenos e nori.",
+      "behaviour": "Pacífico com peixes de outras famílias e discreto. Na natureza os adultos vivem em casal; no aquário, dois que não formam casal podem brigar, principalmente com outros Pervagor. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
