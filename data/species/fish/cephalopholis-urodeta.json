@@ -112,5 +112,25 @@
       "behaviour": "Solitária e territorial. Espera perto do abrigo e ataca peixes pequenos e crustáceos, mas costuma deixar peixes maiores em paz. Não tolera outras garoupas num espaço pequeno. A mudança de sexo de fêmea para macho não foi confirmada nesta espécie. Não é reproduzida em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cephalopholis-urodeta-hero-01",
+      "role": "hero",
+      "file": "media/cephalopholis-urodeta/hero-01-2da957ef.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Flagtail Grouper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Garoupa-barbatana-negra nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
