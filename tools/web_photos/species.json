@@ -11443,6 +11443,16 @@
     "longtail seamoth"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "urolophus-sp",
+   "base": "urolophus stingaree ray",
+   "colour_term": "urolophus",
+   "match": [
+    "urolophus",
+    "stingaree"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

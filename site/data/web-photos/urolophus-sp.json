@@ -1,0 +1,50 @@
+{
+ "species_id": "urolophus-sp",
+ "source": "google_images",
+ "query": "Urolophus stingaree ray",
+ "retrieved": "2026-12-09",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYmE8_s3_8DkzZhLRjm1ml75iejS-TSXdk0aEcrslP_Q",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/UrolophCircularisClayBryce.jpg",
+   "width": 1100,
+   "height": 732,
+   "page": "https://fishesofaustralia.net.au/home/species/3532",
+   "site": "Fishes of Australia",
+   "title": "Urolophus circularis"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLHXBO6EGGzE0xmUEJN8dX3NJqzzg-dtl_cdMgnVhexQ",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://media.australian.museum/media/dd/images/ucruciatusswim_big.cf999f5.width-800.6b5b165.jpg",
+   "width": 526,
+   "height": 338,
+   "page": "https://australian.museum/learn/animals/fishes/banded-stingaree-urolophus-cruciatus/",
+   "site": "Australian Museum",
+   "title": "Banded Stingaree, Urolophus cruciatus (Lacépède, 1804) - The Australian  Museum"
+  },
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH1fR_MuTd-QOB3ZszElM10GJDqQwsGeNYiFxi5IkYw",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://fishesofaustralia.net.au/Images/Image/UrolophusCruciatusRK.jpg",
+   "width": 800,
+   "height": 532,
+   "page": "https://fishesofaustralia.net.au/home/species/2033",
+   "site": "Fishes of Australia",
+   "title": "Urolophus cruciatus"
+  }
+ ]
+}
