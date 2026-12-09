@@ -85,5 +85,25 @@
       "behaviour": "Pacíficos com corais, peixes e outros invertebrados. Tímidos de dia, ativos à noite. Não são reproduzidos em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "haliotis-sp-hero-01",
+      "role": "hero",
+      "file": "media/haliotis-sp/hero-01-0b7c07b3.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "An abalone with a perforated shell and frilled edge crawls on rock.",
+        "pt-BR": "Um abalone de concha perfurada e borda franjada rasteja sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
