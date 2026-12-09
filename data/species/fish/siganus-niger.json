@@ -1,0 +1,109 @@
+{
+  "id": "siganus-niger",
+  "profile": "curated",
+  "scientific_name": "Siganus niger",
+  "authority": "Woodland, 1990",
+  "rank": "species",
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Tongan Black Foxface",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Black Tonga Foxface",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Foxface preto",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 273918,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 480,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 22,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "algae_grazer",
+      "pair_forming",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Foxface",
+        "Tongan Black Foxface"
+      ],
+      "summary": "A dark foxface found only in Tonga: a peaceful seaweed grazer with venomous spines, for a large, mature tank and careful hands.",
+      "description": "The fish sold as the Tongan Black Foxface is this species, which lives only in Tonga and is common only in the northern Vava'u group, where it was described from Euakafa Island in 1990. It keeps to reef edges near drop-offs at 2 to 15 m, favouring staghorn and fire corals and mounds of coral rubble. Adults and subadults live in pairs and graze seaweed, and the juveniles are thought to school. It reaches the aquarium trade only from Tonga. Like other foxfaces it changes colour and pattern when alarmed, and its fin spines are venomous. It is most often confused with the Bicolor Foxface (Siganus uspi) from neighbouring Fiji.",
+      "care": "For a keeper with some experience and a mature tank of at least 480 litres and about 150 cm long, with open water and rock to graze. Every fish sold is wild-collected. The spines of the dorsal, pelvic and anal fins are venomous: catch it with a net and a container, never by hand, and treat a sting with water as hot as can be tolerated, getting medical help for a strong reaction. Keep one per tank, or an established pair, and no other foxfaces. A well-fed fish is far less likely to pick at corals.",
+      "feeding": "A seaweed grazer. Offer nori or other marine algae on a clip every day, two or three small meals of an algae-based pellet or flake, and thawed mysis or mixed frozen food a few times a week.",
+      "behaviour": "Peaceful with fish of other families, and protected by its spines. It may quarrel with other rabbitfish. Hungry fish can nip soft corals, zoanthids and LPS. When frightened it shows a blotchy fright pattern, which is normal. It has not been bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Foxface preto",
+        "Tongan black foxface"
+      ],
+      "summary": "Foxface escuro que só existe em Tonga: pastador pacífico de algas, com espinhos venenosos, para aquário grande e maduro e mãos cuidadosas.",
+      "description": "O peixe vendido como Tongan Black Foxface é esta espécie, que vive só em Tonga e só é comum no grupo de Vava'u, ao norte, onde foi descrita a partir da ilha Euakafa, em 1990. Fica na borda do recife, perto das paredes, entre 2 e 15 m, de preferência entre corais-chifre-de-veado e corais-de-fogo e sobre montes de cascalho de coral. Adultos e subadultos vivem em casais e raspam macroalgas, e acredita-se que os jovens andem em cardume. Chega ao aquarismo só a partir de Tonga. Como outros foxfaces, muda de cor e de padrão quando se assusta, e os espinhos das nadadeiras são venenosos. É confundido principalmente com o foxface bicolor (Siganus uspi), de Fiji, ali ao lado.",
+      "care": "Para quem já tem alguma experiência e um aquário maduro de pelo menos 480 litros e uns 150 cm de comprimento, com água livre e rocha para raspar. Todos os exemplares à venda são selvagens. Os espinhos das nadadeiras dorsal, pélvicas e anal são venenosos: pegue com rede e pote, nunca com a mão, e trate uma ferroada com água o mais quente que se aguente, procurando atendimento médico se a reação for forte. Mantenha um por aquário, ou um casal já formado, e nenhum outro foxface. Bem alimentado, é bem menos provável que mexa nos corais.",
+      "feeding": "Pastador de algas. Ofereça nori ou outra alga marinha num prendedor todos os dias, duas ou três refeições pequenas de ração em grânulos ou flocos à base de algas, e mysis ou mix congelado algumas vezes por semana.",
+      "behaviour": "Pacífico com peixes de outras famílias e protegido pelos espinhos. Pode brigar com outros peixes-coelho. Com fome, pode beliscar corais moles, zoantídeos e LPS. Quando se assusta mostra um padrão manchado de medo, o que é normal. Não foi reproduzido em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
