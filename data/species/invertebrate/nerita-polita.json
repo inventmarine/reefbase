@@ -95,5 +95,25 @@
       "behaviour": "Pacífica e segura para corais. Muitas vezes fica enterrada na areia durante o dia e pasta na rocha depois. Como outras neritas, pode deixar pequenas cápsulas brancas de ovos na rocha e no vidro, mas os filhotes não são criados em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "nerita-polita-hero-01",
+      "role": "hero",
+      "file": "media/nerita-polita/hero-01-7ee0a911.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A polished nerite with a mottled brown shell clings to a rock.",
+        "pt-BR": "Uma neritina-polida de concha marrom mosqueada se prende à rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
