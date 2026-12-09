@@ -119,5 +119,25 @@
       "behaviour": "Solitário e territorial. É agressivo com outros da mesma espécie e com peixes de formato ou hábitos parecidos, e o comportamento pode mudar de repente conforme cresce. Cava a areia e move cascalho e pedras pequenas, e à noite se encaixa numa fenda com o espinho dorsal travado. Na natureza, forma casais para desovar em trechos de cascalho de coral e areia nos recifes externos; não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "balistoides-conspicillum-hero-01",
+      "role": "hero",
+      "file": "media/balistoides-conspicillum/hero-01-4c115064.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Clown Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Clown trigger nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

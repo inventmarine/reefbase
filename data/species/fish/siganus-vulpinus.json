@@ -128,5 +128,25 @@
       "behaviour": "Pacífico com quase todos os peixes de outras famílias, e os espinhos afastam a maioria dos valentões. Pode eriçar os espinhos e brigar com outros peixes-coelho, principalmente outros foxfaces. Alguns exemplares beliscam corais moles, zoantídeos e pólipos de LPS, sobretudo quando mal alimentados, então fique de olho num reef com corais valiosos. À noite e quando se assusta fica escuro e manchado e se esconde perto da rocha. Não foi reproduzido em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "siganus-vulpinus-hero-01",
+      "role": "hero",
+      "file": "media/siganus-vulpinus/hero-01-3a680aa9.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Foxface Rabbitfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Foxface nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

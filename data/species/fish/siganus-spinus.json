@@ -110,5 +110,25 @@
       "behaviour": "Pacífico com outros peixes. Pode perseguir outros peixes-coelho num aquário pequeno. Muda de padrão com frequência, ficando mais escuro e manchado quando descansa, se assusta ou à noite; isso é normal e não é sinal de doença. É ativo de dia. Não se reproduz em aquários domésticos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "siganus-spinus-hero-01",
+      "role": "hero",
+      "file": "media/siganus-spinus/hero-01-9f58ba20.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Little Spinefoot swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-coelho-marmorizado nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

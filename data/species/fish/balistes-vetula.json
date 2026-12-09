@@ -111,5 +111,25 @@
       "behaviour": "Agressivo e territorial, cada vez mais com a idade: ataca peixes que entram no seu espaço e tudo que for pequeno o bastante para ser triturado. Dois cangulos-rei, ou outros peixes-porco grandes, brigam. Na natureza os peixes-porco defendem o ninho e podem investir contra mergulhadores que chegam perto. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "balistes-vetula-hero-01",
+      "role": "hero",
+      "file": "media/balistes-vetula/hero-01-3fdd7897.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Queen Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Cangulo-rei nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

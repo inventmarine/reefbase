@@ -107,5 +107,25 @@
       "behaviour": "Territorial e agressivo depois de adaptado, principalmente com outros triggers e recém-chegados. Dois no mesmo aquário brigam. Esconde-se numa fenda à noite ou quando é perseguido e se trava lá com o espinho dorsal. Como outros peixes-porco, desova num ninho no fundo; não se reproduz em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "rhinecanthus-assasi-hero-01",
+      "role": "hero",
+      "file": "media/rhinecanthus-assasi/hero-01-b160b186.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Assasi Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Trigger assasi nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

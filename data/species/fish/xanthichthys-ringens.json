@@ -97,5 +97,25 @@
       "behaviour": "Um dos triggers mais pacíficos, mas pode atacar peixes que entram na sua toca ou disputam comida, e briga com outros triggers. Remexe areia e pedras pequenas em volta da toca. À noite se trava numa fenda com o espinho dorsal. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "xanthichthys-ringens-hero-01",
+      "role": "hero",
+      "file": "media/xanthichthys-ringens/hero-01-155e5d6b.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Sargassum Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Sargassum trigger nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

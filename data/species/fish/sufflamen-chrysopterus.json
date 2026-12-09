@@ -115,5 +115,25 @@
       "behaviour": "Territorial com outros triggers e peixes de formato parecido, e pode perseguir recém-chegados, mas costuma ser menos briguento que os Rhinecanthus e os Balistoides. Na natureza forma casais, e a fêmea guarda o ninho. À noite se encaixa numa fenda, travado com o espinho dorsal. Não se reproduz em aquário."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "sufflamen-chrysopterus-hero-01",
+      "role": "hero",
+      "file": "media/sufflamen-chrysopterus/hero-01-ab547b7a.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Halfmoon Triggerfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Trigger halfmoon nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
