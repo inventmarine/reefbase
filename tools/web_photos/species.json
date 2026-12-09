@@ -10825,6 +10825,15 @@
     "crenulata"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "haliotis-sp",
+   "base": "Haliotis tropical abalone",
+   "match": [
+    "Haliotis",
+    "tropical"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
