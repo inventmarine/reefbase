@@ -98,6 +98,25 @@
       "behaviour": "Pacífica e lenta. Fica escondida sob as rochas de dia e circula à noite. Não mexe com peixes, crustáceos, outros caramujos ou corais duros; o risco é o peso derrubar frags e pedras soltas."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "cypraea-arabica-hero-01",
+      "role": "hero",
+      "file": "media/cypraea-arabica/hero-01-797c4d99.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "An Arabian cowrie with fine brown markings crawls over reef rock.",
+        "pt-BR": "Um búzio-arábico com marcas marrons finas rasteja sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

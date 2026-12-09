@@ -95,6 +95,25 @@
       "behaviour": "Pacífica e inofensiva para corais, peixes e outros invertebrados. Esconde-se de dia e percorre a rocha à noite."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "cypraea-caputserpentis-hero-01",
+      "role": "hero",
+      "file": "media/cypraea-caputserpentis/hero-01-b5a101c2.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A dark snakehead cowrie shows its white-speckled shell and gray mantle.",
+        "pt-BR": "Um búzio-cabeça-de-serpente exibe a concha escura salpicada de branco e o manto cinza."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

@@ -103,6 +103,25 @@
       "behaviour": "Pacífica e noturna; passa o dia sob as rochas e sai depois do escurecer. Não faz mal a peixes, crustáceos, outros caramujos ou corais duros. Costuma desovar no aquário, mas as larvas planctônicas não são criadas."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "cypraea-vitellus-hero-01",
+      "role": "hero",
+      "file": "media/cypraea-vitellus/hero-01-04c9be82.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A calf cowrie extends its dark mantle below a chestnut shell with pale spots.",
+        "pt-BR": "Um búzio-vitelo estende o manto escuro sob a concha castanha com pintas claras."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
