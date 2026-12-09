@@ -8863,6 +8863,76 @@
     "blackcap gramma"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "pterois-miles",
+   "base": "Pterois miles miles lionfish",
+   "colour_term": "miles lionfish",
+   "match": [
+    "mile",
+    "miles lionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pterois-antennata",
+   "base": "Pterois antennata antennata lionfish",
+   "colour_term": "antennata lionfish",
+   "match": [
+    "antennat",
+    "antennata lionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pterois-mombasae",
+   "base": "Pterois mombasae mombasa lionfish",
+   "colour_term": "mombasa lionfish",
+   "match": [
+    "mombasa",
+    "mombasa lionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "pterois-radiata",
+   "base": "Pterois radiata radiata lionfish",
+   "colour_term": "radiata lionfish",
+   "match": [
+    "radiat",
+    "radiata lionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dendrochirus-zebra",
+   "base": "Dendrochirus zebra zebra lionfish",
+   "colour_term": "zebra lionfish",
+   "match": [
+    "zebr",
+    "zebra lionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dendrochirus-brachypterus",
+   "base": "Dendrochirus brachypterus fuzzy dwarf lionfish",
+   "colour_term": "fuzzy dwarf lionfish",
+   "match": [
+    "brachypteru",
+    "fuzzy dwarf lionfish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dendrochirus-biocellatus",
+   "base": "Dendrochirus biocellatus fu manchu lionfish",
+   "colour_term": "fu manchu lionfish",
+   "match": [
+    "biocellatu",
+    "fu manchu lionfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
