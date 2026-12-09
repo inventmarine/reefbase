@@ -118,5 +118,25 @@
       "colour": "Pólipos em estrela de verde vivo a verde-menta, muitas vezes com centro mais claro ou azulado, sobre um tapete roxo a magenta."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "briareum-violaceum-hero-01",
+      "role": "hero",
+      "file": "media/briareum-violaceum/hero-01-6a69d1f1.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Green Star Polyps coral in a reef aquarium.",
+        "pt-BR": "Coral GSP em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

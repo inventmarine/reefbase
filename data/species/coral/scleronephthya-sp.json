@@ -111,5 +111,25 @@
       "colour": "Tronco e ramos laranja, rosa, vermelhos ou amarelos, geralmente em tons de uma só cor, com pólipos mais claros ou brancos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "scleronephthya-sp-hero-01",
+      "role": "hero",
+      "file": "media/scleronephthya-sp/hero-01-758594d5.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Scleronephthya coral in a reef aquarium.",
+        "pt-BR": "Coral Scleronephthya em um aquário de recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
