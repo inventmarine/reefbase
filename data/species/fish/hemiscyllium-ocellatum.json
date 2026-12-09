@@ -90,5 +90,25 @@
       "behaviour": "Noturno, pacífico com peixes grandes e inofensivo para corais, mas caça camarões, caranguejos, caramujos e peixes pequenos, inclusive peixes dormindo nas rochas à noite. Na corte, o macho segura a fêmea com os dentes. As fêmeas põem dois ovos mais ou menos a cada duas semanas na época de reprodução, e os filhotes nascem depois de uns quatro meses."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "hemiscyllium-ocellatum-hero-01",
+      "role": "hero",
+      "file": "media/hemiscyllium-ocellatum/hero-01-8b17e720.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Epaulette Shark swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Tubarão-epaulette nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

@@ -88,5 +88,25 @@
       "behaviour": "Solitário e discreto. É pacífico com outros peixes, mas defende a toca contra outros da mesma espécie e outros basslets. Muitas vezes fica parado na entrada de uma gruta ou sob uma saliência e recua ao menor sinal de perturbação. Não há registro de reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "liopropoma-mitratum-hero-01",
+      "role": "hero",
+      "file": "media/liopropoma-mitratum/hero-01-7d14a8ff.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Pinstriped Basslet swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Pinstriped basslet nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
