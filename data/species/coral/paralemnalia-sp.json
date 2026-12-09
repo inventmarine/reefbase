@@ -1,0 +1,100 @@
+{
+  "id": "paralemnalia-sp",
+  "profile": "curated",
+  "scientific_name": "Paralemnalia sp.",
+  "authority": "Kükenthal, 1913",
+  "rank": "genus",
+  "family": "Lemnaliidae",
+  "worms_aphia_id": 267689,
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Paralemnalia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 15
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Paralemnalia Tree Coral"
+      ],
+      "summary": "Soft coral of slender upright fingers from currents on Indo-Pacific reefs. Needs good light, strong flow and space from stony corals.",
+      "description": "A soft coral built of slim, upright fingers that rise from a spreading base. On Indo-Pacific and Red Sea reefs it grows where currents are strong, and in the aquarium it shows its polyps best in vigorous water movement. It belongs to Lemnaliidae, a family that WoRMS separates from the Nephtheidae tree corals, and WoRMS lists six accepted species, which are told apart by their sclerites; aquarium colonies are sold under the genus name. Like many soft corals it defends itself with chemicals rather than stings, so it needs space from stony corals. It is confused with Lemnalia, Capnella and finger-shaped Sinularia leathers.",
+      "care": "For keepers with a mature reef tank of 100 litres or more. Specimens in the trade are mostly wild-collected. Give it moderate to high light, about 100 to 250 PAR, and moderate to strong flow; a middle position on the rockwork usually suits it. Keep it at least 15 cm from stony corals and run activated carbon. The most common problem is a colony that stays closed and shrinks after a move or after a sudden change in light or flow, so choose its place once and leave it there.",
+      "feeding": "Most of its energy comes from its symbiotic algae. Phytoplankton or fine particulate coral foods once or twice a week are optional.",
+      "behaviour": "No sweeper tentacles, but it releases compounds that can harm nearby corals. The fingers swell and shrink over the day. It can be propagated by cutting off single fingers and attaching them to rubble.",
+      "colour": "Tan to brown fingers with tan or brown polyps; cream and greenish forms are also seen."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Paralemnalia"
+      ],
+      "summary": "Coral mole de dedos finos e eretos, de correntezas dos recifes do Indo-Pacífico. Precisa de boa luz, fluxo forte e distância dos duros.",
+      "description": "Um coral mole formado por dedos finos e eretos que saem de uma base que se espalha. Nos recifes do Indo-Pacífico e do Mar Vermelho cresce onde a correnteza é forte, e no aquário mostra melhor os pólipos com bastante movimento de água. Pertence a Lemnaliidae, família que o WoRMS separa dos corais árvore de Nephtheidae, e o WoRMS lista seis espécies aceitas, que se diferenciam pelos escleritos; as colônias de aquário são vendidas pelo nome do gênero. Como muitos corais moles, se defende com química e não com queimaduras, então precisa de distância dos corais duros. É confundido com Lemnalia, Capnella e couros Sinularia em forma de dedo.",
+      "care": "Para quem tem um aquário marinho maduro a partir de 100 litros. Os exemplares à venda são em geral coletados na natureza. Ofereça luz moderada a forte, entre 100 e 250 de PAR, e fluxo moderado a forte; uma posição no meio da rocha costuma servir bem. Mantenha-o a pelo menos 15 cm dos corais duros e use carvão ativado. O problema mais comum é a colônia ficar fechada e encolher depois de uma mudança de lugar ou de uma alteração brusca de luz ou fluxo, então escolha o lugar uma vez e não mexa mais.",
+      "feeding": "A maior parte da energia vem das algas simbiontes. Fitoplâncton ou rações finas para corais uma ou duas vezes por semana são opcionais.",
+      "behaviour": "Sem tentáculos varredores, mas libera compostos que podem prejudicar corais vizinhos. Os dedos incham e murcham ao longo do dia. Pode ser propagado cortando dedos isolados e prendendo-os em cascalho.",
+      "colour": "Dedos bege a marrons com pólipos bege ou marrons; também aparecem formas creme e esverdeadas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

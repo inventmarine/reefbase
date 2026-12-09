@@ -1,0 +1,111 @@
+{
+  "id": "myripristis-kuntee",
+  "profile": "curated",
+  "scientific_name": "Myripristis kuntee",
+  "authority": "Valenciennes, 1831",
+  "rank": "species",
+  "family": "Holocentridae",
+  "other_names": [
+    {
+      "name": "Shoulderbar Soldierfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Epaulette Soldierfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pearly Soldierfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 217915,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Myripristis"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "live_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 17,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides",
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Shoulderbar Soldierfish"
+      ],
+      "summary": "Schooling Indo-Pacific soldierfish that shelters in caves by day and eats plankton at night. Peaceful and hardy; best kept as a group in a large tank.",
+      "description": "A soldierfish that lives in crowds. By day large groups pack into caves and the shade of plate and cavernous coral growth on reef flats, lagoons and outer reefs, down to at least 26 m, and at night they rise into the water to feed on plankton such as crab larvae. Its range runs from East Africa and Natal across the Indian Ocean and the Pacific to French Polynesia, Hawaii, southern Japan and Lord Howe Island, but FishBase notes that it is missing from the Red Sea, the Gulf of Aden, the Persian Gulf and the coast of India. Its large eyes are adapted to that night shift, and like other soldierfish it can grunt and knock with its swim bladder. For aquarium keepers it is a calm, social fish that suits a shaded reef or a cave-rich fish tank. Several similar Myripristis species overlap with it, such as M. murdjan, M. berndti and M. violacea, and it is often sold under the name blackbar soldierfish, which belongs to the Atlantic Myripristis jacobus.",
+      "care": "A good fish for a keeper with a stable tank of at least 400 litres that has caves, overhangs and a shaded zone, and space for a small school. All fish in the trade are wild-collected. Settling is the critical stage: new fish often hide and will not feed in bright light, so feed after lights-out and offer live or enriched brine shrimp if frozen foods are ignored. The usual mistake is a single fish in a bright tank, where it stays hidden; a group of three to five gives more confident fish. Keep tankmates too large to fit in its mouth.",
+      "feeding": "A plankton eater. Feed small meaty foods such as mysis, enriched brine shrimp and mixed frozen preparations two or three times a day, including one meal at dusk. Small pellets are usually accepted once the fish is settled.",
+      "behaviour": "Peaceful with other fish and with corals, and happiest in a group. It will eat small shrimp, crab larvae and tiny fish when it gets the chance. Captive breeding is not reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-soldado shoulderbar"
+      ],
+      "summary": "Peixe-soldado do Indo-Pacífico que vive em cardume, se abriga em tocas de dia e come plâncton à noite. Pacífico e resistente; ideal em grupo.",
+      "description": "Um peixe-soldado que vive em multidão. De dia, grupos grandes se amontoam em tocas e à sombra de corais em placa e formações cavernosas de platôs, lagunas e recifes externos, até pelo menos 26 m, e à noite sobem na coluna d'água para comer plâncton, como larvas de caranguejo. Vai da África Oriental e de Natal, pelo oceano Índico e pelo Pacífico, até a Polinésia Francesa, o Havaí, o sul do Japão e a ilha Lord Howe, mas o FishBase indica que falta no mar Vermelho, no golfo de Áden, no golfo Pérsico e na costa da Índia. Os olhos grandes servem a esse turno da noite, e como outros peixes-soldado ele consegue grunhir e bater com a bexiga natatória. No aquarismo é um peixe calmo e social, bom para um reef com áreas sombreadas ou um aquário de peixes cheio de tocas. Várias espécies parecidas de Myripristis vivem nos mesmos recifes, como M. murdjan, M. berndti e M. violacea, e ele costuma ser vendido como blackbar soldierfish, nome que pertence ao atlântico Myripristis jacobus.",
+      "care": "Bom peixe para quem tem um aquário estável de pelo menos 400 litros, com tocas, marquises e uma área sombreada, e espaço para um cardume pequeno. Todos os exemplares do comércio são selvagens. A fase crítica é a adaptação: os novos costumam se esconder e não comem com luz forte, então alimente depois que a luz apagar e ofereça artêmia viva ou enriquecida se ignorarem os congelados. O erro mais comum é um peixe sozinho num aquário muito iluminado, onde fica escondido; um grupo de três a cinco deixa os peixes mais confiantes. Os companheiros devem ser grandes demais para caber na boca dele.",
+      "feeding": "Come plâncton. Dê alimentos carnosos pequenos, como mysis, artêmia enriquecida e mix congelado, duas ou três vezes ao dia, incluindo uma refeição ao anoitecer. Depois de adaptado, costuma aceitar ração em grânulos pequenos.",
+      "behaviour": "Pacífico com outros peixes e com corais, e mais à vontade em grupo. Come camarões pequenos, larvas de caranguejo e peixinhos quando tem chance. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

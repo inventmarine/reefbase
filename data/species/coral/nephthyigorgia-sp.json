@@ -1,0 +1,104 @@
+{
+  "id": "nephthyigorgia-sp",
+  "profile": "curated",
+  "scientific_name": "Nephthyigorgia sp.",
+  "authority": "Kükenthal, 1910",
+  "rank": "genus",
+  "family": "Nephthyigorgiidae",
+  "worms_aphia_id": 517564,
+  "other_names": [
+    {
+      "name": "Red Chili Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Nephthyigorgia"
+  },
+  "group": "coral",
+  "subgroup": "non_photosynthetic",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "red",
+    "white"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "rotifers",
+        "copepods",
+        "live_brine",
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 15,
+    "placement": [
+      "bottom"
+    ],
+    "lighting": "low",
+    "par": {
+      "min": 0,
+      "max": 50
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "slow",
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Chili Coral"
+      ],
+      "summary": "Red, finger-shaped soft coral with no symbiotic algae that hangs under ledges and needs daily feeding of fine plankton foods.",
+      "description": "A soft coral that avoids light. It has no symbiotic algae and lives on plankton it catches from the current, so on the reef it grows on the ceilings of caves and under overhangs, often hanging upside down. Bright light makes it stay closed, so in the aquarium it does best in the darkest, best-fed corner of the tank. It is a genus of four accepted species, placed in its own family, Nephthyigorgiidae, in WoRMS; colonies in the trade are not identified to species. It is confused with Dendronephthya, Scleronephthya and red Alcyonium-type finger corals.",
+      "care": "For experienced keepers with time to feed every day, in a mature tank of 150 litres or more. Every specimen sold is wild-collected. Mount it in shade, on the underside of a ledge or in a cave, where it gets moderate to strong indirect flow that brings food past the polyps but does not blast them. Light plays no part in its nutrition, and strong light keeps it closed. Give it about 10 cm of space. The usual failure is slow starvation: the colony opens less and less, shrinks and eventually rots, so feeding has to start on day one.",
+      "feeding": "Feed small foods every day: rotifers, copepods, newly hatched brine shrimp and fine particulate coral foods. Feeding works best once the polyps are open, which usually happens in dim light or after the lights go off; turn the pumps down and release the food just upstream of the colony.",
+      "behaviour": "Peaceful and without sweeper tentacles. The colony shrinks to small red knobs when closed and swells with white polyps when it opens to feed, which is normal. It grows slowly in aquariums.",
+      "colour": "Deep red to orange-red stalk and branches with white to translucent polyps when open."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Coral chili"
+      ],
+      "summary": "Coral mole vermelho em forma de dedos, sem algas simbiontes, que vive embaixo de lajes e precisa de plâncton fino todos os dias.",
+      "description": "Um coral mole que foge da luz. Não tem algas simbiontes e vive do plâncton que captura na correnteza, por isso no recife cresce no teto de tocas e embaixo de marquises, muitas vezes de cabeça para baixo. Luz forte o mantém fechado, então no aquário vai melhor no canto mais escuro e mais bem alimentado. É um gênero de quatro espécies aceitas, colocado numa família própria, Nephthyigorgiidae, no WoRMS; as colônias à venda não são identificadas até espécie. É confundido com Dendronephthya, Scleronephthya e corais vermelhos em forma de dedo do tipo Alcyonium.",
+      "care": "Para aquaristas experientes com tempo para alimentar todo dia, num aquário maduro a partir de 150 litros. Todos os exemplares à venda são coletados na natureza. Fixe-o na sombra, embaixo de uma laje ou numa toca, com fluxo indireto moderado a forte que leve comida aos pólipos sem bater direto neles. A luz não participa da nutrição, e luz forte o deixa fechado. Deixe uns 10 cm de espaço. O problema mais comum é a fome lenta: a colônia abre cada vez menos, encolhe e acaba apodrecendo, então a alimentação precisa começar no primeiro dia.",
+      "feeding": "Ofereça alimentos pequenos todos os dias: rotíferos, copépodes, náuplios de artêmia e rações finas para corais. Funciona melhor com os pólipos abertos, o que costuma acontecer na penumbra ou depois que as luzes apagam; reduza as bombas e solte a comida logo antes da colônia, na direção da correnteza.",
+      "behaviour": "Pacífico e sem tentáculos varredores. Fechada, a colônia vira pequenas pontas vermelhas e, quando abre para comer, incha e mostra os pólipos brancos, o que é normal. Cresce devagar no aquário.",
+      "colour": "Tronco e ramos vermelho-escuros a vermelho-alaranjados, com pólipos brancos a translúcidos quando abertos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "galaxea-sp",
+  "profile": "curated",
+  "scientific_name": "Galaxea sp.",
+  "authority": "Oken, 1815",
+  "rank": "genus",
+  "family": "Euphylliidae",
+  "worms_aphia_id": 205332,
+  "other_names": [
+    {
+      "name": "Galaxy Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Tooth Coral",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Galaxea"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "white"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_brine",
+        "copepods"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 75,
+      "max": 200
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "massive",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 20
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Galaxea"
+      ],
+      "summary": "Stony coral of small, star-like polyps on brittle tubes. Moderate light and flow; its very long night sweepers need wide space from other corals.",
+      "description": "Galaxea is a common reef-builder that is also a laboratory coral: Galaxea fascicularis has been used in studies of how corals lay down their skeleton, including measurements taken inside the polyp with microsensors (Al-Horani, Al-Moghrabi and de Beer, Marine Biology, 2003). The genus was named by Lorenz Oken in 1815, and WoRMS accepts eleven species, placed in Euphylliidae with the torch and hammer corals. Galaxea fascicularis and G. astreata, the two common species, are both treated as species complexes by Corals of the World. On Indo-Pacific reefs from the Red Sea to the central Pacific, colonies grow into cushions, domes or columns several metres across and can dominate sheltered inshore reefs. In the aquarium the appeal is a dense lawn of small polyps and many aquacultured colour forms. Pieces are sold under the genus because the species are hard to tell apart. Within the genus, Galaxea fascicularis and G. astreata are often confused with each other.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more who can give it room. Aquacultured frags and wild colonies are both sold. Give it moderate light, around 75 to 200 PAR, and moderate flow, low or in the middle of the rockwork. Keep calcium, alkalinity and magnesium stable. The thing to plan for is space: its night-time sweeper tentacles reach far beyond the colony, so keep other corals at least 20 cm away and expect to move neighbours as it grows. The thin, sharp-edged tubes break easily and can cut fingers, so handle it by the base.",
+      "feeding": "Light supplies most of its energy. Its polyps are small, so fine foods suit it best: a fine coral food, baby brine shrimp or copepods once or twice a week in the evening with the pumps turned down.",
+      "behaviour": "Aggressive: at night it sends out sweeper tentacles many times longer than its daytime polyps, which sting anything in reach. The colony grows by budding new polyps and can be fragged by cutting through the skeleton.",
+      "colour": "Green, brown or grey polyps with white or pale tips around a contrasting centre; purple, gold and multicoloured forms are sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Galaxea"
+      ],
+      "summary": "Coral duro de pólipos pequenos como estrelas sobre tubos frágeis. Luz e fluxo moderados; os varredores noturnos muito longos pedem muito espaço.",
+      "description": "Galaxea é um construtor de recifes comum que também é coral de laboratório: Galaxea fascicularis foi usado em estudos sobre como os corais formam o esqueleto, com medições feitas dentro do pólipo por microssensores (Al-Horani, Al-Moghrabi e de Beer, Marine Biology, 2003). O gênero foi nomeado por Lorenz Oken em 1815, e o WoRMS aceita onze espécies, colocadas em Euphylliidae junto com o torch e o martelo. Galaxea fascicularis e G. astreata, as duas espécies comuns, são tratadas como complexos de espécies pelo Corals of the World. Nos recifes do Indo-Pacífico, do mar Vermelho ao Pacífico central, as colônias formam almofadas, domos ou colunas de vários metros e podem dominar recifes costeiros protegidos. No aquário o atrativo é um tapete denso de pólipos pequenos e muitas formas de cor de aquicultura. As peças são vendidas pelo gênero porque as espécies são difíceis de separar. Dentro do gênero, Galaxea fascicularis e G. astreata são muitas vezes confundidos entre si.",
+      "care": "Indicado para quem tem um aquário marinho estável a partir de 100 litros e pode lhe dar espaço. São vendidos frags de aquicultura e colônias selvagens. Ofereça luz moderada, entre 75 e 200 de PAR, e fluxo moderado, na parte baixa ou no meio da rocha. Mantenha cálcio, alcalinidade e magnésio estáveis. O que precisa ser planejado é o espaço: os tentáculos varredores noturnos vão muito além da colônia, então mantenha outros corais a pelo menos 20 cm e conte com mudar os vizinhos à medida que ela cresce. Os tubos finos e de borda afiada quebram fácil e podem cortar os dedos; segure-o pela base.",
+      "feeding": "A luz fornece a maior parte da energia. Os pólipos são pequenos, então alimentos finos são os melhores: ração fina para corais, náuplios de artêmia ou copépodes uma ou duas vezes por semana, à noitinha e com as bombas reduzidas.",
+      "behaviour": "Agressivo: à noite solta tentáculos varredores muitas vezes mais longos que os pólipos do dia, que queimam tudo ao alcance. A colônia cresce formando pólipos novos e pode ser fragmentada cortando o esqueleto.",
+      "colour": "Pólipos verdes, marrons ou cinza com pontas brancas ou claras ao redor de um centro contrastante; há formas roxas, douradas e multicoloridas."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -97,6 +97,25 @@
       "behaviour": "Passa o dia percorrendo as rochas em busca de comida. Os machos são territoriais e se exibem uns para os outros inflando a pele do dorso e da barriga. Costuma tolerar peixes de outras espécies, mas pode perseguir os menores ou tímidos. Quando se assusta, enche o corpo de água."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "canthigaster-margaritata-hero-01",
+      "role": "hero",
+      "file": "media/canthigaster-margaritata/hero-01-f321377e.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Pearl Toby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Baiacu margaritata nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

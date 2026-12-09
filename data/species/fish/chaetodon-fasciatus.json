@@ -105,5 +105,25 @@
       "behaviour": "Pacífico com peixes de outras espécies e pode dividir um aquário grande com outros peixes-borboleta, mas adultos da mesma espécie brigam se não forem um casal. Come pólipos de corais duros e moles, zoantídeos, anêmonas e o manto de tridacnas, então não é seguro para aquário de corais."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-fasciatus-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-fasciatus/hero-01-261e9636.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Red Sea Raccoon Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-guaxinim-do-mar-Vermelho nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

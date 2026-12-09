@@ -88,5 +88,25 @@
       "behaviour": "Pacífico com outros peixes e inofensivo para corais e invertebrados. Fica pousado à vista e pode limpar companheiros que param para ele. Aceita o parceiro, mas não outros góbios da mesma espécie. Como em outros Elacatinus, o casal põe os ovos numa fenda e o macho cuida deles."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "elacatinus-prochilos-hero-01",
+      "role": "hero",
+      "file": "media/elacatinus-prochilos/hero-01-30d110ab.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Broadstripe Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Broadstripe goby nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

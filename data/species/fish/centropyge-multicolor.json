@@ -106,6 +106,25 @@
       "behaviour": "Tímido e discreto, raramente se afasta de uma fenda. Defende um território pequeno e fica arisco com outros anjos anões depois de adaptado. Na natureza vive em haréns de um macho e várias fêmeas, e um grupo só pode ser tentado com peixes de tamanhos bem diferentes num aquário grande."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "centropyge-multicolor-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-multicolor/hero-01-8b8b68c9.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Multicolor Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo multicolor nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

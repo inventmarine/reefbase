@@ -114,5 +114,25 @@
       "behaviour": "Pacífico com peixes de outras espécies, inclusive peixes-anjo e cirurgiões de tamanho parecido, mas pode perseguir outros peixes-borboleta parecidos com ele. Na natureza os adultos formam casais duradouros; no aquário dois adultos sem vínculo brigam. Belisca corais, anêmonas, vermes-espanador e tridacnas, então não é peixe para aquário de corais."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chaetodon-ephippium-hero-01",
+      "role": "hero",
+      "file": "media/chaetodon-ephippium/hero-01-e6b8f5ba.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Saddleback Butterflyfish swimming over pink coral rubble in a reef aquarium, side view",
+        "pt-BR": "Peixe-borboleta-sela nadando sobre cascalho de coral rosa em um aquário de recife, vista lateral"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

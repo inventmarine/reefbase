@@ -1,0 +1,105 @@
+{
+  "id": "plectorhinchus-sp",
+  "profile": "curated",
+  "scientific_name": "Plectorhinchus sp.",
+  "authority": "Lacepède, 1801",
+  "rank": "genus",
+  "family": "Haemulidae",
+  "worms_aphia_id": 126010,
+  "other_names": [
+    {
+      "name": "Striped Sweetlips",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Plectorhinchus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "eastern_atlantic",
+    "mediterranean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1890,
+    "features": [
+      "caves",
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 4
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "live_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 60,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Sweetlips"
+      ],
+      "summary": "The sweetlips: large reef grunts sold as striking juveniles that look nothing like the adults. Many are poor feeders, and all need very large tanks.",
+      "description": "Plectorhinchus is the main genus of sweetlips, with 32 accepted species in WoRMS. Most live on coral and rocky reefs of the Indo-West Pacific, from the Red Sea and East Africa to the central Pacific, and a few occur in the eastern Atlantic and the Mediterranean. They are grunts, named for their thick, fleshy lips. Their juveniles look nothing like the adults and are often boldly marked; some swim with an exaggerated wriggle, which in the harlequin sweetlips is thought to mimic a distasteful flatworm. Adults of many species rest in groups under ledges or along reef slopes by day and spread out at night to feed on crustaceans, molluscs, worms and small fish. Most grow to 40 to 80 cm. They reach the aquarium trade almost always as juveniles; the harlequin and yellowbanded sweetlips have their own pages here.",
+      "care": "Sweetlips are for expert keepers with very large fish-only systems: most species need about 1900 litres or more as adults. Every fish sold is a wild-collected juvenile. The main problem is feeding: many juveniles refuse food and starve, so buy only fish seen eating, start them on live foods and keep them in a calm, mature tank with caves and no aggressive tankmates. Quarantine every new fish against velvet and white spot. Keep one per tank unless the system is huge.",
+      "feeding": "Carnivores. Start juveniles on enriched live brine shrimp or small live shrimp, then wean them onto thawed mysis and brine shrimp, chopped shrimp, clam and fish flesh, mixed frozen foods and pellets. Feed juveniles several small meals a day; adults two or three.",
+      "behaviour": "Peaceful and often shy with fish they cannot swallow, but they eat shrimp, crabs, snails, worms and small fish, so they are not reef safe. Most are active mainly at night in the wild. None is bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sweetlips"
+      ],
+      "summary": "Os sweetlips: grandes roncadores de recife vendidos como juvenis chamativos, bem diferentes dos adultos. Muitos comem mal e todos pedem aquários enormes.",
+      "description": "Plectorhinchus é o principal gênero de sweetlips, com 32 espécies aceitas no WoRMS. A maioria vive em recifes de coral e de rocha do Indo-Pacífico ocidental, do mar Vermelho e da África Oriental até o Pacífico central, e algumas ocorrem no Atlântico oriental e no Mediterrâneo. São roncadores (família Haemulidae), conhecidos pelos lábios grossos e carnudos. Os juvenis não lembram os adultos e costumam ter desenhos marcantes; alguns nadam com um ondulado exagerado, que no sweetlips-arlequim parece imitar um platelminto de gosto ruim. Os adultos de muitas espécies descansam em grupos sob tocas ou ao longo das encostas do recife durante o dia e se espalham à noite para comer crustáceos, moluscos, vermes e peixes pequenos. A maioria chega a 40 a 80 cm. Chegam ao comércio de aquário quase sempre como juvenis; o sweetlips-arlequim e o sweetlips-de-faixas-amarelas têm páginas próprias aqui.",
+      "care": "Sweetlips são para especialistas com aquários muito grandes só de peixes: a maioria das espécies pede uns 1900 litros ou mais quando adulta. Todo exemplar à venda é um juvenil selvagem. O principal problema é a alimentação: muitos juvenis recusam comida e morrem de fome, então compre só peixes que você viu comer, comece com alimento vivo e mantenha-os num aquário maduro e calmo, com tocas e sem companheiros agressivos. Faça quarentena de todo peixe novo contra oodínio e ictio. Mantenha um por aquário, a não ser num sistema enorme.",
+      "feeding": "Carnívoros. Comece os juvenis com artêmia viva enriquecida ou camarões vivos pequenos e depois passe para mysis e artêmia congelados, camarão, marisco e filé de peixe picados, mix carnívoro congelado e ração. Juvenis comem várias porções pequenas ao dia; adultos, duas ou três.",
+      "behaviour": "Pacíficos e muitas vezes tímidos com peixes que não conseguem engolir, mas comem camarões, caranguejos, caramujos, vermes e peixes pequenos, então não são seguros para reef. Na natureza a maioria é ativa sobretudo à noite. Nenhum é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
