@@ -1,0 +1,111 @@
+{
+  "id": "epinephelus-coioides",
+  "profile": "curated",
+  "scientific_name": "Epinephelus coioides",
+  "authority": "(Hamilton, 1822)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Estuary Cod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Estuary Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Brown-spotted Grouper",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218200,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Epinephelus"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "aquacultured"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 4000,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 120,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "hides",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orange-spotted Grouper"
+      ],
+      "summary": "Hardy, farmed Indo-Pacific grouper that is sold small but grows past a metre. A predator for very large fish-only systems.",
+      "description": "One of the groupers that feed Asia: it is farmed in several countries and sold alive in the restaurants of Hong Kong and Taiwan, where it fetches high prices. Its life history explains why farms and fishers care about size. Like many groupers it starts life as a female; females mature at 25 to 30 cm, at two or three years old, and turn into males at 55 to 75 cm. Spawning probably takes place in short seasons, when the fish gather in groups. Juveniles grow up in shallow estuaries and mangroves over sand, mud and gravel, and adults live alone on turbid coastal reefs and often enter brackish water. In aquariums juveniles are hardy and eat readily. Its range runs from the Red Sea and South Africa to Palau, Fiji, the Ryukyu Islands and Australia, and it has recently been recorded off the Mediterranean coast of Israel. It is frequently misidentified as Epinephelus tauvina or Epinephelus malabaricus.",
+      "care": "Only for keepers who can house a fish of more than a metre: plan for a fish-only system of at least 4000 litres with large caves or overhangs. Juveniles are hardy and easy to feed, so they are often bought for tanks they will soon outgrow. It is farmed for food on a large scale, so juveniles on sale may be farm-raised or wild-caught. Keep one per tank, with tankmates too large to swallow; shrimp, crabs and small fish are eaten. Its appetite brings a heavy waste load, so the system needs strong filtration and regular water changes. The most common mistake is buying it without a plan for the adult size.",
+      "feeding": "Eats small fish, shrimp and crabs in the wild and accepts almost any meaty food in captivity: thawed fish, squid, prawns, krill and large carnivore pellets. Feed juveniles once a day. Larger fish have a slow metabolism and do well on a meal every two or three days; uneaten food spoils the water quickly.",
+      "behaviour": "Solitary. It spends much of the day near a cave or ledge and ambushes prey that comes within reach. Fish too large to swallow are usually left alone, but two groupers in one tank fight over shelter. It is a protogynous hermaphrodite: every male was once a female. It is spawned and raised in hatcheries for aquaculture, but not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa alaranjada"
+      ],
+      "summary": "Garoupa do Indo-Pacífico resistente e criada em fazendas, vendida pequena mas que passa de um metro. Predadora para grandes aquários de peixes.",
+      "description": "Uma das garoupas que alimentam a Ásia: é criada em vários países e vendida viva nos restaurantes de Hong Kong e Taiwan, onde alcança preços altos. Sua história de vida explica por que fazendas e pescadores se importam com o tamanho. Como muitas garoupas, começa a vida como fêmea; as fêmeas amadurecem com 25 a 30 cm, aos dois ou três anos, e se transformam em machos entre 55 e 75 cm. A desova provavelmente acontece em temporadas curtas, quando os peixes se agrupam. Os jovens crescem em estuários rasos e manguezais, sobre areia, lama e cascalho, e os adultos vivem sozinhos em recifes costeiros de água turva e entram com frequência em água salobra. No aquário os jovens são resistentes e comem bem. Ocorre do Mar Vermelho e da África do Sul até Palau, Fiji, as Ilhas Ryukyu e a Austrália, e foi registrada recentemente na costa mediterrânea de Israel. É muitas vezes identificada erradamente como Epinephelus tauvina ou Epinephelus malabaricus.",
+      "care": "Só para quem pode abrigar um peixe de mais de um metro: planeje um aquário só de peixes com pelo menos 4000 litros e tocas ou saliências grandes. Os filhotes são resistentes e fáceis de alimentar, por isso muitas vezes são comprados para aquários que logo ficam pequenos. A espécie é criada em grande escala para consumo, então os filhotes à venda podem ser de fazenda ou selvagens. Mantenha uma por aquário, com companheiros grandes demais para serem engolidos; camarões, caranguejos e peixes pequenos viram comida. O apetite gera muita carga orgânica, então o sistema precisa de filtragem forte e trocas de água regulares. O erro mais comum é comprá-la sem planejar o tamanho adulto.",
+      "feeding": "Na natureza come peixes pequenos, camarões e caranguejos, e no aquário aceita quase qualquer alimento carnívoro: peixe, lula, camarão e krill descongelados e ração carnívora em grânulos grandes. Alimente os jovens uma vez por dia. Exemplares maiores têm metabolismo lento e ficam bem com uma refeição a cada dois ou três dias; sobras estragam a água rapidamente.",
+      "behaviour": "Solitária. Passa boa parte do dia perto de uma toca ou laje e embosca as presas que chegam ao seu alcance. Peixes grandes demais para engolir costumam ser deixados em paz, mas duas garoupas no mesmo aquário brigam por abrigo. É hermafrodita protogínica: todo macho já foi fêmea. É reproduzida e criada em laboratórios para a aquicultura, mas não em aquários domésticos."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

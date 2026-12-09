@@ -1,0 +1,101 @@
+{
+  "id": "hippocampus-semispinosus",
+  "profile": "curated",
+  "scientific_name": "Hippocampus spinosissimus",
+  "authority": "Weber, 1913",
+  "rank": "species",
+  "synonyms": [
+    "Hippocampus semispinosus"
+  ],
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Half-spined Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Hippocampus semispinosus",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 275210,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 22,
+        "max": 25
+      }
+    },
+    "features": [
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hedgehog Seahorse"
+      ],
+      "summary": "Spiny Indo-Pacific seahorse of deeper mud and rubble bottoms, sold as the half-spined seahorse. Captive-bred fish suit a calm seahorse tank.",
+      "description": "It reached the hobby as the half-spined seahorse, Hippocampus semispinosus, but that name is now treated as a junior synonym of this species. It lives deeper than most seahorses, between about 10 and 80 metres on the continental shelf, over mud, sand and rubble and on coral reefs, often holding on to hard or soft corals, sponges or seagrass. Its range runs from India and Sri Lanka east to Australia and north to China. Many are taken in trawls, and the species is listed as Vulnerable. It is less sought after for traditional Chinese medicine than some smoother seahorses. Captive-bred fish are offered from time to time. It is commonly confused with Barbour's seahorse and the thorny seahorse.",
+      "care": "Suits a keeper with some saltwater experience and a dedicated seahorse tank: at least 115 litres for a pair, tall, with gentle flow and hitching posts. Buy captive-bred fish when you can find them; they eat frozen food, while wild-caught fish may need live food at first and can carry parasites. Keep it at about 22 to 25 °C with spotless water, because bacterial infections are the usual cause of losses in seahorses. Keep a pair or a small group, alone or with a few slow, peaceful fish; no anemones, stinging corals or competitive feeders. All seahorses are listed in CITES Appendix II.",
+      "feeding": "Eats small crustaceans. Offer thawed frozen mysis two or three times a day where the fish can reach it without chasing it. Enriched live adult brine shrimp helps to settle in a new fish. Remove uneaten food before it spoils.",
+      "behaviour": "Peaceful and slow. It spends long spells anchored by its tail and gets along with others of its kind. As in all seahorses, the male carries the eggs in a brood pouch and gives birth to the young; captive-bred fish show that it breeds in aquariums, though raising the fry takes live food and a separate tank. It does not harm corals or other animals, but stinging corals, anemones and strong pumps can harm it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-ouriço"
+      ],
+      "summary": "Cavalo-marinho espinhoso do Indo-Pacífico, de fundos de lama e cascalho mais profundos, vendido como half-spined. Exemplares de cativeiro pedem aquário calmo.",
+      "description": "Chegou ao aquarismo como Hippocampus semispinosus, mas hoje esse nome é considerado sinônimo júnior desta espécie. Vive mais fundo do que a maioria dos cavalos-marinhos, entre uns 10 e 80 metros na plataforma continental, sobre lama, areia e cascalho e em recifes de coral, muitas vezes agarrado a corais duros ou moles, esponjas ou capim marinho. Sua distribuição vai da Índia e do Sri Lanka, a leste, até a Austrália e, ao norte, até a China. Muitos são capturados em redes de arrasto, e a espécie é classificada como Vulnerável. É menos procurado pela medicina tradicional chinesa do que alguns cavalos-marinhos lisos. Exemplares de cativeiro aparecem à venda de vez em quando. É muito confundido com o cavalo-marinho-de-barbour e com o Hippocampus histrix.",
+      "care": "Indicado para quem tem alguma experiência com aquário marinho e um aquário dedicado a cavalos-marinhos: pelo menos 115 litros para um casal, alto, com correnteza suave e pontos de apoio. Compre exemplares de cativeiro quando encontrar; comem congelados, enquanto os selvagens podem precisar de alimento vivo no início e trazer parasitas. Mantenha entre 22 e 25 °C com água impecável, porque infecções bacterianas são a causa habitual de perdas nos cavalos-marinhos. Mantenha um casal ou um pequeno grupo, sozinhos ou com poucos peixes lentos e pacíficos; nada de anêmonas, corais urticantes ou peixes que disputam a comida. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Come pequenos crustáceos. Ofereça mysis congelado e descongelado duas ou três vezes por dia, num ponto onde os peixes alcancem sem precisar persegui-lo. Artêmia adulta viva e enriquecida ajuda a adaptar um peixe novo. Retire a comida que sobrar antes que estrague.",
+      "behaviour": "Pacífico e lento. Passa longos períodos preso pela cauda e convive bem com outros da mesma espécie. Como em todos os cavalos-marinhos, o macho carrega os ovos numa bolsa incubadora e dá à luz os filhotes; os exemplares de cativeiro mostram que ele se reproduz em aquário, mas criar os filhotes exige alimento vivo e um aquário separado. Não faz mal a corais nem a outros animais, mas corais urticantes, anêmonas e bombas fortes podem feri-lo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
