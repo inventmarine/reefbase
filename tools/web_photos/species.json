@@ -9398,6 +9398,66 @@
     "glass cardinal"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "dactylopus-dactylopus",
+   "base": "Dactylopus dactylopus fingered dragonet",
+   "colour_term": "fingered dragonet",
+   "match": [
+    "dactylopu",
+    "fingered dragonet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "dactylopus-kuiteri",
+   "base": "Dactylopus kuiteri orange and black dragonet",
+   "colour_term": "orange and black dragonet",
+   "match": [
+    "kuiter",
+    "orange and black dragonet"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "synchiropus-ocellatus",
+   "base": "Synchiropus ocellatus scooter blenny",
+   "colour_term": "scooter blenny",
+   "match": [
+    "ocellatu",
+    "scooter blenny"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "synchiropus-picturatus",
+   "base": "Synchiropus picturatus spotted mandarin",
+   "colour_term": "spotted mandarin",
+   "match": [
+    "picturatu",
+    "spotted mandarin"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "synchiropus-stellatus",
+   "base": "Synchiropus stellatus red scooter dragonet",
+   "colour_term": "red scooter dragonet",
+   "match": [
+    "red scooter dragonet",
+    "stellatu"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "synchiropus-sycorax",
+   "base": "Synchiropus sycorax ruby red dragonet",
+   "colour_term": "ruby red dragonet",
+   "match": [
+    "ruby red dragonet",
+    "sycora"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
