@@ -101,5 +101,25 @@
       "behaviour": "Pacífico e inofensivo para outros peixes, corais e invertebrados. Os parceiros ficam sempre juntos, comendo e descansando lado a lado, e dividem uma toca na areia. É territorial com outros da mesma espécie e com outros peneiradores, que também disputam sua comida. Casais já desovaram em aquário, mas a criação dos filhotes não foi relatada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "signigobius-biocellatus-hero-01",
+      "role": "hero",
+      "file": "media/signigobius-biocellatus/hero-01-4e21abe5.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Twinspot Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Twinspot Goby nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

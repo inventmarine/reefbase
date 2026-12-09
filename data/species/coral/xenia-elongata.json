@@ -1,0 +1,108 @@
+{
+  "id": "xenia-elongata",
+  "profile": "curated",
+  "scientific_name": "Xenia elongata",
+  "authority": "Dana, 1846",
+  "rank": "species",
+  "family": "Xeniidae",
+  "worms_aphia_id": 287872,
+  "other_names": [
+    {
+      "name": "Silver Branch Pumping Xenia",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pulsing Xenia",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Xenia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "indo_pacific"
+  ],
+  "origin_types": [
+    "aquacultured"
+  ],
+  "colors": [
+    "white",
+    "cream",
+    "tan"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 60
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "none"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "bottom",
+      "middle",
+      "top"
+    ],
+    "lighting": "moderate",
+    "par": {
+      "min": 75,
+      "max": 200
+    },
+    "flow": "moderate",
+    "growth_rate": "fast",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pumping Xenia",
+        "Silver Branch Xenia"
+      ],
+      "summary": "Pulsing Xenia sold under its species name as aquacultured frags. Easy and fast; it spreads quickly and is best kept on its own rock.",
+      "description": "A species described by James Dwight Dana in 1846 in his report on the corals of the United States Exploring Expedition. Its polyps pulse like those of other Xenia, a movement that in this family stirs the water at the polyp surface and greatly raises photosynthesis (Kremien et al., PNAS, 2013). Xenia species are separated by their sclerites under a microscope, so a colony sold as Xenia elongata has been named from its look and the label is not certain; in the trade it is sold as aquacultured frags propagated in captivity. In the aquarium it behaves like other Xenia, with constant motion and fast growth that can take over rockwork. It is confused with other pulsing Xenia and with Anthelia.",
+      "care": "Easy in a stable reef tank of 60 litres or more. Colonies on sale are aquacultured frags, which settle better than wild Xenia. Moderate light, around 75 to 200 PAR, and moderate flow suit it. It does not sting, but it spreads by new stalks and by pieces that break off and attach elsewhere, so keep it on a rock of its own, away from stony corals. Like all Xenia it can be unpredictable: a colony that has grown well can fade over a few weeks without a clear reason. Stable water with some nitrate and phosphate left in it gives it the best chance.",
+      "feeding": "No feeding needed. It relies on its algae and on nutrients dissolved in the water and takes little particulate food.",
+      "behaviour": "Peaceful, with no sweeper tentacles. Pulsing changes from day to day and between colonies; a pause on its own is not a sign of trouble. It multiplies quickly and is propagated by cutting stalks and holding them against rubble until they attach.",
+      "colour": "Silvery white to cream stalks and polyps, sometimes tinged tan."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Xênia pulsante",
+        "Xenia elongata"
+      ],
+      "summary": "Xênia pulsante vendida com o nome da espécie, em frags de aquicultura. Fácil e rápida; espalha-se depressa e fica melhor numa rocha própria.",
+      "description": "Uma espécie descrita por James Dwight Dana em 1846, no relatório sobre os corais da Expedição Exploradora dos Estados Unidos. Os pólipos pulsam como os de outras xênias, um movimento que, nessa família, agita a água junto à superfície dos pólipos e aumenta muito a fotossíntese (Kremien et al., PNAS, 2013). As espécies de Xenia só se distinguem pelos escleritos ao microscópio, então uma colônia vendida como Xenia elongata foi identificada pela aparência e o nome não é garantido; no comércio aparece como frags de aquicultura propagados em cativeiro. No aquário se comporta como as outras xênias, com movimento constante e crescimento rápido, capaz de tomar o rockscape. É confundida com outras xênias pulsantes e com a Anthelia.",
+      "care": "Fácil num aquário de recife estável a partir de 60 litros. As colônias à venda são frags de aquicultura, que se adaptam melhor que xênias selvagens. Iluminação moderada, entre 75 e 200 de PAR, e fluxo moderado são o ideal. Não queima, mas se espalha formando novos troncos e soltando pedaços que se fixam em outro lugar, então mantenha-a numa rocha só dela, longe dos corais duros. Como toda xênia, pode ser imprevisível: uma colônia que cresceu bem pode definhar em poucas semanas sem motivo claro. Água estável, com um pouco de nitrato e fosfato, dá a ela a melhor chance.",
+      "feeding": "Não precisa ser alimentada. Depende das algas e dos nutrientes dissolvidos na água e aproveita pouco alimento particulado.",
+      "behaviour": "Pacífica e sem tentáculos varredores. A pulsação muda de um dia para outro e entre colônias; uma pausa sozinha não é sinal de problema. Multiplica-se rápido e é propagada cortando troncos e prendendo-os num cascalho até que se fixem.",
+      "colour": "Troncos e pólipos de branco-prateado a creme, às vezes com tom bege."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

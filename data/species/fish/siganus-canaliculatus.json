@@ -1,0 +1,133 @@
+{
+  "id": "siganus-canaliculatus",
+  "profile": "curated",
+  "scientific_name": "Siganus canaliculatus",
+  "authority": "(Park, 1797)",
+  "rank": "species",
+  "worms_aphia_id": 219687,
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "White-spotted Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Seagrass Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pearly Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Smudgespot Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "south_china_sea",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "schooling",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "White Spotted Rabbitfish"
+      ],
+      "summary": "Schooling rabbitfish of seagrass beds and inshore reefs with venomous spines. A major food fish, it grows to 30 cm or more and needs 800 litres or more.",
+      "description": "Better known on fish markets than in aquariums: across South and South-east Asia it is trawled, seined and sold fresh in very large numbers, and it is also farmed. Its other English name, seagrass rabbitfish, points to its home on inshore algae reefs, estuaries and lagoons with algae and rubble, often near river mouths around seagrass beds, where it eats benthic algae and some seagrass. It tolerates more turbid water than the closely related Siganus fuscescens, with which it is often confused, yet adults are also found several kilometres offshore in deep, clear water. Juveniles form very large schools in shallow bays and on reef flats; adults travel in groups of around twenty and spawn in groups, often more than once a season. Its range stretches from the Persian Gulf and Gulf of Oman through India, South-east Asia and southern China to Western Australia, Palau and Melanesia. In a home aquarium it is a hardy algae eater, but one that grows large.",
+      "care": "Only for keepers with a very large aquarium, at least 800 litres and well over 200 cm long, as it reaches about 30 cm and up to 40 cm in the wild. Although it is farmed for food, aquarium specimens are normally wild-collected. The most common mistake is buying a small juvenile for a normal reef tank. The dorsal, pelvic and anal spines are venomous, so move it with a container and treat any sting with hot water and medical advice. Keep one in most tanks; a school needs a public-aquarium-sized system. It is tough and adaptable, but quarantine it and keep it fed with plenty of algae, or it may start on corals.",
+      "feeding": "A herbivore with a big appetite for algae. Offer nori or other marine seaweed daily and two or three meals of spirulina or seaweed-based pellets and flakes, with frozen herbivore blends for variety. It also strips macroalgae, so keep prized plants out of reach.",
+      "behaviour": "Peaceful with fish of other families; rabbitfish kept together in too little space may squabble. It pales and turns mottled at night or under stress, which is normal. It does not breed in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-de-pintas-brancas"
+      ],
+      "summary": "Peixe-coelho de pradarias de capim-marinho e recifes costeiros, com espinhos venenosos. Muito pescado para consumo, passa dos 30 cm e pede 800 litros ou mais.",
+      "description": "É mais conhecido nos mercados de peixe do que nos aquários: no sul e no Sudeste Asiático é pescado com arrasto e rede de cerco e vendido fresco em quantidades enormes, além de ser criado em cativeiro. Outro nome em inglês, seagrass rabbitfish, indica onde vive: recifes costeiros com algas, estuários e lagunas com algas e cascalho, muitas vezes perto da foz de rios, em volta de pradarias de capim-marinho, onde come algas do fundo e um pouco de capim-marinho. Tolera água mais turva que o parente próximo Siganus fuscescens, com quem é confundido com frequência, mas os adultos também aparecem a vários quilômetros da costa, em água funda e clara. Os jovens formam cardumes enormes em baías rasas e platôs de recife; os adultos andam em grupos de uns vinte e desovam em grupo, muitas vezes mais de uma vez por temporada. Ocorre do Golfo Pérsico e Golfo de Omã, pela Índia, Sudeste Asiático e sul da China, até a Austrália Ocidental, Palau e a Melanésia. No aquário doméstico é um comedor de algas resistente, mas que fica grande.",
+      "care": "Só para quem tem um aquário muito grande, de pelo menos 800 litros e bem mais de 200 cm de comprimento, pois chega a uns 30 cm e até 40 cm na natureza. Embora seja criado para consumo, os exemplares de aquário normalmente são selvagens. O erro mais comum é comprar um filhote pequeno para um aquário reef comum. Os espinhos dorsais, pélvicos e anais são venenosos, então transfira-o com um pote e trate qualquer ferroada com água quente e atendimento médico. Na maioria dos aquários, mantenha só um; um cardume pede um sistema do porte de aquário público. É resistente e adaptável, mas faça quarentena e mantenha-o com bastante alga, ou ele pode começar a mexer nos corais.",
+      "feeding": "Herbívoro com muito apetite por algas. Ofereça nori ou outra alga marinha diariamente e duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas, com congelados para herbívoros para variar. Também devora macroalgas, então deixe as plantas que você quer preservar fora do alcance.",
+      "behaviour": "Pacífico com peixes de outras famílias; peixes-coelho mantidos juntos em pouco espaço podem brigar. Fica pálido e manchado à noite ou sob estresse, o que é normal. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "siganus-canaliculatus-hero-01",
+      "role": "hero",
+      "file": "media/siganus-canaliculatus/hero-01-07c4abf8.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "White Spotted Rabbitfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-coelho-de-pintas-brancas nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
+}

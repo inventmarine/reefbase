@@ -1,0 +1,108 @@
+{
+  "id": "antennarius-commersoni",
+  "profile": "curated",
+  "scientific_name": "Antennarius commerson",
+  "authority": "(Lacepède, 1798)",
+  "rank": "species",
+  "family": "Antennariidae",
+  "synonyms": [
+    "Antennarius commersoni"
+  ],
+  "other_names": [
+    {
+      "name": "Commerson's Frogfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Black Angler",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Antennarius commersoni",
+      "kind": "former"
+    }
+  ],
+  "worms_aphia_id": 217852,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Antennarius"
+  },
+  "group": "fish",
+  "subgroup": "frogfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific",
+    "hawaii",
+    "eastern_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "species_only"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis"
+      ]
+    },
+    "max_size_cm": 38,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Giant Frogfish"
+      ],
+      "summary": "One of the largest frogfish, a sponge-sitting ambush predator from the Red Sea to Panama. Small ones grow fast and need a large species tank.",
+      "description": "A frogfish built on a large scale: at up to 45 cm in the wild it is one of the biggest members of the family, and a full-grown one can swallow a fish nearly as long as itself. It lives on lagoon and outer reefs and around jetties, usually above 20 m, often wedged among sponges whose colour and texture it matches so well that divers swim past it. Its range is enormous, from the Red Sea and South Africa across the Indian Ocean and the Pacific to Hawaii and the coast of Panama. Like other frogfish it fishes with a lure on the tip of a modified dorsal spine, walks on its pectoral fins and can change colour over a few weeks. Keepers are drawn to it as a large, characterful pet predator with almost no swimming needs, but the small juveniles sold do not stay small. Its scientific name is often written commersoni, older books call it Antennarius moluccensis, and it is easily confused with the painted frogfish, Antennarius pictus.",
+      "care": "Only for a keeper ready to give one fish a large species tank, 400 litres or more for an adult, with solid rockwork and room to sit in the open. Fish in the trade are wild-collected, often as juveniles a few centimetres long that grow quickly. The usual mistake is buying it as a small curiosity for a community tank: every fish and shrimp it can fit in its mouth will be eaten, and its appetite produces a heavy waste load. Keep one per tank, use oversized skimming and filtration, and do regular water changes. Corals are not at risk.",
+      "feeding": "A carnivore that eats fish and shrimp. New imports may take only live marine prey at first; wean them onto thawed whole fish such as silversides, krill, shrimp and chopped seafood offered on a feeding stick. Avoid freshwater feeder fish as a staple. Adults need a meal every two to three days, growing juveniles more often. Do not feed to appetite: it eats far more than it needs.",
+      "behaviour": "Solitary and sedentary, moving a few steps at a time over the rock on its fins. It ignores anything too large to swallow and strikes at anything smaller, including its own kind. It spawns a floating raft of eggs embedded in jelly."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-sapo gigante"
+      ],
+      "summary": "Um dos maiores peixes-sapo, predador de emboscada que vive entre esponjas, do mar Vermelho ao Panamá. Cresce rápido e pede aquário grande só dele.",
+      "description": "Um peixe-sapo em escala grande: com até 45 cm na natureza, é um dos maiores da família, e um adulto engole um peixe quase do próprio comprimento. Vive em lagunas, recifes externos e em volta de píeres, em geral acima dos 20 m, muitas vezes encaixado entre esponjas cuja cor e textura imita tão bem que mergulhadores passam sem vê-lo. A distribuição é enorme: do mar Vermelho e da África do Sul, passando pelo Índico e pelo Pacífico, até o Havaí e a costa do Panamá. Como os outros peixes-sapo, pesca com uma isca na ponta de um espinho dorsal modificado, anda apoiado nas nadadeiras peitorais e consegue mudar de cor em algumas semanas. Atrai o aquarista como um predador grande e cheio de personalidade, que quase não precisa de espaço para nadar, mas os filhotes vendidos não continuam pequenos. O nome científico aparece muito escrito commersoni, livros antigos o chamam de Antennarius moluccensis, e ele é fácil de confundir com o peixe-sapo pintado, Antennarius pictus.",
+      "care": "Só para quem pode dar a um único peixe um aquário grande só dele, de 400 litros ou mais para um adulto, com rochas firmes e espaço para ficar à vista. Os exemplares à venda são selvagens, muitas vezes filhotes de poucos centímetros que crescem depressa. O erro mais comum é comprá-lo como curiosidade pequena para um aquário comunitário: todo peixe e camarão que couber na boca será comido, e o apetite dele gera muita sujeira. Mantenha um por aquário, use skimmer e filtragem superdimensionados e faça trocas parciais de água regulares. Os corais não correm risco.",
+      "feeding": "Carnívoro que come peixes e camarões. Recém-importados podem aceitar no começo só presas vivas marinhas; acostume-os a peixinhos inteiros descongelados (silversides), krill, camarão e frutos do mar picados oferecidos numa vareta. Não use peixinhos de água doce como base da dieta. Adultos precisam de uma refeição a cada dois ou três dias, jovens em crescimento com mais frequência. Não alimente até ele parar: come muito mais do que precisa.",
+      "behaviour": "Solitário e sedentário, avança poucos passos de cada vez sobre a rocha, apoiado nas nadadeiras. Ignora o que é grande demais para engolir e ataca o que é menor, inclusive outros da mesma espécie. Desova uma jangada flutuante de ovos envoltos em gelatina."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

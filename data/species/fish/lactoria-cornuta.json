@@ -1,0 +1,114 @@
+{
+  "id": "lactoria-cornuta",
+  "profile": "curated",
+  "scientific_name": "Lactoria cornuta",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "worms_aphia_id": 219904,
+  "family": "Ostraciidae",
+  "other_names": [
+    {
+      "name": "Long Horn Cowfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Long Horned Cowfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Horned Boxfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peixe-vaca",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lactoria"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 950,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 40,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "conspecific_aggressive",
+      "sand_sifter"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Longhorn Cowfish"
+      ],
+      "summary": "Horned, slow-swimming cowfish that blows prey out of the sand. Grows to about 40 cm and is toxic when stressed: for a big, calm fish-only tank.",
+      "description": "It feeds in a way few reef fish do: hovering over the bottom, it blows jets of water into the sand to uncover the small invertebrates hidden there. That habit, its slow, hovering swimming and its tameness at feeding time draw many keepers to it, even though it grows large and needs careful handling. Like all boxfish it carries a skin toxin, pahutoxin (ostracitoxin), that it can release when stressed or dying. Its range runs from the Red Sea and East Africa to the Marquesas and Tuamotu Islands, north to southern Japan and south to Lord Howe Island. It lives inshore over mud and sand in calm bays and weedy areas near rocks and reefs, and is common in harbours and estuaries. Small juveniles gather in small groups on sheltered shallow mudflats, often near river mouths and in brackish water, while adults live alone and become shy. In many places the dried fish are sold as ornaments. It is confused with other horned cowfish, above all the thornback cowfish (Lactoria fornasini).",
+      "care": "For experienced keepers with a mature fish-only aquarium of at least 950 litres, with open swimming space and a sand bed to blow into. Most fish in the trade are small, wild-collected juveniles, and they grow to about 40 cm in aquariums. The biggest risk is its toxin: a badly stressed, injured or dying cowfish can poison the whole tank. Acclimate it gently, move it in a container rather than lifting it out in a net, keep activated carbon ready and remove a dead fish at once. Keep one per tank, and choose calm tankmates that neither nip it nor rush every meal. It is not suited to reef tanks with tubeworms, small shrimp or other ornamental invertebrates.",
+      "feeding": "An omnivore that eats slowly and deliberately. Offer thawed mysis, chopped clam, mussel, squid and shrimp, frozen mixes, sinking pellets and some nori, in small meals two or three times a day, placed where it can reach them before faster fish. A new arrival may need live or enriched brine shrimp at first. Many learn to take food from tongs or fingers.",
+      "behaviour": "Peaceful and unhurried, it ignores fish of other families but does not tolerate another longhorn cowfish, and its toxin makes any fight dangerous for the whole tank. Most individuals leave stony corals alone, but they pick at tubeworms, sponges, small crustaceans and other invertebrates, and some nibble soft corals. It has not been bred in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Longhorn cowfish"
+      ],
+      "summary": "Cowfish de chifres e nado lento que sopra a areia para achar comida. Chega a uns 40 cm e é tóxico quando estressado: para aquário grande e calmo.",
+      "description": "Come de um jeito que poucos peixes de recife usam: paira sobre o fundo e sopra jatos de água na areia para descobrir os pequenos invertebrados escondidos ali. Esse hábito, o nado lento e pairado e a mansidão na hora de comer atraem muitos aquaristas, mesmo sendo um peixe que fica grande e exige cuidado. Como todo peixe-cofre, carrega na pele uma toxina, a pahutoxina (ostracitoxina), que pode liberar quando estressado ou morrendo. Ocorre do Mar Vermelho e da África Oriental até as ilhas Marquesas e Tuamotu, ao norte até o sul do Japão e ao sul até a ilha Lord Howe. Vive perto da costa, sobre lodo e areia em baías calmas e áreas com algas perto de rochas e recifes, e é comum em portos e estuários. Os filhotes pequenos se juntam em grupinhos em planícies de lodo rasas e abrigadas, muitas vezes perto da foz de rios e em água salobra, enquanto os adultos vivem sozinhos e ficam tímidos. Em muitos lugares o peixe seco é vendido como enfeite. É confundido com outros cowfish de chifres, principalmente o Lactoria fornasini.",
+      "care": "Para aquaristas experientes com um aquário maduro, só de peixes, de pelo menos 950 litros, com espaço livre para nadar e um leito de areia para ele soprar. A maioria dos peixes do comércio são filhotes selvagens pequenos, que chegam a uns 40 cm no aquário. O maior risco é a toxina: um cowfish muito estressado, machucado ou morrendo pode envenenar o aquário inteiro. Aclimate com calma, transfira o peixe num pote em vez de tirá-lo da água com a rede, deixe carvão ativado pronto e retire na hora um peixe morto. Mantenha um por aquário e escolha companheiros calmos, que não o belisquem nem avancem em toda refeição. Não combina com reefs com vermes tubícolas, camarões pequenos ou outros invertebrados ornamentais.",
+      "feeding": "Onívoro que come devagar e com atenção. Ofereça mysis descongelado, marisco, mexilhão, lula e camarão picados, congelados variados, ração que afunda e um pouco de nori, em pequenas refeições duas ou três vezes ao dia, num lugar onde ele chegue antes dos peixes mais rápidos. O peixe recém-chegado pode precisar de artêmia viva ou enriquecida no começo. Muitos aprendem a comer na pinça ou na mão.",
+      "behaviour": "Pacífico e sem pressa, ignora peixes de outras famílias, mas não tolera outro longhorn cowfish, e a toxina torna qualquer briga perigosa para o aquário todo. A maioria não mexe nos corais duros, mas belisca vermes tubícolas, esponjas, pequenos crustáceos e outros invertebrados, e alguns mordiscam corais moles. Não se reproduz em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

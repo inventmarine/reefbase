@@ -1,0 +1,99 @@
+{
+  "id": "nerita-polita",
+  "profile": "curated",
+  "scientific_name": "Nerita polita",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Neritidae",
+  "other_names": [
+    {
+      "name": "Nerite Algae Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Nerite Turbo Snail",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Kupe'e",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 600671,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Cycloneritida",
+    "genus": "Nerita"
+  },
+  "group": "invertebrate",
+  "subgroup": "snail",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing",
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "foods": [
+        "algae",
+        "nori"
+      ]
+    },
+    "max_size_cm": 4,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "algae_grazer"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Polished Nerite"
+      ],
+      "summary": "Smooth-shelled Indo-Pacific nerite that grazes algae on rock and glass. Hardy and reef safe, but it may climb out of the water.",
+      "description": "In Hawaii this snail is called kupe'e: its shells are strung into wrist and ankle adornments worn for hula, and the animal is also eaten. It is a shore snail of the tropical Indo-Pacific, from the Red Sea and East Africa to Hawaii, living in the intertidal zone where it buries itself in sand at the foot of rocks and comes out to feed when the tide falls. In the aquarium it grazes film algae, diatoms and soft hair algae from rock and glass and does not touch corals. Because it is used to leaving the water at low tide, it sometimes climbs above the waterline. It is commonly confused with other Nerita species sold simply as nerite snails, and the trade name nerite turbo snail mixes it up with Turbo snails.",
+      "care": "Easy in a stable reef of at least 40 litres with algae on the rock and some sand to bury in. All specimens sold are wild-collected. Drip-acclimate it slowly and never use copper. Keep a lid or a gap-free cover, because it can crawl out of the tank and dry out. The usual cause of death is starvation once the algae is gone, so supplement in a clean tank.",
+      "feeding": "Grazes algae film, diatoms and soft hair algae. When the algae runs low, add nori or a vegetable-based tablet.",
+      "behaviour": "Peaceful and coral safe. It often buries itself in the sand by day and grazes on the rock later. Like other nerites it may leave small white egg capsules on rock and glass, but the young are not raised in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Nerita polita"
+      ],
+      "summary": "Nerita de concha lisa do Indo-Pacífico que pasta algas na rocha e no vidro. Resistente e segura para recife, mas pode sair da água.",
+      "description": "No Havaí este caramujo se chama kupe'e: suas conchas viram enfeites de pulso e tornozelo usados no hula, e o animal também é comido. É um caramujo de praia do Indo-Pacífico tropical, do Mar Vermelho e da África Oriental até o Havaí, que vive na zona entremarés, enterrando-se na areia ao pé das rochas e saindo para comer quando a maré baixa. No aquário pasta película de algas, diatomáceas e algas cabelo macias da rocha e do vidro e não mexe nos corais. Como está acostumada a sair da água na maré baixa, às vezes sobe acima da linha d'água. É confundida com outras espécies de Nerita vendidas só como \"nerita\", e o nome comercial \"nerite turbo\" a mistura com os caramujos Turbo.",
+      "care": "Fácil num recife estável de pelo menos 40 litros, com algas na rocha e um pouco de areia para se enterrar. Todos os exemplares vendidos são coletados na natureza. Aclimate devagar por gotejamento e nunca use cobre. Use tampa ou cobertura sem frestas, porque ela pode sair do aquário e secar. A causa de morte mais comum é a fome quando a alga acaba, então complemente num aquário limpo.",
+      "feeding": "Pasta película de algas, diatomáceas e algas cabelo macias. Quando faltar alga, ofereça nori ou pastilha vegetal.",
+      "behaviour": "Pacífica e segura para corais. Muitas vezes fica enterrada na areia durante o dia e pasta na rocha depois. Como outras neritas, pode deixar pequenas cápsulas brancas de ovos na rocha e no vidro, mas os filhotes não são criados em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

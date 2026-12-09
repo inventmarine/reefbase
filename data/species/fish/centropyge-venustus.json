@@ -111,5 +111,25 @@
       "behaviour": "Reservado, principalmente nas primeiras semanas; passa boa parte do tempo nas tocas, muitas vezes de cabeça para baixo. É manso com peixes de outras famílias, mas não tolera outro da mesma espécie nem anjos parecidos. Forma casais na natureza e, como os outros Centropyge, nasce fêmea."
     }
   },
+  "media": [
+    {
+      "id": "centropyge-venustus-hero-01",
+      "role": "hero",
+      "file": "media/centropyge-venustus/hero-01-faf38e04.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Venustus Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo venustus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

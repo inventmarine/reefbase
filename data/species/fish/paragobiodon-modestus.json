@@ -82,6 +82,25 @@
       "behaviour": "Tímido e pacífico com outros peixes. Defende o seu coral contra outros góbios-de-coral, e um casal divide uma colônia. Não há registro de reprodução em cativeiro."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "paragobiodon-modestus-hero-01",
+      "role": "hero",
+      "file": "media/paragobiodon-modestus/hero-01-a58b82c0.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Warthead Goby swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Warthead Goby nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }

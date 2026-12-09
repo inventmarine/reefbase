@@ -1,0 +1,93 @@
+{
+  "id": "psuedaxinella-lunaecharta",
+  "profile": "curated",
+  "scientific_name": "Dragmacidon lunaecharta",
+  "authority": "(Ridley & Dendy, 1886)",
+  "rank": "species",
+  "family": "Axinellidae",
+  "synonyms": [
+    "Psuedaxinella lunaecharta"
+  ],
+  "other_names": [
+    {
+      "name": "Pseudaxinella lunaecharta",
+      "kind": "former"
+    },
+    {
+      "name": "Psuedaxinella lunaecharta",
+      "kind": "misspelling"
+    }
+  ],
+  "worms_aphia_id": 165552,
+  "taxonomy": {
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Axinellida",
+    "genus": "Dragmacidon"
+  },
+  "group": "invertebrate",
+  "subgroup": "sponge",
+  "native_range": [
+    "caribbean",
+    "western_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "target_feed"
+      ]
+    },
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    }
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Red Ball Sponge"
+      ],
+      "summary": "Red to orange Caribbean sponge that forms rounded lumps on rock. Harmless to tankmates, but it rarely survives long in aquariums.",
+      "description": "For a long time this sponge was listed as Pseudaxinella lunaecharta, the name under which it is still sold, often misspelt; WoRMS now places it in Dragmacidon. It grows on Caribbean and western Atlantic reefs as rounded or lobed masses. A sponge like this pumps many times its own volume of water each day through a maze of internal canals, feeding on bacteria and dissolved organic matter that few other animals can use. That makes it an attractive, colourful filter feeder for a reef, but also explains why it starves in most tanks. It is easily confused with other red and orange encrusting or ball-shaped sponges sold under similar names.",
+      "care": "Only for experts with a mature, well-stocked reef. Every specimen is wild-collected. Most die within months because the tank does not supply enough of the fine food they need. Never take it out of the water: air that enters the canals stays trapped and kills the surrounding tissue. Move and mount it under water, and if air does get in, turn it under water until the bubbles stop. Give it a shaded spot with a strong but indirect current and keep algae and detritus from settling on it. Cut away dead, grey or smelly parts, because a decaying sponge pollutes the water. Keep it away from angelfish and other sponge eaters.",
+      "feeding": "Takes bacteria, dissolved organics and very fine particles from the water it pumps. Regular doses of phytoplankton or other fine filter-feeder food help, alongside a mature tank with plenty of live rock; it cannot use larger foods.",
+      "behaviour": "Sessile and harmless to corals, fish and other invertebrates. Stinging corals placed too close can damage it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dragmacidon lunaecharta"
+      ],
+      "summary": "Esponja caribenha vermelha a laranja que forma massas arredondadas sobre a rocha. Inofensiva, mas raramente sobrevive muito tempo no aquário.",
+      "description": "Por muito tempo esta esponja foi listada como Pseudaxinella lunaecharta, nome com que ainda é vendida, muitas vezes com erro de grafia; o WoRMS hoje a coloca no gênero Dragmacidon. Cresce em recifes do Caribe e do Atlântico ocidental como massas arredondadas ou lobadas. Uma esponja assim bombeia por dia muitas vezes o próprio volume de água por um labirinto de canais internos, alimentando-se de bactérias e matéria orgânica dissolvida que poucos outros animais aproveitam. Isso a torna um filtrador colorido e atraente para o aquário de recife, mas também explica por que passa fome na maioria dos aquários. É facilmente confundida com outras esponjas vermelhas e laranja, incrustantes ou em bola, vendidas com nomes parecidos.",
+      "care": "Só para especialistas, com aquário marinho maduro e bem povoado. Todos os exemplares são coletados na natureza. A maioria morre em poucos meses porque o aquário não fornece alimento fino suficiente. Nunca a tire da água: o ar que entra nos canais fica preso e mata o tecido ao redor. Mude de lugar e fixe sempre embaixo da água, e se entrar ar, gire a esponja submersa até as bolhas pararem. Dê um local sombreado com corrente forte, mas indireta, e não deixe algas e detritos se acumularem sobre ela. Corte as partes mortas, cinza ou com cheiro, porque esponja em decomposição polui a água. Mantenha longe de peixes-anjo e outros comedores de esponja.",
+      "feeding": "Retira bactérias, matéria orgânica dissolvida e partículas muito finas da água que bombeia. Doses regulares de fitoplâncton ou outro alimento fino para filtradores ajudam, junto com um aquário maduro com bastante rocha viva; não aproveita alimentos maiores.",
+      "behaviour": "Séssil e inofensiva para corais, peixes e outros invertebrados. Corais urticantes colocados muito perto podem danificá-la."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "protula-bispiralis",
+  "profile": "curated",
+  "scientific_name": "Protula bispiralis",
+  "authority": "(Savigny, 1822)",
+  "rank": "species",
+  "family": "Serpulidae",
+  "other_names": [
+    {
+      "name": "Hard Tube Coco Worm",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Hard Tube Feather Duster",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Protula Tubeworm",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Hard Tubeworm",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Protula",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 209958,
+  "taxonomy": {
+    "phylum": "Annelida",
+    "class": "Polychaeta",
+    "order": "Sabellida",
+    "genus": "Protula"
+  },
+  "group": "invertebrate",
+  "subgroup": "worm",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": "low",
+    "flow": "moderate"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Coco Worm"
+      ],
+      "summary": "Indo-Pacific tube worm with a calcareous tube and a large double-spiral crown. Peaceful, but most slowly starve in aquariums.",
+      "description": "The coco worm belongs to the serpulids, the family of Christmas tree worms, and like them it builds a hard tube of calcium carbonate rather than the soft parchment tube of a feather duster. Unlike the Christmas tree worms, Protula has no operculum, the lid that most serpulids use to plug the tube when they withdraw. Young worms open a crown of two simple fans; in older worms each half grows into a spiral, which is where the name bispiralis comes from. It lives in crevices and rubble on reefs from the Red Sea across the Indian Ocean to the western Pacific. In the trade it is often confused with the soft-tube Sabellastarte feather dusters.",
+      "care": "For experienced keepers only: many specimens decline over months even in good reef tanks. Every specimen is wild-collected. Losses are usually caused by starvation, often noticed late because the worm keeps opening its crown while it shrinks. Keep it in a mature tank with stable calcium and alkalinity, which the worm needs to extend its tube, and low, stable nutrients. Place the tube on rubble or wedged in rock low in the tank, in moderate indirect flow, and never pull the tube from a crevice: the worm inside can be torn. It does not tolerate copper or poor water quality. Keep it away from angelfish, butterflyfish and other fish that pick at worms. Several can share a tank if there is food for all.",
+      "feeding": "Filters fine particles: phytoplankton, bacteria and very small zooplankton. Add live or bottled phytoplankton and fine filter-feeder foods every day, near the crown with the pumps turned down for a few minutes.",
+      "behaviour": "Peaceful and harmless to corals, fish and other invertebrates. It withdraws into the tube in an instant when a shadow passes and reappears after a few minutes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Protula bispiralis"
+      ],
+      "summary": "Verme de tubo calcário do Indo-Pacífico, com penacho grande em dupla espiral. Pacífico, mas a maioria morre de fome aos poucos no aquário.",
+      "description": "A Protula pertence aos serpulídeos, a família dos vermes-árvore-de-natal, e como eles constrói um tubo duro de carbonato de cálcio, e não o tubo mole de pergaminho de um espanador. Ao contrário dos vermes-árvore-de-natal, a Protula não tem opérculo, a tampa que a maioria dos serpulídeos usa para fechar o tubo ao se recolher. Os jovens abrem um penacho de dois leques simples; nos adultos cada metade cresce em espiral, daí o nome bispiralis. Vive em fendas e cascalho de recifes do Mar Vermelho, passando pelo Oceano Índico, até o Pacífico ocidental. No comércio é confundida com os espanadores de tubo mole do gênero Sabellastarte.",
+      "care": "Só para aquaristas experientes: muitos exemplares definham ao longo de meses, mesmo em bons aquários de recife. Todos são coletados na natureza. A causa mais comum de perda é a fome, muitas vezes percebida tarde, porque o verme continua abrindo o penacho enquanto encolhe. Mantenha num aquário maduro, com cálcio e alcalinidade estáveis, de que o verme precisa para aumentar o tubo, e nutrientes baixos e estáveis. Coloque o tubo sobre cascalho ou encaixado na rocha na parte baixa do aquário, com circulação moderada e indireta, e nunca puxe o tubo de dentro de uma fenda: o verme pode se romper. Não tolera cobre nem água de má qualidade. Mantenha longe de peixes-anjo, peixes-borboleta e outros peixes que beliscam vermes. Vários podem dividir o aquário se houver alimento para todos.",
+      "feeding": "Filtra partículas finas: fitoplâncton, bactérias e zooplâncton bem pequeno. Ofereça fitoplâncton vivo ou engarrafado e alimentos finos para filtradores todos os dias, perto do penacho, com as bombas reduzidas por alguns minutos.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Recolhe-se no tubo num instante quando passa uma sombra e reaparece depois de alguns minutos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

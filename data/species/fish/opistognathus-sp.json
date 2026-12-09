@@ -1,0 +1,97 @@
+{
+  "id": "opistognathus-sp",
+  "profile": "curated",
+  "scientific_name": "Opistognathus sp.",
+  "authority": "Cuvier, 1816",
+  "rank": "genus",
+  "family": "Opistognathidae",
+  "worms_aphia_id": 159746,
+  "other_names": [
+    {
+      "name": "Chinstrap Jawfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Opistognathus"
+  },
+  "group": "fish",
+  "subgroup": "jawfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "south_china_sea",
+    "eastern_pacific",
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "yes",
+    "features": [
+      "deep_sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore",
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "copepods",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "burrower",
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Jawfishes"
+      ],
+      "summary": "The jawfishes: burrow-building plankton pickers of sand and rubble bottoms. Reef safe, they need deep mixed sand and a tight lid.",
+      "description": "Opistognathus is the largest jawfish genus, with 93 accepted species in WoRMS, found in warm seas of the Indian Ocean, the Indo-Pacific, the eastern Pacific and the western Atlantic, from Florida and the Caribbean to Brazil. Every species digs its own burrow in sand and rubble, shores up the walls with stones and shell carried in its large mouth, and spends the day hovering at or above the entrance, snatching plankton and small bottom animals and retreating tail first when threatened. Males brood the eggs in their mouths. Many species are still undescribed and are sold under trade names: the chinstrap jawfish, an undescribed Opistognathus from the western Pacific, is one of them. Species kept in aquariums include the yellowhead jawfish of the Caribbean, the dusky jawfish, the bluespotted jawfish of the Gulf of California and the gold-specs jawfish.",
+      "care": "The small species suit a mature tank of at least 120 litres with open floor; the large ones, such as the Darwin jawfish, need much more. All need a sand bed of 8 to 10 cm or more mixed with rubble and shell, and rockwork set on the glass before the sand. Nearly every jawfish sold is wild-collected. The commonest loss is a jump, so the lid must be tight with no gaps. Keep one per tank, or a pair; a few species can live in groups when the sand area is large.",
+      "feeding": "Plankton pickers and small predators that feed from the burrow entrance. Offer frozen mysis, brine shrimp, copepods, mixed frozen foods and small pellets several times a day, and let the food drift past the burrow so shy fish eat.",
+      "behaviour": "Peaceful with most fish, corals and invertebrates, though larger species eat small shrimp. They defend the area around the burrow, mainly against other jawfish and burrowing fish. Their digging moves sand onto frags placed on the bottom."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixes-mandíbula"
+      ],
+      "summary": "Os peixes-mandíbula: comedores de plâncton que constroem tocas em areia e cascalho. Seguros para reef, pedem areia funda e tampa bem fechada.",
+      "description": "Opistognathus é o maior gênero de peixes-mandíbula, com 93 espécies aceitas no WoRMS, presentes nos mares quentes do oceano Índico, do Indo-Pacífico, do Pacífico oriental e do Atlântico ocidental, da Flórida e do Caribe até o Brasil. Toda espécie cava a própria toca em areia e cascalho, reforça as paredes com pedras e conchas carregadas na boca grande e passa o dia parada na entrada ou logo acima dela, pegando plâncton e pequenos animais do fundo e voltando de ré quando ameaçada. Os machos incubam os ovos na boca. Muitas espécies ainda não foram descritas e são vendidas com nomes comerciais: o chinstrap jawfish, um Opistognathus não descrito do Pacífico ocidental, é uma delas. Entre as espécies mantidas em aquário estão o peixe-mandíbula cabeça-amarela do Caribe, o peixe-mandíbula escuro, o peixe-mandíbula de pintas azuis do golfo da Califórnia e o gold specs.",
+      "care": "As espécies pequenas vão bem num aquário maduro de pelo menos 120 litros com fundo livre; as grandes, como o peixe-mandíbula de Darwin, precisam de muito mais. Todas pedem substrato de 8 a 10 cm ou mais, misturado com cascalho e conchas, e rochas apoiadas no vidro antes da areia. Quase todos os peixes-mandíbula à venda são selvagens. A perda mais comum é o salto, então a tampa precisa ser bem ajustada, sem frestas. Mantenha um por aquário, ou um casal; algumas espécies vivem em grupo quando a área de areia é grande.",
+      "feeding": "Comedores de plâncton e pequenos predadores que se alimentam da entrada da toca. Ofereça mysis congelado, artêmia, copépodes, misturas congeladas e ração em grânulos pequenos várias vezes ao dia, deixando a comida passar perto da toca para que os tímidos comam.",
+      "behaviour": "Pacíficos com a maioria dos peixes, corais e invertebrados, embora as espécies maiores comam camarões pequenos. Defendem a área em volta da toca, principalmente contra outros peixes-mandíbula e peixes que cavam. A escavação joga areia sobre mudas colocadas no fundo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

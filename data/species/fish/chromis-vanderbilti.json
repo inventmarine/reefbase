@@ -91,5 +91,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. O grupo tem hierarquia, e os dominantes perseguem os outros, principalmente em aquário pequeno. Na desova formam casais; os ovos ficam grudados no fundo, e o macho os vigia e abana até a eclosão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-vanderbilti-hero-01",
+      "role": "hero",
+      "file": "media/chromis-vanderbilti/hero-01-3dc2e5cc.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Vanderbilt's chromis (Pycnochromis vanderbilti), yellow with rows of blue dots and a blue anal fin, in a reef aquarium",
+        "pt-BR": "Cromis-de-vanderbilt (Pycnochromis vanderbilti), amarelo com fileiras de pontos azuis e nadadeira anal azul, em um aquário marinho"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
