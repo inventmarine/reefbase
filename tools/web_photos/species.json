@@ -11403,6 +11403,16 @@
     "hilla"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "diademichthys-lineatus",
+   "base": "diademichthys lineatus urchin clingfish",
+   "colour_term": "diademichthys lineatus",
+   "match": [
+    "diademichthys lineatus",
+    "urchin clingfish"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
