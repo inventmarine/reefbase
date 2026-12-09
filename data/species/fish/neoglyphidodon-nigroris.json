@@ -103,5 +103,25 @@
       "behaviour": "Territorial, e cada vez mais com a idade. Persegue peixes menores para longe do seu trecho de rocha e se esconde nas fendas quando chegam peixes maiores. Na maioria dos aquários não tolera outra da mesma espécie. As fêmeas põem os ovos em fundo duro e os machos os guardam e ventilam até a eclosão."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "neoglyphidodon-nigroris-hero-01",
+      "role": "hero",
+      "file": "media/neoglyphidodon-nigroris/hero-01-7a29207a.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Black and Gold Chromis swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela nigroris nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

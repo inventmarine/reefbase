@@ -1,0 +1,125 @@
+{
+  "id": "siganus-guttatus",
+  "profile": "curated",
+  "scientific_name": "Siganus guttatus",
+  "authority": "(Bloch, 1787)",
+  "rank": "species",
+  "worms_aphia_id": 273913,
+  "family": "Siganidae",
+  "other_names": [
+    {
+      "name": "Yellow Blotch Rabbitfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Gold Spotted Rabbitfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Goldlined Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orange-spotted Spinefoot",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gold-saddle Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Golden Rabbitfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Siganus"
+  },
+  "group": "fish",
+  "subgroup": "rabbitfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "south_china_sea",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 800,
+    "lid_required": "recommended",
+    "features": [
+      "mature_tank",
+      "live_rock_grazing"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_lps"
+    ],
+    "diet": [
+      "herbivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "nori",
+        "algae",
+        "pellet",
+        "flake",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 30,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": true,
+    "behaviour": [
+      "schooling",
+      "algae_grazer",
+      "conspecific_aggressive"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Orange-spotted Rabbitfish"
+      ],
+      "summary": "Large schooling rabbitfish of mangrove coasts with venomous fin spines. It grows past 30 cm, so it needs a very large tank of 800 litres or more.",
+      "description": "An unusual rabbitfish in two ways: it seems to prefer brackish water, and unlike its relatives it is reported to be active at night, with spawning usually around midnight. Its young settle in seagrass beds near river mouths, and adults move in and out of rivers with the tide, schooling all their lives in groups of ten to fifteen over turbid inshore reefs among mangroves. That toughness has made it an important food fish in South-east Asia, where it is caught, sold fresh in markets and farmed. In aquariums it is a peaceful, hard-working algae grazer, but it is a big, active fish that belongs only in very large systems. It ranges from the Andaman Islands and Thailand through Malaysia, Indonesia, the Philippines, Vietnam and southern China to the Ryukyus and Palau; elsewhere the golden-lined rabbitfish, Siganus lineatus, takes its place, and the two are often confused. The goldspotted rabbitfish, Siganus punctatus, is another look-alike.",
+      "care": "Only for keepers with a very large fish-only or reef tank, at least 800 litres and well over 200 cm long. It reaches about 30 cm in captivity and more in the wild, and it is a schooling fish, so it is far from a typical reef inhabitant. Most aquarium specimens are wild-collected, but hatchery-bred fish are also sold; they are worth choosing, as they arrive eating prepared food. The thing that most often goes wrong is underestimating its size, followed by stings: the dorsal, pelvic and anal spines are venomous, so move it with a container and treat any sting with hot water and medical advice. Keep one in most home tanks; a group needs a public-aquarium-sized system. It copes with normal reef salinity. Quarantine it, and keep it well fed with algae so it leaves corals alone.",
+      "feeding": "An algae grazer with a big appetite. Offer nori or other marine seaweed every day and two or three meals of spirulina or seaweed-based pellets and flakes, with frozen herbivore blends as an extra. It eats almost anything offered and produces a heavy waste load.",
+      "behaviour": "Peaceful towards other fish, and its venomous spines mean even large predators tend to leave it alone. Several rabbitfish together may squabble in a tank that is too small. It pales and turns blotchy at night or when stressed, which is normal. It is bred in commercial hatcheries, but not in home aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-coelho-de-pintas-laranja"
+      ],
+      "summary": "Peixe-coelho grande de costas com manguezal, que vive em cardume e tem espinhos venenosos. Passa dos 30 cm e pede aquário muito grande, de 800 litros ou mais.",
+      "description": "Um peixe-coelho incomum em dois pontos: parece preferir água salobra e, ao contrário dos parentes, é relatado como ativo à noite, com a desova geralmente por volta da meia-noite. Os filhotes se assentam em pradarias de capim-marinho perto da foz dos rios, e os adultos entram e saem dos rios com a maré, vivendo em cardumes de dez a quinze peixes a vida toda sobre recifes costeiros de água turva, entre manguezais. Essa resistência fez dele um peixe de consumo importante no Sudeste Asiático, onde é pescado, vendido fresco nos mercados e criado em cativeiro. No aquário é um pastador de algas pacífico e trabalhador, mas é um peixe grande e ativo, que só cabe em sistemas muito grandes. Ocorre das Ilhas Andamão e Tailândia, pela Malásia, Indonésia, Filipinas, Vietnã e sul da China, até as Ryukyu e Palau; fora dessa área o seu lugar é ocupado pelo peixe-coelho-de-linhas-douradas, Siganus lineatus, e os dois são confundidos com frequência. O peixe-coelho-de-pintas-douradas, Siganus punctatus, também é parecido.",
+      "care": "Só para quem tem um aquário muito grande, só de peixes ou reef, de pelo menos 800 litros e bem mais de 200 cm de comprimento. Chega a uns 30 cm em cativeiro e mais na natureza, e vive em cardume, então está longe de ser um morador típico de aquário reef. A maioria dos exemplares de aquário é selvagem, mas também há peixes criados em laboratório à venda; vale escolhê-los, porque já chegam comendo ração. O erro mais comum é subestimar o seu tamanho; depois vêm as ferroadas: os espinhos dorsais, pélvicos e anais são venenosos, então transfira-o com um pote e trate qualquer ferroada com água quente e atendimento médico. Na maioria dos aquários domésticos, mantenha só um; um grupo pede um sistema do porte de aquário público. Vive bem na salinidade normal de recife. Faça quarentena e mantenha-o bem alimentado com algas para que deixe os corais em paz.",
+      "feeding": "Pastador de algas com muito apetite. Ofereça nori ou outra alga marinha todos os dias e duas ou três refeições de ração em grânulos ou flocos à base de spirulina ou algas, com congelados para herbívoros como complemento. Come quase tudo o que recebe e gera muita carga orgânica.",
+      "behaviour": "Pacífico com outros peixes, e os espinhos venenosos fazem até predadores grandes o deixarem em paz. Vários peixes-coelho juntos podem brigar num aquário pequeno demais. Fica pálido e manchado à noite ou sob estresse, o que é normal. É reproduzido em laboratórios comerciais, mas não em aquários domésticos."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

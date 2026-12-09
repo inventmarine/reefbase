@@ -1,0 +1,89 @@
+{
+  "id": "colochirus-robustus",
+  "profile": "curated",
+  "scientific_name": "Colochirus robustus",
+  "authority": "Östergren, 1898",
+  "rank": "species",
+  "family": "Cucumariidae",
+  "other_names": [
+    {
+      "name": "Robust Sea Cucumber",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Pepino-do-mar-amarelo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 241806,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Dendrochirotida",
+    "genus": "Colochirus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 7,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Yellow Sea Cucumber"
+      ],
+      "summary": "Small yellow filter-feeding cucumber from the central Indo-Pacific. It needs strong flow and daily plankton, and can poison the tank if it dies.",
+      "description": "Cut one in half and both halves can survive: a study of sea cucumbers in Vietnam found that this species regrows a new front end and a new rear end, which most related cucumbers studied cannot do. It lives in shallow water in the central Indo-Pacific, including the Philippines and Indonesia, down to about 25 m, clinging to rock and reef where the current runs moderate to fast. There it spreads a ring of feathery tentacles to catch zooplankton and other drifting particles and wipes each tentacle clean in its mouth. Under poor conditions in tanks it has been seen splitting in two and throwing out its gut, so either is a sign of stress rather than good health. It is eaten and used in traditional medicine in East and Southeast Asia. It is often confused with the thorny sea cucumber, Colochirus quadrangularis.",
+      "care": "Only for experienced keepers who can feed plankton every day, in a mature reef of 150 litres or more with moderate to strong flow. Every specimen is wild-collected. The thing that most often goes wrong is slow starvation, seen as shrinking and the loss of feeding tentacles. Sea cucumbers carry toxins: cover every pump intake and overflow so it cannot be sucked in, and keep activated carbon ready. Drip-acclimate slowly and avoid copper and high nitrate. A small group can share a tank if there is enough food.",
+      "feeding": "Filters plankton and fine particles from the current. Feed phytoplankton and small zooplankton such as rotifers and copepods every day, targeted at its tentacles with the pumps turned down. Stirring the sand now and then puts extra particles into the water.",
+      "behaviour": "Peaceful and harmless to corals, fish and crustaceans. It settles where the flow suits it and stays there with its tentacles open. Fish that pick at feather dusters will also pick at its tentacles. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Pepino-do-mar-amarelo"
+      ],
+      "summary": "Pepino amarelo e pequeno do Indo-Pacífico central que filtra a água. Precisa de correnteza forte e plâncton diário, e pode envenenar o aquário se morrer.",
+      "description": "Se for cortado ao meio, as duas metades podem sobreviver: um estudo com pepinos-do-mar no Vietnã mostrou que esta espécie regenera uma nova parte da frente e uma nova parte de trás, algo que a maioria dos pepinos aparentados estudados não consegue. Vive em águas rasas do Indo-Pacífico central, incluindo Filipinas e Indonésia, até uns 25 m, agarrado a rochas e recifes onde a correnteza é de moderada a forte. Ali abre um anel de tentáculos plumosos para capturar zooplâncton e outras partículas em suspensão e limpa cada tentáculo na boca. Em aquários com condições ruins já foi visto se dividindo em dois e expelindo o intestino, então as duas coisas são sinal de estresse, e não de boa saúde. É consumido e usado na medicina tradicional no leste e sudeste da Ásia. É confundido com o pepino Colochirus quadrangularis.",
+      "care": "Só para aquaristas experientes que possam alimentar com plâncton todos os dias, num aquário de recife maduro de 150 litros ou mais, com fluxo de moderado a forte. Todos os exemplares são coletados na natureza. O problema mais comum é a fome lenta, que aparece como encolhimento e perda dos tentáculos. Pepinos-do-mar têm toxinas: proteja toda entrada de bomba e ralo para que ele não seja sugado e tenha carvão ativado à mão. Aclimate por gotejamento lento e evite cobre e nitrato alto. Um pequeno grupo pode dividir o aquário se houver comida suficiente.",
+      "feeding": "Filtra plâncton e partículas finas da correnteza. Ofereça fitoplâncton e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, direcionado aos tentáculos com as bombas desligadas. Revolver a areia de vez em quando coloca mais partículas na água.",
+      "behaviour": "Pacífico e inofensivo para corais, peixes e crustáceos. Fixa-se onde o fluxo o agrada e fica ali com os tentáculos abertos. Peixes que beliscam espanadores também beliscam os tentáculos dele. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

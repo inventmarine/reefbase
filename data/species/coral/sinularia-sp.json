@@ -1,0 +1,123 @@
+{
+  "id": "sinularia-sp",
+  "profile": "curated",
+  "scientific_name": "Sinularia sp.",
+  "authority": "May, 1898",
+  "rank": "genus",
+  "family": "Sinulariidae",
+  "worms_aphia_id": 205854,
+  "other_names": [
+    {
+      "name": "Sinularia Leather",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Couro dedo",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Octocorallia",
+    "order": "Malacalcyonacea",
+    "genus": "Sinularia"
+  },
+  "group": "coral",
+  "subgroup": "soft",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "green",
+    "cream"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food"
+      ]
+    },
+    "max_size_cm": 40,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 100,
+      "max": 250
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "leather",
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": true,
+      "spacing_cm": 15
+    },
+    "supplements": [
+      "iodine"
+    ],
+    "fluorescence": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Finger Leather",
+        "Sinularia"
+      ],
+      "summary": "Large genus of leather corals with finger-like or lobed branches. Hardy and easy; its chemistry can hold back stony corals, so run carbon.",
+      "description": "A soft coral that can help build reefs: some Sinularia cement the tiny calcite sclerites at the base of the colony into solid rock, so that the colony leaves a mass of reef material behind (Jeng et al., Coral Reefs, 2011). It is one of the largest soft-coral genera, with well over a hundred species, and it is common on shallow reefs from the Red Sea across the Indo-Pacific. Its species are separated by their sclerites, so aquarium colonies are sold under the genus or trade names. Like other leather corals, it uses chemistry to hold its space: experiments showed that soft corals of this kind can damage stony corals nearby without touching them (Sammarco et al., Coral Reefs, 1983). The spaghetti finger leather, long sold as Sinularia flexibilis, is now placed in the genus Sclerophytum by WoRMS. It is confused with Lobophytum, Cladiella and Sclerophytum.",
+      "care": "A good first soft coral for a reef tank of 100 litres or more, and aquacultured frags are widely available. Moderate to high light, around 100 to 250 PAR, and moderate to strong flow suit it; the branches extend best in moderate light. Its compounds can stunt stony corals, so leave 15 cm of space, run activated carbon and change water regularly. The common mistake is letting a large colony dominate a small mixed reef, where the stony corals pay for its chemistry.",
+      "feeding": "It lives mainly from light and needs no target feeding. Fine particulate coral foods are optional.",
+      "behaviour": "Semi-aggressive through chemistry only; it has no sweeper tentacles. Colonies close up for a day or two now and then, especially after a move. It is propagated by cutting off a branch and attaching it to rock or rubble, where it fixes itself within a few weeks.",
+      "colour": "Tan, brown, cream or green branches with white, cream or gold polyps; fluorescent green forms are sold."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Couro dedo",
+        "Sinularia"
+      ],
+      "summary": "Grande gênero de corais couro com ramos em forma de dedo ou lóbulos. Resistente e fácil; sua química pode atrasar os corais duros; use carvão.",
+      "description": "Um coral mole que pode ajudar a construir recifes: algumas Sinularia cimentam os minúsculos escleritos de calcita da base da colônia em rocha sólida, deixando para trás uma massa de material de recife (Jeng et al., Coral Reefs, 2011). É um dos maiores gêneros de corais moles, com bem mais de cem espécies, comum em recifes rasos do Mar Vermelho a todo o Indo-Pacífico. As espécies se distinguem pelos escleritos, por isso as colônias de aquário são vendidas pelo nome do gênero ou por nomes comerciais. Como outros corais couro, defende seu espaço com química: experimentos mostraram que corais moles desse tipo podem ferir corais duros próximos sem tocá-los (Sammarco et al., Coral Reefs, 1983). O couro dedo espaguete, vendido há muito tempo como Sinularia flexibilis, hoje fica no gênero Sclerophytum no WoRMS. É confundido com Lobophytum, Cladiella e Sclerophytum.",
+      "care": "Um bom primeiro coral mole para um aquário de recife a partir de 100 litros, e há muitos frags de aquicultura. Iluminação de moderada a forte, entre 100 e 250 de PAR, e fluxo de moderado a forte são o ideal; os ramos se abrem melhor com luz moderada. Os compostos que libera podem atrasar os corais duros, então deixe 15 cm de espaço, use carvão ativado e faça trocas parciais regulares. O erro comum é deixar uma colônia grande dominar um aquário misto pequeno, onde os corais duros pagam pela química dela.",
+      "feeding": "Vive principalmente da luz e não precisa de alimentação alvo. Rações finas para corais são opcionais.",
+      "behaviour": "Semiagressivo só pela química; não tem tentáculos varredores. De vez em quando a colônia fica fechada por um ou dois dias, principalmente depois de mudar de lugar. É propagado cortando um ramo e prendendo-o numa rocha ou cascalho, onde se fixa em poucas semanas.",
+      "colour": "Ramos bege, marrons, creme ou verdes com pólipos brancos, creme ou dourados; há formas verdes fluorescentes à venda."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

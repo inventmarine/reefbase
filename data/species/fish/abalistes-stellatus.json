@@ -1,0 +1,101 @@
+{
+  "id": "abalistes-stellatus",
+  "profile": "curated",
+  "scientific_name": "Abalistes stellatus",
+  "authority": "(Anonymous, 1798)",
+  "worms_aphia_id": 219873,
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Starry Trigger",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Abalistes"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1500,
+    "lid_required": "recommended",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 45,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Starry Triggerfish"
+      ],
+      "summary": "Large, open-water triggerfish of sandy coastal bottoms, rarely seen in the trade. It needs a very large tank with long swimming space.",
+      "description": "Unlike most triggerfish, it is not a reef dweller at heart. Its home is the sand and mud of coastal waters between the Red Sea and Fiji, often near sponge and algae beds rather than coral, and adults on deep coastal slopes are usually seen swimming well above the bottom. Juveniles live in sheltered bays and estuaries around rubble and debris on open bottoms. It feeds on bottom-living animals. Across its range it is fished for food and sold fresh or dried and salted, and it reaches the aquarium trade only now and then. Pairs form to breed. For keepers it is a curiosity: an active swimmer that needs much more open space than rock.",
+      "care": "Only for keepers with a very large fish-only system, at least 1500 litres with a long open swimming area and a sand bed. Every fish sold is wild-collected, and it is rarely offered. What most often goes wrong is the tank: an active fish of this size crammed into a rockwork tank becomes stressed and aggressive. Keep one per tank, with large tankmates. Shrimp, crabs, snails, clams and small fish are food. Like other triggerfish it can bite keepers.",
+      "feeding": "Feed meaty foods such as shell-on shrimp, clams, mussels, squid, krill and marine pellets, once or twice a day for adults and more often for juveniles. Most take prepared foods readily once settled.",
+      "behaviour": "Solitary in the aquarium and aggressive to other triggerfish. It spends more time in open water than most triggers,. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Starry trigger"
+      ],
+      "summary": "Peixe-porco grande de águas abertas sobre fundos de areia costeiros, raro no comércio. Precisa de aquário muito grande com espaço longo para nadar.",
+      "description": "Ao contrário da maioria dos peixes-porco, não é um morador típico do recife. Vive sobre areia e lama em águas costeiras do Indo-Pacífico ocidental, do Mar Vermelho a Fiji, muitas vezes perto de bancos de esponjas e algas em vez de coral, e os adultos em encostas costeiras profundas costumam nadar bem acima do fundo. Os jovens vivem em baías abrigadas e estuários, junto a cascalho e detritos em fundos abertos. Alimenta-se de animais que vivem no fundo. Em toda a sua área é pescado para consumo e vendido fresco ou seco e salgado, e só de vez em quando chega ao comércio de aquário. Forma casais para se reproduzir. Para o aquarista é uma curiosidade: um nadador ativo que precisa de muito mais espaço livre do que rocha.",
+      "care": "Só para quem tem um sistema muito grande só de peixes, de pelo menos 1500 litros, com uma longa área livre para nadar e fundo de areia. Todos os exemplares vendidos são selvagens, e ele raramente é oferecido. O erro mais comum é o aquário: um peixe ativo desse tamanho espremido num aquário cheio de rocha fica estressado e agressivo. Mantenha um por aquário, com companheiros grandes. Camarões, caranguejos, caramujos, tridacnas e peixes pequenos viram comida. Como outros peixes-porco, pode morder quem cuida dele.",
+      "feeding": "Ofereça alimentos carnosos como camarão com casca, mariscos, mexilhões, lula, krill e ração marinha, uma ou duas vezes ao dia para adultos e com mais frequência para jovens. A maioria aceita alimento preparado sem problema depois de adaptada.",
+      "behaviour": "Solitário no aquário e agressivo com outros peixes-porco. Passa mais tempo em água aberta que a maioria dos triggers. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
