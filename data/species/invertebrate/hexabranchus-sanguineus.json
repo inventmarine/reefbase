@@ -1,0 +1,81 @@
+{
+  "id": "hexabranchus-sanguineus",
+  "profile": "curated",
+  "scientific_name": "Hexabranchus sanguineus",
+  "authority": "(Rüppell & Leuckart, 1830)",
+  "rank": "species",
+  "family": "Hexabranchidae",
+  "other_names": [
+    {
+      "name": "Spanish Dancer Nudibranch",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 220381,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Nudibranchia",
+    "genus": "Hexabranchus"
+  },
+  "group": "invertebrate",
+  "subgroup": "nudibranch_slug",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1000,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 25,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Spanish Dancer"
+      ],
+      "summary": "Large Indo-Pacific nudibranch that swims by rippling its mantle. It eats only sponges and starves in reef tanks; best left in the sea.",
+      "description": "Its name comes from the way it escapes danger: it unfurls the edges of its mantle and swims off in slow, rippling undulations that recall the skirt of a flamenco dancer. It is one of the largest nudibranchs, hiding in crevices by day and crawling out late at night on rocky and coral reefs rich in sponges, from the Red Sea and East Africa to French Polynesia. It feeds on sponges and turns chemicals from them into a defence for itself and for its spiral egg ribbons. Emperor shrimp often ride on its back. A 2023 study showed that the name Hexabranchus sanguineus had been used for at least five different species, so its true range is still being worked out.",
+      "care": "Not suited to home aquariums. It eats only certain sponges, which a reef tank cannot supply in quantity, so almost every specimen starves within weeks or months; it is best left on the reef. A keeper who still takes one on needs a very large, mature system of 1,000 litres or more with abundant sponge growth, and every specimen is wild-collected. When stressed or dying it can release toxins that may harm fish, so a dead one must be removed at once. Never use copper. One per tank.",
+      "feeding": "Eats sponges, especially of the family Halichondriidae. It does not accept prepared food, and no practical substitute is known.",
+      "behaviour": "Peaceful toward corals and fish, and active mostly at night. It is a hermaphrodite but needs a partner to mate. In the wild the emperor shrimp, Periclimenes imperator, often lives on it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dançarina-espanhola"
+      ],
+      "summary": "Nudibrânquio grande do Indo-Pacífico que nada ondulando o manto. Come só esponjas e morre de fome no aquário; o melhor é deixá-lo no mar.",
+      "description": "O nome vem do jeito como foge do perigo: ele desenrola as bordas do manto e sai nadando em ondulações lentas que lembram a saia de uma dançarina de flamenco. É um dos maiores nudibrânquios, escondido em fendas durante o dia e saindo tarde da noite em recifes rochosos e de coral ricos em esponjas, do mar Vermelho e da África Oriental à Polinésia Francesa. Alimenta-se de esponjas e transforma substâncias delas numa defesa química para si e para suas fitas de ovos em espiral. Camarões-imperador muitas vezes viajam nas suas costas. Um estudo de 2023 mostrou que o nome Hexabranchus sanguineus vinha sendo usado para pelo menos cinco espécies diferentes, por isso a distribuição real ainda está sendo esclarecida.",
+      "care": "Não é adequado para aquários domésticos. Come só certas esponjas, que um aquário de recife não consegue fornecer em quantidade, então quase todos os exemplares morrem de fome em semanas ou meses; o melhor lugar para ele é o recife. Quem ainda assim quiser mantê-lo precisa de um sistema muito grande e maduro, de 1.000 litros ou mais, com muitas esponjas, e todos os exemplares são coletados na natureza. Sob estresse ou ao morrer pode liberar toxinas que fazem mal aos peixes, por isso um animal morto deve ser retirado na hora. Nunca use cobre. Um por aquário.",
+      "feeding": "Come esponjas, principalmente da família Halichondriidae. Não aceita ração e não se conhece substituto prático.",
+      "behaviour": "Pacífico com corais e peixes, ativo sobretudo à noite. É hermafrodita, mas precisa de um parceiro para acasalar. Na natureza o camarão-imperador, Periclimenes imperator, vive muitas vezes sobre ele."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

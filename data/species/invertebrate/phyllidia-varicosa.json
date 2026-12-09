@@ -1,0 +1,83 @@
+{
+  "id": "phyllidia-varicosa",
+  "profile": "curated",
+  "scientific_name": "Phyllidia varicosa",
+  "authority": "Lamarck, 1801",
+  "rank": "species",
+  "family": "Phyllidiidae",
+  "other_names": [
+    {
+      "name": "Varicose Wart Slug",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Varicose Phyllidia",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 212835,
+  "taxonomy": {
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Nudibranchia",
+    "genus": "Phyllidia"
+  },
+  "group": "invertebrate",
+  "subgroup": "nudibranch_slug",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Warty Nudibranch"
+      ],
+      "summary": "Indo-Pacific nudibranch that eats sponges and keeps their toxins in its skin. Harmless to corals, but it starves in reef tanks.",
+      "description": "Its skin holds chemical defences taken from the sponges it eats, and its warning colours are copied by the young of a sea cucumber, Pearsonothuria graeffei, which gain protection by looking like this toxic slug. Phyllidia nudibranchs carry their gills hidden under the edge of the mantle rather than in a tuft on the back, and they have no rasping tongue, digesting sponge tissue instead. This species lives on reefs across the Indo-West Pacific, from the Red Sea to the central Pacific, and wild animals reach at least 11.5 cm. Several other Phyllidia and related nudibranchs look much alike and are easily mistaken for it.",
+      "care": "Not suited to home aquariums: it feeds only on particular sponges, so it slowly starves in nearly every tank, and it is best left on the reef. All specimens are wild-collected. A keeper who still takes one on needs a mature system of 75 litres or more with plenty of live sponge growth, and never copper. A dead nudibranch fouls the water quickly, so remove one at once. One per tank.",
+      "feeding": "Eats sponges and does not accept prepared food or any known substitute. Watch it closely: a nudibranch that shrinks is starving.",
+      "behaviour": "Peaceful and slow; it does not harm corals, fish or other invertebrates. It is a hermaphrodite but needs a partner to breed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Phyllidia varicosa"
+      ],
+      "summary": "Nudibrânquio do Indo-Pacífico que come esponjas e guarda as toxinas delas na pele. Inofensivo para corais, mas morre de fome no aquário.",
+      "description": "A pele guarda defesas químicas tiradas das esponjas que ele come, e as cores de advertência são imitadas pelos jovens de um pepino-do-mar, Pearsonothuria graeffei, que ganham proteção ao se parecer com esta lesma tóxica. Os nudibrânquios Phyllidia têm as brânquias escondidas sob a borda do manto, e não num tufo nas costas, e não têm a língua raspadora, digerindo o tecido das esponjas. Esta espécie vive em recifes de todo o Indo-Pacífico Ocidental, do mar Vermelho ao Pacífico central, e animais selvagens chegam a pelo menos 11,5 cm. Vários outros Phyllidia e nudibrânquios aparentados são muito parecidos e fáceis de confundir com ele.",
+      "care": "Não é adequado para aquários domésticos: come só certas esponjas, então morre de fome aos poucos em quase todo aquário, e o melhor lugar para ele é o recife. Todos os exemplares são coletados na natureza. Quem ainda assim quiser mantê-lo precisa de um sistema maduro de 75 litros ou mais, com muitas esponjas vivas, e nunca de cobre. Um nudibrânquio morto suja a água rapidamente, então retire-o na hora. Um por aquário.",
+      "feeding": "Come esponjas e não aceita ração nem qualquer substituto conhecido. Observe-o de perto: um nudibrânquio que encolhe está passando fome.",
+      "behaviour": "Pacífico e lento; não faz mal a corais, peixes ou outros invertebrados. É hermafrodita, mas precisa de um parceiro para se reproduzir."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

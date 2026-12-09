@@ -1,0 +1,129 @@
+{
+  "id": "rhodactis-indosinensis",
+  "profile": "curated",
+  "scientific_name": "Rhodactis indosinensis",
+  "authority": "Carlgren, 1943",
+  "rank": "species",
+  "family": "Discosomidae",
+  "worms_aphia_id": 290981,
+  "other_names": [
+    {
+      "name": "Hairy Mushroom Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Green Hairy Mushroom",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Fluffy Rhodactis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Rhodactis hairy",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Corallimorpharia",
+    "genus": "Rhodactis"
+  },
+  "group": "coral",
+  "subgroup": "mushroom",
+  "native_range": [
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "purple",
+    "tan"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 40
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_mysis",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 10,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "growth_rate": "moderate",
+    "growth_form": [
+      "colonial_polyps"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Hairy Mushroom"
+      ],
+      "summary": "Rhodactis mushroom whose disc is covered in fine tentacles. Hardy and fast to multiply, and clownfish sometimes adopt it in place of an anemone.",
+      "description": "A mushroom coral that clownfish sometimes adopt as a host, a role usually taken by anemones, which makes it a stay-put alternative for keepers who do not want an anemone wandering into a pump. Carlgren described the species in 1943 in his work on East Asian corallimorphs, and WoRMS records it from the Central Indo-Pacific and Japan. Hobbyists value it for its texture and for being hardy and quick to multiply. Like all corallimorphs it builds no skeleton, though its internal anatomy is that of a stony coral. Symbiotic algae (zooxanthellae) in its tissue supply part of its food, and it also catches plankton. It is commonly confused with other Rhodactis mushrooms, such as the bullseye mushroom Rhodactis inchoata, and with Ricordea yuma.",
+      "care": "A good beginner coral for a tank of 40 litres or more. Wild colonies are sold, and hobbyists propagate it widely. Low to moderate light, about 50 to 150 PAR, and low to moderate flow suit it; under strong light or flow it stays shrunken. Place it low on the rock or on the sand, about 10 cm from other corals. The most common problem is its own success: in a tank it likes, it multiplies until it crowds other corals, so give it an area of its own that it can fill.",
+      "feeding": "Its symbiotic algae supply part of its needs, and it also catches plankton and small pieces of food. A little mysis or fine coral food placed on the disc every week or two helps it grow and colour up.",
+      "behaviour": "Semi-aggressive towards corals: its tentacles sting what they touch, and a spreading group can overgrow neighbours. It is harmless to fish, and clownfish may host in it. It reproduces by splitting and by small pieces of the foot or disc edge that grow into new polyps within a few months.",
+      "colour": "Disc covered in fine, hair-like tentacles, brown, tan, purple or green; metallic green forms fluoresce under blue light."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cogumelo hairy"
+      ],
+      "summary": "Cogumelo Rhodactis com o disco coberto de tentáculos finos. Resistente e se multiplica rápido; palhaços às vezes o adotam no lugar de anêmona.",
+      "description": "Um cogumelo que os peixes-palhaço às vezes adotam como hospedeiro, papel que costuma ser das anêmonas, o que o torna uma alternativa que não sai andando até a bomba para quem não quer anêmona. Carlgren descreveu a espécie em 1943, no seu trabalho sobre corallimorpharia do leste da Ásia, e o WoRMS a registra no Indo-Pacífico central e no Japão. Os aquaristas gostam dela pela textura e por ser resistente e se multiplicar rápido. Como todo corallimorpharia, não forma esqueleto, embora a anatomia interna seja a de um coral duro. Algas simbiontes (zooxantelas) nos tecidos fornecem parte do alimento, e ele também captura plâncton. É confundido com outros cogumelos Rhodactis, como o cogumelo bullseye Rhodactis inchoata, e com a Ricordea yuma.",
+      "care": "Um bom coral para iniciantes, em aquários a partir de 40 litros. Há colônias da natureza à venda, e os aquaristas o propagam bastante. Luz de baixa a moderada, cerca de 50 a 150 de PAR, e fluxo de fraco a moderado são o ideal; com luz ou fluxo fortes ele fica encolhido. Coloque-o na parte baixa da rocha ou na areia, a uns 10 cm de outros corais. O problema mais comum é o próprio sucesso: num aquário de que gosta, ele se multiplica até apertar os outros corais, então reserve para ele uma área que possa ocupar.",
+      "feeding": "As algas simbiontes fornecem parte do que ele precisa, e ele também captura plâncton e pedacinhos de alimento. Um pouco de mysis ou alimento fino para corais sobre o disco a cada uma ou duas semanas ajuda no crescimento e na cor.",
+      "behaviour": "Semiagressivo com corais: os tentáculos queimam o que encostam, e um grupo em expansão pode cobrir os vizinhos. É inofensivo para peixes, e palhaços podem se hospedar nele. Reproduz-se por divisão e por pedacinhos do pé ou da borda do disco, que viram novos pólipos em poucos meses.",
+      "colour": "Disco coberto de tentáculos finos como pelos, marrom, bege, roxo ou verde; as formas verde-metálicas têm fluorescência sob luz azul."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

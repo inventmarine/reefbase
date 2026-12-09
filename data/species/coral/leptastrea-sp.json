@@ -1,0 +1,113 @@
+{
+  "id": "leptastrea-sp",
+  "profile": "curated",
+  "scientific_name": "Leptastrea sp.",
+  "authority": "Milne Edwards & Haime, 1849",
+  "rank": "genus",
+  "family": "Leptastreidae",
+  "worms_aphia_id": 204278,
+  "other_names": [],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Leptastrea"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "hawaii"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "orange",
+    "purple",
+    "brown"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 50
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "encrusting",
+      "massive"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Leptastrea"
+      ],
+      "summary": "Hardy encrusting stony coral with small, tightly packed polyps in contrasting colours. Suits a stable tank under low to moderate light.",
+      "description": "Leptastrea is a genus with a family to itself. For most of its history it was grouped with the brain corals in Faviidae, and shop descriptions still say so, but genetic work broke that family up, and in 2020 Leptastrea was given its own family, Leptastreidae. WoRMS currently accepts eight species. They are hard to tell apart even for specialists, and several are treated as species complexes, so aquarium pieces are sold under the genus name. In the wild Leptastrea forms low, flat or domed colonies on most kinds of reef, from the Red Sea and East Africa across the Indian Ocean and the Pacific as far as Hawaii. For reef keepers its appeal is a tough little coral that slowly covers rock with a carpet of small corallites, in a wide range of colour combinations, and that tolerates modest light. Most pieces in the trade are aquacultured frags cut from colonies grown in captivity. It is often mistaken for Cyphastrea, Favites and Plesiastrea.",
+      "care": "A good first stony coral for a stable reef tank of 50 litres or more. Aquacultured frags are the usual source and adapt well; wild colonies are also sold. Place it low or in the middle of the rockwork under low to moderate light, about 50 to 150 PAR, with moderate, indirect flow that keeps detritus off its surface. It encrusts outward, so mount it where it has room to spread, ideally on the rock itself rather than a plug. Some colonies extend short sweeper tentacles at night: leave about 10 cm to other corals. Keep calcium, alkalinity and magnesium stable. The most common mistake is moving a frag straight into strong light; raise the light over two to three weeks.",
+      "feeding": "Its symbiotic algae supply most of its energy, so it does well without target feeding. A small amount of fine particulate coral food or phytoplankton once or twice a week, with the pumps turned down, helps growth and colour.",
+      "behaviour": "Semi-aggressive in a mild way: by day the polyps stay small, and at night some colonies send out short sweeper tentacles. It grows slowly to moderately, adding corallites at the edge, and can be fragged by cutting the encrusting skin, though frags may take a while to recover.",
+      "colour": "Small angular corallites in two colours: green, yellow, cream or brown on a contrasting base, often orange or gold centres on green or purple."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Leptastrea"
+      ],
+      "summary": "Coral duro incrustante e resistente, com pólipos pequenos e juntos em cores contrastantes. Vai bem num aquário estável com luz baixa a moderada.",
+      "description": "Leptastrea é um gênero com uma família só para ele. Durante quase toda a sua história ficou junto dos corais cérebro em Faviidae, e muitas lojas ainda dizem isso, mas estudos genéticos desmontaram essa família, e em 2020 Leptastrea ganhou uma família própria, Leptastreidae. O WoRMS aceita hoje oito espécies. São difíceis de separar até para especialistas, e várias são tratadas como complexos de espécies, por isso os exemplares de aquário são vendidos pelo nome do gênero. Na natureza forma colônias baixas, planas ou em domo, em quase todo tipo de recife, do Mar Vermelho e da África Oriental, pelo Oceano Índico e pelo Pacífico, até o Havaí. No aquário marinho o atrativo é um coral pequeno e resistente que cobre a rocha devagar com um tapete de coralitos miúdos, em muitas combinações de cor, e que aceita luz modesta. A maior parte dos exemplares à venda são frags de cultivo. É confundido com Cyphastrea, Favites e Plesiastrea.",
+      "care": "Boa escolha como primeiro coral duro num aquário marinho estável a partir de 50 litros. Os frags de cultivo são a origem mais comum e se adaptam bem; colônias da natureza também aparecem. Coloque-o na parte baixa ou no meio da rocha, com luz baixa a moderada, entre 50 e 150 de PAR, e fluxo moderado e indireto, que não deixe detrito acumular. Ele incrusta para os lados, então fixe-o onde tenha espaço para crescer, de preferência direto na rocha e não no plug. Algumas colônias soltam tentáculos varredores curtos à noite: deixe uns 10 cm até outros corais. Mantenha cálcio, alcalinidade e magnésio estáveis. O erro mais comum é colocar o frag direto sob luz forte; aumente a luz aos poucos, em duas a três semanas.",
+      "feeding": "As algas simbiontes fornecem quase toda a energia, então não precisa de alimentação alvo. Um pouco de alimento fino para corais ou fitoplâncton uma ou duas vezes por semana, com as bombas reduzidas, ajuda no crescimento e na cor.",
+      "behaviour": "Semiagressivo de forma branda: de dia os pólipos ficam pequenos e à noite algumas colônias soltam tentáculos varredores curtos. Cresce devagar a moderadamente, formando coralitos novos na borda, e pode ser fragado cortando a camada incrustante, embora os frags às vezes demorem a se recuperar.",
+      "colour": "Coralitos pequenos e angulosos em duas cores: verde, amarelo, creme ou marrom sobre base contrastante, muitas vezes centro laranja ou dourado em verde ou roxo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

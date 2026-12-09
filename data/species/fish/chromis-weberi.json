@@ -88,5 +88,25 @@
       "behaviour": "Pacífico com outros peixes, corais e invertebrados. Os grupos têm uma hierarquia que se acentua com a idade. Na natureza forma casais para desovar, e o macho guarda e ventila os ovos no fundo. A criação em cativeiro não foi confirmada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-weberi-hero-01",
+      "role": "hero",
+      "file": "media/chromis-weberi/hero-01-662b9179.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Weber's chromis (Chromis weberi), olive-green with dark-tipped tail lobes, in a reef aquarium",
+        "pt-BR": "Cromis-de-weber (Chromis weberi), verde-oliva com pontas escuras na cauda, em um aquário marinho"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

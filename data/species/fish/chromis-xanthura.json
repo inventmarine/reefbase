@@ -79,5 +79,25 @@
       "behaviour": "Pacífico com corais, invertebrados e a maioria dos outros peixes. Com a própria espécie e com peixes de tamanho parecido pode ficar territorial ao amadurecer, por isso o grupo precisa de espaço e de rochas suficientes para quebrar a linha de visão. Os casais desovam ovos adesivos no fundo, que o macho vigia."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chromis-xanthura-hero-01",
+      "role": "hero",
+      "file": "media/chromis-xanthura/hero-01-e8c37d6b.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Paletail chromis (Chromis xanthura), dark scaled body with a white tail, in a reef aquarium",
+        "pt-BR": "Cromis de cauda clara (Chromis xanthura), corpo escuro escamado com cauda branca, em um aquário marinho"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }

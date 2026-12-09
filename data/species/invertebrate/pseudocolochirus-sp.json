@@ -1,0 +1,93 @@
+{
+  "id": "pseudocolochirus-sp",
+  "profile": "curated",
+  "scientific_name": "Pseudocolochirus sp.",
+  "authority": "Pearson, 1910",
+  "rank": "genus",
+  "family": "Cucumariidae",
+  "other_names": [
+    {
+      "name": "Sea Apple",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pepino Sea Apple",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "worms_aphia_id": 205176,
+  "taxonomy": {
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Dendrochirotida",
+    "genus": "Pseudocolochirus"
+  },
+  "group": "invertebrate",
+  "subgroup": "cucumber",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 400,
+    "lid_required": "no",
+    "features": [
+      "mature_tank",
+      "refugium"
+    ]
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "filter_feeder"
+    ],
+    "feeding": {
+      "foods": [
+        "phyto",
+        "rotifers",
+        "copepods",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 18,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "reproduction": "not_bred"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pseudocolochirus Sea Apple"
+      ],
+      "summary": "Colourful Indo-Pacific filter-feeding sea cucumbers. Most starve in tanks, and a stressed or dying sea apple can poison the whole aquarium.",
+      "description": "This record covers sea apples sold only under the genus name. Pseudocolochirus are round-bodied filter-feeding sea cucumbers from the Indo-Pacific that spread a crown of feathery tentacles into the current and wipe them one at a time in the mouth to eat the plankton caught on them; in the wild they mostly feed at night. When disturbed they can push out their internal organs and release holothurin, a saponin toxin, into the water. If a spot does not suit them they can swallow seawater until they swell to nearly twice their size and let the current carry them somewhere else. The two species in the trade are the violet or Indonesian sea apple, Pseudocolochirus violaceus, and the Australian sea apple, Pseudocolochirus axiologus. They are confused with other filter-feeding cucumbers such as Colochirus.",
+      "care": "Only for experienced keepers with a large, mature reef of 400 litres or more, where a toxin release is diluted, and the time to feed plankton every day. Every specimen is wild-collected. Two things go wrong most often: slow starvation, seen as steady shrinking, and toxin release after the animal is stressed, harassed or sucked into a pump, which can kill the fish in the tank. Cover every pump intake, powerhead and overflow, run activated carbon all the time and change it regularly, and keep it away from fish, hermit crabs and other crabs that pick at tentacles. Drip-acclimate slowly; it does not tolerate copper. One per tank.",
+      "feeding": "Filters plankton from the water. Feed live or bottled phytoplankton and small zooplankton such as rotifers and copepods every day, aimed at the open tentacles with the pumps turned down.",
+      "behaviour": "Peaceful and harmless to corals and fish, but it wanders until it finds a spot with good flow, which is when it is at risk from pumps. Fish and hermit crabs often pick at its tentacles, and harassment can make it release its toxin. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Sea Apple Pseudocolochirus"
+      ],
+      "summary": "Pepinos-do-mar coloridos do Indo-Pacífico que filtram a água. A maioria morre de fome no aquário, e um sea apple estressado ou morrendo pode envenenar tudo.",
+      "description": "Este registro cobre os sea apples vendidos apenas pelo nome do gênero. Pseudocolochirus são pepinos-do-mar filtradores de corpo arredondado, do Indo-Pacífico, que abrem uma coroa de tentáculos plumosos na correnteza e os levam um a um à boca para comer o plâncton capturado; na natureza comem sobretudo à noite. Quando incomodados, podem expelir os órgãos internos e liberar na água a holoturina, uma toxina do tipo saponina. Se o lugar não os agrada, conseguem engolir água até inchar quase o dobro e deixar a correnteza levá-los para outro ponto. As duas espécies do comércio são o sea apple violeta ou indonésio, Pseudocolochirus violaceus, e o sea apple australiano, Pseudocolochirus axiologus. São confundidos com outros pepinos filtradores, como os Colochirus.",
+      "care": "Só para aquaristas experientes, com aquário de recife grande e maduro, de 400 litros ou mais, onde uma liberação de toxina se dilui, e com tempo para alimentar com plâncton todos os dias. Todos os exemplares são coletados na natureza. Duas coisas dão errado com mais frequência: a fome lenta, que aparece como encolhimento contínuo, e a liberação da toxina depois de estresse, perseguição ou sucção por uma bomba, que pode matar os peixes do aquário. Proteja toda entrada de bomba, circulador e ralo, use carvão ativado o tempo todo e troque-o com regularidade, e mantenha-o longe de peixes, ermitões e caranguejos que beliscam tentáculos. Aclimate por gotejamento lento; não tolera cobre. Um por aquário.",
+      "feeding": "Filtra plâncton da água. Ofereça fitoplâncton vivo ou engarrafado e zooplâncton pequeno, como rotíferos e copépodes, todos os dias, direcionado aos tentáculos abertos com as bombas desligadas.",
+      "behaviour": "Pacífico e inofensivo para corais e peixes, mas anda até achar um ponto com boa correnteza, e é aí que corre risco com as bombas. Peixes e ermitões muitas vezes beliscam seus tentáculos, e a perseguição pode fazê-lo liberar a toxina. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
