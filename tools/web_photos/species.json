@@ -11315,6 +11315,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "holothuria-atra",
+   "base": "Holothuria atra Black Sea Cucumber",
+   "colour_term": "Holothuria atra Black Sea Cucumber",
+   "match": [
+    "holothuria atra",
+    "holothuria"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "colochirus-quadrangularis",
    "base": "Colochirus quadrangularis Thorny Sea Cucumber",
    "colour_term": "Colochirus quadrangularis Thorny Sea Cucumber",
