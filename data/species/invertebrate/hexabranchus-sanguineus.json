@@ -77,5 +77,25 @@
       "behaviour": "Pacífico com corais e peixes, ativo sobretudo à noite. É hermafrodita, mas precisa de um parceiro para acasalar. Na natureza o camarão-imperador, Periclimenes imperator, vive muitas vezes sobre ele."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "hexabranchus-sanguineus-hero-01",
+      "role": "hero",
+      "file": "media/hexabranchus-sanguineus/hero-01-c0026e5e.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A Spanish dancer nudibranch crawling on a reef rock.",
+        "pt-BR": "Uma lesma-do-mar bailarina-espanhola sobre uma rocha marinha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
