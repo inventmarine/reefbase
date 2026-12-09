@@ -11199,6 +11199,16 @@
     "psammocora"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "microcanthus-strigatus",
+   "base": "microcanthus strigatus stripey",
+   "colour_term": "microcanthus strigatus",
+   "match": [
+    "microcanthus strigatus",
+    "stripey"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

@@ -1,0 +1,98 @@
+{
+  "id": "microcanthus-strigatus",
+  "profile": "curated",
+  "scientific_name": "Microcanthus strigatus",
+  "authority": "(Cuvier, 1831)",
+  "rank": "species",
+  "family": "Microcanthidae",
+  "worms_aphia_id": 281558,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Microcanthus"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "indian_ocean",
+    "western_pacific",
+    "central_pacific",
+    "hawaii"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "other_names": [
+    {
+      "name": "Australian Stripey",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "tank_requirements": {
+    "min_tank_size": 340,
+    "lid_required": "recommended",
+    "water": {
+      "temp_c": {
+        "min": 21,
+        "max": 23
+      }
+    }
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "with_caution",
+    "diet": [
+      "omnivore"
+    ],
+    "max_size_cm": 15,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Stripey"
+      ],
+      "summary": "A schooling coastal fish from widely separated subtropical parts of the Indo-Pacific.",
+      "description": "The stripey has a strikingly discontinuous distribution, with populations in East Asia, Hawaii and Western Australia. It lives around coastal reefs, where groups forage for small invertebrates and other food. It can be confused with Microcanthus joyceae.",
+      "care": "For a keeper able to provide a mature aquarium of at least 340 litres with room to swim and cooler, stable subtropical water. Wild-collected fish may need time to settle. Keep one or a small group in a larger aquarium, and watch its interactions with sessile invertebrates.",
+      "feeding": "Offer varied small meaty foods and algae-based foods once or twice daily, including suitable frozen food and marine pellets.",
+      "behaviour": "Stripeys form groups in nature and are generally compatible with peaceful fish that tolerate the same conditions. Provide swimming room and shelter among stable rockwork."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Stripey"
+      ],
+      "summary": "Peixe costeiro que forma grupos em regiões subtropicais distantes do Indo-Pacífico.",
+      "description": "O stripey tem distribuição descontínua, com populações no leste da Ásia, no Havaí e no oeste da Austrália. Vive em recifes costeiros, onde grupos procuram pequenos invertebrados e outros alimentos. Pode ser confundido com Microcanthus joyceae.",
+      "care": "Para aquarista que possa oferecer um aquário maduro de pelo menos 340 litros, espaço para nadar e água subtropical mais fresca e estável. Animais coletados na natureza podem precisar de tempo para se adaptar. Mantenha um exemplar ou um pequeno grupo em aquário maior e observe a interação com invertebrados sésseis.",
+      "feeding": "Ofereça alimentos carnívoros pequenos e alimentos à base de algas uma ou duas vezes ao dia, incluindo congelados adequados e ração marinha.",
+      "behaviour": "Na natureza, stripeys formam grupos e geralmente convivem com peixes pacíficos que aceitem as mesmas condições. Deixe espaço para natação e abrigos entre rochas firmes."
+    }
+  },
+  "media": [
+    {
+      "id": "microcanthus-strigatus-hero-01",
+      "role": "hero",
+      "file": "media/microcanthus-strigatus/hero-01-f792bb3b.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Stripey swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Stripey nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-09"
+}
