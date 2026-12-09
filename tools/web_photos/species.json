@@ -10963,6 +10963,78 @@
     "fenestratus"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "astraea-phoebia",
+   "base": "Lithopoma phoebium longspine star snail",
+   "match": [
+    "Lithopoma",
+    "phoebium"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "astraea-tecta",
+   "base": "Lithopoma tectum West Indian starsnail",
+   "match": [
+    "Lithopoma",
+    "tectum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "trochus-maculatus",
+   "base": "Trochus maculatus spotted topshell",
+   "match": [
+    "Trochus",
+    "maculatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "trochus-radiatus",
+   "base": "Trochus radiatus radiate topshell",
+   "match": [
+    "Trochus",
+    "radiatus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "trochus-sp",
+   "base": "Trochus marine topshell",
+   "match": [
+    "Trochus",
+    "marine"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "turbo-castanea",
+   "base": "Turbo castanea chestnut turban",
+   "match": [
+    "Turbo",
+    "castanea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "turbo-fluctuosa",
+   "base": "Turbo fluctuosus Mexican turbo snail",
+   "match": [
+    "Turbo",
+    "fluctuosus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "turbo-sp",
+   "base": "Turbo reef turban snail",
+   "match": [
+    "Turbo",
+    "reef"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }

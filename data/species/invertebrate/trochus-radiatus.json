@@ -86,5 +86,25 @@
       "behaviour": "Pacífico e inofensivo para corais, peixes e outros invertebrados. Costuma raspar à noite e ficar parado na rocha durante o dia."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "trochus-radiatus-hero-01",
+      "role": "hero",
+      "file": "media/trochus-radiatus/hero-01-0712404b.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "A radiate topshell with red markings rests against a rock.",
+        "pt-BR": "Um caramujo-troco de marcas vermelhas repousa sobre uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
