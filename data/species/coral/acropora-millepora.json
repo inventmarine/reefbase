@@ -125,7 +125,7 @@
       "colour": "Tecido verde, rosa, laranja ou azul, muitas vezes verde com pontas laranja ou rosa; pólipos em tons contrastantes."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-millepora--royal-flush",
@@ -253,6 +253,26 @@
           "summary": "Ramos rosa-choque a vermelhos com pontas azul-claro a azul vivo ou turquesa; uma colônia mostra pólipos amarelo-alaranjados sobre o corpo vermelho.",
           "description": "Screamin Demon é um nome comercial para uma Acropora millepora rosa-choque a vermelha vendida como frags de aquacultura; pouco se publica sobre ela além do nome e do rótulo da espécie, e ela apareceu com um único vendedor. Os ramos vão de rosa-magenta a vermelho-escuro, com pontas de lavanda-claro a azul vivo e turquesa, e algumas peças são de um vermelho mais quente com pólipos laranja a amarelos. Comparada à Royal Flush é mais rosa e tem pontas mais azuis, e é mais clara e mais rosa que a Heaven and Hell. O manejo é o mesmo de outras A. millepora, e os vermelhos e azuis variam bastante com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-millepora-hero-01",
+      "role": "hero",
+      "file": "media/acropora-millepora/hero-01-6a6884c4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Pink-brown Acropora millepora with short branches and closely packed radial corallites",
+        "pt-BR": "Acropora millepora rosada com ramos curtos e coralitos radiais próximos"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]
