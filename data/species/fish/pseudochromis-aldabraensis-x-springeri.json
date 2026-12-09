@@ -1,0 +1,84 @@
+{
+  "id": "pseudochromis-aldabraensis-x-springeri",
+  "profile": "curated",
+  "scientific_name": "Pseudochromis aldabraensis x springeri",
+  "rank": "hybrid",
+  "hybrid_of": [
+    "pseudochromis-aldabraensis",
+    "pseudochromis-springeri"
+  ],
+  "family": "Pseudochromidae",
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Pseudochromis"
+  },
+  "group": "fish",
+  "subgroup": "dottyback",
+  "origin_types": [
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 7.5,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Neon Dottyback"
+      ],
+      "summary": "A captive-bred cross of the neon and Springer's dottybacks. Hardy and eats prepared food, but territorial like its parents.",
+      "description": "A fish made in captivity: it is a cross between the neon dottyback, Pseudochromis aldabraensis, and Springer's dottyback, Pseudochromis springeri, and it shows traits of both parents. Their wild ranges do not overlap. The neon dottyback lives in the Indian Ocean, from Aldabra to the Persian Gulf, the Gulf of Oman, Pakistan and Sri Lanka, and is one of the fish in which sex change in both directions has been confirmed. Springer's dottyback lives only in the Red Sea. The hybrid can darken or lighten its flanks with its mood and surroundings. Because every fish is tank-raised, it arrives used to aquarium food and life. It is easily confused with its two parent species.",
+      "care": "A hardy fish that suits a beginner. Give it at least 115 litres in an established tank with plenty of live rock, caves and crevices to explore and claim. Every fish sold is captive-bred. Keep one per tank unless the tank is very large; two dottybacks fight. The usual mistake is adding it to a tank with small ornamental shrimp or meek fish of similar shape, which it may harass or eat. It jumps, so a lid or mesh cover is advisable.",
+      "feeding": "A carnivore that takes prepared food from the start. Offer a varied menu of pellets, flake and thawed frozen mysis, brine shrimp and mixed meaty foods. In a reef tank that also offers natural prey, one or two feedings a day are enough.",
+      "behaviour": "Territorial: it claims a cave and chases fish that come close, especially other dottybacks. Its flank colour changes with mood, so a darker or paler fish is not necessarily a sick one."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Dottyback black neon"
+      ],
+      "summary": "Cruzamento, criado em cativeiro, do neon dottyback com o dottyback de Springer. Resistente e aceita ração, mas territorial como os pais.",
+      "description": "Um peixe feito em cativeiro: é o cruzamento do neon dottyback, Pseudochromis aldabraensis, com o dottyback de Springer, Pseudochromis springeri, e mostra traços dos dois pais. As áreas de ocorrência dos pais na natureza não se sobrepõem. O neon dottyback vive no oceano Índico, de Aldabra ao golfo Pérsico, golfo de Omã, Paquistão e Sri Lanka, e é um dos peixes em que a mudança de sexo nos dois sentidos foi confirmada. O dottyback de Springer vive só no mar Vermelho. O híbrido escurece ou clareia os flancos conforme o humor e o ambiente. Como todos são nascidos em aquário, chegam acostumados à ração e à vida no aquário. É fácil confundi-lo com as duas espécies que o originaram.",
+      "care": "Peixe resistente, bom para iniciantes. Dê pelo menos 115 litros num aquário maduro, com bastante rocha viva, tocas e frestas para explorar e ocupar. Todos os exemplares à venda são criados em cativeiro. Mantenha um por aquário, a não ser que seja muito grande; dois dottybacks brigam. O erro típico é colocá-lo com camarões ornamentais pequenos ou peixes tímidos de forma parecida, que ele pode perseguir ou comer. Ele pula, então use tampa ou tela.",
+      "feeding": "Carnívoro que aceita ração desde o início. Ofereça um cardápio variado de grânulos, flocos e mysis, artêmia e mix carnívoro congelados e descongelados. Num aquário recifal, que também oferece presas naturais, uma ou duas refeições por dia bastam.",
+      "behaviour": "Territorial: toma posse de uma toca e expulsa os peixes que chegam perto, principalmente outros dottybacks. A cor dos flancos muda com o humor, então um peixe mais escuro ou mais claro não está necessariamente doente."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

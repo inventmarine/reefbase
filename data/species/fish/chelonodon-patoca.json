@@ -1,0 +1,106 @@
+{
+  "id": "chelonodon-patoca",
+  "profile": "curated",
+  "scientific_name": "Chelonodon patoca",
+  "authority": "(Hamilton, 1822)",
+  "rank": "species",
+  "worms_aphia_id": 219949,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Milkspotted Toadfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Marbled Puffer",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Gangetic Pufferfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Chelonodon"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 500,
+    "lid_required": "no",
+    "features": [
+      "sand_bed"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 33,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Milk Spotted Puffer"
+      ],
+      "summary": "An estuarine puffer from river mouths and mangroves that grows to about 33 cm and lives in brackish or full sea water.",
+      "description": "This is a puffer of the river mouths: it lives in coastal waters, lagoons and mangrove estuaries over sand and mud, often in schools, and sometimes swims up freshwater streams, but it is never found more than a few kilometres from the sea. That tolerance of changing salinity sets it apart from the reef puffers of the genus Arothron, and it reaches aquarists through both the brackish and the marine trade. It ranges from East Africa to the Admiralty Islands and New Britain, north to China and south to northern Australia, from shallow water down to about 60 metres, and wild fish reach about 38 cm. Despite being poisonous, it is reportedly eaten as a delicacy in Japan. Some recent works place it in the genus Chelonodontops. Shops list it as a rarely offered species.",
+      "care": "Suits a keeper who wants a large puffer in a fish-only system: 500 litres or more for an adult, with a sandy bottom, some rock cover and strong filtration. All fish sold are wild-collected. It comes from estuaries and copes with a range of salinities, from brackish water to full-strength sea water; it is kept successfully in a normal marine aquarium, and any change in salinity should be made slowly over weeks. The most common problem is its beak, which overgrows on soft food and then needs trimming. Move it in a container rather than a net. Keep one per tank unless the tank is very large, with fish too big to swallow.",
+      "feeding": "A carnivore that eats bottom-living crustaceans and bivalves in the wild. Most of the diet should be shellfish: clams, mussels and cockles in the shell, snails, crab and shell-on shrimp, with frozen meaty mixes, krill and an occasional live feeder shrimp. Feed young fish once or twice a day and adults about once a day, removing leftovers.",
+      "behaviour": "In the wild it often moves in schools, but in an aquarium it is a semi-aggressive predator that eats small fish and nips at slow tankmates. Shrimp, crabs, snails and clams are eaten and it may bite corals, so it belongs in a fish-only tank. It inflates when frightened. It has not been bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu patoca"
+      ],
+      "summary": "Baiacu de estuário, de fozes de rio e manguezais, que chega a uns 33 cm e vive em água salobra ou totalmente salgada.",
+      "description": "Este é um baiacu de foz de rio: vive em águas costeiras, lagoas e estuários de mangue sobre areia e lodo, muitas vezes em cardumes, e às vezes sobe riachos de água doce, mas nunca é encontrado a mais de alguns quilômetros do mar. Essa tolerância a mudanças de salinidade o separa dos baiacus de recife do gênero Arothron, e ele chega aos aquaristas tanto pelo comércio de peixes de água salobra quanto pelo de marinhos. Ocorre da África Oriental até as ilhas do Almirantado e a Nova Bretanha, ao norte até a China e ao sul até o norte da Austrália, da água rasa até uns 60 metros, e na natureza chega a uns 38 cm. Apesar de venenoso, seria consumido como iguaria no Japão. Alguns trabalhos recentes o colocam no gênero Chelonodontops. As lojas o tratam como espécie rara à venda.",
+      "care": "Indicado para quem quer um baiacu grande num sistema só de peixes: 500 litros ou mais para um adulto, com fundo de areia, um pouco de rocha para abrigo e filtragem forte. Todos os exemplares à venda são selvagens. Vem de estuários e aguenta uma faixa ampla de salinidade, da água salobra até a água do mar normal; vive bem num aquário marinho comum, e qualquer mudança de salinidade deve ser feita devagar, ao longo de semanas. O problema mais comum é o bico, que cresce demais com comida mole e depois precisa ser aparado. Transfira-o num pote, não com puçá. Mantenha um por aquário, a menos que o aquário seja muito grande, com peixes grandes demais para serem engolidos.",
+      "feeding": "Carnívoro que na natureza come crustáceos e bivalves do fundo. A maior parte da dieta deve ser de frutos do mar com casca: mariscos, mexilhões e berbigões, caramujos, caranguejo e camarão com casca, com mix carnívoro congelado, krill e de vez em quando camarão vivo. Alimente jovens uma ou duas vezes ao dia e adultos mais ou menos uma vez ao dia, retirando as sobras.",
+      "behaviour": "Na natureza costuma andar em cardumes, mas no aquário é um predador semiagressivo que come peixes pequenos e mordisca companheiros lentos. Come camarões, caranguejos, caramujos e mariscos e pode morder corais, então é peixe para aquário só de peixes. Infla quando se assusta. Não há reprodução em aquário."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

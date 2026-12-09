@@ -1,0 +1,91 @@
+{
+  "id": "arothron-manilensis",
+  "profile": "curated",
+  "scientific_name": "Arothron manilensis",
+  "authority": "(Marion de Procé, 1822)",
+  "rank": "species",
+  "worms_aphia_id": 275384,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Striped Puffer",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Arothron"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 600,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_clams",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 31,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Narrow-lined Puffer"
+      ],
+      "summary": "A western Pacific puffer of seagrass, sand and estuaries that grows to about 31 cm, eats bottom invertebrates and needs a 600-litre fish-only tank.",
+      "description": "Described in 1822 and named after Manila, the narrow-lined puffer was the subject of a 1985 paper by John Randall on its validity as a species, and it is accepted today. It is a puffer of soft bottoms rather than coral: it lives on muddy and sandy coastal slopes, seagrass beds, sheltered reef flats, lagoons and estuaries, usually shallower than 20 metres, and its juveniles grow up among mangroves. Its range covers the western Pacific from Borneo, the Philippines and northwestern Australia east to Samoa and Tonga, north to the Ryukyu Islands and south to New South Wales. It is active by day, lives alone and feeds on invertebrates it finds on the bottom. In the aquarium it is one of the smaller Arothron, a tame fish for a large fish-only system. It is often confused with the immaculate puffer.",
+      "care": "For a fish-only aquarium of at least 600 litres with open sand to forage over, a few rocks and strong filtration with a good skimmer. It comes from coastal and estuarine water but is kept in normal sea water. Fish sold are wild-collected. As with all Arothron, the problem that most often appears is an overgrown beak on a diet without hard-shelled food. Keep one per tank, with robust fish that do not nip, and no shrimp, crabs, snails or clams you want to keep. Never lift it out of the water; move it in a container.",
+      "feeding": "Takes meaty foods readily: clams and mussels in the shell, snails, whole shrimp, krill, crab legs, squid and frozen mixes, plus sinking pellets. Give hard-shelled foods several times a week to wear the beak down. Juveniles once or twice a day, adults once a day or every other day.",
+      "behaviour": "A solitary, slow and inquisitive fish that spends most of its time near the bottom. It is usually tolerant of fish too large to swallow but can bite slow or resting tankmates, and it eats crustaceans, snails and clams. Keep a single fish. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu manilensis"
+      ],
+      "summary": "Um baiacu do Pacífico ocidental, de capim-marinho, areia e estuários, que chega a uns 31 cm, come invertebrados de fundo e pede 600 litros só de peixes.",
+      "description": "Descrito em 1822 com nome tirado de Manila, o manilensis foi tema de um artigo de John Randall, de 1985, sobre sua validade como espécie, e hoje é aceito. É um baiacu de fundo mole, não de coral: vive em encostas costeiras de lama e areia, pradarias de capim-marinho, platôs de recife abrigados, lagunas e estuários, em geral a menos de 20 metros, e os jovens crescem entre os mangues. Ocorre no Pacífico ocidental, de Bornéu, Filipinas e noroeste da Austrália até Samoa e Tonga, ao norte até as ilhas Ryukyu e ao sul até Nova Gales do Sul. É ativo de dia, vive sozinho e come invertebrados que encontra no fundo. No aquário é um dos Arothron menores, um peixe manso para um aquário grande só de peixes. É muito confundido com o baiacu immaculatus.",
+      "care": "Para aquário só de peixes de pelo menos 600 litros, com areia livre para forragear, algumas rochas e filtragem forte com bom skimmer. Vem de águas costeiras e estuários, mas é mantido em água salgada normal. Os exemplares à venda são selvagens. Como em todo Arothron, o problema mais frequente é o bico crescido numa dieta sem alimentos de casca dura. Mantenha um por aquário, com peixes robustos que não beliscam, e sem camarões, caranguejos, caramujos ou mariscos que você queira manter. Nunca o tire da água; transfira-o num pote.",
+      "feeding": "Aceita bem alimentos carnosos: mariscos e mexilhões na concha, caramujos, camarão inteiro, krill, patas de caranguejo, lula e mix congelado, além de ração afundante. Dê alimentos de casca dura algumas vezes por semana para gastar o bico. Jovens uma ou duas vezes por dia, adultos uma vez por dia ou em dias alternados.",
+      "behaviour": "Peixe solitário, lento e curioso, que passa a maior parte do tempo perto do fundo. Costuma tolerar peixes grandes demais para engolir, mas pode morder companheiros lentos ou parados, e come crustáceos, caramujos e mariscos. Mantenha um só exemplar. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

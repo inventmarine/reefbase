@@ -1,0 +1,102 @@
+{
+  "id": "canthigaster-margaritata",
+  "profile": "curated",
+  "scientific_name": "Canthigaster margaritata",
+  "authority": "(Rüppell, 1829)",
+  "rank": "species",
+  "worms_aphia_id": 219946,
+  "family": "Tetraodontidae",
+  "other_names": [
+    {
+      "name": "Pearl Toby Puffer",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Pearl Toby Pufferfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Canthigaster"
+  },
+  "group": "fish",
+  "subgroup": "puffer",
+  "native_range": [
+    "red_sea",
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "nips_corals",
+      "eats_clams",
+      "eats_small_crustaceans",
+      "eats_snails"
+    ],
+    "diet": [
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet",
+        "nori"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pearl Toby"
+      ],
+      "summary": "A sharpnose puffer found only in the Red Sea and Gulf of Aden, at home in tide pools and shallow reef. Good with fish, risky with corals and clams.",
+      "description": "This toby lives only in the Red Sea and the Gulf of Aden, and its males show off to rivals by inflating the skin along the ridges of the back and belly. It is a shallow-water fish, common in tide pools next to reefs and on reef areas down to about 10 metres. Like its relatives it brings the inquisitive manner of a puffer in a body that stays around 10 cm, so it suits ordinary home tanks better than most pufferfish. It is often confused with the spotted sharpnose puffer and the Papuan toby.",
+      "care": "Suits a keeper with some experience and a fish-only tank, or one with live rock, of 120 litres or more, with rockwork and caves. Every fish sold is wild-collected. What most often goes wrong is adding it to a reef stocked with soft-bodied invertebrates: it nips coral polyps and clam mantles and eats small crustaceans and snails, so only a reef with hardy corals and no clams or small shrimp is a fair risk. Keep a single fish, or a known pair in a larger tank; two males quarrel. It can pester smaller or shy fish, so give it tankmates of similar size that can stand their ground. Move it in a cup or bag rather than a net so it does not inflate with air.",
+      "feeding": "An omnivore that accepts prepared foods. Give small meals once or twice a day: thawed mysis and mixed frozen meaty foods, small pellets, and some nori. Its teeth grow all the time, so feed hard-shelled foods every week, such as clams or mussels in the shell, small snails and shrimp with the shell on, to keep the beak worn down. An overgrown beak stops a puffer from eating and has to be trimmed.",
+      "behaviour": "It spends the day moving over the rockwork in search of food. Males are territorial and display to each other by inflating the skin along the back and belly. It is generally tolerant of unrelated fish but may chase smaller or timid ones. When frightened it fills its body with water."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Baiacu margaritata"
+      ],
+      "summary": "Baiacu-de-bico que só existe no Mar Vermelho e no Golfo de Áden, em poças de maré e recifes rasos. Convive com peixes, mas é um risco para corais e tridacnas.",
+      "description": "Este baiacu vive só no Mar Vermelho e no Golfo de Áden, e os machos se exibem para os rivais inflando a pele ao longo das cristas do dorso e da barriga. É um peixe de água rasa, comum em poças de maré junto aos recifes e em áreas de recife até uns 10 metros. Como os parentes, traz o jeito curioso de um baiacu num corpo que fica em torno de 10 cm, então combina mais com aquários domésticos comuns do que a maioria dos baiacus. É muito confundido com o Canthigaster solandri e o Canthigaster papua.",
+      "care": "Indicado para quem já tem alguma experiência e um aquário só de peixes, ou com rocha viva, a partir de 120 litros, com rochas e tocas. Todos os exemplares à venda são selvagens. O erro mais comum é colocá-lo num reef com invertebrados de corpo mole: ele belisca pólipos de corais e o manto de tridacnas e come pequenos crustáceos e caramujos, então só vale o risco num reef com corais resistentes e sem tridacnas nem camarões pequenos. Mantenha um só, ou um casal já formado num aquário maior; dois machos brigam. Pode incomodar peixes menores ou tímidos, então escolha companheiros de tamanho parecido que saibam se defender. Transporte-o num copo ou saco, não na rede, para ele não inflar com ar.",
+      "feeding": "Onívoro, aceita ração. Ofereça porções pequenas uma ou duas vezes ao dia: mysis e mix carnívoro congelados e descongelados, ração em grânulos pequenos e um pouco de nori. Os dentes crescem o tempo todo, então dê alimentos com casca dura toda semana, como mariscos ou mexilhões na concha, caramujos pequenos e camarão com casca, para gastar o bico. Um bico crescido demais impede o baiacu de comer e precisa ser aparado.",
+      "behaviour": "Passa o dia percorrendo as rochas em busca de comida. Os machos são territoriais e se exibem uns para os outros inflando a pele do dorso e da barriga. Costuma tolerar peixes de outras espécies, mas pode perseguir os menores ou tímidos. Quando se assusta, enche o corpo de água."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
