@@ -1,0 +1,71 @@
+{
+  "id": "platax-pinnatus",
+  "profile": "curated",
+  "scientific_name": "Platax pinnatus",
+  "authority": "(Linnaeus, 1758)",
+  "rank": "species",
+  "family": "Ephippidae",
+  "worms_aphia_id": 218712,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Platax"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "western_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild",
+    "captive_bred"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1800,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "expert",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "omnivore"
+    ],
+    "max_size_cm": 45,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Pinnatus Batfish"
+      ],
+      "summary": "A demanding batfish that often refuses food after capture and needs exceptionally large housing.",
+      "description": "The pinnatus batfish changes markedly between its juvenile and adult stages. It inhabits reefs of the western Pacific and may be confused with Platax teira. Its delicate acclimation and adult size make it a poor choice for ordinary home aquariums.",
+      "care": "For expert keepers with a deep, mature system of at least 1,800 litres and a plan for an adult. Wild-collected and captive-bred fish are available; captive-bred specimens can arrive accustomed to prepared food. Feeding refusal is the main immediate danger, particularly in wild fish. Provide shelter, quiet tankmates, quarantine and open swimming room. Corals and other sessile invertebrates may be eaten.",
+      "feeding": "Offer small portions of varied marine foods and algae-based preparations several times daily. A reluctant fish may need live marine food to begin; confirm that it is feeding before purchase and monitor intake closely.",
+      "behaviour": "A shy, slow feeder that should not compete with aggressive or fast-feeding fish. Keep one in a home system; any group needs far more space. Captive breeding has been achieved."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-morcego-pinnatus"
+      ],
+      "summary": "Peixe-morcego exigente que pode recusar alimento após a coleta e precisa de alojamento excepcionalmente grande.",
+      "description": "O peixe-morcego-pinnatus muda muito entre as fases jovem e adulta. Vive em recifes do Pacífico ocidental e pode ser confundido com Platax teira. A adaptação delicada e o porte adulto tornam a espécie inadequada para a maioria dos aquários domésticos.",
+      "care": "Para aquaristas especialistas, com sistema fundo e maduro de pelo menos 1.800 litros e plano para o adulto. Há exemplares coletados e nascidos em cativeiro; os criados em cativeiro podem chegar habituados a alimentos preparados. A recusa de comida é o perigo imediato, principalmente nos selvagens. Ofereça abrigos, companheiros tranquilos, quarentena e espaço livre para nadar. Corais e outros invertebrados fixos podem ser comidos.",
+      "feeding": "Ofereça pequenas porções de alimentos marinhos variados e preparados com algas várias vezes ao dia. Um peixe que recusa comida pode precisar de alimento marinho vivo no início; confirme que está comendo antes da compra e acompanhe a ingestão.",
+      "behaviour": "Tímido e lento para comer, não deve disputar alimento com peixes agressivos ou rápidos. Mantenha um no sistema doméstico; um grupo precisa de muito mais espaço. A reprodução em cativeiro já foi conseguida."
+    }
+  },
+  "other_names": [
+    {
+      "name": "Pinnate Batfish",
+      "lang": "en",
+      "kind": "common"
+    }
+  ],
+  "updated_at": "2026-12-09"
+}

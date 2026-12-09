@@ -1,0 +1,67 @@
+{
+  "id": "platax-teira",
+  "profile": "curated",
+  "scientific_name": "Platax teira",
+  "authority": "(Forsskål, 1775)",
+  "rank": "species",
+  "family": "Ephippidae",
+  "worms_aphia_id": 218710,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Platax"
+  },
+  "group": "fish",
+  "subgroup": "other",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1800,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "peaceful",
+    "reef_safe": "no",
+    "diet": [
+      "omnivore"
+    ],
+    "max_size_cm": 60,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Teira Batfish"
+      ],
+      "summary": "A large batfish that associates with reefs, sheltered bays and floating debris as it grows.",
+      "description": "The teira batfish uses different habitats as it grows: small juveniles can shelter near floating material, while larger fish live around lagoons, reefs and wrecks. Adults may form groups. It can be confused with Platax orbicularis.",
+      "care": "For experienced keepers with a deep aquarium of at least 1,800 litres and plenty of open swimming space. Aquarium specimens are generally wild-collected. Keep one unless a much larger system is available. The most common long-term problem is outgrowing a juvenile tank, so arrange adult housing in advance. Quarantine and observe for parasites; corals and other sessile invertebrates may be eaten.",
+      "feeding": "Give a varied diet of marine seafood, suitable frozen foods and algae-based preparations. Divide the ration into several small meals and make sure the fish can feed without being crowded out.",
+      "behaviour": "Peaceful and social in suitable space, but vulnerable to bullying and competition from faster feeders. Choose calm companions and give the fish room to turn."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-morcego-teira"
+      ],
+      "summary": "Peixe-morcego de grande porte que usa recifes, baías protegidas e material flutuante ao longo da vida.",
+      "description": "O peixe-morcego-teira usa habitats diferentes conforme cresce: os menores podem se abrigar perto de material flutuante, enquanto os maiores vivem em lagoas, recifes e naufrágios. Os adultos podem formar grupos. Pode ser confundido com Platax orbicularis.",
+      "care": "Para aquaristas experientes, em aquário fundo de pelo menos 1.800 litros e bastante espaço livre para nadar. Os exemplares de aquário são geralmente coletados na natureza. Mantenha um, a menos que disponha de um sistema muito maior. O principal problema a longo prazo é crescer além do aquário de jovem; planeje o alojamento adulto com antecedência. Faça quarentena e observe parasitas; corais e outros invertebrados fixos podem ser comidos.",
+      "feeding": "Ofereça dieta variada de frutos do mar, congelados adequados e alimentos à base de algas. Divida a ração em pequenas refeições e garanta que o peixe coma sem ser afastado.",
+      "behaviour": "Pacífico e sociável quando há espaço, mas vulnerável a perseguições e à disputa com peixes mais rápidos. Escolha companheiros tranquilos e deixe espaço para ele virar."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
