@@ -1,110 +1,10 @@
 {
   "api_version": 1,
   "aliases": {
-    "abudefduf-cyaneus": {
-      "replaced_by": "chrysiptera-cyanea",
-      "since": "2026-12-08",
-      "reason": "Former combination of Chrysiptera cyanea (WoRMS synonym)."
-    },
-    "abudefduf-parasema": {
-      "replaced_by": "chrysiptera-parasema",
-      "since": "2026-12-09",
-      "reason": "Former name Abudefduf parasema; WoRMS now accepts Chrysiptera parasema."
-    },
-    "abudefduf-starcki": {
-      "replaced_by": "chrysiptera-starcki",
-      "since": "2026-12-09",
-      "reason": "Former name Abudefduf starcki; WoRMS now accepts Chrysiptera starcki."
-    },
-    "acanthastrea-bowerbanki": {
-      "replaced_by": "homophyllia-bowerbanki",
-      "since": "2026-12-08",
-      "reason": "Acanthastrea bowerbanki is a former combination; WoRMS accepts Homophyllia bowerbanki."
-    },
-    "acanthastrea-lordhowensis": {
-      "replaced_by": "micromussa-lordhowensis",
-      "since": "2026-12-08",
-      "reason": "Former name: Acanthastrea lordhowensis was moved to Micromussa in 2016."
-    },
-    "acanthurus-coeruleus--juvenile": {
-      "replaced_by": "acanthurus-coeruleus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "acanthurus-olivaceus--juvenile": {
-      "replaced_by": "acanthurus-olivaceus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "acanthurus-pyroferus--half-black-juvenile": {
-      "replaced_by": "acanthurus-pyroferus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "acanthurus-pyroferus--yellow-juvenile": {
-      "replaced_by": "acanthurus-pyroferus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
     "acanthurus-tennenti": {
       "replaced_by": "acanthurus-tennentii",
       "since": "2026-12-07",
       "reason": "Misspelled duplicate of Acanthurus tennentii; merged into it."
-    },
-    "acanthurus-tristis--eibli-mimic-juvenile": {
-      "replaced_by": "acanthurus-tristis",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "acropora-plana": {
-      "replaced_by": "acropora-tenuis",
-      "since": "2026-12-08",
-      "reason": "Junior synonym of Acropora tenuis in WoRMS; merged into it."
-    },
-    "acropora-rosaria": {
-      "replaced_by": "acropora-loripes",
-      "since": "2026-12-08",
-      "reason": "Junior synonym of Acropora loripes in WoRMS."
-    },
-    "acropora-sp--dallas": {
-      "replaced_by": "acropora-yongei--dallas",
-      "since": "2026-12-08",
-      "reason": "Dallas is a green staghorn, probably Acropora yongei; the strain moved from the genus record."
-    },
-    "acropora-sp--garf-bonsai": {
-      "replaced_by": "acropora-valida--garf-bonsai",
-      "since": "2026-12-08",
-      "reason": "Garf Bonsai is sold as Acropora valida; the strain moved from the genus record."
-    },
-    "acropora-sp--hells-bells": {
-      "replaced_by": "acropora-sp",
-      "since": "2026-12-09",
-      "reason": "Removed the strain due to insufficient evidence; redirect to the Acropora genus."
-    },
-    "amblyeleotris-decora": {
-      "replaced_by": "nemateleotris-decora",
-      "since": "2026-12-09",
-      "reason": "No such Amblyeleotris species; the Decora Goby of the trade is Nemateleotris decora. Merged into it."
-    },
-    "amblygobius-hectori": {
-      "replaced_by": "koumansetta-hectori",
-      "since": "2026-12-09",
-      "reason": "Former combination of Koumansetta hectori (WoRMS synonym)."
-    },
-    "amblygobius-palaena": {
-      "replaced_by": "amblygobius-phalaena",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Amblygobius phalaena; merged into it."
-    },
-    "amblygobius-rainfordi": {
-      "replaced_by": "koumansetta-rainfordi",
-      "since": "2026-12-09",
-      "reason": "Old genus name of Koumansetta rainfordi (WoRMS); merged into it."
-    },
-    "amphiprion-ocellaris--longfin": {
-      "replaced_by": "amphiprion-ocellaris",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
     },
     "amphiprion-ocellaris--platinum": {
       "replaced_by": "amphiprion-ocellaris--wyoming-white",
@@ -116,51 +16,6 @@
       "since": "2026-12-07",
       "reason": "Not a hybrid: a cross of two ocellaris morphs is an ocellaris. The bogus record was removed."
     },
-    "amphiprion-percula--longfin": {
-      "replaced_by": "amphiprion-percula",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "amphirion-polymnus": {
-      "replaced_by": "amphiprion-polymnus",
-      "since": "2026-12-09",
-      "reason": "Duplicate of Amphiprion polymnus with a misspelled genus; merged into it."
-    },
-    "amplexidiscus-sp": {
-      "replaced_by": "amplexidiscus-fenestrafer",
-      "since": "2026-12-08",
-      "reason": "Amplexidiscus has a single species (WoRMS); the genus record is A. fenestrafer."
-    },
-    "anacropora-sp--electric-lemonade": {
-      "replaced_by": "anacropora-forbesi--green-goblin",
-      "since": "2026-12-09",
-      "reason": "Electric Lemonade is another name for Green Goblin, an Anacropora forbesi strain; the variants were merged."
-    },
-    "anacropora-sp--goldenrod": {
-      "replaced_by": "anacropora-forbesi--goldenrod",
-      "since": "2026-12-09",
-      "reason": "Goldenrod is an Anacropora forbesi strain; it moved from the genus record."
-    },
-    "anacropora-sp--green-goblin": {
-      "replaced_by": "anacropora-forbesi--green-goblin",
-      "since": "2026-12-09",
-      "reason": "Green Goblin is an Anacropora forbesi strain; it moved from the genus record."
-    },
-    "anacropora-sp--the-thing": {
-      "replaced_by": "anacropora-forbesi--green-goblin",
-      "since": "2026-12-09",
-      "reason": "The Thing is another name for Green Goblin, an Anacropora forbesi strain; the variants were merged."
-    },
-    "anacropora-sp--tropicana": {
-      "replaced_by": "anacropora-forbesi--tropicana",
-      "since": "2026-12-09",
-      "reason": "Tropicana is an Anacropora forbesi strain; it moved from the genus record."
-    },
-    "anampses-twisti": {
-      "replaced_by": "anampses-twistii",
-      "since": "2026-12-08",
-      "reason": "Misspelled duplicate of Anampses twistii; merged into it."
-    },
     "ancylocaris-brevicarpalis": {
       "replaced_by": "periclimenes-brevicarpalis",
       "since": "2026-12-08",
@@ -171,170 +26,25 @@
       "since": "2026-12-08",
       "reason": "Ancylomenes venustus is a synonym or former name of this species."
     },
-    "antillogorgia-sp": {
-      "replaced_by": "pseudopterogorgia-sp",
-      "since": "2026-12-09",
-      "reason": "Accepted genus name for the existing Caribbean sea plume record."
-    },
-    "apogon-melas": {
-      "replaced_by": "apogonichthyoides-melas",
-      "since": "2026-12-09",
-      "reason": "Former name: WoRMS places Apogon melas in Apogonichthyoides."
-    },
-    "astraea-sp": {
-      "replaced_by": "astraea-tecta",
-      "since": "2026-12-09",
-      "reason": "The trade \"Astraea snail\" is Lithopoma tectum; merged into its record."
-    },
-    "astropecten-polycanthus": {
-      "replaced_by": "astropecten-polyacanthus",
-      "since": "2026-12-08",
-      "reason": "Misspelled duplicate of Astropecten polyacanthus; merged into it."
-    },
-    "centropyge-loriculus": {
-      "replaced_by": "centropyge-loricula",
-      "since": "2026-12-09",
-      "reason": "Duplicate of the flame angelfish; merged into its record (WoRMS accepts Centropyge loriculus)."
-    },
-    "centropyge-tibicin": {
-      "replaced_by": "centropyge-tibicen",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Centropyge tibicen; merged into it."
-    },
-    "centropyge-vroliki": {
-      "replaced_by": "centropyge-vrolikii",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Centropyge vrolikii; merged into it."
-    },
-    "cephalopholis-miniatus": {
-      "replaced_by": "cephalopholis-miniata",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Cephalopholis miniata; merged into it."
-    },
     "ceriathus-sp": {
       "replaced_by": "cerianthus-sp",
       "since": "2026-12-07",
       "reason": "Misspelt id: the genus is Cerianthus."
-    },
-    "chaetodon-kleini": {
-      "replaced_by": "chaetodon-kleinii",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Chaetodon kleinii; merged into it."
-    },
-    "chaetodontoplus-meredithii": {
-      "replaced_by": "chaetodontoplus-meredithi",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Chaetodontoplus meredithi; merged into it."
-    },
-    "cheilinus-bimaculatus": {
-      "replaced_by": "oxycheilinus-bimaculatus",
-      "since": "2026-12-08",
-      "reason": "Former combination of Oxycheilinus bimaculatus (WoRMS synonym); merged into it."
-    },
-    "chromis-cyaneus": {
-      "replaced_by": "chromis-cyanea",
-      "since": "2026-12-09",
-      "reason": "Duplicate of Azurina cyanea (Chromis cyaneus is a misspelled form of Chromis cyanea); merged into it."
-    },
-    "chrysiptera-starck": {
-      "replaced_by": "chrysiptera-starcki",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Chrysiptera starcki; merged into it."
-    },
-    "collopsongia-sp": {
-      "replaced_by": "collospongia-sp",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Collospongia sp.; merged into it."
     },
     "condylactis-sp": {
       "replaced_by": "condylactis-gigantea",
       "since": "2026-12-07",
       "reason": "The Haitian reef anemone is Condylactis gigantea; the genus-level record was made species-level."
     },
-    "cryptocentrus-cinctus--brown": {
-      "replaced_by": "cryptocentrus-cinctus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "cryptocentrus-helfrichi": {
-      "replaced_by": "nemateleotris-helfrichi",
-      "since": "2026-12-09",
-      "reason": "No such Cryptocentrus species; the Helfrichi Goby of the trade is Nemateleotris helfrichi. Merged into it."
-    },
     "crytodendrum-adaesivum": {
       "replaced_by": "cryptodendrum-adhaesivum",
       "since": "2026-12-07",
       "reason": "Misspelt id: the species is Cryptodendrum adhaesivum."
     },
-    "ctenochaetus-hawaiiensis--juvenile": {
-      "replaced_by": "ctenochaetus-hawaiiensis",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
     "ctenochaetus-sp": {
       "replaced_by": "ctenochaetus-striatus",
       "since": "2026-12-07",
       "reason": "Genus record whose only listing was Ctenochaetus striatus; merged into it."
-    },
-    "ctenochaetus-truncatus--yellow-juvenile": {
-      "replaced_by": "ctenochaetus-truncatus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "ctenoides-ales": {
-      "replaced_by": "lima-sp",
-      "since": "2026-12-08",
-      "reason": "Accepted name of the electric flame scallop in the lima-sp record."
-    },
-    "ctenoides-scaber": {
-      "replaced_by": "lima-scabra",
-      "since": "2026-12-08",
-      "reason": "Accepted name of Lima scabra."
-    },
-    "cypho-purpurescens": {
-      "replaced_by": "cypho-purpurascens",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Cypho purpurascens; merged into it."
-    },
-    "dampiera-longipinnis": {
-      "replaced_by": "ogilbyina-novaehollandiae",
-      "since": "2026-12-09",
-      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
-    },
-    "dasyphyllia-echinulata": {
-      "replaced_by": "caulastrea-echinulata",
-      "since": "2026-12-08",
-      "reason": "Original combination of Caulastraea echinulata (Milne Edwards & Haime, 1849)."
-    },
-    "dendrophyllia-aurea": {
-      "replaced_by": "tubastraea-aurea",
-      "since": "2026-12-08",
-      "reason": "Dendrophyllia aurea is a former combination of Tubastraea aurea (WoRMS)."
-    },
-    "ecsenius-flavipes": {
-      "replaced_by": "enchelyurus-flavipes",
-      "since": "2026-12-09",
-      "reason": "\"Ecsenius flavipes\" is not a valid name; the record was a duplicate of Enchelyurus flavipes (Flametail Blenny) and was merged into it."
-    },
-    "elactinus-oceanops": {
-      "replaced_by": "elacatinus-oceanops",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Elacatinus oceanops; merged into it."
-    },
-    "entacmaea-quadricolor--forest-fire": {
-      "replaced_by": "entacmaea-quadricolor",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "entacmaea-quadricolor--rainbow": {
-      "replaced_by": "entacmaea-quadricolor",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "entacmaea-quadricolor--rose": {
-      "replaced_by": "entacmaea-quadricolor",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
     },
     "epicystis-crucifer--green": {
       "replaced_by": "epicystis-crucifer",
@@ -356,115 +66,10 @@
       "since": "2026-12-07",
       "reason": "Former name: WoRMS moved Euphyllia ancora to Fimbriaphyllia."
     },
-    "euphyllia-divisa": {
-      "replaced_by": "fimbriaphyllia-divisa",
-      "since": "2026-12-09",
-      "reason": "Former name of Fimbriaphyllia divisa (WoRMS)."
-    },
-    "euphyllia-paraancora": {
-      "replaced_by": "fimbriaphyllia-paraancora",
-      "since": "2026-12-09",
-      "reason": "Former name of Fimbriaphyllia paraancora (WoRMS)."
-    },
-    "favia-sp": {
-      "replaced_by": "dipsastraea-sp",
-      "since": "2026-12-09",
-      "reason": "Favia sp. is the trade name for Dipsastraea, where WoRMS places the Indo-Pacific \"Favia\"; merged into the Dipsastraea genus record."
-    },
-    "fimbriaphyllia-ancora--bicolor": {
-      "replaced_by": "fimbriaphyllia-ancora",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "fimbriaphyllia-ancora--gold": {
-      "replaced_by": "fimbriaphyllia-ancora",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "fimbriaphyllia-ancora--green": {
-      "replaced_by": "fimbriaphyllia-ancora",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "fimbriaphyllia-ancora--purple": {
-      "replaced_by": "fimbriaphyllia-ancora",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "glyphidodontops-starcki": {
-      "replaced_by": "chrysiptera-starcki",
-      "since": "2026-12-09",
-      "reason": "Former name Glyphidodontops starcki; WoRMS now accepts Chrysiptera starcki."
-    },
-    "glyphidodontops-talboti": {
-      "replaced_by": "chrysiptera-talboti",
-      "since": "2026-12-09",
-      "reason": "Former name Glyphidodontops talboti; WoRMS now accepts Chrysiptera talboti."
-    },
-    "glyphidodontops-tricinctus": {
-      "replaced_by": "chrysiptera-tricincta",
-      "since": "2026-12-09",
-      "reason": "Former name Glyphidodontops tricinctus; WoRMS now accepts Amblypomacentrus tricinctus."
-    },
-    "glyphisodon-cyaneus": {
-      "replaced_by": "chrysiptera-cyanea",
-      "since": "2026-12-08",
-      "reason": "Former combination of Chrysiptera cyanea (WoRMS synonym)."
-    },
-    "gobiidae-sp": {
-      "replaced_by": "stonogobiops-yasha",
-      "since": "2026-12-09",
-      "reason": "The Yasha White Ray Shrimp Goby is Stonogobiops yasha; merged into it."
-    },
-    "gobiodon-strangulatus": {
-      "replaced_by": "gobiodon-acicularis",
-      "since": "2026-12-09",
-      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby most often matches the needlespine coral goby, Gobiodon acicularis."
-    },
-    "gymnothorax-melatemus": {
-      "replaced_by": "gymnothorax-melatremus",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Gymnothorax melatremus; merged into it."
-    },
-    "halichoeres-annularis": {
-      "replaced_by": "halichoeres-marginatus",
-      "since": "2026-12-08",
-      "reason": "Halichoeres annularis is not an accepted name in WoRMS; the fish sold under it (Dusky wrasse) is H. marginatus. Merged into it."
-    },
-    "heniochus-singularis": {
-      "replaced_by": "heniochus-singularius",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Heniochus singularius; merged into it."
-    },
-    "heterocentrotus-mammilatus": {
-      "replaced_by": "heterocentrotus-mamillatus",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Heterocentrotus mamillatus; merged into it."
-    },
     "hymenocera-elegans": {
       "replaced_by": "hymenocera-picta",
       "since": "2026-12-08",
       "reason": "Hymenocera elegans is a junior synonym of H. picta (WoRMS); the record was merged."
-    },
-    "labracinus-longipinnis": {
-      "replaced_by": "ogilbyina-novaehollandiae",
-      "since": "2026-12-09",
-      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
-    },
-    "limaria-orientalis": {
-      "replaced_by": "promantellum-vigens",
-      "since": "2026-12-08",
-      "reason": "Accepted name of Promantellum vigens."
-    },
-    "linckia-purpurea": {
-      "replaced_by": "linckia-teres",
-      "since": "2026-12-08",
-      "reason": "Linckia purpurea is not an accepted species; the purple Linckia sold under this name is the star in the linckia-teres record."
-    },
-    "lobophyllia-pachysepta": {
-      "replaced_by": "acanthastrea-pachysepta",
-      "since": "2026-12-09",
-      "reason": "Synonym of the record's scientific name (WoRMS)."
     },
     "macrodactyla-doreensis--green": {
       "replaced_by": "macrodactyla-doreensis",
@@ -476,120 +81,15 @@
       "since": "2026-12-07",
       "reason": "text-only colour variant removed"
     },
-    "meiacanthus-smithii": {
-      "replaced_by": "meiacanthus-smithi",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Meiacanthus smithi; merged into it."
-    },
     "mithrax-sculptus": {
       "replaced_by": "mithraculus-sculptus",
       "since": "2026-12-08",
       "reason": "Mithrax sculptus is a synonym or former name of this species."
     },
-    "montipora-digitata--contraband": {
-      "replaced_by": "montipora-digitata--contraband-digitata",
-      "since": "2026-12-08",
-      "reason": "Strain renamed to Contraband Digitata."
-    },
-    "montipora-digitata--nuclear-green": {
-      "replaced_by": "montipora-digitata--green-digitata",
-      "since": "2026-12-08",
-      "reason": "Strain renamed to Green Digitata."
-    },
-    "naso-elegans--female": {
-      "replaced_by": "naso-elegans",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "naso-elegans--male": {
-      "replaced_by": "naso-elegans",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "naso-lituratus--female": {
-      "replaced_by": "naso-lituratus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "naso-lituratus--male": {
-      "replaced_by": "naso-lituratus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
     "neopetrolisthes-ohshimai": {
       "replaced_by": "neopetrolisthes-maculatus",
       "since": "2026-12-08",
       "reason": "Neopetrolisthes ohshimai is a synonym or former name of this species."
-    },
-    "nesiotes-purpurascens": {
-      "replaced_by": "cypho-purpurascens",
-      "since": "2026-12-09",
-      "reason": "Synonym of Cypho purpurascens (WoRMS)."
-    },
-    "ogilbyina-velifera": {
-      "replaced_by": "oxycercichthys-veliferus",
-      "since": "2026-12-09",
-      "reason": "Synonym of Oxycercichthys veliferus (WoRMS)."
-    },
-    "ophiure-protoreaster": {
-      "replaced_by": "ophiuroidea-sp",
-      "since": "2026-12-09",
-      "reason": "Not a valid scientific name; a generic fancy brittle star listing, merged into the brittle star record."
-    },
-    "ophiuroidea-megacantha": {
-      "replaced_by": "ophiuroidea-sp",
-      "since": "2026-12-09",
-      "reason": "Not a valid scientific name; the red brittle star listing cannot be identified to species and was merged into the brittle star record."
-    },
-    "ostracion-cubicus": {
-      "replaced_by": "ostracion-cubicum",
-      "since": "2026-12-09",
-      "reason": "Duplicate of Ostracion cubicum under a misspelled name; merged into it."
-    },
-    "pachyclavularia-violacea": {
-      "replaced_by": "briareum-violaceum",
-      "since": "2026-12-09",
-      "reason": "Former name of Briareum violaceum (WoRMS)."
-    },
-    "paracanthurus-hepatus--yellow-belly": {
-      "replaced_by": "paracanthurus-hepatus",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "paracentropyge-colini": {
-      "replaced_by": "centropyge-colini",
-      "since": "2026-12-09",
-      "reason": "WoRMS places the species in Centropyge; duplicate merged into Centropyge colini."
-    },
-    "paracentropyge-multifasciata": {
-      "replaced_by": "centropyge-multifasciata",
-      "since": "2026-12-09",
-      "reason": "WoRMS places the species in Centropyge; duplicate merged into Centropyge multifasciata."
-    },
-    "paracentropyge-venusta": {
-      "replaced_by": "centropyge-venustus",
-      "since": "2026-12-09",
-      "reason": "WoRMS places the species in Centropyge (Centropyge venusta); duplicate merged into it."
-    },
-    "parascolymia-vitiensis": {
-      "replaced_by": "lobophyllia-vitiensis",
-      "since": "2026-12-09",
-      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
-    },
-    "parazoanthus-gracilis": {
-      "replaced_by": "undescribed-zoanthid",
-      "since": "2026-12-09",
-      "reason": "Former name of Hydrozoanthus gracilis, the yellow polyps record."
-    },
-    "parupeneus-cyclostoma": {
-      "replaced_by": "parupeneus-cyclostomus",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Parupeneus cyclostomus (the yellow colour phase sold as Yellow Goatfish); merged into it."
-    },
-    "pegasus-volitans": {
-      "replaced_by": "parapegasus-natans",
-      "since": "2026-12-09",
-      "reason": "Accepted name Pegasus volitans resolves to the existing published Parapegasus natans record."
     },
     "periclimenes-holthuisi": {
       "replaced_by": "ancylomenes-holthuisi",
@@ -606,21 +106,6 @@
       "since": "2026-12-08",
       "reason": "Periclimenes pedersoni is a synonym or former name of this species."
     },
-    "pholidichthyidae-sp": {
-      "replaced_by": "pholidichthys-leucotaenia",
-      "since": "2026-12-09",
-      "reason": "Family-level duplicate of the Engineer Goby, Pholidichthys leucotaenia; merged into it."
-    },
-    "plerogyra-turbida": {
-      "replaced_by": "nemanzophyllia-turbida",
-      "since": "2026-12-09",
-      "reason": "Trade name of the fox coral, Nemenzophyllia turbida."
-    },
-    "pomacentrus-traceyi": {
-      "replaced_by": "chrysiptera-traceyi",
-      "since": "2026-12-09",
-      "reason": "Former name Pomacentrus traceyi; WoRMS now accepts Chrysiptera traceyi."
-    },
     "premnas-biaculeatus": {
       "replaced_by": "amphiprion-biaculeatus",
       "since": "2026-12-07",
@@ -635,151 +120,6 @@
       "replaced_by": "zoanthus-sp--sunny-d",
       "since": "2026-12-07",
       "reason": "Sunny D is a Zoanthus strain; it moved from Palythoa to Zoanthus."
-    },
-    "pseudanthias-aurulentus": {
-      "replaced_by": "pyronotanthias-aurulentus",
-      "since": "2026-12-08",
-      "reason": "Same species: Pseudanthias aurulentus is now Pyronotanthias aurulentus."
-    },
-    "pseudanthias-ignitus": {
-      "replaced_by": "nemanthias-ignitus",
-      "since": "2026-12-08",
-      "reason": "Same species: Pseudanthias ignitus is now Nemanthias ignitus."
-    },
-    "pseudanthias-kashiwae": {
-      "replaced_by": "pseudanthias-cooperi",
-      "since": "2026-12-08",
-      "reason": "WoRMS treats Pseudanthias kashiwae as a synonym of Pseudanthias cooperi."
-    },
-    "pseudanthias-squamipinnis--female": {
-      "replaced_by": "pseudanthias-squamipinnis",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "pseudanthias-squamipinnis--male": {
-      "replaced_by": "pseudanthias-squamipinnis",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
-    },
-    "pseudanthias-tuka": {
-      "replaced_by": "mirolabrichthys-tuka",
-      "since": "2026-12-08",
-      "reason": "Same species: Pseudanthias tuka is now Mirolabrichthys tuka."
-    },
-    "pseudochromis-diadema": {
-      "replaced_by": "pictichromis-diadema",
-      "since": "2026-12-09",
-      "reason": "Old combination of Pictichromis diadema (WoRMS); merged into the accepted name."
-    },
-    "pseudochromis-fridmani-x-sankey": {
-      "replaced_by": "pseudochromis-fridmani-x-sankeyi",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of the Pseudochromis fridmani x sankeyi hybrid; merged into it."
-    },
-    "pseudochromis-mccullochi": {
-      "replaced_by": "cypho-purpurascens",
-      "since": "2026-12-09",
-      "reason": "Pseudochromis mccullochi is a synonym of Cypho purpurascens (WoRMS); merged into it."
-    },
-    "pseudochromis-novaehollandiae": {
-      "replaced_by": "ogilbyina-novaehollandiae",
-      "since": "2026-12-09",
-      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
-    },
-    "pseudochromis-paccagnellae": {
-      "replaced_by": "pictichromis-paccagnellae",
-      "since": "2026-12-09",
-      "reason": "Old combination of Pictichromis paccagnellae (WoRMS); merged into the accepted name."
-    },
-    "pseudochromis-porphyreus": {
-      "replaced_by": "pictichromis-porphyrea",
-      "since": "2026-12-09",
-      "reason": "Old combination of Pictichromis porphyrea (WoRMS); merged into the accepted name."
-    },
-    "pseudochromis-purpurascens": {
-      "replaced_by": "cypho-purpurascens",
-      "since": "2026-12-09",
-      "reason": "Synonym of Cypho purpurascens (WoRMS)."
-    },
-    "pseudochromis-splendens": {
-      "replaced_by": "manonichthys-splendens",
-      "since": "2026-12-09",
-      "reason": "Former combination of Manonichthys splendens (WoRMS)."
-    },
-    "pseudochromis-veliferus": {
-      "replaced_by": "oxycercichthys-veliferus",
-      "since": "2026-12-09",
-      "reason": "Synonym of Oxycercichthys veliferus (WoRMS)."
-    },
-    "pseudoplesiops-sargenti": {
-      "replaced_by": "pseudoplesiops-typus",
-      "since": "2026-12-09",
-      "reason": "Synonym of Pseudoplesiops typus (WoRMS)."
-    },
-    "ricordea-sp": {
-      "replaced_by": "ricordea-florida",
-      "since": "2026-12-08",
-      "reason": "Ricordea has only two accepted species (WoRMS). The genus record's listings were Ricordea florida; merged into it."
-    },
-    "sabellastarta-sp": {
-      "replaced_by": "sabellastarte-sp",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Sabellastarte sp.; merged into it."
-    },
-    "scolymia-australis": {
-      "replaced_by": "homophyllia-australis",
-      "since": "2026-12-09",
-      "reason": "Former name of Homophyllia australis (WoRMS)."
-    },
-    "scolymia-vitiensis": {
-      "replaced_by": "lobophyllia-vitiensis",
-      "since": "2026-12-09",
-      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
-    },
-    "scolymia-wellsi": {
-      "replaced_by": "scolymia-wellsii",
-      "since": "2026-12-08",
-      "reason": "Spelling variant; WoRMS accepts Scolymia wellsii."
-    },
-    "scorpaena-frondosa": {
-      "replaced_by": "rhinopias-frondosa",
-      "since": "2026-12-09",
-      "reason": "Synonym of Rhinopias frondosa (WoRMS)."
-    },
-    "scorpaena-horrida": {
-      "replaced_by": "synanceia-horrida",
-      "since": "2026-12-09",
-      "reason": "Synonym of Synanceia horrida (WoRMS)."
-    },
-    "scytaster-galatheae": {
-      "replaced_by": "nardoa-galatheae",
-      "since": "2026-12-08",
-      "reason": "Former name of Nardoa galatheae."
-    },
-    "siderea-thyrsoidea": {
-      "replaced_by": "siderea-thysoidea",
-      "since": "2026-12-09",
-      "reason": "Alternative spelling of Siderea thysoidea (as Gymnothorax thyrsoideus in older sources); points to the accepted record."
-    },
-    "siganus-usp": {
-      "replaced_by": "siganus-uspi",
-      "since": "2026-12-09",
-      "reason": "Misspelled duplicate of Siganus uspi; merged into it."
-    },
-    "sinularia-dura": {
-      "replaced_by": "sinularia-brassica",
-      "since": "2026-12-09",
-      "reason": "Sinularia dura is a junior synonym of Sinularia brassica (WoRMS)."
-    },
-    "spirobranchus-porites": {
-      "replaced_by": "spirobranchus-giganteus",
-      "since": "2026-12-09",
-      "reason": "Duplicate of the Christmas tree worm rock (Spirobranchus giganteus on Porites); merged into it."
-    },
-    "spondylus-sp": {
-      "replaced_by": "spondyllus-sp",
-      "since": "2026-12-08",
-      "reason": "Correct spelling of the genus Spondylus."
     },
     "stichodactyla-gigantea--green": {
       "replaced_by": "stichodactyla-gigantea",
@@ -811,32 +151,72 @@
       "since": "2026-12-07",
       "reason": "Duplicate: the red carpet anemones filed under it are Stichodactyla haddoni; the soft coral listed under it is not an anemone."
     },
-    "symphyllia-sp": {
-      "replaced_by": "lobophyllia-sp",
-      "since": "2026-12-09",
-      "reason": "WoRMS treats Symphyllia as a synonym of Lobophyllia; merged into the Lobophyllia genus record."
-    },
-    "synanceichthys-verrucosus": {
-      "replaced_by": "synanceia-verrucosa",
-      "since": "2026-12-09",
-      "reason": "Synonym of Synanceia verrucosa (WoRMS)."
-    },
-    "synchiropus-kuiteri": {
-      "replaced_by": "dactylopus-kuiteri",
-      "since": "2026-12-09",
-      "reason": "Synonym of Dactylopus kuiteri (WoRMS)."
-    },
-    "thalassoma-klunzingeri": {
-      "replaced_by": "thalassoma-rueppellii",
-      "since": "2026-12-08",
-      "reason": "Junior synonym of Thalassoma rueppellii (WoRMS)."
-    },
-    "trachyphyllia-geoffroyi--green": {
+    "wellsophyllia-radiata": {
       "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-07",
+      "reason": "Former name: Wellsophyllia radiata is a synonym of Trachyphyllia geoffroyi."
+    },
+    "zebrasoma-desjardini": {
+      "replaced_by": "zebrasoma-desjardinii",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Zebrasoma desjardinii; merged into it."
+    },
+    "zebrasoma-sp": {
+      "replaced_by": "zebrasoma-scopas",
+      "since": "2026-12-07",
+      "reason": "Genus record whose only listing was a yellow-phase Zebrasoma scopas; merged into it."
+    },
+    "zebrasoma-veliferum": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-07",
+      "reason": "Zebrasoma veliferum is a synonym of Zebrasoma velifer (WoRMS); merged into it."
+    },
+    "zebrasoma-vliferum": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-07",
+      "reason": "Misspelled duplicate of Zebrasoma velifer; merged into it."
+    },
+    "zoanthus-sp--bam-bam": {
+      "replaced_by": "zoanthus-sp--red-bam-bam",
+      "since": "2026-12-07",
+      "reason": "Bam Bam and Orange Bam Bam are other names for Red Bam Bam; the variant was merged into it."
+    },
+    "entacmaea-quadricolor--rose": {
+      "replaced_by": "entacmaea-quadricolor",
       "since": "2026-12-08",
       "reason": "text-only variant removed"
     },
-    "trachyphyllia-geoffroyi--rainbow": {
+    "entacmaea-quadricolor--rainbow": {
+      "replaced_by": "entacmaea-quadricolor",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "entacmaea-quadricolor--forest-fire": {
+      "replaced_by": "entacmaea-quadricolor",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--green": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--gold": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--purple": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "fimbriaphyllia-ancora--bicolor": {
+      "replaced_by": "fimbriaphyllia-ancora",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "trachyphyllia-geoffroyi--green": {
       "replaced_by": "trachyphyllia-geoffroyi",
       "since": "2026-12-08",
       "reason": "text-only variant removed"
@@ -846,10 +226,40 @@
       "since": "2026-12-08",
       "reason": "text-only variant removed"
     },
-    "trachyphyllia-radiata": {
+    "trachyphyllia-geoffroyi--rainbow": {
       "replaced_by": "trachyphyllia-geoffroyi",
-      "since": "2026-12-09",
-      "reason": "Trachyphyllia radiata is a synonym of Trachyphyllia geoffroyi (WoRMS); merged into it."
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "amphiprion-ocellaris--longfin": {
+      "replaced_by": "amphiprion-ocellaris",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "amphiprion-percula--longfin": {
+      "replaced_by": "amphiprion-percula",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "cryptocentrus-cinctus--brown": {
+      "replaced_by": "cryptocentrus-cinctus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "paracanthurus-hepatus--yellow-belly": {
+      "replaced_by": "paracanthurus-hepatus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "pseudanthias-squamipinnis--female": {
+      "replaced_by": "pseudanthias-squamipinnis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "pseudanthias-squamipinnis--male": {
+      "replaced_by": "pseudanthias-squamipinnis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
     },
     "tridacna-maxima--blue": {
       "replaced_by": "tridacna-maxima",
@@ -871,10 +281,190 @@
       "since": "2026-12-08",
       "reason": "text-only variant removed"
     },
+    "acanthurus-coeruleus--juvenile": {
+      "replaced_by": "acanthurus-coeruleus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-olivaceus--juvenile": {
+      "replaced_by": "acanthurus-olivaceus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-pyroferus--half-black-juvenile": {
+      "replaced_by": "acanthurus-pyroferus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-pyroferus--yellow-juvenile": {
+      "replaced_by": "acanthurus-pyroferus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "acanthurus-tristis--eibli-mimic-juvenile": {
+      "replaced_by": "acanthurus-tristis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "ctenochaetus-hawaiiensis--juvenile": {
+      "replaced_by": "ctenochaetus-hawaiiensis",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "ctenochaetus-truncatus--yellow-juvenile": {
+      "replaced_by": "ctenochaetus-truncatus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-elegans--female": {
+      "replaced_by": "naso-elegans",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-elegans--male": {
+      "replaced_by": "naso-elegans",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-lituratus--female": {
+      "replaced_by": "naso-lituratus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "naso-lituratus--male": {
+      "replaced_by": "naso-lituratus",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "zebrasoma-desjardinii--juvenile": {
+      "replaced_by": "zebrasoma-desjardinii",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "zebrasoma-scopas--yellow": {
+      "replaced_by": "zebrasoma-scopas",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "zebrasoma-velifer--juvenile": {
+      "replaced_by": "zebrasoma-velifer",
+      "since": "2026-12-08",
+      "reason": "text-only variant removed"
+    },
+    "astropecten-polycanthus": {
+      "replaced_by": "astropecten-polyacanthus",
+      "since": "2026-12-08",
+      "reason": "Misspelled duplicate of Astropecten polyacanthus; merged into it."
+    },
+    "scytaster-galatheae": {
+      "replaced_by": "nardoa-galatheae",
+      "since": "2026-12-08",
+      "reason": "Former name of Nardoa galatheae."
+    },
+    "amplexidiscus-sp": {
+      "replaced_by": "amplexidiscus-fenestrafer",
+      "since": "2026-12-08",
+      "reason": "Amplexidiscus has a single species (WoRMS); the genus record is A. fenestrafer."
+    },
+    "ricordea-sp": {
+      "replaced_by": "ricordea-florida",
+      "since": "2026-12-08",
+      "reason": "Ricordea has only two accepted species (WoRMS). The genus record's listings were Ricordea florida; merged into it."
+    },
+    "linckia-purpurea": {
+      "replaced_by": "linckia-teres",
+      "since": "2026-12-08",
+      "reason": "Linckia purpurea is not an accepted species; the purple Linckia sold under this name is the star in the linckia-teres record."
+    },
+    "pseudanthias-kashiwae": {
+      "replaced_by": "pseudanthias-cooperi",
+      "since": "2026-12-08",
+      "reason": "WoRMS treats Pseudanthias kashiwae as a synonym of Pseudanthias cooperi."
+    },
+    "pseudanthias-ignitus": {
+      "replaced_by": "nemanthias-ignitus",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias ignitus is now Nemanthias ignitus."
+    },
+    "pseudanthias-aurulentus": {
+      "replaced_by": "pyronotanthias-aurulentus",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias aurulentus is now Pyronotanthias aurulentus."
+    },
+    "spondylus-sp": {
+      "replaced_by": "spondyllus-sp",
+      "since": "2026-12-08",
+      "reason": "Correct spelling of the genus Spondylus."
+    },
+    "ctenoides-ales": {
+      "replaced_by": "lima-sp",
+      "since": "2026-12-08",
+      "reason": "Accepted name of the electric flame scallop in the lima-sp record."
+    },
+    "ctenoides-scaber": {
+      "replaced_by": "lima-scabra",
+      "since": "2026-12-08",
+      "reason": "Accepted name of Lima scabra."
+    },
+    "limaria-orientalis": {
+      "replaced_by": "promantellum-vigens",
+      "since": "2026-12-08",
+      "reason": "Accepted name of Promantellum vigens."
+    },
     "tridacna-ningaloo": {
       "replaced_by": "tridacna-noae",
       "since": "2026-12-08",
       "reason": "Junior synonym of Tridacna noae, described from Ningaloo Reef."
+    },
+    "pseudanthias-tuka": {
+      "replaced_by": "mirolabrichthys-tuka",
+      "since": "2026-12-08",
+      "reason": "Same species: Pseudanthias tuka is now Mirolabrichthys tuka."
+    },
+    "acropora-plana": {
+      "replaced_by": "acropora-tenuis",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Acropora tenuis in WoRMS; merged into it."
+    },
+    "acanthastrea-lordhowensis": {
+      "replaced_by": "micromussa-lordhowensis",
+      "since": "2026-12-08",
+      "reason": "Former name: Acanthastrea lordhowensis was moved to Micromussa in 2016."
+    },
+    "acropora-rosaria": {
+      "replaced_by": "acropora-loripes",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Acropora loripes in WoRMS."
+    },
+    "acropora-sp--garf-bonsai": {
+      "replaced_by": "acropora-valida--garf-bonsai",
+      "since": "2026-12-08",
+      "reason": "Garf Bonsai is sold as Acropora valida; the strain moved from the genus record."
+    },
+    "acropora-sp--dallas": {
+      "replaced_by": "acropora-yongei--dallas",
+      "since": "2026-12-08",
+      "reason": "Dallas is a green staghorn, probably Acropora yongei; the strain moved from the genus record."
+    },
+    "dasyphyllia-echinulata": {
+      "replaced_by": "caulastrea-echinulata",
+      "since": "2026-12-08",
+      "reason": "Original combination of Caulastraea echinulata (Milne Edwards & Haime, 1849)."
+    },
+    "scolymia-wellsi": {
+      "replaced_by": "scolymia-wellsii",
+      "since": "2026-12-08",
+      "reason": "Spelling variant; WoRMS accepts Scolymia wellsii."
+    },
+    "acanthastrea-bowerbanki": {
+      "replaced_by": "homophyllia-bowerbanki",
+      "since": "2026-12-08",
+      "reason": "Acanthastrea bowerbanki is a former combination; WoRMS accepts Homophyllia bowerbanki."
+    },
+    "dendrophyllia-aurea": {
+      "replaced_by": "tubastraea-aurea",
+      "since": "2026-12-08",
+      "reason": "Dendrophyllia aurea is a former combination of Tubastraea aurea (WoRMS)."
     },
     "tubastraea-micrantha": {
       "replaced_by": "tubastraea-micranthus",
@@ -906,55 +496,465 @@
       "since": "2026-12-08",
       "reason": "Misspelt genus: the accepted name is Tubastraea (WoRMS)."
     },
+    "glyphisodon-cyaneus": {
+      "replaced_by": "chrysiptera-cyanea",
+      "since": "2026-12-08",
+      "reason": "Former combination of Chrysiptera cyanea (WoRMS synonym)."
+    },
+    "abudefduf-cyaneus": {
+      "replaced_by": "chrysiptera-cyanea",
+      "since": "2026-12-08",
+      "reason": "Former combination of Chrysiptera cyanea (WoRMS synonym)."
+    },
+    "montipora-digitata--nuclear-green": {
+      "replaced_by": "montipora-digitata--green-digitata",
+      "since": "2026-12-08",
+      "reason": "Strain renamed to Green Digitata."
+    },
+    "montipora-digitata--contraband": {
+      "replaced_by": "montipora-digitata--contraband-digitata",
+      "since": "2026-12-08",
+      "reason": "Strain renamed to Contraband Digitata."
+    },
+    "halichoeres-annularis": {
+      "replaced_by": "halichoeres-marginatus",
+      "since": "2026-12-08",
+      "reason": "Halichoeres annularis is not an accepted name in WoRMS; the fish sold under it (Dusky wrasse) is H. marginatus. Merged into it."
+    },
+    "thalassoma-klunzingeri": {
+      "replaced_by": "thalassoma-rueppellii",
+      "since": "2026-12-08",
+      "reason": "Junior synonym of Thalassoma rueppellii (WoRMS)."
+    },
+    "anampses-twisti": {
+      "replaced_by": "anampses-twistii",
+      "since": "2026-12-08",
+      "reason": "Misspelled duplicate of Anampses twistii; merged into it."
+    },
+    "cheilinus-bimaculatus": {
+      "replaced_by": "oxycheilinus-bimaculatus",
+      "since": "2026-12-08",
+      "reason": "Former combination of Oxycheilinus bimaculatus (WoRMS synonym); merged into it."
+    },
+    "amblyeleotris-decora": {
+      "replaced_by": "nemateleotris-decora",
+      "since": "2026-12-09",
+      "reason": "No such Amblyeleotris species; the Decora Goby of the trade is Nemateleotris decora. Merged into it."
+    },
+    "amblygobius-palaena": {
+      "replaced_by": "amblygobius-phalaena",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Amblygobius phalaena; merged into it."
+    },
+    "amblygobius-rainfordi": {
+      "replaced_by": "koumansetta-rainfordi",
+      "since": "2026-12-09",
+      "reason": "Old genus name of Koumansetta rainfordi (WoRMS); merged into it."
+    },
+    "cryptocentrus-helfrichi": {
+      "replaced_by": "nemateleotris-helfrichi",
+      "since": "2026-12-09",
+      "reason": "No such Cryptocentrus species; the Helfrichi Goby of the trade is Nemateleotris helfrichi. Merged into it."
+    },
+    "elactinus-oceanops": {
+      "replaced_by": "elacatinus-oceanops",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Elacatinus oceanops; merged into it."
+    },
+    "gobiidae-sp": {
+      "replaced_by": "stonogobiops-yasha",
+      "since": "2026-12-09",
+      "reason": "The Yasha White Ray Shrimp Goby is Stonogobiops yasha; merged into it."
+    },
+    "heniochus-singularis": {
+      "replaced_by": "heniochus-singularius",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Heniochus singularius; merged into it."
+    },
+    "ecsenius-flavipes": {
+      "replaced_by": "enchelyurus-flavipes",
+      "since": "2026-12-09",
+      "reason": "\"Ecsenius flavipes\" is not a valid name; the record was a duplicate of Enchelyurus flavipes (Flametail Blenny) and was merged into it."
+    },
+    "meiacanthus-smithii": {
+      "replaced_by": "meiacanthus-smithi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Meiacanthus smithi; merged into it."
+    },
+    "pholidichthyidae-sp": {
+      "replaced_by": "pholidichthys-leucotaenia",
+      "since": "2026-12-09",
+      "reason": "Family-level duplicate of the Engineer Goby, Pholidichthys leucotaenia; merged into it."
+    },
+    "chromis-cyaneus": {
+      "replaced_by": "chromis-cyanea",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Azurina cyanea (Chromis cyaneus is a misspelled form of Chromis cyanea); merged into it."
+    },
+    "chaetodon-kleini": {
+      "replaced_by": "chaetodon-kleinii",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chaetodon kleinii; merged into it."
+    },
+    "chaetodontoplus-meredithii": {
+      "replaced_by": "chaetodontoplus-meredithi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chaetodontoplus meredithi; merged into it."
+    },
+    "centropyge-loriculus": {
+      "replaced_by": "centropyge-loricula",
+      "since": "2026-12-09",
+      "reason": "Duplicate of the flame angelfish; merged into its record (WoRMS accepts Centropyge loriculus)."
+    },
+    "centropyge-tibicin": {
+      "replaced_by": "centropyge-tibicen",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Centropyge tibicen; merged into it."
+    },
+    "centropyge-vroliki": {
+      "replaced_by": "centropyge-vrolikii",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Centropyge vrolikii; merged into it."
+    },
+    "paracentropyge-colini": {
+      "replaced_by": "centropyge-colini",
+      "since": "2026-12-09",
+      "reason": "WoRMS places the species in Centropyge; duplicate merged into Centropyge colini."
+    },
+    "paracentropyge-multifasciata": {
+      "replaced_by": "centropyge-multifasciata",
+      "since": "2026-12-09",
+      "reason": "WoRMS places the species in Centropyge; duplicate merged into Centropyge multifasciata."
+    },
+    "paracentropyge-venusta": {
+      "replaced_by": "centropyge-venustus",
+      "since": "2026-12-09",
+      "reason": "WoRMS places the species in Centropyge (Centropyge venusta); duplicate merged into it."
+    },
+    "chrysiptera-starck": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Chrysiptera starcki; merged into it."
+    },
+    "abudefduf-parasema": {
+      "replaced_by": "chrysiptera-parasema",
+      "since": "2026-12-09",
+      "reason": "Former name Abudefduf parasema; WoRMS now accepts Chrysiptera parasema."
+    },
+    "abudefduf-starcki": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Former name Abudefduf starcki; WoRMS now accepts Chrysiptera starcki."
+    },
+    "glyphidodontops-starcki": {
+      "replaced_by": "chrysiptera-starcki",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops starcki; WoRMS now accepts Chrysiptera starcki."
+    },
+    "glyphidodontops-talboti": {
+      "replaced_by": "chrysiptera-talboti",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops talboti; WoRMS now accepts Chrysiptera talboti."
+    },
+    "pomacentrus-traceyi": {
+      "replaced_by": "chrysiptera-traceyi",
+      "since": "2026-12-09",
+      "reason": "Former name Pomacentrus traceyi; WoRMS now accepts Chrysiptera traceyi."
+    },
+    "glyphidodontops-tricinctus": {
+      "replaced_by": "chrysiptera-tricincta",
+      "since": "2026-12-09",
+      "reason": "Former name Glyphidodontops tricinctus; WoRMS now accepts Amblypomacentrus tricinctus."
+    },
+    "amphirion-polymnus": {
+      "replaced_by": "amphiprion-polymnus",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Amphiprion polymnus with a misspelled genus; merged into it."
+    },
+    "gobiodon-strangulatus": {
+      "replaced_by": "gobiodon-acicularis",
+      "since": "2026-12-09",
+      "reason": "No species Gobiodon strangulatus exists (WoRMS); the trade Black Clown Goby most often matches the needlespine coral goby, Gobiodon acicularis."
+    },
+    "amblygobius-hectori": {
+      "replaced_by": "koumansetta-hectori",
+      "since": "2026-12-09",
+      "reason": "Former combination of Koumansetta hectori (WoRMS synonym)."
+    },
+    "anacropora-sp--green-goblin": {
+      "replaced_by": "anacropora-forbesi--green-goblin",
+      "since": "2026-12-09",
+      "reason": "Green Goblin is an Anacropora forbesi strain; it moved from the genus record."
+    },
+    "anacropora-sp--electric-lemonade": {
+      "replaced_by": "anacropora-forbesi--green-goblin",
+      "since": "2026-12-09",
+      "reason": "Electric Lemonade is another name for Green Goblin, an Anacropora forbesi strain; the variants were merged."
+    },
+    "anacropora-sp--the-thing": {
+      "replaced_by": "anacropora-forbesi--green-goblin",
+      "since": "2026-12-09",
+      "reason": "The Thing is another name for Green Goblin, an Anacropora forbesi strain; the variants were merged."
+    },
+    "anacropora-sp--tropicana": {
+      "replaced_by": "anacropora-forbesi--tropicana",
+      "since": "2026-12-09",
+      "reason": "Tropicana is an Anacropora forbesi strain; it moved from the genus record."
+    },
+    "anacropora-sp--goldenrod": {
+      "replaced_by": "anacropora-forbesi--goldenrod",
+      "since": "2026-12-09",
+      "reason": "Goldenrod is an Anacropora forbesi strain; it moved from the genus record."
+    },
+    "cypho-purpurescens": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Cypho purpurascens; merged into it."
+    },
+    "pseudochromis-mccullochi": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Pseudochromis mccullochi is a synonym of Cypho purpurascens (WoRMS); merged into it."
+    },
+    "pseudochromis-purpurascens": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Synonym of Cypho purpurascens (WoRMS)."
+    },
+    "nesiotes-purpurascens": {
+      "replaced_by": "cypho-purpurascens",
+      "since": "2026-12-09",
+      "reason": "Synonym of Cypho purpurascens (WoRMS)."
+    },
+    "pseudochromis-novaehollandiae": {
+      "replaced_by": "ogilbyina-novaehollandiae",
+      "since": "2026-12-09",
+      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
+    },
+    "dampiera-longipinnis": {
+      "replaced_by": "ogilbyina-novaehollandiae",
+      "since": "2026-12-09",
+      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
+    },
+    "labracinus-longipinnis": {
+      "replaced_by": "ogilbyina-novaehollandiae",
+      "since": "2026-12-09",
+      "reason": "Synonym of Ogilbyina novaehollandiae (WoRMS)."
+    },
+    "pseudochromis-splendens": {
+      "replaced_by": "manonichthys-splendens",
+      "since": "2026-12-09",
+      "reason": "Former combination of Manonichthys splendens (WoRMS)."
+    },
+    "pseudoplesiops-sargenti": {
+      "replaced_by": "pseudoplesiops-typus",
+      "since": "2026-12-09",
+      "reason": "Synonym of Pseudoplesiops typus (WoRMS)."
+    },
+    "pseudochromis-paccagnellae": {
+      "replaced_by": "pictichromis-paccagnellae",
+      "since": "2026-12-09",
+      "reason": "Old combination of Pictichromis paccagnellae (WoRMS); merged into the accepted name."
+    },
+    "pseudochromis-diadema": {
+      "replaced_by": "pictichromis-diadema",
+      "since": "2026-12-09",
+      "reason": "Old combination of Pictichromis diadema (WoRMS); merged into the accepted name."
+    },
+    "pseudochromis-porphyreus": {
+      "replaced_by": "pictichromis-porphyrea",
+      "since": "2026-12-09",
+      "reason": "Old combination of Pictichromis porphyrea (WoRMS); merged into the accepted name."
+    },
+    "pseudochromis-fridmani-x-sankey": {
+      "replaced_by": "pseudochromis-fridmani-x-sankeyi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of the Pseudochromis fridmani x sankeyi hybrid; merged into it."
+    },
+    "gymnothorax-melatemus": {
+      "replaced_by": "gymnothorax-melatremus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Gymnothorax melatremus; merged into it."
+    },
+    "siderea-thyrsoidea": {
+      "replaced_by": "siderea-thysoidea",
+      "since": "2026-12-09",
+      "reason": "Alternative spelling of Siderea thysoidea (as Gymnothorax thyrsoideus in older sources); points to the accepted record."
+    },
+    "apogon-melas": {
+      "replaced_by": "apogonichthyoides-melas",
+      "since": "2026-12-09",
+      "reason": "Former name: WoRMS places Apogon melas in Apogonichthyoides."
+    },
+    "cephalopholis-miniatus": {
+      "replaced_by": "cephalopholis-miniata",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Cephalopholis miniata; merged into it."
+    },
+    "scorpaena-frondosa": {
+      "replaced_by": "rhinopias-frondosa",
+      "since": "2026-12-09",
+      "reason": "Synonym of Rhinopias frondosa (WoRMS)."
+    },
+    "scorpaena-horrida": {
+      "replaced_by": "synanceia-horrida",
+      "since": "2026-12-09",
+      "reason": "Synonym of Synanceia horrida (WoRMS)."
+    },
+    "synanceichthys-verrucosus": {
+      "replaced_by": "synanceia-verrucosa",
+      "since": "2026-12-09",
+      "reason": "Synonym of Synanceia verrucosa (WoRMS)."
+    },
+    "synchiropus-kuiteri": {
+      "replaced_by": "dactylopus-kuiteri",
+      "since": "2026-12-09",
+      "reason": "Synonym of Dactylopus kuiteri (WoRMS)."
+    },
+    "pseudochromis-veliferus": {
+      "replaced_by": "oxycercichthys-veliferus",
+      "since": "2026-12-09",
+      "reason": "Synonym of Oxycercichthys veliferus (WoRMS)."
+    },
+    "ogilbyina-velifera": {
+      "replaced_by": "oxycercichthys-veliferus",
+      "since": "2026-12-09",
+      "reason": "Synonym of Oxycercichthys veliferus (WoRMS)."
+    },
+    "siganus-usp": {
+      "replaced_by": "siganus-uspi",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Siganus uspi; merged into it."
+    },
+    "favia-sp": {
+      "replaced_by": "dipsastraea-sp",
+      "since": "2026-12-09",
+      "reason": "Favia sp. is the trade name for Dipsastraea, where WoRMS places the Indo-Pacific \"Favia\"; merged into the Dipsastraea genus record."
+    },
+    "symphyllia-sp": {
+      "replaced_by": "lobophyllia-sp",
+      "since": "2026-12-09",
+      "reason": "WoRMS treats Symphyllia as a synonym of Lobophyllia; merged into the Lobophyllia genus record."
+    },
+    "trachyphyllia-radiata": {
+      "replaced_by": "trachyphyllia-geoffroyi",
+      "since": "2026-12-09",
+      "reason": "Trachyphyllia radiata is a synonym of Trachyphyllia geoffroyi (WoRMS); merged into it."
+    },
+    "lobophyllia-pachysepta": {
+      "replaced_by": "acanthastrea-pachysepta",
+      "since": "2026-12-09",
+      "reason": "Synonym of the record's scientific name (WoRMS)."
+    },
+    "scolymia-vitiensis": {
+      "replaced_by": "lobophyllia-vitiensis",
+      "since": "2026-12-09",
+      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
+    },
+    "parascolymia-vitiensis": {
+      "replaced_by": "lobophyllia-vitiensis",
+      "since": "2026-12-09",
+      "reason": "Former name of Lobophyllia vitiensis (WoRMS)."
+    },
+    "scolymia-australis": {
+      "replaced_by": "homophyllia-australis",
+      "since": "2026-12-09",
+      "reason": "Former name of Homophyllia australis (WoRMS)."
+    },
+    "euphyllia-divisa": {
+      "replaced_by": "fimbriaphyllia-divisa",
+      "since": "2026-12-09",
+      "reason": "Former name of Fimbriaphyllia divisa (WoRMS)."
+    },
+    "euphyllia-paraancora": {
+      "replaced_by": "fimbriaphyllia-paraancora",
+      "since": "2026-12-09",
+      "reason": "Former name of Fimbriaphyllia paraancora (WoRMS)."
+    },
+    "plerogyra-turbida": {
+      "replaced_by": "nemanzophyllia-turbida",
+      "since": "2026-12-09",
+      "reason": "Trade name of the fox coral, Nemenzophyllia turbida."
+    },
+    "sinularia-dura": {
+      "replaced_by": "sinularia-brassica",
+      "since": "2026-12-09",
+      "reason": "Sinularia dura is a junior synonym of Sinularia brassica (WoRMS)."
+    },
+    "pachyclavularia-violacea": {
+      "replaced_by": "briareum-violaceum",
+      "since": "2026-12-09",
+      "reason": "Former name of Briareum violaceum (WoRMS)."
+    },
+    "collopsongia-sp": {
+      "replaced_by": "collospongia-sp",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Collospongia sp.; merged into it."
+    },
     "varies-sp": {
       "replaced_by": null,
       "since": "2026-12-09",
       "reason": "Not a taxon: a placeholder name from a shop listing (\"varies\")."
     },
-    "wellsophyllia-radiata": {
-      "replaced_by": "trachyphyllia-geoffroyi",
-      "since": "2026-12-07",
-      "reason": "Former name: Wellsophyllia radiata is a synonym of Trachyphyllia geoffroyi."
+    "spirobranchus-porites": {
+      "replaced_by": "spirobranchus-giganteus",
+      "since": "2026-12-09",
+      "reason": "Duplicate of the Christmas tree worm rock (Spirobranchus giganteus on Porites); merged into it."
     },
-    "zebrasoma-desjardini": {
-      "replaced_by": "zebrasoma-desjardinii",
-      "since": "2026-12-07",
-      "reason": "Misspelled duplicate of Zebrasoma desjardinii; merged into it."
+    "parazoanthus-gracilis": {
+      "replaced_by": "undescribed-zoanthid",
+      "since": "2026-12-09",
+      "reason": "Former name of Hydrozoanthus gracilis, the yellow polyps record."
     },
-    "zebrasoma-desjardinii--juvenile": {
-      "replaced_by": "zebrasoma-desjardinii",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
+    "astraea-sp": {
+      "replaced_by": "astraea-tecta",
+      "since": "2026-12-09",
+      "reason": "The trade \"Astraea snail\" is Lithopoma tectum; merged into its record."
     },
-    "zebrasoma-scopas--yellow": {
-      "replaced_by": "zebrasoma-scopas",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
+    "ophiure-protoreaster": {
+      "replaced_by": "ophiuroidea-sp",
+      "since": "2026-12-09",
+      "reason": "Not a valid scientific name; a generic fancy brittle star listing, merged into the brittle star record."
     },
-    "zebrasoma-sp": {
-      "replaced_by": "zebrasoma-scopas",
-      "since": "2026-12-07",
-      "reason": "Genus record whose only listing was a yellow-phase Zebrasoma scopas; merged into it."
+    "ophiuroidea-megacantha": {
+      "replaced_by": "ophiuroidea-sp",
+      "since": "2026-12-09",
+      "reason": "Not a valid scientific name; the red brittle star listing cannot be identified to species and was merged into the brittle star record."
     },
-    "zebrasoma-velifer--juvenile": {
-      "replaced_by": "zebrasoma-velifer",
-      "since": "2026-12-08",
-      "reason": "text-only variant removed"
+    "heterocentrotus-mammilatus": {
+      "replaced_by": "heterocentrotus-mamillatus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Heterocentrotus mamillatus; merged into it."
     },
-    "zebrasoma-veliferum": {
-      "replaced_by": "zebrasoma-velifer",
-      "since": "2026-12-07",
-      "reason": "Zebrasoma veliferum is a synonym of Zebrasoma velifer (WoRMS); merged into it."
+    "sabellastarta-sp": {
+      "replaced_by": "sabellastarte-sp",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Sabellastarte sp.; merged into it."
     },
-    "zebrasoma-vliferum": {
-      "replaced_by": "zebrasoma-velifer",
-      "since": "2026-12-07",
-      "reason": "Misspelled duplicate of Zebrasoma velifer; merged into it."
+    "ostracion-cubicus": {
+      "replaced_by": "ostracion-cubicum",
+      "since": "2026-12-09",
+      "reason": "Duplicate of Ostracion cubicum under a misspelled name; merged into it."
     },
-    "zoanthus-sp--bam-bam": {
-      "replaced_by": "zoanthus-sp--red-bam-bam",
-      "since": "2026-12-07",
-      "reason": "Bam Bam and Orange Bam Bam are other names for Red Bam Bam; the variant was merged into it."
+    "parupeneus-cyclostoma": {
+      "replaced_by": "parupeneus-cyclostomus",
+      "since": "2026-12-09",
+      "reason": "Misspelled duplicate of Parupeneus cyclostomus (the yellow colour phase sold as Yellow Goatfish); merged into it."
+    },
+    "acropora-sp--hells-bells": {
+      "replaced_by": "acropora-sp",
+      "since": "2026-12-09",
+      "reason": "Removed the strain due to insufficient evidence; redirect to the Acropora genus."
+    },
+    "antillogorgia-sp": {
+      "replaced_by": "pseudopterogorgia-sp",
+      "since": "2026-12-09",
+      "reason": "Accepted genus name for the existing Caribbean sea plume record."
+    },
+    "pegasus-volitans": {
+      "replaced_by": "parapegasus-natans",
+      "since": "2026-12-09",
+      "reason": "Accepted name Pegasus volitans resolves to the existing published Parapegasus natans record."
     }
   }
 }
