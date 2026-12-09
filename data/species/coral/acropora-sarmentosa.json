@@ -109,7 +109,7 @@
       "colour": "Tecido verde, marrom ou azul em galhos grossos, com pontas de cor contrastante em muitas linhagens de aquicultura."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "variants": [
     {
       "id": "acropora-sarmentosa--grinch",
@@ -159,6 +159,26 @@
           "summary": "Corpo verde com coralitos grandes e abertos, pontas rosa-arroxeadas a lavanda com borda azul; pólipos verde-escuros entre eles.",
           "description": "Blueberry é um nome comercial para uma Acropora sarmentosa verde com pontas dos coralitos rosa-arroxeadas, vendida como frags de aquacultura e geralmente anunciada como Blueberry Sarmentosa. O corpo verde tem coralitos grandes e abertos, com pontas rosa-arroxeadas a lavanda e borda azul, e pólipos verde-escuros se estendem entre eles; colônias maiores puxam para roxo-rosado, frags pequenos para azul e verde. 'Blueberry' aparece em muitos nomes de Acropora sem relação entre si, como Blueberry Fields e Blueberry Mai Tai, então confira o rótulo da espécie na hora de comprar. A Grinch tem corpo verde parecido, mas pontas azul-água ou creme, e o manejo é o de outras A. sarmentosa. Os tons de roxo variam com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-sarmentosa-hero-01",
+      "role": "hero",
+      "file": "media/acropora-sarmentosa/hero-01-51311911.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Rounded Acropora sarmentosa colony with pale lilac tips on dense branches",
+        "pt-BR": "Colônia arredondada de Acropora sarmentosa com ramos densos e pontas lilases claras"
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-09",
+        "status": "approved"
       }
     }
   ]
