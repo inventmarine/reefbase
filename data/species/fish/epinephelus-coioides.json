@@ -106,6 +106,25 @@
       "behaviour": "Solitária. Passa boa parte do dia perto de uma toca ou laje e embosca as presas que chegam ao seu alcance. Peixes grandes demais para engolir costumam ser deixados em paz, mas duas garoupas no mesmo aquário brigam por abrigo. É hermafrodita protogínica: todo macho já foi fêmea. É reproduzida e criada em laboratórios para a aquicultura, mas não em aquários domésticos."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "epinephelus-coioides-hero-01",
+      "role": "hero",
+      "file": "media/epinephelus-coioides/hero-01-bc06504e.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Orange-spotted Grouper swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Garoupa alaranjada nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
