@@ -1,0 +1,105 @@
+{
+  "id": "hippocampus-erectus",
+  "profile": "curated",
+  "scientific_name": "Hippocampus erectus",
+  "authority": "Perry, 1810",
+  "rank": "species",
+  "family": "Syngnathidae",
+  "other_names": [
+    {
+      "name": "Northern Seahorse",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Cavalo-marinho",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Cavalinho-do-mar",
+      "lang": "pt-BR",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 159445,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Hippocampus"
+  },
+  "group": "fish",
+  "subgroup": "seahorse_pipefish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean"
+  ],
+  "origin_types": [
+    "captive_bred",
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 115,
+    "lid_required": "no",
+    "water": {
+      "temp_c": {
+        "min": 21,
+        "max": 24
+      }
+    },
+    "features": [
+      "low_flow"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "live_brine"
+      ]
+    },
+    "max_size_cm": 15,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "pair_forming"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Lined Seahorse"
+      ],
+      "summary": "Western Atlantic seahorse found from Canada to Brazil. Captive-bred fish eat frozen food and suit a calm, dedicated seahorse tank.",
+      "description": "Its range runs along the western Atlantic from the Scotian Shelf off Canada to Brazil, through the Gulf of Mexico and the West Indies. Along the way it uses whatever it can hold on to: seagrass, gorgonians, piers and other man-made structures, and floating mats of Sargassum, where many grow bony bumps and fleshy skin tabs that hide them among the weed. Northern fish move into deeper water for the winter. It feeds by sucking in small crustaceans, using its long snout like a pipette. The species has been reared in captivity, and captive-bred fish are sold to hobbyists. In the wild it is listed as Vulnerable. A southern form from Rio de Janeiro may yet prove to be a separate species. It is commonly confused with the longsnout seahorse, which shares much of its range.",
+      "care": "A sensible first seahorse for a keeper who will set up a tank just for it: at least 115 litres for a pair, tall rather than long, with gentle flow and hitching posts such as branching decor, gorgonian-like shapes and macroalgae. Buy captive-bred fish; they eat frozen mysis and cope with aquarium life far better than wild ones, which often need live food and bring parasites. Being a subtropical fish, it does best at about 21 to 24 °C; warmer water favours bacterial infections, the usual cause of losses. Keep a pair or a small group, alone or with a few slow, peaceful tankmates, and no anemones or stinging corals. All seahorses are listed in CITES Appendix II.",
+      "feeding": "Eats small crustaceans. Two or three meals a day of thawed frozen mysis keep captive-bred adults in good condition; a feeding dish or a quiet corner stops the food from blowing away. Live enriched adult brine shrimp is useful as a treat or to tempt a new arrival, and wild fish may need live food for weeks before they switch. Clean up leftovers after each meal.",
+      "behaviour": "Calm and unhurried, spending much of the day anchored by its tail. It pairs off, and a pair greets each other with a short daily courtship dance. The female transfers her eggs to the male's brood pouch, and he gives birth to a large brood of tiny young some weeks later; raising them needs live food and a separate tank. It leaves corals and other animals alone, but stinging corals, anemones and strong pumps can injure it."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cavalo-marinho-raiado"
+      ],
+      "summary": "Cavalo-marinho do Atlântico ocidental, do Canadá ao Brasil. Exemplares de cativeiro comem congelados e pedem um aquário calmo e dedicado.",
+      "description": "Sua distribuição percorre o Atlântico ocidental desde a plataforma da Nova Escócia, no Canadá, até o Brasil, passando pelo Golfo do México e pelas Antilhas. Pelo caminho ele se agarra ao que encontra: capim marinho, gorgônias, píeres e outras estruturas feitas pelo homem, e tapetes flutuantes de sargaço, onde muitos desenvolvem saliências ósseas e franjas de pele que os escondem entre as algas. As populações do norte descem para águas mais fundas no inverno. Ele se alimenta sugando pequenos crustáceos com o focinho comprido, que funciona como uma pipeta. A espécie já foi criada em cativeiro, e exemplares de criação são vendidos aos aquaristas. Na natureza é classificado como Vulnerável. Uma forma do sul, do Rio de Janeiro, pode ainda vir a ser reconhecida como espécie à parte. É muito confundido com o cavalo-marinho-de-focinho-longo, que divide boa parte da mesma área.",
+      "care": "Uma escolha sensata para o primeiro cavalo-marinho, desde que tenha um aquário só para ele: pelo menos 115 litros para um casal, mais alto do que comprido, com correnteza suave e pontos de apoio como galhos, decoração em forma de gorgônia e macroalgas. Compre exemplares de cativeiro; comem mysis congelado e se adaptam muito melhor do que os selvagens, que muitas vezes precisam de alimento vivo e trazem parasitas. Por ser de águas subtropicais, vai melhor entre 21 e 24 °C; água mais quente favorece infecções bacterianas, a causa habitual de perdas. Mantenha um casal ou um pequeno grupo, sozinhos ou com poucos companheiros lentos e pacíficos, sem anêmonas nem corais urticantes. Todos os cavalos-marinhos estão no Apêndice II da CITES.",
+      "feeding": "Come pequenos crustáceos. Duas ou três refeições por dia de mysis congelado e descongelado mantêm bem os adultos de cativeiro; um comedouro ou um canto calmo evita que a comida seja levada pela correnteza. Artêmia adulta viva e enriquecida serve como petisco ou para estimular um recém-chegado, e peixes selvagens podem precisar de alimento vivo por semanas antes de aceitar congelados. Retire as sobras depois de cada refeição.",
+      "behaviour": "Calmo e sem pressa, passa boa parte do dia preso pela cauda. Forma casais, e o casal se cumprimenta todo dia com uma curta dança de cortejo. A fêmea passa os ovos para a bolsa incubadora do macho, que algumas semanas depois dá à luz uma ninhada grande de filhotes minúsculos; criá-los exige alimento vivo e um aquário separado. Deixa corais e outros animais em paz, mas corais urticantes, anêmonas e bombas fortes podem feri-lo."
+    }
+  },
+  "updated_at": "2026-12-09"
+}
