@@ -1,0 +1,115 @@
+{
+  "id": "balistes-vetula",
+  "profile": "curated",
+  "scientific_name": "Balistes vetula",
+  "authority": "Linnaeus, 1758",
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Queen Trigger",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Old Wife",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peroá",
+      "lang": "pt-BR",
+      "kind": "common"
+    },
+    {
+      "name": "Cochino",
+      "lang": "es",
+      "kind": "common"
+    },
+    {
+      "name": "Pejepuerco",
+      "lang": "es",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 127397,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Balistes"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 1890,
+    "lid_required": "recommended"
+  },
+  "care": {
+    "care_level": "difficult",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_small_crustaceans",
+      "eats_ornamental_shrimp",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 50,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Queen Triggerfish"
+      ],
+      "summary": "Big, bold Atlantic triggerfish that hunts sea urchins. It grows to about 50 cm in tanks and needs a huge fish-only system with tough tankmates.",
+      "description": "A sea urchin specialist with a trick: FishBase describes how it blows a jet of water at an urchin to flip it over, then attacks the underside, where the spines are short. It is found across the Atlantic: in the west from the United States through the Caribbean to Brazil and in the east around oceanic islands and along the coast of Africa, over rocky and coral reefs and the sand and seagrass next to them, mostly in 3 to 30 m. Wild fish reach 60 cm and can live more than 20 years. It is fished for food in many places and is listed as Near Threatened by the IUCN. For aquarists it is a colourful, intelligent and interactive fish, but it grows into a powerful predator that only suits large fish-only systems.",
+      "care": "Only for keepers who can provide a very large fish-only tank: at least 1,890 litres, long and wide, with solid, secured rockwork and a clear swimming lane. Every fish sold is wild-collected, usually small, so plan for the adult size from the start. It eats crabs, shrimp, snails, clams, urchins and small fish, and it moves rock, so it does not belong in a reef tank. The most common mistake is buying a small juvenile for a tank it soon outgrows. Keep one per tank, add it last, and choose large, robust tankmates; even then, an adult may need a tank of its own. It bites, so keep hands away during feeding and maintenance.",
+      "feeding": "A predator of hard-shelled invertebrates. Feed shell-on shrimp, clams and mussels, squid, krill and mixed frozen seafood, plus large carnivore pellets. Juveniles eat once or twice a day; adults do well with one meal a day or less. Hard foods keep its continuously growing teeth worn down.",
+      "behaviour": "Aggressive and territorial, increasingly so with age: it attacks fish that enter its space and anything small enough to crush. Two queen triggers, or other large triggers, will fight. In the wild, triggerfish guard their nests and can charge divers who come too close. Captive breeding has not been reported."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Cangulo-rei"
+      ],
+      "summary": "Peixe-porco grande e ousado do Atlântico, caçador de ouriços. Chega a cerca de 50 cm no aquário e exige um sistema enorme só de peixes robustos.",
+      "description": "Um especialista em ouriços com um truque: o FishBase descreve como ele sopra um jato d'água no ouriço para virá-lo e então ataca a parte de baixo, onde os espinhos são curtos. Vive dos dois lados do Atlântico, no oeste dos Estados Unidos pelo Caribe até o Brasil e no leste em ilhas oceânicas e na costa da África, sobre recifes rochosos e de coral e nas áreas de areia e capim-marinho ao lado, principalmente entre 3 e 30 m. Na natureza chega a 60 cm e pode viver mais de 20 anos. É pescado para consumo em muitos lugares e está classificado como Quase Ameaçado pela IUCN. Para o aquarista é um peixe colorido, inteligente e interativo, mas se torna um predador forte que só cabe em sistemas grandes só de peixes.",
+      "care": "Só para quem pode oferecer um aquário enorme só de peixes: pelo menos 1.890 litros, longo e largo, com rochas firmes e presas e uma faixa livre para nadar. Todos os exemplares vendidos são selvagens, em geral pequenos, então planeje o tamanho adulto desde o início. Come caranguejos, camarões, caramujos, mariscos, ouriços e peixes pequenos, e revira as rochas, por isso não serve para aquário reef. O erro mais comum é comprar um filhote para um aquário que ele logo ultrapassa. Mantenha um por aquário, coloque-o por último e escolha companheiros grandes e robustos; mesmo assim, um adulto pode precisar de um aquário só para ele. Ele morde, então mantenha as mãos longe na alimentação e na manutenção.",
+      "feeding": "Predador de invertebrados de casca dura. Ofereça camarão com casca, mariscos e mexilhões, lula, krill e misturas congeladas de frutos do mar, além de ração grande para carnívoros. Jovens comem uma ou duas vezes ao dia; adultos vão bem com uma refeição por dia ou menos. Alimentos duros gastam os dentes, que crescem sem parar.",
+      "behaviour": "Agressivo e territorial, cada vez mais com a idade: ataca peixes que entram no seu espaço e tudo que for pequeno o bastante para ser triturado. Dois cangulos-rei, ou outros peixes-porco grandes, brigam. Na natureza os peixes-porco defendem o ninho e podem investir contra mergulhadores que chegam perto. Não há registro de reprodução em cativeiro."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

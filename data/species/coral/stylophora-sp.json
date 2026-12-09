@@ -1,0 +1,133 @@
+{
+  "id": "stylophora-sp",
+  "profile": "curated",
+  "scientific_name": "Stylophora sp.",
+  "authority": "Schweigger, 1820",
+  "rank": "genus",
+  "family": "Pocilloporidae",
+  "worms_aphia_id": 204068,
+  "other_names": [
+    {
+      "name": "Cat's Paw Coral",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Coral pata-de-gato",
+      "lang": "pt-BR",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Stylophora"
+  },
+  "group": "coral",
+  "subgroup": "sps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "aquacultured",
+    "wild"
+  ],
+  "colors": [
+    "pink",
+    "green",
+    "purple",
+    "cream",
+    "blue"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "features": [
+      "mature_tank"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "rotifers",
+        "copepods",
+        "phyto"
+      ]
+    },
+    "max_size_cm": 20,
+    "placement": [
+      "middle",
+      "top"
+    ],
+    "lighting": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "par": {
+      "min": 150,
+      "max": 350
+    },
+    "flow": {
+      "min": "moderate",
+      "max": "high"
+    },
+    "growth_rate": {
+      "min": "moderate",
+      "max": "fast"
+    },
+    "growth_form": [
+      "branching"
+    ],
+    "aggression": {
+      "sweeper_tentacles": false,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium",
+      "trace_elements"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Stylophora"
+      ],
+      "summary": "Branching stony corals with thick, blunt-tipped branches, sold as aquacultured strains in pink, purple, green and teal. A forgiving first branching SPS.",
+      "description": "A small genus of branching reef corals in the family Pocilloporidae, with ten species accepted in WoRMS. It includes Stylophora pistillata, one of the most studied corals in research laboratories. Colonies are compact bushes of thick branches with rounded, blunt ends, which is the easiest way to tell them from the needle-tipped birdnest corals. The genus lives on shallow, well-lit reefs with strong water movement, from the Red Sea and East Africa across the Indian Ocean to the western and central Pacific. In reef tanks frags are usually sold under the genus name, because the species are hard to tell apart; aquacultured strains come in pink, purple, green, blue and two-tone forms. It is commonly confused with Pocillopora and Seriatopora.",
+      "care": "Suits a keeper with a mature, stable reef tank of 100 litres or more who is moving on from soft corals and LPS. Most frags on sale are aquacultured. Give moderate to strong light, about 150 to 350 PAR, and strong, varied flow that reaches the centre of the colony. Keep calcium, alkalinity and magnesium steady and nutrients low but not at zero. Place it in the middle or upper rockwork with about 10 cm to neighbours. Many strains show their best colour only under strong light, but a sudden increase bleaches them, so raise the light over a few weeks.",
+      "feeding": "Their symbiotic algae supply most of their energy. Fine coral food, rotifers, copepods or phytoplankton once or twice a week support growth.",
+      "behaviour": "Peaceful, without sweeper tentacles; stronger corals sting them easily. Colonies grow into dense bushes that can shade lower corals. In aquariums they are propagated by cutting branches.",
+      "colour": "Pink, purple, green, cream or bluish branches, often with contrasting green, teal or pink polyps."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Stylophora"
+      ],
+      "summary": "Corais ramificados de galhos grossos e pontas arredondadas, em linhagens de aquicultura rosa, roxas, verdes e azul-esverdeadas. Um SPS tolerante.",
+      "description": "Um pequeno gênero de corais ramificados da família Pocilloporidae, com dez espécies aceitas no WoRMS. Inclui a Stylophora pistillata, um dos corais mais estudados em laboratórios de pesquisa. As colônias são moitas compactas de galhos grossos com pontas arredondadas, o jeito mais fácil de diferenciá-las dos ninhos-de-pássaro de pontas finas. O gênero vive em recifes rasos e bem iluminados com muita movimentação de água, do Mar Vermelho e da África Oriental, pelo Índico, até o Pacífico ocidental e central. No aquário marinho os frags costumam ser vendidos só pelo nome do gênero, porque as espécies são difíceis de separar; as linhagens de aquicultura vêm em rosa, roxo, verde, azul e duas cores. É confundida com Pocillopora e Seriatopora.",
+      "care": "Indicada para quem tem um aquário marinho maduro e estável, a partir de 100 litros, e está passando dos corais moles e LPS para os SPS. A maioria dos frags à venda é de aquicultura. Ofereça luz de moderada a forte, por volta de 150 a 350 de PAR, e fluxo forte e variado que chegue ao centro da colônia. Mantenha cálcio, alcalinidade e magnésio estáveis e nutrientes baixos, mas não zerados. Posicione no meio ou no alto da rocha, com uns 10 cm até os vizinhos. Muitas linhagens só mostram a melhor cor com luz forte, mas um aumento brusco as branqueia, então suba a luz ao longo de algumas semanas.",
+      "feeding": "As algas simbiontes fornecem a maior parte da energia. Alimento fino para corais, rotíferos, copépodes ou fitoplâncton uma ou duas vezes por semana ajudam no crescimento.",
+      "behaviour": "Pacíficas, sem tentáculos varredores; corais mais fortes as queimam com facilidade. As colônias formam moitas densas que podem sombrear corais mais baixos. No aquário são propagadas cortando galhos.",
+      "colour": "Galhos rosa, roxos, verdes, creme ou azulados, muitas vezes com pólipos verdes, azul-esverdeados ou rosa contrastantes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

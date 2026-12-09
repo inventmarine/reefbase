@@ -1,0 +1,129 @@
+{
+  "id": "mycedium-sp",
+  "profile": "curated",
+  "scientific_name": "Mycedium sp.",
+  "authority": "Milne Edwards & Haime, 1851",
+  "rank": "genus",
+  "family": "Merulinidae",
+  "worms_aphia_id": 203844,
+  "other_names": [
+    {
+      "name": "Elephant Nose Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Green Eyed Cup Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Peacock Coral",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Chalice Coral",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Cnidaria",
+    "class": "Hexacorallia",
+    "order": "Scleractinia",
+    "genus": "Mycedium"
+  },
+  "group": "coral",
+  "subgroup": "lps",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "grey"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "semi_aggressive",
+    "reef_safe": "yes",
+    "diet": [
+      "photosynthetic",
+      "planktivore"
+    ],
+    "feeding": {
+      "foods": [
+        "coral_food",
+        "frozen_brine",
+        "target_feed"
+      ]
+    },
+    "max_size_cm": 30,
+    "placement": [
+      "bottom",
+      "middle"
+    ],
+    "lighting": {
+      "min": "low",
+      "max": "moderate"
+    },
+    "par": {
+      "min": 50,
+      "max": 150
+    },
+    "flow": "moderate",
+    "growth_rate": "moderate",
+    "growth_form": [
+      "plating",
+      "encrusting"
+    ],
+    "aggression": {
+      "sweeper_tentacles": true,
+      "chemical_warfare": false,
+      "spacing_cm": 10
+    },
+    "supplements": [
+      "calcium",
+      "alkalinity",
+      "magnesium"
+    ],
+    "fluorescence": true
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Mycedium"
+      ],
+      "summary": "Plating chalice coral with nose-shaped corallites that point toward the colony edge. Kept under low to moderate light with room for night sweepers.",
+      "description": "Mycedium corals have corallites shaped like small noses, all pointing outward toward the edge of the colony, which is where the common name Elephant Nose Coral comes from. WoRMS accepts six species in the family Merulinidae; the genus used to be placed in Pectiniidae, and shops often still say so. The species most often imported is Mycedium elephantotus, a common coral of reefs sheltered from strong waves, from the Red Sea and East Africa across the Indian Ocean to Australia and the western Pacific, where it grows as plates or crusts with tentacles out only at night (Corals of the World). Mycedium robokaki, with smaller corallites, is sold too and has its own page. For reef keepers Mycedium is one of the chalice corals: a plating coral for low to moderate light, valued for coloured corallites on a contrasting plate. It is confused with Echinophyllia, Oxypora and Echinopora.",
+      "care": "Suits a keeper with a stable reef tank of 100 litres or more. Every specimen sold is wild-collected. Place it low or in the middle of the rockwork under low to moderate light, about 50 to 150 PAR, with moderate flow across the surface to carry food and keep detritus off. Mount the plate horizontally and firmly, with space around it to grow. At night it extends sweeper tentacles, so leave about 10 cm to other corals. Keep calcium, alkalinity and magnesium stable. The most common problem is tissue loss after a move into strong light; acclimate a new colony slowly.",
+      "feeding": "It lives mainly from its symbiotic algae. Brine shrimp, fine particulate coral food or similar small foods placed over the corallites once a week in the evening help growth.",
+      "behaviour": "Semi-aggressive: polyps and sweeper tentacles come out at night and can sting nearby corals. It grows at a moderate pace in aquariums, adding plate at the edge.",
+      "colour": "Uniform brown, grey, green or pink plates with green, white or red corallite centres; aquarium pieces often blue-green with bright green eyes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Mycedium"
+      ],
+      "summary": "Coral cálice em placas, com coralitos em forma de nariz voltados para a borda. Mantido com luz baixa a moderada e espaço para os varredores noturnos.",
+      "description": "Os corais Mycedium têm coralitos em forma de pequenos narizes, todos apontando para a borda da colônia, daí o nome em inglês Elephant Nose Coral. O WoRMS aceita seis espécies, na família Merulinidae; o gênero ficava em Pectiniidae, e as lojas muitas vezes ainda dizem isso. A espécie mais importada é Mycedium elephantotus, um coral comum de recifes protegidos das ondas fortes, do Mar Vermelho e da África Oriental, pelo Oceano Índico, até a Austrália e o Pacífico ocidental, onde cresce em placas ou crostas com os tentáculos abertos só à noite (Corals of the World). Mycedium robokaki, de coralitos menores, também é vendido e tem página própria. No aquário marinho Mycedium é um dos corais cálice: um coral em placas para luz baixa a moderada, procurado pelos coralitos coloridos sobre placa de outra cor. É confundido com Echinophyllia, Oxypora e Echinopora.",
+      "care": "Indicado para quem tem um aquário marinho estável a partir de 100 litros. Todos os exemplares à venda são coletados na natureza. Coloque-o na parte baixa ou no meio da rocha, com luz baixa a moderada, entre 50 e 150 de PAR, e fluxo moderado passando sobre a superfície para levar comida e tirar detrito. Fixe a placa na horizontal e bem firme, com espaço em volta para crescer. À noite solta tentáculos varredores, então deixe uns 10 cm até outros corais. Mantenha cálcio, alcalinidade e magnésio estáveis. O problema mais comum é perda de tecido depois de levá-lo para luz forte; aclimate a colônia nova aos poucos.",
+      "feeding": "Vive principalmente das algas simbiontes. Artêmia, alimento particulado fino para corais ou outras comidas pequenas colocadas sobre os coralitos uma vez por semana, ao entardecer, ajudam no crescimento.",
+      "behaviour": "Semiagressivo: pólipos e tentáculos varredores saem à noite e podem queimar corais próximos. Cresce em ritmo moderado no aquário, aumentando a placa pela borda.",
+      "colour": "Placas marrons, cinza, verdes ou rosa, de cor uniforme, com centro dos coralitos verde, branco ou vermelho; no aquário, azul-esverdeado com olhos verdes."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

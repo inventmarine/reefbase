@@ -1,0 +1,121 @@
+{
+  "id": "balistapus-undulatus",
+  "profile": "curated",
+  "scientific_name": "Balistapus undulatus",
+  "authority": "(Park, 1797)",
+  "worms_aphia_id": 219874,
+  "rank": "species",
+  "family": "Balistidae",
+  "other_names": [
+    {
+      "name": "Orange-lined Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Orangestriped Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Undulate Triggerfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Undulated Trigger",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Balistapus"
+  },
+  "group": "fish",
+  "subgroup": "triggerfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 680,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "no",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_snails",
+      "eats_clams",
+      "eats_small_fish",
+      "nips_corals",
+      "knocks_over_rock"
+    ],
+    "diet": [
+      "carnivore",
+      "omnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mixed",
+        "frozen_mysis",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 25,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Undulated Triggerfish"
+      ],
+      "summary": "Medium-sized triggerfish with a reputation as one of the most aggressive fish in the hobby. Hardy, but it attacks tankmates, invertebrates and corals.",
+      "description": "Its reputation comes before it: hobbyists rank it among the meanest fish they can buy, a trigger that may kill tankmates it has lived beside for months. That temper matches its life on the reef, where adults hold territories in coral-rich parts of deep lagoons and seaward reefs from the surge zone down to at least 50 metres. It eats almost anything there: algae, sea urchins and other echinoderms, fish, molluscs, sea squirts, sponges and hydroids. Studies on Kenyan reefs found it to be the main predator of sea urchins there, so that where it is fished out, urchins multiply and overgraze the reef. Its moderate adult size makes it one of the more manageable triggers for a large home tank, which is a big part of its appeal. Eggs are laid in a spongy cluster in a shallow pit in sand or rubble, guarded by one or two adults, and hatch at night.",
+      "care": "Suits an experienced keeper with a fish-only tank of at least 680 litres and plenty of rock with caves. Every fish sold is wild-collected. What most often goes wrong is tankmates: even a small one can harass or kill fish of its own size, and adding it to an established community is risky. Choose fast, robust tankmates, add it last and expect to remove it if it turns. Keep one per tank. It eats shrimp, crabs, snails, clams, urchins and small fish, and it bites corals, so it does not belong in a reef tank. It moves loose rock and gravel and can bite hands and cables. It is hardy and rarely ill once settled.",
+      "feeding": "Takes almost any food. Feed meaty foods such as shell-on shrimp, clams and mussels in the shell, squid and krill with a marine pellet that contains algae, once or twice a day for adults. It also picks at algae on the rock. Hard-shelled food helps wear down its teeth.",
+      "behaviour": "Solitary and highly aggressive, to its own kind above all, but often to any fish in its space. It patrols the whole tank, rearranges rubble and sleeps wedged in a crevice. Its mood varies from one fish to another, and a calm juvenile can turn aggressive as it grows. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Undulated trigger"
+      ],
+      "summary": "Peixe-porco de porte médio com fama de ser um dos peixes mais agressivos do hobby. Resistente, mas ataca companheiros, invertebrados e corais.",
+      "description": "A fama chega antes dele: aquaristas o colocam entre os peixes mais bravos à venda, um trigger capaz de matar companheiros com quem conviveu por meses. O temperamento combina com a vida no recife, onde os adultos defendem territórios em áreas ricas em coral de lagunas profundas e recifes externos, da zona de arrebentação até pelo menos 50 metros. Lá come de tudo: algas, ouriços e outros equinodermos, peixes, moluscos, ascídias, esponjas e hidroides. Estudos em recifes do Quênia mostraram que é o principal predador de ouriços por lá, de modo que, onde é pescado em excesso, os ouriços se multiplicam e raspam o recife além da conta. O tamanho adulto moderado o torna um dos triggers mais viáveis para um aquário doméstico grande, o que explica boa parte do interesse. Os ovos são postos num aglomerado esponjoso numa cova rasa na areia ou no cascalho, guardados por um ou dois adultos, e eclodem à noite.",
+      "care": "Indicado para aquaristas experientes com aquário só de peixes de pelo menos 680 litros e bastante rocha com tocas. Todos os exemplares vendidos são selvagens. O erro mais comum está nos companheiros: mesmo um pequeno pode perseguir ou matar peixes do seu tamanho, e colocá-lo num aquário já povoado é arriscado. Escolha companheiros rápidos e robustos, coloque-o por último e esteja pronto para retirá-lo se mudar de comportamento. Mantenha um por aquário. Come camarões, caranguejos, caramujos, tridacnas, ouriços e peixes pequenos, e morde corais, então não serve para aquário reef. Mexe em rochas soltas e cascalho e pode morder mãos e cabos. É resistente e raramente adoece depois de adaptado.",
+      "feeding": "Aceita quase qualquer alimento. Ofereça alimentos carnosos como camarão com casca, mariscos e mexilhões na concha, lula e krill, junto com uma ração marinha que contenha algas, uma ou duas vezes ao dia para adultos. Também belisca algas nas rochas. Alimento com casca dura ajuda a desgastar os dentes.",
+      "behaviour": "Solitário e muito agressivo, sobretudo com outros da mesma espécie, mas muitas vezes com qualquer peixe no seu espaço. Patrulha o aquário inteiro, reorganiza o cascalho e dorme encaixado numa fenda. O temperamento varia de um peixe para outro, e um jovem calmo pode ficar agressivo ao crescer. Não é reproduzido em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

@@ -97,5 +97,25 @@
       "behaviour": "Fica perto da rocha e do abrigo, quase sempre rente ao fundo. É territorial com outras da mesma espécie e donzelas parecidas, e fica mais firme ao amadurecer, mas não incomoda corais nem invertebrados ornamentais. O casal desova numa superfície dura e o macho guarda e ventila os ovos."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "chrysiptera-traceyi-hero-01",
+      "role": "hero",
+      "file": "media/chrysiptera-traceyi/hero-01-758d392c.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Tracey's Damselfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Donzela traceyi nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
