@@ -8416,6 +8416,106 @@
     "milk-spotted"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-bennetti",
+   "base": "Canthigaster bennetti toby",
+   "colour_term": "canthigaster bennetti",
+   "match": [
+    "bennetti",
+    "bennett"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-callisterna",
+   "base": "Canthigaster callisterna clown toby",
+   "colour_term": "canthigaster callisterna",
+   "match": [
+    "callisterna",
+    "clown toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-coronata",
+   "base": "Canthigaster coronata crowned toby",
+   "colour_term": "canthigaster coronata",
+   "match": [
+    "coronata",
+    "crowned",
+    "saddle puffer",
+    "saddled toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-janthinoptera",
+   "base": "Canthigaster janthinoptera honeycomb toby",
+   "colour_term": "canthigaster janthinoptera",
+   "match": [
+    "janthinoptera",
+    "honeycomb toby",
+    "honeycomb puffer"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-margaritata",
+   "base": "Canthigaster margaritata pearl toby",
+   "colour_term": "canthigaster margaritata",
+   "match": [
+    "margaritata",
+    "pearl toby",
+    "red sea toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-papuan",
+   "base": "Canthigaster papua toby",
+   "colour_term": "canthigaster papua",
+   "match": [
+    "papua",
+    "false eye",
+    "false-eye",
+    "papuan toby"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-punctatissima",
+   "base": "Canthigaster punctatissima sharpnose puffer",
+   "colour_term": "canthigaster punctatissima",
+   "match": [
+    "punctatissima",
+    "spotted sharpnose"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-solandri",
+   "base": "Canthigaster solandri toby",
+   "colour_term": "canthigaster solandri",
+   "match": [
+    "solandri",
+    "spotted sharpnose",
+    "blue spotted puffer",
+    "blue-spotted"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "canthigaster-valentini",
+   "base": "Canthigaster valentini saddled puffer",
+   "colour_term": "canthigaster valentini",
+   "match": [
+    "valentini",
+    "valentinni",
+    "saddled puffer",
+    "black saddled"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
