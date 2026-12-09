@@ -92,5 +92,25 @@
       "behaviour": "Territorial em volta dos poleiros e intolerante com outros peixes-falcão; com peixes maiores da meia-água é tranquilo. Na natureza um macho mantém um harém de fêmeas. Os peixes começam a vida como fêmeas, e uma fêmea dominante pode mudar de sexo e virar macho. Reprodução em aquário doméstico não foi confirmada."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "cirrhitichthys-falco-hero-01",
+      "role": "hero",
+      "file": "media/cirrhitichthys-falco/hero-01-0e474b88.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Falco Hawkfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-falcão falco nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
