@@ -1,0 +1,113 @@
+{
+  "id": "cheilodipterus-quinquelineatus",
+  "profile": "curated",
+  "scientific_name": "Cheilodipterus quinquelineatus",
+  "authority": "Cuvier, 1828",
+  "rank": "species",
+  "family": "Apogonidae",
+  "worms_aphia_id": 209371,
+  "other_names": [
+    {
+      "name": "Fiveline Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Toothed Cardinalfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Sharptooth Cardinal",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Apogon à cinq lignes",
+      "lang": "fr",
+      "kind": "common"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cheilodipterus"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 150,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "frozen_brine",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 12,
+    "swim_zone": [
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ],
+    "reproduction": "breeds_in_captivity"
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Five-lined Cardinalfish"
+      ],
+      "summary": "A hardy, night-hunting cardinalfish with long canine teeth, from the Red Sea to the central Pacific. It eats small fish and shrimp.",
+      "description": "Most cardinalfishes pick plankton, but this one is armed: it has long, fang-like canine teeth and hunts small fishes as well as crustaceans and snails. It is common across the Indo-Pacific, from the Red Sea and Mozambique to the Pitcairn Islands, north to southern Japan and south to Lord Howe Island, on reef flats, in lagoons and on seaward reefs down to 40 m or more. By day it shelters alone or in groups in dark crevices, branching coral, under ledges and among the spines of long-spined sea urchins, and it hunts at night. For reef keepers it is a hardy, active cardinalfish that adapts readily to aquarium food. It is often confused with the closely similar Cheilodipterus isostigmus, which lives on the same reefs.",
+      "care": "Suits a reef or fish-only tank of 150 litres or more with caves and branching shelter, and a larger tank for a group. Every specimen sold is wild-collected, although the species has been reared in captivity. It is hardy and easy to feed. The usual mistake is to keep it with small fish such as gobies, firefish or young clownfish, or with small ornamental shrimp: anything that fits in its mouth may be eaten, mostly at night. Corals are safe.",
+      "feeding": "A carnivore that hunts small crustaceans, snails and small fishes. Give two or three meals a day of thawed frozen mysis, krill or mixed meaty foods and sinking pellets. It takes food quickly once settled.",
+      "behaviour": "Calm toward fish too large to swallow, but a predator of small fish and shrimp. Several can live together in a group in a large tank. The male broods the eggs in his mouth, as in all cardinalfishes, and the species has been raised in captivity."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-de-cinco-linhas"
+      ],
+      "summary": "Peixe-cardeal resistente, caçador noturno com dentes caninos longos, do mar Vermelho ao Pacífico central. Come peixes e camarões pequenos.",
+      "description": "A maioria dos peixes-cardeais vive de plâncton, mas este vem armado: tem dentes caninos longos, parecidos com presas, e caça peixes pequenos, além de crustáceos e caramujos. É comum em todo o Indo-Pacífico, do mar Vermelho e Moçambique às ilhas Pitcairn, ao norte até o sul do Japão e ao sul até a ilha Lord Howe, em platôs recifais, lagunas e recifes externos até 40 m ou mais. De dia se abriga sozinho ou em grupos em fendas escuras, corais ramificados, sob saliências e entre os espinhos de ouriços-do-mar de espinhos longos, e caça à noite. Para o aquarista é um peixe-cardeal resistente e ativo, que se adapta logo à comida de aquário. Confunde-se com frequência com Cheilodipterus isostigmus, muito parecido e que vive nos mesmos recifes.",
+      "care": "Indicado para aquário marinho, reef ou só de peixes, a partir de 150 litros, com tocas e abrigos ramificados, e um aquário maior para um grupo. Todos os exemplares à venda são selvagens, embora a espécie já tenha sido criada em cativeiro. É resistente e fácil de alimentar. O erro comum é colocá-lo com peixes pequenos, como gobies, peixes-dardo ou palhaços jovens, ou com camarões ornamentais pequenos: tudo que couber na boca pode ser comido, principalmente à noite. Os corais ficam seguros.",
+      "feeding": "Carnívoro que caça pequenos crustáceos, caramujos e peixes pequenos. Ofereça duas ou três refeições por dia de mysis, krill ou mix carnívoro congelados e descongelados, e ração afundante. Depois de adaptado, pega a comida rapidamente.",
+      "behaviour": "Tranquilo com peixes grandes demais para engolir, mas predador de peixes e camarões pequenos. Vários podem viver juntos em grupo num aquário grande. O macho incuba os ovos na boca, como em todos os peixes-cardeais, e a espécie já foi criada em cativeiro."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

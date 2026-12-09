@@ -1,0 +1,116 @@
+{
+  "id": "cephalopholis-urodeta",
+  "profile": "curated",
+  "scientific_name": "Cephalopholis urodeta",
+  "authority": "(Forster, 1801)",
+  "rank": "species",
+  "family": "Epinephelidae",
+  "other_names": [
+    {
+      "name": "Red Flag Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "V-tail Grouper",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Darkfin Hind",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Flagtail Rockcod",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Garoupa-barbatana-negra",
+      "lang": "pt",
+      "kind": "common"
+    }
+  ],
+  "worms_aphia_id": 218181,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cephalopholis"
+  },
+  "group": "fish",
+  "subgroup": "grouper",
+  "native_range": [
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 700,
+    "lid_required": "recommended",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_small_fish",
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 1
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 28,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial",
+      "conspecific_aggressive",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Flagtail Grouper"
+      ],
+      "summary": "One of the smaller hinds, about 28 cm. Hardy, but needs about 700 litres and will eat small fish and shrimp.",
+      "description": "A small hind of shallow, healthy coral reefs that depends so closely on living coral that it declines quickly where reefs degrade. It lives alone in lagoons, back reefs, reef tops and outer reef slopes, mostly between 3 and 15 metres, across the Pacific to French Polynesia and the Pitcairn Islands, and at Christmas Island in the Indian Ocean. Small fish make up about two thirds of its diet, crustaceans the rest. Its small size keeps it out of most fisheries, and it does well in aquariums. Indian Ocean fish once included in this species are now treated as a separate one, Cephalopholis nigripinnis, with which it is often confused.",
+      "care": "Suits a keeper with a fish-only or predator aquarium of at least 700 litres. It is hardy and usually feeds readily. Every specimen sold is wild-collected. The most common mistake is keeping it with small fish or ornamental shrimp, which it will hunt. Corals are safe. Provide caves, good filtration and skimming, and a lid. Keep one per tank, with tankmates too large to swallow.",
+      "feeding": "Eats small fish and crustaceans. Offer thawed mysis, chopped shrimp, squid and fish, and carnivore pellets. Juveniles eat once a day; adults need a meal only every second day. Do not overfeed: uneaten scraps quickly foul the water.",
+      "behaviour": "Solitary and territorial. It waits near its shelter and strikes at small fish and crustaceans, but usually leaves larger fish alone. It does not tolerate other groupers in a small space. Sex change from female to male has not been confirmed for this species. It is not bred in aquariums."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Garoupa-barbatana-negra"
+      ],
+      "summary": "Uma das garoupas menores, com cerca de 28 cm. Resistente, mas precisa de uns 700 litros e come peixes pequenos e camarões.",
+      "description": "Uma garoupa pequena de recifes rasos e saudáveis, tão ligada ao coral vivo que diminui depressa onde os recifes se degradam. Vive sozinha em lagunas, recifes de trás, platôs e encostas externas, quase sempre entre 3 e 15 metros, por todo o Pacífico até a Polinésia Francesa e as ilhas Pitcairn, e na Ilha Christmas, no Índico. Peixes pequenos formam cerca de dois terços da dieta, e crustáceos o resto. Por ser pequena quase não interessa à pesca, e se dá bem em aquário. Os peixes do Índico antes incluídos nesta espécie hoje são considerados outra, a Cephalopholis nigripinnis, com a qual é muito confundida.",
+      "care": "Indicada para quem tem um aquário de peixes ou de predadores com pelo menos 700 litros. É resistente e costuma comer logo. Todos os exemplares vendidos são coletados na natureza. O erro mais comum é mantê-la com peixes pequenos ou camarões ornamentais, que ela vai caçar. Os corais estão seguros. Ofereça tocas, boa filtragem, skimmer e tampa. Mantenha uma por aquário, com companheiros grandes demais para ela engolir.",
+      "feeding": "Come peixes pequenos e crustáceos. Ofereça mysis, camarão, lula e peixe descongelados e picados, e ração para carnívoros. Filhotes comem uma vez por dia; adultos só precisam de uma refeição a cada dois dias. Não exagere: restos de comida estragam a água depressa.",
+      "behaviour": "Solitária e territorial. Espera perto do abrigo e ataca peixes pequenos e crustáceos, mas costuma deixar peixes maiores em paz. Não tolera outras garoupas num espaço pequeno. A mudança de sexo de fêmea para macho não foi confirmada nesta espécie. Não é reproduzida em aquário."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

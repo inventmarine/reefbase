@@ -1,0 +1,93 @@
+{
+  "id": "fowleria-sp",
+  "profile": "curated",
+  "scientific_name": "Fowleria sp.",
+  "authority": "Jordan & Evermann, 1903",
+  "rank": "genus",
+  "family": "Apogonidae",
+  "worms_aphia_id": 204550,
+  "other_names": [
+    {
+      "name": "Speckled Fowler Cardinalfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Fowleria"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific",
+    "great_barrier_reef"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 75,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fowleria Cardinalfishes"
+      ],
+      "summary": "The Fowleria cardinalfishes: seven small, secretive Indo-Pacific species that hide in rubble and coral by day. Peaceful and reef-safe.",
+      "description": "Fowleria holds seven accepted species in WoRMS, all small cardinalfishes of the Indo-Pacific that live hidden in the reef. They range from the Red Sea and the Persian Gulf across the Indian Ocean to the central Pacific, and are found inshore in shallow reef areas, lagoons, seagrass beds, rubble, tide pools and among branching corals. Several species are described in FishBase as nocturnal, solitary and cryptic: they stay deep in cover by day and come out to feed on small invertebrates at night. In the trade they are often sold under vague names, which makes the exact species hard to pin down. Keepers who want a hidden resident for a quiet reef find them easy to keep; those who want a fish on display do not.",
+      "care": "Fowleria species suit a peaceful reef or fish-only tank of 75 litres or more with lots of rockwork and rubble. Every specimen sold is wild-collected. They are hardy, but they hide most of the day, and among fast, bold fish they may not feed; choose small, calm tankmates. Keep one per tank unless you know you have a pair.",
+      "feeding": "Small carnivores that eat small crustaceans and other invertebrates, mainly at night. Feed two or three times a day with thawed frozen mysis, brine shrimp and mixed meaty foods, letting some sink near their shelter, including a feed near lights-out.",
+      "behaviour": "Peaceful toward other fish and harmless to corals. Most species are solitary and cryptic. Pairs form for spawning, and the male broods the eggs in his mouth, as in all cardinalfishes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixes-cardeais Fowleria"
+      ],
+      "summary": "Os cardeais do gênero Fowleria: sete espécies pequenas e discretas do Indo-Pacífico que se escondem em cascalho e corais. Pacíficos.",
+      "description": "Fowleria tem sete espécies aceitas no WoRMS, todas peixes-cardeais pequenos do Indo-Pacífico que vivem escondidos no recife. Vão do mar Vermelho e do golfo Pérsico, atravessando o oceano Índico, até o Pacífico central, e aparecem perto da costa em recifes rasos, lagunas, bancos de capim marinho, cascalho, poças de maré e entre corais ramificados. O FishBase descreve várias espécies como noturnas, solitárias e crípticas: ficam bem dentro do abrigo durante o dia e saem para comer pequenos invertebrados à noite. No comércio costumam ser vendidos com nomes vagos, o que dificulta saber a espécie exata. Para quem quer um morador escondido num reef tranquilo, são fáceis de manter; para quem quer um peixe sempre à vista, não.",
+      "care": "As espécies de Fowleria vão bem em aquário marinho tranquilo, reef ou só de peixes, a partir de 75 litros, com muita rocha e cascalho. Todos os exemplares à venda são selvagens. São resistentes, mas passam a maior parte do dia escondidos e, entre peixes rápidos e ousados, podem não comer; escolha companheiros pequenos e calmos. Mantenha um por aquário, a não ser que tenha certeza de que é um casal.",
+      "feeding": "Pequenos carnívoros que comem crustáceos miúdos e outros invertebrados, principalmente à noite. Alimente duas ou três vezes por dia com mysis, artêmia e mix carnívoro congelados e descongelados, deixando parte afundar perto do abrigo, com uma refeição perto de apagar as luzes.",
+      "behaviour": "Pacíficos com outros peixes e inofensivos para os corais. A maioria das espécies é solitária e críptica. Formam casais para a desova, e o macho incuba os ovos na boca, como em todos os peixes-cardeais."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
