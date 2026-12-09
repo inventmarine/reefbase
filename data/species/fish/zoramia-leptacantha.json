@@ -100,5 +100,25 @@
       "behaviour": "Pacífico e sociável. Vive em cardumes nos quais os peixes formam casais duradouros, e os parceiros ficam perto um do outro dentro do grupo. O macho carrega os ovos na boca até a eclosão. Os casais dividem o espaço em vez de defender territórios fixos, então o grupo costuma conviver sem brigas sérias."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "zoramia-leptacantha-hero-01",
+      "role": "hero",
+      "file": "media/zoramia-leptacantha/hero-01-536959a7.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Threadfin Cardinalfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Peixe-cardeal-filamentoso nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
