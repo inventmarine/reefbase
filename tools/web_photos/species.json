@@ -11423,6 +11423,16 @@
     "striped eel catfish"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "parapercis-sp",
+   "base": "parapercis sandperch fish",
+   "colour_term": "parapercis",
+   "match": [
+    "parapercis",
+    "sandperch"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
