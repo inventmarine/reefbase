@@ -11375,6 +11375,36 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "cleidopus-gloriamaris",
+   "base": "cleidopus gloriamaris australian pineapplefish",
+   "colour_term": "cleidopus gloriamaris",
+   "match": [
+    "cleidopus gloriamaris",
+    "pineapplefish"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "holothuria-edulis",
+   "base": "Holothuria edulis Burnt Sausage Sea Cucumber",
+   "colour_term": "Holothuria edulis Burnt Sausage Sea Cucumber",
+   "match": [
+    "holothuria",
+    "edulis"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "holothuria-hilla",
+   "base": "Holothuria hilla Tiger Tail Sea Cucumber",
+   "colour_term": "Holothuria hilla Tiger Tail Sea Cucumber",
+   "match": [
+    "holothuria",
+    "hilla"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "diademichthys-lineatus",
    "base": "diademichthys lineatus urchin clingfish",
    "colour_term": "diademichthys lineatus",
