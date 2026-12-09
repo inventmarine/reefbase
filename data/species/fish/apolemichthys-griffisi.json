@@ -101,6 +101,25 @@
       "behaviour": "Calmo e um pouco tímido na adaptação, depois passeia com confiança pelas rochas. Costuma ignorar peixes de outras famílias e de tamanho parecido, mas defende seu espaço contra outros peixes-anjo, principalmente Apolemichthys e anjos grandes de formato parecido. Como outros peixes-anjo, nasce fêmea e pode virar macho mais tarde; machos e fêmeas são iguais na aparência. Não há reprodução em aquário."
     }
   },
-  "media": [],
+  "media": [
+    {
+      "id": "apolemichthys-griffisi-hero-01",
+      "role": "hero",
+      "file": "media/apolemichthys-griffisi/hero-01-21bdf5c6.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Griffis Angelfish swimming in front of live rock covered in coralline algae in a reef aquarium.",
+        "pt-BR": "Anjo griffis nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "gemini-nano-banana-2.1",
+        "prompt_id": "fish-hero-v2",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ],
   "updated_at": "2026-12-09"
 }
