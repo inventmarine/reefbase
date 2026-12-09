@@ -1,0 +1,98 @@
+{
+  "id": "apogonichthyoides-melas",
+  "profile": "curated",
+  "scientific_name": "Apogonichthyoides melas",
+  "authority": "(Bleeker, 1848)",
+  "rank": "species",
+  "family": "Apogonidae",
+  "worms_aphia_id": 712635,
+  "other_names": [
+    {
+      "name": "Blackspot Cardinalfish",
+      "lang": "en",
+      "kind": "common"
+    },
+    {
+      "name": "Apogon melas",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Apogonichthyoides"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "western_pacific",
+    "south_china_sea"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 120,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Black Cardinalfish"
+      ],
+      "summary": "A shy, dark cardinalfish from sheltered western Pacific bays that likes shade and caves. Peaceful, reef-safe and easy to feed.",
+      "description": "This cardinalfish seeks out the darkest corners of the reef. In its home waters, from Malaysia to the Moluccas, north to the Ryukyu Islands and south to the Rowley Shoals off Western Australia, it lives in shallow, well-protected coastal bays down to about 15 m, often under jetties, and also among inshore rocks and branching coral, always where it can stay in shade. That makes it a good choice for keepers who want a calm, unusual cardinalfish in a tank with overhangs and dim areas, where it hovers near the entrance of its cave. It was formerly placed in Apogon as Apogon melas and is still sometimes sold under that name.",
+      "care": "Suits a peaceful reef or fish-only tank of 120 litres or more with caves and overhangs that make shade. Every specimen sold is wild-collected. It eats frozen food readily, but a new fish in a bright tank without shelter may hide and refuse to eat; giving it a shaded cave from the start avoids most problems. Keep one, or a small group in a larger tank with separate shelters.",
+      "feeding": "A carnivore that eats small crustaceans and plankton. Feed two or three times a day with thawed frozen mysis, brine shrimp and mixed meaty foods, and small pellets once it takes them. It feeds most boldly in dim light, so offer food near lights-out if it hangs back.",
+      "behaviour": "Peaceful toward other fish and harmless to corals and invertebrates other than very small ones. It spends the day close to cover and becomes more active at dusk. The male broods the eggs in his mouth, as in all cardinalfishes."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-cardeal-negro"
+      ],
+      "summary": "Peixe-cardeal escuro e tímido, de baías abrigadas do Pacífico ocidental, que gosta de sombra e de tocas. Pacífico e fácil de alimentar.",
+      "description": "Este peixe-cardeal procura os cantos mais escuros do recife. Na natureza, da Malásia às Molucas, ao norte até as ilhas Ryukyu e ao sul até os bancos Rowley, no oeste da Austrália, ele vive em baías costeiras rasas e bem protegidas, até uns 15 m, muitas vezes embaixo de píeres, e também entre rochas e corais ramificados perto da costa, sempre onde possa ficar na sombra. Por isso é uma boa escolha para quem quer um peixe-cardeal calmo e diferente num aquário com saliências e áreas à meia-luz, onde ele fica pairando na entrada da sua toca. Antes era classificado no gênero Apogon, como Apogon melas, e às vezes ainda é vendido com esse nome.",
+      "care": "Indicado para aquário marinho tranquilo, reef ou só de peixes, a partir de 120 litros, com tocas e saliências que façam sombra. Todos os exemplares à venda são selvagens. Aceita congelados com facilidade, mas um peixe recém-chegado num aquário claro e sem abrigo pode se esconder e recusar comida; oferecer uma toca sombreada desde o início evita a maioria dos problemas. Mantenha um só, ou um pequeno grupo num aquário maior com abrigos separados.",
+      "feeding": "Carnívoro que come pequenos crustáceos e plâncton. Alimente duas ou três vezes por dia com mysis, artêmia e mix carnívoro congelados e descongelados, e ração pequena quando ele aceitar. Come com mais coragem na meia-luz, então ofereça comida perto de apagar as luzes se ele ficar para trás.",
+      "behaviour": "Pacífico com outros peixes e inofensivo para corais e para invertebrados que não sejam muito pequenos. Passa o dia perto de abrigo e fica mais ativo ao entardecer. O macho incuba os ovos na boca, como em todos os peixes-cardeais."
+    }
+  },
+  "media": [],
+  "synonyms": [
+    "Apogon melas"
+  ],
+  "updated_at": "2026-12-09"
+}

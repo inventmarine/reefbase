@@ -1,0 +1,99 @@
+{
+  "id": "apogon-sp",
+  "profile": "curated",
+  "scientific_name": "Apogon sp.",
+  "authority": "Lacepède, 1801",
+  "rank": "genus",
+  "family": "Apogonidae",
+  "worms_aphia_id": 125913,
+  "other_names": [
+    {
+      "name": "Flame Cardinalfish",
+      "lang": "en",
+      "kind": "trade"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Apogon"
+  },
+  "group": "fish",
+  "subgroup": "cardinalfish",
+  "native_range": [
+    "western_atlantic",
+    "caribbean",
+    "eastern_atlantic",
+    "mediterranean",
+    "eastern_pacific",
+    "red_sea",
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 100,
+    "lid_required": "no",
+    "features": [
+      "caves"
+    ]
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 2,
+        "max": 3
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 11,
+    "swim_zone": [
+      "middle",
+      "bottom"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "nocturnal",
+      "hides"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Apogon Cardinalfishes"
+      ],
+      "summary": "The Apogon cardinalfishes: about 55 small, night-active reef fish, many of them from the Atlantic. Peaceful and easy on frozen food.",
+      "description": "Apogon is the genus that gave the cardinalfish family its name, and WoRMS now accepts about 55 species in it. For a long time almost any cardinalfish was put in Apogon; many striped Indo-Pacific species once sold under the name now belong to Ostorhinchus, Pristiapogon and other genera, while the genus kept most of the Atlantic species. Today it covers the western Atlantic from the United States to Brazil, the eastern Atlantic and the Mediterranean, where Apogon imberbis lives in shaded caves, the eastern Pacific, and a set of small Indo-Pacific species. They are small fish that hide in crevices, caves and among the spines of sea urchins by day and come out at night to pick small crustaceans and other plankton from the water. The trade name flame cardinalfish belongs to one species, the flamefish, Apogon maculatus, of the western Atlantic. Within the genus, western Atlantic species such as the belted and barred cardinalfishes are easily mixed up.",
+      "care": "Most Apogon cardinalfishes suit a peaceful reef or fish-only tank of 100 litres or more with caves, overhangs and dim corners. Nearly every specimen sold is wild-collected. They are hardy and eat frozen food, but they are slow and shy, so they lose out to fast feeders and hide from aggressive fish; that is what usually goes wrong. Keep one, or a pair; groups of the same species may quarrel in a small tank.",
+      "feeding": "Carnivores that feed on small crustaceans and other plankton, mainly at night. Feed two or three times a day with thawed frozen mysis, brine shrimp and mixed meaty foods, and small pellets once they accept them. A meal near lights-out reaches them best.",
+      "behaviour": "Peaceful toward other fish and toward corals. They rest in shelter by day and become active at dusk. As in the whole family, the male broods the eggs in his mouth until they hatch."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixes-cardeais Apogon"
+      ],
+      "summary": "Os cardeais do gênero Apogon: cerca de 55 peixes pequenos e noturnos, muitos do Atlântico. Pacíficos e fáceis.",
+      "description": "Apogon é o gênero que deu nome à família dos peixes-cardeais, e o WoRMS aceita hoje cerca de 55 espécies nele. Por muito tempo quase todo peixe-cardeal era colocado em Apogon; muitas espécies listradas do Indo-Pacífico, antes vendidas com esse nome, hoje pertencem a Ostorhinchus, Pristiapogon e outros gêneros, e o gênero ficou com a maior parte das espécies do Atlântico. Hoje ele cobre o Atlântico ocidental, dos Estados Unidos ao Brasil, o Atlântico oriental e o Mediterrâneo, onde Apogon imberbis vive em grutas sombreadas, o Pacífico oriental e um grupo de espécies pequenas do Indo-Pacífico. São peixes pequenos que de dia se escondem em fendas, tocas e entre os espinhos de ouriços-do-mar, e à noite saem para pegar pequenos crustáceos e outros organismos do plâncton. O nome comercial flame cardinalfish pertence a uma única espécie, o cardeal-fogo, Apogon maculatus, do Atlântico ocidental, que chega ao Brasil. Dentro do gênero, espécies do Atlântico ocidental como o cardeal-cintado e o cardeal-barrado se confundem facilmente.",
+      "care": "A maioria dos cardeais Apogon vai bem em aquário marinho tranquilo, reef ou só de peixes, a partir de 100 litros, com tocas, saliências e cantos à meia-luz. Quase todos os exemplares à venda são selvagens. São resistentes e aceitam congelados, mas são lentos e tímidos, então perdem a comida para peixes rápidos e se escondem de peixes agressivos; é isso que costuma dar errado. Mantenha um só, ou um casal; grupos da mesma espécie podem brigar em aquário pequeno.",
+      "feeding": "Carnívoros que comem pequenos crustáceos e outros organismos do plâncton, principalmente à noite. Alimente duas ou três vezes por dia com mysis, artêmia e mix carnívoro congelados e descongelados, e ração pequena quando aceitarem. Uma refeição perto de apagar as luzes chega melhor até eles.",
+      "behaviour": "Pacíficos com outros peixes e com os corais. Ficam abrigados durante o dia e se tornam ativos ao entardecer. Como em toda a família, o macho incuba os ovos na boca até a eclosão."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cirrhitichthys-bleekeri",
+  "profile": "curated",
+  "scientific_name": "Cirrhitichthys bleekeri",
+  "authority": "Day, 1874",
+  "rank": "species",
+  "family": "Cirrhitidae",
+  "worms_aphia_id": 277545,
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Cirrhitichthys"
+  },
+  "group": "fish",
+  "subgroup": "hawkfish",
+  "native_range": [
+    "indian_ocean"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 110,
+    "lid_required": "yes"
+  },
+  "care": {
+    "care_level": "easy",
+    "temperament": "semi_aggressive",
+    "reef_safe": "with_caution",
+    "reef_safe_risks": [
+      "eats_ornamental_shrimp",
+      "eats_small_crustaceans",
+      "eats_small_fish"
+    ],
+    "diet": [
+      "carnivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 1,
+        "max": 2
+      },
+      "foods": [
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed",
+        "pellet"
+      ]
+    },
+    "max_size_cm": 8,
+    "swim_zone": [
+      "bottom",
+      "middle"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "territorial"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Bleeker's Hawkfish"
+      ],
+      "summary": "Small Indian Ocean hawkfish that is seldom offered for sale. Hardy and coral-safe, but a danger to small shrimp.",
+      "description": "A hawkfish that few reef keepers ever see for sale. It was described by Francis Day in 1874 and is known from the coast of India in the eastern Indian Ocean. Little has been published about its life in the wild. Like the other members of its genus it perches on rock and coral, propped on its thickened lower pectoral fin rays, and waits for small prey to pass. It shares its genus with the pixy and falco hawkfish and is easily confused with them.",
+      "care": "Suits a beginner with a reef or fish-only tank of 110 litres or more. Build the rockwork with ledges and high points it can use as lookouts. All fish on sale are wild-caught. Keep one per tank, with no other hawkfish. The thing that most often goes wrong is a jump, so cover the tank with a tight lid or mesh. Ornamental shrimp and very small fish are at risk; corals are left alone.",
+      "feeding": "A carnivore. Offer thawed frozen mysis, brine shrimp, krill and mixed seafood once or twice a day, chopped to suit its small mouth. Most hawkfish of this genus learn to take pellets too.",
+      "behaviour": "Watchful and territorial around its favourite perches, chasing other hawkfish and small bottom-dwelling fish that come too close, while ignoring larger mid-water fish. Breeding in home aquariums has not been confirmed."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Peixe-falcão bleekeri"
+      ],
+      "summary": "Peixe-falcão pequeno do Oceano Índico, raro no comércio. Resistente e seguro com corais, mas um perigo para camarões pequenos.",
+      "description": "Um peixe-falcão que poucos aquaristas chegam a ver à venda. Foi descrito por Francis Day em 1874 e é conhecido da costa da Índia, no leste do Oceano Índico. Pouco se publicou sobre a sua vida na natureza. Como os outros do gênero, fica pousado em rochas e corais, apoiado nos raios grossos da parte de baixo das nadadeiras peitorais, esperando uma presa pequena passar. É do mesmo gênero do pixy hawkfish e do falco hawkfish, e é fácil confundir os três.",
+      "care": "Serve para iniciantes com aquário reef ou só de peixes a partir de 110 litros. Monte a rocha com saliências e pontos altos que ele possa usar como mirante. Todos os exemplares à venda são selvagens. Mantenha um por aquário, sem outros peixes-falcão. O problema mais comum é o salto, então cubra o aquário com tampa bem fechada ou tela. Camarões ornamentais e peixes muito pequenos correm risco; os corais não são incomodados.",
+      "feeding": "Carnívoro. Ofereça mysis, artêmia, krill e mix de frutos do mar congelados e descongelados, uma ou duas vezes por dia, em pedaços adequados à boca pequena. A maioria dos peixes-falcão do gênero aprende a comer ração também.",
+      "behaviour": "Atento e territorial em volta dos seus poleiros favoritos: expulsa outros peixes-falcão e peixes de fundo pequenos que chegam perto, mas ignora peixes maiores da meia-água. Reprodução em aquário doméstico não foi confirmada."
+    }
+  },
+  "updated_at": "2026-12-09"
+}

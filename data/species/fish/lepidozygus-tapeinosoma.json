@@ -1,0 +1,118 @@
+{
+  "id": "lepidozygus-tapeinosoma",
+  "profile": "curated",
+  "scientific_name": "Lepidozygus tapeinosoma",
+  "authority": "(Bleeker, 1856)",
+  "rank": "species",
+  "family": "Pomacentridae",
+  "worms_aphia_id": 212793,
+  "other_names": [
+    {
+      "name": "Lepidozygus Damselfish",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "Purple Chromis",
+      "lang": "en",
+      "kind": "trade"
+    },
+    {
+      "name": "ハナダイダマシ",
+      "lang": "ja",
+      "kind": "common"
+    },
+    {
+      "name": "Pomacentrus tapeinosoma",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Lepidozygus anthioides",
+      "lang": "en",
+      "kind": "former"
+    },
+    {
+      "name": "Chromanthias exilis",
+      "lang": "en",
+      "kind": "former"
+    }
+  ],
+  "taxonomy": {
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "genus": "Lepidozygus"
+  },
+  "group": "fish",
+  "subgroup": "damselfish",
+  "native_range": [
+    "indian_ocean",
+    "indo_pacific",
+    "western_pacific",
+    "south_china_sea",
+    "great_barrier_reef",
+    "coral_sea",
+    "central_pacific"
+  ],
+  "origin_types": [
+    "wild"
+  ],
+  "tank_requirements": {
+    "min_tank_size": 300,
+    "lid_required": "no"
+  },
+  "care": {
+    "care_level": "moderate",
+    "temperament": "peaceful",
+    "reef_safe": "yes",
+    "diet": [
+      "planktivore"
+    ],
+    "feeding": {
+      "frequency_per_day": {
+        "min": 3,
+        "max": 5
+      },
+      "foods": [
+        "pellet",
+        "flake",
+        "frozen_mysis",
+        "frozen_brine",
+        "frozen_mixed"
+      ]
+    },
+    "max_size_cm": 10,
+    "swim_zone": [
+      "middle",
+      "top"
+    ],
+    "venomous": false,
+    "behaviour": [
+      "schooling"
+    ]
+  },
+  "content": {
+    "en": {
+      "common_names": [
+        "Fusilier Damselfish"
+      ],
+      "summary": "A slender, fast-swimming damselfish that lives in open-water groups like anthias and is peaceful with its tankmates.",
+      "description": "This fish is the only member of its genus, and its genus sits in a subfamily of its own within the damselfish family. In open water it behaves less like a damsel than like an anthias: it hovers in loose groups above the reef, picking plankton from the current, and in the wild it often mixes with anthias shoals. For reef keepers that is the appeal: a planktivore that brings movement to the upper half of the tank without the territorial streak of most damselfish, and that holds up better in captivity than many anthias. It is not often kept or offered. Its home is the current-swept outer reef slope, and now and then lagoon patch reefs, from about 1 to 30 metres, across the Indo-Pacific from East Africa to the Line Islands, the Marquesas and the Tuamotus, north to the Ryukyu Islands and south to New Caledonia. It is often confused with anthias, fusiliers and chromis.",
+      "care": "Suits keepers with some experience and a mature reef or fish-only tank of 300 litres or more, long rather than tall, with open water above the rockwork, good flow and rock to retreat into at night. Every specimen sold is wild-collected. Keep it in a small group rather than alone, and add the group on the same day. The most common problem is underfeeding: fed once a day like a community fish, a planktivore slowly loses condition. Quarantine new fish before they go into the display. Choose calm tankmates; aggressive damselfish and dottybacks keep it from feeding in open water.",
+      "feeding": "A zooplankton feeder that takes prepared foods well once settled. Feed small amounts three to five times a day: thawed frozen mysis, brine shrimp and mixed meaty foods, plus fine pellets and flake; a flake with spirulina adds variety. An automatic feeder helps cover the midday feeds. It may also pick at tiny crustaceans living on the rock.",
+      "behaviour": "Peaceful with other fish and harmless to corals and ornamental invertebrates. It is a social fish that does best with others of its kind or with other peaceful schooling fish, and groups do not tend to single out the weakest member. Its colours change with its activity. During breeding fish form distinct pairs; the eggs stick to the bottom, and the male guards and fans them."
+    },
+    "pt-BR": {
+      "common_names": [
+        "Donzela tapeinosoma"
+      ],
+      "summary": "Donzela esguia e de nado rápido, que vive em grupos na coluna d'água como os anthias e é pacífica com os outros peixes.",
+      "description": "É a única espécie do seu gênero, e o gênero fica numa subfamília só dele dentro da família das donzelas. Na água aberta se comporta menos como donzela e mais como anthias: paira em grupos soltos acima do recife, catando plâncton na correnteza, e na natureza muitas vezes se mistura aos cardumes de anthias. É isso que atrai o aquarista: um planctívoro que dá movimento à metade de cima do aquário sem o gênio territorial da maioria das donzelas, e que aguenta o cativeiro melhor que muitos anthias. É pouco mantida e aparece pouco à venda. Vive no talude externo do recife, batido por correnteza, e às vezes em recifes de laguna, de 1 a 30 metros mais ou menos, no Indo-Pacífico, da África Oriental às ilhas Line, Marquesas e Tuamotu, ao norte até as ilhas Ryukyu e ao sul até a Nova Caledônia. É confundida com anthias, fuzileiros e chromis.",
+      "care": "Indicada para quem já tem alguma experiência e um aquário marinho maduro, reef ou só de peixes, a partir de 300 litros, mais comprido que alto, com água livre acima da rocha, boa circulação e tocas para passar a noite. Todos os exemplares à venda são selvagens. Mantenha em pequeno grupo, não sozinha, e coloque o grupo todo no mesmo dia. O problema mais comum é a falta de comida: alimentada uma vez por dia como um peixe comunitário, um planctívoro vai perdendo a forma aos poucos. Faça quarentena antes de levar os peixes para o aquário principal. Escolha companheiros calmos; donzelas agressivas e pseudocromis não a deixam comer na água aberta.",
+      "feeding": "Come zooplâncton na natureza e aceita bem rações depois de ambientada. Ofereça porções pequenas três a cinco vezes ao dia: mysis, artêmia e mix carnívoro congelados e descongelados, além de ração em grânulos finos e em flocos; flocos com spirulina ajudam a variar. Um alimentador automático resolve as refeições do meio do dia. Também pode beliscar pequenos crustáceos que vivem na rocha.",
+      "behaviour": "Pacífica com outros peixes e inofensiva para corais e invertebrados ornamentais. É um peixe social, que vive melhor com outros da mesma espécie ou com outros peixes de cardume pacíficos, e o grupo não costuma escolher o mais fraco para perseguir. As cores mudam conforme a atividade. Na reprodução os peixes formam casais bem definidos; os ovos ficam presos ao fundo, e o macho cuida deles e os ventila."
+    }
+  },
+  "media": [],
+  "updated_at": "2026-12-09"
+}
