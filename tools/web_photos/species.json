@@ -11325,6 +11325,26 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "colochirus-quadrangularis",
+   "base": "Colochirus quadrangularis Thorny Sea Cucumber",
+   "colour_term": "Colochirus quadrangularis Thorny Sea Cucumber",
+   "match": [
+    "colochirus quadrangularis",
+    "colochirus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "colochirus-robustus",
+   "base": "Colochirus robustus Yellow Sea Cucumber",
+   "colour_term": "Colochirus robustus Yellow Sea Cucumber",
+   "match": [
+    "colochirus",
+    "robustus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "nephtheis-fascicularis",
    "base": "Nephtheis fascicularis Blue Lollipop Tunicate",
    "colour_term": "Nephtheis fascicularis Blue Lollipop Tunicate",

@@ -73,5 +73,25 @@
       "behaviour": "Passa boa parte do tempo no fundo e geralmente deixa em paz peixes de tamanho adequado. Pode comer peixes pequenos e invertebrados móveis."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "media": [
+    {
+      "id": "dactyloptena-orientalis-hero-01",
+      "role": "hero",
+      "file": "media/dactyloptena-orientalis/hero-01-bdbe7f3e.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Oriental flying gurnard resting on sand in a reef aquarium.",
+        "pt-BR": "Voador-oriental em repouso sobre a areia em um aquário marinho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "fish-hero-v2-bottom",
+        "generated_at": "2026-12-09",
+        "status": "approved"
+      }
+    }
+  ]
 }
