@@ -10827,6 +10827,24 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "haliotis-sp",
+   "base": "Haliotis tropical abalone",
+   "match": [
+    "Haliotis",
+    "tropical"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "margarites-pupillus",
+   "base": "Margarites pupillus puppet margarite",
+   "match": [
+    "Margarites",
+    "pupillus"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "nassarius-sp",
    "base": "Nassarius marine snail",
    "match": [
