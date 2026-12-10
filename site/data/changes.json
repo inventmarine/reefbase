@@ -1,6 +1,6 @@
 {
   "api_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "records": [
     {"id": "abalistes-stellatus", "category": "fish", "profile": "curated", "updated_at": "2026-12-09", "hash": "1a67201aa12ed3f5"},
     {"id": "abudefduf-vaigiensis", "category": "fish", "profile": "curated", "updated_at": "2026-12-09", "hash": "91768092ff2ef4d3"},
@@ -674,7 +674,7 @@
     {"id": "holothuria-edulis", "category": "invertebrate", "profile": "curated", "updated_at": "2026-12-09", "hash": "fa7a83cc6f7269cd"},
     {"id": "holothuria-hilla", "category": "invertebrate", "profile": "curated", "updated_at": "2026-12-09", "hash": "fee3b56b3e6c4953"},
     {"id": "holothuria-sp", "category": "invertebrate", "profile": "curated", "updated_at": "2026-12-09", "hash": "e23bc6498eaf8269"},
-    {"id": "homophyllia-australis", "category": "coral", "profile": "curated", "updated_at": "2026-12-09", "hash": "4bae9ce200f4dbc5"},
+    {"id": "homophyllia-australis", "category": "coral", "profile": "curated", "updated_at": "2026-12-10", "hash": "5933d2f4456936f9", "variants": ["homophyllia-australis--bleeding-apple", "homophyllia-australis--warpaint", "homophyllia-australis--superman", "homophyllia-australis--ufo", "homophyllia-australis--rainbow"]},
     {"id": "homophyllia-bowerbanki", "category": "coral", "profile": "curated", "updated_at": "2026-12-08", "hash": "105e0332e52d0566"},
     {"id": "hoplolatilus-cuniculus", "category": "fish", "profile": "curated", "updated_at": "2026-12-09", "hash": "935c0380590bfd5b"},
     {"id": "hoplolatilus-oreni", "category": "fish", "profile": "curated", "updated_at": "2026-12-09", "hash": "ce7a3a6d610959c3"},
