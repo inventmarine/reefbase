@@ -5,6 +5,12 @@
   const app = $('#app');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+  const portuguese = /^pt(?:-|$)/i.test(navigator.language);
+  const unitsKey = 'reefbase-units';
+  let usUnits = false;
+  try { usUnits = localStorage.getItem(unitsKey) === 'us'; } catch {}
+  const inchesFormat = new Intl.NumberFormat(portuguese ? 'pt-BR' : 'en', { maximumFractionDigits: 1, useGrouping: false });
+
   // ---------- vocab / labels
   const LABEL = {
     care_level: { easy: 'Easy', moderate: 'Moderate', difficult: 'Difficult', expert: 'Expert' },
@@ -38,6 +44,19 @@
   const plural = (w) => (/fish$|s$|anthias$/.test(w) ? w : /[^aeiou]y$/.test(w) ? w.slice(0, -1) + 'ies' : w + 's');
   const subLabel = (s) => SUB[s] || (s ? plural(cap(s)) : '');
   const litres = (l) => { const step = l <= 100 ? 5 : 10; return Math.round(l / step) * step; };
+  const length = (cm) => {
+    if (!usUnits) return `${cm} cm`;
+    const inches = cm * 0.3937;
+    const step = inches < 10 ? 0.5 : 1;
+    const rounded = Math.round(inches / step) * step;
+    return rounded ? `${inchesFormat.format(rounded)} in` : `< ${inchesFormat.format(step)} in`;
+  };
+  const volume = (l) => {
+    if (!usUnits) return `${litres(l)} L`;
+    const gallons = l * 0.26417;
+    const step = gallons <= 100 ? 5 : 10;
+    return `${Math.max(step, Math.round(gallons / step) * step)} ${portuguese ? 'gal (EUA)' : 'US gal'}`;
+  };
   const lvl = (v, map) => (v == null ? '' : typeof v === 'object' ? `${map[v.min]}–${map[v.max]}` : map[v]);
   const hi = (v) => (v && typeof v === 'object' ? v.max : v);
   const rangeTxt = (r, unit = '', dp = 0) => (r ? (r.min === r.max ? `${r.min.toFixed(dp)}` : `${r.min.toFixed(dp)}–${r.max.toFixed(dp)}`) + unit : '');
@@ -332,8 +351,8 @@
     const c = s.care || {}, t = s.tank_requirements || {};
     const facts = [];
     if (c.care_level) facts.push(`<span class="fact lvl-${hi(c.care_level)}">${lvl(c.care_level, LABEL.care_level)}</span>`);
-    if (c.max_size_cm) facts.push(`<span class="fact">${c.max_size_cm} cm</span>`);
-    if (t.min_tank_size) facts.push(`<span class="fact">≥ ${litres(t.min_tank_size)} L</span>`);
+    if (c.max_size_cm) facts.push(`<span class="fact">${esc(length(c.max_size_cm))}</span>`);
+    if (t.min_tank_size) facts.push(`<span class="fact">≥ ${volume(t.min_tank_size)}</span>`);
     return `<a class="card" href="#/s/${s.id}"${heroOf(s) || s._cover ? '' : ` data-sp="${esc(s.id)}"`}>
       <div style="position:relative">${pic(!heroOf(s) && s._cover ? s._cover : s)}<span class="pill cat">${esc(subLabel(s.subgroup || s.group))}</span>
       ${c.reef_safe ? `<span class="pill reef ${c.reef_safe}">${LABEL.reef_safe[c.reef_safe]}</span>` : ''}</div>
@@ -452,18 +471,25 @@
   // Genera that get their own Group chip as well as their subgroup's (a Ricordea shows under Mushrooms and Ricordea,
   // an Acropora under SPS and Acropora). SPS genera with two or more records each get one.
   const GENUS_SUB = { Ricordea: 'ricordea', Acropora: 'acropora', Montipora: 'montipora', Seriatopora: 'seriatopora', Stylophora: 'stylophora', Anacropora: 'anacropora' };
+  const TANK_BANDS = [
+    ['100', 100, 25], ['250', 250, 65], ['500', 500, 130], ['1000', 1000, 265], ['over-1000', Infinity, 265],
+  ];
+  const tankLabel = (key, imperial = usUnits) => {
+    const [, limit, gallons] = TANK_BANDS.find(([id]) => id === key);
+    const threshold = limit === Infinity ? 1000 : limit;
+    const unit = imperial ? (portuguese ? 'gal (EUA)' : 'US gal') : 'L';
+    return `${limit === Infinity ? '>' : '≤'} ${imperial ? gallons : threshold} ${unit}`;
+  };
+  const oldTankKeys = Object.fromEntries(TANK_BANDS.map(([key]) => [tankLabel(key, false), key]));
   const FILTERS = [
     { key: 'photo', title: 'Photo', get: (s) => (heroOf(s) ? 'yes' : null), label: () => 'With photo only' },
     { key: 'sub', title: 'Group', get: (s) => [s.subgroup || 'other', GENUS_SUB[s.scientific_name.split(' ')[0]]].filter(Boolean), label: subLabel, alpha: true },
     { key: 'care', title: 'Care level', get: (s) => hi(s.care?.care_level), label: (v) => LABEL.care_level[v], order: ['easy', 'moderate', 'difficult', 'expert'] },
     { key: 'reef', title: 'Reef safe', get: (s) => s.care?.reef_safe, label: (v) => LABEL.reef_safe[v], order: ['yes', 'with_caution', 'no'] },
     { key: 'temp', title: 'Temperament', get: (s) => s.care?.temperament, label: (v) => LABEL.temperament[v], order: ['peaceful', 'semi_aggressive', 'aggressive'] },
-    { key: 'tank', title: 'Fits a tank of', get: (s) => tankBand(s.tank_requirements?.min_tank_size), label: (v) => v, order: ['≤ 100 L', '≤ 250 L', '≤ 500 L', '≤ 1000 L', '> 1000 L'], cumulative: true },
+    { key: 'tank', title: portuguese ? 'Volume do aquário' : 'Fits a tank of', get: (s) => tankBand(s.tank_requirements?.min_tank_size), label: tankLabel, order: TANK_BANDS.map(([key]) => key), cumulative: true },
   ];
-  function tankBand(l) {
-    if (!l) return null;
-    return l <= 100 ? '≤ 100 L' : l <= 250 ? '≤ 250 L' : l <= 500 ? '≤ 500 L' : l <= 1000 ? '≤ 1000 L' : '> 1000 L';
-  }
+  const tankBand = (l) => l ? TANK_BANDS.find(([, limit]) => l <= limit)?.[0] : null;
   const SORTS = { name: (a, b) => a.name.localeCompare(b.name), sci: (a, b) => a.scientific_name.localeCompare(b.scientific_name),
     size: (a, b) => (a.care?.max_size_cm ?? 1e9) - (b.care?.max_size_cm ?? 1e9), tank: (a, b) => (a.tank_requirements?.min_tank_size ?? 1e9) - (b.tank_requirements?.min_tank_size ?? 1e9) };
 
@@ -472,6 +498,9 @@
     const meta = idx.categories.find((c) => c.id === cat);
     const all = isSearch ? await loadAll() : await loadCat(cat);
     if (!isSearch && !meta) return notFound();
+    if (params.has('tank')) {
+      params.set('tank', params.get('tank').split(',').map((key) => oldTankKeys[key] || key).join(','));
+    }
     const q = fold(params.get('q'));
     const sel = Object.fromEntries(FILTERS.map((f) => [f.key, new Set((params.get(f.key) || '').split(',').filter(Boolean))]));
     const sort = params.get('sort') || 'name';
@@ -547,7 +576,7 @@
       : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) + acroPromo : acroPromo;
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
-      <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
+      <p>${isSearch ? 'Searching every category.' : `${meta.count} species`}</p></div></div>
       ${forgiving && list.length ? `<div class="wrap"><p class="fuzzy-note">No exact match for “${esc(params.get('q'))}”. Showing similar spellings.</p></div>` : ''}
       ${vhits.length ? `<div class="wrap"><section class="vhits"><h2>Morphs and variants <small>${vhits.length}</small></h2><div class="vgrid">${vhits.slice(0, 12).map(({ s, v }) => vcard(s, v, true)).join('')}</div></section></div>` : ''}
       <div class="wrap listing">
@@ -680,8 +709,8 @@
       care: ['Care level', c.care_level && dot(hi(c.care_level)) + esc(lvl(c.care_level, LABEL.care_level)), true],
       reef: ['Reef safe', c.reef_safe && dot(c.reef_safe) + esc(LABEL.reef_safe[c.reef_safe]), true],
       temper: ['Temperament', LABEL.temperament[c.temperament]],
-      size: [isCoral ? 'Max size' : 'Adult size', c.max_size_cm && (isCoral ? `Colony to ${c.max_size_cm} cm` : `${c.max_size_cm} cm`)],
-      tank: ['Minimum tank', t.min_tank_size && `${litres(t.min_tank_size)} litres`],
+      size: [isCoral ? 'Max size' : 'Adult size', c.max_size_cm && (isCoral ? `Colony to ${length(c.max_size_cm)}` : `${length(c.max_size_cm)}`)],
+      tank: ['Minimum tank', t.min_tank_size && `${volume(t.min_tank_size)}`],
       zone: ['Swim zone', (c.swim_zone || []).map((z) => ZONE[z] || cap(z)).join(', ')],
       diet: ['Diet', (c.diet || []).map(cap).join(' + ')],
       foods: ['Foods', (feed.foods || []).map((f) => cap(f.replace(/^frozen_/, 'frozen '))).join(', ') + (feed.frequency_per_day ? ` · ${rangeTxt(feed.frequency_per_day)}× a day` : '')],
@@ -695,7 +724,7 @@
       form: ['Growth form', (c.growth_form || []).map(cap).join(', ')],
       growth: ['Growth rate', lvl(c.growth_rate, LABEL.growth)],
       colour: ['Colour', en.colour || (s.colors || []).map(cap).join(', ')],
-      stings: ['Stings neighbours', (ag.sweeper_tentacles || ag.chemical_warfare) && [ag.sweeper_tentacles && 'Sweeper tentacles', ag.chemical_warfare && 'chemical'].filter(Boolean).join(', ') + (ag.spacing_cm ? `, keep ${ag.spacing_cm} cm clear` : '')],
+      stings: ['Stings neighbours', (ag.sweeper_tentacles || ag.chemical_warfare) && [ag.sweeper_tentacles && 'Sweeper tentacles', ag.chemical_warfare && 'chemical'].filter(Boolean).join(', ') + (ag.spacing_cm ? `, keep ${length(ag.spacing_cm)} clear` : '')],
       supp: ['Supplements', (c.supplements || []).map(cap).join(', ')],
     };
     const ORDER = isCoral
@@ -845,8 +874,8 @@
     const aka = [...(en.common_names || []).slice(1).map((n) => ({ n })), ...(pt.common_names || []).map((n) => ({ n, lang: 'pt-BR' }))];
     const over = [
       v.care?.care_level && `Care level: ${lvl(v.care.care_level, LABEL.care_level)}`,
-      v.care?.max_size_cm && `Adult size: ${v.care.max_size_cm} cm`,
-      v.tank_requirements?.min_tank_size && `Minimum tank: ${litres(v.tank_requirements.min_tank_size)} litres`,
+      v.care?.max_size_cm && `Adult size: ${length(v.care.max_size_cm)}`,
+      v.tank_requirements?.min_tank_size && `Minimum tank: ${volume(v.tank_requirements.min_tank_size)}`,
     ].filter(Boolean);
     const sibs = (s.variants || []).filter((x) => x !== v);
     const crumb = (h, t) => `<a href="${h}" style="color:var(--navy)">${esc(t)}</a>`;
@@ -963,7 +992,7 @@
     setTitle('About'); setActiveNav('');
     app.innerHTML = `<div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1>About ReefBase</h1><p>An open, community-built catalog for reef keepers.</p></div></div>
     <div class="wrap"><div class="prose">
-      <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges), always in metric units.</p>
+      <h2>What it is</h2><p>ReefBase is an open catalog of reef aquarium livestock, with equipment to follow. Each species has structured care facts (care level, temperament, reef safety, adult size, minimum tank size and water ranges). The catalog data uses metric units.</p>
       <h2>Open data</h2><p>The catalog is plain JSON, and those files are a public API: this website reads the same files apps do. Each category is one file: start from <a href="data/index.json"><code>data/index.json</code></a>. Records follow the <a href="schema/species.schema.json">ReefBase species schema</a>. Data, texts and ReefBase's own images are licensed CC BY 4.0, the code MIT. See <a href="#/developers">Developers</a> for how to use them in an app.</p>
       <h2>Original content</h2><p>Descriptions and images are written and generated for ReefBase. Curated profiles have full texts in English and Portuguese and their own photo; the other records are basic fact records, with a short summary generated from the facts and a placeholder illustration.</p>
       <h2>Visitor statistics</h2><p>The published site uses Google Analytics to count visits and see which pages people read. It sets Google's analytics cookies and collects no account or contact details; ReefBase has no sign-in.</p>
@@ -1086,7 +1115,7 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
   function notFound() { setTitle('Not found'); app.innerHTML = '<div class="wrap"><div class="empty" style="margin:40px 0">Not found. <a href="#/">Go home</a></div></div>'; }
 
   // ---------- router
-  async function route() {
+  async function route({ keepScroll = false } = {}) {
     const path = relPath();
     const params = new URLSearchParams(location.search);
     const parts = path.split('/').filter(Boolean);
@@ -1107,13 +1136,23 @@ curl -s --compressed ${B}data/fish.json | jq '.[] | select(.id == "amphiprion-oc
       console.error(e);
       app.innerHTML = `<div class="wrap"><div class="empty" style="margin:40px 0">Could not load the catalog data (${esc(e.message)}). If you opened this file directly, serve the folder over HTTP instead, e.g. <code>python3 -m http.server</code>.</div></div>`;
     }
-    window.scrollTo(0, 0);
+    if (!keepScroll) window.scrollTo(0, 0);
   }
   window.addEventListener('popstate', () => route());
   // An old "#/..." address (bookmarks, links shared before paths): show it at its path.
   window.addEventListener('hashchange', () => location.hash.startsWith('#/') && navigate(location.hash, true));
 
   // ---------- chrome
+  const units = $('#displayUnits');
+  units.setAttribute('aria-label', portuguese ? 'Unidades de medida' : 'Display units');
+  units.options[0].textContent = portuguese ? 'Métrico' : 'Metric';
+  units.options[1].textContent = portuguese ? 'EUA' : 'US';
+  units.value = usUnits ? 'us' : 'metric';
+  units.onchange = () => {
+    usUnits = units.value === 'us';
+    try { localStorage.setItem(unitsKey, units.value); } catch {}
+    route({ keepScroll: true });
+  };
   $('#searchForm').onsubmit = (e) => { e.preventDefault(); const q = $('#searchInput').value.trim(); navigate('#/search' + (q ? '?q=' + encodeURIComponent(q) : '')); };
   loadIndex().then((idx) => {
     $('#catnavInner').innerHTML = idx.categories.map((c) => `<a href="#/c/${c.id}" data-id="${c.id}">${esc(c.label)}<span>${c.count}</span></a>`).join('') + '<a href="#/search" data-id="all">All species</a>';
