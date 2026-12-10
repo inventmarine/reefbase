@@ -6,7 +6,7 @@ The site is a single page app with clean paths (s/<id>/, c/fish/, about/...). Ea
 JavaScript, so these tags are what they show.
 
     s/<id>/index.html, s/<id>/v/<slug>/index.html   species and variants, og:image = og/<id>.jpg
-    c/<cat>/, search/, g/<genus>/, about/, contribute/, developers/, designer-clownfish/, zoanthid-strains/, acropora-strains/, montipora-strains/
+    c/<cat>/, search/, g/<genus>/, about/, contribute/, developers/, designer-clownfish/, zoanthid-strains/, acropora-strains/, montipora-strains/, scolymia-strains/
     404.html                                         any other path (absolute <base>), the app shows "Not found"
     og/<id>.jpg                                      1200x630 preview image from the hero; og/default.jpg otherwise
 
@@ -209,7 +209,8 @@ def main():
     pages += [('search', 'All species · ReefBase'), ('about', 'About ReefBase'), ('contribute', 'Contribute · ReefBase'),
               ('developers', 'Developers and AI agents · ReefBase'), ('designer-clownfish', 'Designer clownfish · ReefBase'),
               ('zoanthid-strains', 'Zoanthid strains · ReefBase'), ('acropora-strains', 'Acropora strains · ReefBase'),
-              ('montipora-strains', 'Montipora strains · ReefBase')]
+              ('montipora-strains', 'Montipora strains · ReefBase'),
+              ('scolymia-strains', 'Scolymia & Homophyllia strains · ReefBase')]
     genera = sorted({(r.get('scientific_name') or '').split()[0] for r in recs if r.get('scientific_name')})
     pages += [(f'g/{quote(g.lower())}', f'{g} · ReefBase') for g in genera]
     for path, title in pages:

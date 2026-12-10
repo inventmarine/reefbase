@@ -133,7 +133,7 @@
       "colour": "Disco único e carnudo em combinações sem fim de vermelho, verde, laranja, roxo e azul, muitas vezes em anéis, listras ou pintas."
     }
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "media": [
     {
       "id": "homophyllia-australis-hero-01",
@@ -151,6 +151,130 @@
         "prompt_id": "reference-rephoto-v1",
         "generated_at": "2026-12-09",
         "status": "approved"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "homophyllia-australis--bleeding-apple",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "red"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Bleeding Apple Scoly"
+          ],
+          "summary": "Australian scoly with green tissue streaked with red.",
+          "description": "Bleeding Apple is a trade name for Homophyllia australis with green tissue streaked with red. The pattern varies from one coral to the next, and reef lighting can change how the colours look. Follow the care guide for the species."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Scoly Bleeding Apple"
+          ],
+          "summary": "Scoly australiana com tecido verde com estrias vermelhas.",
+          "description": "Bleeding Apple é um nome comercial para Homophyllia australis com tecido verde com estrias vermelhas. O padrão varia de um coral para outro, e a iluminação do aquário pode mudar a aparência das cores. Siga os cuidados indicados para a espécie."
+        }
+      }
+    },
+    {
+      "id": "homophyllia-australis--warpaint",
+      "kind": "morph",
+      "colors": [
+        "purple",
+        "red",
+        "orange"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Warpaint Scoly"
+          ],
+          "summary": "Australian scoly with red or orange bands on a blue to purple base.",
+          "description": "Warpaint is a trade name for Homophyllia australis with red or orange bands on a blue to purple base. The pattern varies from one coral to the next, and reef lighting can change how the colours look. Follow the care guide for the species."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Scoly Warpaint"
+          ],
+          "summary": "Scoly australiana com faixas vermelhas ou laranjas sobre uma base azul a roxa.",
+          "description": "Warpaint é um nome comercial para Homophyllia australis com faixas vermelhas ou laranjas sobre uma base azul a roxa. O padrão varia de um coral para outro, e a iluminação do aquário pode mudar a aparência das cores. Siga os cuidados indicados para a espécie."
+        }
+      }
+    },
+    {
+      "id": "homophyllia-australis--superman",
+      "kind": "morph",
+      "colors": [
+        "blue",
+        "red"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Superman Scoly"
+          ],
+          "summary": "Australian scoly with red markings on a blue to violet disc.",
+          "description": "Superman is a trade name for Homophyllia australis with red markings on a blue to violet disc. The pattern varies from one coral to the next, and reef lighting can change how the colours look. Follow the care guide for the species."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Scoly Superman"
+          ],
+          "summary": "Scoly australiana com marcas vermelhas sobre um disco azul a violeta.",
+          "description": "Superman é um nome comercial para Homophyllia australis com marcas vermelhas sobre um disco azul a violeta. O padrão varia de um coral para outro, e a iluminação do aquário pode mudar a aparência das cores. Siga os cuidados indicados para a espécie."
+        }
+      }
+    },
+    {
+      "id": "homophyllia-australis--ufo",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "UFO Scoly"
+          ],
+          "summary": "Australian scoly with a green disc with a contrasting darker band.",
+          "description": "UFO is a trade name for Homophyllia australis with a green disc with a contrasting darker band. The pattern varies from one coral to the next, and reef lighting can change how the colours look. Follow the care guide for the species."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Scoly UFO"
+          ],
+          "summary": "Scoly australiana com disco verde com uma faixa mais escura.",
+          "description": "UFO é um nome comercial para Homophyllia australis com disco verde com uma faixa mais escura. O padrão varia de um coral para outro, e a iluminação do aquário pode mudar a aparência das cores. Siga os cuidados indicados para a espécie."
+        }
+      }
+    },
+    {
+      "id": "homophyllia-australis--rainbow",
+      "kind": "morph",
+      "colors": [
+        "green",
+        "orange",
+        "purple"
+      ],
+      "content": {
+        "en": {
+          "common_names": [
+            "Rainbow Scoly"
+          ],
+          "summary": "Australian scoly with several distinct colours across the same disc.",
+          "description": "Rainbow is a trade name for Homophyllia australis with several distinct colours across the same disc. The pattern varies from one coral to the next, and reef lighting can change how the colours look. Follow the care guide for the species."
+        },
+        "pt-BR": {
+          "common_names": [
+            "Scoly Rainbow"
+          ],
+          "summary": "Scoly australiana com várias cores distintas no mesmo disco.",
+          "description": "Rainbow é um nome comercial para Homophyllia australis com várias cores distintas no mesmo disco. O padrão varia de um coral para outro, e a iluminação do aquário pode mudar a aparência das cores. Siga os cuidados indicados para a espécie."
+        }
       }
     }
   ]

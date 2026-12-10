@@ -5,6 +5,8 @@
   const app = $('#app');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+  const portuguese = /^pt(?:-|$)/i.test(navigator.language);
+
   // ---------- vocab / labels
   const LABEL = {
     care_level: { easy: 'Easy', moderate: 'Moderate', difficult: 'Difficult', expert: 'Expert' },
@@ -104,7 +106,7 @@
   new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { if (n.matches('a[href^="#/"]')) n.setAttribute('href', toPath(n.getAttribute('href'))); fixLinks(n); } })))
     .observe(document.documentElement, { childList: true, subtree: true });
   fixLinks(document);
-  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains|acropora-strains|montipora-strains)(\/|$)/;
+  const ROUTES = /^(s|c|g|search|about|contribute|developers|designer-clownfish|zoanthid-strains|acropora-strains|montipora-strains|scolymia-strains)(\/|$)/;
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
@@ -355,6 +357,10 @@
     { route: 'zoanthid-strains', title: 'Zoanthid strains', sub: ZOA_SUB, test: (s) => s.subgroup === ZOA_SUB, of: 'zoanthids and palys', by: 'genus', link: 'Genus and care →' },
     { route: 'acropora-strains', title: 'Acropora strains', sub: 'acropora', test: (s) => (s.scientific_name || '').startsWith('Acropora '), of: 'Acropora', by: 'species', link: 'Species and care →' },
     { route: 'montipora-strains', title: 'Montipora strains', sub: 'montipora', test: (s) => (s.scientific_name || '').startsWith('Montipora '), of: 'Montipora', by: 'species', link: 'Species and care →' },
+    { route: 'scolymia-strains', title: portuguese ? 'Variedades de Scolymia e Homophyllia' : 'Scolymia & Homophyllia strains', sub: 'lps',
+      test: (s) => /^(Scolymia|Homophyllia) /.test(s.scientific_name), by: 'species',
+      link: portuguese ? 'Espécie e cuidados →' : 'Species and care →',
+      promo: (n) => portuguese ? `${n} variedades com fotos reais` : `${n} named strains with real photos` },
   ];
   const colOf = (s) => STRAIN_COLS.find((c) => c.test(s) && (s.variants || []).some(isMorph));
   const strainsOf = (all, col = STRAIN_COLS[0]) => {
@@ -367,7 +373,7 @@
   // The banner that leads from a species or category to its collection page.
   // With no hero to show, webIds names species whose first web photo stands in (filled by fillVcardThumbs).
   const collectionPromo = (href, cover, title, text, webIds) => `<a class="promo" href="${href}">${cover ? `<img src="${esc(cover.file)}" alt="" loading="lazy">` : webIds?.length ? `<img class="promo-web" data-web="${esc(webIds.join(' '))}" alt="" loading="lazy" referrerpolicy="no-referrer" hidden>` : ''}<span><b>${esc(title)}</b><small>${esc(text)}</small></span><i aria-hidden="true">→</i></a>`;
-  const strainsPromo = (st, col = STRAIN_COLS[0]) => collectionPromo(`#/${col.route}`, st.cover, col.title, col.by === 'genus'
+  const strainsPromo = (st, col = STRAIN_COLS[0]) => collectionPromo(`#/${col.route}`, st.cover, col.title, col.promo ? col.promo(st.count) : col.by === 'genus'
     ? `${st.count} named strains of ${st.groups.map((g) => g.s.name).join(' and ')}, with real photos of each`
     : (() => { const n = st.groups.filter((g) => g.s.rank !== 'genus').length, g = st.groups.length > n;
         return `${st.count} named strains of ${n} ${col.of} species${g ? ' and the genus' : ''}, with real photos of each`; })(), st.webIds);
@@ -539,12 +545,12 @@
     const vhits = isSearch ? variantHits(all, q, forgiving) : [];
     const designer = designerOf(all);
     const strains = strainsOf(all);
-    // SPS strain collections (Acropora, Montipora) show on the coral list, under SPS and under their genus.
-    const acroPromo = !isSearch && cat === 'coral' ? STRAIN_COLS.slice(1).map((c) => ({ c, st: strainsOf(all, c) }))
-      .filter(({ c, st }) => st.count && (!sel.sub.size || sel.sub.has('sps') || sel.sub.has(c.sub))).map(({ c, st }) => strainsPromo(st, c)).join('') : '';
+    // Show strain collections on the coral list and under their coral groups.
+    const coralStrainPromos = !isSearch && cat === 'coral' ? STRAIN_COLS.slice(1).map((c) => ({ c, st: strainsOf(all, c) }))
+      .filter(({ c, st }) => st.count && (!sel.sub.size || (c.sub !== 'lps' && sel.sub.has('sps')) || sel.sub.has(c.sub))).map(({ c, st }) => strainsPromo(st, c)).join('') : '';
     const promo = !isSearch && cat === 'fish' && designer.count && (!sel.sub.size || sel.sub.has('clownfish'))
       ? `<a class="promo" href="#/designer-clownfish">${designer.cover ? `<img src="${esc(designer.cover.file)}" alt="" loading="lazy">` : ''}<span><b>Designer clownfish</b><small>${designer.count} captive-bred morphs of ${designer.groups.length} clownfish, with a photo of each</small></span><i aria-hidden="true">→</i></a>`
-      : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) + acroPromo : acroPromo;
+      : !isSearch && cat === 'coral' && strains.count && (!sel.sub.size || sel.sub.has(ZOA_SUB)) ? strainsPromo(strains) + coralStrainPromos : coralStrainPromos;
     app.innerHTML = `
       <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / ${esc(title)}</div><h1>${esc(title)}</h1>
       <p>${isSearch ? 'Searching every category.' : `${meta.count} species · care facts in metric units`}</p></div></div>
@@ -720,6 +726,7 @@
     const variantCount = vs.length + borrowed.length;
     const col = colOf(s) || (borrowed.length ? STRAIN_COLS.find((c) => c.test(s)) : null);
     const toCollection = s.subgroup === 'clownfish' && vs.some(isMorph) ? '<a class="panel-link" href="#/designer-clownfish">All designer clownfish →</a>'
+      : col?.route === 'scolymia-strains' ? `<a class="panel-link" href="#/${col.route}">${portuguese ? "Ver todas as variedades" : "All Scolymia &amp; Homophyllia strains"} →</a>`
       : col ? `<a class="panel-link" href="#/${col.route}">All ${col.title.toLowerCase().replace(/acropora|montipora/, (g) => g[0].toUpperCase() + g.slice(1))} →</a>` : '';
     // Species with a strain collection open with a banner to it, so readers find the strains before the care text.
     const topPromo = col ? strainsPromo(strainsOf(all, col), col)
@@ -940,6 +947,9 @@
     'zoanthid-strains': (n) => `${n} named strains of zoanthids and palys, grouped by genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for exactly like its genus; open one to see real photos of it.`,
     'acropora-strains': (n) => `${n} named strains of Acropora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
     'montipora-strains': (n) => `${n} named strains of Montipora, grouped by the species they are sold as; strains whose species is not settled sit under the genus. Strain names are trade names, applied loosely, and colours shift with lighting. A strain is cared for like its species; open one to see real photos of it.`,
+    'scolymia-strains': (n) => portuguese
+      ? `${n} variedades comerciais, agrupadas por espécie. As scolys australianas desta coleção são Homophyllia australis. Abra uma variedade para ver fotos reais.`
+      : `${n} named trade forms, grouped by species. The Australian scolys in this collection are Homophyllia australis. Open a strain to see real photos.`,
   };
   async function strainsPage(col = STRAIN_COLS[0]) {
     const all = await loadAll();
