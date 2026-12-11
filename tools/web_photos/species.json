@@ -11591,6 +11591,15 @@
     "cristata"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "briareum-violaceum",
+   "base": "Briareum violaceum coral",
+   "colour_term": "briareum violaceum",
+   "match": [
+    "violaceum"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
