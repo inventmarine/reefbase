@@ -11628,6 +11628,51 @@
     "heliopora"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "blastomussa-sp",
+   "base": "Blastomussa sp. coral aquarium",
+   "colour_term": "blastomussa coral",
+   "match": [
+    "blastomussa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "favites-sp",
+   "base": "Favites sp. coral aquarium",
+   "colour_term": "favites coral",
+   "match": [
+    "favites"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "galaxea-sp",
+   "base": "Galaxea sp. coral aquarium",
+   "colour_term": "galaxea coral",
+   "match": [
+    "galaxea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "hydnophora-sp",
+   "base": "Hydnophora sp. coral aquarium",
+   "colour_term": "hydnophora coral",
+   "match": [
+    "hydnophora"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "leptastrea-sp",
+   "base": "Leptastrea sp. coral aquarium",
+   "colour_term": "leptastrea coral",
+   "match": [
+    "leptastrea"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
