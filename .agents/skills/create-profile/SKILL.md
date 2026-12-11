@@ -131,16 +131,16 @@ Bottom-dwelling fish get their own pose (user, 2026-12-09). Scorpionfish, stonef
 their hero shows the fish resting on sand or rock, never floating. Flatfish and rays are shown from directly above.
 The `reefbase-fish-hero` skill picks the matching prompt template (`prompt-single-bottom.md`, `prompt-single-flat.md`);
 review rejects a bottom fish that floats or hovers.
-Eels (morays, ribbon eels, snake eels; not garden eels) never hover either: their hero shows the whole eel out in the
-open, moving along the sand with the body touching it, never inside a cave, which would hide the body needed for
-identification (`prompt-single-eel.md`). Flying gurnards use the bottom template too.
+For eels other than garden eels, use the fish-hero skill's reference check to choose the pose. Use the open-sand
+template when a clear photo shows the full body and tail. Use the cave-entrance template when the best references
+show only part of the eel. Flying gurnards use the bottom template too.
 
 Everything below in this step applies to the other groups (corals, anemones, invertebrates, macroalgae).
 
 The photo component is `tools/photo/generate.py`. It takes the subject facts, a style id and reference photos.
 Run step 6 (web photos) first: the hero is generated from the best screened web photo.
 
-For corals (stony and soft), the default since 2026-12-09 (user decision) is the draft-assisted re-render in `tools/photo/coral-draft/README.md`, generated with the built-in image tool of a Codex session (no Gemini credit needed). Use `reference-rephoto` with Gemini only when the cut-out draft is unsuitable or the Codex result fails review. Review and publication rules below still apply; record the real generator and method.
+For corals (stony and soft), the default since 2026-12-09 (user decision) is the draft-assisted re-render in `tools/photo/coral-draft/README.md`, generated with the built-in image tool of a Codex session (no Gemini credit needed). Mirror the cut-out draft left-to-right before generation and keep the original reference untouched; verify the candidate retains that mirrored orientation. Use `reference-rephoto` with Gemini only when the cut-out draft is unsuitable or the Codex result fails review. Review and publication rules below still apply; record the real generator and method.
 
 Two styles:
 - `reference-rephoto` (the default for macroalgae, corals, anemones and any organic, irregular subject where
@@ -354,4 +354,3 @@ and edit or delete a rule when it stops being true. State the fact only, not how
 - Caulerpa: the legal status (California has banned the whole genus since 1 January 2024, Fish and Game Code §2300) and the "going sexual" risk belong in the content of every Caulerpa profile.
 - Pests and nuisance algae (bubble algae, Bryopsis, Dictyota) get no records; they appear only as hitchhiker warnings in the text.
 - Scorpionfish, stonefish, waspfish, coral crouchers, frogfish, batfish, seamoths and flatheads have no swim bladder and rest on the bottom; their heroes show them on the substrate. Flatfish and rays are photographed from above.
-- Eels are shown out in the open moving along the sand, whole body visible; cave shots hide the body and are not used as hero references.
