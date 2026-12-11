@@ -115,5 +115,25 @@
       "colour": "Galhos azuis, marrons, creme ou roxos com pontas brancas ou azuis; coralitos cinza-escuros de borda branca."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "acropora-gemmifera-hero-01",
+      "role": "hero",
+      "file": "media/acropora-gemmifera/hero-01-5a8149a5.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A dense mound of tapering Acropora branches with pale corallites and golden tips.",
+        "pt-BR": "Colônia densa de Acropora com ramos afilados, coralitos claros e pontas douradas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
