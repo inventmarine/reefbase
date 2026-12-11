@@ -124,6 +124,25 @@
       "colour": "Disco coberto de tentáculos curtos e arredondados, verde, laranja, roxo, azul ou amarelo; boca e pontas muitas vezes de outra cor."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "ricordea-yuma-hero-01",
+      "role": "hero",
+      "file": "media/ricordea-yuma/hero-01-bbaa9e0e.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A dark Ricordea yuma disc with green-tipped vesicles around the mouth and rim.",
+        "pt-BR": "Disco escuro de Ricordea yuma com vesículas de pontas verdes ao redor da boca e da borda."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
