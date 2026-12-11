@@ -18,6 +18,9 @@ Precision matters more than recall: a wrong species on the page is much worse th
    round vignette (small thumbnails hide this: check the original when a store shows products on round backgrounds), frag trays or full tanks where the target
    is small, heavily blurred photos, and photos where blue actinic light hides the real colour.
    Do not judge logos here; step 6 does.
+   AI art also hides in ordinary shop listings: reject a photo whose image file name starts with `hf_` and a date,
+   or contains `ChatGPT`, `Gemini_Generated`, `DALL-E` or `Midjourney`, and one with a small four-pointed star in the
+   bottom right corner.
 3. **Duplicates.** If several tiles show the same specimen (same shape and pattern, even when cropped or
    lit differently), keep only the best one.
 4. **Variant.** For kept photos, pick one filter id from the species' filter list. Use `standard` for the
