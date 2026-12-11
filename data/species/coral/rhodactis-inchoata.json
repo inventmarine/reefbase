@@ -116,6 +116,25 @@
       "colour": "Disco texturizado verde, vermelho, laranja, roxo ou azul, muitas vezes com centro ou anel de outra cor; muitas formas têm fluorescência."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "rhodactis-inchoata-hero-01",
+      "role": "hero",
+      "file": "media/rhodactis-inchoata/hero-01-d95cd992.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Rust-orange bullseye mushroom discs with blue-grey centers.",
+        "pt-BR": "Discos alaranjados de coral-cogumelo olho-de-boi com centros azul-acinzentados."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

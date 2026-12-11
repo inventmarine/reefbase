@@ -124,6 +124,25 @@
       "colour": "Disco coberto de tentáculos finos como pelos, marrom, bege, roxo ou verde; as formas verde-metálicas têm fluorescência sob luz azul."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "rhodactis-indosinensis-hero-01",
+      "role": "hero",
+      "file": "media/rhodactis-indosinensis/hero-01-e8a4cc07.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Overlapping purple-brown hairy mushroom discs covered in green-tipped projections.",
+        "pt-BR": "Discos sobrepostos de coral-cogumelo peludo, em marrom arroxeado, com projeções de pontas verdes."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

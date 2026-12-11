@@ -11813,6 +11813,43 @@
    ],
    "filters": "standard:Standard",
    "colour_term": "Sinularia sp. coral aquarium"
+  },
+  {
+   "id": "rhodactis-inchoata",
+   "base": "Rhodactis inchoata coral",
+   "match": [
+    "inchoata"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Rhodactis inchoata coral"
+  },
+  {
+   "id": "rhodactis-indosinensis",
+   "base": "Rhodactis indosinensis coral",
+   "match": [
+    "indosinensis"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Rhodactis indosinensis coral"
+  },
+  {
+   "id": "rhodactis-mussoides",
+   "base": "Platyzoanthus mussoides coral",
+   "match": [
+    "mussoides",
+    "elephant ear"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Platyzoanthus mussoides coral"
+  },
+  {
+   "id": "rhodactis-sp",
+   "base": "Rhodactis coral",
+   "match": [
+    "rhodactis"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Rhodactis coral"
   }
  ]
 }
