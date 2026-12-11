@@ -1,0 +1,29 @@
+{
+ "species_id": "scolymia-sp",
+ "source": "google_images",
+ "query": "Scolymia coral",
+ "retrieved": "2026-12-11",
+ "filters": [
+  {
+   "id": "standard",
+   "label": "Standard"
+  }
+ ],
+ "photos": [
+  {
+   "morph": "standard",
+   "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfqYiWtV8bo55uP8hAR4uhCruOHgVYpmukdu8t28oF1w",
+   "thumb_width": null,
+   "thumb_height": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Scolymia_cubensis_by_Jessica_Rosenkrantz.jpg/960px-Scolymia_cubensis_by_Jessica_Rosenkrantz.jpg",
+   "width": 960,
+   "height": 1280,
+   "page": "https://commons.wikimedia.org/wiki/File:Scolymia_cubensis_by_Jessica_Rosenkrantz.jpg",
+   "site": "Wikimedia Commons",
+   "title": "Scolymia cubensis at Tolo, Bonaire",
+   "credit": "Jessica Rosenkrantz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

@@ -115,5 +115,25 @@
       "colour": "Placas finas em tons de bege ou rosado, com bordas claras; no aquário muitas vezes com coralitos verdes ou laranja e degradês de cor."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "mycedium-robokaki-hero-01",
+      "role": "hero",
+      "file": "media/mycedium-robokaki/hero-01-6f152e36.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Gray-brown Mycedium plate with raised green-centred corallites.",
+        "pt-BR": "Placa marrom-acinzentada de Mycedium com coralitos elevados de centro verde."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
