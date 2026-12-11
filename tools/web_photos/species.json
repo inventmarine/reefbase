@@ -11514,6 +11514,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "blastomussa-merletti",
+   "base": "Blastomussa merletti coral",
+   "colour_term": "blastomussa merletti",
+   "match": [
+    "blastomussa",
+    "merletti"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "physogyra-sp",
    "base": "Physogyra coral",
    "colour_term": "physogyra coral",
