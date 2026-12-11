@@ -11553,6 +11553,17 @@
     "fox coral"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "fimbriaphyllia-divisa",
+   "base": "Fimbriaphyllia divisa coral",
+   "colour_term": "fimbriaphyllia divisa",
+   "match": [
+    "fimbriaphyllia",
+    "divisa",
+    "frogspawn"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
