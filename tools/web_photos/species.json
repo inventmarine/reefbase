@@ -11463,6 +11463,16 @@
     "chalice"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "lobophyllia-vitiensis",
+   "base": "Lobophyllia vitiensis coral",
+   "colour_term": "lobophyllia vitiensis",
+   "match": [
+    "vitiensis",
+    "scolymia"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
