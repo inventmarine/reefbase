@@ -110,23 +110,23 @@
       "behaviour": "Principalmente noturna e solitária, mas também circula de manhã cedo e no fim da tarde. Passa o dia numa toca com a cabeça para fora. Não mexe com corais, mas come qualquer peixe, camarão ou caranguejo que consiga engolir. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "media": [
     {
       "id": "gymnothorax-flavimarginatus-hero-01",
       "role": "hero",
-      "file": "media/gymnothorax-flavimarginatus/hero-01-6cf06677.webp",
+      "file": "media/gymnothorax-flavimarginatus/hero-01-ad9cb911.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
-        "en": "Yellow-Edged Moray swimming in front of live rock covered in coralline algae in a reef aquarium.",
-        "pt-BR": "Moreia flavimarginatus nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+        "en": "Yellow-Edged Moray resting on sand in a marine aquarium.",
+        "pt-BR": "Moreia flavimarginatus sobre a areia em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "fish-hero-v2",
-        "generated_at": "2026-12-09",
+        "model": "codex-image-gen",
+        "prompt_id": "eel-sand-anatomy-and-pose-reference-v1",
+        "generated_at": "2026-12-11",
         "status": "approved"
       }
     }

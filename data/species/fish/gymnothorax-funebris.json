@@ -135,23 +135,23 @@
       "behaviour": "Solitária, principalmente noturna e muito predadora. Defende a toca, dá o bote em tudo o que chega perto na hora da comida e fica mais ousada com o tamanho. Uma moreia grande consegue mover a rocha ao passar por ela. Apenas uma por aquário. Não há reprodução em cativeiro."
     }
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "media": [
     {
       "id": "gymnothorax-funebris-hero-01",
       "role": "hero",
-      "file": "media/gymnothorax-funebris/hero-01-3fbcb66f.webp",
+      "file": "media/gymnothorax-funebris/hero-01-4ed1ce9c.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
-        "en": "Green Moray Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
-        "pt-BR": "Moreia verde nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+        "en": "Green Moray Eel resting on sand in a marine aquarium.",
+        "pt-BR": "Moreia verde sobre a areia em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "fish-hero-v2",
-        "generated_at": "2026-12-09",
+        "model": "codex-image-gen",
+        "prompt_id": "eel-sand-anatomy-and-pose-reference-v1",
+        "generated_at": "2026-12-11",
         "status": "approved"
       }
     }
