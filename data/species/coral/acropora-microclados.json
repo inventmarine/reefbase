@@ -108,7 +108,7 @@
       "colour": "Raminhos rosa-claros a marrom-rosados com tentáculos cinza de dia; linhagens de aquário são rosa e verdes."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-11",
   "variants": [
     {
       "id": "acropora-microclados--strawberry-shortcake",
@@ -161,6 +161,26 @@
           "summary": "Ramos verde neon com pontas laranja, vermelhas ou rosa e coralitos vermelhos a rosa; algumas colônias têm a base magenta.",
           "description": "Flame Tip é um nome comercial para uma Acropora microclados verde-neon com pontas de cor quente, vendida como frags de aquacultura. Os ramos são verde-neon vivo e terminam em pontas laranja, vermelhas ou rosa, muitas vezes com coralitos vermelhos a rosa ao longo deles; algumas peças mostram base vermelho-magenta entre as pontas verdes, e frags pequenos podem ter base verde-azulada. Pouco se publica sobre ela além do nome, e pelo menos um vendedor anuncia uma Flame Tip como A. millepora em vez de A. microclados. O manejo é o mesmo de outras A. microclados e, comparada à Strawberry Shortcake, o verde é mais forte e as pontas mais quentes. O quanto as pontas parecem em chamas depende muito da iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-microclados-hero-01",
+      "role": "hero",
+      "file": "media/acropora-microclados/hero-01-41c0f4d3.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A broad tan Acropora colony with densely packed ivory-tipped branches.",
+        "pt-BR": "Colônia larga de Acropora bege, com ramos densos de pontas marfim."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
       }
     }
   ]

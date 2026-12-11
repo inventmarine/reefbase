@@ -122,5 +122,25 @@
       "colour": "Dedos creme, azuis, marrons ou roxos com pontas creme ou azuis."
     }
   },
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "acropora-humilis-hero-01",
+      "role": "hero",
+      "file": "media/acropora-humilis/hero-01-8d73deb1.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A rounded Acropora colony with thick olive-green branches and cream tips.",
+        "pt-BR": "Colônia arredondada de Acropora com ramos grossos verde-oliva e pontas creme."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
