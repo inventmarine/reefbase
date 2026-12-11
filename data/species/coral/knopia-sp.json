@@ -90,5 +90,25 @@
       "colour": "Pólipos bege, verdes ou brancos, muitas vezes com centro mais claro, sobre uma base fina e incrustante."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "knopia-sp-hero-01",
+      "role": "hero",
+      "file": "media/knopia-sp/hero-01-67c0635d.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Lilac Knopia polyps with green centers cover a low reef rock.",
+        "pt-BR": "Pólipos lilases de Knopia com centros verdes cobrem uma rocha baixa."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

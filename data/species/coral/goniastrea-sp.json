@@ -119,5 +119,25 @@
       "colour": "Coralitos angulosos com paredes e discos orais contrastantes: tecido verde, marrom ou roxo com centro verde, menta ou verde-neon; há formas azuladas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "goniastrea-sp-hero-01",
+      "role": "hero",
+      "file": "media/goniastrea-sp/hero-01-96ec3555.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Rounded beige Goniastrea colony with densely packed small corallites.",
+        "pt-BR": "Colônia arredondada e bege de Goniastrea com pequenos coralitos bem juntos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

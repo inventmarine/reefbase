@@ -122,7 +122,7 @@
       "colour": "Marrom-amarelado na natureza; linhagens de aquicultura verdes ou rosa, muitas vezes com pontas contrastantes."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-11",
   "variants": [
     {
       "id": "acropora-loripes--fire-truck",
@@ -146,6 +146,26 @@
           "summary": "Rosa-avermelhada forte, com ramos curtos, robustos e nodosos e um toque de verde no tecido à sombra.",
           "description": "Fire Truck é um nome comercial para uma Acropora loripes vermelha, vendida pelo único vendedor que a anuncia, sob o nome antigo A. rosaria. Esse vendedor descreve um coral vermelho forte que cresce de forma robusta, lembrando uma staghorn, com um toque de verde na parte de baixo do tecido, onde fica à sombra; os frags formam colônias compactas com ramos curtos, arredondados e nodosos, em rosa a vermelho-salmão. O mesmo anúncio conta que o frag é um clone que passou pelos aquários de vários hobistas, e pouco mais se publica sobre ele. O manejo é o mesmo de outras A. loripes. Vermelhos assim podem parecer rosa ou salmão sob outra iluminação, então o nome serve só como referência."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-loripes-hero-01",
+      "role": "hero",
+      "file": "media/acropora-loripes/hero-01-4d9fc883.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A golden Acropora colony with irregular blunt branches and pale lilac tips.",
+        "pt-BR": "Colônia dourada de Acropora com ramos irregulares e rombudos de pontas lilás-claro."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
       }
     }
   ]

@@ -125,5 +125,25 @@
       "colour": "Placas marrons, cinza, verdes ou rosa, de cor uniforme, com centro dos coralitos verde, branco ou vermelho; no aquário, azul-esverdeado com olhos verdes."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "mycedium-sp-hero-01",
+      "role": "hero",
+      "file": "media/mycedium-sp/hero-01-7e32e966.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Copper-brown Mycedium plate with raised corallites and pale turquoise mouths.",
+        "pt-BR": "Placa marrom-acobreada de Mycedium com coralitos elevados e bocas de tom turquesa-claro."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
