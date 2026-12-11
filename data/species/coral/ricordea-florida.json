@@ -121,6 +121,25 @@
       "colour": "Disco coberto de tentáculos curtos e arredondados, verde, laranja, azul, roxo ou amarelo; pontas e boca muitas vezes de outra cor, como nas formas 'rainbow'."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "ricordea-florida-hero-01",
+      "role": "hero",
+      "file": "media/ricordea-florida/hero-01-036dadda.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Rounded blue-green and yellow vesicles cover a Florida ricordea.",
+        "pt-BR": "Vesículas arredondadas azul-esverdeadas e amarelas cobrem uma Ricordea florida."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
