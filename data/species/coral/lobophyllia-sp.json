@@ -147,5 +147,25 @@
       "colour": "Tecido grosso e carnudo vermelho, verde, laranja, marrom ou cinza, muitas vezes com bordas ou paredes de vale contrastantes; há formas arco-íris e listradas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "lobophyllia-sp-hero-01",
+      "role": "hero",
+      "file": "media/lobophyllia-sp/hero-01-49110f10.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Lobophyllia with broad orange ridges surrounding dark valleys.",
+        "pt-BR": "Lobophyllia com cristas largas alaranjadas ao redor de vales escuros."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

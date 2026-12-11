@@ -134,6 +134,25 @@
       "colour": "Placas de creme a marrom-claro, às vezes azul-claras, muitas vezes com pontas dos raminhos mais claras ou azuis."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "acropora-efflorescens-hero-01",
+      "role": "hero",
+      "file": "media/acropora-efflorescens/hero-01-b466abf4.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A wide olive-green table coral with a scalloped cream rim and small raised tiers.",
+        "pt-BR": "Coral de mesa largo, verde-oliva, com borda creme recortada e pequenos patamares."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

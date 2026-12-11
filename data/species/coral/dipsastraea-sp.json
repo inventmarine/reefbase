@@ -140,5 +140,25 @@
       "colour": "Coralitos redondos de centro contrastante: paredes verdes, marrons, vermelhas, roxas ou laranja e centros verdes, vermelhos ou amarelos; muitas formas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "dipsastraea-sp-hero-01",
+      "role": "hero",
+      "file": "media/dipsastraea-sp/hero-01-b2c80ddb.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Mound of Dipsastraea with round red-brown cups and green rims.",
+        "pt-BR": "Colônia de Dipsastraea com cálices redondos marrom-avermelhados e bordas verdes."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
