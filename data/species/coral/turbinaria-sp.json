@@ -141,5 +141,25 @@
       "colour": "Placas amarelas, verdes, marrons, cinza ou creme, muitas vezes com borda mais clara ou contrastante; pólipos amarelos, verdes ou bege, algumas linhagens roxas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "turbinaria-sp-hero-01",
+      "role": "hero",
+      "file": "media/turbinaria-sp/hero-01-3c2788bc.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Yellow-green Turbinaria colony with overlapping scroll-like plates.",
+        "pt-BR": "Colônia verde-amarelada de Turbinaria com placas curvas e sobrepostas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

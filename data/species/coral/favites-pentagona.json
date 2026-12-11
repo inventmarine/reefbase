@@ -130,5 +130,25 @@
       "colour": "Tecido vermelho, marrom ou roxo entre coralitos angulosos, com discos orais verdes contrastantes; a forma vermelha e verde é a mais vendida."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "favites-pentagona-hero-01",
+      "role": "hero",
+      "file": "media/favites-pentagona/hero-01-0adee448.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "War coral colony with red and gray angular cups and small green centres.",
+        "pt-BR": "Colônia de Favites pentagona com cálices angulares vermelhos e cinza com centros verdes."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

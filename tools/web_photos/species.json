@@ -11794,14 +11794,34 @@
    "colour_term": "Xenia sp. coral aquarium"
   },
   {
-   "id": "rhodactis-mussoides",
-   "base": "Platyzoanthus mussoides coral",
+   "id": "sinularia-flexibilis",
+   "base": "Sclerophytum flexibile coral aquarium",
    "match": [
-    "mussoides",
-    "elephant ear"
+    "flexibile",
+    "flexibilis"
    ],
    "filters": "standard:Standard",
-   "colour_term": "Platyzoanthus mussoides coral"
+   "colour_term": "Sclerophytum flexibile coral aquarium"
+  },
+  {
+   "id": "sinularia-sp",
+   "base": "Sinularia sp. coral aquarium",
+   "match": [
+    "brassica",
+    "sinularia dura",
+    "cabbage leather"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Sinularia sp. coral aquarium"
+  },
+  {
+   "id": "rhodactis-inchoata",
+   "base": "Rhodactis inchoata coral",
+   "match": [
+    "inchoata"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Rhodactis inchoata coral"
   },
   {
    "id": "rhodactis-indosinensis",
@@ -11813,13 +11833,14 @@
    "colour_term": "Rhodactis indosinensis coral"
   },
   {
-   "id": "rhodactis-inchoata",
-   "base": "Rhodactis inchoata coral",
+   "id": "rhodactis-mussoides",
+   "base": "Platyzoanthus mussoides coral",
    "match": [
-    "inchoata"
+    "mussoides",
+    "elephant ear"
    ],
    "filters": "standard:Standard",
-   "colour_term": "Rhodactis inchoata coral"
+   "colour_term": "Platyzoanthus mussoides coral"
   },
   {
    "id": "rhodactis-sp",

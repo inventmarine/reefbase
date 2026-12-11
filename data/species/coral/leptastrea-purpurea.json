@@ -125,5 +125,25 @@
       "colour": "Colônias selvagens amarelo-claras, verdes ou creme com laterais escuras; formas de aquário com tecido vermelho-ferrugem e centros laranja ou bronze."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "leptastrea-purpurea-hero-01",
+      "role": "hero",
+      "file": "media/leptastrea-purpurea/hero-01-79ac6758.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Golden-brown Leptastrea colony encrusting a curved piece of rock.",
+        "pt-BR": "Colônia marrom-dourada de Leptastrea incrustando uma rocha curva."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
