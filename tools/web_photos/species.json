@@ -11453,6 +11453,16 @@
     "stingaree"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "oxypora-sp",
+   "base": "Oxypora coral",
+   "colour_term": "oxypora coral",
+   "match": [
+    "oxypora",
+    "chalice"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
