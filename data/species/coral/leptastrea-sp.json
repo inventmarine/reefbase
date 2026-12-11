@@ -109,5 +109,25 @@
       "colour": "Coralitos pequenos e angulosos em duas cores: verde, amarelo, creme ou marrom sobre base contrastante, muitas vezes centro laranja ou dourado em verde ou roxo."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "leptastrea-sp-hero-01",
+      "role": "hero",
+      "file": "media/leptastrea-sp/hero-01-1ecbce48.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Encrusting Leptastrea with closely packed brown polyps and teal centres.",
+        "pt-BR": "Leptastrea incrustante com pólipos marrons bem juntos e centros azul-esverdeados."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

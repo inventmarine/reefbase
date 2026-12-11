@@ -116,5 +116,25 @@
       "colour": "Pólipos brancos, creme ou bege-acinzentados sobre um tapete claro; há formas azuis e rosa à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "anthelia-sp-hero-01",
+      "role": "hero",
+      "file": "media/anthelia-sp/hero-01-06ee9acd.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Tan, feathered Anthelia polyps spread across a reef rock.",
+        "pt-BR": "Pólipos beges e plumosos de Anthelia crescem sobre uma rocha do recife."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

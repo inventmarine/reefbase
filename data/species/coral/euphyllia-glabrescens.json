@@ -113,5 +113,25 @@
       "colour": "Tentáculos cinza-esverdeados a marrons com pontas redondas creme, verdes ou rosa; formas douradas, de ponta verde e multicoloridas são comuns no comércio."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "euphyllia-glabrescens-hero-01",
+      "role": "hero",
+      "file": "media/euphyllia-glabrescens/hero-01-3afcac2b.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Torch coral with long brown tentacles and pale green rounded tips.",
+        "pt-BR": "Coral tocha com tentáculos marrons longos e pontas arredondadas verde-claras."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
