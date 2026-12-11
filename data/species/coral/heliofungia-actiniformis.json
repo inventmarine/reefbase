@@ -109,6 +109,25 @@
       "colour": "Tentáculos cinza, marrons ou verde-azulados com pontas brancas, rosa ou roxas, em volta de um disco oral listrado; formas verde-vivo são comuns."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "heliofungia-actiniformis-hero-01",
+      "role": "hero",
+      "file": "media/heliofungia-actiniformis/hero-01-2bec42f5.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Long-tentacle plate coral with white-tipped tan tentacles radiating from a single centre.",
+        "pt-BR": "Coral prato com tentáculos longos de cor bege e pontas brancas partindo de um único centro."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
