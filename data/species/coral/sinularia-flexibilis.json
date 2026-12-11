@@ -133,5 +133,25 @@
       "colour": "Ramos bege, marrons, amarelados ou verdes com pólipos mais claros; há formas verdes e douradas iridescentes à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "sinularia-flexibilis-hero-01",
+      "role": "hero",
+      "file": "media/sinularia-flexibilis/hero-01-5c56cabf.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Pale, slender branches of a flexible leather coral with tiny cream polyps.",
+        "pt-BR": "Ramos claros e finos de um coral-couro flexível com pequenos pólipos creme."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
