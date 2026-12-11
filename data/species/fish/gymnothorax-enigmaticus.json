@@ -101,7 +101,7 @@
     {
       "id": "gymnothorax-enigmaticus-hero-01",
       "role": "hero",
-      "file": "media/gymnothorax-enigmaticus/hero-01-de9c14d9.webp",
+      "file": "media/gymnothorax-enigmaticus/hero-01-a9dce313.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
@@ -111,7 +111,7 @@
       "license": "CC-BY-4.0",
       "generation": {
         "model": "codex-image-gen",
-        "prompt_id": "moray-cave-entrance-curated-reference-v1",
+        "prompt_id": "moray-cave-entrance-user-reference-v1",
         "generated_at": "2026-12-11",
         "status": "approved"
       }
