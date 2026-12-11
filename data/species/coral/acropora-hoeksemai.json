@@ -110,7 +110,7 @@
       "colour": "Galhos marrom-claros, creme ou brancos; linhagens de aquicultura podem ser mais coloridas."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-11",
   "variants": [
     {
       "id": "acropora-hoeksemai--luigi",
@@ -135,6 +135,26 @@
           "summary": "Ramos turquesa a azuis cobertos de coralitos apertados, em forma de escamas, muitos marcados de verde vivo.",
           "description": "Luigi é um nome comercial para uma Acropora hoeksemai azul-turquesa e verde vendida como frags de aquacultura; pouco se publica sobre ela além do nome e do rótulo da espécie, e ela apareceu com um único vendedor. O coral tem ramos turquesa a azuis cobertos de coralitos apertados, em forma de escamas, muitos marcados de verde vivo. Nada nos anúncios indica que precise de cuidados diferentes de outras A. hoeksemai. Com tão pouco para comparar, trate o nome com cautela e espere que o verde e o azul mudem com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-hoeksemai-hero-01",
+      "role": "hero",
+      "file": "media/acropora-hoeksemai/hero-01-63bc1065.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A violet-blue Acropora colony with blunt branches and flared corallites.",
+        "pt-BR": "Colônia de Acropora azul-violeta com ramos rombudos e coralitos de abertura larga."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
       }
     }
   ]

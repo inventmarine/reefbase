@@ -112,7 +112,7 @@
       "colour": "Marrom, creme ou azul na natureza; linhagens de aquicultura também em amarelo e verde."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-11",
   "variants": [
     {
       "id": "acropora-lokani--banana-lokani",
@@ -137,6 +137,26 @@
           "summary": "Amarelo a verde-limão por inteiro, com galhos grossos, rombudos, em forma de dedo; parece amarelo-claro a creme sob luz branca.",
           "description": "Banana Lokani é um nome comercial para uma Acropora lokani amarela a verde-limão vendida como frags de aquacultura. Forma ramos grossos, rombudos, em forma de dedos, num amarelo a verde-limão bem uniforme, sem pontas ou pólipos de cor contrastante; sob luz mais azul parece quase verde-neon, e sob luz branca fica amarelo-claro a creme. Os anúncios coletados não trazem descrição própria da linhagem, mas o nome aparece em vários vendedores e em tópicos de fórum, às vezes com a etiqueta OG. O manejo é o mesmo de outras A. lokani. O equilíbrio entre amarelo e verde depende tanto da luz que duas peças com esse nome podem parecer bem diferentes."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-lokani-hero-01",
+      "role": "hero",
+      "file": "media/acropora-lokani/hero-01-0c05f7ef.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "An Acropora colony with smooth blue-green branches and blunt tips.",
+        "pt-BR": "Colônia de Acropora com ramos lisos verde-azulados e pontas rombudas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
       }
     }
   ]
