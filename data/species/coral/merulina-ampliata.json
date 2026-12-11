@@ -128,5 +128,25 @@
       "colour": "Placas azul-claras, rosadas ou marrom-claras com cristas finas e bordas mais claras; no aquário também verdes, roxas ou vermelhas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "merulina-ampliata-hero-01",
+      "role": "hero",
+      "file": "media/merulina-ampliata/hero-01-e683d442.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Green Merulina plate with tightly spaced rows of raised ridges.",
+        "pt-BR": "Placa verde de Merulina com fileiras próximas de cristas elevadas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

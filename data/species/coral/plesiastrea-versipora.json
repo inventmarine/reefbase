@@ -116,5 +116,25 @@
       "colour": "Coralitos pequenos, redondos e juntos; verde, marrom, creme ou amarelo, claros nas colônias tropicais; no aquário muitas vezes verde com vermelho ou marrom."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "plesiastrea-versipora-hero-01",
+      "role": "hero",
+      "file": "media/plesiastrea-versipora/hero-01-56dab4aa.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Encrusting Plesiastrea with small brown polyps across the surface of a rock.",
+        "pt-BR": "Plesiastrea incrustante com pólipos marrons pequenos cobrindo a superfície de uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

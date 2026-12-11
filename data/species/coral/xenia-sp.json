@@ -126,5 +126,25 @@
       "colour": "Troncos e pólipos creme, brancos, cinza, bege ou marrons; há formas rosadas e avermelhadas à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "xenia-sp-hero-01",
+      "role": "hero",
+      "file": "media/xenia-sp/hero-01-afed9a24.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Cream, feathery Xenia polyps on pale stalks over reef rock.",
+        "pt-BR": "Pólipos creme e plumosos de xênia sobre hastes claras presas à rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
