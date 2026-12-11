@@ -101,17 +101,17 @@
     {
       "id": "gymnothorax-enigmaticus-hero-01",
       "role": "hero",
-      "file": "media/gymnothorax-enigmaticus/hero-01-49a08cab.webp",
+      "file": "media/gymnothorax-enigmaticus/hero-01-de9c14d9.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
-        "en": "Enigmatic Moray Eel resting on sand in a marine aquarium.",
-        "pt-BR": "Moreia enigmaticus sobre a areia em um aquário marinho."
+        "en": "Enigmatic Moray Eel resting at a cave entrance in a marine aquarium.",
+        "pt-BR": "Moreia enigmaticus na entrada de uma toca em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
         "model": "codex-image-gen",
-        "prompt_id": "eel-sand-anatomy-and-pose-reference-v1",
+        "prompt_id": "moray-cave-entrance-curated-reference-v1",
         "generated_at": "2026-12-11",
         "status": "approved"
       }
