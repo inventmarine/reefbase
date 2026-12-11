@@ -736,8 +736,8 @@
     const genusPanel = isRec && kin.length ? `<div class="panel" id="genus"><div class="panel-head"><h2>Species of <i>${esc(G.g)}</i> <small>${kin.length}</small></h2><a class="panel-link" href="${gHref(G.g)}">Genus page →</a></div>
       <p class="note" style="margin:0 0 12px">This page covers animals sold only as <i>${esc(s.scientific_name)}</i>. If you know the species, its own page has the exact care.</p>
       <div class="grid">${kin.map(card).join('')}</div></div>` : '';
-    // A genus record with species is an index: no carousel or videos of its own (they belong to the species), and
-    // without its own photo it shows the photo of the species that stands for the genus.
+    // A genus record with species is an index: the species list comes first, then the carousel of its own web photos,
+    // if it has any. Videos belong to the species. Without its own photo it shows the photo of the species that stands for the genus.
     const index = isRec && kin.length > 0;
     const rep = index && !heroOf(s) ? (all.find((x) => x.id === GENUS_COVER[G.g]) || G.cover) : null;
     const stand = rep && heroOf(rep) ? rep : null;
@@ -756,7 +756,7 @@
             <p class="note">${stand ? shown(stand) : mediaNote(heroOf(s))}</p>
           </div>
           ${variants ? `<div class="sp-var">${variants}</div>` : ''}
-          ${index ? `<div class="sp-web">${genusPanel}</div>` : '<div class="sp-web" id="webPhotos"></div><div class="sp-vid"><div id="videos"></div><div id="articles"></div></div>'}
+          ${index ? `<div class="sp-web">${genusPanel}<div id="webPhotos"></div></div>` : '<div class="sp-web" id="webPhotos"></div><div class="sp-vid"><div id="videos"></div><div id="articles"></div></div>'}
           ${s.other_names?.length ? `<div class="sp-names panel"><h2>Also known as</h2><div class="names">${s.other_names.map((n) => `<span>${esc(n.name)}${n.lang && n.lang !== 'en' ? `<i>${esc(n.lang)}</i>` : ''}</span>`).join('')}</div></div>` : ''}
           <div class="sp-info">
             <span class="eyebrow">${esc(subLabel(s.subgroup || s.group))}</span>
@@ -774,7 +774,7 @@
         ${moreGenus}
         ${related.length ? `<section class="section" style="padding-top:0"><h2 style="font:800 24px var(--display);color:var(--navy)">More ${esc(subLabel(s.subgroup).toLowerCase())}</h2><div class="grid">${related.map(card).join('')}</div></section>` : ''}
       </div>`;
-    if (!index) window.WebPhotos?.mount(s.id, $('#webPhotos'));
+    window.WebPhotos?.mount(s.id, $('#webPhotos'), { genus: index });
     fitVariants(app, vs.length);
     // A species with no photo of its own shows its first web photo as the main photo, credited and linked to its page.
     // A genus index tries its representative species' web photo first.
@@ -791,7 +791,7 @@
       img.addEventListener('error', () => { if (img.src !== p.thumb) img.src = p.thumb; }, { once: true });
       const credit = p.credit ? ` · © ${esc(p.credit)}` : '';
       const license = p.license ? ` · ${p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener">${esc(p.license)}</a>` : esc(p.license)}` : '';
-      box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>${credit}${license}. Not ReefBase's own photo${index ? '' : '; more under Variants'}.`;
+      box.querySelector('.note').innerHTML = (fromRep ? shown(rep) + ' ' : '') + `Photo: <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.site)}</a>${credit}${license}. Not ReefBase's own photo${fromRep ? '' : `; more under ${index ? 'Photos' : 'Variants'}`}.`;
     })();
     fillVcardThumbs(app);
     if (!index) {

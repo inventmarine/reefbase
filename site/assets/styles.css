@@ -300,6 +300,7 @@ body { overflow-x: hidden; }
 .sp-img, .sp-web { min-width: 0; }
 .sp-web { grid-area: web; }
 .sp-web:empty { display: none; }
+.sp-web > .panel + #webPhotos:not(:empty) { margin-top: 20px; }
 @media (max-width: 900px) { .sp { grid-template-areas: "img" "info" "web" "names"; grid-template-rows: auto; } }
 .wp { padding: 18px 0 14px; overflow: hidden; }
 .wp > :not(.wp-car) { margin-left: 20px; margin-right: 20px; }
