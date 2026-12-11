@@ -11484,6 +11484,15 @@
     "speciosa"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "platygyra-sp",
+   "base": "Platygyra coral",
+   "colour_term": "platygyra coral",
+   "match": [
+    "platygyra"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
