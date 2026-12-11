@@ -130,6 +130,25 @@
       "colour": "Discos cobertos de tentáculos curtos ou de vesículas como bolhas; verde, roxo, azul, vermelho, laranja ou marrom, muitas vezes com pontas de outra cor."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "rhodactis-sp-hero-01",
+      "role": "hero",
+      "file": "media/rhodactis-sp/hero-01-074d0768.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Two Rhodactis discs with orange surface tufts and blue-grey patches.",
+        "pt-BR": "Dois discos de Rhodactis com tufos alaranjados e manchas azul-acinzentadas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

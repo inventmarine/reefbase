@@ -118,6 +118,25 @@
       "colour": "Disco largo marrom, bege ou verde, ondulado e com textura de couro, com várias bocas; pouca fluorescência."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "rhodactis-mussoides-hero-01",
+      "role": "hero",
+      "file": "media/rhodactis-mussoides/hero-01-ac2e5e9b.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "An olive-green elephant ear mushroom with a broad, lobed disc and a raised center.",
+        "pt-BR": "Coral orelha-de-elefante verde-oliva com disco largo, lobado e centro elevado."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

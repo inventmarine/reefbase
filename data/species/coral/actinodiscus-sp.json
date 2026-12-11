@@ -148,6 +148,25 @@
       "colour": "Discos lisos, lisos de cor ou listrados, pintados ou salpicados, em verde, vermelho, azul, roxo ou marrom; muitos têm fluorescência forte sob luz azul."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "actinodiscus-sp-hero-01",
+      "role": "hero",
+      "file": "media/actinodiscus-sp/hero-01-d41efa8e.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A red Discosoma mushroom with a wavy rim and small bumps around its darker mouth.",
+        "pt-BR": "Coral-cogumelo Discosoma vermelho com borda ondulada e pequenas saliências ao redor da boca escura."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
