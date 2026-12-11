@@ -11524,6 +11524,15 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "physogyra-sp",
+   "base": "Physogyra coral",
+   "colour_term": "physogyra coral",
+   "match": [
+    "physogyra"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "plerogyra-sinuosa",
    "base": "Plerogyra sinuosa coral",
    "colour_term": "plerogyra sinuosa",
