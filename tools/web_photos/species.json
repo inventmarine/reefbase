@@ -11543,6 +11543,18 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "nemanzophyllia-turbida",
+   "base": "Nemenzophyllia turbida coral",
+   "colour_term": "nemenzophyllia turbida",
+   "match": [
+    "nemenzophyllia",
+    "nemanzophyllia",
+    "turbida",
+    "fox coral"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "fimbriaphyllia-divisa",
    "base": "Fimbriaphyllia divisa coral",
    "colour_term": "fimbriaphyllia divisa",
