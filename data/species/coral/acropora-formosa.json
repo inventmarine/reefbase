@@ -134,6 +134,25 @@
       "colour": "Galhos creme, marrons ou azuis, em geral com pontas de crescimento mais claras ou de azul a roxo."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "acropora-formosa-hero-01",
+      "role": "hero",
+      "file": "media/acropora-formosa/hero-01-c691d5ef.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A pale blue-grey staghorn coral thicket with long, narrow forked branches.",
+        "pt-BR": "Moita de coral chifre-de-veado azul-acinzentado claro, com ramos longos, finos e bifurcados."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
