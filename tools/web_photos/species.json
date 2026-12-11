@@ -11473,6 +11473,17 @@
     "scolymia"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "favia-speciosa",
+   "base": "Dipsastraea speciosa coral",
+   "colour_term": "dipsastraea speciosa",
+   "match": [
+    "dipsastraea",
+    "favia",
+    "speciosa"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
