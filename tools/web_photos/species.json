@@ -11495,6 +11495,15 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "cyphastrea-sp",
+   "base": "Cyphastrea coral",
+   "colour_term": "cyphastrea coral",
+   "match": [
+    "cyphastrea"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "hydnophora-exesa",
    "base": "Hydnophora exesa coral",
    "colour_term": "hydnophora exesa coral",
