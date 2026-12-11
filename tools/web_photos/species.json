@@ -11611,6 +11611,15 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "sympodium-sp",
+   "base": "Sympodium coral",
+   "colour_term": "sympodium coral",
+   "match": [
+    "sympodium"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "heliopora-coerulea",
    "base": "Heliopora coerulea coral",
    "colour_term": "heliopora coerulea",
