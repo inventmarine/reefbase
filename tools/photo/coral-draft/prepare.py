@@ -30,6 +30,7 @@ cv2.grabCut(im, mask, (x0, y0, x1-x0, y1-y0), np.zeros((1,65), np.float64), np.z
 alpha = np.isin(mask, (cv2.GC_FGD, cv2.GC_PR_FGD)).astype(np.float32)[..., None]
 background = np.full_like(im, (115, 105, 115))
 draft = (im * alpha + background * (1-alpha)).astype(np.uint8)
+draft = cv2.flip(draft, 1)
 args.out.mkdir(parents=True, exist_ok=True)
 if not cv2.imwrite(str(args.out / 'draft.png'), draft):
     raise SystemExit('could not write draft.png')
