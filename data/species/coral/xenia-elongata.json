@@ -104,5 +104,25 @@
       "colour": "Troncos e pólipos de branco-prateado a creme, às vezes com tom bege."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "xenia-elongata-hero-01",
+      "role": "hero",
+      "file": "media/xenia-elongata/hero-01-88840846.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Pale stalks of pulsing Xenia carry clusters of feathery polyps.",
+        "pt-BR": "Colunas claras de xênia pulsante sustentam grupos de pólipos plumosos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

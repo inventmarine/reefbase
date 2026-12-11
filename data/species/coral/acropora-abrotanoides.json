@@ -105,6 +105,25 @@
       ]
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "acropora-abrotanoides-hero-01",
+      "role": "hero",
+      "file": "media/acropora-abrotanoides/hero-01-82b1eac4.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A spreading Acropora colony with forked tan branches and white tips.",
+        "pt-BR": "Colônia espalhada de Acropora com ramos bege bifurcados e pontas brancas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

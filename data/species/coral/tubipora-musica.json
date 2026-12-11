@@ -110,5 +110,25 @@
       "colour": "Pólipos plumosos bege, verde-acinzentados ou verde-vivo sobre um esqueleto tubular vermelho-escuro; há formas de pólipos roxos à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "tubipora-musica-hero-01",
+      "role": "hero",
+      "file": "media/tubipora-musica/hero-01-b1f99d3a.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Golden feathered polyps above the red tubes of an organ pipe coral.",
+        "pt-BR": "Pólipos dourados e plumosos acima dos tubos vermelhos do coral órgão-de-tubos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
