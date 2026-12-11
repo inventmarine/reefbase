@@ -11720,6 +11720,33 @@
     "leptastrea"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "knopia-sp",
+   "base": "Knopia sp. coral aquarium",
+   "match": [
+    "Knopia"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Knopia sp. coral aquarium"
+  },
+  {
+   "id": "distichopora-sp",
+   "base": "Distichopora sp. coral aquarium",
+   "match": [
+    "Distichopora"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Distichopora sp. coral aquarium"
+  },
+  {
+   "id": "sarcophyton-elegans",
+   "base": "Sarcophyton elegans coral aquarium",
+   "match": [
+    "Sarcophyton"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Sarcophyton elegans coral aquarium"
   }
  ]
 }

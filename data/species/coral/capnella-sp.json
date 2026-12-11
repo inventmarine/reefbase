@@ -113,5 +113,25 @@
       "colour": "Tronco e ramos creme, bege ou marrom-acinzentado com pólipos marrons; há formas verdes, rosa e prateadas à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "capnella-sp-hero-01",
+      "role": "hero",
+      "file": "media/capnella-sp/hero-01-a491f0f6.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A branching Capnella colony with mauve stalks and small brown polyps.",
+        "pt-BR": "Colônia ramificada de Capnella com hastes lilases e pequenos pólipos marrons."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

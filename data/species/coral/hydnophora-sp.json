@@ -124,5 +124,25 @@
       "colour": "Tecido creme ou verde com pequenos cones e pólipos curtos; no aquário há formas verde-neon, azul-céu, amarelo-limão e verde com pólipos dourados."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "hydnophora-sp-hero-01",
+      "role": "hero",
+      "file": "media/hydnophora-sp/hero-01-96a55469.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Branching Hydnophora colony with blunt olive and tan branches.",
+        "pt-BR": "Colônia ramificada de Hydnophora com ramos grossos em tons de verde-oliva e bege."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

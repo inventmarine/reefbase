@@ -114,5 +114,25 @@
       "colour": "Chapéu, tronco e pólipos de amarelo-claro a amarelo vivo."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "sarcophyton-elegans-hero-01",
+      "role": "hero",
+      "file": "media/sarcophyton-elegans/hero-01-fe6a055c.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Short yellow polyps cover the folded cap of a Fiji leather coral.",
+        "pt-BR": "Pólipos amarelos curtos cobrem o disco ondulado do coral-couro de Fiji."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
