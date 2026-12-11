@@ -11465,6 +11465,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "lobophyllia-vitiensis",
+   "base": "Lobophyllia vitiensis coral",
+   "colour_term": "lobophyllia vitiensis",
+   "match": [
+    "vitiensis",
+    "scolymia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "favia-speciosa",
    "base": "Dipsastraea speciosa coral",
    "colour_term": "dipsastraea speciosa",
