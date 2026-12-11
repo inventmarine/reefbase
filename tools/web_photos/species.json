@@ -11792,6 +11792,27 @@
    ],
    "filters": "standard:Standard",
    "colour_term": "Xenia sp. coral aquarium"
+  },
+  {
+   "id": "sinularia-flexibilis",
+   "base": "Sclerophytum flexibile coral aquarium",
+   "match": [
+    "flexibile",
+    "flexibilis"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Sclerophytum flexibile coral aquarium"
+  },
+  {
+   "id": "sinularia-sp",
+   "base": "Sinularia sp. coral aquarium",
+   "match": [
+    "brassica",
+    "sinularia dura",
+    "cabbage leather"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Sinularia sp. coral aquarium"
   }
  ]
 }

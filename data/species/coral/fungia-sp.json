@@ -120,6 +120,25 @@
       "colour": "Discos redondos ou ovais marrons, verdes, laranja, roxos ou rosa, muitas vezes com faixas radiais, bordas ou pontas de tentáculo de outra cor."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "fungia-sp-hero-01",
+      "role": "hero",
+      "file": "media/fungia-sp/hero-01-09af3b87.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Round green plate coral lying flat on sand, with fine radial ridges and a purple mouth.",
+        "pt-BR": "Coral prato arredondado e verde sobre a areia, com cristas radiais finas e boca roxa."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }

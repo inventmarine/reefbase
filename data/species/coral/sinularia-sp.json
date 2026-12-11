@@ -119,5 +119,25 @@
       "colour": "Ramos bege, marrons, creme ou verdes com pólipos brancos, creme ou dourados; há formas verdes fluorescentes à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "sinularia-sp-hero-01",
+      "role": "hero",
+      "file": "media/sinularia-sp/hero-01-b2b69efc.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Ruffled green lobes and tiny pale polyps on a cabbage leather coral.",
+        "pt-BR": "Lobos verdes ondulados e pequenos pólipos claros de um coral-couro repolho."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-reference-rephoto-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

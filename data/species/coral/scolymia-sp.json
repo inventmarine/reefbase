@@ -98,6 +98,25 @@
       "colour": "Pólipos únicos e carnudos verdes, marrons ou avermelhados, com cristas radiais mais claras; a espécie brasileira é verde-esmeralda intensa."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "scolymia-sp-hero-01",
+      "role": "hero",
+      "file": "media/scolymia-sp/hero-01-e487c5ef.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Single green and brown Scolymia polyp with a thick folded rim, attached to rock.",
+        "pt-BR": "Pólipo verde e marrom de Scolymia com borda grossa e dobrada, fixado à rocha."
+      },
+      "license": "CC-BY-SA-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
