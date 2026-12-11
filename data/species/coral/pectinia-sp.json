@@ -127,5 +127,25 @@
       "colour": "Cinza, marrom ou verde, muitas vezes mais escuro no centro; no aquário formas verde-neon, roxas ou com centro e pintas rosa, laranja ou amarelas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "pectinia-sp-hero-01",
+      "role": "hero",
+      "file": "media/pectinia-sp/hero-01-78928624.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Pectinia colony with pale upright ridges and green valleys.",
+        "pt-BR": "Colônia de Pectinia com cristas claras e erguidas e vales verdes."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

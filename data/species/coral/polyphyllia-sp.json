@@ -117,6 +117,25 @@
       "colour": "Corpo cinza, creme ou esverdeado coberto de tentáculos curtos de pontas brancas ou claras; formas verdes brilham sob luz azul."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-09"
+  "media": [
+    {
+      "id": "polyphyllia-sp-hero-01",
+      "role": "hero",
+      "file": "media/polyphyllia-sp/hero-01-ee8f7f74.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Elongated olive-green tongue coral resting on sand.",
+        "pt-BR": "Coral língua alongado de cor verde-oliva sobre a areia."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
