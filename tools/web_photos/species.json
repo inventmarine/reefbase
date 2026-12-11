@@ -11609,6 +11609,15 @@
     "cespitularia"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "sympodium-sp",
+   "base": "Sympodium coral",
+   "colour_term": "sympodium coral",
+   "match": [
+    "sympodium"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
