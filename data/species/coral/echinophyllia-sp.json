@@ -134,5 +134,25 @@
       "colour": "Placas finas verdes, laranja, vermelhas, rosa, roxas ou azuis, com bocas de cor contrastante, muitas vezes laranja, verdes ou vermelhas."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "echinophyllia-sp-hero-01",
+      "role": "hero",
+      "file": "media/echinophyllia-sp/hero-01-7a6c5270.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Green chalice coral with a rounded rim and pink mouths.",
+        "pt-BR": "Coral chalice verde com borda arredondada e bocas rosadas."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

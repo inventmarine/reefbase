@@ -11749,15 +11749,49 @@
    "colour_term": "Sarcophyton elegans coral aquarium"
   },
   {
-   "id": "sinularia-sp",
-   "base": "Sinularia sp. coral aquarium",
+   "id": "paralemnalia-sp",
+   "base": "Paralemnalia sp. coral aquarium",
    "match": [
-    "brassica",
-    "sinularia dura",
-    "cabbage leather"
+    "Paralemnalia"
    ],
    "filters": "standard:Standard",
-   "colour_term": "Sinularia sp. coral aquarium"
+   "colour_term": "Paralemnalia sp. coral aquarium"
+  },
+  {
+   "id": "sarcophyton-sp",
+   "base": "Sarcophyton sp. coral aquarium",
+   "match": [
+    "Sarcophyton"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Sarcophyton sp. coral aquarium"
+  },
+  {
+   "id": "tubastraea-sp",
+   "base": "Tubastraea sp. coral aquarium",
+   "match": [
+    "Tubastraea"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Tubastraea sp. coral aquarium"
+  },
+  {
+   "id": "umbellulifera-sp",
+   "base": "Umbellulifera sp. coral aquarium",
+   "match": [
+    "Umbellulifera"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Umbellulifera sp. coral aquarium"
+  },
+  {
+   "id": "xenia-sp",
+   "base": "Xenia sp. coral aquarium",
+   "match": [
+    "Xenia"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Xenia sp. coral aquarium"
   },
   {
    "id": "sinularia-flexibilis",
@@ -11768,6 +11802,17 @@
    ],
    "filters": "standard:Standard",
    "colour_term": "Sclerophytum flexibile coral aquarium"
+  },
+  {
+   "id": "sinularia-sp",
+   "base": "Sinularia sp. coral aquarium",
+   "match": [
+    "brassica",
+    "sinularia dura",
+    "cabbage leather"
+   ],
+   "filters": "standard:Standard",
+   "colour_term": "Sinularia sp. coral aquarium"
   }
  ]
 }

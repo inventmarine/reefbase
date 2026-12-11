@@ -128,5 +128,25 @@
       "colour": "Chapéu e tronco bege, creme ou amarelados com pólipos brancos, dourados ou verdes; há formas de pólipos verdes fluorescentes à venda."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "sarcophyton-sp-hero-01",
+      "role": "hero",
+      "file": "media/sarcophyton-sp/hero-01-7b5fa88c.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A peach toadstool leather coral with a ruffled cap covered in pale polyps.",
+        "pt-BR": "Coral-couro pêssego com disco ondulado coberto de pólipos claros."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }

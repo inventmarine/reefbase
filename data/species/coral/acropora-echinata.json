@@ -121,7 +121,7 @@
       "colour": "Ramos brancos ou creme com pontas azuis ou roxas; algumas colônias são inteiramente azuis."
     }
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-11",
   "variants": [
     {
       "id": "acropora-echinata--hawkins",
@@ -147,6 +147,26 @@
           "summary": "Ramos verde-azulados a azul-esverdeados com raminhos longos e finos, tipo escova, e pontas azul-arroxeadas a lavanda.",
           "description": "Hawkins é um nome comercial para uma Acropora echinata azul-turquesa vendida como frags de aquacultura. Os vendedores descrevem um corpo azul-turquesa sedoso que desenvolve pontas roxas; a colônia é cheia, com ramínculos longos e finos em forma de escova, e as peças vão de quase todo verde-turquesa a quase todo azul, com pontas azuis, roxas ou lavanda. É vendida em muitos lugares, também como Hawkins Blue ou Hawkins Blue-Green Echinata, e os anúncios a descrevem como de crescimento rápido, rendendo frags com vários ramos. O manejo é o mesmo de outras A. echinata. O nome circula de forma solta entre colônias, e o equilíbrio entre azul e verde muda com a iluminação."
         }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "acropora-echinata-hero-01",
+      "role": "hero",
+      "file": "media/acropora-echinata/hero-01-183f014b.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "A cream Acropora colony with slender, feathery branches growing across a rock.",
+        "pt-BR": "Colônia de Acropora creme com ramos finos e plumosos crescendo sobre uma rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
       }
     }
   ]

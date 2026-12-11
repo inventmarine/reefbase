@@ -142,6 +142,25 @@
       "colour": "Tubos e pólipos laranja, laranja-avermelhados ou amarelos com tentáculos amarelos; uma espécie forma colônias arborescentes verde-oliva escuro a pretas."
     }
   },
-  "media": [],
-  "updated_at": "2026-12-08"
+  "media": [
+    {
+      "id": "tubastraea-sp-hero-01",
+      "role": "hero",
+      "file": "media/tubastraea-sp/hero-01-9f9c18bf.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Orange sun coral cups with rings of yellow tentacles.",
+        "pt-BR": "Cálices alaranjados de coral-sol com coroas de tentáculos amarelos."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ],
+  "updated_at": "2026-12-11"
 }
