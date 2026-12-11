@@ -11628,6 +11628,53 @@
     "heliopora"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "anthelia-sp",
+   "base": "Anthelia sp. coral aquarium",
+   "colour_term": "anthelia coral",
+   "match": [
+    "anthelia"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "briareum-sp",
+   "base": "Briareum sp. coral aquarium",
+   "colour_term": "briareum coral",
+   "match": [
+    "briareum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "capnella-sp",
+   "base": "Capnella sp. coral aquarium",
+   "colour_term": "capnella coral",
+   "match": [
+    "capnella"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "tubipora-musica",
+   "base": "Tubipora musica coral aquarium",
+   "colour_term": "tubipora coral",
+   "match": [
+    "musica",
+    "tubipora"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "xenia-elongata",
+   "base": "Xenia elongata coral aquarium",
+   "colour_term": "xenia coral",
+   "match": [
+    "elongata",
+    "xenia"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
