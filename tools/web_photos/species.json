@@ -11584,6 +11584,15 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "euphyllia-cristata",
+   "base": "Euphyllia cristata coral",
+   "colour_term": "euphyllia cristata",
+   "match": [
+    "cristata"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "briareum-violaceum",
    "base": "Briareum violaceum coral",
    "colour_term": "briareum violaceum",
