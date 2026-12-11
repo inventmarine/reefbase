@@ -11533,6 +11533,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "plerogyra-sinuosa",
+   "base": "Plerogyra sinuosa coral",
+   "colour_term": "plerogyra sinuosa",
+   "match": [
+    "plerogyra",
+    "sinuosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "nemanzophyllia-turbida",
    "base": "Nemenzophyllia turbida coral",
    "colour_term": "nemenzophyllia turbida",
