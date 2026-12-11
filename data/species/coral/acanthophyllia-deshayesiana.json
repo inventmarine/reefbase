@@ -118,5 +118,25 @@
       "colour": "Tecido grosso e opaco em anéis de verde, vermelho e marrom, de claros a escuros, com listras radiais; há exemplares roxos e laranja."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "acanthophyllia-deshayesiana-hero-01",
+      "role": "hero",
+      "file": "media/acanthophyllia-deshayesiana/hero-01-01bf1835.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Fleshy doughnut coral with muted red and green rays around a central mouth.",
+        "pt-BR": "Coral-donut carnudo com faixas avermelhadas e verdes ao redor da boca central."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
