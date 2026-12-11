@@ -11486,6 +11486,15 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "platygyra-sp",
+   "base": "Platygyra coral",
+   "colour_term": "platygyra coral",
+   "match": [
+    "platygyra"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "cyphastrea-sp",
    "base": "Cyphastrea coral",
    "colour_term": "cyphastrea coral",
