@@ -11593,6 +11593,15 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "briareum-violaceum",
+   "base": "Briareum violaceum coral",
+   "colour_term": "briareum violaceum",
+   "match": [
+    "violaceum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "cespitularia-sp",
    "base": "Cespitularia coral",
    "colour_term": "cespitularia coral",
