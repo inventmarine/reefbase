@@ -114,5 +114,25 @@
       "colour": "Tentáculos verdes, marrons ou creme com pontas contrastantes verde-limão, douradas, rosa ou roxas; há muitas formas de cor com nome."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "fimbriaphyllia-sp-hero-01",
+      "role": "hero",
+      "file": "media/fimbriaphyllia-sp/hero-01-a2a288d3.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Hammer coral with curved green and lilac tentacle tips.",
+        "pt-BR": "Coral martelo com pontas curvas de tentáculos em verde e lilás."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "codex-coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
