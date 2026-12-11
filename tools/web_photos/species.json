@@ -11475,6 +11475,17 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "favia-speciosa",
+   "base": "Dipsastraea speciosa coral",
+   "colour_term": "dipsastraea speciosa",
+   "match": [
+    "dipsastraea",
+    "favia",
+    "speciosa"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "platygyra-sp",
    "base": "Platygyra coral",
    "colour_term": "platygyra coral",
