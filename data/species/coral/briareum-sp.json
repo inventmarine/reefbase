@@ -124,5 +124,25 @@
       "colour": "Pólipos verde-vivo a verde-acinzentado com centro mais claro sobre manta roxa, magenta ou verde; sob luz azul os pólipos ficam verde fluorescente."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "briareum-sp-hero-01",
+      "role": "hero",
+      "file": "media/briareum-sp/hero-01-1e211816.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "Green star polyps cover a purple mat on reef rock.",
+        "pt-BR": "Pólipos verdes em forma de estrela cobrem um tapete roxo sobre a rocha."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
