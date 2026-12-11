@@ -11493,6 +11493,16 @@
     "platygyra"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "hydnophora-exesa",
+   "base": "Hydnophora exesa coral",
+   "colour_term": "hydnophora exesa coral",
+   "match": [
+    "hydnophora",
+    "exesa"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
