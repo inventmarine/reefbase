@@ -11512,6 +11512,15 @@
     "exesa"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "physogyra-sp",
+   "base": "Physogyra coral",
+   "colour_term": "physogyra coral",
+   "match": [
+    "physogyra"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
