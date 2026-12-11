@@ -11618,6 +11618,16 @@
     "sympodium"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "heliopora-coerulea",
+   "base": "Heliopora coerulea coral",
+   "colour_term": "heliopora coerulea",
+   "match": [
+    "coerulea",
+    "heliopora"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
