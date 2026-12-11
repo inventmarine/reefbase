@@ -11600,6 +11600,15 @@
     "violaceum"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "cespitularia-sp",
+   "base": "Cespitularia coral",
+   "colour_term": "cespitularia coral",
+   "match": [
+    "cespitularia"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
