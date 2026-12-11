@@ -11564,6 +11564,15 @@
     "frogspawn"
    ],
    "filters": "standard:Standard"
+  },
+  {
+   "id": "galaxea-astreata",
+   "base": "Galaxea astreata coral",
+   "colour_term": "galaxea astreata",
+   "match": [
+    "astreata"
+   ],
+   "filters": "standard:Standard"
   }
  ]
 }
