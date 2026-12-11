@@ -10,6 +10,11 @@ The project's agent instructions live in the Claude Code layout; Codex reads the
   and export them in your shell commands. Never commit that file.
 - Fish heroes use the user-level `reefbase-fish-hero` skill (`~/.agents/skills/reefbase-fish-hero`).
 
+## Website text
+
+The site is written for reef keepers. Do not put technicalities about how it runs on its pages (analytics, cookies,
+hosting, build or deploy details). API details belong on the Developers page and in `docs/`.
+
 ## Profile work (create-profile)
 
 Every profile task (new record, refresh, carousel, videos or hero for a species, genus or variant) runs through the
