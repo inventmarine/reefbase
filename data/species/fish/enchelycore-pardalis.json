@@ -112,23 +112,23 @@
       "behaviour": "Solitária, noturna e agressiva com tudo que cabe na boca. No começo se esconde, mas depois de adaptada costuma ficar com a cabeça para fora ou deitada à vista. Corais estão seguros, enquanto peixes, camarões e caranguejos pequenos o bastante para serem pegos viram comida. Não há registro de reprodução em aquário."
     }
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "media": [
     {
       "id": "enchelycore-pardalis-hero-01",
       "role": "hero",
-      "file": "media/enchelycore-pardalis/hero-01-e9bdb83e.webp",
+      "file": "media/enchelycore-pardalis/hero-01-d1e1b7b6.webp",
       "width": 1600,
       "height": 1200,
       "alt": {
-        "en": "Dragon Moray Eel swimming in front of live rock covered in coralline algae in a reef aquarium.",
-        "pt-BR": "Moreia dragão nadando diante de rochas vivas cobertas de alga coralina em um aquário marinho."
+        "en": "Dragon Moray Eel resting on sand in a marine aquarium.",
+        "pt-BR": "Moreia dragão sobre a areia em um aquário marinho."
       },
       "license": "CC-BY-4.0",
       "generation": {
-        "model": "gemini-nano-banana-2.1",
-        "prompt_id": "fish-hero-v2",
-        "generated_at": "2026-12-09",
+        "model": "codex-image-gen",
+        "prompt_id": "eel-sand-anatomy-and-pose-reference-v1",
+        "generated_at": "2026-12-11",
         "status": "approved"
       }
     }
