@@ -65,10 +65,10 @@
     el.innerHTML = `
       <section class="panel wp" aria-labelledby="wpTitle">
         <div class="wp-head">
-          <h2 id="wpTitle">${opts.slug ? 'Photos' : 'Variants'}</h2>
+          <h2 id="wpTitle">${opts.slug || opts.genus ? 'Photos' : 'Variants'}</h2>
           <span class="wp-src"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>${doc.source === 'wikimedia_commons' ? 'Wikimedia Commons' : doc.source === 'inaturalist' ? 'iNaturalist' : 'Google Images'}</span>
         </div>
-        <p class="wp-lead">Real photos of this ${opts.slug ? 'variant' : 'species'} from around the web. Tap one to enlarge it and visit the page it comes from.</p>
+        <p class="wp-lead">Real photos of this ${opts.slug ? 'variant' : opts.genus ? 'genus' : 'species'} from around the web. Tap one to enlarge it and visit the page it comes from.</p>
         ${doc.filters.length > 1 ? `<div class="wp-chips" role="toolbar" aria-label="Filter by variant">${filters.map((f, i) => `<button type="button" data-morph="${esc(f.id)}" aria-pressed="${f.id === 'all'}"${i >= CHIPS_SHOWN && filters.length > CHIPS_SHOWN + 1 ? ' class="wp-extra"' : ''}>${esc(f.label)} <span>${count(f.id)}</span></button>`).join('')}${filters.length > CHIPS_SHOWN + 1 ? `<button type="button" class="wp-toggle" aria-expanded="false">+${filters.length - CHIPS_SHOWN} more</button>` : ''}</div>` : ''}
         <div class="wp-car">
           <button type="button" class="wp-nav prev" aria-label="Previous photos">‹</button>
