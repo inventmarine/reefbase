@@ -11620,6 +11620,16 @@
    "filters": "standard:Standard"
   },
   {
+   "id": "heliopora-coerulea",
+   "base": "Heliopora coerulea coral",
+   "colour_term": "heliopora coerulea",
+   "match": [
+    "coerulea",
+    "heliopora"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
    "id": "anthelia-sp",
    "base": "Anthelia sp. coral aquarium",
    "colour_term": "anthelia coral",
@@ -11629,20 +11639,20 @@
    "filters": "standard:Standard"
   },
   {
-   "id": "capnella-sp",
-   "base": "Capnella sp. coral aquarium",
-   "colour_term": "capnella coral",
-   "match": [
-    "capnella"
-   ],
-   "filters": "standard:Standard"
-  },
-  {
    "id": "briareum-sp",
    "base": "Briareum sp. coral aquarium",
    "colour_term": "briareum coral",
    "match": [
     "briareum"
+   ],
+   "filters": "standard:Standard"
+  },
+  {
+   "id": "capnella-sp",
+   "base": "Capnella sp. coral aquarium",
+   "colour_term": "capnella coral",
+   "match": [
+    "capnella"
    ],
    "filters": "standard:Standard"
   },
