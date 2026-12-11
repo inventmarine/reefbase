@@ -117,5 +117,25 @@
       "colour": "Ramos violeta a roxos com bordas e pontas mais claras ou brancas; há formas laranja e rosa."
     }
   },
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "media": [
+    {
+      "id": "distichopora-sp-hero-01",
+      "role": "hero",
+      "file": "media/distichopora-sp/hero-01-a9ec6a9d.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "en": "An orange fan of forked Distichopora branches with pale tips.",
+        "pt-BR": "Ramos alaranjados e bifurcados de Distichopora formam um leque com pontas claras."
+      },
+      "license": "CC-BY-4.0",
+      "generation": {
+        "model": "codex-image-gen",
+        "prompt_id": "coral-draft-v1",
+        "generated_at": "2026-12-11",
+        "status": "approved"
+      }
+    }
+  ]
 }
